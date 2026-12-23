@@ -1,92 +1,92 @@
 # REVIEW-44.md
 
-## Washoe Lake State Park (`nvwashoelake`)
+## Grand Canyon National Park (`npgrandcanyon`)
 
-**Story** (42 words): Washoe Lake State Park occupies over 3,700 acres on the southeast shore of Washoe Lake in Washoe County, Nevada. Opened in 1977, the state park preserves the scenic beauty of the area. Commonly seen wildlife include mule deer, hawk, coyotes, and eagles.
+**Story** (43 words): Grand Canyon National Park is located in northwestern Arizona, USA, and covers 4,926.08 square kilometers. The park's central feature is the Grand Canyon, a gorge of the Colorado River, and it is home to animals like the Kaibab squirrel and the California condor.
 
-**Why it matters** (26 words): Its protected status ensures that the park will remain in its natural state for years to come despite the encroaching cities of Reno and Carson City.
+**Why it matters** (19 words): The park was an early success of the conservation movement and is designated as a UNESCO World Heritage Site.
 
-## Whitewater Park At Rock (`nvwhitewaterparkat`)
+## Great Basin National Park (`npgreatbasin`)
 
-**Story** (26 words): Whitewater Park At Rock is located in Nevada, USA. Animals such as the bobcat and coyote live there, alongside mule deer, Canada geese, and house sparrows.
+**Story** (43 words): Great Basin National Park is located in White Pine County in east-central Nevada, near the Utah border, protecting 77,180 acres. Established 40 years ago in 1986, the park is notable for its groves of ancient bristlecone pines, Lehman Caves, and Wheeler Peak Glacier.
 
-**Why it matters** (21 words): The park provides a habitat for various species, including the mule deer, which is preyed upon by both bobcats and coyotes.
+**Why it matters** (23 words): The park and the adjacent Highland Ridge Wilderness provide contiguous wildlife habitat and protection to 227.8 square miles of eastern Nevada's basin lands.
 
-## Allegany State Park (`nyallegany`)
+## Mesa Verde National Park (`npmesaverde`)
 
-**Story** (42 words): Allegany State Park covers 64,800 acres in western New York State, located in Cattaraugus County just north of the Allegheny National Forest in Pennsylvania. Referred to as the wilderness playground of Western New York, it features lakes, fire towers, and extensive forests.
+**Story** (43 words): Mesa Verde National Park occupies 52,485 acres in Montezuma County, Colorado, near the Four Corners region of the American Southwest. Established in 1906, it is the largest archaeological preserve in the United States and protects more than 5,000 sites, including 600 cliff dwellings.
 
-**Why it matters** (26 words): The park lies within the Allegheny Highlands forests ecoregion and provides a protected home for local wildlife such as the white-tailed deer and American black bear.
+**Why it matters** (32 words): The national park protects some of the best-preserved Ancestral Puebloan ancestral sites in the United States. It includes structures such as Cliff Palace, one of the largest cliff dwellings in North America.
 
-## Bear Mountain State Park (`nybearmountain`)
+## Rocky Mountain National Park (`nprockymountain`)
 
-**Story** (41 words): Bear Mountain State Park is a state park located on the west bank of the Hudson River in Rockland and Orange counties, New York. It lies within the Northeastern coastal forests ecoregion and includes Bear Mountain, Dunderberg Mountain, and West Mountain.
+**Story** (44 words): Rocky Mountain National Park is located in north-central Colorado, within the Front Range of the Rocky Mountains. Established on January 26, 1915, the park encompasses 265,461 acres of federal land. It features mountains, alpine lakes, and wildlife ranging from wooded forests to mountain tundra.
 
-**Why it matters** (29 words): The park lies within the Northeastern coastal forests ecoregion and features the Trailside Museums and Zoo, which is home to a wide variety of local injured or rehabilitating animals.
+**Why it matters** (28 words): The Continental Divide runs directly through the center of the park, and national forest lands surround it on all sides to help protect the region for future generations.
 
-## Captree/Robert Moses State Park (`nycaptreerobertmos`)
+## Saguaro National Park (`npsaguaro`)
 
-**Story** (25 words): Captree/Robert Moses State Park is located in New York, USA. It is home to wildlife such as the humpback whale, gray seal, and white-tailed deer.
+**Story** (49 words): Saguaro National Park is a national park in southeastern Arizona consisting of two separate areas. The park covers 92,000 acres and preserves Sonoran Desert landscapes, fauna, and flora. It is home to the giant saguaro cactus, which is native to the Sonoran Desert and does not grow naturally elsewhere.
 
-**Why it matters** (17 words): The area supports various species like the red fox, which preys on eastern cottontails and white-tailed deer.
+**Why it matters** (32 words): The park was designated in 1933 to help protect the saguaro cactus and its habitat. The saguaro is a keystone species that provides food and habitat to a large number of species.
 
-## Clarence Fahnestock Memorial State Park (`nyclarencefahnesto`)
+## Shenandoah National Park (`npshenandoah`)
 
-**Story** (44 words): Clarence Fahnestock Memorial State Park is a state park located in Putnam and Dutchess counties, New York. Created in 1929 through a donation by Dr. Ernest Fahnestock, the park covers 15,638 acres. It features hiking trails, a beach on Canopus Lake, and fishing ponds.
+**Story** (43 words): Shenandoah National Park encompasses part of the Blue Ridge Mountains in Virginia. Nearly 40 percent of the park's land is protected as part of the National Wilderness Preservation System. It is home to nationally significant natural and cultural resources, scenic beauty, and wildlife.
 
-**Why it matters** (25 words): The park's forests form part of the Northeastern coastal forests ecoregion. During the winter season, part of the area functions as the Fahnestock Winter Park.
+**Why it matters** (30 words): The park preserves and protects natural resources, scenic beauty, and congressionally designated wilderness within Virginia's northern Blue Ridge Mountains. It also provides opportunities for public enjoyment, recreation, inspiration, and stewardship.
 
-## Gilgo State Park (`nygilgo`)
+## White Sands National Park (`npwhitesands`)
 
-**Story** (35 words): Gilgo State Park is a 1,223-acre undeveloped state park located on Jones Beach Island, a barrier island off the southern shore of Long Island, New York. It features waterfront access, tranquility, shore scenery, and surfing.
+**Story** (40 words): White Sands National Park is located in New Mexico, USA, within the Tularosa Basin. It covers 145,762 acres and contains the largest gypsum dunefield on Earth. Thousands of species of animals inhabit the park, including at least 45 endemic species.
 
-**Why it matters** (20 words): The park serves as a wildlife reserve, aiming to preserve habitat for the piping plover and the sea beach amaranth.
+**Why it matters** (26 words): The park preserves a vast and unique gypsum dunefield ecosystem in the Tularosa Basin that supports numerous endemic species, including 40 moth species found nowhere else.
 
-## Goosepond Mountain State Park (`nygoosepondmountai`)
+## Yosemite National Park (`npyosemite`)
 
-**Story** (44 words): Goosepond Mountain State Park is an undeveloped state park covering 1,706-acre in Orange County, New York, within the Town of Chester. It is administered by the Palisades Interstate Park Commission and is available for passive recreation such as hiking, horseback riding, and bird watching.
+**Story** (42 words): Yosemite National Park is a national park of the United States in California. It covers 1,187 mi2 across four counties and is internationally recognized for its granite cliffs, waterfalls, clear streams, groves of giant sequoia, lakes, mountains, meadows, glaciers, and biological diversity.
 
-**Why it matters** (34 words): Part of the area is a wetland used as a bird sanctuary. A small section is accessible to casual hikers via a boardwalk, and there are additional extensive trails for hikers and horseback riders.
+**Why it matters** (27 words): Almost 95 percent of the park is designated wilderness, and Yosemite is one of the largest and least fragmented habitat blocks in the Sierra Nevada mountain range.
 
-## Green Lakes State Park (`nygreenlakes`)
+## Zion National Park (`npzion`)
 
-**Story** (52 words): Green Lakes State Park is a New York State Park located east of Syracuse in the town of Manlius. The park is centered on two small meromictic lakes, Green Lake and Round Lake, which have an unusual blue-green color. It preserves the largest stand of old growth forest in Central New York.
+**Story** (59 words): Zion National Park is a national park of the United States located in southwestern Utah near the town of Springdale. A prominent feature of the 229-square-mile park is Zion Canyon, which is 15 miles long and up to 2,640 ft deep. The canyon walls are reddish and tan-colored Navajo Sandstone eroded by the North Fork of the Virgin River.
 
-**Why it matters** (24 words): The park preserves the largest stand of old growth forest in Central New York and includes an old-growth area within a National Natural Landmark.
+**Why it matters** (39 words): The purpose of Zion National Park is to preserve the dramatic geology including Zion Canyon and a labyrinth of deep and brilliantly colored Navajo sandstone canyons formed by extraordinary processes of erosion at the margin of the Colorado Plateau.
 
-## Harriman State Park (`nyharriman`)
+## Big Bend of the Colorado State Recreation Area (`nvbigbendofthecolo`)
 
-**Story** (49 words): Harriman State Park is a 48,556-acre state park in the U.S. state of New York, located in Rockland and Orange counties 30 miles north of New York City. It is the state's second largest state park and features 31 lakes, multiple streams, a public camping area, and great vistas.
+**Story** (58 words): Big Bend of the Colorado State Recreation Area is a 2,100-acre public recreation area located in Laughlin, an unincorporated township in Clark County, Nevada. Established in 1991, the park sits on the west bank of the Colorado River and features two miles of shoreline and riparian areas, with the majority of its land consisting of canyons and washes.
 
-**Why it matters** (21 words): The park lies within the Northeastern coastal forests ecoregion and its over 200 miles of trails are a haven for hikers.
+**Why it matters** (25 words): The public recreation area provides habitat along the Lower Colorado River Valley, supporting two miles of shoreline and riparian areas alongside its canyons and washes.
 
-## Heckscher State Park (`nyheckscher`)
+## Cathedral Gorge State Park (`nvcathedralgorge`)
 
-**Story** (37 words): Heckscher State Park is a state park on the shore of the Great South Bay at East Islip in New York, USA. The park covers 1,600 acres and is known as the Home of the White-tailed Deer.
+**Story** (33 words): Cathedral Gorge State Park is located in Lincoln County, Nevada, covering almost 1,800 acres. It features a dramatic landscape of eroded soft bentonite clay and narrow slot canyons formed from an ancient lakebed.
 
-**Why it matters** (31 words): About 280 bird species can be observed in the park. Additionally, the Long Island Greenbelt Trail starts its 31-mile route in Heckscher State Park and ends in Sunken Meadow State Park.
+**Why it matters** (26 words): The site includes diverse soil types away from the clay that allow various plant associations to grow, holding fragile sand dunes firm with wildflowers and grasses.
 
-## Highland Lakes State Park (`nyhighlandlakes`)
+## Cave Lake State Park (`nvcavelake`)
 
-**Story** (38 words): Highland Lakes State Park is an undeveloped state park covering 3,115 acres in Orange County, New York, United States. It is the largest undeveloped park managed by the Palisades Interstate Park Commission and offers opportunities for passive recreation.
+**Story** (33 words): Cave Lake State Park is a public recreation area occupying more than 4,000 acres in White Pine County, Nevada. It features a 32-acre reservoir created by the Cave Creek Dam constructed in 1932.
 
-**Why it matters** (24 words): The park provides a natural area in the towns of Wallkill and Crawford where visitors can hike, fish, ride horses, and fly model airplanes.
+**Why it matters** (17 words): The state park is located in the Schell Creek Range and is adjacent to Humboldt National Forest.
 
-## Hither Hills State Park (`nyhitherhills`)
+## Echo Canyon State Park (`nvechocanyon`)
 
-**Story** (51 words): Hither Hills State Park is a 7.1-square-kilometre state park located on the eastern end of the South Fork of Long Island near Montauk, New York, opened in August 1924. It includes Walking Dunes Trail, featuring a view of the parabolic, migrating sand dunes, which are rare in the Eastern United States.
+**Story** (31 words): Echo Canyon State Park is located in Nevada, United States, and surrounds the seventy-acre Echo Canyon Reservoir. The park was established after the building in 1969-1970 of the Echo Canyon Dam.
 
-**Why it matters** (31 words): The park provides a habitat for various recorded species including the Common Eastern Bumble Bee and the Eastern meadow vole. Three additional state parks are located a few miles farther east.
+**Why it matters** (20 words): It is a historical site along the Mormon trail and surrounds the Echo Canyon Reservoir in the Meadow Valley Wash.
 
-## Jones Beach State Park (`nyjonesbeach`)
+## Spring Mountain Ranch State Park (`nvspringmountainra`)
 
-**Story** (42 words): Jones Beach State Park is a state park in the U.S. state of New York, located in southern Nassau County on Jones Beach Island. The park is 6.5 miles in length and is renowned for its beaches facing the open Atlantic Ocean.
+**Story** (47 words): Spring Mountain Ranch State Park is a public recreation area located within the Red Rock Canyon National Conservation Area in Nevada's Cottonwood Valley. The state park preserves the historic Sandstone Ranch, which was entered into the National Register of Historic Places as a historic district in 1976.
 
-**Why it matters** (30 words): The park provides one of the most popular summer recreational locations for the New York metropolitan area and is the most popular and heavily visited beach on the East Coast.
+**Why it matters** (25 words): Because of the higher elevation, the ranch offers a diverse opportunity for plant study, representing four plant communities: Desert Scrub, Black brush, Pinon-Juniper, and Riparian.
 
-## Letchworth State Park (`nyletchworth`)
+## Spring Valley State Park (`nvspringvalley`)
 
-**Story** (48 words): Letchworth State Park is a 14,427-acre New York State Park located in Livingston and Wyoming Counties in western Upstate New York. The park is roughly 17 miles long, following the course of the Genesee River as it flows north through a deep gorge and over several large waterfalls.
+**Story** (33 words): Spring Valley State Park is a public recreation area in eastern Nevada near the border with the state of Utah. Designated a state park in 1969, it adjoins the 65-acre Eagle Valley Reservoir.
 
-**Why it matters** (38 words): The park features three large waterfalls on the Genesee River and as many as 50 waterfalls found on tributaries that flow into it. The bedrock exposed in the gorge is Devonian in age and holds many marine fossils.
+**Why it matters** (22 words): The Eagle Valley Reservoir was created for agricultural usage after the Eagle Valley Dam was built on Meadow Valley Wash in 1965.
 

@@ -1,5 +1,29 @@
 # REVIEW-07.md
 
+## Point Mugu State Park (`capointmugu`)
+
+**Story** (46 words): Point Mugu State Park is located in the Santa Monica Mountains National Recreation Area in Southern California. It features oceanfront beaches, chaparral-covered mountains, and two major canyons with seasonal rivers. The park adjoins Mugu Lagoon, which is a protected area within Naval Air Station Point Mugu.
+
+**Why it matters** (25 words): The western terminus of the Backbone Trail, a multi-use long-distance trail extending nearly 70 miles across the Santa Monica Mountains, is located in the park.
+
+## Prairie Creek Redwoods State Park (`caprairiecreekredw`)
+
+**Story** (35 words): Prairie Creek Redwoods State Park is a coastal sanctuary in California for old-growth Coast Redwood trees. Created in 1923, the 57-square-kilometre park is home to Roosevelt elk, the tailed frog, and several species of salmon.
+
+**Why it matters** (36 words): The park is jointly managed as part of the Redwood National and State Parks, which has been collectively designated as a World Heritage Site and forms a part of the California Coast Ranges International Biosphere Reserve.
+
+## Red Rock Canyon State Park (`caredrockcanyon`)
+
+**Story** (26 words): Red Rock Canyon State Park is a forest located in California, USA, specifically in Kern County, California. It shelters species such as the oneseedjuniper and elk.
+
+**Why it matters** (22 words): The park provides a habitat for recorded species within the USA and belongs to a wider region with various canyons and parks.
+
+## Silver Strand State Beach (`casilverstrandstat`)
+
+**Story** (34 words): Silver Strand State Beach is located in California, USA, in San Diego County. It features a coastline trimmed with silver shells and is a popular recreational destination for camping, fishing, swimming, surfing, and volleyball.
+
+**Why it matters** (19 words): Together with the Point Loma peninsula, Silver Strand shelters and defines San Diego Bay, connecting Coronado with Imperial Beach.
+
 ## Sonoma Coast State Park (`casonomacoast`)
 
 **Story** (36 words): Sonoma Coast State Park is located in California, USA, running for approximately 17 miles to Bodega Head. The park features sandy beaches, rocky shoreline, sea stacks, and a marine terrace with upland California coastal prairie habitat.
@@ -65,28 +89,4 @@
 **Story** (40 words): Elkhead State Park is located in Moffat and Routt counties in northwest Colorado, near Craig. Constructed in 1974, the park surrounds and includes the 900 surface acre Elkhead Reservoir, which dams Elkhead Creek draining the Elkhead Mountains to the north.
 
 **Why it matters** (30 words): The park is managed as a complex out of the Yampa River State Park office and is stocked with primarily warmwater fish species, including largemouth bass, black crappie, and bluegill.
-
-## Golden Gate Canyon State Park (`cogoldengatecanyon`)
-
-**Story** (32 words): Golden Gate Canyon State Park is a forest in Colorado established in 1960. It covers 12,119 acres in Gilpin and Jefferson counties northwest of Golden and features 42 miles of hiking trails.
-
-**Why it matters** (35 words): The park shelters wetland and riparian plant communities along Ralston, Nott and Deer creeks. Forested areas contain ponderosa pine, Rocky Mountain juniper, Douglas fir and aspen, alongside wildlife such as mule deer and black bear.
-
-## Lake Pueblo State Park (`colakepueblo`)
-
-**Story** (39 words): Lake Pueblo State Park is a state park located in Pueblo County, Colorado. It includes 60 miles of shoreline and 10,000 acres of land. The land surrounding the reservoir is very diverse and home to many different animal species.
-
-**Why it matters** (28 words): Water from Pueblo helps enhance recreation, fish, and wildlife. It is also notable in that it is home to a rare species of serpent, the blackneck garter snake.
-
-## Lone Mesa State Park (`colonemesa`)
-
-**Story** (33 words): Lone Mesa State Park is a closed-access forest park in Colorado located 23 miles north of Dolores. It is currently undergoing development and planning and is restricted to hunting, volunteer and educational programs.
-
-**Why it matters** (20 words): Several local endemic species have been located or described in the park including Physaria puvinata Gutierrezia elegens and Pakera mancosana.
-
-## Lory State Park (`colory`)
-
-**Story** (30 words): Lory State Park is a forest located west of the city of Fort Collins, Colorado, and west of Horsetooth Reservoir. It features mountain biking, hiking, horseback riding, and rock climbing.
-
-**Why it matters** (18 words): The park provides a natural habitat for species such as the mule deer, black bear, and abert's squirrel.
 

@@ -1,0 +1,21 @@
+{
+ "story": "Brown County State Park is located in the United States in the center of the southern half of the state of Indiana. Occupying 15,776 acres, it is by far the largest of 24 state parks in Indiana. The park opened in 1929 and is known for its scenic views of the hills of southern Indiana.",
+ "matters": "Two portions of the park have been designated as nature preserves giving them additional protection from development. The 3,349-acre Ten O'Clock Line Nature Preserve contains yellowwood trees and is the home of some of Indiana's deep forest species.",
+ "id": "inbrowncounty",
+ "name": "Brown County State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3778,
+  "candidatesTokenCount": 140,
+  "totalTokenCount": 3918,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3778
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:32:27+00:00"
+}

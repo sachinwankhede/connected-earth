@@ -1,5 +1,29 @@
 # REVIEW-08.md
 
+## Golden Gate Canyon State Park (`cogoldengatecanyon`)
+
+**Story** (32 words): Golden Gate Canyon State Park is a forest in Colorado established in 1960. It covers 12,119 acres in Gilpin and Jefferson counties northwest of Golden and features 42 miles of hiking trails.
+
+**Why it matters** (35 words): The park shelters wetland and riparian plant communities along Ralston, Nott and Deer creeks. Forested areas contain ponderosa pine, Rocky Mountain juniper, Douglas fir and aspen, alongside wildlife such as mule deer and black bear.
+
+## Lake Pueblo State Park (`colakepueblo`)
+
+**Story** (39 words): Lake Pueblo State Park is a state park located in Pueblo County, Colorado. It includes 60 miles of shoreline and 10,000 acres of land. The land surrounding the reservoir is very diverse and home to many different animal species.
+
+**Why it matters** (28 words): Water from Pueblo helps enhance recreation, fish, and wildlife. It is also notable in that it is home to a rare species of serpent, the blackneck garter snake.
+
+## Lone Mesa State Park (`colonemesa`)
+
+**Story** (33 words): Lone Mesa State Park is a closed-access forest park in Colorado located 23 miles north of Dolores. It is currently undergoing development and planning and is restricted to hunting, volunteer and educational programs.
+
+**Why it matters** (20 words): Several local endemic species have been located or described in the park including Physaria puvinata Gutierrezia elegens and Pakera mancosana.
+
+## Lory State Park (`colory`)
+
+**Story** (30 words): Lory State Park is a forest located west of the city of Fort Collins, Colorado, and west of Horsetooth Reservoir. It features mountain biking, hiking, horseback riding, and rock climbing.
+
+**Why it matters** (18 words): The park provides a natural habitat for species such as the mule deer, black bear, and abert's squirrel.
+
 ## Mueller State Park (`comueller`)
 
 **Story** (28 words): Mueller State Park is a forest located in Colorado, USA, encompassing 5,112 acres of land outside Divide, west of Colorado Springs. The park offers 55 miles of trails.
@@ -65,28 +89,4 @@
 **Story** (38 words): Air Line State Park Trail is a linear state park and rail trail located in Connecticut. It is divided into sections designated South, North, and the Thompson addition. The trail features the Rapallo Viaduct and the Lyman Viaduct.
 
 **Why it matters** (30 words): The North section of the trail is part of the East Coast Greenway, which will stretch from Florida to Maine. The southern section is recognized as a national recreation trail.
-
-## Beaver Brook State Park (`ctbeaverbrookstate`)
-
-**Story** (42 words): Beaver Brook State Park is an undeveloped public recreation area covering 401 acres in Connecticut. The state park encompasses Bibbins Pond and features Beaver Brook running through the area. It was acquired in the 1950s using funds bequeathed by George Dudley Seymour.
-
-**Why it matters** (27 words): The park provides a habitat for various species such as trout, bobcats, and white-footed mice. It includes Bibbins Pond, which offers fishing and a seasonal boat launch.
-
-## Black Rock State Park (`ctblackrock`)
-
-**Story** (40 words): Black Rock State Park is a forest covering 444 acres in the town of Watertown, Connecticut, originating in 1926. It is known for its large rock face called Black Rock, which offers views of Thomaston, Watertown, and portions of Waterbury.
-
-**Why it matters** (20 words): The park adjoins Mattatuck State Forest and is crossed by the Mattatuck Trail, offering scenic views of the Naugatuck Valley.
-
-## Bluff Point State Park (`ctbluffpoint`)
-
-**Story** (40 words): Bluff Point State Park is an undeveloped peninsula located between the Poquonnock River and Mumford Cove on Long Island Sound in the town of Groton, Connecticut. The 806 acres encompass a barrier beach, steep cliffs, forested sections, and tidal wetlands.
-
-**Why it matters** (38 words): The Connecticut legislature established Bluff Point as a Coastal Reserve in 1975 to give it the highest possible protection in the State Park system and protect the high number of endangered and threatened species found within the park.
-
-## Burr Pond State Park (`ctburrpond`)
-
-**Story** (33 words): Burr Pond State Park is a forest and public recreation area covering 438 acres in the town of Torrington, Connecticut. It surrounds Burr Pond, an 85-acre man-made body of water created in 1851.
-
-**Why it matters** (21 words): The park is adjacent to Paugnut State Forest. A trail across Paugnut State Forest connects the park with Sunnybrook State Park.
 

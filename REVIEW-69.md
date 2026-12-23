@@ -1,92 +1,92 @@
 # REVIEW-69.md
 
-## Sky Meadows State Park (`vaskymeadows`)
+## Chippokes Plantation State Park (`vachippokesplantat`)
 
-**Story** (39 words): Sky Meadows State Park is a 1,862-acre park in the Virginia state park system. Located in extreme northwest Fauquier County, Virginia in the Blue Ridge Mountains, it features preserved woodland, meadow, and swamp, as well as the Appalachian Trail.
+**Story** (39 words): Chippokes Plantation State Park is a Virginia state park located in rural Surry County on the south side of the James River. Having passed its 400th anniversary, it is one of the oldest continuously farmed properties in North America.
 
-**Why it matters** (26 words): With a combination of meadows, grazed fields, forest, scrub, and streams, it has a wide variety of ecological zones and is a year-round bird watching site.
+**Why it matters** (25 words): This park is part of the Captain John Smith Chesapeake National Historic Trail and includes a riverfront exhibiting a large amount of marine fossil deposits.
 
-## Smith Mountain Lake State Park (`vasmithmountainlak`)
+## Douthat State Park (`vadouthat`)
 
-**Story** (33 words): Smith Mountain Lake State Park is a state park along the shores of Smith Mountain Lake in Bedford County, Virginia near Huddleston. It covers 1,148 acres and opened to the public in 1983.
+**Story** (59 words): Douthat State Park is a state park located in the Allegheny Mountains in Virginia. The park is 4,545 acres total with a 50-acre lake, making it the third-largest Virginia state park after Pocahontas State Park and Fairy Stone State Park. It is one of the six original Virginia state parks, built in the 1930s by the Civilian Conservation Corps.
 
-**Why it matters** (25 words): Primarily a recreational area, it offers water-related activities, camping, picnicking, and hiking facilities, along with interpretive ecological activities at its Visitor Center and Discovery Center.
+**Why it matters** (39 words): Wilson Creek flows down from the mountains and into Douthat Lake beside Lakeside Campground, and continues downstream of the dam's spillway. The area is home to wildlife such as the North American beaver, white-tailed deer, and American black bear.
 
-## Westmoreland State Park (`vawestmoreland`)
+## Fairy Stone State Park (`vafairystone`)
 
-**Story** (41 words): Westmoreland State Park covers 1,321 acres in Westmoreland County, Virginia, along the Potomac River. Opened in June 1936, the park features the Horsehead Cliffs with embedded fossil remains of porpoises, whales, and sharks from as long as 15 million years ago.
+**Story** (38 words): Fairy Stone State Park is located in Patrick County, Virginia. It is 4,741 acres and is named for the cross-shaped fairy stones commonly found in the vicinity. Some of its features were built by the Civilian Conservation Corps.
 
-**Why it matters** (32 words): The park is listed on the National Register of Historic Places as a national historic district and is close to historical sites featuring earlier eras, including George Washington's birthplace and Stratford Hall.
+**Why it matters** (17 words): It is the largest of the original Virginia six state parks that opened on June 15, 1936.
 
-## York River State Park (`vayorkriver`)
+## False Cape State Park (`vafalsecape`)
 
-**Story** (37 words): York River State Park is located near the unincorporated town of Croaker in James City County, Virginia on the south bank of the York River. It opened in 1980 and contains the historical Croaker Landing archaeological site.
+**Story** (38 words): False Cape State Park covers 4,321 acres on the Currituck Banks Peninsula in Virginia, USA. Undeveloped portions of the park were dedicated as the False Cape Natural Area Preserve in 2002. The area features low-lying shrubs and sand.
 
-**Why it matters** (22 words): The site contains evidence of Native American habitation throughout the Woodland period and is listed in the National Register of Historic Places.
+**Why it matters** (16 words): Undeveloped portions of the park were dedicated as the False Cape Natural Area Preserve in 2002.
 
-## Allis State Park (`vtallis`)
+## First Landing State Park (`vafirstlanding`)
 
-**Story** (36 words): Allis State Park is located in Brookfield, Vermont, and was established in 1928. Covering 625 acres of uplands, the park is built on land willed from Bear Mountain Farm and features the summit of Bear Hill.
+**Story** (46 words): First Landing State Park is located on the Chesapeake Bay in Virginia, USA, covering 2,888 acres. Built by the Civilian Conservation Corps in the 1930s, it is Virginia's most popular state park and marks the site where members of the Virginia Company first landed in 1607.
 
-**Why it matters** (34 words): The park occupies part of a ridge in the watershed of Vermont's White River. It provides a natural habitat where species like the snowshoe hare and white-tailed deer live and feed on local trees.
+**Why it matters** (30 words): A portion of the park is listed as a National Natural Landmark as part of the Seashore Natural Area, which recognizes the significance of its forested dunes and semitropical vegetation.
 
-## Ascutney State Park (`vtascutney`)
+## Grayson Highlands State Park (`vagraysonhighlands`)
 
-**Story** (37 words): Mount Ascutney State Park is a state park in the U.S. state of Vermont, founded in the 1930s. Its most significant feature is Mount Ascutney, which visitors can reach via hiking trails or a paved toll road.
+**Story** (36 words): Grayson Highlands State Park is located in Grayson County, Virginia, United States. Established in 1965, the state park contains a total of 4,502 acres and is home to a herd of ponies introduced in the 1970s.
 
-**Why it matters** (25 words): A significant portion of the park is listed on the National Register of Historic Places in recognition of its New Deal-era Civilian Conservation Corps legacy.
+**Why it matters** (19 words): The state park is adjacent to the Mount Rogers National Recreation Area and lies within the Jefferson National Forest.
 
-## Bomoseen State Park (`vtbomoseen`)
+## High Bridge Trail State Park (`vahighbridgetrail`)
 
-**Story** (42 words): Bomoseen State Park is a 3,576-acre state park located in the Taconic Mountains on the western shore of Lake Bomoseen, Vermont, USA. Its boundaries surround nearby Glen Lake and forested land comprising the camping area that is Half Moon Pond State Park.
+**Story** (45 words): High Bridge Trail State Park is a rail trail more than thirty miles long located in Southside Virginia. Converted from a rail line, the park includes a restored crossing at the Appomattox River over the historic High Bridge. Large oak trees grow along the corridor.
 
-**Why it matters** (30 words): The Glen Lake Trail connects the Bomoseen campground with the Half Moon campground. Park rangers offer interpretive programs including night hikes, campfire programs, amphibian explorations, and nature crafts and games.
+**Why it matters** (18 words): The shared-use path preserves and protects trail resources while creating an educational resource for local and national history.
 
-## Burton Island State Park (`vtburtonisland`)
+## Hungry Mother State Park (`vahungrymother`)
 
-**Story** (30 words): Burton Island State Park is a state park in northwest Vermont, United States. It comprises Burton Island, an island of 253 acres located off St. Albans Point in Lake Champlain.
+**Story** (40 words): Hungry Mother State Park is a state park located in southwestern Virginia in Smyth County on Hungry Mother Creek. Opened in June 1936, it features a 108-acre lake with a sandy beach and was built by the Civilian Conservation Corps.
 
-**Why it matters** (23 words): The park is near other islands of Lake Champlain that are state parks, including Woods Island State Park and Knight Island State Park.
+**Why it matters** (28 words): The park was added to the National Register of Historic Places in 2007. It is one of the six original Virginia state parks built in the early-mid 1930s.
 
-## Button Bay State Park (`vtbuttonbay`)
+## James River State Park (`vajamesriver`)
 
-**Story** (46 words): Button Bay State Park is a 253-acre state park located on the shore of Button Bay on Lake Champlain in Ferrisburgh, Vermont, United States. The park includes the Button Point Natural Area, featuring a 2-acre Button Island and an 8-acre peninsula with a mature forest stand.
+**Story** (45 words): James River State Park is located along the James River in Buckingham County, Virginia. Opened June 20, 1999, it preserves part of the route of the Kanawha Canal and portions of the river. The park features more than 130 acres of native warm season grasses.
 
-**Why it matters** (25 words): The park provides a home for wildlife watching and includes the Button Point Natural Area, which features a mature forest stand on an 8-acre peninsula.
+**Why it matters** (32 words): Very few areas of this size with warm season grasses still exist in the Eastern United States. These fields are maintained by periodic prescribed fire to facilitate growth of the native grasses.
 
-## Camel's Hump State Park (`vtcamelshump`)
+## Lake Anna State Park (`valakeanna`)
 
-**Story** (37 words): Camel's Hump State Park is a state park in the U.S. state of Vermont, covering 21,224 acres as of 2017. The park straddles the northern Green Mountains and features Camel's Hump, the third highest mountain in Vermont.
+**Story** (46 words): Lake Anna State Park is a state park located in Spotsylvania County in Virginia. Work to create the park began in 1972 and it opened formally in 1983. The land was initially the site of the Goodwin Gold Mine and later played host to Lake Anna.
 
-**Why it matters** (27 words): The park includes a 7,850-acre protected area in its heart that was established to protect scarce and rare plants, preserve natural habitat, and maintain a wilderness aspect.
+**Why it matters** (28 words): Lake Anna is a reservoir created to serve as a coolant for Dominion Power's nearby nuclear power plant. It was created by damming up the North Anna River.
 
-## Darling State Park (`vtdarling`)
+## Natural Bridge State Park (`vanaturalbridge`)
 
-**Story** (24 words): Darling State Park is located in Vermont, USA. It is home to wildlife species including the American black bear and the American red squirrel.
+**Story** (25 words): Natural Bridge State Park is located in Virginia, USA. It is home to various species such as the white-tailed deer and the American black bear.
 
-**Why it matters** (19 words): The park supports various living species such as the American black bear, which eats Canadian Bunchberry and Wild Sarsaparilla.
+**Why it matters** (14 words): White-tailed deer eat plants like large white trillium and northern white-cedar in this region.
 
-## Elmore State Park (`vtelmore`)
+## New River Trail State Park (`vanewrivertrail`)
 
-**Story** (43 words): Elmore State Park is a state park located in Elmore, Vermont, United States. The park covers 755 acres, set between Lake Elmore and the summit of 2,608-foot Elmore Mountain. Some of its facilities were developed in the 1930s by the Civilian Conservation Corps.
+**Story** (30 words): New River Trail State Park is located in southwest Virginia and spans 1,217 acres alongside a rail trail. Designated a National Recreation Trail, the linear park follows the New River.
 
-**Why it matters** (26 words): The park includes Lake Elmore and Elmore Mountain, and features an observation tower at its summit. It has hiking trails, a sandy beach, and a campground.
+**Why it matters** (24 words): The park adjoins Mount Rogers National Recreation Area and features wildlife such as the North American river otter, white-tailed deer, and American black bear.
 
-## Emerald Lake State Park (`vtemeraldlake`)
+## Occoneechee State Park (`vaocconeechee`)
 
-**Story** (38 words): Emerald Lake State Park is a state park in the town of Dorset, Vermont, United States. It is the home of Emerald Lake, which is named for its emerald color. The state park is 430 acres in size.
+**Story** (41 words): Occoneechee State Park is a 2,698-acre state park located in Mecklenburg County near Clarksville, Virginia, along Buggs Island Lake. Its name reflects the Occaneechi Indians, who lived on an island in the Roanoke River near its confluence with the Dan River.
 
-**Why it matters** (35 words): The state has designated 4 acres as the Emerald Lake Natural Area on a steep bank at the south end of the park. The old-growth forest here features hemlock, sugar maples and other hardwood species.
+**Why it matters** (22 words): The island where the Occaneechi Indians lived and traded from was flooded by the creation of the Kerr Lake reservoir in 1952.
 
-## Green River Reservoir State Park (`vtgreenriverreserv`)
+## Pocahontas State Park (`vapocahontas`)
 
-**Story** (36 words): Green River Reservoir State Park is an undeveloped 5,500-acre state park located in the towns of Hyde Park and Eden, Vermont. It features 27 remote campsites around the reservoir that can be reached only by boat.
+**Story** (41 words): Pocahontas State Park is located in Chesterfield County, Virginia, United States, not far from the state capital of Richmond. At 7,919 acres, it is Virginia's largest state park and was laid out by the Civilian Conservation Corps along the Swift Creek.
 
-**Why it matters** (22 words): The park allows only low-impact recreational use on and around the reservoir. Activities include wildlife watching, camping, swimming, boating, fishing, and picnicking.
+**Why it matters** (36 words): The park is the site of the Civilian Conservation Corps Museum with exhibits about the work of the Civilian Conservation Corps in Virginia. Visitors can also enjoy mountain biking and fishing in the streams and lakes.
 
-## Hazen's Notch State Park (`vthazensnotch`)
+## Powhatan State Park (`vapowhatan`)
 
-**Story** (37 words): Hazen's Notch State Park is a 307-acre state park located in the town of Westfield, Vermont, United States. It features the height of land of Hazen's Notch, a mountain pass in the northern Green Mountains of Vermont.
+**Story** (32 words): Powhatan State Park is a state park located along the James River in Virginia, in Powhatan County. The park is 1,565 acres total with two miles of riverfront and opened in 2013.
 
-**Why it matters** (30 words): The park includes the 273-acre Hazen's Notch Natural Area, which features cliffs of serpentine rock that support rare alpine and serpentine-adapted plant species, and where peregrine falcons have nested historically.
+**Why it matters** (27 words): The park has five trails open that go through a number of diverse habitats including field edge, upland pine and mature hardwoods, providing opportunities for viewing wildlife.
 

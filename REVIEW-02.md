@@ -1,5 +1,11 @@
 # REVIEW-02.md
 
+## Frank Jackson State Park (`alfrankjackson`)
+
+**Story** (30 words): Frank Jackson State Park is a forest area in Alabama, USA, that covers 2,050 acres. It wraps around Lake Frank Jackson in the city of Opp and opened in 1970.
+
+**Why it matters** (14 words): The park features Lake Frank Jackson, which is an impoundment of Lightwood Knot Creek.
+
 ## Gulf State Park (`algulf`)
 
 **Story** (35 words): Gulf State Park is a public recreation area located on the Gulf of Mexico in Alabama, USA. Covering 6,150 acres, the park encompasses beaches, marshland, boggy tea-colored streams, pine forests, and three spring-fed, fresh-water lakes.
@@ -83,10 +89,4 @@
 **Story** (40 words): Cane Creek State Park is a 2,053-acre Arkansas state park in Lincoln County, Arkansas in the United States. Straddling the Gulf Coastal Plain and the Mississippi Delta, the park includes Cane Creek Lake, a wooded lake which borders Bayou Bartholomew.
 
 **Why it matters** (18 words): The park features several unique geological formations as a result of the Gulf Coast Plain meeting the Delta.
-
-## Crater of Diamonds State Park (`arcraterofdiamonds`)
-
-**Story** (45 words): Crater of Diamonds State Park is a 911-acre Arkansas state park in Pike County, Arkansas, in the United States. It features a 37.5-acre plowed field which is one of the few diamond-bearing sites accessible to the public. Diamonds have been discovered here continuously since 1906.
-
-**Why it matters** (29 words): The park is situated over an eroded lamproite volcanic pipe where visitors can hunt for diamonds and other semi-precious gems. Over 75,000 diamonds have been found in the crater.
 

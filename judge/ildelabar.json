@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Delabar State Park is an Illinois state park on 89 acres in Henderson County, United States. Opened in 1960, the park was named after two brothers, Roy and Jack Delabar, who donated the site in 1959.",
+ "matters": "The site was donated by two brothers, Roy and Jack Delabar, in 1959 to establish the park.",
+ "id": "ildelabar",
+ "name": "Delabar State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1181,
+  "candidatesTokenCount": 38,
+  "totalTokenCount": 1219,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1181
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:37:50+00:00"
+}

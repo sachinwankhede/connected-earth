@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a neutral, age-appropriate tone.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Illini State Park covers 510 acres in LaSalle County, Illinois, United States. It entered into the state park system in 1934 and was dedicated a year later in 1935.",
+ "matters": "The Department of Natural Resources closed the park from November 2008 to February 2009 due to budget cuts before it was reopened.",
+ "id": "ilillini",
+ "name": "Illini State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1526,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 1574,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1526
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:38:24+00:00"
+}

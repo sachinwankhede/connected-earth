@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate based on the provided source and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Queen Wilhelmina State Park is located in the Ouachita Mountains on Arkansas’ second highest peak, Rich Mountain, in Polk County, Arkansas. Built in 1898, the original lodge was named to honor Queen Wilhelmina of the Netherlands and was nicknamed the Castle in the Sky. It is one of the park system's eight mountain parks.",
+ "matters": "The park is located on Arkansas’ second highest peak and is on the 235 mile Ouachita Trail, where the campground and trails remained open during the renovation.",
+ "id": "arqueenwihelmina",
+ "name": "Queen Wilhelmina State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3078,
+  "candidatesTokenCount": 34,
+  "totalTokenCount": 3112,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3078
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:33:41+00:00"
+}

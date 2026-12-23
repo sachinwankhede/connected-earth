@@ -1,92 +1,92 @@
 # REVIEW-78.md
 
-## Sinks Canyon State Park (`wysinkscanyon`)
+## Tygart Lake State Park (`wvtygartlake`)
 
-**Story** (42 words): Sinks Canyon State Park is located in Wyoming, USA, in the Wind River Range. It features a river flowing into an underground limestone cavern called the Sinks and emerging at the Rise. Wildlife in the area includes mule deer and prairie rattlesnakes.
+**Story** (33 words): Tygart Lake State Park sits on 391 acres along the shores of Tygart Lake in Taylor County near Grafton, West Virginia, United States. Visitors can enjoy hiking trails, boating, fishing, swimming, and camping.
 
-**Why it matters** (38 words): Large portions of the canyon were purchased by the state to be set aside as a wildlife habitat and to protect the fishery. Above the canyon there are several lakes and other recreational areas offering access to trails.
+**Why it matters** (19 words): The park provides a natural habitat for various recorded local species including white-tailed deer, sugar maple, and white oak.
 
-## South Pass City / Edness K Wilkins (`wysouthpasscityedn`)
+## Watoga State Park (`wvwatoga`)
 
-**Story** (30 words): South Pass City / Edness K Wilkins is located in Wyoming, USA. It is home to many species such as the pronghorn, mule deer, white-tailed deer, and the black-capped chickadee.
+**Story** (39 words): Watoga State Park is the largest of West Virginia's state parks, covering slightly over 10,100 acres near Seebert in Pocahontas County. Its name comes from the Cherokee word for starry waters, and it first opened on July 1, 1937.
 
-**Why it matters** (23 words): The area supports various animals and plants like fringed-sage and fragrant sumac, which form part of local feeding links recorded in the region.
+**Why it matters** (27 words): The park is home to one of the darkest night skies of all of West Virginia State Parks and contains the 400-acre Fred E. Brooks Memorial Arboretum.
 
-## Trail End (`wytrailend`)
+## Bear River State Park (`wybearriver`)
 
-**Story** (46 words): Trail End is a historic home located in Sheridan, Wyoming. Built from 1908 to 1913, the 13,748 square foot house is one of the few examples of Flemish Revival architecture in Wyoming. It was built and inhabited by Wyoming governor and U.S. Senator John B. Kendrick.
+**Story** (43 words): Bear River State Park is a public recreation area straddling the Bear River on the east side of the city of Evanston, Wyoming. Established in 1991, the 324-acre state park offers wildlife viewing that includes a small herd of captive bison and elk.
 
-**Why it matters** (25 words): The Sheridan County Historical Society purchased Trail End in 1969, saving it from threatened destruction and opening it to the public as a community museum.
+**Why it matters** (27 words): The state park is at the eastern terminus of the Bear River Greenway, a trail system developed by the city that connects the park with downtown Evanston.
 
-## Band-e Amir National Park (`xafghan`)
+## Boysen State Park (`wyboysen`)
 
-**Story** (37 words): Band-e Amir National Park is located in the central Bamyan Province of Afghanistan. Established on 22 May 2009, it protects a chain of six intensely blue lakes created by natural travertine dams high in the Hindu Kush.
+**Story** (35 words): Boysen State Park covers more than 35,000 acres in Wyoming, USA, surrounding the Boysen Reservoir in Fremont County. Established in 1956, the public recreation area sits at the south end of the Owl Creek Mountains.
 
-**Why it matters** (24 words): The park provides a pristine landscape and habitat for over 170 bird species, including populations of Himalayan snowcocks within its designated Important Bird Area.
+**Why it matters** (23 words): The park surrounds the Boysen Reservoir, which is an impoundment of the north-flowing Wind River at the mouth of the Wind River Canyon.
 
-## Karavasta Lagoon (Divjaka-Karavasta National Park) (`xalbania`)
+## Buffalo Bill State Park (`wybuffalobill`)
 
-**Story** (48 words): Karavasta Lagoon is the largest lagoon in Albania, spanning an area of 42 square kilometres. It is part of Divjaka-Karavasta National Park and is separated from the Adriatic Sea by a large strip of sand. The area hosts many pine trees, small sandy islands, and the Dalmatian pelican.
+**Story** (41 words): Buffalo Bill State Park surrounds a reservoir formed by the Buffalo Bill Dam in Park County, Wyoming. Established in 1957, the public recreation area occupies the Shoshone Canyon portion of the Shoshone River in the Absaroka Range of the Rocky Mountains.
 
-**Why it matters** (39 words): The lagoon is recognized as a wetland of international importance under the Ramsar Convention. It is home to 6.4% of Europe's population of the Dalmatian pelican, serving as its only coastal breeding site along the Adriatic and Ionian Sea.
+**Why it matters** (24 words): The park provides water for irrigation and downstream flood control, and its reservoir ecosystem supports various bird and plant species recorded in the area.
 
-## Khosrov Forest State Reserve (`xarmenia`)
+## Curt Gowdy State Park (`wycurtgowdy`)
 
-**Story** (46 words): Khosrov Forest State Reserve is located in Ararat Province of Armenia. It has a history of about 1,700 years, having been founded in the 4th century by King Khosrov Kotak. The reserve covers around 23,213.5 hectares and protects juniper and oak forests from the Tertiary Period.
+**Story** (36 words): Curt Gowdy State Park is a public recreation area covering 3,395 acres in Wyoming, United States, established in 1971. The terrain consists of rolling hills and sharp granite outcroppings in the foothills of the Laramie Mountains.
 
-**Why it matters** (29 words): The reserve is unique in the Caucasus ecoregion and protects biological diversity, rare and endangered plants and animals, and their habitats, including being a hotspot for the Persian leopard.
+**Why it matters** (18 words): Wildlife that can be found in the park include white-tailed deer, mule deer, moose, and American black bears.
 
-## Hohe Tauern National Park (`xaustria`)
+## Fort Bridger (`wyfortbridger`)
 
-**Story** (43 words): Hohe Tauern National Park stretches for 100 kilometres along the Hohe Tauern mountain range in Austria and covers an area of about 1,834 square kilometres. It is the largest nature reserve in the Alps and features glaciers, waterfalls, extended tundra areas, and forests.
+**Story** (48 words): Fort Bridger was established in 1842 as a 19th-century fur trading outpost in Wyoming, USA. It later became a vital resupply point for wagon trains on the Oregon, California, and Mormon Trails. The site features old standing buildings including the Pony Express barn and the Mormon protective wall.
 
-**Why it matters** (29 words): The park shelters diverse alpine flora and fauna, including chamois, Alpine ibex, red deer, griffon vultures, golden eagles, and successfully reintroduced populations of the bearded vulture and Alpine marmot.
+**Why it matters** (25 words): The site was established as a Wyoming Historical Landmark and Museum, and it hosts the Annual Fort Bridger Muzzle Loading Rendezvous every Labor Day weekend.
 
-## Hirkan National Park (`xazer`)
+## Fort Fred Steele State Historic Site (`wyfortfredsteele`)
 
-**Story** (37 words): Hirkan National Park covers 40,358 hectares in the Talysh region of Azerbaijan. Established in 2004 and enlarged in 2008, the park is 99% covered by forests in a mountainous region and protects humid subtropical and temperate forests.
+**Story** (53 words): Fort Fred Steele State Historic Site is located in Wyoming, USA, where the railroad crossed the North Platte River in Carbon County, Wyoming. Built in 1868, the fort was established to protect the newly built Union Pacific Railroad from attacks by Native Americans during construction of the transcontinental railroad in the United States.
 
-**Why it matters** (22 words): The park belongs to the Caspian Hyrcanian mixed forests ecoregion and shelters many endemic plant and animal species, including the Caucasian leopard.
+**Why it matters** (29 words): The fort was one of three forts built on the line, alongside Fort Sanders and Fort D.A. Russell. It provided both military protection and law enforcement for the region.
 
-## Exuma Cays Land and Sea Park (`xbahamas`)
+## Fort Phil Kearny (`wyfortphilkearny`)
 
-**Story** (41 words): The Exuma Cays Land and Sea Park is a protected area in the Exuma Cays of the Bahamas. Established in 1958, it extends from Shroud Cay in the north to Bell Cay in the south. Its headquarters are on Warderick Wells.
+**Story** (37 words): Fort Phil Kearny was an outpost of the United States Army that existed in the late 1860s in present-day northeastern Wyoming along the Bozeman Trail. Construction began in 1866 under the direction of Colonel Henry B. Carrington.
 
-**Why it matters** (28 words): All fishing is prohibited within the boundaries of the park, making it a protected replenishment zone. This helps marine species reach adulthood and restock areas outside the park.
+**Why it matters** (38 words): Today, the fort and the nearby Fetterman and Wagon Box battle sites are maintained by the State of Wyoming as the Fort Phil Kearny State Historic Site, and the location was designated a National Historic Landmark in 1960.
 
-## Hautes Fagnes (High Fens) (`xbelgium`)
+## Glendo Reservoir State Park (`wyglendoreservoir`)
 
-**Story** (42 words): The High Fens, declared a nature reserve in 1957, cover an area of 4,501.2 ha in Liège Province in the east of Belgium. The plateau features alpine sphagnum raised bogs that are over 10,000 years old, alongside moorland, forest, and low hills.
+**Story** (21 words): Glendo Reservoir State Park is located in Wyoming, USA. Animals such as the mule deer, pronghorn, and Canada goose live there.
 
-**Why it matters** (33 words): The bogs and heathers of the reserve maintain biodiversity for rare and threatened flora and fauna, and part of the reserve remains closed during the spring breeding season of the endangered black grouse.
+**Why it matters** (15 words): The park provides a home for various species like the American goldfinch and the raccoon.
 
-## Pendjari National Park (`xbenin`)
+## Guernsey Reservoir State Park (`wyguernseyreservoi`)
 
-**Story** (46 words): Pendjari National Park covers an area of 2,755 km2 in north-western Benin and is known for its wildlife. Named for the Pendjari River, the park is home to elephants, lions, hippos, and various antelopes. Hills and cliffs in the Atakora range are visible from the park.
+**Story** (24 words): Guernsey Reservoir State Park is located in Wyoming, USA. It is home to various species such as the common sunflower, American goldfinch, and coyote.
 
-**Why it matters** (34 words): The park is part of the WAP Complex, a large protected area in Benin, Burkina Faso and Niger. Since 2005, the protected area is considered a Lion Conservation Unit and a potential lion stronghold.
+**Why it matters** (23 words): The park provides a habitat for recorded species where animals like the American goldfinch eat common sunflowers and coyotes prey on gopher snakes.
 
-## Sutjeska National Park (`xbosnia`)
+## Hawk Springs State Recreation Area (`wyhawksprings`)
 
-**Story** (51 words): Sutjeska National Park is located in Bosnia and Herzegovina and was established in 1962 as the country's oldest national park. It covers an area of about 17,500 hectares and includes the high peak of Maglić as well as Perućica, which is one of the last two remaining primeval forests in Europe.
+**Story** (31 words): Hawk Springs State Recreation Area is a public recreation area on Hawk Springs Reservoir in Goshen County, Wyoming. The state park occupies fifty-nine acres of land on the reservoir's western shore.
 
-**Why it matters** (29 words): The park shelters diverse wildlife including the brown bear, wolf, and Balkan chamois. It forms a transboundary protected area connection with the adjoining Durmitor National Park in northwestern Montenegro.
+**Why it matters** (26 words): The reservoir is home to a great blue heron rookery, accessible by boat. Other area waterfowl include blue-winged and green-winged teals, gadwalls, wood ducks, and pintails.
 
-## Ulu Temburong National Park (`xbrunei`)
+## Hot Springs State Park (`wyhotsprings`)
 
-**Story** (38 words): Ulu Temburong National Park is the first national park to be established in Brunei, protected since 1991. Covering 550 square kilometres in eastern Brunei, the park contains unspoiled jungle and is known as the Green Jewel of Brunei.
+**Story** (50 words): Hot Springs State Park is a public recreation area in Thermopolis, Wyoming, known for its hot springs. A small herd of bison was established in 1916 and maintained at 15 animals. The park features a suspension foot bridge across the Big Horn River and terraces made of naturally forming travertine.
 
-**Why it matters** (23 words): It is an important ecotourism centre and part of the Heart of Borneo international conservation agreement, supporting forest habitats and threatened bird species.
+**Why it matters** (30 words): Designated as the State Bison Herd, the bison are maintained according to the carrying capacity of the pasture. The petroglyph site at Legend Rock is also part of the park.
 
-## Pirin National Park (`xbulgaria`)
+## Independence Rock (`wyindependencerock`)
 
-**Story** (43 words): Pirin National Park spans the Pirin Mountains in southwestern Bulgaria, covering an area of 403.56 square kilometers. Established in 1962, it features 118 glacial lakes and includes Vihren, Bulgaria's second highest summit. The park is home to diverse wildlife and ancient coniferous forests.
+**Story** (52 words): Independence Rock is a large granite rock approximately 130 feet high, 1,900 feet long, and 850 feet wide, located in southwestern Natrona County, Wyoming, United States. It is an isolated peak at the southeast end of the Granite Mountains in the high plateau region of central Wyoming, adjacent to the Sweetwater River.
 
-**Why it matters** (31 words): The park protects functioning ecosystems and natural landscapes within the Rodope montane mixed forests ecoregion. Its entire territory is part of the European Union network of nature protection areas Natura 2000.
+**Why it matters** (27 words): During the middle of the 19th century, it formed a prominent and well-known landmark on the Oregon, Mormon, and California emigrant trails where travelers carved their names.
 
-## W National Park and Arly (Burkina Faso) (`xburkina`)
+## Keyhole Reservoir State Park (`wykeyholereservoir`)
 
-**Story** (43 words): W National Park and Arly are located in Burkina Faso, Niger, and Benin. The regional park covers some 10,000 km2 around a meander in the Niger River. It features wetlands, sandstone hills, and savanna, and is home to African elephants, hippos, and lions.
+**Story** (23 words): Keyhole Reservoir State Park is located in Wyoming, USA. It is home to wildlife species including the pronghorn, mule deer, and Canada goose.
 
-**Why it matters** (26 words): The park provides a home for some of West Africa's last wild African elephants and is one of the last strongholds for the Northwest African cheetah.
+**Why it matters** (18 words): The park provides a natural habitat where animals such as the mallard feed on alfalfa and black medick.
 

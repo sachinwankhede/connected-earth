@@ -1,10 +1,22 @@
 # REVIEW-04.md
 
+## Petit Jean State Park (`arpetitjean`)
+
+**Story** (49 words): Petit Jean State Park is a 3,471-acre park located in Conway County, Arkansas, on top of Petit Jean Mountain next to the Arkansas River. The park features a deep forested canyon with a 95-foot waterfall created by Cedar Creek, alongside historic log and stone structures built during the 1930s.
+
+**Why it matters** (27 words): The park is situated in the area between the Ouachita Mountains and the Ozark Plateaus, featuring geological and archaeological resources and providing habitat for native wildlife species.
+
 ## Pinnacle Mountain State Park (`arpinnaclemountain`)
 
 **Story** (40 words): Pinnacle Mountain State Park is a 2,356-acre state park located in Pulaski County, Arkansas just outside of Little Rock. The main attraction is Pinnacle Mountain, an iconic landmark surrounded by the bottomlands of the Big Maumelle and Little Maumelle rivers.
 
 **Why it matters** (29 words): The park preserves 2,356 acres set aside for various purposes including environmental education, outdoor recreation, and preservation, and connects to nearby areas like Lake Maumelle and the Ouachita Trail.
+
+## Queen Wilhelmina State Park (`arqueenwihelmina`)
+
+**Story** (54 words): Queen Wilhelmina State Park is located in the Ouachita Mountains on Arkansas’ second highest peak, Rich Mountain, in Polk County, Arkansas. Built in 1898, the original lodge was named to honor Queen Wilhelmina of the Netherlands and was nicknamed the Castle in the Sky. It is one of the park system's eight mountain parks.
+
+**Why it matters** (27 words): The park is located on Arkansas’ second highest peak and is on the 235 mile Ouachita Trail, where the campground and trails remained open during the renovation.
 
 ## Toltec Mounds Archeological State Park (`artoltecmoundsarch`)
 
@@ -77,16 +89,4 @@
 **Story** (45 words): Oracle State Park preserves 3,948 acres in Arizona, United States, in the northeastern foothills of the Santa Catalina Mountains. It serves as a wildlife refuge and features more than 15 miles of hiking trails. Animals such as ringtails, cougars, and mule deer inhabit the park.
 
 **Why it matters** (34 words): The park protects a designated wildlife refuge and acts as an environmental learning center offering natural history and environmental education programs. In 2014, the International Dark-Sky Association designated it as a Dark Sky Park.
-
-## Patagonia Lake State Park (`azpatagonialake`)
-
-**Story** (40 words): Patagonia Lake State Park is a state park of Arizona, United States, containing Patagonia Lake. The 250-acre lake is habitat for reproducing largemouth bass, black crappie, bluegill, green sunfish, flathead catfish, threadfin shad, redear sunfish, channel catfish, and American bullfrogs.
-
-**Why it matters** (27 words): The 873-acre preserve protects a magnificent example of the rare Fremont cottonwood-Goodding willow riparian forest, with some trees more than 100 feet tall and 130 years old.
-
-## Picacho Peak State Park (`azpicachopeak`)
-
-**Story** (42 words): Picacho Peak State Park is located in Arizona, USA. Its summit rises to 3,374 feet above mean sea level. The park features an unspoiled Sonoran Desert setting and is celebrated for wildflowers that appear mid-February to early April following good winter rain.
-
-**Why it matters** (27 words): The park provides an unspoiled Sonoran Desert setting with trails aided by cables and catwalks that form some of the few via ferrata in the United States.
 

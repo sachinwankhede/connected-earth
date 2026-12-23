@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the park's water flows to four of Florida's major rivers, but the source text only mentions four rivers in the context of the Green Swamp region, not specifically the park's property."
+ ],
+ "reason": "The claim in 'WHY IT MATTERS' misattributes the drainage of the entire Green Swamp region to the specific property of Colt Creek State Park.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Colt Creek State Park is a 5,067-acre Florida State Park in Central Florida that opened to the public on January 20, 2007. It is home to many animal species including the American bald eagle, Southern fox squirrel, gopher tortoise, white-tailed deer, wild turkey and bobcat.",
+ "matters": "The park plays an important role within the floodplain of the Green Swamp region since the water that flows off the property eventually makes its way to four of Florida's major rivers.",
+ "id": "flcoltcreek",
+ "name": "Colt Creek State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4054,
+  "candidatesTokenCount": 102,
+  "totalTokenCount": 4156,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4054
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:36:17+00:00",
+ "rejected": "The text claims the park's water flows to four of Florida's major rivers, but the source text only mentions four rivers in the context of the Green Swamp region, not specifically the park's property."
+}

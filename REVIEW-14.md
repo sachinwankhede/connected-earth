@@ -1,5 +1,59 @@
 # REVIEW-14.md
 
+## Kolomoki Mounds State Park (`gakolomokimounds`)
+
+**Story** (47 words): Kolomoki Mounds State Park is located in southwest Georgia, near the Chattahoochee River. Covering approximately three hundred acres, it contains one of the largest and earliest Woodland period earthwork mound complexes in the Southeastern United States. The eight visible mounds were built between 350 and 950 CE.
+
+**Why it matters** (38 words): The park is an important archaeological site preserving ancient Native American burial mounds, a ceremonial plaza, and Georgia's oldest great temple mound. Designated as a National Historic Landmark in 1964, it protects significant pieces of North American history.
+
+## Little Ocmulgee State Park (`galittleocmulgee`)
+
+**Story** (34 words): Little Ocmulgee State Park is a forest covering 1,360 acres in Georgia, USA, located north of McRae-Helena on the Little Ocmulgee River. It features a 256-acre lake and a 2.6-mile long Oak Ridge Trail.
+
+**Why it matters** (15 words): The park allows visitors to see native wildlife and plants along the Oak Ridge Trail.
+
+## Mistletoe State Park (`gamistletoe`)
+
+**Story** (31 words): Mistletoe State Park is a 1,972 acre Georgia state park located northwest of Augusta, Georgia on the southern shore of Lake Strom Thurmond. The park gets its name from Mistletoe Corners.
+
+**Why it matters** (18 words): Its strategic location on the lake makes it one of the finest bass fishing spots in the nation.
+
+## Panola Mountain State Park (`gapanolamountain`)
+
+**Story** (27 words): Panola Mountain is a 100-acre granite monadnock located in Rockdale County, Georgia. Its peak reaches 946 feet above sea level, rising 260 feet above the South River.
+
+**Why it matters** (18 words): Due to its delicate ecological features, Panola Mountain was designated a National Natural Landmark on December 16, 1980.
+
+## Providence Canyon Outdoor Recreation Area (`gaprovidencecanyon`)
+
+**Story** (26 words): Providence Canyon Outdoor Recreation Area is a forest located in Georgia, USA. It is home to many plants and animals, including the whiteoak, whitetaileddee, and raccoon.
+
+**Why it matters** (18 words): This forest shelters various species like the northerncardin and carolinachicka, contributing to the local ecosystem in Georgia, USA.
+
+## Reed Bingham State Park (`gareedbingham`)
+
+**Story** (46 words): Reed Bingham State Park is a 1,613 acre Georgia state park located in Colquitt County and Cook County. The park surrounds a 375-acre lake and features a 3.5 mile long Coastal Plains Nature Trail going through a baldcypress swamp, a pitcher plant bog, and sandhill area.
+
+**Why it matters** (14 words): The park contains many animals, including the threatened gopher tortoise and the indigo snake.
+
+## Richard B. Russell State Park (`garichardbrussell`)
+
+**Story** (40 words): Richard B. Russell State Park is a state park covering 2,508 acres in Elbert County, Georgia, located on the shore of Richard B. Russell Lake. The state park features the Arrowhead Golf Course, picnic shelters, cottages, and a swimming beach.
+
+**Why it matters** (21 words): The park contributed to the 1996 Summer Olympics by developing a training facility at Lake Russell for athletes from several countries.
+
+## Standing Boy Creek State Park (`gastandingboycreek`)
+
+**Story** (27 words): Standing Boy Creek State Park is located in Georgia, USA, and features lakes and wetlands. It is home to various species including slendervervain, catbrier, and northern cardinal.
+
+**Why it matters** (18 words): The park provides a habitat for multiple recorded species, contributing to the local ecosystem and biodiversity in Georgia.
+
+## Sweetwater Creek State Park (`gasweetwatercreek`)
+
+**Story** (39 words): Sweetwater Creek State Park is a state park in Georgia, USA, located in east Douglas County. Named after Sweetwater Creek which runs through it, the park features wooded walking and hiking trails, the George Sparks Reservoir, and mill ruins.
+
+**Why it matters** (37 words): The park protects the pristine area around the mill ruins and its mission is to conserve natural, historic, and cultural resources. It provides critical protection during fast urban growth and helps reduce the urban heat island effect.
+
 ## Tallulah Gorge State Park (`gatallulahgorge`)
 
 **Story** (44 words): Tallulah Gorge State Park is a 2,689-acre state park located in Georgia, USA, along the county line between Rabun and Habersham Counties. The park surrounds Tallulah Gorge, a 1,000-foot deep gorge formed by the Tallulah River, featuring six waterfalls known as the Tallulah Falls.
@@ -35,58 +89,4 @@
 **Story** (12 words): Heeia Kea Valley Nature Park is a forest located in Hawaii, USA.
 
 **Why it matters** (8 words): The park provides a home for various species.
-
-## Kaena Point State Park (`hikaenapoint`)
-
-**Story** (21 words): Kaena Point State Park is a forest located in Hawaii, USA. It is home to plants such as yellowilima and bayhops.
-
-**Why it matters** (14 words): It supports a variety of species including birds and insects found within the region.
-
-## Keaīwa Heiau State Recreation Area (`hikeaiwaheiau`)
-
-**Story** (39 words): Keaīwa Heiau State Recreation Area is a forest located on Oʻahu, Hawaiʻi, featuring the ruins of a 16th-century stone temple. The recreation area includes camping facilities and a trail where native ohia lehua and koa trees may be viewed.
-
-**Why it matters** (30 words): The site contains abundant medicinal herbs that were used as an ancient herbal clinic by kahuna for healing medicine. Visitors still leave temple offerings here hoping to experience medicinal benefits.
-
-## Koke'e State Park (`hikokee`)
-
-**Story** (28 words): Koke'e State Park includes 4,345 acres of mountainous terrain in Hawaii, United States. The park features native vegetation, native forest birds, and scenic cliffside views on a plateau.
-
-**Why it matters** (18 words): The park provides a home for native forest birds and native vegetation within its mesic and wet forests.
-
-## Lydgate State Park (`hilydgate`)
-
-**Story** (29 words): Lydgate State Park is a forest located in Hawaii, USA. It is home to species such as the Zebra Dove, the Gold dust day gecko, and the House mouse.
-
-**Why it matters** (22 words): It supports various wildlife species within its ecosystem, including the feral cat that preys on the House mouse and the Wild boar.
-
-## Malaekahana State Recreation Area (`himalaekahana`)
-
-**Story** (25 words): Malaekahana State Recreation Area is a forest located in Hawaii, USA. It is home to species such as the Zebra Dove and the Yellow `Ilima.
-
-**Why it matters** (14 words): It supports various species including birds and insects that interact within the forest environment.
-
-## Mauna Kea State Recreation Area (`himaunakea`)
-
-**Story** (31 words): Mauna Kea State Recreation Area covers 20.5 acres at the southern base of Mauna Kea in Hawaii. The park features dry shrublands that get cold at night due to the elevation.
-
-**Why it matters** (10 words): Wild pigs and sheep can be hunted in the area.
-
-## Nā Pali Coast State Park (`hinapalicoast`)
-
-**Story** (36 words): Nā Pali Coast State Park is a 6,175-acre state park located in Hawaii on the northwest side of Kauaɵi. Formed five million years ago, it features cliffs rising up to 4,000 feet above the Pacific Ocean.
-
-**Why it matters** (24 words): The state park was formed to protect the Kalalau Valley. To the east, it connects to the Hono O Nā Pali State Natural Reserve.
-
-## Old Kona Airport State Recreation Area (`hioldkonaairport`)
-
-**Story** (43 words): Old Kona Airport State Recreation Area is a park built on the site of an old landing strip just north of Kailua in Hawaii, USA. The facilities span 103.7 acres of the old airport. A marine preserve was created off shore in 1992.
-
-**Why it matters** (18 words): A marine preserve was created off shore in 1992, featuring a day use boat mooring near Shark Rock.
-
-## Palaʻau State Park (`hipalaau`)
-
-**Story** (49 words): Palaau State Park is the sole state park on the Hawaiian island of Molokai, located in Hawaii, USA. It offers a panoramic view of the Kalaupapa settlement and its historical leper colony. Amenities include campsites, a picnic shelter, and a hiking trail leading to a distinctive phallic rock formation.
-
-**Why it matters** (25 words): The forest park is a habitat for various recorded species, including the Koa tree and native Ohelo, as well as several bird and insect species.
 

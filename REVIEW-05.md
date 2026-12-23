@@ -1,5 +1,17 @@
 # REVIEW-05.md
 
+## Patagonia Lake State Park (`azpatagonialake`)
+
+**Story** (40 words): Patagonia Lake State Park is a state park of Arizona, United States, containing Patagonia Lake. The 250-acre lake is habitat for reproducing largemouth bass, black crappie, bluegill, green sunfish, flathead catfish, threadfin shad, redear sunfish, channel catfish, and American bullfrogs.
+
+**Why it matters** (27 words): The 873-acre preserve protects a magnificent example of the rare Fremont cottonwood-Goodding willow riparian forest, with some trees more than 100 feet tall and 130 years old.
+
+## Picacho Peak State Park (`azpicachopeak`)
+
+**Story** (42 words): Picacho Peak State Park is located in Arizona, USA. Its summit rises to 3,374 feet above mean sea level. The park features an unspoiled Sonoran Desert setting and is celebrated for wildflowers that appear mid-February to early April following good winter rain.
+
+**Why it matters** (27 words): The park provides an unspoiled Sonoran Desert setting with trails aided by cables and catwalks that form some of the few via ferrata in the United States.
+
 ## Red Rock State Park (`azredrock`)
 
 **Story** (31 words): Red Rock State Park covers 286 acres of Arizona, featuring a red sandstone canyon near Sedona. The park includes a stretch of Oak Creek and serves as an environmental education facility.
@@ -17,6 +29,12 @@
 **Story** (39 words): Roper Lake State Park is a public recreation area of Arizona, United States, surrounding 32-acre Roper Lake. Originally developed as a private recreation area in the 1960s, it became state-owned in 1969 and opened to the public in 1975.
 
 **Why it matters** (24 words): The park is surrounded by the sky island Pinaleño Mountains range, which include Mount Graham, and is located at the Gila River and Valley.
+
+## San Rafael Ranch Natural Area (`azsanrafaelranch`)
+
+**Story** (30 words): San Rafael Ranch Natural Area is located in Arizona, USA. Species recorded here include the Mourning Dove, Savannah Sparrow, Western harvest mouse, American Kestrel, Raccoon, Red-tailed Hawk, Bobcat, and Coyote.
+
+**Why it matters** (26 words): The area supports various species whose interactions are recorded, such as the Red-tailed Hawk preying on the Mourning Dove, Western harvest mouse, American Kestrel, and Raccoon.
 
 ## Slide Rock State Park (`azsliderock`)
 
@@ -71,22 +89,4 @@
 **Story** (33 words): Anza-Borrego Desert State Park is located within the Colorado Desert of Southern California, United States. Created in 1932, it is the largest state park in California and features badlands, springs, and seasonal wildflowers.
 
 **Why it matters** (24 words): The park is an anchor in the Mojave and Colorado Deserts Biosphere Reserve and provides a protected habitat for the endangered peninsula bighorn sheep.
-
-## Big Basin Redwoods State Park (`cabigbasinredwoods`)
-
-**Story** (39 words): Big Basin Redwoods State Park is located in California, USA, in Santa Cruz County. Established in 1902, it is California's oldest state park. It is home to the largest continuous stand of ancient coast redwoods south of San Francisco.
-
-**Why it matters** (21 words): The park is part of the Northern California coastal forests ecoregion and contains old-growth forest recognized by the Old-Growth Forest Network.
-
-## Calaveras Big Trees State Park (`cacalaverasbigtree`)
-
-**Story** (42 words): Calaveras Big Trees State Park encompasses 6,498 acres in California, United States, located in Calaveras and Tuolumne counties. Preserving two groves of giant sequoia trees, it features the North Grove and the South Grove. Part of the natural area is old-growth forest.
-
-**Why it matters** (23 words): The park is home to the most northern grove of Giant Sequoia in the state and is recognized by the Old-Growth Forest Network.
-
-## Cuyamaca Rancho State Park (`cacuyamacarancho`)
-
-**Story** (38 words): Cuyamaca Rancho State Park covers 26,000 acres of pine, fir, and oak forests in inland San Diego County, California, United States. It features meadows, creeks, streams, and Cuyamaca Peak, which is the second-highest point in San Diego County.
-
-**Why it matters** (25 words): The park is situated near the southernmost reaches of the Cleveland National Forest, as well as the Cuyamaca and Laguna Mountains of the Peninsular Ranges.
 

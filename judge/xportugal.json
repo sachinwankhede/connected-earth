@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source material and are written in an appropriate tone for a children's nature atlas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Peneda-Geres National Park covers an area of 695.9 km2 in Norte Region, Portugal. Created in May 1971, it is the oldest protected area and the only national park in the country. Precipitous valleys crossed by high flowing streams host lush temperate broadleaf and mixed forests.",
+ "matters": "The park is home to around 220 vertebrate species, including native and threatened ones such as the Pyrenean desman and Iberian frog. It protects vital soils, water, flora, fauna, and landscapes in the northwest of Portugal.",
+ "id": "xportugal",
+ "name": "Peneda-Gerês National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7436,
+  "candidatesTokenCount": 42,
+  "totalTokenCount": 7478,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7436
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:41:47+00:00"
+}

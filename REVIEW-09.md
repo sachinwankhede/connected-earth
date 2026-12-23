@@ -1,5 +1,29 @@
 # REVIEW-09.md
 
+## Beaver Brook State Park (`ctbeaverbrookstate`)
+
+**Story** (42 words): Beaver Brook State Park is an undeveloped public recreation area covering 401 acres in Connecticut. The state park encompasses Bibbins Pond and features Beaver Brook running through the area. It was acquired in the 1950s using funds bequeathed by George Dudley Seymour.
+
+**Why it matters** (27 words): The park provides a habitat for various species such as trout, bobcats, and white-footed mice. It includes Bibbins Pond, which offers fishing and a seasonal boat launch.
+
+## Black Rock State Park (`ctblackrock`)
+
+**Story** (40 words): Black Rock State Park is a forest covering 444 acres in the town of Watertown, Connecticut, originating in 1926. It is known for its large rock face called Black Rock, which offers views of Thomaston, Watertown, and portions of Waterbury.
+
+**Why it matters** (20 words): The park adjoins Mattatuck State Forest and is crossed by the Mattatuck Trail, offering scenic views of the Naugatuck Valley.
+
+## Bluff Point State Park (`ctbluffpoint`)
+
+**Story** (40 words): Bluff Point State Park is an undeveloped peninsula located between the Poquonnock River and Mumford Cove on Long Island Sound in the town of Groton, Connecticut. The 806 acres encompass a barrier beach, steep cliffs, forested sections, and tidal wetlands.
+
+**Why it matters** (38 words): The Connecticut legislature established Bluff Point as a Coastal Reserve in 1975 to give it the highest possible protection in the State Park system and protect the high number of endangered and threatened species found within the park.
+
+## Burr Pond State Park (`ctburrpond`)
+
+**Story** (33 words): Burr Pond State Park is a forest and public recreation area covering 438 acres in the town of Torrington, Connecticut. It surrounds Burr Pond, an 85-acre man-made body of water created in 1851.
+
+**Why it matters** (21 words): The park is adjacent to Paugnut State Forest. A trail across Paugnut State Forest connects the park with Sunnybrook State Park.
+
 ## Devil's Hopyard State Park (`ctdevilshopyard`)
 
 **Story** (51 words): Devil's Hopyard State Park is a 1,000-acre public recreation area located in the town of East Haddam, Connecticut, at the Eightmile River's Chapman Falls. The park features Chapman Falls dropping more than 60 feet over a series of steps in a Scotland schist stone formation, and includes the Vista Point cliff.
@@ -65,28 +89,4 @@
 **Story** (56 words): Mooween State Park is a public recreation area covering 577 acres in the town of Lebanon, Connecticut. The park offers hiking and mountain biking plus fishing and boating on 127-acre Red Cedar Lake. The grounds were the home of a summer camp for boys from 1921 through 1960 before the state purchased the site in 1989.
 
 **Why it matters** (18 words): The park provides a natural habitat for wildlife species in Connecticut, including the black bear, bobcat, and coyote.
-
-## Mount Riga State Park (`ctmountrigastatepa`)
-
-**Story** (28 words): Mount Riga State Park is an undeveloped public recreation area located in the town of Salisbury, Connecticut, USA. The state park offers opportunities for hiking and bow hunting.
-
-**Why it matters** (29 words): The Undermountain Trail connects to the northernmost section of the Appalachian Trail in Connecticut from the trail head at Mount Riga State Park's parking lot on Connecticut Route 41.
-
-## Old Furnace State Park (`ctoldfurnace`)
-
-**Story** (55 words): Old Furnace State Park is a forest located in the town of Killingly, Connecticut, USA. Established in 1909 and transferred to the state in 1918, it covers 367 acres at an elevation of 390 feet. The park is adjacent to Ross Pond State Park and features man-made ponds, streams, wetlands, and a second growth forest.
-
-**Why it matters** (30 words): Since the end of the industrial era, the trees have come back to form a second growth forest of deciduous and coniferous trees, providing habitats for a variety of wildlife.
-
-## Rocky Neck State Park (`ctrockyneck`)
-
-**Story** (42 words): Rocky Neck State Park is a public recreation area encompassing 710 acres on Long Island Sound in the town of East Lyme, Connecticut, United States. The park features a white sand beach and small boardwalk, tidal river, and a broad salt marsh.
-
-**Why it matters** (30 words): The park provides a natural habitat for wildlife including the bobcat, white-tailed deer, and great egret. Visitors can explore hiking trails leading to a salt marsh, Baker's Cave, and Shipyard.
-
-## Scantic River State Park (`ctscanticriver`)
-
-**Story** (42 words): Scantic River State Park in Connecticut, USA, features lakes and wetlands along the Scantic River. It consists of several separated parcels totaling 784 acres across the towns of Enfield, East Windsor, and Somers. The public recreation area was first planned in 1967.
-
-**Why it matters** (34 words): Managed by the Connecticut Department of Energy and Environmental Protection, the park is suitable for hiking, fishing, and hunting. Selected parcels are open to hunting, including the Powder Hollow area and the Harrington Lot.
 

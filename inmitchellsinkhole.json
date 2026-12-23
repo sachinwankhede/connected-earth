@@ -1,0 +1,21 @@
+{
+ "story": "Mitchell Sinkhole Plain Nature Preserve is located in Indiana, USA. It is home to species such as chinkapinoak, tuliptree, jewelweed, and groundhog.",
+ "matters": "The park's recorded species include chinkapinoak, tuliptree, jewelweed, Arrow-wood, americanhazeln, and virginianjunip.",
+ "id": "inmitchellsinkhole",
+ "name": "Mitchell Sinkhole Plain Nature Preserve",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1394,
+  "candidatesTokenCount": 81,
+  "totalTokenCount": 1475,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1394
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:32:43+00:00"
+}

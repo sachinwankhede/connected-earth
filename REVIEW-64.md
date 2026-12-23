@@ -1,92 +1,92 @@
 # REVIEW-64.md
 
-## Sam D. Hamilton Noxubee National Wildlife Refuge (`ussamdhamiltonnoxubeenat`)
+## Ottawa National Wildlife Refuge (`usottawanationalwildlife`)
 
-**Story** (43 words): Sam D. Hamilton Noxubee National Wildlife Refuge is a National Wildlife Refuge located in the U.S. state of Mississippi, in Noxubee, Oktibbeha, and Winston Counties. Established in 1940, the refuge covers 48,000 acres, with approximately 44,500 acres consisting of bottomland and upland forest.
+**Story** (33 words): Ottawa National Wildlife Refuge is located in Ohio, USA. Established in 1961 and covering about 7,000 acres, this refuge provides an ideal habitat for migratory birds, waterfowl, native wildlife, and several bald eagles.
 
-**Why it matters** (31 words): The refuge serves as a resting and feeding area for migratory birds and as an example of proper land stewardship, providing a safe haven for migratory bird species and other animals.
+**Why it matters** (18 words): The refuge helps protect remnants of the Lake Erie coastal wetlands and parts of the Great Black Swamp.
 
-## San Bernardino National Forest (`ussanbernardinonationalf`)
+## Padre Island National Seashore (`uspadreislandnationalsea`)
 
-**Story** (36 words): San Bernardino National Forest is a United States national forest in Southern California. It encompasses 823,816 acres and includes seven wilderness areas. The forest features residential communities, resorts, and the two tallest waterfalls in Southern California.
+**Story** (47 words): Padre Island National Seashore is the world's longest barrier island, located on Padre Island off the coast of South Texas, USA. Developed 4,500 to 5,000 years ago, it is part of the world's longest natural barrier bar system and hosts pristine beach, dune, and tidal flat environments.
 
-**Why it matters** (21 words): The reserve was created for the protection of watersheds and water resources. It contains an estimated 87,400 acres of old growth.
+**Why it matters** (28 words): The park provides a nesting beach for endangered Kemp's ridley sea turtles and serves as an important habitat along the Central Flyway, a major migratory route for birds.
 
-## San Juan National Forest (`ussanjuannationalforest`)
+## Pee Dee National Wildlife Refuge (`uspeedeenationalwildlife`)
 
-**Story** (41 words): The San Juan National Forest covers over 1,878,846 acres in western Colorado. Theodore Roosevelt created the forest by proclamation on June 3, 1905. It contains two alpine wilderness areas, the Weminuche and South San Juan, as well as the Piedra Area.
+**Story** (41 words): Situated along the Pee Dee River, Pee Dee National Wildlife Refuge contains 8,443 acres in Anson and Richmond Counties, North Carolina. Established in October 1963, it provides wintering habitat for geese and other migratory waterfowl, including mallard, ring-necked and wood ducks.
 
-**Why it matters** (36 words): The forest contains four officially designated wilderness areas that are part of the National Wilderness Preservation System. It also borders the Uncompahgre National Forest to the north and the Rio Grande National Forest to the east.
+**Why it matters** (23 words): The refuge supports a small population of wintering Southern James Bay Canada geese and remains an important wintering area for thousands of ducks.
 
-## San Luis National Wildlife Refuge (`ussanluisnationalwildlif`)
+## Pictured Rocks National Lakeshore (`uspicturedrocksnationall`)
 
-**Story** (53 words): The San Luis National Wildlife Refuge is located in the San Joaquin Valley of Central California. It is one of the remnants of wintering grounds for migratory waterfowl on the Pacific Flyway, featuring tree-lined channels, oxbows, wetlands, and native grasslands. Thousands of mallard, pintail, green-winged teal, and ring-necked ducks flock into the refuge.
+**Story** (36 words): Pictured Rocks National Lakeshore is located in the Upper Peninsula of Michigan, United States, extending along Lake Superior. Designated in 1966, it was America's first national lakeshore and features colorful sandstone cliffs, waterfalls, and sand dunes.
 
-**Why it matters** (40 words): The refuge holds a herd of reintroduced endangered tule elk, which is the smallest subspecies of all American elks. It also contains the most extensive network of native grasslands, shrubs, and vernal pools that still remain within the Central Valley.
+**Why it matters** (27 words): The U.S. Congress authorized the lakeshore to preserve a significant portion of the diminishing United States shoreline and its related geographic and scientific features for the public.
 
-## Santa Monica Mountains National Recreation Area (`ussantamonicamountainsna`)
+## Piedmont National Wildlife Refuge (`uspiedmontnationalwildli`)
 
-**Story** (33 words): The Santa Monica Mountains National Recreation Area is located primarily in Southern California's Santa Monica Mountains in California, USA. It is the largest urban national park in the world and contains 153,075 acres.
+**Story** (43 words): Piedmont National Wildlife Refuge is a 35,000-acre National Wildlife Refuge established in 1939 and located in central Georgia, USA. It consists primarily of metamorphic rocks and is an upland forest dominated by loblolly pine on the ridges with hardwoods along the creek bottoms.
 
-**Why it matters** (29 words): It is one of the best examples of a Mediterranean climate ecosystem and protects one of the highest densities of archaeological resources in any mountain range in the world.
+**Why it matters** (39 words): The Refuge currently has 50 active family groups of the red-cockaded woodpecker, an endangered native bird of the southern US. The diversity of habitats also provides a haven for over 200 species of birds and 50 species of mammals.
 
-## Scotts Bluff National Monument (`usscottsbluffnationalmon`)
+## Plumas National Forest (`usplumasnationalforest`)
 
-**Story** (44 words): Scotts Bluff National Monument is located in western Nebraska, United States. It protects over 3,000 acres of towering bluffs, mixed-grass prairie, rugged badlands, and a riparian area along the North Platte River. The site was designated as a National Monument on December 12, 1919.
+**Story** (53 words): Plumas National Forest is a United States national forest located in northern California at the northern terminus of the Sierra Nevada mountain range. It was named after its primary watershed, the Rio de las Plumas, or Feather River, and was established on March 4, 1907. Part of the natural area is old-growth forest.
 
-**Why it matters** (25 words): The monument preserves historic overland trail remnants that served as an important landmark on the Oregon Trail, California Trail, Pony Express Trail, and Mormon Trail.
+**Why it matters** (25 words): Part of the natural area is recognized by the Old-Growth Forest Network, containing mixed conifer forests of various pine, fir, cedar, and other tree types.
 
-## Seedskadee National Wildlife Refuge (`usseedskadeenationalwild`)
+## Pocosin Lakes National Wildlife Refuge (`uspocosinlakesnationalwi`)
 
-**Story** (30 words): Seedskadee National Wildlife Refuge is located in western Sweetwater County in the state of Wyoming. Established in 1965, it covers 26,400 acres and includes 36 miles of the Green River.
+**Story** (48 words): Pocosin Lakes National Wildlife Refuge is located in North Carolina, USA, and covers 110,106 acres. Established in 1990, it is named for the pocosin peat wetlands that make up the majority of the protected habitat. It is home to more than 200 species of birds and indigenous animals.
 
-**Why it matters** (19 words): The refuge was established to mitigate wildlife habitat loss resulting from dam construction and shelters birds, mammals, and fish.
+**Why it matters** (36 words): The refuge is located along the Atlantic Flyway and was the site chosen for the reintroduction of the endangered red wolf in 1987. Research here has also found that restoring water levels helps peatlands store carbon.
 
-## Seney National Wildlife Refuge (`usseneynationalwildlifer`)
+## Point Reyes National Seashore (`uspointreyesnationalseas`)
 
-**Story** (48 words): The Seney National Wildlife Refuge is a managed wetland in Schoolcraft County in the U.S. state of Michigan, established in 1935. It covers an area of 95,212 acres and contains the Strangmoor Bog National Natural Landmark. River otters, beavers, moose, black bears, and wolves live in the refuge.
+**Story** (46 words): Point Reyes National Seashore is a park preserve located on the Point Reyes Peninsula in Marin County, California. It covers 71,028 acres and features wild coastal beaches, headlands, estuaries, and uplands. No other U.S. national park south of Alaska hosts breeding hoofed megafauna and marine megafauna.
 
-**Why it matters** (30 words): The Seney National Wildlife Refuge's Canada goose project is considered to be one of the key programs in re-establishing the Canada goose as a major wetland bird of North America.
+**Why it matters** (28 words): The park is part of the Golden Gate Biosphere Network and provides rich habitats that support a high diversity of wildlife, including dozens of rare and endangered plants.
 
-## Sevilleta National Wildlife Refuge (`ussevilletanationalwildl`)
+## Port Louisa National Wildlife Refuge (`usportlouisanationalwild`)
 
-**Story** (31 words): Sevilleta National Wildlife Refuge covers 230,000 acres in New Mexico, established on December 28, 1973. The Rio Salado and the Rio Grande flow through it, and four major biomes unite here.
+**Story** (45 words): Port Louisa National Wildlife Refuge covers 10,780 acres on the Mississippi River at the border of Illinois and Iowa. It is divided into four divisions: Louisa, Horseshoe Bend, Big Timber, and Keithsburg. It is the northernmost refuge in the Mark Twain National Wildlife Refuge Complex.
 
-**Why it matters** (23 words): The refuge hosts the endangered southwestern willow flycatcher, critical habitat for the threatened southwestern yellow-billed cuckoo, and the endangered Rio Grande silvery minnow.
+**Why it matters** (37 words): The refuge was established for the protection of migratory birds and is located along the Mississippi Flyway, a major route for migrating waterfowl. Key goals include conserving wildlife habitats and restoring floodplain functions in the river corridor.
 
-## Shawnee National Forest (`usshawneenationalforest`)
+## Quivira National Wildlife Refuge (`usquiviranationalwildlif`)
 
-**Story** (58 words): Shawnee National Forest is a United States National Forest located in the Shawnee Hills of Southern Illinois, United States. It consists of approximately 498,615 acres of federally managed lands and is the single largest publicly owned body of land in Illinois. President Franklin D. Roosevelt declared these purchase units to be the Shawnee National Forest in September 1939.
+**Story** (31 words): Quivira National Wildlife Refuge in south central Kansas, United States, includes rare inland marshes and sand dunes covered with prairie grasses. Created in 1955, it reaches a size of 22,135 acres.
 
-**Why it matters** (32 words): The forest is home to many hardwood trees and other plant and animal species characteristic of the region. Its 2006 Forest Plan is designed to maintain and enhance the forest's unique biodiversity.
+**Why it matters** (27 words): Its proximity to the Central Flyway migration route and salt marshes provide a home for a large variety of birds, including endangered least terns and whooping cranes.
 
-## Sheldon National Wildlife Refuge (`ussheldonnationalwildlif`)
+## Red Rock Lakes National Wildlife Refuge (`usredrocklakesnationalwi`)
 
-**Story** (44 words): The Sheldon National Wildlife Refuge is a 573,504-acre national wildlife refuge on the northern border of the U.S. state of Nevada, with a very small part extending northward into Oregon. Established in 1931, it features volcanic terrain and hosts free-range fauna including the pronghorn.
+**Story** (59 words): Red Rock Lakes National Wildlife Refuge is a remote refuge located in the high elevation of the Centennial Valley in the southwestern region of the U.S. state of Montana. Established in 1935, it covers 65,810.25 acres of high elevation prairie and forested uplands. The refuge is best known as the primary location for saving the trumpeter swan from extinction.
 
-**Why it matters** (34 words): The refuge protects a rare intact sagebrush steppe ecosystem in the Great Basin. It was originally set aside to provide a habitat for the pronghorn and to serve as an inviolate migratory bird sanctuary.
+**Why it matters** (34 words): Adjacent to Gallatin National Forest and near Yellowstone National Park, the refuge is an integral part of the Greater Yellowstone Ecosystem. It provides an uncommon wetland environment favored by certain waterfowl and predatory birds.
 
-## Sherburne National Wildlife Refuge (`ussherburnenationalwildl`)
+## Rice Lake National Wildlife Refuge (`usricelakenationalwildli`)
 
-**Story** (53 words): Sherburne National Wildlife Refuge is a National Wildlife Refuge of the United States in Sherburne County, Minnesota. The 30,700-acre refuge protects mixed habitat types including oak savanna, Big Woods, and wetlands. Over 230 species of birds, 58 species of mammals, and 25 species of reptiles and amphibians have been recorded in the refuge.
+**Story** (52 words): Rice Lake National Wildlife Refuge is located in Aitkin County in east central Minnesota, five miles south of the community of McGregor. Established in 1935, it includes a shallow, 3,600-acre wild rice-producing lake. The refuge is also known for a population of native bigmouth buffalo that migrate to Rice Lake each spring.
 
-**Why it matters** (29 words): The mixture of habitats and abundance of water bodies produced a large and diverse wildlife population. The area protects mixed habitat types including oak savanna, Big Woods, and wetlands.
+**Why it matters** (30 words): It has been designated as a Globally Important Bird Area by the American Bird Conservancy because the lake and its wild rice serve as a food source for migrating waterfowl.
 
-## Sheyenne National Grassland (`ussheyennenationalgrassl`)
+## Rocky Mountain Arsenal National Wildlife Refuge (`usrockymountainarsenalna`)
 
-**Story** (42 words): Sheyenne National Grassland is located in southeastern North Dakota in the United States. It comprises 70,446 acres of public land and provides grazing land for approximately 83 cattle ranchers. A 31-mile segment of the North Country National Scenic Trail crosses the grassland.
+**Story** (36 words): The Rocky Mountain Arsenal National Wildlife Refuge is located in Colorado, United States. More than 330 species of wildlife inhabit the refuge, including raptors, deer, raccoons, coyotes, white pelicans, black-footed ferrets, black-tailed prairie dogs, and bison.
 
-**Why it matters** (28 words): It is the only National Grassland in the tallgrass prairie region of the U.S. and provides habitat for the largest population of greater prairie chickens in North Dakota.
+**Why it matters** (24 words): The refuge is home to more than 330 species of wildlife, and supports conservation efforts for bison and endangered species like the bald eagle.
 
-## Shiawassee National Wildlife Refuge (`usshiawasseenationalwild`)
+## Routt National Forest (`usrouttnationalforest`)
 
-**Story** (55 words): The Shiawassee National Wildlife Refuge is a National Wildlife Refuge in Saginaw County in the central portion of the lower peninsula of Michigan, established in 1953 to provide habitat for migratory waterfowl. It covers 9,870.35 acres and is known locally as the Shiawassee Flats. Over 265 species of birds have been documented on the refuge.
+**Story** (39 words): Routt National Forest is located in northwestern Colorado and was established in 1905 by President Theodore Roosevelt. The forest is named after John Routt, the first Governor of Colorado, and contains seven wilderness areas entirely or partially within it.
 
-**Why it matters** (34 words): It lies in the Saginaw Bay watershed, historically one of the largest and most productive wetland ecosystems in Michigan, and is designated as an Important Bird Area for its global significance to migratory waterfowl.
+**Why it matters** (26 words): The Continental Divide divides the forest in half, with the eastern part drained by the North Platte River and the west drained by the Yampa River.
 
-## Silvio O. Conte National Fish And Wildlife Refuge (`ussilvioocontenationalfi`)
+## Saint Croix National Scenic Riverway (`ussaintcroixnationalscen`)
 
-**Story** (32 words): Silvio O. Conte National Fish And Wildlife Refuge is located in Connecticut, Massachusetts, New Hampshire, and Vermont, USA. It is home to animals like the moose, American black bear, and snowshoe hare.
+**Story** (45 words): Saint Croix National Scenic Riverway is a federally protected system of riverways located in eastern Minnesota and northwestern Wisconsin. It protects 252 miles of river, including the St. Croix River and the Namekagon River, and is the largest scenic riverway east of the Mississippi River.
 
-**Why it matters** (15 words): The refuge shelters many wild species such as the North American beaver and white-tailed deer.
+**Why it matters** (21 words): It is one of the original eight National Wild and Scenic Rivers and is managed overall by the National Park Service.
 

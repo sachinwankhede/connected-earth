@@ -1,5 +1,71 @@
 # REVIEW-18.md
 
+## Harriman State Park (`idharriman`)
+
+**Story** (56 words): Harriman State Park is a public recreation area situated on the 11,000-acre Harriman Wildlife Refuge in eastern Idaho, United States. It serves as a habitat for various wildlife, including elk, moose, sandhill cranes, trumpeter swans, and the occasional black or grizzly bear. Henrys Fork, a fly-fishing stream of note, winds through park meadows for eight miles.
+
+**Why it matters** (37 words): Two-thirds of the trumpeter swans that winter in the contiguous United States spend the season in Harriman State Park. The state park is located within the Henry's Fork Caldera, which is part of the Greater Yellowstone Ecosystem.
+
+## Hells Gate State Park (`idhellsgate`)
+
+**Story** (44 words): Hells Gate State Park is located in Idaho, USA, on the southern edge of Lewiston at the Snake River's downstream entrance to Hells Canyon. Covering 960 acres, it sits at the lowest elevation of any Idaho state park at 733 feet above sea level.
+
+**Why it matters** (36 words): The public recreation area was created by the U.S. Army Corps of Engineers to mitigate the construction of the Lower Granite Dam, and the Idaho Department of Parks and Recreation began leasing the site in 1973.
+
+## Henrys Lake State Park (`idhenryslake`)
+
+**Story** (36 words): Henrys Lake State Park is a public recreation area located on the south shore of Henrys Lake in Fremont County, Idaho, U.S. Occupying 585 acres, the park is home to moose, swans, pelicans, and cutthroat trout.
+
+**Why it matters** (21 words): The park provides a natural habitat for various wildlife including moose, pronghorn, swans, pelicans, waterfowl, sandhill cranes, cutthroat trout, and cutbow.
+
+## Heyburn State Park (`idheyburn`)
+
+**Story** (54 words): Heyburn State Park in Idaho, USA, was founded in 1908 and is the oldest state or provincial park in the Pacific Northwest. It covers 5,744 acres of land and 2,332 acres of water on three lakes: Benewah, Chatcolet, and Hidden. Ponderosa pines, some over 400 years old, grow on mountain sides overlooking grassy hills.
+
+**Why it matters** (29 words): The park is home to a variety of habitats, including marshy lake margins and wooded mountains. It connects to the larger Lake Coeur d'Alene and the Saint Joe River.
+
+## Lake Cascade State Park (`idlakecascade`)
+
+**Story** (58 words): Lake Cascade State Park is a public recreation area in Valley County, Idaho, United States. It consists of multiple units totaling 500 acres around Lake Cascade, which covers 27,000 acres. The state park is home to waterfowl, deer, rainbow trout, raccoon, eagles, black bear, owls, fox, songbirds, badger, coho salmon, elk, cougar, hawks, smallmouth bass, perch, and skunk.
+
+**Why it matters** (18 words): The state park surrounds Lake Cascade, which is an impoundment of the North Fork of the Payette River.
+
+## Land of the Yankee Fork State Park (`idlandoftheyankeef`)
+
+**Story** (41 words): Land of the Yankee Fork State Park is a history-oriented public recreation area covering 521 acres in Custer County, Idaho, United States. Created in 1990, the park interprets Idaho's frontier mining history and includes the ghost towns Bayhorse, Bonanza, and Custer.
+
+**Why it matters** (20 words): The park is operated by the Idaho Department of Parks and Recreation in cooperation with the United States Forest Service.
+
+## Lucky Peak State Park (`idluckypeak`)
+
+**Story** (44 words): Lucky Peak State Park is a public recreation area covering a total of 240 acres in Ada County, Idaho, near Boise. Created in 1956, the park features units with a sandy beach, boat ramps, and picnicking along Lucky Peak Lake and the Boise River.
+
+**Why it matters** (17 words): The park provides a public recreation area and is home to the Lucky Peak Dam Zeolite Occurrence.
+
+## Mary Minerva McCroskey State Park (`idmaryminervamccro`)
+
+**Story** (31 words): Mary Minerva McCroskey State Park covers 5,300 acres in northern Idaho. It occupies the rocky slopes of Skyline Ridge on Mineral Mountain, stretching along a ridge in Latah and Benewah Counties.
+
+**Why it matters** (30 words): The park provides excellent habitat for an assortment of wildlife, including deer, moose, and black bears. It sits in a transitional zone between the Palouse prairie and the Rocky Mountains.
+
+## Massacre Rocks State Park (`idmassacrerocks`)
+
+**Story** (38 words): Massacre Rocks State Park is located along the Snake River and Rock Creek in Idaho, United States. The park features boulders deposited approximately 14,500 years ago during the Bonneville Flood. It is home to wildlife including the coyote.
+
+**Why it matters** (19 words): The park provides a habitat for residential mammals and various birds, and features remnants of the original Oregon Trail.
+
+## Old Mission State Park (`idoldmission`)
+
+**Story** (49 words): Old Mission State Park is located in Idaho, USA, in the western United States. Built in 1850 through 1853, the park preserves the Mission of the Sacred Heart, which is the oldest standing building in Idaho. The surrounding property contains two cemeteries, a nature trail, and a visitors center.
+
+**Why it matters** (28 words): The park preserves a National Historic Landmark in Idaho. The surrounding property features a nature trail that connects visitors to the heritage and natural setting of the area.
+
+## Ponderosa State Park (`idponderosa`)
+
+**Story** (31 words): Ponderosa State Park is a public recreation area occupying a peninsula in Payette Lake in Idaho, United States. The park covers 1,515 acres and includes a second unit called North Beach.
+
+**Why it matters** (20 words): The park provides a home for wildlife watching and is also the location of the University of Idaho Field Campus.
+
 ## Priest Lake State Park (`idpriestlake`)
 
 **Story** (48 words): Priest Lake State Park is a public recreation area in Bonner County, Idaho, United States. It covers 755 acres in the Selkirk Mountains about 30 miles from the Canada–United States border. The state park consists of three units near the southern, eastern and northern shores of Priest Lake.
@@ -23,70 +89,4 @@
 **Story** (43 words): Three Island Crossing State Park is located in Glenns Ferry, Idaho, United States, and interprets a ford of the Snake River on the Oregon Trail. Opened as a state park in 1971, the area features camping, cabins, disk golf, and a visitors center.
 
 **Why it matters** (15 words): Residential animals of this state park feature deer, waterfowl, fox, swans, songbirds, pelicans, and eagles.
-
-## Winchester Lake State Park (`idwinchesterlake`)
-
-**Story** (48 words): Winchester Lake State Park covers 418 acres on the southern edge of Winchester in Lewis County, Idaho, United States. The state park surrounds 104-acre Winchester Lake at the base of the Craig Mountains. Common wildlife includes white-tailed deer, Canada geese, muskrats, bald eagles, Columbian ground squirrels, and raccoons.
-
-**Why it matters** (26 words): The park provides a natural habitat where animals such as white-tailed deer, Canada geese, muskrats, bald eagles, Columbian ground squirrels, and raccoons live near Winchester Lake.
-
-## Adeline Jay Geo-Karis Illinois Beach State Park (`iladelinejaygeokar`)
-
-**Story** (41 words): Adeline Jay Geo-Karis Illinois Beach State Park spans 4,160 acres along Lake Michigan in northeast Illinois. It includes six miles of shoreline, dune areas, wetlands, prairie, and black oak savanna. The park was created starting in 1948 and renamed in 2010.
-
-**Why it matters** (27 words): Together with lands to the north, it forms the Chiwaukee Prairie Illinois Beach Lake Plain, which is an internationally recognized wetland of importance under the Ramsar Convention.
-
-## Buffalo Rock State Park (`ilbuffalorock`)
-
-**Story** (42 words): Buffalo Rock State Park is an Illinois state park on 298 acres in LaSalle County, Illinois, United States. Its sandstone bluffs were carved by the Illinois River, and the park features the Effigy Tumuli art exhibit with five earth art animal sculptures.
-
-**Why it matters** (35 words): The park provides a home and viewing opportunities for many animals, including three American bison, bald eagles, and white-tailed deer. Its trails and sandstone bluffs connect visitors to the natural landscape of the Illinois River.
-
-## Cahokia Mounds State Historical Site (`ilcahokiamoundssta`)
-
-**Story** (24 words): Cahokia Mounds State Historical Site is a forest located in Illinois, USA. It is home to animals such as the whitetaileddee and the groundhog.
-
-**Why it matters** (14 words): The site records species in the area and forms part of the region's environment.
-
-## Castle Rock State Park (`ilcastlerock`)
-
-**Story** (40 words): Castle Rock State Park is a state park in Illinois, United States. One of two parks by this name in the United States, it is home to various plants and animals such as the Eastern white pine and white-tailed deer.
-
-**Why it matters** (25 words): It supports many recorded species like the Black-capped Chickadee and white-tailed deer, which interact with plants like the Eastern white pine within the United States.
-
-## Cave-in-Rock State Park (`ilcaveinrock`)
-
-**Story** (50 words): Cave-in-Rock State Park covers 204 acres in Hardin County, Illinois, in the United States. The main feature is a historic riverside cave worn into the limestone bluffs of the Ohio River by wind, water, and earthquakes. Native Americans used the cave for thousands of years, and outlaws later hid there.
-
-**Why it matters** (31 words): The park provides public access to the Ohio River for camping and hiking, including hikes to the historic cave. It has been a recognized landmark of river tourism since the 1810s.
-
-## Chain O'Lakes State Park (`ilchainolakes`)
-
-**Story** (40 words): Chain O'Lakes State Park is a 2,793-acre Illinois state park located in the United States. It sits at the inlet of the Fox River into the Chain O'Lakes in Lake and McHenry counties, within the suburban wildlife of Chicago, Illinois.
-
-**Why it matters** (13 words): It is one of the centerpieces of the proposed Hackmatack National Wildlife Refuge.
-
-## Frank Holten State Recreation Area (`ilfrankholten`)
-
-**Story** (43 words): Frank Holten State Recreation Area is an urban Illinois state park covering 1,080 acres in unincorporated Centreville Township, United States. It contains two lakes, Whispering Willow Lake and Grand Marais Lake, totaling more than 200 acres of water and 5 miles of shoreline.
-
-**Why it matters** (18 words): The park preserves the historic name Grand Marais, which translates from French as large swamp or great marsh.
-
-## Horseshoe Lake State Park (`ilhorshoelake`)
-
-**Story** (35 words): Horseshoe Lake State Park is located in Madison County, Illinois, United States. It covers approximately 2,960 acres and surrounds a large horseshoe-shaped lake called Horseshoe Lake, which is the second largest natural lake in Illinois.
-
-**Why it matters** (30 words): The park has connections to Madison County Transit's Schoolhouse Trail, which connects to over 85 miles of bike trail in Madison County and a trail leading to downtown St. Louis.
-
-## Lincoln's New Salem State Historic Site (`illincolnsnewsalem`)
-
-**Story** (34 words): Lincoln's New Salem State Historic Site covers 700 acres in Illinois and includes extensive woodlands. It is a reconstruction of the former village of New Salem, where Abraham Lincoln lived from 1831 to 1837.
-
-**Why it matters** (26 words): The site commemorates Illinois' frontier history and Lincoln's residency, and was added to the National Register of Historic Places under the name Lincoln's New Salem Village.
-
-## Lowden State Park (`illowden`)
-
-**Story** (39 words): Lowden State Park covers 207 acres in Ogle County, Illinois, United States. Founded in 1945, the park features scenic views of the Rock River beneath the bluffs and is home to The Eternal Indian, a statue by Lorado Taft.
-
-**Why it matters** (26 words): The park provides a natural forest habitat featuring trees in the hollows, ravines, and lowlands near the river, along with trails winding through the natural features.
 

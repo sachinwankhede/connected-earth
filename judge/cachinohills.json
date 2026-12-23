@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Chino Hills State Park is located in California, in the United States, within the foothills of the Santa Ana Mountains. Established in 1981, it spans 14,173 acres and features rolling grassy hills, oaks, and sycamores. Visitors can explore trails through woodlands, sage scrub, and grasslands.",
+ "matters": "The park is a critical link in the Chino–Puente Hills wildlife corridor and serves as a major botanical habitat reserve. It is vitally important as a refuge and a link between natural habitat areas for resident and migrating wildlife.",
+ "id": "cachinohills",
+ "name": "Chino Hills State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4161,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 4206,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4161
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:35:28+00:00"
+}

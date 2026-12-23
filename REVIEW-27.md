@@ -1,92 +1,92 @@
 # REVIEW-27.md
 
-## Mount Blue State Park (`memountblue`)
+## Rosaryville State Park (`mdrosaryvillesp`)
 
-**Story** (48 words): Mount Blue State Park covers 7,489 acres in Maine, USA. The public recreation area includes acreage on the west shore of Webb Lake as well as Mount Blue and other peaks. The park is home to mammalian species including moose, squirrels, white-tailed deer, foxes, black bears and coyotes.
+**Story** (35 words): Rosaryville State Park is a Maryland state park with historical features located in Rosaryville, Prince George's County, Maryland. The park includes the restored Mount Airy Mansion and offers hiking, biking, and equestrian trails for day-use.
 
-**Why it matters** (25 words): The park is connected by road with the 10,555-acre Tumbledown Public Lands, and both are managed by the Maine Department of Agriculture, Conservation and Forestry.
+**Why it matters** (24 words): The State of Maryland purchased Mt. Airy in 1973 to add it to Rosaryville State Park, which was established on the site in 1976.
 
-## Mount Kineo State Park (`memountkineo`)
+## South Mountain State Park (`mdsouthmountain`)
 
-**Story** (22 words): Mount Kineo State Park is located in Maine, USA. Animals such as the americanbeaver, Moose, and Peregrine Falcon live within the park.
+**Story** (39 words): South Mountain State Park is a Maryland state park that runs for nearly the entire length of South Mountain through Washington and Frederick counties in Maryland. Maryland's 40-mile section of the Appalachian Trail traverses the length of the park.
 
-**Why it matters** (16 words): The park provides a habitat for various recorded species including the americanbeaver, Moose, and Peregrine Falcon.
+**Why it matters** (39 words): The park is contiguous with several other national, state and local parks on the mountain, including the Chesapeake and Ohio Canal National Historical Park, Gathland State Park, Washington Monument State Park, Greenbrier State Park and Pen Mar County Park.
 
-## Peaks-Kenny State Park (`mepeakskenny`)
+## South Mountain State Park (`mdsouthmountainsb`)
 
-**Story** (32 words): Peaks-Kenny State Park is a seasonal public recreation area in Maine, USA, covering 813 acres on the south shore of Sebec Lake. The land was donated in 1964 by Francis J. Peaks.
+**Story** (34 words): South Mountain State Park runs for nearly the entire length of South Mountain through Washington and Frederick counties in Maryland, USA. A forty-mile section of the Appalachian Trail traverses the length of the park.
 
-**Why it matters** (24 words): The state park grounds include a white sand beach at South Cove, 56 campsites, a picnic area, hiking trails, and canoe and kayak rentals.
+**Why it matters** (39 words): The park is contiguous with several other national, state and local parks on the mountain, including the Chesapeake and Ohio Canal National Historical Park, Gathland State Park, Washington Monument State Park, Greenbrier State Park and Pen Mar County Park.
 
-## Range Ponds State Park (`merangeponds`)
+## St. Mary's River State Park (`mdstmarysriversp`)
 
-**Story** (50 words): Range Ponds State Park is a public recreation area wrapping around the eastern end of Lower Range Pond in the town of Poland in Androscoggin County, Maine. Created in 1965 after the State Park and Recreation Commission acquired over 500 acres of land, it features mature pine and hardwood forests.
+**Story** (37 words): St. Mary's River State Park is a Maryland state park located in St. Mary's County, Maryland. The park consists of two sites, including a 250-acre St. Mary's Lake and a second 2,200-acre site that is largely undeveloped.
 
-**Why it matters** (33 words): The three Range Ponds are connected by narrow necks and flow into Range Brook, eventually reaching the Little Androscoggin River. The ponds support native populations of chain pickerel, white perch, and smallmouth bass.
+**Why it matters** (26 words): Managed by the Maryland Department of Natural Resources, the park features a trail around St. Mary's Lake and provides a protected habitat for various wildlife species.
 
-## Reid State Park (`mereid`)
+## Woodmont Nrma (`mdwoodmontnrma`)
 
-**Story** (41 words): Reid State Park is a public recreation area located on Georgetown Island in Sagadahoc County, Maine, United States. The park covers 770 acres overlooking the Atlantic Ocean and features sandy beaches, sand dunes, rocky tidepools, salt marshes, and a tidal lagoon.
+**Story** (36 words): Woodmont Nrma is located in Maryland, USA. Species recorded within about 1.8 km of the park location include the birdfootviolet, redmaple, fragrantsumac, arrowwood, americanaspen, falsesolomonss, northerncardin, tuftedtitmouse, easterntowhee, indigobunting, spurredceratin, whitetaileddee, foxsquirrel, redeyedvireo, carolinawren, and easternratsnak.
 
-**Why it matters** (13 words): The beaches provide essential nesting areas for endangered least terns and piping plovers.
+**Why it matters** (14 words): The park supports a recorded variety of species and living organisms within Maryland, USA.
 
-## Sebago Lake State Park (`mesebagolake`)
+## Youghiogheny Wild River Nea (`mdyoughioghenywild`)
 
-**Story** (39 words): Sebago Lake State Park covers 1,342 acres on the north shore of Sebago Lake in Cumberland County, Maine, USA. It opened in 1938 as one of Maine's original five state parks. The park is divided by the Songo River.
+**Story** (25 words): Youghiogheny Wild River Nea is located in Maryland, USA. It is a place where species such as the black bear and timber rattlesnake are recorded.
 
-**Why it matters** (16 words): It is a public recreation area managed by the Maine Department of Agriculture, Conservation and Forestry.
+**Why it matters** (19 words): It supports a local wildlife and plant community including white-tailed deer, monarch butterflies, and song sparrows within the region.
 
-## Trout Pond (`metroutpond`)
+## Androscoggin Riverlands State Park (`meandroscogginrive`)
 
-**Story** (36 words): Trout Pond is located near Wardensville in Hardy County, West Virginia, USA, and is the state's only natural lake. It was created by a sinkhole that filled with water from mountain streams running off Long Mountain.
+**Story** (24 words): Androscoggin Riverlands State Park is located in Maine, USA. It is a state park where species such as the eastern chipmunks and raccoons live.
 
-**Why it matters** (24 words): The small lake is situated in the Trout Pond Recreation Area of the George Washington National Forest and has long been stocked with trout.
+**Why it matters** (15 words): The park provides a natural habitat where various species including birds and plants are recorded.
 
-## Algonac State Park (`mialgonac`)
+## Appalachian Trail Corridor (`meappalachiantrail`)
 
-**Story** (27 words): Algonac State Park is located in Michigan, USA. Established in 1937, it covers 1,550 acres along the St. Clair River and features lake plain prairies and savannas.
+**Story** (30 words): The Appalachian Trail Corridor is located in Maine, USA. Animals that live in this place include the American red squirrel, Moose, Snowshoe hare, North American beaver, and American black bear.
 
-**Why it matters** (23 words): The park is home to 22 species of plants, birds and butterflies classified by the state as endangered, threatened, or of special concern.
+**Why it matters** (26 words): This place matters because it supports a network of interacting wildlife species, such as the American black bear which preys on the Moose and Snowshoe hare.
 
-## Cheboygan State Park (`micheboygan`)
+## Aroostook State Park (`mearoostook`)
 
-**Story** (36 words): Cheboygan State Park is a 1,250-acre public recreation area in Michigan, United States, on Lake Huron. Officially created in 1960, the state park features nearly four miles of shoreline, forest trails, and views of historic lighthouses.
+**Story** (33 words): Aroostook State Park is located in Maine, USA, and was formed in 1938 as the first of Maine's state parks. The 898 acres encompass Quaggy Jo Mountain and sit adjacent to Echo Lake.
 
-**Why it matters** (24 words): The park provides habitat and food sources for various wildlife species, including the snowshoe hare, which eats local plants like balsam fir and tamarack.
+**Why it matters** (26 words): The park provides a home for black bear and moose, while its forest contains a mix of hardwood trees and cold-tolerant softwoods typical of northern Maine.
 
-## Craig Lake State Park (`micraiglake`)
+## Baxter State Park (`mebaxter`)
 
-**Story** (39 words): Craig Lake State Park is a remote public recreation area covering 9,732 acres in Baraga County in the Upper Peninsula of the state of Michigan. The state park features several lakes that are accessible only by foot or paddling.
+**Story** (52 words): Baxter State Park is a large wilderness area permanently preserved as a state park in north-central Maine, United States. Accumulated by park donor Percival P. Baxter through land purchases between 1931 and 1962, the park now spans over 200,000 acres in size. It is home to the state's highest peak, Mount Katahdin.
 
-**Why it matters** (21 words): Nearby protected areas include McCormick Wilderness and two areas owned by The Nature Conservancy: Wilderness Lakes Reserve and Slate River Timberlands.
+**Why it matters** (30 words): The park features a diverse population of wildlife, including the moose, the black bear, and the white-tailed deer. Its climate lies within the Northern Forest Region of the American continent.
 
-## Grand Mere State Park (`migrandmere`)
+## Baxter State Park (`mebaxterstateparks`)
 
-**Story** (38 words): Grand Mere State Park is located in the U.S. state of Michigan. Designated a National Natural Landmark in 1968, the 1,100-acre park has three geologically ancient inland lakes left behind by receding glaciers during the last ice age.
+**Story** (46 words): Baxter State Park is a large wilderness area in the North Maine Woods region of north-central Maine, United States, covering over 200,000 acres. It was established through donations by Percival P. Baxter between 1931 and 1962 and is home to Mount Katahdin, the state's highest peak.
 
-**Why it matters** (29 words): The dunes protecting the park create a relatively cool environment that supports plants not normally seen in southern Michigan, some of which are classified as rare, threatened or endangered.
+**Why it matters** (36 words): The many marshes and bogs of the park serve as habitats for animals such as beaver, muskrats, river otters, and raccoons, while wooded areas support a diverse wildlife population including moose, black bears, and white-tailed deer.
 
-## Hartwick Pines State Park (`mihartwickpines`)
+## Bradbury Mountain State Park (`mebradburymountain`)
 
-**Story** (42 words): Hartwick Pines State Park is located in Crawford County near Grayling on the Lower Peninsula of Michigan, USA, and covers 9,335 acres. It protects an old-growth forest of white pines and red pines estimated to be between 350 and 375 years old.
+**Story** (37 words): Bradbury Mountain State Park is located in Maine, USA, in the town of Pownal, Cumberland County. Created in the 1940s, the park covers 730 acres and features a small hill that offers panoramic views from its summit.
 
-**Why it matters** (34 words): The old growth area resembles the appearance of all Northern Michigan prior to the logging era. The state park also includes the Hartwick Pines Logging Museum, which contains artifacts of the lumber boom years.
+**Why it matters** (28 words): The park provides a public recreation area managed by the Department of Agriculture, Conservation and Forestry, with multi-use trails used for hiking, snowmobiling, horseback riding, and mountain biking.
 
-## Hoffmaster State Park (`mihoffmasterstatep`)
+## Camden Hills State Park (`mecamdenhills`)
 
-**Story** (34 words): P. J. Hoffmaster State Park is a public recreation area located in Michigan, USA. Established in 1963, the 1,200 acres of land include three miles of sand beach on the shores of Lake Michigan.
+**Story** (42 words): Camden Hills State Park is a 5,710-acre public recreation area overlooking Penobscot Bay in the town of Camden, Maine. Developed during the 1930s by the Civilian Conservation Corps, the park features multi-use trails to Mount Battie and the tallest peak, Mount Megunticook.
 
-**Why it matters** (17 words): The park features a sand dune ecosystem and provides a habitat for migrating songbirds and migrating raptors.
+**Why it matters** (22 words): The park provides trails for hiking, horseback riding, mountain biking, cross-country skiing, snowmobiling, and snowshoeing, and includes ocean access and scenic locales.
 
-## Kal-Haven Trail Sesq. State Park (`mikalhaventrailses`)
+## Grafton Notch State Park (`megraftonnotch`)
 
-**Story** (27 words): Kal-Haven Trail Sesq. State Park is located in Michigan, USA. It features species such as swamp milkweed, poison sumac, American hemp, spotted cranesbill, buttonwillow, and pale bridewort.
+**Story** (45 words): Grafton Notch State Park is located in Maine, USA, and occupies 3,129 acres surrounding Grafton Notch, the mountain pass between Old Speck Mountain and Baldpate Mountain. Mammalian species such as black bear, moose, fox, bobcat, coyote, fisher, and white-tailed deer roam on the hiking trails.
 
-**Why it matters** (14 words): The park provides habitat recorded in GBIF for various species including birds and plants.
+**Why it matters** (30 words): The park is abutted by the eastern and western sections of the Mahoosuc Public Reserved Land and features mountain scenery including waterfalls and a rugged stretch of the Appalachian Trail.
 
-## Leelanau State Park (`mileelanau`)
+## Holbrook Island Sanctuary State Park (`meholbrookislandsa`)
 
-**Story** (37 words): Leelanau State Park is a public recreation area covering 1,550 acres on the Leelanau Peninsula in Leelanau County, Michigan. The state park encompasses the tip of the peninsula and is the home of the Grand Traverse Lighthouse.
+**Story** (46 words): Holbrook Island Sanctuary State Park is located in Maine, USA. Established in 1971, it occupies 1,345 acres on Penobscot Bay in the town of Brooksville. The site includes upland forest and meadows, wetland marshes and ponds, and rocky mainland shores in addition to off-shore Holbrook Island.
 
-**Why it matters** (19 words): The park offers 8.5 miles of hiking and skiing trails, picnicking, playground, cabins, and rustic camping in Michigan, USA.
+**Why it matters** (29 words): The park has been maintained in its original state with minimal modern improvements. It features a variety of coastal habitats traversed by old trails for hiking and cross-country skiing.
 

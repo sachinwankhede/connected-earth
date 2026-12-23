@@ -1,92 +1,92 @@
 # REVIEW-70.md
 
-## Jamaica State Park (`vtjamaica`)
+## Seven Bends State Park (`vasevenbends`)
 
-**Story** (45 words): Jamaica State Park is a 772-acre state park located on the shore of the West River in Vermont, United States. It features a nature center, the 211-acre Hamilton Falls Natural Area, and a section of the West River Trail leading up to Ball Mountain Dam.
+**Story** (43 words): Seven Bends State Park is located in the U.S. state of Virginia, near the historic Seven Bends region of the North Fork Shenandoah River. Opening to the public in late 2019, it is Virginia's 41st state park and covers 1,066 acres of land.
 
-**Why it matters** (28 words): The park includes the 211-acre Hamilton Falls Natural Area where Cobb Brook has several waterfalls, including Hamilton Falls which drops 40 to 50 feet into a large pool.
+**Why it matters** (34 words): The park protects the natural resources of the river and surrounding landscape, while its eastern boundary is bounded by Powell Mountain in the Massanutten Mountain range and the George Washington and Jefferson National Forests.
 
-## Lowell Lake State Park (`vtlowelllake`)
+## Sky Meadows State Park (`vaskymeadows`)
 
-**Story** (53 words): Lowell Lake State Park is a day use state park on 102-acre Lowell Lake in Londonderry, Vermont, United States. Activities include non-motorized boating, shoreline fishing, and picnic facilities. The Lowell Lake Trail is a loop approximately 3.5 miles in length, which encircles the lake and features a Revolutionary War-era cemetery along the way.
+**Story** (39 words): Sky Meadows State Park is a 1,862-acre park in the Virginia state park system. Located in extreme northwest Fauquier County, Virginia in the Blue Ridge Mountains, it features preserved woodland, meadow, and swamp, as well as the Appalachian Trail.
 
-**Why it matters** (23 words): The park provides a natural habitat and ecosystem where species such as the North American beaver, moose, coyote, and eastern white pine interact.
+**Why it matters** (26 words): With a combination of meadows, grazed fields, forest, scrub, and streams, it has a wide variety of ecological zones and is a year-round bird watching site.
 
-## Molly's Falls Pond State Park (`vtmollysfallspond`)
+## Smith Mountain Lake State Park (`vasmithmountainlak`)
 
-**Story** (37 words): Molly's Falls Pond State Park is a state park in Cabot and Marshfield, Vermont. It covers 1,064 acres and surrounds Molly's Falls Pond, a reservoir also known as Marshfield Reservoir that was created in the late 1920s.
+**Story** (33 words): Smith Mountain Lake State Park is a state park along the shores of Smith Mountain Lake in Bedford County, Virginia near Huddleston. It covers 1,148 acres and opened to the public in 1983.
 
-**Why it matters** (25 words): The property was bought from the Vermont Land Trust with funds from the federal Forest Legacy Program to allow the State to acquire the land.
+**Why it matters** (25 words): Primarily a recreational area, it offers water-related activities, camping, picnicking, and hiking facilities, along with interpretive ecological activities at its Visitor Center and Discovery Center.
 
-## Mt. Philo State Park (`vtmtphilo`)
+## Westmoreland State Park (`vawestmoreland`)
 
-**Story** (31 words): Mount Philo State Park is a state park located in Charlotte, Vermont. The 237-acre park protects the area around Mount Philo and was established in 1924 as Vermont's first state park.
+**Story** (41 words): Westmoreland State Park covers 1,321 acres in Westmoreland County, Virginia, along the Potomac River. Opened in June 1936, the park features the Horsehead Cliffs with embedded fossil remains of porpoises, whales, and sharks from as long as 15 million years ago.
 
-**Why it matters** (18 words): From September to November, Mount Philo is an excellent viewpoint for migrating raptors, including falcons, accipiters, and buteos.
+**Why it matters** (32 words): The park is listed on the National Register of Historic Places as a national historic district and is close to historical sites featuring earlier eras, including George Washington's birthplace and Stratford Hall.
 
-## Niquette Bay State Park (`vtniquettebay`)
+## York River State Park (`vayorkriver`)
 
-**Story** (36 words): Niquette Bay State Park is a 584 acres state park in Colchester, Vermont, on the shore of Lake Champlain. It features a swimming beach and hiking trails through the forested area leading down to the beach.
+**Story** (37 words): York River State Park is located near the unincorporated town of Croaker in James City County, Virginia on the south bank of the York River. It opened in 1980 and contains the historical Croaker Landing archaeological site.
 
-**Why it matters** (20 words): The day-use park is located just off Route 2, about 4 miles from Sand Bar State Park in Milton, Vermont.
+**Why it matters** (22 words): The site contains evidence of Native American habitation throughout the Woodland period and is listed in the National Register of Historic Places.
 
-## Perry Holbrook Memorial State Park (`vtperryholbrookmem`)
+## Allis State Park (`vtallis`)
 
-**Story** (24 words): Perry Holbrook Memorial State Park is located in Vermont, USA. It is home to species such as the Moose, Snowshoe hare, and Black-capped Chickadee.
+**Story** (36 words): Allis State Park is located in Brookfield, Vermont, and was established in 1928. Covering 625 acres of uplands, the park is built on land willed from Bear Mountain Farm and features the summit of Bear Hill.
 
-**Why it matters** (20 words): Wildlife interactions recorded here include the Moose eating Striped maple and the Snowshoe hare eating Canada Yew and Canadian Bunchberry.
+**Why it matters** (34 words): The park occupies part of a ridge in the watershed of Vermont's White River. It provides a natural habitat where species like the snowshoe hare and white-tailed deer live and feed on local trees.
 
-## Sentinel Rock State Park (`vtsentinelrock`)
+## Ascutney State Park (`vtascutney`)
 
-**Story** (31 words): Sentinel Rock State Park covers 356 acres in Westmore, Vermont. Named after a huge glacial boulder called Sentinel Rock, the park features a parking area, interpretative signage, and ADA accessible trails.
+**Story** (37 words): Mount Ascutney State Park is a state park in the U.S. state of Vermont, founded in the 1930s. Its most significant feature is Mount Ascutney, which visitors can reach via hiking trails or a paved toll road.
 
-**Why it matters** (28 words): The land was donated to the state in 1997 by owner Windsor Wright, and portions of the park continue to be managed as sustainable agricultural and forest land.
+**Why it matters** (25 words): A significant portion of the park is listed on the National Register of Historic Places in recognition of its New Deal-era Civilian Conservation Corps legacy.
 
-## Woodford State Park (`vtwoodford`)
+## Bomoseen State Park (`vtbomoseen`)
 
-**Story** (40 words): Woodford State Park is a 398-acre state park surrounding Adams Reservoir in Woodford, Vermont. Designated a state park in 1963, it is located at an elevation of 2400 feet in the Green Mountain National Forest along the Molly Stark Byway.
+**Story** (42 words): Bomoseen State Park is a 3,576-acre state park located in the Taconic Mountains on the western shore of Lake Bomoseen, Vermont, USA. Its boundaries surround nearby Glen Lake and forested land comprising the camping area that is Half Moon Pond State Park.
 
-**Why it matters** (28 words): The park is located in the Green Mountain National Forest and provides a habitat for various recorded species including the moose, American black bear, and North American beaver.
+**Why it matters** (30 words): The Glen Lake Trail connects the Bomoseen campground with the Half Moon campground. Park rangers offer interpretive programs including night hikes, campfire programs, amphibian explorations, and nature crafts and games.
 
-## Beacon Rock State Park (`wabeaconrock`)
+## Burton Island State Park (`vtburtonisland`)
 
-**Story** (44 words): Beacon Rock State Park is a geologic preserve and public recreation area in Skamania County, Washington, United States. Established in 1935, the park covers 4,464 acres and features an 848-foot basalt volcanic plug named Beacon Rock on the north shore of the Columbia River.
+**Story** (30 words): Burton Island State Park is a state park in northwest Vermont, United States. It comprises Burton Island, an island of 253 acres located off St. Albans Point in Lake Champlain.
 
-**Why it matters** (28 words): The park includes 9,500 feet of Columbia River shoreline and forested uplands with hiking trails that lead to the summit of Hamilton Mountain and views of Bonneville Dam.
+**Why it matters** (23 words): The park is near other islands of Lake Champlain that are state parks, including Woods Island State Park and Knight Island State Park.
 
-## Blake Island (`wablakeisland`)
+## Button Bay State Park (`vtbuttonbay`)
 
-**Story** (48 words): Blake Island is a Puget Sound island in Kitsap County, Washington, United States, that is preserved as Blake Island Marine State Park. The park covers 1,127 acres with five miles of shoreline. It is home to a variety of wildlife, including deer that sometimes swim from the mainland.
+**Story** (46 words): Button Bay State Park is a 253-acre state park located on the shore of Button Bay on Lake Champlain in Ferrisburgh, Vermont, United States. The park includes the Button Point Natural Area, featuring a 2-acre Button Island and an 8-acre peninsula with a mature forest stand.
 
-**Why it matters** (24 words): The island is a state park managed by the Washington State Parks and Recreation Commission. It is reachable by tour boat or private watercraft.
+**Why it matters** (25 words): The park provides a home for wildlife watching and includes the Button Point Natural Area, which features a mature forest stand on an 8-acre peninsula.
 
-## Brooks Memorial State Park (`wabrooksmemorial`)
+## Camel's Hump State Park (`vtcamelshump`)
 
-**Story** (37 words): Brooks Memorial State Park is located in Washington, USA in the southern Cascade Mountains. Established after the state acquired land between 1944 and 1957, the 682-acre state park features hiking and equestrian trails through ponderosa pine forest.
+**Story** (37 words): Camel's Hump State Park is a state park in the U.S. state of Vermont, covering 21,224 acres as of 2017. The park straddles the northern Green Mountains and features Camel's Hump, the third highest mountain in Vermont.
 
-**Why it matters** (21 words): The park features a ponderosa pine forest along a prong of the Little Klickitat River and provides habitat for wildlife viewing.
+**Why it matters** (27 words): The park includes a 7,850-acre protected area in its heart that was established to protect scarce and rare plants, preserve natural habitat, and maintain a wilderness aspect.
 
-## Columbia Hills State Park (`wacolumbiahills`)
+## Darling State Park (`vtdarling`)
 
-**Story** (42 words): Columbia Hills State Park is a Washington state park located in Klickitat County. Created in 2003, the park occupies 3,338 acres on Horsethief Lake, an impoundment of the Columbia River. It features petroglyph panels saved from inundation by the nearby Dalles Dam.
+**Story** (24 words): Darling State Park is located in Vermont, USA. It is home to wildlife species including the American black bear and the American red squirrel.
 
-**Why it matters** (23 words): The park provides a public recreation area featuring camping, boating, picnicking, fishing, swimming, windsurfing, rock climbing, and hiking on twelve miles of trails.
+**Why it matters** (19 words): The park supports various living species such as the American black bear, which eats Canadian Bunchberry and Wild Sarsaparilla.
 
-## Deception Pass State Park (`wadeceptionpass`)
+## Elmore State Park (`vtelmore`)
 
-**Story** (42 words): Deception Pass State Park is a 3,854-acre state park located in Washington state on nine islands. Established on April 17, 1922, it is one of Washington's oldest state parks. The park includes diverse landscapes such as rocky beaches, wetlands, and old-growth forests.
+**Story** (43 words): Elmore State Park is a state park located in Elmore, Vermont, United States. The park covers 755 acres, set between Lake Elmore and the summit of 2,608-foot Elmore Mountain. Some of its facilities were developed in the 1930s by the Civilian Conservation Corps.
 
-**Why it matters** (32 words): The park provides a home for a variety of marine life and coastal Pacific Northwest flora. Its undersea natural resources are protected as part of the National System of Marine Protected Areas.
+**Why it matters** (26 words): The park includes Lake Elmore and Elmore Mountain, and features an observation tower at its summit. It has hiking trails, a sandy beach, and a campground.
 
-## Fields Spring State Park (`wafieldsspring`)
+## Emerald Lake State Park (`vtemeraldlake`)
 
-**Story** (36 words): Fields Spring State Park is a public recreation area in southeastern Washington. It covers 828 acres and offers routes to the top of Puffer Butte with scenic views of the Wallowa Mountains and surrounding river basins.
+**Story** (38 words): Emerald Lake State Park is a state park in the town of Dorset, Vermont, United States. It is the home of Emerald Lake, which is named for its emerald color. The state park is 430 acres in size.
 
-**Why it matters** (28 words): The park provides routes to the top of Puffer Butte, offering scenic views of the Wallowa Mountains as well as the Grande Ronde River and Snake River basins.
+**Why it matters** (35 words): The state has designated 4 acres as the Emerald Lake Natural Area on a steep bank at the south end of the park. The old-growth forest here features hemlock, sugar maples and other hardwood species.
 
-## Fort Flagler State Park (`wafortflagler`)
+## Green River Reservoir State Park (`vtgreenriverreserv`)
 
-**Story** (49 words): Fort Flagler State Park occupies 1,451 acres at the northern end of Marrowstone Island in Washington. Established in 1897 as a Coast Artillery fort, it once guarded Admiralty Inlet alongside Fort Worden and Fort Casey. Today, the public recreation area features hiking and biking trails, campsites, and historical buildings.
+**Story** (36 words): Green River Reservoir State Park is an undeveloped 5,500-acre state park located in the towns of Hyde Park and Eden, Vermont. It features 27 remote campsites around the reservoir that can be reached only by boat.
 
-**Why it matters** (29 words): The fort was part of a military strategy where three fortresses created a triangle of fire with huge guns to guard Admiralty Inlet, the nautical entrance to Puget Sound.
+**Why it matters** (22 words): The park allows only low-impact recreational use on and around the reservoir. Activities include wildlife watching, camping, swimming, boating, fishing, and picnicking.
 

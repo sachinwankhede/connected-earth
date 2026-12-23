@@ -1,92 +1,92 @@
 # REVIEW-77.md
 
-## Watoga State Park (`wvwatoga`)
+## Babcock State Park (`wvbabcock`)
 
-**Story** (39 words): Watoga State Park is the largest of West Virginia's state parks, covering slightly over 10,100 acres near Seebert in Pocahontas County. Its name comes from the Cherokee word for starry waters, and it first opened on July 1, 1937.
+**Story** (48 words): Babcock State Park is a state park located along the New River Gorge on 4,127 acres wooded in Fayette County, West Virginia. It is located approximately 20 miles away from the New River Gorge Bridge. Located near the park headquarters, the Glade Creek Grist Mill is commonly photographed.
 
-**Why it matters** (27 words): The park is home to one of the darkest night skies of all of West Virginia State Parks and contains the 400-acre Fred E. Brooks Memorial Arboretum.
+**Why it matters** (36 words): The park provides a home for various species including the American black bear, white-tailed deer, and North American beaver. Animals in the park interact with local plants and each other as part of the natural ecosystem.
 
-## Bear River State Park (`wybearriver`)
+## Blackwater Falls State Park (`wvblackwaterfalls`)
 
-**Story** (43 words): Bear River State Park is a public recreation area straddling the Bear River on the east side of the city of Evanston, Wyoming. Established in 1991, the 324-acre state park offers wildlife viewing that includes a small herd of captive bison and elk.
+**Story** (48 words): Blackwater Falls State Park is located in the Allegheny Mountains of Tucker County, West Virginia, US. The centerpiece of the park is Blackwater Falls, a 62-foot cascade where the Blackwater River leaves Canaan Valley and enters Blackwater Canyon. It protects upland forest featuring red spruce and eastern hemlock.
 
-**Why it matters** (27 words): The state park is at the eastern terminus of the Bear River Greenway, a trail system developed by the city that connects the park with downtown Evanston.
+**Why it matters** (33 words): The park protects upland forest and provides habitat for various species including white-tailed deer and American black bears. Visitors can access the area through hiking trails and view the falls from scenic overlooks.
 
-## Boysen State Park (`wyboysen`)
+## Blennerhassett Island Historical State Park (`wvblennerhassettis`)
 
-**Story** (35 words): Boysen State Park covers more than 35,000 acres in Wyoming, USA, surrounding the Boysen Reservoir in Fremont County. Established in 1956, the public recreation area sits at the south end of the Owl Creek Mountains.
+**Story** (49 words): Blennerhassett Island Historical State Park is located on Blennerhassett Island, a small island in the Ohio River in Wood County, West Virginia, USA. The property was the site of a Palladian mansion owned by Harman Blennerhassett and his wife Margaret Agnew, and a detailed replica can now be toured.
 
-**Why it matters** (23 words): The park surrounds the Boysen Reservoir, which is an impoundment of the north-flowing Wind River at the mouth of the Wind River Canyon.
+**Why it matters** (27 words): The state park operates in conjunction with the Blennerhassett Museum of Regional History, which features exhibits focusing on the regional history of west and central West Virginia.
 
-## Buffalo Bill State Park (`wybuffalobill`)
+## Bluestone Lake State Park (`wvbluestonelake`)
 
-**Story** (41 words): Buffalo Bill State Park surrounds a reservoir formed by the Buffalo Bill Dam in Park County, Wyoming. Established in 1957, the public recreation area occupies the Shoshone Canyon portion of the Shoshone River in the Absaroka Range of the Rocky Mountains.
+**Story** (26 words): Bluestone Lake State Park is located in West Virginia, USA. Animals living near this location include the American black bear, white-tailed deer, and eastern gray squirrel.
 
-**Why it matters** (24 words): The park provides water for irrigation and downstream flood control, and its reservoir ecosystem supports various bird and plant species recorded in the area.
+**Why it matters** (15 words): Wildlife interactions recorded here include the American black bear eating red oak and white-tailed deer.
 
-## Curt Gowdy State Park (`wycurtgowdy`)
+## Cacapon Resort State Park (`wvcacaponresort`)
 
-**Story** (36 words): Curt Gowdy State Park is a public recreation area covering 3,395 acres in Wyoming, United States, established in 1971. The terrain consists of rolling hills and sharp granite outcroppings in the foothills of the Laramie Mountains.
+**Story** (33 words): Opened in 1933, the 6,115-acre Cacapon Resort State Park is located on the eastern slopes of Cacapon Mountain in Morgan County, West Virginia, USA. Panorama Overlook is the highest point in the park.
 
-**Why it matters** (18 words): Wildlife that can be found in the park include white-tailed deer, mule deer, moose, and American black bears.
+**Why it matters** (25 words): The park features New Deal Resources added to the National Register of Historic Places as the New Deal Resources in Cacapon State Park Historic District.
 
-## Fort Bridger (`wyfortbridger`)
+## Camp Creek State Park (`wvcampcreek`)
 
-**Story** (48 words): Fort Bridger was established in 1842 as a 19th-century fur trading outpost in Wyoming, USA. It later became a vital resupply point for wagon trains on the Oregon, California, and Mormon Trails. The site features old standing buildings including the Pony Express barn and the Mormon protective wall.
+**Story** (41 words): Camp Creek State Park is located in Mercer County, West Virginia, USA, and was created in 1987 by dividing a 550-acre area from Camp Creek State Forest. It features three campgrounds, picnic areas, and opportunities for fishing, hunting, and horseback riding.
 
-**Why it matters** (25 words): The site was established as a Wyoming Historical Landmark and Museum, and it hosts the Annual Fort Bridger Muzzle Loading Rendezvous every Labor Day weekend.
+**Why it matters** (21 words): The park shelters various species recorded nearby, including the white-tailed deer, Eastern Tiger Swallowtail, and plants such as coneflower and partridgeberry.
 
-## Fort Fred Steele State Historic Site (`wyfortfredsteele`)
+## Cass Scenic Railroad State Park (`wvcassscenicrailro`)
 
-**Story** (53 words): Fort Fred Steele State Historic Site is located in Wyoming, USA, where the railroad crossed the North Platte River in Carbon County, Wyoming. Built in 1868, the fort was established to protect the newly built Union Pacific Railroad from attacks by Native Americans during construction of the transcontinental railroad in the United States.
+**Story** (44 words): Cass Scenic Railroad State Park is located in Cass, Pocahontas County, West Virginia, USA. It includes the historic company town of Cass and a heritage railway founded in 1901. Visitors ride historic converted log cars pushed by geared logging locomotives up Back Allegheny Mountain.
 
-**Why it matters** (29 words): The fort was one of three forts built on the line, alongside Fort Sanders and Fort D.A. Russell. It provided both military protection and law enforcement for the region.
+**Why it matters** (29 words): The park preserves a piece of the history of the timber industry in West Virginia, featuring the former company town and rare locomotives maintained by a dedicated shop crew.
 
-## Fort Phil Kearny (`wyfortphilkearny`)
+## Cedar Creek State Park (`wvcedarcreek`)
 
-**Story** (37 words): Fort Phil Kearny was an outpost of the United States Army that existed in the late 1860s in present-day northeastern Wyoming along the Bozeman Trail. Construction began in 1866 under the direction of Colonel Henry B. Carrington.
+**Story** (30 words): Cedar Creek State Park is sited on 2,588 acres along Cedar Creek in Gilmer County, West Virginia. Two of the buildings at the park are historical restorations of pioneer days.
 
-**Why it matters** (38 words): Today, the fort and the nearby Fetterman and Wagon Box battle sites are maintained by the State of Wyoming as the Fort Phil Kearny State Historic Site, and the location was designated a National Historic Landmark in 1960.
+**Why it matters** (16 words): The park features historical buildings including a log cabin and the Pine Run One Room School.
 
-## Glendo Reservoir State Park (`wyglendoreservoir`)
+## Droop Mountain Battlefield State Park (`wvdroopmountainbat`)
 
-**Story** (21 words): Glendo Reservoir State Park is located in Wyoming, USA. Animals such as the mule deer, pronghorn, and Canada goose live there.
+**Story** (46 words): Droop Mountain Battlefield State Park in Pocahontas County, West Virginia, was dedicated on July 4, 1928, as the first state park in West Virginia. It was the site of the Battle of Droop Mountain, the last major battle of the American Civil War in the state.
 
-**Why it matters** (15 words): The park provides a home for various species like the American goldfinch and the raccoon.
+**Why it matters** (23 words): The park is near Beartown State Park and Watoga State Park and was placed on the National Register of Historic Places in 1970.
 
-## Guernsey Reservoir State Park (`wyguernseyreservoi`)
+## Holly River State Park (`wvhollyriver`)
 
-**Story** (24 words): Guernsey Reservoir State Park is located in Wyoming, USA. It is home to various species such as the common sunflower, American goldfinch, and coyote.
+**Story** (48 words): Holly River State Park is a state park located in Webster County, West Virginia. Situated on the Left Fork of the Holly River near the town of Hacker Valley, it is the second largest park in the West Virginia state park system with a total of 8,294 acres.
 
-**Why it matters** (23 words): The park provides a habitat for recorded species where animals like the American goldfinch eat common sunflowers and coyotes prey on gopher snakes.
+**Why it matters** (30 words): The park provides a natural habitat for species such as the white-tailed deer and large white trillium, and it connects with other local streams and forest areas in West Virginia.
 
-## Hawk Springs State Recreation Area (`wyhawksprings`)
+## Little Beaver State Park (`wvlittlebeaver`)
 
-**Story** (31 words): Hawk Springs State Recreation Area is a public recreation area on Hawk Springs Reservoir in Goshen County, Wyoming. The state park occupies fifty-nine acres of land on the reservoir's western shore.
+**Story** (47 words): Little Beaver State Park is a state park in Raleigh County, West Virginia, located near Beckley and sitting on the shores of 18-acre Little Beaver Lake. The park includes a historic dam built between 1938 and 1942 that is listed on the National Register of Historic Places.
 
-**Why it matters** (26 words): The reservoir is home to a great blue heron rookery, accessible by boat. Other area waterfowl include blue-winged and green-winged teals, gadwalls, wood ducks, and pintails.
+**Why it matters** (23 words): The park features a historic dam that was built as a federally supported project of the Works Progress Administration and Civilian Conservation Corps.
 
-## Hot Springs State Park (`wyhotsprings`)
+## Lost River State Park (`wvlostriver`)
 
-**Story** (50 words): Hot Springs State Park is a public recreation area in Thermopolis, Wyoming, known for its hot springs. A small herd of bison was established in 1916 and maintained at 15 animals. The park features a suspension foot bridge across the Big Horn River and terraces made of naturally forming travertine.
+**Story** (39 words): Lost River State Park is a state park located in Hardy County, West Virginia near the community of Mathias. The park encompasses 3,712 acres and features a selection of twenty-six vacation cabins, hiking trails, horses, and a swimming pool.
 
-**Why it matters** (30 words): Designated as the State Bison Herd, the bison are maintained according to the carrying capacity of the pasture. The petroglyph site at Legend Rock is also part of the park.
+**Why it matters** (22 words): The park includes the historic Lighthorse Harry Lee Cabin built around 1800, which is listed on the National Register of Historic Places.
 
-## Independence Rock (`wyindependencerock`)
+## North Bend State Park (`wvnorthbend`)
 
-**Story** (52 words): Independence Rock is a large granite rock approximately 130 feet high, 1,900 feet long, and 850 feet wide, located in southwestern Natrona County, Wyoming, United States. It is an isolated peak at the southeast end of the Granite Mountains in the high plateau region of central Wyoming, adjacent to the Sweetwater River.
+**Story** (58 words): North Bend State Park sits on 2,459 acres along the North Fork of the Hughes River in Ritchie County near Harrisville, West Virginia. The park is named after the sharp bend in the river that formed three sides of the original park boundary, and it includes a 72-mile hiking and biking corridor called the North Bend Rail Trail.
 
-**Why it matters** (27 words): During the middle of the 19th century, it formed a prominent and well-known landmark on the Oregon, Mormon, and California emigrant trails where travelers carved their names.
+**Why it matters** (26 words): A new 305 acre lake was recently added to the park, which also features a handicapped fishing pier and an Extra Mile Trail suitable for wheelchairs.
 
-## Keyhole Reservoir State Park (`wykeyholereservoir`)
+## Pipestem Resort State Park (`wvpipestemresort`)
 
-**Story** (23 words): Keyhole Reservoir State Park is located in Wyoming, USA. It is home to wildlife species including the pronghorn, mule deer, and Canada goose.
+**Story** (38 words): Pipestem Resort State Park is a 4,050-acre state park located in southern West Virginia, on the border between Mercer and Summers counties. It sits in the gorge of the Bluestone River and officially opened on Memorial Day 1970.
 
-**Why it matters** (18 words): The park provides a natural habitat where animals such as the mallard feed on alfalfa and black medick.
+**Why it matters** (17 words): The park features a nature center with displays of native plants and animals that offers nature programs.
 
-## Names Hill (`wynameshill`)
+## Stonewall Resort State Park (`wvstonewallresort`)
 
-**Story** (47 words): Names Hill is a bluff located on the bank of the Green River in the U.S. state of Wyoming. Travelers on the Oregon and California trails carved their names into the rock. The site was listed on the National Register of Historic Places on April 16, 1969.
+**Story** (57 words): Stonewall Jackson Lake State Park is a state park along the shores of Stonewall Jackson Lake in the U.S. state of West Virginia. The original park was completed in 1990 and consisted of a campground, marina, multi-purpose building, and park offices. For marketing purposes, the resort is referred to as Stonewall Resort and Stonewall Resort State Park.
 
-**Why it matters** (21 words): It is one of three notable recording areas along the emigrant trails in Wyoming along with Register Cliff and Independence Rock.
+**Why it matters** (19 words): The park provides fishing and boating in Stonewall Jackson Lake, which is an impoundment on the West Fork River.
 

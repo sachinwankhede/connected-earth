@@ -1,92 +1,92 @@
 # REVIEW-66.md
 
-## Wheeler National Wildlife Refuge (`uswheelernationalwildlif`)
+## Silvio O. Conte National Fish And Wildlife Refuge (`ussilvioocontenationalfi`)
 
-**Story** (43 words): Wheeler National Wildlife Refuge is a 35,000-acre national wildlife refuge located along the Tennessee River near Decatur, Alabama. Established in 1938 by executive order of President Franklin D. Roosevelt, it was the first national wildlife refuge to be overlain on a multipurpose reservoir.
+**Story** (32 words): Silvio O. Conte National Fish And Wildlife Refuge is located in Connecticut, Massachusetts, New Hampshire, and Vermont, USA. It is home to animals like the moose, American black bear, and snowshoe hare.
 
-**Why it matters** (36 words): The area was established to provide a habitat for wintering and migrating birds in the Eastern United States. It provides a home for Alabama's largest duck population and its only significant concentration of wintering Canada geese.
+**Why it matters** (15 words): The refuge shelters many wild species such as the North American beaver and white-tailed deer.
 
-## Whiskeytown-Shasta-Trinity National Recreation Area (`uswhiskeytownshastatrini`)
+## Sleeping Bear Dunes National Lakeshore (`ussleepingbeardunesnatio`)
 
-**Story** (57 words): The Whiskeytown–Shasta–Trinity National Recreation Area is located in northern California and was authorized in 1965 by the United States Congress. It spans a total of 246,087 acres and is divided into the Shasta, Trinity, and Whiskeytown Units, which encompass large reservoirs and surrounding natural features. Plant communities include riparian areas, chaparral, grasslands, woodlands, and mixed evergreen forests.
+**Story** (46 words): Sleeping Bear Dunes National Lakeshore is located in the northwestern Lower Peninsula of Michigan, within Benzie and Leelanau counties. The park preserves 71,199 acres along a 35-mile stretch of Lake Michigan's eastern coastline. It is known for its dune formations, forests, beaches, and ancient glacial phenomena.
 
-**Why it matters** (30 words): The recreation area offers wildlife viewing opportunities that include over sixty pairs of osprey, thirty pairs of nesting bald eagles, resident and migrating birds, and populations of deer and bears.
+**Why it matters** (31 words): The landscape was formed approximately 10,000 to 14,000 years ago during the Wisconsin glaciation. A section of the park was named the Sleeping Bear Dunes Wilderness by the United States Congress.
 
-## White River National Forest (`uswhiterivernationalfore`)
+## Stillwater National Wildlife Refuge (`usstillwaternationalwild`)
 
-**Story** (39 words): White River National Forest is a National Forest in northwest Colorado. It contains 2,285,970 acres and is named after the White River that passes through its northern section. It is the most visited National Forest in the United States.
+**Story** (37 words): Stillwater National Wildlife Refuge is a National Wildlife Refuge of the United States in Nevada. Established in 1949, it encompasses 79,570 acres in the Lahontan Valley. The area is well known for its rich and diverse wetlands.
 
-**Why it matters** (27 words): The forest provides significant habitat for deer, elk, mountain sheep, mountain goat, bear, mountain lion, bobcat, lynx, moose, raptors, waterfowl, trout and many other species of wildlife.
+**Why it matters** (30 words): The Stillwater wetlands are designated a site of international importance because hundreds of thousands of shorebirds pass through during migration. More than 280 species have been sighted in the area.
 
-## Wichita Mountains Wildlife Refuge (`uswichitamountainswildli`)
+## Sunkhaze Meadows National Wildlife Refuge (`ussunkhazemeadowsnationa`)
 
-**Story** (47 words): Wichita Mountains Wildlife Refuge is located in southwestern Oklahoma near Lawton. Measuring about 59,020 acres, it has protected unique wildlife habitats since 1901 and is the oldest managed wildlife facility in the United States Fish and Wildlife Service system. The refuge hosts a great diversity of species.
+**Story** (29 words): Sunkhaze Meadows National Wildlife Refuge is located in Maine, USA, covering 11,435 acres. Established in 1988, it protects the second-largest peatland in Maine and is bisected by Sunkhaze Stream.
 
-**Why it matters** (23 words): The refuge was important in saving the American buffalo from extinction. It is also one of the remaining homes of the black-capped vireo.
+**Why it matters** (30 words): The refuge protects a wetland complex that provides important habitat for many wildlife species, including plants, birds, mollusks, and invertebrates listed as endangered or threatened by the State of Maine.
 
-## Willamette National Forest (`uswillamettenationalfore`)
+## Talladega National Forest (`ustalladeganationalfores`)
 
-**Story** (55 words): The Willamette National Forest is located in the central portion of the Cascade Range of the U.S. state of Oregon. It comprises 1,678,031 acres and features seven major mountain peaks and old-growth forests. The forest is home to over 300 species of fish and wildlife, including the northern spotted owl, bald eagle, and black bear.
+**Story** (47 words): The Talladega National Forest is located in the U.S. state of Alabama and covers 392,567 acres at the southern edge of the Appalachian Mountains. Pine forest regrowth now hosts a diverse ecosystem, and the tiny Cheaha Wilderness preserves a portion of this natural wealth on Talladega Mountain.
 
-**Why it matters** (34 words): The forest is central to the famous controversy between the logging industry and the endangered species status of the northern spotted owl. It also provides high-quality drinking water to Eugene, Salem, Corvallis, and Albany.
+**Why it matters** (32 words): This forest is home to several threatened, endangered, and sensitive species including the seepage salamander, eastern spotted skunk, and the red-cockaded woodpecker. The critically endangered American Chestnut has also been found here.
 
-## Willapa National Wildlife Refuge (`uswillapanationalwildlif`)
+## Tamarac National Wildlife Refuge (`ustamaracnationalwildlif`)
 
-**Story** (43 words): Willapa National Wildlife Refuge is located on the shores of Willapa Bay in Washington, United States. It comprises 11,000 acres of sand dunes, beaches, mudflats, grasslands, marshes, and coniferous forest. The refuge is home to Roosevelt elk, black bear, shorebirds, and spawning salmon.
+**Story** (45 words): Tamarac National Wildlife Refuge is a National Wildlife Refuge of the United States. It lies in the glacial lake country of northwestern Minnesota in Becker County. Established in 1938, it covers 42,724 acres and features rolling forested hills, lakes, rivers, marshes, bogs, and shrub swamps.
 
-**Why it matters** (37 words): The refuge preserves many unique ecosystems including salt marshes, muddy tideflats, rain drenched old growth forests, and coastal dunes. It is home to several threatened and endangered species including the snowy plover, marbled murrelets, and brown pelican.
+**Why it matters** (40 words): The refuge lies in the heart of one of the most diverse vegetative transition zones in North America, where northern hardwood forests, coniferous forests and the tallgrass prairie converge. This diversity brings a wealth of both woodland and prairie wildlife.
 
-## William B. Bankhead National Forest (`uswilliambbankheadnation`)
+## Tensas River National Wildlife Refuge (`ustensasrivernationalwil`)
 
-**Story** (45 words): The William B. Bankhead National Forest is located in northwestern Alabama, around the town of Double Springs, and covers 181,230 acres. Known as the land of a thousand waterfalls, this national forest is home to Alabama's only National Wild and Scenic River, the Sipsey Fork.
+**Story** (43 words): The Tensas River National Wildlife Refuge is a protected wildlife area located in northeastern Louisiana, USA, established in 1980 by Congress. It is situated in the upper basin of the Tensas River and features concentrations of ducks, geese, raptors, wading birds, and shorebirds.
 
-**Why it matters** (31 words): Within the forest lies the Sipsey Wilderness, which hosts a host of wildlife, swift streams, limestone bluffs, and waterfalls, and the forest also surrounds the western portion of Lewis Smith Lake.
+**Why it matters** (24 words): The refuge is the last documented home of the ivory-billed woodpecker and has one of the last concentrations of the threatened Louisiana black bear.
 
-## Wupatki National Monument (`uswupatkinationalmonumen`)
+## Thunder Basin National Grassland (`usthunderbasinnationalgr`)
 
-**Story** (31 words): Wupatki National Monument is located in north-central Arizona, near Flagstaff. Established in 1924, it spans 35,422 acres and is rich in Native American archaeological sites built by the Ancient Pueblo People.
+**Story** (53 words): Thunder Basin National Grassland is located in northeastern Wyoming in the Powder River Basin between the Big Horn Mountains and the Black Hills. The Grassland ranges in elevation from 3,600 to 5,200 feet and features a semi-arid climate. It is home to over 100 species of birds, large herbivores, small mammals, and predators.
 
-**Why it matters** (20 words): The monument is administered by the National Park Service in close conjunction with the nearby Sunset Crater Volcano National Monument.
+**Why it matters** (37 words): Thunder Basin National Grassland is found along the transition zone between the Great Plains to the east and the sagebrush steppe to the west. Active black-tailed prairie dog colonies support breeding habitat for the imperiled mountain plover.
 
-## Antelope Island State Park (`utantelopeisland`)
+## Tonto National Forest (`ustontonationalforest`)
 
-**Story** (43 words): Antelope Island State Park is located in Utah, USA, and is protected as the largest of ten islands within the Great Salt Lake. Covering an area of 42 square miles, it holds populations of pronghorn, bighorn sheep, American bison, and millions of waterfowl.
+**Story** (44 words): The Tonto National Forest is located in Arizona, USA, and encompasses 2,873,200 acres. It is the largest of the six national forests in Arizona and the ninth largest in the United States. Its scenery ranges from the Sonoran Desert to the ponderosa pine forests.
 
-**Why it matters** (23 words): The park houses the Antelope Island bison herd, which has proven to be a valuable genetic pool for bison breeding and conservation purposes.
+**Why it matters** (22 words): The Tonto National Forest provides a home for many wildlife species, including bald eagles, New Mexico black bears, and American peregrine falcons.
 
-## Coral Pink Sand Dunes State Park (`utcoralpinksanddun`)
+## Tonto National Monument (`ustontonationalmonument`)
 
-**Story** (47 words): Coral Pink Sand Dunes State Park is a state park in southwestern Utah, United States. Established as a Utah state park in 1963, the dunes are estimated to be between 10,000 and 15,000 years old. The park features uniquely pink-hued sand dunes located beside red sandstone cliffs.
+**Story** (43 words): Tonto National Monument is located in the Superstition Mountains, in Gila County of central Arizona. It lies on the northeastern edge of the Sonoran Desert ecoregion, featuring well-preserved cliff dwellings occupied by the Salado culture during the 13th, 14th, and early 15th centuries.
 
-**Why it matters** (36 words): The Coral Pink Sand Dunes tiger beetle is endemic to the dunes, being found nowhere else in the world. The park also contains most of the remaining individuals of the rare plant known as Welsh's milkweed.
+**Why it matters** (31 words): The area includes a lush riparian area supported by the Salt River and is surrounded by the Tonto National Forest, serving as a home for native animals and characteristic saguaro cacti.
 
-## Dead Horse Point State Park (`utdeadhorsepoint`)
+## Tule Springs Fossil Beds National Monument (`ustulespringsfossilbedsn`)
 
-**Story** (42 words): Dead Horse Point State Park is located in San Juan County, Utah in the United States, featuring a dramatic overlook of the Colorado River and Canyonlands National Park. Opening to the public in 1959, the park covers 5,362 acres of high desert.
+**Story** (31 words): Tule Springs Fossil Beds National Monument is a United States National Monument near Las Vegas, Clark County, Nevada. Established in 2014, it covers 22,650 acres and protects Ice Age paleontological discoveries.
 
-**Why it matters** (30 words): The plants and animals of the park have adapted to a land of scarce water and extreme temperatures, growing slowly and featuring small leaves with waxy coatings to reduce evaporation.
+**Why it matters** (27 words): The monument protects part of the Tule Springs in the Upper Las Vegas Wash area, which also includes several patches of the rare Las Vegas bear poppy.
 
-## Deer Creek State Park (`utdeercreek`)
+## Upper Mississippi River National Wildlife And Fish Refuge (`usuppermississippirivern`)
 
-**Story** (44 words): Deer Creek State Park features the large Deer Creek Dam and Reservoir in western Wasatch County, Utah, United States. Established as a state park in 1971, the 3,260-acre park is located near the town of Charleston in the southwest corner of the Heber Valley.
+**Story** (36 words): The Upper Mississippi River National Wildlife And Fish Refuge is located in Iowa, Illinois, Minnesota, and Wisconsin, USA. It is home to wildlife species such as the bald eagle, the monarch butterfly, and the eastern cottontail.
 
-**Why it matters** (27 words): Deer Creek Reservoir became a significant part of the Provo River Project after being approved by the United States Congress in 1935 to help alleviate water shortages.
+**Why it matters** (24 words): The refuge shelters numerous native species like the monarch butterfly and the bald eagle, which interact with local plants and animals within the area.
 
-## East Canyon State Park (`uteastcanyon`)
+## Upper Souris National Wildlife Refuge (`usuppersourisnationalwil`)
 
-**Story** (39 words): East Canyon State Park is a state park of Utah, United States, featuring a 680-acre reservoir. The park is located northeast of Salt Lake City in Morgan County, Utah, in a narrow-walled canyon at an elevation of 5,700 feet.
+**Story** (28 words): Upper Souris National Wildlife Refuge is located in North Dakota, USA. Established in 1935, the refuge covers 32,092 acres and straddles 35 miles of the Souris River valley.
 
-**Why it matters** (23 words): The reservoir is fed by East Canyon Creek and is part of the Weber Basin Project. It was constructed between 1964 and 1966.
+**Why it matters** (27 words): The American Bird Conservancy has designated the refuge as a Globally Important Bird Area, and Lake Darling is designated as critical habitat for the endangered piping plover.
 
-## Escalante State Park (`utescalante`)
+## Uwharrie National Forest (`usuwharrienationalforest`)
 
-**Story** (24 words): Escalante State Park is located in Utah, USA. Species found in the park include the Utah juniper, Pinyon pine, Mule deer, and Black-tailed jackrabbit.
+**Story** (40 words): Uwharrie National Forest sits atop the ancient Uwharrie Mountains in south central North Carolina. Covering an area of 50,645 acres, it is the smallest of the four National Forests in North Carolina. The area includes the 5,025-acre Birkhead Mountains Wilderness.
 
-**Why it matters** (19 words): The park provides a habitat where species such as the rock squirrel eat the Utah juniper and Pinyon pine.
+**Why it matters** (27 words): The forest lies within the Southeastern mixed forests ecoregion and supports mixed forests of pine and oak. Land was first purchased by the Federal government in 1931.
 
-## Fremont Indian State Park and Museum (`utfremontindian`)
+## Valentine National Wildlife Refuge (`usvalentinenationalwildl`)
 
-**Story** (41 words): Fremont Indian State Park and Museum is a state park located in Sevier County, Utah in the Clear Creek Canyon. The site was discovered during the construction of Interstate 70, and thousands of artifacts have been excavated from the ancient village.
+**Story** (48 words): Valentine National Wildlife Refuge is located in the U.S. state of Nebraska and includes 19,131 acres. Numerous lakes and ponds are located on the refuge, fed by underground seeps and springs. Coyote, blanding's turtle, prairie grouse, white-tailed and Mule deer are commonly found by visitors in this refuge.
 
-**Why it matters** (21 words): The park interprets archaeological remains of the Fremont culture. The Fremont Indians were agriculturalists who lived from about 400 to 1300.
+**Why it matters** (20 words): The refuge protects a portion of the largest remaining area of tall and mid grass prairie in the United States.
 

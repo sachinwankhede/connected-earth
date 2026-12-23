@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Panola Mountain is a 100-acre granite monadnock located in Rockdale County, Georgia. Its peak reaches 946 feet above sea level, rising 260 feet above the South River.",
+ "matters": "Due to its delicate ecological features, Panola Mountain was designated a National Natural Landmark on December 16, 1980.",
+ "id": "gapanolamountain",
+ "name": "Panola Mountain State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2855,
+  "candidatesTokenCount": 38,
+  "totalTokenCount": 2893,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2855
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:36:48+00:00"
+}

@@ -1,0 +1,21 @@
+{
+ "story": "Buck's Pocket State Park is known for the sweeping views of its rugged landscape provided from the heights of Point Rock. Located in Alabama, USA, it occupies 2,000 acres surrounding a natural pocket of the Appalachian Mountain chain.",
+ "matters": "The park surrounds a natural pocket along South Sauty Creek, an upstream tributary on the east side of Guntersville Lake.",
+ "id": "albuckspocket",
+ "name": "Buck's Pocket State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2106,
+  "candidatesTokenCount": 90,
+  "totalTokenCount": 2196,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2106
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:23:25+00:00"
+}

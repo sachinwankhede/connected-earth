@@ -1,5 +1,29 @@
 # REVIEW-06.md
 
+## Big Basin Redwoods State Park (`cabigbasinredwoods`)
+
+**Story** (39 words): Big Basin Redwoods State Park is located in California, USA, in Santa Cruz County. Established in 1902, it is California's oldest state park. It is home to the largest continuous stand of ancient coast redwoods south of San Francisco.
+
+**Why it matters** (21 words): The park is part of the Northern California coastal forests ecoregion and contains old-growth forest recognized by the Old-Growth Forest Network.
+
+## Calaveras Big Trees State Park (`cacalaverasbigtree`)
+
+**Story** (42 words): Calaveras Big Trees State Park encompasses 6,498 acres in California, United States, located in Calaveras and Tuolumne counties. Preserving two groves of giant sequoia trees, it features the North Grove and the South Grove. Part of the natural area is old-growth forest.
+
+**Why it matters** (23 words): The park is home to the most northern grove of Giant Sequoia in the state and is recognized by the Old-Growth Forest Network.
+
+## Chino Hills State Park (`cachinohills`)
+
+**Story** (45 words): Chino Hills State Park is located in California, in the United States, within the foothills of the Santa Ana Mountains. Established in 1981, it spans 14,173 acres and features rolling grassy hills, oaks, and sycamores. Visitors can explore trails through woodlands, sage scrub, and grasslands.
+
+**Why it matters** (39 words): The park is a critical link in the Chino–Puente Hills wildlife corridor and serves as a major botanical habitat reserve. It is vitally important as a refuge and a link between natural habitat areas for resident and migrating wildlife.
+
+## Cuyamaca Rancho State Park (`cacuyamacarancho`)
+
+**Story** (38 words): Cuyamaca Rancho State Park covers 26,000 acres of pine, fir, and oak forests in inland San Diego County, California, United States. It features meadows, creeks, streams, and Cuyamaca Peak, which is the second-highest point in San Diego County.
+
+**Why it matters** (25 words): The park is situated near the southernmost reaches of the Cleveland National Forest, as well as the Cuyamaca and Laguna Mountains of the Peninsular Ranges.
+
 ## Del Norte Coast Redwoods State Park (`cadelnortecoastred`)
 
 **Story** (40 words): Del Norte Coast Redwoods State Park is a forest located in California, United States. Originally established in 1925, the park is now 126.5 km2 and includes miles of wild Pacific coastline. It is about half old-growth forest of coast redwoods.
@@ -65,28 +89,4 @@
 **Story** (41 words): Pacheco State Park is a forest located in California, USA, containing 6,890 acres in the Diablo Range. It is known for its vistas of the Central Valley and the Santa Clara Valley, and features impressive displays of colorful wildflowers in spring.
 
 **Why it matters** (31 words): Wildlife in the park includes tule elk, deer, bobcat, coyote, fox, golden eagles, and several varieties of hawks. Park land is also used for cattle grazing during the winter and spring.
-
-## Point Mugu State Park (`capointmugu`)
-
-**Story** (46 words): Point Mugu State Park is located in the Santa Monica Mountains National Recreation Area in Southern California. It features oceanfront beaches, chaparral-covered mountains, and two major canyons with seasonal rivers. The park adjoins Mugu Lagoon, which is a protected area within Naval Air Station Point Mugu.
-
-**Why it matters** (25 words): The western terminus of the Backbone Trail, a multi-use long-distance trail extending nearly 70 miles across the Santa Monica Mountains, is located in the park.
-
-## Prairie Creek Redwoods State Park (`caprairiecreekredw`)
-
-**Story** (35 words): Prairie Creek Redwoods State Park is a coastal sanctuary in California for old-growth Coast Redwood trees. Created in 1923, the 57-square-kilometre park is home to Roosevelt elk, the tailed frog, and several species of salmon.
-
-**Why it matters** (36 words): The park is jointly managed as part of the Redwood National and State Parks, which has been collectively designated as a World Heritage Site and forms a part of the California Coast Ranges International Biosphere Reserve.
-
-## Red Rock Canyon State Park (`caredrockcanyon`)
-
-**Story** (26 words): Red Rock Canyon State Park is a forest located in California, USA, specifically in Kern County, California. It shelters species such as the oneseedjuniper and elk.
-
-**Why it matters** (22 words): The park provides a habitat for recorded species within the USA and belongs to a wider region with various canyons and parks.
-
-## Silver Strand State Beach (`casilverstrandstat`)
-
-**Story** (34 words): Silver Strand State Beach is located in California, USA, in San Diego County. It features a coastline trimmed with silver shells and is a popular recreational destination for camping, fishing, swimming, surfing, and volleyball.
-
-**Why it matters** (19 words): Together with the Point Loma peninsula, Silver Strand shelters and defines San Diego Bay, connecting Coronado with Imperial Beach.
 

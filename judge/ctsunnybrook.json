@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Sunnybrook State Park is a public recreation area encompassing 464 acres in Torrington, Connecticut. Opened in 1970, it offers hiking, picnicking, hunting, and fishing along the East Branch Naugatuck River.",
+ "matters": "The state park serves as the southwestern terminus for the blue-blazed John Muir Trail, which crosses Paugnut State Forest to the loop trail at Burr Pond State Park.",
+ "id": "ctsunnybrook",
+ "name": "Sunnybrook State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1995,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2041,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1995
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:35:43+00:00"
+}

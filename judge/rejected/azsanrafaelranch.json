@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the Red-tailed Hawk preys on the American Kestrel and Raccoon, which is technically supported by the data, but the phrasing is unsuited to children."
+ ],
+ "reason": "While the feeding links are supported by the source, describing a Red-tailed Hawk preying on a Raccoon is too graphic for a children-friendly nature atlas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "San Rafael Ranch Natural Area is located in Arizona, USA. Species recorded here include the Mourning Dove, Savannah Sparrow, Western harvest mouse, American Kestrel, Raccoon, Red-tailed Hawk, Bobcat, and Coyote.",
+ "matters": "The area supports various species whose interactions are recorded, such as the Red-tailed Hawk preying on the Mourning Dove, Western harvest mouse, American Kestrel, and Raccoon.",
+ "id": "azsanrafaelranch",
+ "name": "San Rafael Ranch Natural Area",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2197,
+  "candidatesTokenCount": 99,
+  "totalTokenCount": 2296,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2197
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:33:58+00:00",
+ "rejected": "The text claims the Red-tailed Hawk preys on the American Kestrel and Raccoon, which is technically supported by the data, but the phrasing is unsuited to children."
+}

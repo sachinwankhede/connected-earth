@@ -1,92 +1,92 @@
 # REVIEW-39.md
 
-## Franconia Notch State Park (`nhfranconianotch`)
+## Little Missouri State Park (`ndlittlemissouri`)
 
-**Story** (53 words): Franconia Notch State Park is a public recreation area and nature preserve in New Hampshire, United States. It straddles eight miles of Interstate 93 as it passes through a mountain pass between the Kinsman Range and Franconia Range in the White Mountains. Eagle Cliffs are named for the eagles that sometimes roost there.
+**Story** (31 words): Little Missouri State Park is a public recreation area covering over 6,000 acres in North Dakota, USA. Much of the state park consists of badlands terrain that is accessible by trail.
 
-**Why it matters** (25 words): The park features Eagle Cliffs where eagles sometimes roost, and it connects to nearby mountain trails including the Franconia Ridge Trail and the Appalachian Trail.
+**Why it matters** (16 words): The park offers more than 45 miles of trails and campgrounds for hiking and equestrian use.
 
-## Greenfield State Park (`nhgreenfield`)
+## Myron Atkinson Park (`ndmyronatkinson`)
 
-**Story** (33 words): Greenfield State Park is a public recreation area covering 400 acres in Greenfield, New Hampshire, USA. The park features ponds, bogs, and a forest that extends to the shore of undeveloped Otter Lake.
+**Story** (25 words): Myron Atkinson Park is located in North Dakota, USA. It is home to living species such as the House Sparrow, Black-capped Chickadee, and Fox squirrel.
 
-**Why it matters** (19 words): The park provides a natural habitat supporting various species such as the Black-capped Chickadee, Mallard, and American red squirrel.
+**Why it matters** (15 words): The park shelters various wildlife species and plants, including the Common sunflower and Ashly goldenrod.
 
-## Hampton Beach State Park (`nhhamptonbeach`)
+## Pioneer State Library Park (`ndpioneerstatelibr`)
 
-**Story** (40 words): Hampton Beach State Park is a 50-acre state park in the community of Hampton Beach, New Hampshire, United States. It is located on the southeastern edge of New Hampshire on a peninsula where the Hampton River meets the Atlantic Ocean.
+**Story** (25 words): Pioneer State Library Park is located in North Dakota, USA. It is home to various species including the American Robin, House Sparrow, and Fox squirrel.
 
-**Why it matters** (25 words): The park features a large beach and provides a setting where species such as the Monarch butterfly eat plants like Groundsel tree and White Clover.
+**Why it matters** (22 words): The park supports local wildlife interactions, such as the Black-capped Chickadee eating Common sunflower and the Hunt Bumble Bee eating Spear Thistle.
 
-## Jericho Mountain State Park (`nhjerichomountain`)
+## Turtle River State Park (`ndturtleriver`)
 
-**Story** (54 words): Jericho Mountain State Park is located in the White Mountains in Berlin, New Hampshire, United States. Created in 2005, the park was formed with the acquisition of two properties including a city park centered on Jericho Lake and a private property to the south. It offers trail riding, camping, swimming, fishing, canoeing, and picnicking.
+**Story** (43 words): Turtle River State Park is a public recreation area occupying 775 acres on the Turtle River, two miles north of the community of Arvilla in Grand Forks County, North Dakota. Established in 1934, the state park saw development by the Civilian Conservation Corps.
 
-**Why it matters** (22 words): The park contains fifty to sixty miles of ATV trails and is the only major state-owned ATV riding area in New Hampshire.
+**Why it matters** (18 words): The park provides a public recreation area where activities include camping, cross-country skiing, fishing, hiking, and mountain biking.
 
-## Manchester-Portsmouth RR Bed (`nhmanchesterportsm`)
+## Chadron State Park (`nechadron`)
 
-**Story** (25 words): Manchester-Portsmouth RR Bed is located in New Hampshire, USA. It is a place where species like the Cardinalflower, Common Milkweed, and Black-capped Chickadee are found.
+**Story** (41 words): Chadron State Park is a public recreation area located in Nebraska, USA, in the northwestern portion of the state. Opened in 1921, it is Nebraska's oldest state park. The park includes a portion of the Pine Ridge escarpment and Chadron Creek.
 
-**Why it matters** (19 words): It matters because it hosts recorded species interactions, such as the Common Eastern Bumble Bee eating the Narrow-leaf Mountain-mint.
+**Why it matters** (31 words): The park is wooded with ponderosa pine throughout and cottonwood trees near the creek and lagoon. It includes a portion of the Pine Ridge escarpment and provides habitat for various species.
 
-## Miller State Park (`nhmiller`)
+## Eugene T. Mahoney State Park (`neeugenetmahoney`)
 
-**Story** (26 words): Miller State Park is the oldest state-run park in New Hampshire, USA. Established in 1891, the 533-acre park is centered on Pack Monadnock, a 2,290-foot mountain.
+**Story** (35 words): Eugene T. Mahoney State Park is a public recreation area located on the Platte River in Nebraska, USA, near Ashland. Opened in 1991, the park features a 70-foot observation tower overlooking the Platte River Valley.
 
-**Why it matters** (20 words): The mountain is home to the Pack Monadnock Raptor Observatory, which draws regional birdwatchers who observe the autumn hawk migration.
+**Why it matters** (19 words): The park provides habitat and feeding interactions for species such as the Northern Cardinal, American Robin, and Eastern cottontail.
 
-## Northwood Meadows State Park (`nhnorthwoodmeadows`)
+## Indian Cave State Park (`neindiancave`)
 
-**Story** (33 words): Northwood Meadows State Park covers 674.5 acres in the town of Northwood, New Hampshire. The state purchased the land in 1990. The wooded park features a vast wetlands area containing Burtt Wildlife Pond.
+**Story** (45 words): Indian Cave State Park is a public recreation and historic preservation area covering nearly 3,400 acres along the Missouri River in southeast Nebraska. The state park preserves a cave with prehistoric petroglyphs as well as the partially reconstructed village of St. Deroin established in 1853.
 
-**Why it matters** (26 words): The park abuts the Forest Peters Wildlife Management Area. It includes a pond created by a dammed brook where animals like the North American beaver live.
+**Why it matters** (28 words): The state park preserves a cave with prehistoric petroglyphs that are believed to be several thousand years old. It also includes part of the former Nemaha Half-Breed Reservation.
 
-## Pawtuckaway State Park (`nhpawtuckaway`)
+## Niobrara State Park (`neniobrara`)
 
-**Story** (50 words): Pawtuckaway State Park is a 5,500-acre preserve in New Hampshire, United States, named for Pawtuckaway Lake and the Pawtuckaway Mountains. It features ancient volcanic ring dikes dating from 130 to 110 million years ago and extends from the west shore of the lake to the west side of the mountains.
+**Story** (45 words): Niobrara State Park is located in the northeast corner of Nebraska at the confluence of the Missouri and Niobrara rivers. The present-day site opened in 1987 after the purchase of 1,231 acres of higher land. White-tailed deer and wild turkeys roam the park by day.
 
-**Why it matters** (18 words): The park lies within the Northeastern coastal forests ecoregion. Its level is managed for recreational and environmental uses.
+**Why it matters** (19 words): The park includes the Niobrara River Bridge, a decommissioned railroad bridge listed on the National Register of Historic Places.
 
-## Pillsbury State Park (`nhpillsbury`)
+## Platte River State Park (`neplatteriver`)
 
-**Story** (44 words): Pillsbury State Park is a state park located mainly in Washington and partially in Goshen, New Hampshire, in the United States. It is home to the headwaters of the Ashuelot River and contains one of the more rustic campgrounds in the state park system.
+**Story** (45 words): Platte River State Park is a public recreation area encompassing 453 acres on the southern bluffs of the Platte River two miles west of Louisville, Nebraska. Created on August 13, 1982, the state park has a relatively steep, rolling topography with much of it forested.
 
-**Why it matters** (11 words): Hiking trails connect the park to the 51-mile-long Monadnock-Sunapee Greenway trail.
+**Why it matters** (24 words): The state park is part of the Platte River Valley, where improvements have been announced to upgrade visitor experiences at four public recreation areas.
 
-## Pisgah State Park (`nhpisgah`)
+## Ponca State Park (`neponca`)
 
-**Story** (49 words): Pisgah State Park is a public recreation area located in New Hampshire, USA. It is the largest state park in New Hampshire, covering 13,300 acres with seven ponds, four highland ridges, and numerous wetlands. The park contains a complete watershed north of the Ashuelot River and an old-growth forest.
+**Story** (43 words): Ponca State Park is a public recreation area located on the banks of the Missouri River in northeastern Nebraska, USA. Created in 1934, its approximately 2,100 acres are situated among high bluffs and steep, forested hills adjacent to the Missouri National Recreational River.
 
-**Why it matters** (17 words): The park contains a complete watershed north of the Ashuelot River and a parcel of old-growth forest.
+**Why it matters** (35 words): The park is noted for its biodiversity, where eastern woodland flowers grow among prairie plants. It is also known for concentrations of waterfowl that congregate during spring and fall migrations, along with wintering bald eagles.
 
-## Rhododendron State Park (`nhrhododendron`)
+## Smith Falls State Park (`nesmithfalls`)
 
-**Story** (49 words): Rhododendron State Park is a public recreation area and nature preserve occupying 2,723 acres on and around Little Monadnock Mountain in Fitzwilliam, New Hampshire, United States. Mary Lee Ware bought the property in 1902 to protect the woodland. The state park contains a 16-acre stand of native Rhododendron maximum.
+**Story** (40 words): Smith Falls State Park covers 250 acres in Nebraska, USA, and features the highest waterfall in the state at 63 feet. The narrow canyon provides a cool, sheltered microclimate that is home to paper birch and a grove of aspens.
 
-**Why it matters** (37 words): The 16-acre stand of native rhododendron is the largest of nineteen similar stands in central and northern New England, marking the northern limit of their growing range. The stand was designated a National Natural Landmark in 1982.
+**Why it matters** (32 words): The cool canyons along the Niobrara River shelter boreal forest trees that survived from the ice age climate when the glaciers retreated. Warming temperatures now threaten the continued survival of these trees.
 
-## Sunapee State Park (`nhsunapee`)
+## Cathedral Ledge State Park (`nhcathedralledge`)
 
-**Story** (30 words): Sunapee State Park is located in New Hampshire, USA. It is home to species such as the eastern white pine, Canadian Bunchberry, Hobblebush, American beech, Striped maple, and Red maple.
+**Story** (24 words): Cathedral Ledge State Park is located in New Hampshire, USA. Species found in the park include the striped maple, pitch pine, and black-capped chickadee.
 
-**Why it matters** (25 words): The park hosts recorded occurrences of wildlife including the Black-capped Chickadee, Song Sparrow, Mallard, Wood Duck, American Crow, Blue Jay, Gray fox, and Red fox.
+**Why it matters** (17 words): The park hosts recorded interactions between species such as the black-capped chickadee and the eastern white pine.
 
-## Weeks State Park (`nhweeks`)
+## Crawford Notch State Park (`nhcrawfordnotch`)
 
-**Story** (47 words): Weeks State Park is located in New Hampshire, USA. Built in 1912 for John Wingate Weeks, the 420-acre parcel occupies Prospect Mountain overlooking the Connecticut River. Given to the state in 1941 by Weeks' children, it features a historic estate, a stone observation tower, and hiking trails.
+**Story** (51 words): Crawford Notch State Park is located on U.S. Highway 302, in northern New Hampshire, between Bretton Woods and Bartlett. The 5,775-acre park occupies the center of Crawford Notch, a major pass through the White Mountains. Hiking trails in the park lead to popular destinations such as Ripley Falls and Arethusa Falls.
 
-**Why it matters** (35 words): The property connects to the early 20th-century conservation movement and John Wingate Weeks, who was a driving force in the passage of the Weeks Act allowing for the establishment of the White Mountain National Forest.
+**Why it matters** (16 words): The park includes the Willey House historical site and the Dry River Campground with 36 sites.
 
-## Wellington State Park (`nhwellington`)
+## Dixville Notch State Park (`nhdixvillenotch`)
 
-**Story** (32 words): Wellington State Park is a public recreation area located on the southwest shore of Newfound Lake in New Hampshire, USA. Elizabeth R. Wellington turned over the land to the state in 1931.
+**Story** (45 words): Dixville Notch State Park is a park in northern New Hampshire, United States. It encompasses 127 acres in Dixville Township where New Hampshire State Route 26 passes through a mountain gap. The park features a scenic gorge, waterfalls on two mountain brooks, and hiking trails.
 
-**Why it matters** (20 words): The park features the largest freshwater swimming beach in the New Hampshire state park system and offers activities like hiking.
+**Why it matters** (27 words): The notch itself forms the boundary between the Connecticut River and Androscoggin River watersheds. It features a short steep-walled gorge that separates Dixville Peak and Cave Mountain.
 
-## White Lake State Park (`nhwhitelake`)
+## Echo Lake State Park (`nhecholake`)
 
-**Story** (36 words): White Lake State Park is a public recreation area in Tamworth, New Hampshire, in the United States. It covers 902.7 acres and surrounds White Lake, which is a typical glacial lake. The park is open year-round.
+**Story** (49 words): Echo Lake State Park is a public recreation area in North Conway, New Hampshire, that features 15.7-acre Echo Lake and two rock ledges with scenic views, Cathedral Ledge and White Horse Ledge. In 1899 and 1900, the ledges were purchased and later deeded to the State of New Hampshire.
 
-**Why it matters** (31 words): The park's 72-acre stand of pitch pine trees was designated a National Natural Landmark in 1980. It is accessible by a walking trail that also passes a series of kettle bogs.
+**Why it matters** (27 words): In 1943, the Society for the Protection of New Hampshire Forests joined with the state to raise funds to buy Echo Lake, protecting it from commercial development.
 

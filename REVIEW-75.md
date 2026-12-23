@@ -1,92 +1,92 @@
 # REVIEW-75.md
 
-## Menominee River State Park and Recreation Area (`wimenomineeriver`)
+## Eduardo Avaroa Andean Fauna National Reserve (`whuyuni`)
 
-**Story** (49 words): Menominee River State Park and Recreation Area is located in northeast Wisconsin, United States, in the towns of Niagara, Pembine, and Beecher in Marinette County. Created in 2010, the 7,652-acre park comprises an undeveloped northern unit and a southern portion with primitive hiking trails and canoe and walk-in campsites.
+**Story** (33 words): Eduardo Avaroa Andean Fauna National Reserve covers 714,745 hectares of southwestern Bolivia, featuring mountainous, desert-like landscapes and high-altitude lakes. Established in December 1973, it is home to vicuñas, pumas, and three flamingo species.
 
-**Why it matters** (29 words): The park is part of a two-state protected area along the Menominee River that began with donations in 1997 by the Richard King Mellon Foundation and The Conservation Fund.
+**Why it matters** (28 words): The reserve protects an extreme environment and species adapted to high altitudes, serving as an important habitat for birds and part of the larger Los Lípez Ramsar site.
 
-## Mill Bluff State Park (`wimillbluffstatepa`)
+## Península Valdés (`whvaldes`)
 
-**Story** (55 words): Mill Bluff State Park is a state park in west-central Wisconsin, United States, located near the village of Camp Douglas. It protects several prominent sandstone bluffs 80 feet to 200 feet high that formed as sea stacks 12,000 years ago in Glacial Lake Wisconsin. Several of the bluffs bear 400-year-old petroglyphs shaped like bird tracks.
+**Story** (43 words): Península Valdés is a peninsula into the Atlantic Ocean in Chubut, Argentina. It is about 3,625 square kilometers in size and is an important nature reserve listed as a World Heritage Site by UNESCO in 1999. The coastline is inhabited by marine mammals.
 
-**Why it matters** (28 words): The park is a unit of the Ice Age National Scientific Reserve and lies in the Driftless Area, a part of the American Midwest that was never glaciated.
+**Why it matters** (28 words): The adjacent waters contain the most important breeding ground for southern right whales in the world. These whales arrive between May and December for mating and giving birth.
 
-## Mirror Lake State Park (`wimirrorlake`)
+## Vatnajökull National Park (`whvatnajokull`)
 
-**Story** (35 words): Mirror Lake State Park is a Wisconsin state park in the Wisconsin Dells region. It contains Mirror Lake, which is a narrow reservoir with steep sandstone sides. The lakeshore is covered in a pine-oak forest.
+**Story** (51 words): Vatnajökull National Park in Iceland covers 14,967 km2, making it Europe's second largest national park. Established on June 7, 2008, and inscribed as a World Heritage Site on July 5, 2019, it encompasses the vast Vatnajökull glacier and features a landscape shaped by rivers, glacial ice, and volcanic and geothermal activity.
 
-**Why it matters** (33 words): The northwest corner of the park was added to the Wisconsin State Natural Areas Program because of its botanical quality and is listed as the Mirror Lake Pine Oak Forest State Natural Area.
+**Why it matters** (27 words): Areas near the glacier and around Snæfell provide an important habitat for reindeer and pink-footed geese. The park aims to preserve unimpaired natural beauty for future generations.
 
-## Newport State Park (`winewport`)
+## Whale Sanctuary of El Vizcaíno (`whvizcaino`)
 
-**Story** (45 words): Newport State Park is a 2,373-acre Wisconsin state park at the tip of Door Peninsula near Europe Lake. Protecting 11 miles of shoreline on Lake Michigan, Newport is Wisconsin's only wilderness-designated state park. In 2017, the International Dark-Sky Association named Newport a Dark Sky Park.
+**Story** (46 words): The Whale Sanctuary of El Vizcaíno is located in Baja California Sur, Mexico, and covers an area of over 24,930 square kilometers. Created in 1988, it is the largest wildlife refuge in Mexico. The sanctuary serves as an important habitat for reproducing and wintering gray whales.
 
-**Why it matters** (31 words): The climate of the park is modified considerably by its close proximity to Lake Michigan and Green Bay. The park also hosts the only public air pollution monitor in the county.
+**Why it matters** (40 words): It is an important habitat for reproducing and wintering gray whales, harbor seals, California sea lions, northern elephant seals, blue whales, and four species of endangered marine turtles. It also serves as an important refuge for waterfowl in the winter.
 
-## Pattison State Park (`wipattison`)
+## Western Caucasus (`whwcaucasus`)
 
-**Story** (35 words): Pattison State Park is a state park in northwestern Douglas County, Wisconsin, United States. Established in 1920, the 1,436-acre park is located on the Black River and contains Big Manitou Falls and Little Manitou Falls.
+**Story** (51 words): The Western Caucasus is a western region of the North Caucasus in Southern Russia, extending from the Black Sea to Mount Elbrus. It includes a UNESCO World Heritage Site with varied habitats ranging from lowlands to glaciers. The area features large areas of undisturbed mountain forest and tall Nordmann fir trees.
 
-**Why it matters** (31 words): The park was created after Martin Pattison purchased land along the Black River and donated it to the state to save Big Manitou Falls from being destroyed by a power dam.
+**Why it matters** (38 words): It is a protected natural place that shelters high mountain species of plants, many of which are endemic. It also includes a Persian leopard reintroduction centre and is the place of origin and reintroduction of the Caucasian wisent.
 
-## Peninsula State Park (`wipeninsula`)
+## Wood Buffalo National Park (`whwoodbuffalo`)
 
-**Story** (42 words): Peninsula State Park is a 3,776-acre Wisconsin state park with eight miles of Green Bay shoreline in Door County. Established in 1909, it is the third largest state park in Wisconsin and features 150-foot bluffs, a lighthouse, and an 18-hole golf course.
+**Story** (49 words): Wood Buffalo National Park covers 44,741 square kilometres in northeastern Alberta and the southern Northwest Territories in Canada. Established in 1922, it is the largest national park of Canada. It protects the world's largest herd of free-roaming wood bison and one of two known nesting sites of whooping cranes.
 
-**Why it matters** (27 words): The park provides a natural monument and an outdoor playground that affords a resting place where visitors can share in the pleasure and benefits of outdoor life.
+**Why it matters** (35 words): The park preserves the Peace-Athabasca Delta, which is one of the world's largest fresh-water deltas. It is recognized as the most ecologically complete and largest example of the Great Plains-Boreal grassland ecosystem of North America.
 
-## Pine-Popple Wild Rivers (`wipinepopplewildri`)
+## Natural System of Wrangel Island Reserve (`whwrangel`)
 
-**Story** (21 words): Pine-Popple Wild Rivers is located in Wisconsin, USA. Animals such as the black bear, American beaver, and white-tailed deer live there.
+**Story** (43 words): Natural System of Wrangel Island Reserve is in Chukotka, Russia, with an area of 7,600 km2. It is roughly the size of Crete and features a central belt of low-relief mountains. The island was home to the last surviving population of woolly mammoths.
 
-**Why it matters** (17 words): The location is recorded in GBIF with species occurrences within about 3.4 km of the park location.
+**Why it matters** (30 words): It serves as a vital breeding ground for polar bears with the highest density of dens in the world. The reserve also protects diverse Arctic plants and numerous seabird colonies.
 
-## Rib Mountain State Park (`wiribmountain`)
+## Yakushima (`whyakushima`)
 
-**Story** (50 words): Rib Mountain State Park is a state park located in central Marathon County, Wisconsin, United States. The 1,528-acre park sits on Rib Mountain, a 1,942 feet monadnock located southwest of downtown Wausau. The ridge served as a lookout and navigational landmark for both the local Ojibwe and early European explorers.
+**Story** (52 words): Yakushima is a forest in Kagoshima, Japan, where 42 percent of the island is within the borders of the Yakushima National Park. Established in 1964, the national park covers 325.53 square kilometres and includes mountains and marine areas. It features ancient cedar trees called Yakusugi and is home to the Yakushima macaque.
 
-**Why it matters** (30 words): The park sits on top of a long tall and narrow ridge of quartzite that rises from the relatively flat central Wisconsin plain and dates back to the Penokean orogeny.
+**Why it matters** (29 words): Yakushima is the largest nesting ground for the endangered loggerhead sea turtle in the North Pacific, and its ancient forest has been a natural World Heritage Site since 1993.
 
-## Richard Bong State Recreation Area (`wirichardbong`)
+## Yasuní National Park (`whyasuni`)
 
-**Story** (45 words): Richard Bong State Recreation Area is a 4,515-acre unit of the state park system located in the town of Brighton, in Kenosha County, Wisconsin, USA. This managed prairie contains a wildlife preserve where great egrets, sandhill cranes, and great blue herons are known to nest.
+**Story** (33 words): Yasuní National Park covers roughly 10,000 km2 within Amazonian Ecuador, between the Napo and Curaray Rivers. It is primarily rain forest and home to many animal species, including monkeys, jaguars, and harpy eagles.
 
-**Why it matters** (18 words): The Richard Bong State Recreation Area is one of the centerpieces of the proposed Hackmatack National Wildlife Refuge.
+**Why it matters** (31 words): The park lies within the Napo moist forests ecoregion and is one of the most biologically diverse spots on Earth, holding exceptionally high richness in trees, amphibians, bats, birds, and mammals.
 
-## Sauk Prairie State Recreation Area (`wisaukprairie`)
+## Big Bay State Park (`wibigbay`)
 
-**Story** (33 words): Sauk Prairie State Recreation Area is in Wisconsin, USA. Species found here include squawroot, downyrattlesna, marginalfern, weymouthpine, commonshooting, checkerberry, americangoldfi, songsparrow, northernamberb, commoneasternb, asiangypsymoth, westernharvest, whitetaileddee, americancrow, americanrobin, bluejay, virginiaopossu, redfox, and timberrattlesn.
+**Story** (38 words): Big Bay State Park is a state park of Wisconsin, United States, on Madeline Island, the largest of 22 Apostle Islands in Lake Superior. The 2,350-acre park has picturesque sandstone bluffs and caves and a 1.5-mile-long sand beach.
 
-**Why it matters** (17 words): This location features recorded species occurrences and biotic interaction data within the park location from PAD-US boundary.
+**Why it matters** (25 words): It encloses unique habitat types including lakeside dunes, sphagnum bogs, and old-growth forest. Bald eagles return annually to the park to nest and rear offspring.
 
-## Wildcat Mountain State Park (`wiwildcatmountain`)
+## Buckhorn State Park (`wibuckhorn`)
 
-**Story** (35 words): Wildcat Mountain State Park covers 3,643 acres of Vernon County in Wisconsin, United States. It sits on the Kickapoo River in the Driftless Area. Sandstone bluffs topped with limestone provide views over the river valley.
+**Story** (32 words): Buckhorn State Park is a 6,990-acre Wisconsin state park southeast of Necedah. It occupies a peninsula on Castle Rock Lake, a reservoir formed at the confluence of the Wisconsin and Yellow rivers.
 
-**Why it matters** (25 words): The park forms a continuous protected area with the immediately adjacent Kickapoo Valley Reserve. Mount Pisgah is preserved with old-growth white pine and hemlock trees.
+**Why it matters** (36 words): A portion of the park is preserved as Buckhorn Barrens, part of the Wisconsin State Natural Areas Program. Land purchases made between 1974 and 2009 aim to allow the land to return to a natural state.
 
-## Willow River State Park (`wiwillowriver`)
+## Chippewa Moraine State Recreation Area (`wichippewamoraine`)
 
-**Story** (48 words): Willow River State Park is a 2,891-acre Wisconsin state park located five miles north of Hudson. Its centerpiece is Willow Falls, a powerful cascade in a 200-foot deep gorge. Trilobite fossils found in the lower layers of the gorge indicate the rock is around 600 million years old.
+**Story** (23 words): Chippewa Moraine State Recreation Area is located in northwestern Chippewa County, Wisconsin, United States. It preserves numerous glacial landforms and is largely undeveloped.
 
-**Why it matters** (24 words): The land is still being restored from damming and farming, and some of the dams were removed to improve the scenery and trout fishery.
+**Why it matters** (29 words): The abundance and quality of its geological features led to its inclusion in the Ice Age National Scientific Reserve. The Ice Age National Scenic Trail passes through the park.
 
-## Wyalusing State Park (`wiwyalusing`)
+## Copper Falls State Park (`wicopperfalls`)
 
-**Story** (45 words): Wyalusing State Park is a 2,628-acre Wisconsin state park established in 1917 at the confluence of the Mississippi and Wisconsin rivers in the village Bagley. High bluffs dotted with prehistoric Native American mounds look out over the river valleys in the Driftless Area of Wisconsin.
+**Story** (41 words): Copper Falls State Park is a state park in Ashland County, Wisconsin, United States. Created in 1929, it contains a section of the Bad River and its tributary the Tylers Forks, which flow through a gorge and drop over several waterfalls.
 
-**Why it matters** (31 words): The park includes the Wyalusing Hardwood Forest, which is a National Natural Landmark. Over 100 bird species have been observed here, and the area is listed as an Important Bird Area.
+**Why it matters** (23 words): The park includes a portion of the North Country National Scenic Trail and offers trout fishing on the Bad River and Tylers Forks.
 
-## Audra State Park (`wvaudra`)
+## Devil's Lake State Park (`widevilslakestatep`)
 
-**Story** (45 words): Audra State Park is a West Virginia state park located on 355 acres in southwestern Barbour County. It is a hilly, secondary forest area bisected by the Middle Fork River and established around the remnants of an early 19th-century gristmill and the community of Audra.
+**Story** (40 words): Devil's Lake State Park is located in the Baraboo Range in eastern Sauk County, Wisconsin, United States. It encompasses 9,217 acres and is the largest state park in Wisconsin. The park is known for its quartzite bluffs along Devil's Lake.
 
-**Why it matters** (38 words): The park serves as the put-in point for a 6.6 mile kayak run along the Middle Fork River and the Tygart Valley River to its confluence with the Buckhannon River, and it is the site of Alum Cave.
+**Why it matters** (30 words): The Southern portion of the Baraboo Hills is a National Natural Landmark and one of the Last Great Places. The park contains approximately eleven miles of the Ice Age Trail.
 
-## Babcock State Park (`wvbabcock`)
+## Governor Dodge State Park (`wigovernordodge`)
 
-**Story** (48 words): Babcock State Park is a state park located along the New River Gorge on 4,127 acres wooded in Fayette County, West Virginia. It is located approximately 20 miles away from the New River Gorge Bridge. Located near the park headquarters, the Glade Creek Grist Mill is commonly photographed.
+**Story** (41 words): Governor Dodge State Park covers 5,270 acres in Wisconsin, USA, outside Dodgeville in Iowa County. Named after Henry Dodge, the park contains geologic features indicative of the Driftless Area. It features oak and hickory forest, sandstone bluff outcroppings, and Stephen's Falls.
 
-**Why it matters** (36 words): The park provides a home for various species including the American black bear, white-tailed deer, and North American beaver. Animals in the park interact with local plants and each other as part of the natural ecosystem.
+**Why it matters** (31 words): The park contains geologic features indicative of the Driftless Area and provides habitat for a large variety of fauna, such as white-tailed deer, beaver, and more than 150 species of birds.
 

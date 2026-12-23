@@ -1,5 +1,53 @@
 # REVIEW-13.md
 
+## Wekiwa Springs State Park (`flwekiwasprings`)
+
+**Story** (40 words): Wekiwa Springs State Park is a 7,000-acre park in Apopka, Florida, located north of Orlando. It contains the head water of the Wekiva River and features a natural spring with crystal clear water and a year-round temperature of 72 °F.
+
+**Why it matters** (24 words): The park shelters rare wildlife, including the Wekiwa hydrobe and the Wekiwa siltsnail, which are endemic to Wekiwa Springs and described as critically imperiled.
+
+## Werner-Boyce Salt Springs State Park (`flwernerboycesalts`)
+
+**Story** (45 words): Werner-Boyce Salt Springs State Park is a Florida state park located in Pasco County, Florida near Port Richey, Florida, along the Gulf of Mexico on the Atlantic coastal plain. The park is named, in part, for a 98 meters deep saltwater spring in the park.
+
+**Why it matters** (21 words): The park's wildlife include gray foxes, gopher tortoises, alligators, and West Indian manatees, as well as about 150 species of bird.
+
+## A. H. Stephens State Park (`gaahstephens`)
+
+**Story** (27 words): A. H. Stephens State Park is a forest located in Crawfordville, Georgia, USA. The park covers 1,177 acres and contains mill ponds for fishing and nature trails.
+
+**Why it matters** (18 words): The park provides a natural habitat for various plants and animals, including sweetgum, red maple, and white-tailed deer.
+
+## Black Rock Mountain State Park (`gablackrockmountai`)
+
+**Story** (44 words): Black Rock Mountain State Park covers 1,743 acres in Rabun County, Georgia, in the Blue Ridge Mountains. Established in 1952, it is the state's highest state park and features sheer cliffs of dark-colored biotite gneiss, four peaks over 3,000 feet, and Black Rock Lake.
+
+**Why it matters** (39 words): The park provides hiking trails through forests and mountain streams that connect to the Eastern Continental Divide and flow into the Chattooga River. It shelters diverse plant-filled coves and offers vistas extending into the Great Smoky Mountains National Park.
+
+## Chattahoochee Bend State Park (`gachattahoocheeben`)
+
+**Story** (41 words): Chattahoochee Bend State Park is located in Coweta County, Georgia, and covers 2,910 acres of forest along a bend in the Chattahoochee River. It is one of the state's largest state parks and opened to the public on July 1, 2011.
+
+**Why it matters** (24 words): The park provides a natural habitat for wildlife including black bears, white-tailed deer, and various bird species across its forest ecosystem in Georgia, USA.
+
+## Cloudland Canyon State Park (`gacloudlandcanyon`)
+
+**Story** (34 words): Cloudland Canyon State Park covers 3,485 acres on the western edge of Lookout Mountain in Georgia, USA. The canyon is more than 1,000 feet deep and features rugged geology, waterfalls, and steep sandstone bluffs.
+
+**Why it matters** (24 words): The park's diverse forests and streams provide a protected habitat for native trees, flowers, and animals such as the black bear and whitetailed deer.
+
+## Don Carter State Park (`gadoncarter`)
+
+**Story** (33 words): Don Carter State Park is a forest located in Hall County, Georgia, along the shores of Lake Lanier. Opened to the public in 2013, it is Georgia's newest state park as of 2022.
+
+**Why it matters** (20 words): It is the only state park along the shores of Lake Lanier, situated on the north side of the reservoir.
+
+## F. D. Roosevelt State Park (`gafdroosevelt`)
+
+**Story** (44 words): F.D. Roosevelt State Park is Georgia's largest state park, covering 9,049 acres along the Pine Mountain Range near Warm Springs. Named after former U.S. President Franklin Delano Roosevelt, the park features the Pine Mountain Trail and historic structures built by the Civilian Conservation Corps.
+
+**Why it matters** (27 words): The park protects the Pine Mountain Ridge, which is Georgia's southernmost mountainous area and a feature of the Piedmont Plateau, providing habitats for hardwood and pine forests.
+
 ## Fort Mountain State Park (`gafortmountain`)
 
 **Story** (47 words): Fort Mountain State Park is a forest in Georgia, USA, that covers 3,712 acres and was founded in 1938. It is named for an ancient 885-foot-long rock wall located on the peak. The park features a mixture of hardwood and pine forests, waterfalls, and a mountain lake.
@@ -41,52 +89,4 @@
 **Story** (27 words): Jekyll Island State Park is located in Georgia, USA, featuring lakes and wetlands. It is home to many recorded species including the bobcat, raccoon, whitetaileddee, and liveoak.
 
 **Why it matters** (19 words): It supports a diverse community of animals and plants like the northerncardin, carolinachicka, and greenanole within the Georgia ecosystem.
-
-## Kolomoki Mounds State Park (`gakolomokimounds`)
-
-**Story** (47 words): Kolomoki Mounds State Park is located in southwest Georgia, near the Chattahoochee River. Covering approximately three hundred acres, it contains one of the largest and earliest Woodland period earthwork mound complexes in the Southeastern United States. The eight visible mounds were built between 350 and 950 CE.
-
-**Why it matters** (38 words): The park is an important archaeological site preserving ancient Native American burial mounds, a ceremonial plaza, and Georgia's oldest great temple mound. Designated as a National Historic Landmark in 1964, it protects significant pieces of North American history.
-
-## Little Ocmulgee State Park (`galittleocmulgee`)
-
-**Story** (34 words): Little Ocmulgee State Park is a forest covering 1,360 acres in Georgia, USA, located north of McRae-Helena on the Little Ocmulgee River. It features a 256-acre lake and a 2.6-mile long Oak Ridge Trail.
-
-**Why it matters** (15 words): The park allows visitors to see native wildlife and plants along the Oak Ridge Trail.
-
-## Mistletoe State Park (`gamistletoe`)
-
-**Story** (31 words): Mistletoe State Park is a 1,972 acre Georgia state park located northwest of Augusta, Georgia on the southern shore of Lake Strom Thurmond. The park gets its name from Mistletoe Corners.
-
-**Why it matters** (18 words): Its strategic location on the lake makes it one of the finest bass fishing spots in the nation.
-
-## Providence Canyon Outdoor Recreation Area (`gaprovidencecanyon`)
-
-**Story** (26 words): Providence Canyon Outdoor Recreation Area is a forest located in Georgia, USA. It is home to many plants and animals, including the whiteoak, whitetaileddee, and raccoon.
-
-**Why it matters** (18 words): This forest shelters various species like the northerncardin and carolinachicka, contributing to the local ecosystem in Georgia, USA.
-
-## Reed Bingham State Park (`gareedbingham`)
-
-**Story** (46 words): Reed Bingham State Park is a 1,613 acre Georgia state park located in Colquitt County and Cook County. The park surrounds a 375-acre lake and features a 3.5 mile long Coastal Plains Nature Trail going through a baldcypress swamp, a pitcher plant bog, and sandhill area.
-
-**Why it matters** (14 words): The park contains many animals, including the threatened gopher tortoise and the indigo snake.
-
-## Richard B. Russell State Park (`garichardbrussell`)
-
-**Story** (40 words): Richard B. Russell State Park is a state park covering 2,508 acres in Elbert County, Georgia, located on the shore of Richard B. Russell Lake. The state park features the Arrowhead Golf Course, picnic shelters, cottages, and a swimming beach.
-
-**Why it matters** (21 words): The park contributed to the 1996 Summer Olympics by developing a training facility at Lake Russell for athletes from several countries.
-
-## Standing Boy Creek State Park (`gastandingboycreek`)
-
-**Story** (27 words): Standing Boy Creek State Park is located in Georgia, USA, and features lakes and wetlands. It is home to various species including slendervervain, catbrier, and northern cardinal.
-
-**Why it matters** (18 words): The park provides a habitat for multiple recorded species, contributing to the local ecosystem and biodiversity in Georgia.
-
-## Sweetwater Creek State Park (`gasweetwatercreek`)
-
-**Story** (39 words): Sweetwater Creek State Park is a state park in Georgia, USA, located in east Douglas County. Named after Sweetwater Creek which runs through it, the park features wooded walking and hiking trails, the George Sparks Reservoir, and mill ruins.
-
-**Why it matters** (37 words): The park protects the pristine area around the mill ruins and its mission is to conserve natural, historic, and cultural resources. It provides critical protection during fast urban growth and helps reduce the urban heat island effect.
 

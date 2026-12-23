@@ -1,92 +1,92 @@
 # REVIEW-48.md
 
-## Ozark Forest and Streams (`ozarks`)
+## Hugo Lake State Park (`okhugolake`)
 
-**Story** (54 words): The Ozark National Scenic Riverways covers 80,000 acres in the Ozarks of southern Missouri in the U.S. Created by an Act of Congress in 1964 and formally dedicated in 1971, the park protects the Current and Jacks Fork rivers. It is home to many caves, resident feral horses, and abundant animal and plant species.
+**Story** (27 words): Hugo Lake State Park is located in Oklahoma, USA, and currently covers 289 acres. The park offers cabins, hiking trails, and a 56-slip marina on Hugo Lake.
 
-**Why it matters** (34 words): The park protects the Current and Jacks Fork rivers and contains the United States' largest concentration of first magnitude springs in dolomite rock. It provides a protected habitat for abundant animal and plant species.
+**Why it matters** (32 words): Areas at the lake administered by the Oklahoma Department of Wildlife Conservation and managed by the US Army Corps of Engineers are home to white tail deer, waterfowl, mink, fox, and beaver.
 
-## Bald Eagle State Park (`pabaldeagle`)
+## Lake Eufaula State Park (`oklakeeufula`)
 
-**Story** (45 words): Bald Eagle State Park covers 5,900 acres in Pennsylvania, USA, and includes the 1,730-acre Foster Joseph Sayers Reservoir. The park sits where the Allegheny Plateau and the Ridge and Valley area meet. It provides homes for animals like white-tailed deer, wild turkeys, and song sparrows.
+**Story** (52 words): Lake Eufaula State Park is a 2,853-acre Oklahoma state park located in McIntosh County, Oklahoma on Lake Eufaula. Created in 1965, the park was formerly known as Fountainhead State Park before changing its name in 2002. It features a swimming area with a beach, boat ramps, and the Deep Fork Nature Center.
 
-**Why it matters** (33 words): The park preserves a mix of forest and field habitats that support local wildlife, including game species and various birds. It also protects the ecosystem surrounding the reservoir built along Bald Eagle Creek.
+**Why it matters** (23 words): The park provides a home for various local wildlife species recorded within the area, such as the Northern Cardinal and the Tufted Titmouse.
 
-## Beltzville State Park (`pabeltzville`)
+## Lake Murray State Resort Park (`oklakemurraystater`)
 
-**Story** (40 words): Beltzville State Park is a Pennsylvania state park in Carbon County, Pennsylvania in the United States. Opened in 1972, the 3,002-acre park was developed around Beltzville Dam on Pohopoco Creek. It features Beltzville Lake and 15 miles of hiking trails.
+**Story** (38 words): Lake Murray State Resort Park is located in Oklahoma, USA. It is home to various plants and animals such as the Virginian Juniper, Blackjack oak, Post Oak, Eastern Persimmon, White-tailed deer, Fox squirrel, North American beaver, and Raccoon.
 
-**Why it matters** (31 words): Beltzville Lake is a popular fishing destination where anglers can catch striped bass, trout, and other fish. The park also permits hunting for common game species like white-tailed deer and rabbits.
+**Why it matters** (25 words): The area supports diverse species including the Carolina Chickadee, Northern Cardinal, Tufted Titmouse, American Crow, Turkey vulture, Striped skunk, Nine-banded armadillo, and Convergent lady beetle.
 
-## Blue Knob State Park (`pablueknob`)
+## Lake Thunderbird State Park (`oklakethunderbird`)
 
-**Story** (44 words): Blue Knob State Park is a 6,128-acre Pennsylvania state park in Bedford County, Pennsylvania. It is named for Blue Knob, the second highest mountain in Pennsylvania. The park features hiking trails, wildlife, and the Mountain View Trail where scrub oak and striped maple grow.
+**Story** (35 words): Lake Thunderbird State Park is an Oklahoma state park located in Cleveland County, Oklahoma. It is a 1,874-acre park providing recreational access to Lake Thunderbird. The area offers a variety of water-based and land-based activities.
 
-**Why it matters** (32 words): Hunting is permitted on about 5,000 acres of the park, and the park is next to Pennsylvania State Game Land 26. The most common game species are turkey, squirrels and white-tailed deer.
+**Why it matters** (20 words): The park falls within the bald eagle winter migration corridor, where bald eagles are present roughly from December through February.
 
-## Bucktail State Park Natural Area (`pabucktail`)
+## Little Sahara State Park (`oklittlesahara`)
 
-**Story** (45 words): Bucktail State Park Natural Area is a 16,433-acre Pennsylvania state park in Cameron and Clinton Counties in the United States. Officially designated in 1933, the park runs along Sinnemahoning Creek and the West Branch Susquehanna River and is primarily dedicated to wildlife viewing, especially elk.
+**Story** (47 words): Little Sahara State Park is located in northwest Oklahoma, south of Waynoka. Also called Waynoka Dunes, it was founded in the early 1950s and offers over 1,600 acres of rideable sand dunes. The vast dunes formed over time from terrace deposits, which are remnants of prehistoric times.
 
-**Why it matters** (30 words): The river valley serves as a natural passageway for plants and animals, acting as an ideal gathering point because valleys tend to be warmer and wetter than the surrounding mountains.
+**Why it matters** (15 words): The dunes formed from terrace deposits when the Cimarron River flowed over the entire area.
 
-## Codorus State Park (`pacodorus`)
+## McGee Creek State Park (`okmcgeecreek`)
 
-**Story** (34 words): Codorus State Park covers 3,500 acres in southwestern York County, Pennsylvania. The park was created around Lake Marburg, an artificial lake covering 1,275 acres, and is named for Codorus Creek, which forms the lake.
+**Story** (34 words): McGee Creek State Park is a state park in southern Oklahoma on the south side of McGee Creek Reservoir. The park is approximately 2,600 acres and features bear and deer among the animals present.
 
-**Why it matters** (30 words): The park provides a home for wildlife such as white-tailed deer, eastern gray squirrels, and northern cardinals, and offers a public space for fishing, boating, and hiking along the lakeshore.
+**Why it matters** (25 words): McGee Creek Natural Scenic Recreation Area is connected to McGee Creek State Park, and both are a part of the McGee Creek Wildlife Management Area.
 
-## Elk State Park (`paelk`)
+## Okmulgee/dripping State Park (`okokmulgeedripping`)
 
-**Story** (36 words): Elk State Park is a Pennsylvania state park in Jones Township, Elk County and Sergeant Township, McKean County, covering 3,192 acres. Inside the park sits East Branch Clarion River Lake, a man-made lake covering 1,160 acres.
+**Story** (24 words): Okmulgee/dripping State Park is located in Oklahoma, USA. It is home to species such as the Fragrant sumac, Eastern Persimmon, White-tailed deer, and Raccoon.
 
-**Why it matters** (23 words): The park provides woods open to hunting, and hunters use it to gain access to nearby State Game Lands and Elk State Forest.
+**Why it matters** (27 words): Species at Okmulgee/dripping State Park interact within local food webs, with records showing animals like the Carolina Chickadee eating Eastern Persimmon and the White-tailed deer eating Virginia-creeper.
 
-## Evansburg State Park (`paevansburg`)
+## Osage Hills State Park (`okosagehills`)
 
-**Story** (31 words): Evansburg State Park covers 3,349 acres in Montgomery County, Pennsylvania in the United States. Established in 1979, the park features a variety of habitats including forests, meadows, old fields, and farmlands.
+**Story** (47 words): Osage Hills State Park is a 1,100-acre Oklahoma state park located in eastern Osage County, near the cities of Pawhuska and Bartlesville. Built beginning in 1935, it is one of the seven original parks constructed for the State of Oklahoma by members of the Civilian Conservation Corps.
 
-**Why it matters** (25 words): Evansburg State Park was established to protect the rural qualities of the area and to provide outdoor recreational opportunities for the people of southeastern Pennsylvania.
+**Why it matters** (16 words): Wildlife is abundant in the park and includes whitetail deer, wild turkey, bobcat, raccoon, and more.
 
-## French Creek State Park (`pafrenchcreek`)
+## Quartz Mountain State Resort Park (`okquartzmountainst`)
 
-**Story** (48 words): French Creek State Park is a 7,730-acre Pennsylvania state park located in northern Chester County and southern Berks County along French Creek. It is located in the Hopewell Big Woods and features extensive forests, hiking and equestrian trails, and two lakes named Hopewell Lake and Scotts Run Lake.
+**Story** (27 words): Quartz Mountain State Resort Park is located in Oklahoma, USA. It is home to wildlife and plants such as the white-tailed deer, raccoon, and Texas live oak.
 
-**Why it matters** (29 words): The park is located in the Hopewell Big Woods and is home to second growth forests made up of a mixture of oak, maple and other mostly hardwood trees.
+**Why it matters** (17 words): The park provides a habitat for various recorded species including the mourning dove and the northern cardinal.
 
-## Hickory Run State Park (`pahickoryrun`)
+## Robbers Cave State Park (`okrobberscavestate`)
 
-**Story** (47 words): Hickory Run State Park is a 15,990-acre Pennsylvania state park spread across the Pocono Mountains. Its most notable feature is the huge boulder field located in the northeast corner of the park. The park also contains 44 miles of trails that offer a variety of hiking experiences.
+**Story** (49 words): Robbers Cave State Park is a state park located in the scenic, hilly woodlands of the Sans Bois Mountains of southeast Oklahoma. The park and adjoining wildlife management area covers more than 8,000 acres and includes three lakes. It is historically notable as a former hideout for infamous outlaws.
 
-**Why it matters** (32 words): The Hickory Run boulder field is the largest of its kind in the Appalachian region. Some boulders have been exposed at the near surface for about 600,000 years, surviving multiple glacial-interglacial cycles.
+**Why it matters** (35 words): The park encompasses three lakes created by dams built on Fourche Maline Creek, a tributary of Poteau River. It offers visitors acres of discovery and enjoyment including trout fishing in season, boating, and hiking trails.
 
-## Laurel Ridge State Park (`palaurelridge`)
+## Western Hills Guest Ranch/sequoya Sp State Resort (`okwesternhillsgues`)
 
-**Story** (39 words): Laurel Ridge State Park is a 13,625-acre Pennsylvania state park with parcels in Cambria, Fayette, Somerset, and Westmoreland counties in the United States. Approved on July 10, 1967, the park lies on top of the Laurel Hill geologic formation.
+**Story** (27 words): Western Hills Guest Ranch/sequoya Sp State Resort is located in Oklahoma, USA. This place is home to animals such as the white-tailed deer, raccoon, and Virginia opossum.
 
-**Why it matters** (21 words): The park lies within the Appalachian mixed mesophytic forests ecoregion. Much of the 70-mile Laurel Highlands Hiking Trail travels through it.
+**Why it matters** (17 words): It shelters various recorded species including the Carolina chickadee and red-bellied woodpecker, contributing to local biotic interactions.
 
-## Lehigh Gorge State Park (`palehighgorge`)
+## Wister State Park (`okwister`)
 
-**Story** (36 words): Lehigh Gorge State Park covers 4,548 acres of Pennsylvania in Luzerne and Carbon Counties. The park encompasses a gorge that stretches along the Lehigh River. The primary recreational activity at the park is white water rafting.
+**Story** (23 words): Wister State Park is located in Oklahoma, USA. It is home to species such as the Canada goose, Northern Cardinal, and Eastern cottontail.
 
-**Why it matters** (34 words): The history of Lehigh Gorge State Park is tied into the development of anthracite coal mining and the Canal Era. Some of the land bordering the river is Pennsylvania State Game Lands Number 141.
+**Why it matters** (17 words): The area supports various recorded species occurrences within its location, including the Eastern cottontail and Virginia buttonweed.
 
-## Moraine State Park (`pamoraine`)
+## Finn Rock Park (`orfinnrock`)
 
-**Story** (40 words): Moraine State Park is a Pennsylvania state park located in Butler County, Pennsylvania. Covering 16,725 acres, the park is named for the glacial moraines that cover its land. It includes Lake Arthur, a man-made lake formed by impounding Muddy Creek.
+**Story** (22 words): Finn Rock Park is located in Oregon, USA. Species such as the North American beaver and mule deer have been recorded here.
 
-**Why it matters** (28 words): Moraine State Park is part of the Appalachian mixed mesophytic forests ecoregion. The park provides protected space for a rich natural history of moraines and supports local wildlife.
+**Why it matters** (17 words): Recorded species at this location include the Vosnesensky Bumble Bee, which eats Red Clover and Common Snowberry.
 
-## Nescopeck State Park (`panescopeck`)
+## Gearheart Ocean State Park (`orgearheartocean`)
 
-**Story** (41 words): Nescopeck State Park is a Pennsylvania state park on 3,550 acres in Butler and Dennison townships, Luzerne County, Pennsylvania. Nescopeck Creek runs through the valley between Mount Yeager and Nescopeck Mountain. It is one of the newest state parks in Pennsylvania.
+**Story** (24 words): Gearheart Ocean State Park is located in Oregon, USA. Species found within the park include the Sitka spruce, Lodgepole Pine, Mallard, and Harbour porpoise.
 
-**Why it matters** (31 words): The park's wetlands, forests, and the banks of Nescopeck Creek provide habitat for over 160 different species of birds, 30 species of reptiles and amphibians and over 600 species of plants.
+**Why it matters** (21 words): The park provides a habitat for various recorded species, including plants and animals such as the Douglas squirrel and Red deer.
 
-## Nockamixon State Park (`panockamixon`)
+## Rodakowski Park (`orrodakowski`)
 
-**Story** (30 words): Nockamixon State Park covers 5,286 acres in northern Bucks County, Pennsylvania. Opened in December 1973, its centerpiece is Lake Nockamixon, an artificial reservoir formed by a dam on Tohickon Creek.
+**Story** (22 words): Rodakowski Park is located in Oregon, USA. It is home to species such as the mule deer, gray fox, and Pacific blackberry.
 
-**Why it matters** (20 words): The park's name means place of soft soil in the Lenape language and it contains several historic Native American sites.
+**Why it matters** (15 words): It supports recorded species occurrences and interactions within about 1.5 km of the park location.
 

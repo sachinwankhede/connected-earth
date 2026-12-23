@@ -1,0 +1,21 @@
+{
+ "story": "Waimea Canyon State Park encompasses 1,866 acres on the island of Kauaɢi in the United States. Also known as the Grand Canyon of the Pacific, the canyon is approximately ten miles long and up to 3,000 feet deep. It provides a wilderness area with numerous hiking trails.",
+ "matters": "The canyon was formed by a deep incision of the Waimea River arising from the extreme rainfall on the island's central peak, Mount Waiɢaleɢale, which is among the wettest places on earth.",
+ "id": "hiwaimeacanyon",
+ "name": "Waimea Canyon State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2361,
+  "candidatesTokenCount": 139,
+  "totalTokenCount": 2500,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2361
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:27:54+00:00"
+}

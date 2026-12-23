@@ -60,6 +60,12 @@
 
 **Why it matters** (36 words): The Magnolia Trail crosses two miles of southeast Alabama forest and provides views of the west fork of the Choctawhatchee River. The park also includes acreage purchased by the Forever Wild Land Trust for hiking trails.
 
+## Buck's Pocket State Park (`albuckspocket`)
+
+**Story** (38 words): Buck's Pocket State Park is known for the sweeping views of its rugged landscape provided from the heights of Point Rock. Located in Alabama, USA, it occupies 2,000 acres surrounding a natural pocket of the Appalachian Mountain chain.
+
+**Why it matters** (20 words): The park surrounds a natural pocket along South Sauty Creek, an upstream tributary on the east side of Guntersville Lake.
+
 ## Cathedral Caverns State Park (`alcathedralcaverns`)
 
 **Story** (44 words): Cathedral Caverns State Park is a 493-acre public recreation area and natural history preserve in Kennamer Cove, Alabama, featuring a karst cave with a large stalagmite forest. It was declared a National Natural Landmark in 1972 and opened as a state park in 2000.
@@ -83,10 +89,4 @@
 **Story** (38 words): DeSoto State Park is a forest area located in Alabama, USA, covering 3,502 acres of forest, rivers, waterfalls, and mountain terrain on Lookout Mountain. Established in 1935, it features the 104-foot-tall DeSoto Falls and borders the Little River.
 
 **Why it matters** (16 words): The park borders the Little River, which flows into the nearby Little River Canyon National Preserve.
-
-## Frank Jackson State Park (`alfrankjackson`)
-
-**Story** (30 words): Frank Jackson State Park is a forest area in Alabama, USA, that covers 2,050 acres. It wraps around Lake Frank Jackson in the city of Opp and opened in 1970.
-
-**Why it matters** (14 words): The park features Lake Frank Jackson, which is an impoundment of Lightwood Knot Creek.
 

@@ -54,23 +54,23 @@ Story: Panola Mountain is a 100-acre granite monadnock located in Rockdale Count
 
 Why: Due to its delicate ecological features, Panola Mountain was designated a National Natural Landmark on December 16, 1980.
 
-## ʻAkaka Falls State Park (`hiakakafalls`) - names not in the research text: Kahuna
+## ʻAkaka Falls State Park (`hiakakafalls`) - names not in the research text: Hawai'i, Kahuna
 
-Story: Akaka Falls State Park is a state park on Hawaii Island, located north of Hilo. It includes the 442-foot tall Akaka Falls and the 300-foot tall Kahuna Falls along Kolekole Stream.
+Story: Akaka Falls State Park is on Hawai'i Island in the U.S. state of Hawaii. It includes the 442-foot-tall Akaka Falls and the 300-foot-tall Kahuna Falls on Kolekole Stream.
 
-Why: The park shelters the oopu alamo, an endemic Hawaiian species of goby fish that climbs the waterfall to spawn in the stream above.
+Why: The park is home to the oopu alamo o, an endemic Hawaiian species of goby fish that climbs the wet rocks near the waterfall to spawn in the stream.
 
 ## Ha'ena State Park (`hihaena`) - names not in the research text: Kaua'i
 
-Story: Ha'ena State Park is a 230-acre park on the north shore of the Hawaiian island of Kaua'i. It features beaches, trails, and ancient Hawaiian sites including sea caves estimated to be more than 4,000 years old. The area surrounding the beaches is vegetated by ironwood trees, coconut palms, ti, and guava.
+Story: Ha'ena State Park is a state park on the north shore of the Hawaiian island of Kaua'i. Covering 230 acres, it is often called the end of the road and provides access to beaches, trails, and ancient Hawaiian sites including sea caves estimated to be more than 4,000 years old.
 
-Why: The park is a destination management example for state parks that are environmentally, culturally, or historically unique. It provides access to the Kalalau Trail, which is the only land access to Nā Pali Coast State Park.
+Why: The park is a destination management example for state parks that are environmentally, culturally, or historically unique. It features archaeological sites associated with the hula and marks the terminus of the Kuhio Highway.
 
-## Makena State Park (`himakena`) - names not in the research text: Kinau
+## Makena State Park (`himakena`) - matters has 58 characters (the place check needs 80 to 520)
 
-Story: Makena State Park is a 165-acre beachside park in Makena on the island of Maui, Hawaii. It contains three separate beaches and a dormant volcanic cinder cone.
+Story: Makena State Park is a 165-acre beachside park in Makena on the island of Maui, Hawaii. Located just south of Wailea, it contains three separate beaches and a dormant volcanic cinder cone.
 
-Why: Just to the south of the park is the Ahihi Kinau Natural Area Reserve.
+Why: Just to the south is the Ahihi Kinau Natural Area Reserve.
 
 ## Waimea Canyon State Park (`hiwaimeacanyon`) - names not in the research text: Kauai
 
@@ -86,7 +86,7 @@ Why: The park provides a habitat for various recorded species including the red 
 
 ## Lake Walcott State Park (`idlakewalcott`) - matters has 68 characters (the place check needs 80 to 520)
 
-Story: Lake Walcott State Park covers 65 acres on the western shore of Lake Walcott in Idaho, United States. It is a public recreation area located near the Minidoka Dam east of Acequia. The state park encompasses an impoundment of the Snake River.
+Story: Lake Walcott State Park spans 65 acres in Idaho, United States, located near the Minidoka Dam. It sits on the western shore of Lake Walcott, which is an 8,000-acre impoundment of the Snake River.
 
 Why: The Minidoka National Wildlife Refuge adjoins the park and the lake.
 
@@ -102,11 +102,11 @@ Story: Edward R. Madigan State Fish and Wildlife Area is a 974-acre conservation
 
 Why: The conservation area contains groves of white oak and hickory typical of central Illinois, and its bottomlands hold one of the state's largest American sycamore trees.
 
-## Fox Ridge State Park (`ilfoxridge`) - matters has 79 characters (the place check needs 80 to 520)
+## Fox Ridge State Park (`ilfoxridge`) - matters has 37 characters (the place check needs 80 to 520)
 
-Story: Fox Ridge State Park is a forest located in Illinois, United States. It covers 2,064 acres in Coles County, Illinois, and ownership was taken over by the State of Illinois in the 1930s.
+Story: Fox Ridge State Park is an Illinois state park on 2,064 acres in Coles County, Illinois, United States. The State of Illinois took over ownership of the park sometime in the 1930s.
 
-Why: The park is home to species such as whitetaileddee, raccoon, and turkeyvulture.
+Why: The park is located in Illinois, USA.
 
 ## Illini State Park (`ilillini`) - matters has 37 characters (the place check needs 80 to 520)
 
@@ -114,17 +114,17 @@ Story: Illini State Park is a forest covering 510 acres in LaSalle County, Illin
 
 Why: The park is located in Illinois, USA.
 
-## Lake Murphysboro State Park (`illakemurphysboro`) - numbers not in the research text: 1022
+## Lake Murphysboro State Park (`illakemurphysboro`) - matters has 77 characters (the place check needs 80 to 520)
 
-Story: Lake Murphysboro State Park is an Illinois state park on 1022 acres in Jackson County, United States. The famous 2015 video was filmed in the lake right before the dam drop to the Big Muddy River.
+Story: Lake Murphysboro State Park is an Illinois state park covering 1,022 acres in Jackson County, Illinois, United States. The famous 2015 it do go down video was filmed in the lake right before the dam drop to the Big Muddy River.
 
-Why: The park provides a habitat for various species including the whitetaileddee and easterncottont.
+Why: The park features a lake that connects via a dam drop to the Big Muddy River.
 
 ## Nauvoo State Park (`ilnauvoo`) - names not in the research text: Illinois'
 
 Story: Nauvoo State Park is an Illinois state park on 148 acres in Hancock County, Illinois, United States near the banks of the Mississippi River. It contains a 13-acre manmade lake named Lake Horton, the Rheinberger House Museum, and Illinois' oldest vineyard.
 
-Why: Lake Horton is stocked with largemouth bass, channel catfish, and bluegill. Native animals include deer, skunks, opossum, and raccoon.
+Why: Lake Horton is stocked with largemouth bass, channel catfish, and bluegill. Native animals include deer, skunks, opossum, and raccoon, alongside various birds.
 
 ## Brown County State Park (`inbrowncounty`) - matters has 42 words (limit 40)
 
@@ -138,17 +138,17 @@ Story: Mitchell Sinkhole Plain Nature Preserve is a grassland located in Indiana
 
 Why: The region is home to various species such as chinkapinoak, tuliptree, and the eastern graysqu.
 
-## Shakamak Prairie Nature Preserve (`inshakamakprairien`) - names not in the research text: Biodiversity, Facility, Information
+## Shakamak Prairie Nature Preserve (`inshakamakprairien`) - story has 60 characters (the place check needs 120 to 620)
 
-Story: Shakamak Prairie Nature Preserve is located in Indiana, USA. It is a natural place in the app where species like the white-tailed deer, eastern cottontail, and fox squirrel live.
+Story: Shakamak Prairie Nature Preserve is located in Indiana, USA.
 
-Why: It serves as a habitat area recorded in the Global Biodiversity Information Facility database.
+Why: It is home to recorded species such as poison ivy, sassafras, shingle oak, and the white-tailed deer.
 
-## Dale Hollow Lake State Park (`kydalehollowlakest`) - matters has 79 characters (the place check needs 80 to 520)
+## Dale Hollow Lake State Park (`kydalehollowlakest`) - matters has 72 characters (the place check needs 80 to 520)
 
-Story: Dale Hollow Lake State Park is a Kentucky state park located on the Frogue Peninsula on the northern shore of Dale Hollow Reservoir in Clinton and Cumberland counties. The park comprises 3,400 acres, and the lake comprises 27,600 acres.
+Story: Dale Hollow Lake State Park is located on the Frogue Peninsula on the northern shore of Dale Hollow Reservoir in Clinton and Cumberland counties in Kentucky, USA. The park comprises 3,400 acres, and the lake comprises 27,600 acres.
 
-Why: The park and lake span across Clinton and Cumberland counties in Kentucky, USA.
+Why: The park is a Kentucky state park associated with Dale Hollow Reservoir.
 
 ## Greenbo Lake State Resort Park (`kygreenbolakestate`) - matters has 64 characters (the place check needs 80 to 520)
 

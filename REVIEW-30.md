@@ -1,92 +1,92 @@
 # REVIEW-30.md
 
-## Lake Vermilion-Soudan Underground Mine State Park (`mnlakevermilionsou`)
+## Warren Dunes State Park (`miwarrendunes`)
 
-**Story** (45 words): Lake Vermilion-Soudan Underground Mine State Park is located in Minnesota, USA, on the south shore of Lake Vermilion in the Vermilion Range. It sits at the site of Minnesota's oldest, deepest, and richest iron mine, which was donated to the State of Minnesota in 1965.
+**Story** (40 words): Warren Dunes State Park is a public recreation area located along the eastern shore of Lake Michigan in Berrien County, Michigan. It covers 1,500 acres and features large sand dunes including Tower Hill, which stands 240 feet above Lake Michigan.
 
-**Why it matters** (18 words): The site has been designated a U.S. National Historic Landmark and includes the Stuntz Bay Boathouse Historic District.
+**Why it matters** (27 words): The dunes and beach area were preserved by a local businessman, Edward K. Warren, as a conservation measure. In 1930, the area became a Michigan state park.
 
-## Maplewood State Park (`mnmaplewood`)
+## White Pine Trail State Park (`miwhitepinetrail`)
 
-**Story** (41 words): Maplewood State Park is a state park in Minnesota, United States, located in Otter Tail County in the Leaf Mountains. Established in 1965, the park encompasses 9,250 acres and is known for its hardwood trees providing a display of fall colors.
+**Story** (43 words): Fred Meijer White Pine Trail State Park is a 92-mile long linear state park located in the U.S. state of Michigan, extending from northern Grand Rapids to Cadillac. The park lies on a path graded for the former Grand Rapids and Indiana Railroad.
 
-**Why it matters** (20 words): The state park preserves a pre-contact habitation site occupied in two different periods within a forest and prairie transition zone.
+**Why it matters** (28 words): The trail is connected to other trail systems in the state, including the Kent Trails system, the Musketawa Trail, and the Pere Marquette State Trail in Reed City.
 
-## Mille Lacs Kathio State Park (`mnmillelacskathio`)
+## Wilderness State Park (`miwilderness`)
 
-**Story** (30 words): Mille Lacs Kathio State Park is a Minnesota state park on Mille Lacs Lake. The park preserves habitation sites and mound groups that document Dakota Indian culture and Ojibwe-Dakota relationships.
+**Story** (30 words): Wilderness State Park covers 12,800 acres in Northern Michigan, bordering Lake Michigan. It features 26 miles of shoreline, diverse forested dune and swale complexes, wetlands, camping areas, and hiking trails.
 
-**Why it matters** (18 words): The park contains 19 identified archaeological sites, making it one of the most significant archaeological collections in Minnesota.
+**Why it matters** (29 words): The state park's cobble beach areas provide an excellent habitat for the federally endangered piping plover, and it supports animals that are part of the northern Great Lakes ecosystem.
 
-## Savanna Portage State Park (`mnsavannaportage`)
+## Banning State Park (`mnbanning`)
 
-**Story** (38 words): Savanna Portage State Park is located in Minnesota, USA, and was established in 1961. The park spans 14,000 acres or 15,818 acres and preserves the historic Savanna Portage trail. It features peat bogs, marshes, lakes, and rolling hills.
+**Story** (43 words): Banning State Park is a state park in Pine County, Minnesota, United States, stretched along 10 miles of the Kettle River. The park features 1.5 miles of churning rapids, dramatic sandstone rock formations, large potholes carved by the river, and Robinson Ice Cave.
 
-**Why it matters** (36 words): The park preserves a historic 6-mile canoe portage used for centuries by Native Americans, explorers, and fur traders to connect the Mississippi River and Lake Superior watersheds. Its wetlands and forests shelter land animals and birds.
+**Why it matters** (22 words): Robinson Ice Cave is gated to protect the little brown bats, big brown bats, and Keen's myotis bats that hibernate in it.
 
-## Scenic State Park (`mnscenic`)
+## Bear Head Lake State Park (`mnbearheadlake`)
 
-**Story** (41 words): Scenic State Park is a Minnesota state park near Bigfork in Itasca County. Established in 1921, it encompasses 3,936 acres of virgin pine forests that surround Sandwick Lake and Coon Lake. The Ojibwe tribe had previously used the area for hunting.
+**Story** (47 words): Bear Head Lake State Park is a state park of Minnesota, United States, established in 1961 in Saint Louis County. It covers about 5,540 acres and entirely surrounds Bear Head Lake and three other fishing lakes, providing ready access to outdoor recreation in the Boundary Waters region.
 
-**Why it matters** (29 words): The park includes virgin pine forests that surround Sandwick Lake and Coon Lake, and also encompasses portions of Lake of the Isles, Tell Lake, Cedar Lake, and Pine Lake.
+**Why it matters** (31 words): Surrounded by lightly populated forestland, the park supports a fuller range of species than many parks ringed by human development, including large mammals such as moose, black bears, and timber wolves.
 
-## Sibley State Park (`mnsibley`)
+## Cascade River State Park (`mncascaderiver`)
 
-**Story** (33 words): Sibley State Park is a Minnesota state park near New London on the shores of Andrew Lake. Stone structures in the park were constructed between 1935 and 1938 by the Civilian Conservation Corps.
+**Story** (46 words): Cascade River State Park is a state park located near the northeastern tip of Minnesota, US. It sits in a rocky and rugged location where the Cascade River descends to meet Lake Superior, and it features many different types of wildlife including various birds and mammals.
 
-**Why it matters** (27 words): The park is home to mammalian species including white-tailed deer, red and gray foxes, coyote, raccoon, chipmunk, red and gray squirrels, mink, striped skunk, badger, and woodchuck.
+**Why it matters** (27 words): The site is connected to the Superior Hiking Trail and was originally named Cascade River State Wayside before being listed on the National Register of Historic Places.
 
-## Split Rock Lighthouse State Park (`mnsplitrocklightho`)
+## Crow Wing State Park (`mncrowwing`)
 
-**Story** (33 words): Split Rock Lighthouse State Park is a state park of Minnesota on the North Shore of Lake Superior. It is 2,200-acre and best known for the picturesque Split Rock Lighthouse built in 1910.
+**Story** (47 words): Crow Wing State Park is a state park of Minnesota, United States, located at the confluence of the Mississippi and Crow Wing Rivers. Authorized in 1959, the area lies on an outwash plain and features oak forest, red, white, and jack pine, aspen, prairie, and wetland openings.
 
-**Why it matters** (22 words): The park provides a home for wildlife including white-tailed deer, moose, black bears, and peregrine falcons that nest on the lakeside cliffs.
+**Why it matters** (30 words): The park is home to wildlife species such as coyote, white-tailed deer, eagle, beaver, hawk, muskrat, waterfowl, fox, and various songbirds. It also interprets the site of Old Crow Wing.
 
-## Whitewater State Park (`mnwhitewater`)
+## Fort Snelling State Park (`mnfortsnelling`)
 
-**Story** (41 words): Whitewater State Park is located in Minnesota, United States, in Winona County in the southeastern blufflands area of the state. The 2,700-acre park preserves a stretch of the Whitewater River surrounded by rocky bluffs. It features scenic overlooks and trout fishing.
+**Story** (53 words): Fort Snelling State Park is a state park in Minnesota, USA, located at the confluence of the Mississippi and Minnesota rivers. Opened in 1962, the bulk of the park preserves the bottomland forest, rivers, and backwater lakes below the river bluffs. Abundant wildlife includes white-tailed deer, fox, woodchuck, badger, skunk, turkey, and coyote.
 
-**Why it matters** (30 words): The park is located where the Rochester Plateau Subsection and the Blufflands Subsection meet, both of which are part of the Paleozoic Plateau section of the Eastern Broadleaf Forest Province.
+**Why it matters** (40 words): Both the state park and historic fort structure are part of the Mississippi National River and Recreation Area, a National Park Service site. Trails connect the park to the Minnesota Valley National Wildlife Refuge, Minnehaha Park, and regional trail systems.
 
-## Wild River State Park (`mnwildriver`)
+## Frontenac State Park (`mnfrontenac`)
 
-**Story** (50 words): Wild River State Park is a state park of Minnesota, United States, curving along 18 miles of the St. Croix River. Authorized in 1973, it is a mix of second-growth forest and meadow with scattered wetlands. Prevalent mammals include beaver, raccoon, river otter, fox, coyote, squirrel, mink, and white-tailed deer.
+**Story** (41 words): Frontenac State Park is a state park of Minnesota, United States, on the Mississippi River. The centerpiece of the park is a steep limestone bluff overlooking Lake Pepin. The park is notable both for its history and for its birdwatching opportunities.
 
-**Why it matters** (34 words): The park serves as a north-south continuous corridor along the St. Croix River, which is used as a migration route for many birds. It also contains habitats such as oak savanna and prairie areas.
+**Why it matters** (21 words): The park is located on the Mississippi Flyway and has been known for birdwatching since 1900, with 260 bird species sighted.
 
-## Dr. Edmund A. Babler Memorial State Park (`mobabler`)
+## George H. Crosby Manitou State Park (`mngeorgehcrosbyman`)
 
-**Story** (35 words): Dr. Edmund A. Babler Memorial State Park is located in Missouri, USA. In the U.S. state of Missouri, state parks are administered by the Division of State Parks of the Missouri Department of Natural Resources.
+**Story** (38 words): George H. Crosby Manitou State Park is located in Minnesota, US. It covers 3,320 acres of land donated by George H. Crosby in 1955. The park is situated on the Manitou River and was intentionally left largely undeveloped.
 
-**Why it matters** (22 words): As of 2026, the division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
+**Why it matters** (24 words): The park contains many undisturbed miles of fir, cedar, spruce, and northern hardwoods. It was the first backpacking campground in the state of Minnesota.
 
-## Bennett Spring State Park (`mobennettspring`)
+## Glacial Lakes State Park (`mnglaciallakes`)
 
-**Story** (41 words): Bennett Spring State Park is a public recreation area in Missouri, USA, located in Bennett Springs. Centered on a spring that flows into the Niangua River, the park offers trout fishing for rainbow and brown trout, camping, hiking trails, and canoeing.
+**Story** (38 words): Glacial Lakes State Park is located in Minnesota, USA, and was founded in 1963. It features many glacial landforms and covers rolling prairie in the Leaf Mountains. Signalness Lake is the largest body of water in the park.
 
-**Why it matters** (23 words): The park is centered on a natural spring that averages 100 million gallons of daily flow and supplies water to a fish hatchery.
+**Why it matters** (30 words): The park preserves some of the remaining rolling prairie that previously covered much of the state. It also sits in a transition zone between western prairie and eastern hardwood forest.
 
-## Big Lake State Park (`mobiglake`)
+## Great River Bluffs State Park (`mngreatriverbluffs`)
 
-**Story** (33 words): Big Lake State Park is located in northwest Missouri, United States. Established in 1932, the 407-acre state park sits at the northern end of Big Lake, which is the state's largest oxbow lake.
+**Story** (47 words): Great River Bluffs State Park is located in Minnesota, United States, on the Mississippi River southeast of Winona. The 1,350-acre park preserves steep-sided bluffs rising 500 feet above the river and narrow valleys. It supports rare and fragile plant communities including goat prairies and northern white cedar.
 
-**Why it matters** (16 words): The public recreation area provides space for activities such as boating, camping, picnicking, fishing, and swimming.
+**Why it matters** (30 words): The park preserves steep-sided bluffs and narrow valleys that support rare and fragile plant communities. Two of the bluffs receive further protection under the Minnesota Scientific and Natural Areas program.
 
-## Big Muddy National Fish and Wildlife Refuge (`mobigmuddynational`)
+## Itasca State Park (`mnitasca`)
 
-**Story** (48 words): The Big Muddy National Fish and Wildlife Refuge is located in Missouri, USA. Established in 1994, it has grown to over 16,700 acres spread out as individual units along the Missouri River between Kansas City and St. Louis. These acres allow the Missouri River to enter its floodplain.
+**Story** (46 words): Itasca State Park is located in Minnesota, United States, and contains the headwaters of the Mississippi River. Established on April 20, 1891, it is Minnesota's first state park and spans 32,690 acres. Some of the red pine trees in the park are over 200 years old.
 
-**Why it matters** (24 words): The acres of habitat benefit floodplain-dependent fish and wildlife species. Management has created side channels, cut down levees, and allowed floodplain vegetation to return.
+**Why it matters** (34 words): Three terrestrial biomes intersect in the region to provide a habitat for numerous animals and vegetation. The area includes some of the finest remaining stands of virgin red pine, spruce-balsam fir, and maple-basswood-aspen forest.
 
-## Big Sugar Creek State Park (`mobigsugarcreek`)
+## Jay Cooke State Park (`mnjaycooke`)
 
-**Story** (39 words): Big Sugar Creek State Park is a public recreation area encompassing more than 2,000 acres in southwest Missouri, United States. Established in 1992, the park features a three-mile-long trail for hiking and includes the Elk River Breaks Natural Area.
+**Story** (45 words): Jay Cooke State Park is a state park of Minnesota, United States, protecting the lower reaches of the Saint Louis River. The park reaches a size of 8,818 acres and celebrates its 100-year anniversary. It features a rocky gorge and historic Civilian Conservation Corps structures.
 
-**Why it matters** (23 words): The park matters because it was established to preserve part of the Elk River water system, which Big Sugar Creek is part of.
+**Why it matters** (30 words): The park protects the lower reaches of the Saint Louis River, which was a vital link connecting the Mississippi waterways to the west with the Great Lakes to the east.
 
-## Castlewood State Park (`mocastlewood`)
+## Judge C. R. Magney State Park (`mnjudgecrmagney`)
 
-**Story** (47 words): Castlewood State Park is a public recreation area and Missouri state park occupying 1,818 acres that straddles the Meramec River in St. Louis County, Missouri. Established in 1974, the park offers fishing, boating, and more than 26 miles of trails for hiking, mountain biking, and equestrian use.
+**Story** (46 words): Judge C. R. Magney State Park is a state park in the U.S. state of Minnesota, on Lake Superior's North Shore. It is best known for the Devil's Kettle, an unusual waterfall and rock formation in which half of the Brule River disappears into a pothole.
 
-**Why it matters** (23 words): The park acreage on the south side of the river is accessed from Lone Elk County Park and includes the World Bird Sanctuary.
+**Why it matters** (29 words): The park supports a wide variety of flora and fauna, including large mammals like white-tailed deer, moose, black bears, red foxes, and timber wolves in its remote northern section.
 

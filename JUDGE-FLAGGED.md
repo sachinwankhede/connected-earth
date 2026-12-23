@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1080 passed, 147 flagged. Read only these; the judge flags or passes and never edits.
+1100 passed, 152 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -101,6 +101,16 @@ Judge: The name used in the text is outdated according to the provided source te
 Story: Homolovi Ruins State Park is located in Arizona, United States, preserving over 300 Ancestral Puebloan archaeological sites. The park is situated on a floodplain of the Little Colorado River and features seven separate pueblo ruins built between approximately 1260 and 1400.
 
 Why: This fertile area preserves ancestral Hopi villages that are considered spiritually alive. The park also provides habitat for a bird checklist of over 100 species, including hawks and golden eagles.
+
+## San Rafael Ranch Natural Area (`azsanrafaelranch`)
+
+Problems: The text claims the Red-tailed Hawk preys on the American Kestrel and Raccoon, which is technically supported by the data, but the phrasing is unsuited to children.
+
+Judge: While the feeding links are supported by the source, describing a Red-tailed Hawk preying on a Raccoon is too graphic for a children-friendly nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: San Rafael Ranch Natural Area is located in Arizona, USA. Species recorded here include the Mourning Dove, Savannah Sparrow, Western harvest mouse, American Kestrel, Raccoon, Red-tailed Hawk, Bobcat, and Coyote.
+
+Why: The area supports various species whose interactions are recorded, such as the Red-tailed Hawk preying on the Mourning Dove, Western harvest mouse, American Kestrel, and Raccoon.
 
 ## Yuma Quartermaster Depot State Historic Park (`azyumaquartermaste`)
 
@@ -362,6 +372,16 @@ Story: Bald Point State Park is a forest located in Florida, USA. As of 2006, th
 
 Why: Human activity in the Big Bend coastal region stretches back over 12,000 years, and thirty-one archaeological sites are recorded within or partially within the Bald Point Tract.
 
+## Colt Creek State Park (`flcoltcreek`)
+
+Problems: The text claims the park's water flows to four of Florida's major rivers, but the source text only mentions four rivers in the context of the Green Swamp region, not specifically the park's property.
+
+Judge: The claim in 'WHY IT MATTERS' misattributes the drainage of the entire Green Swamp region to the specific property of Colt Creek State Park. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Colt Creek State Park is a 5,067-acre Florida State Park in Central Florida that opened to the public on January 20, 2007. It is home to many animal species including the American bald eagle, Southern fox squirrel, gopher tortoise, white-tailed deer, wild turkey and bobcat.
+
+Why: The park plays an important role within the floodplain of the Green Swamp region since the water that flows off the property eventually makes its way to four of Florida's major rivers.
+
 ## Econfina River State Park (`fleconfinariver`)
 
 Problems: The text states the park contains 2,000 ha (5,000 acres) of pine flatwoods, but the source text says the park covers 3,377 acres in total.
@@ -542,6 +562,16 @@ Story: Stone State Park is a forest located in Iowa, United States, in the bluff
 
 Why: The park is near the northernmost extent of the Loess Hills and features a transition from clay bluffs and prairie to sedimentary rock hills and bur oak forest.
 
+## Glade Creek State Park (`idgladecreek`)
+
+Problems: pinesiskin
+
+Judge: The text contains a typo for the species name 'pinesiskin', which should be 'pine siskin'. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Glade Creek State Park is located in Idaho, USA. The species recorded here include dwarf red whortleberry, bearberry honeysuckle, bog bilberry, scrub pine, Engelmann spruce, and Cascade mountain ash.
+
+Why: The park provides a habitat for various animals such as the pinesiskin, American red squirrel, Common Raven, American robin, red-breasted nuthatch, ruby-crowned kinglet, yellow-rumped warbler, and red fox.
+
 ## Harriman State Park (`idharriman`)
 
 Problems: The text claims the park is situated on the 11,000-acre Harriman Wildlife Refuge, but the source text states it is situated on the 11,000-acre Harriman State Park (which is the park itself, not a separate refuge).
@@ -561,6 +591,16 @@ Judge: The source text identifies the site as a historical site, not a forest, a
 Story: Cahokia Mounds State Historical Site is a forest located in Illinois, USA. It is home to animals such as the whitetaileddee and the groundhog.
 
 Why: The site records species in the area and forms part of the region's environment.
+
+## Brown County State Park (`inbrowncounty`)
+
+Problems: The text claims the park occupies 15,776 acres, while the source text states it occupies 15,543 acres.
+
+Judge: The acreage figure provided in the story is inconsistent with the description section of the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Brown County State Park is located in the United States in the center of the southern half of the state of Indiana. Occupying 15,776 acres, it is by far the largest of 24 state parks in Indiana. The park opened in 1929 and is known for its scenic views of the hills of southern Indiana.
+
+Why: Two portions of the park have been designated as nature preserves giving them additional protection from development. The 3,349-acre Ten O'Clock Line Nature Preserve contains yellowwood trees and is the home of some of Indiana's deep forest species.
 
 ## Lincoln State Park (`inlincoln`)
 
@@ -1471,4 +1511,14 @@ Judge: The claim about the number of remaining habitats is inaccurate based on t
 Story: Blue and John Crow Mountains National Park covers 495.2 square kilometers of Jamaica. It accounts for 4.5% of Jamaica's land surface and was inscribed as a UNESCO World Heritage Site on 3 July 2015. The park is recognized for its biodiversity and derives its name from the Blue Mountains and the turkey vulture.
 
 Why: The park is the last of two known habitats of the giant swallowtail butterfly, the largest butterfly in the Western Hemisphere. It also serves as a refuge for the endangered Jamaican blackbird, the Jamaican boa, and the Jamaican hutia.
+
+## Al Reem Biosphere Reserve (`xqatar`)
+
+Problems: The claim that the reserve has "dense vegetation" is not supported by the source text.
+
+Judge: The source text explicitly states that vegetation in the reserve's landscape is "extremely sparse" and describes the area as a semi-arid desert, contradicting the claim of dense vegetation. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Al Reem Biosphere Reserve covers 120,000 hectares of northwest Qatar. Established in 2005, this inhabited area includes semi-arid desert landscapes and is home to gazelles and Arabian oryx. Due to its dense vegetation, the reserve is of great importance for the people of Qatar.
+
+Why: The reserve is part of the World Network of Biosphere Reserves in the Arab States and helps protect native desert wildlife such as the Arabian oryx and Arabian gazelle.
 

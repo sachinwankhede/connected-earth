@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Honeymoon Island State Park is a Florida state park protecting most of Honeymoon Island, a barrier island on Florida's Gulf coast in Pinellas County. The park protects shoreline along the Gulf of Mexico together with seagrass beds, mangrove swamps, slash pine flatwoods, and coastal dunes and grasslands.",
+ "matters": "It supports a healthy gopher tortoise population, an osprey nesting colony, nesting loggerhead sea turtles, and is an important site for migratory shorebirds.",
+ "id": "flhoneymoonisland",
+ "name": "Honeymoon Island State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3862,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3907,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3862
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:36:32+00:00"
+}

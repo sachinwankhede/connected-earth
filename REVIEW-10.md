@@ -1,10 +1,40 @@
 # REVIEW-10.md
 
+## Mount Riga State Park (`ctmountrigastatepa`)
+
+**Story** (28 words): Mount Riga State Park is an undeveloped public recreation area located in the town of Salisbury, Connecticut, USA. The state park offers opportunities for hiking and bow hunting.
+
+**Why it matters** (29 words): The Undermountain Trail connects to the northernmost section of the Appalachian Trail in Connecticut from the trail head at Mount Riga State Park's parking lot on Connecticut Route 41.
+
+## Old Furnace State Park (`ctoldfurnace`)
+
+**Story** (55 words): Old Furnace State Park is a forest located in the town of Killingly, Connecticut, USA. Established in 1909 and transferred to the state in 1918, it covers 367 acres at an elevation of 390 feet. The park is adjacent to Ross Pond State Park and features man-made ponds, streams, wetlands, and a second growth forest.
+
+**Why it matters** (30 words): Since the end of the industrial era, the trees have come back to form a second growth forest of deciduous and coniferous trees, providing habitats for a variety of wildlife.
+
+## Rocky Neck State Park (`ctrockyneck`)
+
+**Story** (42 words): Rocky Neck State Park is a public recreation area encompassing 710 acres on Long Island Sound in the town of East Lyme, Connecticut, United States. The park features a white sand beach and small boardwalk, tidal river, and a broad salt marsh.
+
+**Why it matters** (30 words): The park provides a natural habitat for wildlife including the bobcat, white-tailed deer, and great egret. Visitors can explore hiking trails leading to a salt marsh, Baker's Cave, and Shipyard.
+
+## Scantic River State Park (`ctscanticriver`)
+
+**Story** (42 words): Scantic River State Park in Connecticut, USA, features lakes and wetlands along the Scantic River. It consists of several separated parcels totaling 784 acres across the towns of Enfield, East Windsor, and Somers. The public recreation area was first planned in 1967.
+
+**Why it matters** (34 words): Managed by the Connecticut Department of Energy and Environmental Protection, the park is suitable for hiking, fishing, and hunting. Selected parcels are open to hunting, including the Powder Hollow area and the Harrington Lot.
+
 ## Sleeping Giant State Park (`ctsleepinggiant`)
 
 **Story** (38 words): Sleeping Giant State Park is a forest located in Connecticut, USA. It is named for its resemblance to a slumbering human figure and features a rugged traprock mountain. The park spans 1,500 acres and offers expansive clifftop vistas.
 
 **Why it matters** (27 words): The park is part of the narrow, linear Metacomet Ridge. It hosts unusual microclimates that support several plant and animal species that are state-listed or globally rare.
+
+## Sunnybrook State Park (`ctsunnybrook`)
+
+**Story** (30 words): Sunnybrook State Park is a public recreation area encompassing 464 acres in Torrington, Connecticut. Opened in 1970, it offers hiking, picnicking, hunting, and fishing along the East Branch Naugatuck River.
+
+**Why it matters** (28 words): The state park serves as the southwestern terminus for the blue-blazed John Muir Trail, which crosses Paugnut State Forest to the loop trail at Burr Pond State Park.
 
 ## Wooster Mountain State Park (`ctwoostermountains`)
 
@@ -59,34 +89,4 @@
 **Story** (42 words): Fenwick Island State Park covers 375 acres in Sussex County, Delaware, United States. Established in 1966, it is located on a narrow strip of land between the Atlantic Ocean and Little Assawoman Bay and remains largely undeveloped due to constantly shifting dunes.
 
 **Why it matters** (23 words): The park borders both the Atlantic Ocean and Little Assawoman Bay, offering habitats associated with lakes and wetlands and supporting local wildlife species.
-
-## Fork Branch Nature Preserve (`deforkbranchnature`)
-
-**Story** (30 words): Fork Branch Nature Preserve is a forest located in Delaware, USA. It is home to plants and animals such as the american beech, willow oak, american beaver, and white-tailed deer.
-
-**Why it matters** (11 words): The preserve shelters various species that interact within its forest ecosystem.
-
-## Fort Delaware State Park (`defortdelaware`)
-
-**Story** (33 words): Fort Delaware State Park is a 248-acre Delaware state park on Pea Patch Island in the Delaware River. Established in 1951, it features a historic Civil War fort and a migratory bird rookery.
-
-**Why it matters** (19 words): The island provides a significant wetlands stop for migratory birds along the Atlantic Flyway, including herons, egrets, and ibises.
-
-## Fort DuPont State Park (`defortdupont`)
-
-**Story** (39 words): Fort DuPont State Park is located in Delaware, USA. It became Delaware's 13th state park in 1992 after a portion of Fort DuPont was redesignated. The fort was originally named in honor of Rear Admiral Samuel Francis Du Pont.
-
-**Why it matters** (33 words): The site includes the Fort DuPont Historic District and was listed in the National Register of Historic Places. It connects to the history of the Delaware River and the water approach to Philadelphia.
-
-## Holts Landing State Park (`deholtslanding`)
-
-**Story** (48 words): Holts Landing State Park is located in Sussex County, Delaware, United States, covering an area of 205 acres on the southern shore of Indian River Bay. The forest features hiking trails, wilderness campsites, and fresh water ponds, and is home to diverse wildlife including white-tailed deer and ospreys.
-
-**Why it matters** (31 words): The park's coastal bay environments, mixed hardwood and conifer forests, marshes, and the Assawoman Canal provide habitats for a wide variety of local plants and animals, including wading birds and songbirds.
-
-## Killens Pond State Park (`dekillenspond`)
-
-**Story** (33 words): Killens Pond State Park is a forest in Delaware, USA, located in Kent County. It surrounds a pond known as Killens Pond along the Murderkill River and opened to the public in 1965.
-
-**Why it matters** (18 words): The park surrounds a 75-acre pond and the Murderkill River, offering trails and habitat for common game fish.
 

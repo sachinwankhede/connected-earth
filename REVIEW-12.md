@@ -1,5 +1,53 @@
 # REVIEW-12.md
 
+## Dunns Creek State Park (`fldunnscreek`)
+
+**Story** (36 words): Dunns Creek State Park is a Florida State Park in Florida, USA, covering a 6,302-acre property. It provides outflow from Crescent Lake to the St Johns River and features a history of Native American burial mounds.
+
+**Why it matters** (22 words): Together with the Dunns Creek Conservation Area, it provides large floodplain areas and water storage to protect the shoreline on Dunns Creek.
+
+## Econfina River State Park (`fleconfinariver`)
+
+**Story** (29 words): Econfina River State Park is a Florida State Park covering 3,377 acres located on the Gulf of Mexico at the mouth of the Econfina River in the United States.
+
+**Why it matters** (19 words): The park contains pine flatwoods, oak and palm forests, and broad expanses of salt marsh dotted with pine islands.
+
+## Edward Ball Wakulla Springs State Park (`fledwardballwakull`)
+
+**Story** (36 words): Edward Ball Wakulla Springs State Park is a 6,000 acre wildlife sanctuary located in Wakulla County, Florida, south of Tallahassee. It contains Wakulla Springs, which is one of the world's largest and deepest first-order freshwater springs.
+
+**Why it matters** (32 words): The park is an exit point of the Floridan Aquifer and gives rise to the Wakulla River, which flows several miles to the south where it empties into the Gulf of Mexico.
+
+## Faver-Dykes State Park (`flfaverdykes`)
+
+**Story** (31 words): Faver-Dykes State Park is a Florida State Park located in Florida, USA, bordering Pellicer Creek. The park is a forest where activities include fishing, picnicking, boating, canoeing, camping, and wildlife viewing.
+
+**Why it matters** (32 words): The park provides a home for various wildlife, including white-tailed deer, bobcats, river otters, and many birds such as bald eagles, falcons, hawks, egrets, wood storks, white ibis, wild turkeys, and herons.
+
+## Highlands Hammock State Park (`flhighlandshammock`)
+
+**Story** (37 words): Highlands Hammock State Park covers 9,000 acres in Highlands County, Florida, west of Sebring. Opened in 1931, it features old-growth forest with an old-growth bald cypress swamp and trees believed to be over a thousand years old.
+
+**Why it matters** (26 words): Part of the natural area is recognized by the Old-Growth Forest Network. The park shelters wildlife including white-tailed deer, American alligators, and the rare Florida panther.
+
+## Hillsborough River State Park (`flhillsboroughrive`)
+
+**Story** (42 words): Hillsborough River State Park is located in Florida, USA, covering over 1,369 hectares or 3,383 acres. Created in 1938, it is one of the eight original Florida State Parks and features a swiftly flowing section of the Hillsborough River with small rapids.
+
+**Why it matters** (30 words): The park is cleaved into two halves by the Hillsborough River, which is a blackwater river and one of the few rivers in Florida to have a system of rapids.
+
+## Honeymoon Island State Park (`flhoneymoonisland`)
+
+**Story** (47 words): Honeymoon Island State Park is a Florida state park protecting most of Honeymoon Island, a barrier island on Florida's Gulf coast in Pinellas County. The park protects shoreline along the Gulf of Mexico together with seagrass beds, mangrove swamps, slash pine flatwoods, and coastal dunes and grasslands.
+
+**Why it matters** (23 words): It supports a healthy gopher tortoise population, an osprey nesting colony, nesting loggerhead sea turtles, and is an important site for migratory shorebirds.
+
+## Ichetucknee Springs State Park (`flichetuckneesprin`)
+
+**Story** (49 words): Ichetucknee Springs State Park is a 2,241-acre Florida State Park and National Natural Landmark located in Florida, USA, near Fort White. It centers around the Ichetucknee River, which flows through shaded hammocks and wetlands into the Santa Fe River. The river is fed by natural springs from the aquifer.
+
+**Why it matters** (37 words): The park protects a spring-run ecosystem where the state of Florida purchased the property in 1970 out of concern for its protection. Park wildlife includes white-tailed deer, American alligators, and West Indian manatees in the winter months.
+
 ## John Pennekamp Coral Reef State Park (`fljohnpennekampcor`)
 
 **Story** (50 words): John Pennekamp Coral Reef State Park is located on Key Largo in Florida and was the first underwater park in the United States. It opened in 1963 and includes around 70 square nautical miles of adjacent Atlantic Ocean waters. The primary attractions are the coral reefs and associated marine life.
@@ -41,52 +89,4 @@
 **Story** (47 words): Torreya State Park is a 13,735 acres Florida State Park located north of S.R 12 on the Apalachicola River, in northwestern Florida. It has one of the most variable terrains of any in Florida, featuring river swamps, high pinelands, extensive ravines, and high bluffs along the river.
 
 **Why it matters** (38 words): It is named for the Florida Nutmeg trees, a rare species of Torreya tree endemic to the local east bank of the Apalachicola River's limestone bluffs, and serves as a home for endangered species like the few-flowered croomia.
-
-## Wekiwa Springs State Park (`flwekiwasprings`)
-
-**Story** (40 words): Wekiwa Springs State Park is a 7,000-acre park in Apopka, Florida, located north of Orlando. It contains the head water of the Wekiva River and features a natural spring with crystal clear water and a year-round temperature of 72 °F.
-
-**Why it matters** (24 words): The park shelters rare wildlife, including the Wekiwa hydrobe and the Wekiwa siltsnail, which are endemic to Wekiwa Springs and described as critically imperiled.
-
-## Werner-Boyce Salt Springs State Park (`flwernerboycesalts`)
-
-**Story** (45 words): Werner-Boyce Salt Springs State Park is a Florida state park located in Pasco County, Florida near Port Richey, Florida, along the Gulf of Mexico on the Atlantic coastal plain. The park is named, in part, for a 98 meters deep saltwater spring in the park.
-
-**Why it matters** (21 words): The park's wildlife include gray foxes, gopher tortoises, alligators, and West Indian manatees, as well as about 150 species of bird.
-
-## A. H. Stephens State Park (`gaahstephens`)
-
-**Story** (27 words): A. H. Stephens State Park is a forest located in Crawfordville, Georgia, USA. The park covers 1,177 acres and contains mill ponds for fishing and nature trails.
-
-**Why it matters** (18 words): The park provides a natural habitat for various plants and animals, including sweetgum, red maple, and white-tailed deer.
-
-## Black Rock Mountain State Park (`gablackrockmountai`)
-
-**Story** (44 words): Black Rock Mountain State Park covers 1,743 acres in Rabun County, Georgia, in the Blue Ridge Mountains. Established in 1952, it is the state's highest state park and features sheer cliffs of dark-colored biotite gneiss, four peaks over 3,000 feet, and Black Rock Lake.
-
-**Why it matters** (39 words): The park provides hiking trails through forests and mountain streams that connect to the Eastern Continental Divide and flow into the Chattooga River. It shelters diverse plant-filled coves and offers vistas extending into the Great Smoky Mountains National Park.
-
-## Chattahoochee Bend State Park (`gachattahoocheeben`)
-
-**Story** (41 words): Chattahoochee Bend State Park is located in Coweta County, Georgia, and covers 2,910 acres of forest along a bend in the Chattahoochee River. It is one of the state's largest state parks and opened to the public on July 1, 2011.
-
-**Why it matters** (24 words): The park provides a natural habitat for wildlife including black bears, white-tailed deer, and various bird species across its forest ecosystem in Georgia, USA.
-
-## Cloudland Canyon State Park (`gacloudlandcanyon`)
-
-**Story** (34 words): Cloudland Canyon State Park covers 3,485 acres on the western edge of Lookout Mountain in Georgia, USA. The canyon is more than 1,000 feet deep and features rugged geology, waterfalls, and steep sandstone bluffs.
-
-**Why it matters** (24 words): The park's diverse forests and streams provide a protected habitat for native trees, flowers, and animals such as the black bear and whitetailed deer.
-
-## Don Carter State Park (`gadoncarter`)
-
-**Story** (33 words): Don Carter State Park is a forest located in Hall County, Georgia, along the shores of Lake Lanier. Opened to the public in 2013, it is Georgia's newest state park as of 2022.
-
-**Why it matters** (20 words): It is the only state park along the shores of Lake Lanier, situated on the north side of the reservoir.
-
-## F. D. Roosevelt State Park (`gafdroosevelt`)
-
-**Story** (44 words): F.D. Roosevelt State Park is Georgia's largest state park, covering 9,049 acres along the Pine Mountain Range near Warm Springs. Named after former U.S. President Franklin Delano Roosevelt, the park features the Pine Mountain Trail and historic structures built by the Civilian Conservation Corps.
-
-**Why it matters** (27 words): The park protects the Pine Mountain Ridge, which is Georgia's southernmost mountainous area and a feature of the Piedmont Plateau, providing habitats for hardwood and pine forests.
 

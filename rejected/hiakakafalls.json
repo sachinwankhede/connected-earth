@@ -1,22 +1,22 @@
 {
- "story": "Akaka Falls State Park is a state park on Hawaii Island, located north of Hilo. It includes the 442-foot tall Akaka Falls and the 300-foot tall Kahuna Falls along Kolekole Stream.",
- "matters": "The park shelters the oopu alamo, an endemic Hawaiian species of goby fish that climbs the waterfall to spawn in the stream above.",
+ "story": "Akaka Falls State Park is on Hawai'i Island in the U.S. state of Hawaii. It includes the 442-foot-tall Akaka Falls and the 300-foot-tall Kahuna Falls on Kolekole Stream.",
+ "matters": "The park is home to the oopu alamo o, an endemic Hawaiian species of goby fish that climbs the wet rocks near the waterfall to spawn in the stream.",
  "id": "hiakakafalls",
  "name": "ʻAkaka Falls State Park",
  "model": "gemini-3.5-flash-lite",
- "prompt": "stories-2",
+ "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 2206,
-  "candidatesTokenCount": 88,
-  "totalTokenCount": 2294,
+  "promptTokenCount": 2811,
+  "candidatesTokenCount": 98,
+  "totalTokenCount": 2909,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 2206
+    "tokenCount": 2811
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-11-14T12:25:11+00:00",
- "rejected": "names not in the research text: Kahuna"
+ "at": "2026-12-23T12:26:57+00:00",
+ "rejected": "names not in the research text: Hawai'i, Kahuna"
 }

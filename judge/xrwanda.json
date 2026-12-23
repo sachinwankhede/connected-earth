@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Nyungwe Forest National Park is located in southwestern Rwanda, covering approximately 1,019 square kilometres of rainforest, bamboo, grassland, swamps, and bogs. Established in 2004, it reaches a maximum altitude of 3,000 metres at Mount Bigugu. It is widely considered the best preserved montane rainforest in Africa.",
+ "matters": "The park is a priority for conservation in Africa, containing 13 primate species and a high number of restricted-range species found only in the Albertine Rift montane forests ecoregion. It shelters colonies of chimpanzees and Angola colobus.",
+ "id": "xrwanda",
+ "name": "Nyungwe Forest National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5422,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 5467,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5422
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:43:39+00:00"
+}
