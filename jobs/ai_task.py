@@ -25,6 +25,7 @@ class Task:
     def items(self, in_dir, out_dir, again): raise NotImplementedError   # the items still to draft, in a fixed order
     def check(self, answer, source, item=None): return None               # None when usable, else the reason it is rejected
     def review(self, out_dir): pass                                       # write the files a person reads (optional)
+    def replace(self, pid, out_dir): pass                                 # called just before a new answer for `pid` is saved
 
 def write(path, obj):
     os.makedirs(os.path.dirname(path), exist_ok=True); tmp = path + '.tmp'
@@ -46,6 +47,7 @@ def run(task, in_dir, out_dir, limit, again, chain, key, provider=None, gap=GAP,
         why = task.check(r['answer'], it.source, it)
         rec = {k: (v.strip() if isinstance(v, str) else v) for k, v in r['answer'].items()}   # the answer's own fields first; the run's fields below win on a clash
         rec.update(it.meta); rec.update(id=it.id, name=it.name, model=r['model'], prompt=task.prompt_version, tokens=t, at=datetime.datetime.now(datetime.timezone.utc).isoformat(timespec='seconds'))
+        task.replace(it.id, out_dir)
         if why: rec['rejected'] = why; write(os.path.join(base, 'rejected', it.id + '.json'), rec); n['rejected'] += 1
         else: write(os.path.join(base, it.id + '.json'), rec); n['accepted'] += 1
         log('%s -> %s' % (it.id, 'REJECTED: ' + why if why else 'ok'))
@@ -69,6 +71,13 @@ class Stories(Task):
         return out
     def check(self, answer, source, item=None): return self.g.check(answer, source, getattr(self, 'kinds', {}).get(item.id if item else None, ''))
     def review(self, out_dir): self.g.review(out_dir)
+    def replace(self, pid, out_dir):
+        """A draft the judge flagged gets one fresh attempt (owner 23 Dec): the flag moves to judge/retried/ (so there is no second one) and the old draft goes, so the judge reads the new one."""
+        flag = os.path.join(out_dir, 'judge', 'rejected', pid + '.json')
+        if not os.path.exists(flag): return
+        os.makedirs(os.path.join(out_dir, 'judge', 'retried'), exist_ok=True); os.replace(flag, os.path.join(out_dir, 'judge', 'retried', pid + '.json'))
+        for f in (os.path.join(out_dir, pid + '.json'), os.path.join(out_dir, 'judge', pid + '.json')):
+            if os.path.exists(f): os.remove(f)
 
 JUDGE_SYSTEM = ('You are a careful reviewer for a children-friendly nature atlas. You get a SOURCE TEXT about a protected place and two short texts written from it: STORY and WHY IT MATTERS. You never rewrite them. '
                 'Decide whether they can be published as they are. Answer "flag" if ANY of these is true, else "ok":\n'
