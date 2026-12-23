@@ -56,6 +56,8 @@ def audit(root=ROOT):
     tab = species.table(root); same = web_same(root); web = web_rows(root); names = {norm(r.get('name') or '') for r in tab.values()}; wanted = {}
     for k, v in web.items():
         if v and v[0] == 'change' and v[1]: wanted[norm(v[1])] = wanted.get(norm(v[1]), 0) + 1
+    def taken(sid, kind, new):   # the row writer's own duplicate rule (R5a, lib/rows.py): "Leafcutter ants" is taken when another row is "Leafcutter ant", so that rename can never be applied and is not asked for
+        return any(k != sid and r.get('sk') == kind and species.same_name(r.get('name'), new) for k, r in tab.items())
     out_nodes = []; use = collections.Counter(); places = collections.defaultdict(set)
     over = {(p, n): (c, t, pg) for p, n, _sid, _k, _hn, _hw, c, t, pg in OR.scan(root, tab)}
     for pid, n in place_nodes(root):
@@ -77,7 +79,7 @@ def audit(root=ROOT):
             'no_page': not page,
             'no_latin': kind == 'taxon' and not r.get('latin'),
             'name_breaks_rule': bool(page) and kind in ('taxon', 'group') and not scientific(page, r) and plain(name) != plain(page) and sid not in same,
-            'name_unchecked': bool(page) and kind in ('taxon', 'group') and scientific(page, r) and (sid not in web or (web[sid][0] == 'change' and plain(name) != plain(web[sid][1] or name) and norm(web[sid][1]) not in names and wanted.get(norm(web[sid][1]), 0) < 2)),
+            'name_unchecked': bool(page) and kind in ('taxon', 'group') and scientific(page, r) and (sid not in web or (web[sid][0] == 'change' and plain(name) != plain(web[sid][1] or name) and norm(web[sid][1]) not in names and not taken(sid, kind, web[sid][1]) and wanted.get(norm(web[sid][1]), 0) < 2)),
             'shared_page': bool(page) and len(by_page.get((kind, norm(page)), [])) > 1,
             'shared_name': bool(name) and len(by_name.get((kind, norm(name)), [])) > 1,
             'shared_latin': kind == 'taxon' and bool(r.get('latin')) and len(by_latin.get(norm(r['latin']), [])) > 1,
