@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The source text does not mention the hooded pitohui or the spectacled flying fox."
+ ],
+ "reason": "The story includes species that are not mentioned in the provided source text.",
+ "story": "Varirata National Park and the Owen Stanley foothills are located in Papua New Guinea. This forest area is home to wildlife including the Raggiana bird-of-paradise, hooded pitohui, and spectacled flying fox.",
+ "matters": "The park provides a habitat for forest species such as the Raggiana bird-of-paradise, which is an important seed disperser of fruiting trees in New Guinea.",
+ "page": "Raggiana bird-of-paradise",
+ "id": "xpng",
+ "name": "Varirata National Park and the Owen Stanley foothills",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1114,
+  "candidatesTokenCount": 63,
+  "totalTokenCount": 1177,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1114
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:19:24+00:00",
+ "rejected": "The source text does not mention the hooded pitohui or the spectacled flying fox."
+}

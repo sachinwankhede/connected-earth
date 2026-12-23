@@ -1,0 +1,29 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The source text does not mention whitebark pine seeds, rust disease, aspen decline, or osprey and cutthroat trout population trends.",
+  "The source text does not support the claim that the ecosystem is 22 million acres."
+ ],
+ "reason": "The texts contain specific ecological claims and data points that are not present in the provided source text.",
+ "story": "Yellowstone anchors one of the last large, nearly intact ecosystems of the northern temperate zone: about 22 million acres of the central Rockies. Elk, bison and moose feed the wolves and grizzlies. Grizzlies also rely on whitebark pine seeds, and an introduced rust disease is killing the trees.",
+ "matters": "It is a natural laboratory in landscape ecology, and everything in it is linked. Aspen have declined 50 to 95% on the northern range since 1872, and osprey around Yellowstone Lake have declined with the cutthroat trout.",
+ "page": "Yellowstone National Park",
+ "id": "yellowstone",
+ "name": "Greater Yellowstone",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6929,
+  "candidatesTokenCount": 97,
+  "totalTokenCount": 7026,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6929
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:21:57+00:00",
+ "rejected": "The source text does not mention whitebark pine seeds, rust disease, aspen decline, or osprey and cutthroat trout population trends.; The source text does not support the claim that the ecosystem is 22 million acres."
+}

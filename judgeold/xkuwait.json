@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information in the source text and are written in an appropriate tone for children.",
+ "story": "Bubiyan Island and Kuwait Bay are located in Kuwait. Bubiyan Island is the largest island in the Kuwaiti coastal island chain with an area of 863 square kilometers and is mainly flat, with salt marshes covering some coasts.",
+ "matters": "The Mubarak al-Kabeer reserve on Bubiyan Island is a Wetland of International Importance that serves as a stop-over for migrating birds and supports the world's largest breeding colony of crab-plover.",
+ "page": "Bubiyan Island",
+ "id": "xkuwait",
+ "name": "Bubiyan Island and Kuwait Bay",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1343,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1388,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1343
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:15:04+00:00"
+}

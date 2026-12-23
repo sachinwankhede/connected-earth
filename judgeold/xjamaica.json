@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and use appropriate language for children.",
+ "story": "Blue and John Crow Mountains National Park covers 495.2 square kilometers of Jamaica. It accounts for 4.5% of Jamaica's land surface and was inscribed as a UNESCO World Heritage Site on 3 July 2015. The park is recognized for its biodiversity and derives its name from the Blue Mountains and the turkey vulture.",
+ "matters": "The park is the last of two known habitats of the giant swallowtail butterfly, the largest butterfly in the Western Hemisphere. It also serves as a refuge for the endangered Jamaican blackbird, the Jamaican boa, and the Jamaican hutia.",
+ "page": "Blue and John Crow Mountains National Park",
+ "id": "xjamaica",
+ "name": "Blue and John Crow Mountains National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 592,
+  "candidatesTokenCount": 34,
+  "totalTokenCount": 626,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 592
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:13:56+00:00"
+}

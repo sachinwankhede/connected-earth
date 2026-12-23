@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The claim that the park is designated as a World Heritage Site is not supported by the source text as the source text states this occurred in 2025, which is a future date relative to the provided information."
+ ],
+ "reason": "The text includes a claim about a World Heritage designation date that is presented as a current fact but relies on a future date not established as historical fact in the source.",
+ "story": "Gola Rainforest National Park protects Sierra Leone's largest tract of rainforest, covering 71,070 ha in the east of the country. It is home to western chimpanzees, pygmy hippopotamuses, and forest elephants.",
+ "matters": "The park forms part of the Upper Guinea Forest, a biodiversity hotspot that stretches from Guinea to Togo. It is designated as a World Heritage Site as part of the Gola-Tiwai complex.",
+ "page": "Gola Rainforest National Park",
+ "id": "xsierra",
+ "name": "Gola Rainforest National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 849,
+  "candidatesTokenCount": 107,
+  "totalTokenCount": 956,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 849
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:21:40+00:00",
+ "rejected": "The claim that the park is designated as a World Heritage Site is not supported by the source text as the source text states this occurred in 2025, which is a future date relative to the provided information."
+}

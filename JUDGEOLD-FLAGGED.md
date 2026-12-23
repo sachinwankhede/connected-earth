@@ -1,6 +1,6 @@
 # Older stories flagged by the judge
 
-224 passed, 77 flagged.
+242 passed, 94 flagged.
 
 ## Frank Jackson State Park (`alfrankjackson`)
 
@@ -742,6 +742,136 @@ Story: Monte Al&eacute;n National Park is located near the center of Equatorial 
 
 Why: The park supports significant populations of many bird species and includes 105 mammal species such as gorillas and chimpanzees.
 
+## Colo-i-Suva Forest Reserve (`xfiji`)
+
+Problems: The text claims the forest is the water catchment for Nausori and Nasinu creek, but the source text states it is the water catchment for Nausori and Nasinu, not creeks.
+
+Source page: Colo-i-Suva Forest Reserve
+
+Story: Colo-i-Suva Forest Reserve is a nature reserve near Suva in Fiji. Established in 1872, it covers two and a half square kilometres of verdant rainforests renowned for tropical flora and birds. The Waisila Creek flows through the park.
+
+Why: The forest is part of the Queen's Commonwealth Canopy and serves as the water catchment for Nausori and Nasinu creek.
+
+## Vikos-Aoös National Park (`xgreece`)
+
+Problems: The claim that the park spans 12,600 hectares is not supported by the source text.; The claim that the park was founded in 1973 is not supported by the source text.; The claim that the park is home to the brown bear is not supported by the source text.
+
+Source page: Vikos Gorge
+
+Story: Vikos-Aos National Park spans 12,600 hectares of mountainous terrain in the region of Epirus in northwestern Greece, featuring deep canyons and dense forests. Founded in 1973, it is home to a rich variety of flora and large mammals like the brown bear.
+
+Why: The park is part of the Natura 2000 ecological network and a UNESCO Geopark, serving as one of the last European strongholds for the brown bear and providing a valuable habitat for nature conservation in Greece.
+
+## Northeast Greenland National Park (`xgreenland`)
+
+Problems: The text mentions 'Arctic wolves' as a species in the park.
+
+Source page: Northeast Greenland National Park
+
+Story: Northeast Greenland National Park is the world's largest national park, protecting 972,000 km2 of the interior and northeastern coast of Greenland. Established in 1974, it is the northernmost national park in the world and has no permanent human population.
+
+Why: The park provides a crucial home for coastal populations of musk oxen, polar bears, walrus, and Arctic wolves, as well as a large portion of the world population of musk oxen.
+
+## Bijagós Archipelago Biosphere Reserve (`xguineabissau`)
+
+Problems: The region is also the main habitat of the African gray parrot, which is an endangered species in the subregion.
+
+Source page: Bijagós Islands
+
+Story: The Bijag3s Archipelago Biosphere Reserve is located in the Atlantic Ocean off the coast of Guinea-Bissau and consists of about 88 islands and islets spanning an area of 12,958 square kilometres. Declared a UNESCO Biosphere Reserve in 1996 and a World Heritage Site in 2025, the area features mangroves, palm forests, and coastal savanna supporting various waterbirds, flamingos, and pelicans.
+
+Why: The mangroves play a crucial role for the reproduction of molluscs, fish, and sea turtles. The region is also the main habitat of the African gray parrot, which is an endangered species in the subregion.
+
+## Iwokrama Forest (`xguyana`)
+
+Problems: The reserve is part of the Guiana Shield and provides a natural habitat for various animals such as the jaguar and the black caiman.
+
+Source page: Iwokrama Forest
+
+Story: Iwokrama Forest is a 3,716 square kilometres nature reserve located in central Guyana in the Guiana Shield. The area is covered with lowland tropical forest and is bordered by rivers, mountains, highlands, and savannahs.
+
+Why: The reserve is part of the Guiana Shield and provides a natural habitat for various animals such as the jaguar and the black caiman.
+
+## Ahwar of Southern Iraq (Mesopotamian Marshes) (`xiraq`)
+
+Problems: The text claims the marshes are located in 'northern Kuwait'.
+
+Source page: Mesopotamian Marshes
+
+Story: The Mesopotamian Marshes are a wetland area located in southern Iraq and southwestern Iran as well as partially in northern Kuwait. Originally covering an area of 20,000 km2, the marshes form a unique landscape home to the Marsh people, who harvest reeds and rice, fish, and herd water buffalo. The marshes were listed as an UNESCO Heritage Site in 2016.
+
+Why: The marshes constitute a flooded grasslands and savannas ecoregion and are integral to coastal health by filtering out pollutants and waste before they reach the Gulf. They also serve as spawning and nursery sites for coastal fish and shrimp species.
+
+## The Burren (`xireland`)
+
+Problems: The text claims the European pine marten's population helps native red squirrels by preying on invasive grey squirrels.
+
+Source page: The Burren
+
+Story: The Burren is a rocky landscape centered in County Clare on the west coast of Ireland, covering around 530 square kilometres. It features exposed limestone pavement and supports diverse plant growth due to a long growing season. Traditional strongholds for the European pine marten include the Burren.
+
+Why: The region supports rich plant growth such as the mountain avens. It serves as a traditional stronghold for the European pine marten, whose recovering population helps native red squirrels by preying on invasive grey squirrels.
+
+## Nam Et-Phou Louey National Protected Area (`xlaos`)
+
+Problems: The text mentions tracking leopards and bears using camera traps.
+
+Source page: Nam Et-Phou Louey National Park
+
+Story: Nam Et-Phou Louey National Park is a protected area in northern Laos, covering 4,107.1 km2 across Houaphan, Luang Prabang, and Xieng Khouang. It consists mainly of mountains and hills with a tropical monsoon climate.
+
+Why: The area has a high level of biodiversity, sheltering endangered species such as the dhole and the sambar deer within its forests and river habitats.
+
+## Müllerthal and Upper Sûre forests (`xluxembourg`)
+
+Problems: The valley of the Upper Sûre surrounding the reservoir has been designated as a Ramsar site, in Luxembourg and in neighboring Belgium, since 2004.
+
+Source page: Upper Sûre Lake
+
+Story: The Mullerthal region is located in the east of Luxembourg and is dominated by craggy terrain, thick forests, caves, and small streams. The Upper Sûre Lake is a large reservoir in north-western Luxembourg created by the Esch-sur-Sûre Dam built in the 1950s.
+
+Why: The region around the reservoir forms the Upper Sûre Natural Park, and the surrounding valley has been designated as a Ramsar site since 2004. The lake has a very high level of water quality.
+
+## Codru Nature Reserve (Codrii) (`xmoldova`)
+
+Problems: The STORY text mentions 'Condriȓa' which is a misspelling of the 'Condrița' mentioned in the source text.
+
+Source page: Codru Reserve
+
+Story: Codru Nature Reserve is a scientific reserve located in Străşeni District, Moldova. Established in 1971, it encompasses 5,177 hectares of protected forest ecosystem. The reserve is situated in the central part of Moldova and includes the Condriȓa forest reserve area.
+
+Why: The Codru Reserve is the single known Moldovan location for the gastropod species Bulgarica cana and protects part of the forest ecosystem of the Codri area.
+
+## Hukaung Valley Tiger Reserve (`xmyanmar`)
+
+Problems: Hukaung Valley Tiger Reserve
+
+Source page: Hukaung Valley Wildlife Sanctuary
+
+Story: Hukaung Valley Tiger Reserve is a protected area in northern Myanmar, covering 17,373.57 square kilometers in the Hukawng Valley. Established in 2004 and extended in 2010, it harbours evergreen and mixed deciduous forests.
+
+Why: The valley is known as a habitat of tigers and the extremely rare leaf muntjac, also called the phet-gyi, dwarf deer or leaf deer.
+
+## Judean Desert and Wadi Qelt (`xpalestine`)
+
+Problems: The text claims the wadi flows into the Dead Sea, but the source states it runs into the Jordan River near Jericho, shortly before it flows into the Dead Sea.; The text mentions rock hyraxes and Nubian ibex, which are not mentioned in the source text.
+
+Source page: Wadi Qelt
+
+Story: The Judean Desert and Wadi Qelt stretch across the West Bank and Israel, descending from the Judean Mountains to the Dead Sea. This dry desert and valley region features deep ravines, perennial springs, and a well-preserved natural environment.
+
+Why: The desert and wadi support a unique variety of flora and fauna, including rock hyraxes and Nubian ibex living on the cliffs. It is also recognized as an Important Bird Area for its populations of wild birds.
+
+## Varirata National Park and the Owen Stanley foothills (`xpng`)
+
+Problems: The source text does not mention the hooded pitohui or the spectacled flying fox.
+
+Source page: Raggiana bird-of-paradise
+
+Story: Varirata National Park and the Owen Stanley foothills are located in Papua New Guinea. This forest area is home to wildlife including the Raggiana bird-of-paradise, hooded pitohui, and spectacled flying fox.
+
+Why: The park provides a habitat for forest species such as the Raggiana bird-of-paradise, which is an important seed disperser of fruiting trees in New Guinea.
+
 ## Peneda-Gerês National Park (`xportugal`)
 
 Problems: The text claims there are 'around 220 vertebrate species', while the source text states 'Approximately 235 vertebrate species were identified'.
@@ -762,6 +892,36 @@ Story: El Yunque National Forest is a tropical rainforest in the northeast of th
 
 Why: It operates as an experimental forest providing scientific research on ecology, and it includes the Iguaca Aviary, which is dedicated to the preservation of the critically endangered Puerto Rican parrot.
 
+## Al Reem Biosphere Reserve (`xqatar`)
+
+Problems: Due to its dense vegetation
+
+Source page: Al Reem Biosphere Reserve
+
+Story: Al Reem Biosphere Reserve covers 120,000 hectares of northwest Qatar. Established in 2005, this inhabited area includes semi-arid desert landscapes and is home to gazelles and Arabian oryx. Due to its dense vegetation, the reserve is of great importance for the people of Qatar.
+
+Why: The reserve is part of the World Network of Biosphere Reserves in the Arab States and helps protect native desert wildlife such as the Arabian oryx and Arabian gazelle.
+
+## Nyungwe Forest National Park (`xrwanda`)
+
+Problems: The text states the park reaches a maximum altitude of 3,000 metres, while the source text specifies 2,954 metres for Mount Bigugu.
+
+Source page: Nyungwe Forest National Park
+
+Story: Nyungwe Forest National Park is located in southwestern Rwanda, covering approximately 1,019 square kilometres of rainforest, bamboo, grassland, swamps, and bogs. Established in 2004, it reaches a maximum altitude of 3,000 metres at Mount Bigugu. It is widely considered the best preserved montane rainforest in Africa.
+
+Why: The park is a priority for conservation in Africa, containing 13 primate species and a high number of restricted-range species found only in the Albertine Rift montane forests ecoregion. It shelters colonies of chimpanzees and Angola colobus.
+
+## Gola Rainforest National Park (`xsierra`)
+
+Problems: The claim that the park is designated as a World Heritage Site is not supported by the source text as the source text states this occurred in 2025, which is a future date relative to the provided information.
+
+Source page: Gola Rainforest National Park
+
+Story: Gola Rainforest National Park protects Sierra Leone's largest tract of rainforest, covering 71,070 ha in the east of the country. It is home to western chimpanzees, pygmy hippopotamuses, and forest elephants.
+
+Why: The park forms part of the Upper Guinea Forest, a biodiversity hotspot that stretches from Guinea to Togo. It is designated as a World Heritage Site as part of the Gola-Tiwai complex.
+
 ## Korean Demilitarized Zone (`xskorea`)
 
 Problems: The SOURCE TEXT does not mention the long-tailed goral or natural monument 217.
@@ -771,4 +931,14 @@ Source page: Korean Demilitarized Zone
 Story: The Korean Demilitarized Zone is a strip of land running across the Korean Peninsula in South Korea. Established in 1953, it is 250 kilometers long and about 4 kilometers wide, serving as a heavily militarized border barrier.
 
 Why: A population of the long-tailed goral, an endangered species classified as South Korean natural monument 217, exists in the Korean Demilitarized Zone.
+
+## Greater Yellowstone (`yellowstone`)
+
+Problems: The source text does not mention whitebark pine seeds, rust disease, aspen decline, or osprey and cutthroat trout population trends.; The source text does not support the claim that the ecosystem is 22 million acres.
+
+Source page: Yellowstone National Park
+
+Story: Yellowstone anchors one of the last large, nearly intact ecosystems of the northern temperate zone: about 22 million acres of the central Rockies. Elk, bison and moose feed the wolves and grizzlies. Grizzlies also rely on whitebark pine seeds, and an introduced rust disease is killing the trees.
+
+Why: It is a natural laboratory in landscape ecology, and everything in it is linked. Aspen have declined 50 to 95% on the northern range since 1872, and osprey around Yellowstone Lake have declined with the cutthroat trout.
 

@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text states the park reaches a maximum altitude of 3,000 metres, while the source text specifies 2,954 metres for Mount Bigugu."
+ ],
+ "reason": "The altitude figure provided in the text is inaccurate according to the source data.",
+ "story": "Nyungwe Forest National Park is located in southwestern Rwanda, covering approximately 1,019 square kilometres of rainforest, bamboo, grassland, swamps, and bogs. Established in 2004, it reaches a maximum altitude of 3,000 metres at Mount Bigugu. It is widely considered the best preserved montane rainforest in Africa.",
+ "matters": "The park is a priority for conservation in Africa, containing 13 primate species and a high number of restricted-range species found only in the Albertine Rift montane forests ecoregion. It shelters colonies of chimpanzees and Angola colobus.",
+ "page": "Nyungwe Forest National Park",
+ "id": "xrwanda",
+ "name": "Nyungwe Forest National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1658,
+  "candidatesTokenCount": 80,
+  "totalTokenCount": 1738,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1658
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:21:09+00:00",
+ "rejected": "The text states the park reaches a maximum altitude of 3,000 metres, while the source text specifies 2,954 metres for Mount Bigugu."
+}

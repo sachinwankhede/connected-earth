@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in an appropriate tone for children.",
+ "story": "The Lagoons of New Caledonia are located in New Caledonia in the South Pacific. The New Caledonian barrier reef surrounds Grande Terre and reaches a length of 1,500 kilometres. The reef encloses a lagoon of 24,000 square kilometres.",
+ "matters": "The reef has great species diversity with a high level of endemism, hosting the third-largest population of endangered dugongs on Earth and serving as an important nesting site for green sea turtles.",
+ "page": "Lagoons of New Caledonia",
+ "id": "xnewcal",
+ "name": "Lagoons of New Caledonia: Reef Diversity and Associated Ecosystems",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1177,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1222,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1177
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:17:48+00:00"
+}

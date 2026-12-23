@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in an appropriate tone for children.",
+ "story": "Pic Macaya National Park is located in Haiti within the southern peninsula and the Massif de la Hotte. Founded in 1984, it encompasses more than 8,000 hectares and reaches a height of 2,347 meters at Pic Macaya. It features the country's last stand of virgin cloud forest.",
+ "matters": "The park belongs to the Massif de la Hotte mountain range and supports endangered plant and animal life, including species endemic to the island of Hispaniola.",
+ "page": "Pic Macaya National Park",
+ "id": "xhaiti",
+ "name": "Pic Macaya National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1053,
+  "candidatesTokenCount": 37,
+  "totalTokenCount": 1090,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1053
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:12:51+00:00"
+}

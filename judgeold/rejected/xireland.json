@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the European pine marten's population helps native red squirrels by preying on invasive grey squirrels."
+ ],
+ "reason": "The source text mentions the European pine marten is present in the Burren but does not contain any information about its diet or its impact on red or grey squirrel populations.",
+ "story": "The Burren is a rocky landscape centered in County Clare on the west coast of Ireland, covering around 530 square kilometres. It features exposed limestone pavement and supports diverse plant growth due to a long growing season. Traditional strongholds for the European pine marten include the Burren.",
+ "matters": "The region supports rich plant growth such as the mountain avens. It serves as a traditional stronghold for the European pine marten, whose recovering population helps native red squirrels by preying on invasive grey squirrels.",
+ "page": "The Burren",
+ "id": "xireland",
+ "name": "The Burren",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7207,
+  "candidatesTokenCount": 73,
+  "totalTokenCount": 7280,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7207
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:13:25+00:00",
+ "rejected": "The text claims the European pine marten's population helps native red squirrels by preying on invasive grey squirrels."
+}

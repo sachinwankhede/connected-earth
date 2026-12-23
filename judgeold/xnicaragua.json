@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information in the source text and are written in an appropriate tone for children.",
+ "story": "Indio Maiz Biological Reserve covers about 3,180 square kilometers on the southeastern corner of Nicaragua bordering the San Juan River and Costa Rica. It is one of the largest protected lowland forest systems in Central America and is rich in biodiversity, providing a home for jaguars, Baird's tapirs, and great green macaws.",
+ "matters": "It is a key component in the proposed Mesoamerican Biological Corridor and serves as an important population stronghold for endangered species like the great green macaw and the jaguar.",
+ "page": "Indio Maíz Biological Reserve",
+ "id": "xnicaragua",
+ "name": "Indio Maiz Biological Reserve",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1818,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1863,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1818
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:18:05+00:00"
+}

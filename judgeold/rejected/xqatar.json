@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "Due to its dense vegetation"
+ ],
+ "reason": "The source text describes the area as a semi-arid desert landscape, making the claim of dense vegetation confusing and factually misleading for a nature atlas.",
+ "story": "Al Reem Biosphere Reserve covers 120,000 hectares of northwest Qatar. Established in 2005, this inhabited area includes semi-arid desert landscapes and is home to gazelles and Arabian oryx. Due to its dense vegetation, the reserve is of great importance for the people of Qatar.",
+ "matters": "The reserve is part of the World Network of Biosphere Reserves in the Arab States and helps protect native desert wildlife such as the Arabian oryx and Arabian gazelle.",
+ "page": "Al Reem Biosphere Reserve",
+ "id": "xqatar",
+ "name": "Al Reem Biosphere Reserve",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 501,
+  "candidatesTokenCount": 52,
+  "totalTokenCount": 553,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 501
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:20:50+00:00",
+ "rejected": "Due to its dense vegetation"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "story": "The Hula Valley is a topographic depression forming a valley and fertile agricultural region in northern Israel with abundant fresh water that used to be part covered by marshland and Lake Hula. It covers an area of 177 square kilometers. A small section of the valley was later reflooded in an attempt to revive a nearly extinct ecosystem.",
+ "matters": "It is a major stopover for birds migrating along the Great Rift Valley between Africa, Europe, and Asia, with an estimated 500 million migrating birds now pass through the Hula Valley every year.",
+ "page": "Hula Valley",
+ "id": "xisrael",
+ "name": "Hula Valley (Hula Nature Reserve and Agamon Hula)",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3365,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3410,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3365
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:13:41+00:00"
+}

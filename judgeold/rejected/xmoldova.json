@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The STORY text mentions 'Condriȓa' which is a misspelling of the 'Condrița' mentioned in the source text."
+ ],
+ "reason": "The text contains a typographical error in a proper noun that does not match the source text.",
+ "story": "Codru Nature Reserve is a scientific reserve located in Străşeni District, Moldova. Established in 1971, it encompasses 5,177 hectares of protected forest ecosystem. The reserve is situated in the central part of Moldova and includes the Condriȓa forest reserve area.",
+ "matters": "The Codru Reserve is the single known Moldovan location for the gastropod species Bulgarica cana and protects part of the forest ecosystem of the Codri area.",
+ "page": "Codru Reserve",
+ "id": "xmoldova",
+ "name": "Codru Nature Reserve (Codrii)",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 705,
+  "candidatesTokenCount": 63,
+  "totalTokenCount": 768,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 705
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:17:17+00:00",
+ "rejected": "The STORY text mentions 'Condriȓa' which is a misspelling of the 'Condrița' mentioned in the source text."
+}

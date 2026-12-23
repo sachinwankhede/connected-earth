@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the forest is the water catchment for Nausori and Nasinu creek, but the source text states it is the water catchment for Nausori and Nasinu, not creeks."
+ ],
+ "reason": "The text incorrectly identifies Nausori and Nasinu as creeks, whereas the source text lists them as locations served by the water catchment.",
+ "story": "Colo-i-Suva Forest Reserve is a nature reserve near Suva in Fiji. Established in 1872, it covers two and a half square kilometres of verdant rainforests renowned for tropical flora and birds. The Waisila Creek flows through the park.",
+ "matters": "The forest is part of the Queen's Commonwealth Canopy and serves as the water catchment for Nausori and Nasinu creek.",
+ "page": "Colo-i-Suva Forest Reserve",
+ "id": "xfiji",
+ "name": "Colo-i-Suva Forest Reserve",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 548,
+  "candidatesTokenCount": 82,
+  "totalTokenCount": 630,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 548
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:11:17+00:00",
+ "rejected": "The text claims the forest is the water catchment for Nausori and Nasinu creek, but the source text states it is the water catchment for Nausori and Nasinu, not creeks."
+}

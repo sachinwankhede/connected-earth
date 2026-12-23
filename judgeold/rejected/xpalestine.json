@@ -1,0 +1,29 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the wadi flows into the Dead Sea, but the source states it runs into the Jordan River near Jericho, shortly before it flows into the Dead Sea.",
+  "The text mentions rock hyraxes and Nubian ibex, which are not mentioned in the source text."
+ ],
+ "reason": "The story contains geographical inaccuracies regarding the river's path and includes species not supported by the provided source text.",
+ "story": "The Judean Desert and Wadi Qelt stretch across the West Bank and Israel, descending from the Judean Mountains to the Dead Sea. This dry desert and valley region features deep ravines, perennial springs, and a well-preserved natural environment.",
+ "matters": "The desert and wadi support a unique variety of flora and fauna, including rock hyraxes and Nubian ibex living on the cliffs. It is also recognized as an Important Bird Area for its populations of wild birds.",
+ "page": "Wadi Qelt",
+ "id": "xpalestine",
+ "name": "Judean Desert and Wadi Qelt",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1990,
+  "candidatesTokenCount": 111,
+  "totalTokenCount": 2101,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1990
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:19:08+00:00",
+ "rejected": "The text claims the wadi flows into the Dead Sea, but the source states it runs into the Jordan River near Jericho, shortly before it flows into the Dead Sea.; The text mentions rock hyraxes and Nubian ibex, which are not mentioned in the source text."
+}

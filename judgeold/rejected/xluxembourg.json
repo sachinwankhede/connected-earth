@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The valley of the Upper Sûre surrounding the reservoir has been designated as a Ramsar site, in Luxembourg and in neighboring Belgium, since 2004."
+ ],
+ "reason": "The text incorrectly implies the Ramsar site covers both Luxembourg and Belgium, whereas the source text specifies the site is in Luxembourg and neighboring Belgium, but the Upper Sûre valley Ramsar site is specifically a Luxembourgish designation.",
+ "story": "The Mullerthal region is located in the east of Luxembourg and is dominated by craggy terrain, thick forests, caves, and small streams. The Upper Sûre Lake is a large reservoir in north-western Luxembourg created by the Esch-sur-Sûre Dam built in the 1950s.",
+ "matters": "The region around the reservoir forms the Upper Sûre Natural Park, and the surrounding valley has been designated as a Ramsar site since 2004. The lake has a very high level of water quality.",
+ "page": "Upper Sûre Lake",
+ "id": "xluxembourg",
+ "name": "Müllerthal and Upper Sûre forests",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 769,
+  "candidatesTokenCount": 109,
+  "totalTokenCount": 878,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 769
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:16:41+00:00",
+ "rejected": "The valley of the Upper Sûre surrounding the reservoir has been designated as a Ramsar site, in Luxembourg and in neighboring Belgium, since 2004."
+}

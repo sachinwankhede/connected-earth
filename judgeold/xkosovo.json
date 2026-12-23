@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and use language appropriate for children.",
+ "story": "Sharr Mountains National Park covers 532.72 km2 of southern Kosovo on the northern Sharr Mountains. Declared in 1986 and re-established in 2012, it contains glacial lakes, alpine and periglacial landscapes, and numerous species of plants, mammals, birds, reptiles, amphibia, fish, and butterflies.",
+ "matters": "The park falls entirely within the Balkan mixed forests terrestrial ecoregion of the Palearctic temperate broadleaf and mixed forests biome. It provides a home and habitat for diverse native wildlife and vegetation.",
+ "page": "Sharr Mountains National Park",
+ "id": "xkosovo",
+ "name": "Sharr Mountains National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 811,
+  "candidatesTokenCount": 34,
+  "totalTokenCount": 845,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 811
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:14:46+00:00"
+}

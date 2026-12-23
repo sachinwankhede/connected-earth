@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the marshes are located in 'northern Kuwait'."
+ ],
+ "reason": "The source text mentions Bubiyan Island in northern Kuwait as a boundary, but the marshes themselves are not located in Kuwait; the claim is geographically inaccurate.",
+ "story": "The Mesopotamian Marshes are a wetland area located in southern Iraq and southwestern Iran as well as partially in northern Kuwait. Originally covering an area of 20,000 km2, the marshes form a unique landscape home to the Marsh people, who harvest reeds and rice, fish, and herd water buffalo. The marshes were listed as an UNESCO Heritage Site in 2016.",
+ "matters": "The marshes constitute a flooded grasslands and savannas ecoregion and are integral to coastal health by filtering out pollutants and waste before they reach the Gulf. They also serve as spawning and nursery sites for coastal fish and shrimp species.",
+ "page": "Mesopotamian Marshes",
+ "id": "xiraq",
+ "name": "Ahwar of Southern Iraq (Mesopotamian Marshes)",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3711,
+  "candidatesTokenCount": 72,
+  "totalTokenCount": 3783,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3711
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:13:08+00:00",
+ "rejected": "The text claims the marshes are located in 'northern Kuwait'."
+}

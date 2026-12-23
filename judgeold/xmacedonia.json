@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "story": "Lake Ohrid straddles the mountainous border between North Macedonia and Albania. It is one of Europe's deepest and oldest lakes, containing clear water and more than 200 endemic species.",
+ "matters": "It has a unique aquatic ecosystem of worldwide importance. The lake shelters numerous endemic species, including the Ohrid trout and the Dalmatian pelican.",
+ "page": "Lake Ohrid",
+ "id": "xmacedonia",
+ "name": "Lake Ohrid Region",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4960,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 5005,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4960
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:17:00+00:00"
+}
