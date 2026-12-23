@@ -1,5 +1,29 @@
 # REVIEW-55.md
 
+## Natchez Trace State Park (`tnnatcheztrace`)
+
+**Story** (44 words): Natchez Trace State Park is a state park located in western Tennessee, in the United States. It covers more than 48,000 acres and was named for the historic Natchez Trace woodland path. The area includes several wilderness trails, camping, horseback riding, and waterfront activities.
+
+**Why it matters** (31 words): The park was built during the New Deal on land bought from residents who could no longer farm the land due to erosion. Along with woodlands, the land included four lakes.
+
+## Nathan Bedford Forrest State Park (`tnnathanbedfordfor`)
+
+**Story** (52 words): Nathan Bedford Forrest State Park is situated on the western shore of the Kentucky Lake impoundment of the Tennessee River in Benton County, Tennessee, in the southeastern United States. Established in 1929, the park consists of 2,587 acres. It features Pilot Knob, which is one of the highest points in West Tennessee.
+
+**Why it matters** (26 words): The park encompasses part of Forrest's operational area during the 1864 Battle of Johnsonville and protects features like Pilot Knob alongside the Tennessee River Folklife Center.
+
+## Norris Dam State Park (`tnnorrisdam`)
+
+**Story** (45 words): Norris Dam State Park consists of 4,038 acres in Anderson County and Campbell County, Tennessee, in the southeastern United States. The park is situated along the shores of Norris Lake, an impoundment of the Clinch River created by the completion of Norris Dam in 1936.
+
+**Why it matters** (31 words): Most of the park is coated by an Appalachian oak-pine forest within the Appalachian Ridge-and-Valley Range. Other protected areas nearby include Chuck Swan State Forest and Cove Creek Wildlife Management Area.
+
+## Panther Creek State Park (`tnpanthercreek`)
+
+**Story** (31 words): Panther Creek State Park is a state park in Morristown, Tennessee, United States. It has an area of approximately 1,444 acres and is located prominently on the shore of Cherokee Lake.
+
+**Why it matters** (16 words): The park offers a variety of recreational activities and features over 30 miles of hiking trails.
+
 ## Pickett (`tnpickett`)
 
 **Story** (23 words): Pickett is located in Tennessee, USA. Species recorded within about 2.2 km of the park location include black bear, white-tailed deer, and deermouse.
@@ -65,28 +89,4 @@
 **Story** (44 words): Choke Canyon State Park is a state park near Three Rivers, Texas, United States. It is composed of two units located on Choke Canyon Reservoir. The park features an array of wildlife, including a significant population of American alligator, white-tailed deer, and collared peccary.
 
 **Why it matters** (20 words): The park is a premier birding destination, often visited for sightings of crested caracara, bald eagle, and various bird species.
-
-## Colorado Bend State Park (`txcoloradobend`)
-
-**Story** (52 words): Colorado Bend State Park is a state park on the Colorado River mostly in San Saba County, Texas, United States. The land was purchased in 1984 and opened in 1987. It features a travertine creek, a large waterfall with caves, spring-fed swimming holes, and karst features typical of the Texas Hill Country.
-
-**Why it matters** (23 words): The park shelters over 150 species of birds, including the endangered golden-cheeked warbler. The endemic, near-threatened Guadalupe bass also lives in the river.
-
-## Cooper Lake State Park - South Sulphur Unit (`txcooperlakestatep`)
-
-**Story** (30 words): Cooper Lake State Park - South Sulphur Unit is located in Texas, USA. It is home to animals such as the White-tailed deer, North American beaver, and Eastern gray squirrel.
-
-**Why it matters** (28 words): Wildlife at the park interact in food webs, where species like the White-tailed deer eat Water Oak and animals such as the Eastern gray squirrel eat Poison Ivy.
-
-## Davis Mountains State Park (`txdavismountains`)
-
-**Story** (48 words): Davis Mountains State Park is a 2,709-acre state park located in the Davis Mountains in Jeff Davis County, Texas, United States. It is a sky island with an elevation between 5,000 and 6,000 ft above sea level, getting more rainfall and cooler temperatures than the surrounding Chihuahuan Desert.
-
-**Why it matters** (22 words): The park is next to the Fort Davis National Historic Site and the two are connected by four miles of hiking trails.
-
-## Franklin Mountains State Park (`txfranklinmountain`)
-
-**Story** (46 words): Franklin Mountains State Park is a state park in El Paso, Texas, United States. Covering 24,247.56 acres, it is one of the largest urban parks in the U.S. lying completely within city limits. Mammals in the park include desert bighorn sheep, mule deer, and mountain lion.
-
-**Why it matters** (29 words): Franklin Mountains State Park is part of the Chihuahuan Desert. The plants and wildlife found in the park are typical of those found throughout the rest of the desert.
 

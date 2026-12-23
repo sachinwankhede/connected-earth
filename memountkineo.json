@@ -1,21 +1,21 @@
 {
- "story": "Mount Kineo State Park is located in Maine, USA. Animals such as the americanbeaver, Moose, and Peregrine Falcon live within the park.",
- "matters": "The park provides a habitat for various recorded species including the americanbeaver, Moose, and Peregrine Falcon.",
+ "story": "Mount Kineo State Park is a protected area of 800 acres located in Maine, USA. It features 700-foot cliffs rising straight up from the water on a peninsula that extends from Moosehead Lake. Native Americans once traveled great distances to the mountain to acquire its rhyolite rock.",
+ "matters": "The mountain is the country's largest known mass of this rhyolite rock, which was used extensively by Indigenous peoples to make arrowheads and implements. Various tribes visited the area for centuries to obtain this material.",
  "id": "memountkineo",
  "name": "Mount Kineo State Park",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 1567,
-  "candidatesTokenCount": 66,
-  "totalTokenCount": 1633,
+  "promptTokenCount": 4027,
+  "candidatesTokenCount": 121,
+  "totalTokenCount": 4148,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1567
+    "tokenCount": 4027
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-05T14:18:05+00:00"
+ "at": "2026-12-23T21:02:30+00:00"
 }

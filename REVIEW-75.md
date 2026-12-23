@@ -1,5 +1,29 @@
 # REVIEW-75.md
 
+## Nahanni National Park Reserve (`whnahanni`)
+
+**Story** (43 words): Nahanni National Park Reserve is located in the Northwest Territories, Canada, protecting a portion of the Mackenzie Mountains Natural Region. The park features the South Nahanni River, which flows through four deep canyons, and includes Virginia Falls, where the river plunges 90 m.
+
+**Why it matters** (23 words): The park provides appropriate year-round or seasonal habitat for ten special-concern, threatened, or endangered species, including the grizzly bear, woodland caribou, and wolverine.
+
+## Fernando de Noronha Archipelago (`whnoronha`)
+
+**Story** (43 words): Fernando de Noronha is an archipelago of 21 islands and islets extending over 26 square kilometres in the Atlantic Ocean, part of the state of Pernambuco, Brazil. Established in 1988, 70% of its area is a national marine park featuring volcanic rock formations.
+
+**Why it matters** (27 words): In 2001, UNESCO designated the islands as a World Heritage Site because of their importance as a feeding ground for tuna, sharks, sea turtles, and marine mammals.
+
+## Ogasawara Islands (`whogasawara`)
+
+**Story** (45 words): The Ogasawara Islands are a Japanese archipelago of over 30 subtropical and tropical islands located in Japan. The group as a whole has a total area of 84 square kilometers. Because of their isolation, many of their animals and plants have undergone unique evolutionary processes.
+
+**Why it matters** (26 words): They were named a Natural World Heritage Site in 2011 and are home to endemic species like the Bonin flying fox, which lives in subtropical forests.
+
+## El Pinacate and Gran Desierto de Altar Biosphere Reserve (`whpinacate`)
+
+**Story** (54 words): El Pinacate and Gran Desierto de Altar Biosphere Reserve covers an area of 2,695.05 square kilometres in the Sonoran Desert in northwest Mexico. It is a UNESCO World Heritage Site featuring a volcanic shield, active dunes, and the highest concentration of Maar craters. NASA sent astronauts to train there for walking on the Moon.
+
+**Why it matters** (34 words): The reserve shelters threatened endemic species including the Sonoran pronghorn, bighorn sheep, gila monster, and desert tortoise. It forms part of a larger desert ecosystem that spans northwest Mexico and the southwestern United States.
+
 ## Plitvice Lakes National Park (`whplitvice`)
 
 **Story** (52 words): Plitvice Lakes National Park is one of the oldest and largest national parks in Croatia. Founded in 1949, it covers 296.85 km2 in the mountainous karst area of central Croatia at the border with Bosnia and Herzegovina. The park is famous for its picturesque series of tufa lakes, caves, and connected waterfalls.
@@ -65,28 +89,4 @@
 **Story** (47 words): Ujung Kulon National Park covers an area of 1,056.95 square kilometers at the westernmost tip of Java, Indonesia. It encompasses the Ujung Kulon peninsula, surrounding islands, and the Gunung Honje mountain range. The park houses a lowland rainforest ecosystem and provides a home for the Javan rhinoceros.
 
 **Why it matters** (32 words): It is the last known refuge for the critically endangered Javan rhinoceros and has been declared a UNESCO World Heritage Site for containing the largest remaining area of lowland rainforests in Java.
-
-## Eduardo Avaroa Andean Fauna National Reserve (`whuyuni`)
-
-**Story** (33 words): Eduardo Avaroa Andean Fauna National Reserve covers 714,745 hectares of southwestern Bolivia, featuring mountainous, desert-like landscapes and high-altitude lakes. Established in December 1973, it is home to vicuñas, pumas, and three flamingo species.
-
-**Why it matters** (28 words): The reserve protects an extreme environment and species adapted to high altitudes, serving as an important habitat for birds and part of the larger Los Lípez Ramsar site.
-
-## Península Valdés (`whvaldes`)
-
-**Story** (43 words): Península Valdés is a peninsula into the Atlantic Ocean in Chubut, Argentina. It is about 3,625 square kilometers in size and is an important nature reserve listed as a World Heritage Site by UNESCO in 1999. The coastline is inhabited by marine mammals.
-
-**Why it matters** (28 words): The adjacent waters contain the most important breeding ground for southern right whales in the world. These whales arrive between May and December for mating and giving birth.
-
-## Vatnajökull National Park (`whvatnajokull`)
-
-**Story** (51 words): Vatnajökull National Park in Iceland covers 14,967 km2, making it Europe's second largest national park. Established on June 7, 2008, and inscribed as a World Heritage Site on July 5, 2019, it encompasses the vast Vatnajökull glacier and features a landscape shaped by rivers, glacial ice, and volcanic and geothermal activity.
-
-**Why it matters** (27 words): Areas near the glacier and around Snæfell provide an important habitat for reindeer and pink-footed geese. The park aims to preserve unimpaired natural beauty for future generations.
-
-## Whale Sanctuary of El Vizcaíno (`whvizcaino`)
-
-**Story** (46 words): The Whale Sanctuary of El Vizcaíno is located in Baja California Sur, Mexico, and covers an area of over 24,930 square kilometers. Created in 1988, it is the largest wildlife refuge in Mexico. The sanctuary serves as an important habitat for reproducing and wintering gray whales.
-
-**Why it matters** (40 words): It is an important habitat for reproducing and wintering gray whales, harbor seals, California sea lions, northern elephant seals, blue whales, and four species of endangered marine turtles. It also serves as an important refuge for waterfowl in the winter.
 

@@ -1,5 +1,11 @@
 # REVIEW-27.md
 
+## Gunpowder Falls State Park (`mdgunpowderfallssp`)
+
+**Story** (35 words): Gunpowder Falls State Park is a Maryland state park established in 1959. It covers 15,088 acres in northeastern Baltimore County and western Harford County, Maryland, featuring natural landscapes from tidal marshes to rugged interior slopes.
+
+**Why it matters** (24 words): The park was established to protect the Gunpowder River and the Big and Little Gunpowder Falls, whose stream valleys primarily make up the park.
+
 ## Hart-Miller Island State Park (`mdhartmillerisland`)
 
 **Story** (47 words): Hart-Miller Island State Park covers a 244-acre public recreation area located at the mouth of Back River in Essex, Maryland. The state park consists of Hart-Miller Island, a man-made landfill linking two natural Chesapeake Bay islands, Hart and Miller, and also includes Hawk Cove and Pleasure Island.
@@ -44,19 +50,19 @@
 
 ## Rosaryville State Park (`mdrosaryvillesp`)
 
-**Story** (35 words): Rosaryville State Park is a Maryland state park with historical features located in Rosaryville, Prince George's County, Maryland. The park includes the restored Mount Airy Mansion and offers hiking, biking, and equestrian trails for day-use.
+**Story** (35 words): Rosaryville State Park is a Maryland state park with historical features located in Rosaryville, Prince George's County, Maryland. The park includes the restored Mount Airy Mansion and provides hiking, biking and equestrian trails for day-use.
 
-**Why it matters** (24 words): The State of Maryland purchased Mt. Airy in 1973 to add it to Rosaryville State Park, which was established on the site in 1976.
+**Why it matters** (40 words): The State of Maryland purchased Mount Airy in 1973 to add it to Rosaryville State Park. Peter and Esther D. Duvall deeded their property to the Maryland Department of Natural Resources, which established the park on the site in 1976.
 
 ## South Mountain State Park (`mdsouthmountain`)
 
-**Story** (39 words): South Mountain State Park is a Maryland state park that runs for nearly the entire length of South Mountain through Washington and Frederick counties in Maryland. Maryland's 40-mile section of the Appalachian Trail traverses the length of the park.
+**Story** (36 words): South Mountain State Park is a Maryland state park running for nearly the entire length of South Mountain through Washington and Frederick counties. Maryland's 40-mile section of the Appalachian Trail traverses the length of the park.
 
 **Why it matters** (39 words): The park is contiguous with several other national, state and local parks on the mountain, including the Chesapeake and Ohio Canal National Historical Park, Gathland State Park, Washington Monument State Park, Greenbrier State Park and Pen Mar County Park.
 
 ## South Mountain State Park (`mdsouthmountainsb`)
 
-**Story** (34 words): South Mountain State Park runs for nearly the entire length of South Mountain through Washington and Frederick counties in Maryland, USA. A forty-mile section of the Appalachian Trail traverses the length of the park.
+**Story** (39 words): South Mountain State Park is a Maryland state park that runs for nearly the entire length of South Mountain through Washington and Frederick counties in Maryland. Maryland's 40-mile section of the Appalachian Trail traverses the length of the park.
 
 **Why it matters** (39 words): The park is contiguous with several other national, state and local parks on the mountain, including the Chesapeake and Ohio Canal National Historical Park, Gathland State Park, Washington Monument State Park, Greenbrier State Park and Pen Mar County Park.
 
@@ -83,10 +89,4 @@
 **Story** (36 words): Woodmont Nrma is located in Maryland, USA. Species recorded within about 1.8 km of the park location include the birdfootviolet, redmaple, fragrantsumac, arrowwood, americanaspen, falsesolomonss, northerncardin, tuftedtitmouse, easterntowhee, indigobunting, spurredceratin, whitetaileddee, foxsquirrel, redeyedvireo, carolinawren, and easternratsnak.
 
 **Why it matters** (14 words): The park supports a recorded variety of species and living organisms within Maryland, USA.
-
-## Youghiogheny Wild River Nea (`mdyoughioghenywild`)
-
-**Story** (25 words): Youghiogheny Wild River Nea is located in Maryland, USA. It is a place where species such as the black bear and timber rattlesnake are recorded.
-
-**Why it matters** (19 words): It supports a local wildlife and plant community including white-tailed deer, monarch butterflies, and song sparrows within the region.
 

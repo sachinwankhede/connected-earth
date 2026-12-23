@@ -1,5 +1,29 @@
 # REVIEW-38.md
 
+## Missouri Headwaters State Park (`mtmissouriheadwate`)
+
+**Story** (45 words): Missouri Headwaters State Park is located in Montana, USA, at the site of the official start of the Missouri River. Occupying 535 acres, the state park includes the Three Forks of the Missouri National Historic Landmark where the Lewis and Clark Expedition camped in 1805.
+
+**Why it matters** (28 words): The site is significant as the location where the Lewis and Clark Expedition encamped and named the streams after the President and cabinet members, sparking long-standing geographical debate.
+
+## Pirogue Island State Park (`mtpirogueisland`)
+
+**Story** (35 words): Pirogue Island State Park is a public recreation area on an island in the Yellowstone River, two miles north of Miles City, Montana, USA. The 269-acre state park features 2.8 miles of designated hiking trails.
+
+**Why it matters** (15 words): Wildlife viewing, fishing for sauger, river floating, and Montana moss agate hunting are popular activities.
+
+## Rosebud Battlefield State Park (`mtrosebudbattlefie`)
+
+**Story** (47 words): Rosebud Battlefield State Park is located in Big Horn County, Montana, preserving a large portion of the battlefield of the Battle of the Rosebud fought on June 17, 1876. The National Historic Landmark sits in a rural setting of rolling prairie and ridges where Rosebud Creek meanders.
+
+**Why it matters** (30 words): The site preserves a turning point in the Great Sioux War of 1876 and is also known by the Northern Cheyenne name The Battle Where the Girl Saved Her Brother.
+
+## Bushy Lake State Natural Area (`ncbushylake`)
+
+**Story** (22 words): Bushy Lake State Natural Area is located in North Carolina, USA. Animals that live there include the black bear and the cottonmouth.
+
+**Why it matters** (17 words): It is home to recorded species such as the black bear and cottonmouth within the park location.
+
 ## Carvers Creek State Park (`nccarverscreek`)
 
 **Story** (45 words): Carvers Creek State Park is a North Carolina state park covering 4,530 acres in the Sandhills region of the United States. Located north of Fayetteville in Cumberland County, it covers lands around Carvers Creek and is divided into Long Valley Farm and the Sandhills Property.
@@ -65,28 +89,4 @@
 **Story** (34 words): Lake Waccamaw State Park is a North Carolina state park located in Columbus County, United States, near the town of Lake Waccamaw. It covers 2,398-acre along the shores of Lake Waccamaw, a Carolina bay.
 
 **Why it matters** (28 words): The U.S. Geological Survey has interpreted the Carolina Bays as relict thermokarst lakes that formed several thousands of years ago when the climate was colder, drier, and windier.
-
-## Lumber River State Park (`nclumberriver`)
-
-**Story** (50 words): Lumber River State Park is located in North Carolina's Coastal Plain. Established in 1989, it covers 13,659 acres along a 115-mile stretch of the Lumber River. The area provides a habitat for plants and animals such as the American alligator, white-tailed deer, American black bear, beavers, and northern river otters.
-
-**Why it matters** (34 words): The park is along the Lumber River, which is the only blackwater river in North Carolina to be designated as a National Wild and Scenic River by the United States Department of the Interior.
-
-## Medoc Mountain State Park (`ncmedocmountain`)
-
-**Story** (43 words): Medoc Mountain State Park is a 3,893-acre North Carolina state park in Halifax County. It includes the 325-foot peak Medoc Mountain, which is the core of what was once a mighty range of mountains formed by volcanic action about 350 million years ago.
-
-**Why it matters** (39 words): The park sits near the fall line where the hard rocks of the foothills give way to the softer rocks of the coastal plain, and its high ridge and creek slopes are the only local areas not extensively cultivated.
-
-## Morrow Mountain State Park (`ncmorrowmountain`)
-
-**Story** (49 words): Morrow Mountain State Park is a state park in Stanly County, North Carolina, U.S., located within the Uwharrie Mountains. Development began in the 1930s, and the park opened to the public in the summer of 1939. It is named for James McKnight Morrow, who donated land to the State.
-
-**Why it matters** (24 words): The park contains the Yadkin-Pee Dee River, one of central North Carolina's largest river systems. It also preserves ancient volcanic rocks and regional history.
-
-## Mount Mitchell State Park (`ncmountmitchell`)
-
-**Story** (51 words): Mount Mitchell State Park is a 4,789-acre North Carolina state park established in 1915 in the United States. It includes the peak of Mount Mitchell, which is the highest peak east of the Mississippi River. The park also encompasses several other peaks that top out at over 6,000 feet in elevation.
-
-**Why it matters** (38 words): Lower Creek flows across the main trail and is one of the highest elevation perennial streams in the Appalachians. The park is home to various animal and plant species such as the American red squirrel and Red Spruce.
 

@@ -1,5 +1,17 @@
 # REVIEW-17.md
 
+## Nine Eagles State Park (`ianineeagles`)
+
+**Story** (37 words): Nine Eagles State Park covers 1,100 acres in Decatur County, Iowa, United States, near Davis City. Located within a hilly area, it includes a 64-acre lake and 9 miles of hiking trails through forest and prairie landscapes.
+
+**Why it matters** (22 words): The park offers a 3-mile trail around the lake and features forest and prairie landscapes with amenities for fishing, boating, and camping.
+
+## Pikes Peak State Park (`iapikespeak`)
+
+**Story** (46 words): Pikes Peak State Park is a state park in Clayton County, Iowa, United States. It is nearly a thousand acres in extent and features a 500-foot bluff overlooking the Upper Mississippi River. The land was never cleared and largely remains as it was before the settlers.
+
+**Why it matters** (40 words): It is part of a larger complex of parks, reserves, and refuges which include Effigy Mounds National Monument and the Upper Mississippi River National Wildlife and Fish Refuge. The Northeast Iowa Legacy Trail System will connect elements of these sites.
+
 ## Prairie Rose State Park (`iaprairierose`)
 
 **Story** (39 words): Prairie Rose State Park is a state park in Shelby County, Iowa, United States, located near the city of Harlan. Established in 1962, the 422-acre park surrounds the 218-acre Prairie Rose Lake, a manmade reservoir created in the 1950s.
@@ -77,16 +89,4 @@
 **Story** (49 words): Harriman State Park is a public recreation area situated on the 11,000-acre Harriman Wildlife Refuge in Fremont County, located in eastern Idaho, United States. It features Henrys Fork, a fly-fishing stream of note, and serves as a habitat for wildlife including elk, moose, sandhill cranes, trumpeter swans, and bears.
 
 **Why it matters** (34 words): The state park is located within the Henrys Fork Caldera, which is part of the Greater Yellowstone Ecosystem. Two-thirds of the trumpeter swans that winter in the contiguous United States spend the season here.
-
-## Hells Gate State Park (`idhellsgate`)
-
-**Story** (44 words): Hells Gate State Park is located in Idaho, USA, on the southern edge of Lewiston at the Snake River's downstream entrance to Hells Canyon. Covering 960 acres, it sits at the lowest elevation of any Idaho state park at 733 feet above sea level.
-
-**Why it matters** (36 words): The public recreation area was created by the U.S. Army Corps of Engineers to mitigate the construction of the Lower Granite Dam, and the Idaho Department of Parks and Recreation began leasing the site in 1973.
-
-## Henrys Lake State Park (`idhenryslake`)
-
-**Story** (36 words): Henrys Lake State Park is a public recreation area located on the south shore of Henrys Lake in Fremont County, Idaho, U.S. Occupying 585 acres, the park is home to moose, swans, pelicans, and cutthroat trout.
-
-**Why it matters** (21 words): The park provides a natural habitat for various wildlife including moose, pronghorn, swans, pelicans, waterfowl, sandhill cranes, cutthroat trout, and cutbow.
 

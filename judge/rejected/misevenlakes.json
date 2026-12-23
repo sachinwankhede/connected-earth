@@ -1,28 +1,28 @@
 {
  "verdict": "flag",
  "problems": [
-  "create a large lake from seven small lakes"
+  "The text states the dam created a body of water from seven small lakes, but the source says it created one large lake, Decoup Lake, from seven small lakes."
  ],
- "reason": "The source text states that the dam was built to create one large lake (Decoup Lake) from seven small lakes, but the text implies the current park still consists of seven small lakes, which is inaccurate.",
+ "reason": "The description of the dam's purpose is inaccurate compared to the source text.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Seven Lakes State Park is a public recreation area covering 1,434 acres in Oakland County, Michigan. It features 230 acres of water in six named lakes, including Big Seven Lake.",
- "matters": "The state park sits in the Flint River watershed, where a dam was built on Swartz Creek to create a large lake from seven small lakes.",
+ "story": "Seven Lakes State Park is a public recreation area covering 1,434 acres in Oakland County, Michigan. It features six named lakes containing 230 acres of water, including Big Seven Lake and Dickinson Lake.",
+ "matters": "The park includes a dam built on Swartz Creek in the Flint River watershed, which created a body of water from seven small lakes before the state purchased the site.",
  "id": "misevenlakes",
  "name": "Seven Lakes State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 1541,
-  "candidatesTokenCount": 67,
-  "totalTokenCount": 1608,
+  "promptTokenCount": 1548,
+  "candidatesTokenCount": 80,
+  "totalTokenCount": 1628,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1541
+    "tokenCount": 1548
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-07T03:27:59+00:00",
- "rejected": "create a large lake from seven small lakes"
+ "at": "2026-12-23T21:08:45+00:00",
+ "rejected": "The text states the dam created a body of water from seven small lakes, but the source says it created one large lake, Decoup Lake, from seven small lakes."
 }

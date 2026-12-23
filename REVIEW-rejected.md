@@ -32,9 +32,9 @@ Why: The park is a critical link in the Chino-Puente Hills wildlife corridor. It
 
 ## Red Rock Canyon State Park (`caredrockcanyon`) - names not in the research text: States, United
 
-Story: Red Rock Canyon State Park is located in California, United States, in Kern County, California. It features Red Rock Canyon State Park (California).
+Story: Red Rock Canyon State Park is located in Kern County, California, in the United States. It is a state park listed among various other locations sharing the name.
 
-Why: The park is listed among various locations sharing the name Red Rock Canyon across multiple regions.
+Why: The park is associated with species occurrence records such as elk, mountain bluebirds, and common ravens.
 
 ## Sleeping Giant State Park (`ctsleepinggiant`) - names not in the research text: States, United
 
@@ -78,11 +78,11 @@ Story: Honeymoon Island State Park is a Florida state park protecting most of Ho
 
 Why: Honeymoon Island supports a healthy gopher tortoise population, one of Florida's most concentrated osprey nesting colonies, and nesting loggerhead sea turtles. It is a wintering and stopover site of state and federal importance for migratory shorebirds.
 
-## Little Ocmulgee State Park (`galittleocmulgee`) - numbers not in the research text: 1360
+## Little Ocmulgee State Park (`galittleocmulgee`) - names not in the research text: States, United
 
-Story: Little Ocmulgee State Park is a Georgia state park located in USA, north of McRae-Helena on the Little Ocmulgee River. It is a 1360-acre state park built around the natural diversion of the river into a lake.
+Story: Little Ocmulgee State Park is a 1,360-acre Georgia state park located in the United States. Part of it was initially built by the Civilian Conservation Corps during the Great Depression around a lake formed by the natural diversion of the Little Ocmulgee River.
 
-Why: The park includes the Oak Ridge Trail, allowing visitors to see native wildlife and plants.
+Why: The park includes the Oak Ridge Trail, which allows visitors to see native wildlife and plants.
 
 ## Panola Mountain State Park (`gapanolamountain`) - names not in the research text: States, United
 
@@ -108,11 +108,11 @@ Story: Akaka Falls State Park is on Hawai'i Island in the U.S. state of Hawaii. 
 
 Why: The park is home to the oopu alamo o, an endemic Hawaiian species of goby fish that climbs the wet rocks near the waterfall to spawn in the stream.
 
-## Ha'ena State Park (`hihaena`) - matters has 42 words (limit 40)
+## Ha'ena State Park (`hihaena`) - names not in the research text: Kaua'i
 
-Story: Ha'ena State Park is a state park on the north shore of the Hawaiian island of Kaua'i. Covering 230 acres, it is often called the end of the road and marks the endpoint of the Kuhio Highway. The area provides access to beaches, trails, and ancient Hawaiian sites including sea caves estimated to be more than 4,000 years old.
+Story: Ha'ena State Park is a state park on the north shore of the Hawaiian island of Kaua'i. The 230-acre park covers an area where the Kuhio Highway ends and features beaches, trails, and ancient Hawaiian sites including sea caves.
 
-Why: The park provides the Kalalau Trail trailhead, which is an 11-mile footpath that serves as the only land access to Nā Pali Coast State Park. It is also a destination management example for state parks that are environmentally, culturally, or historically unique.
+Why: The park provides access to beaches, trails, and sea caves estimated to be more than 4,000 years old. It also serves as a destination management example for state parks that are environmentally, culturally, or historically unique.
 
 ## Makena State Park (`himakena`) - matters has 58 characters (the place check needs 80 to 520)
 
@@ -150,11 +150,11 @@ Story: Edward R. Madigan State Fish and Wildlife Area is a 974-acre conservation
 
 Why: The conservation area contains groves of white oak and hickory typical of central Illinois, and its bottomlands hold one of the state's largest American sycamore trees.
 
-## Fox Ridge State Park (`ilfoxridge`) - matters has 37 characters (the place check needs 80 to 520)
+## Fox Ridge State Park (`ilfoxridge`) - matters has 49 characters (the place check needs 80 to 520)
 
 Story: Fox Ridge State Park is an Illinois state park on 2,064 acres in Coles County, Illinois, United States. The State of Illinois took over ownership of the park sometime in the 1930s.
 
-Why: The park is located in Illinois, USA.
+Why: Fox Ridge State Park is located in Illinois, USA.
 
 ## Illini State Park (`ilillini`) - matters has 37 characters (the place check needs 80 to 520)
 
@@ -162,11 +162,11 @@ Story: Illini State Park is a forest covering 510 acres in LaSalle County, Illin
 
 Why: The park is located in Illinois, USA.
 
-## Lake Murphysboro State Park (`illakemurphysboro`) - matters has 77 characters (the place check needs 80 to 520)
+## Lake Murphysboro State Park (`illakemurphysboro`) - matters has 56 characters (the place check needs 80 to 520)
 
-Story: Lake Murphysboro State Park is an Illinois state park covering 1,022 acres in Jackson County, Illinois, United States. The famous 2015 it do go down video was filmed in the lake right before the dam drop to the Big Muddy River.
+Story: Lake Murphysboro State Park is an Illinois state park in Jackson County, Illinois, United States. It covers 1,022 acres and features a lake where a famous 2015 video was filmed right before the dam drop to the Big Muddy River.
 
-Why: The park features a lake that connects via a dam drop to the Big Muddy River.
+Why: The park connects to the Big Muddy River via a dam drop.
 
 ## Nauvoo State Park (`ilnauvoo`) - names not in the research text: Illinois'
 
@@ -222,11 +222,11 @@ Story: Fontainebleau State Park is located in St. Tammany Parish, Louisiana, on 
 
 Why: The park has a multitude of habitats for birds.
 
-## Wells State Park (`mawells`) - story has 80 characters (the place check needs 120 to 620)
+## Wells State Park (`mawells`) - story has 112 characters (the place check needs 120 to 620)
 
-Story: Wells State Park is located in Massachusetts, USA. It is also found in Michigan.
+Story: Wells State Park is located in Massachusetts, USA, and refers to Wells State Park in Massachusetts and Michigan.
 
-Why: The park includes species occurrence records for plants and animals.
+Why: The park includes species such as buckthorn, canadagoose, and coyote.
 
 ## Greenbrier Sp (`mdgreenbriersp`) - story has 108 characters (the place check needs 120 to 620)
 
@@ -317,6 +317,12 @@ Why: The park is bordered to the north by the Finland State Forest and shares th
 Story: Zippel Bay State Park is a state park located in Lake of the Woods County, Minnesota in the United States. Established in 1959, the park sits on the white sand beach shoreline of the Lake of the Woods near the border with Canada. It is home to jack pine, birch and quaking aspen trees, and provides habitats for various wildlife including western moose and American black bears.
 
 Why: The bay is one of four known breeding areas for the rare piping plover, which is nearing extinction in the Great Lakes region of North America. Additionally, sandhill cranes nest on the northern side of Zippel Bay.
+
+## Grand Gulf State Park (`mograndgulf`) - matters has 46 characters (the place check needs 80 to 520)
+
+Story: Grand Gulf State Park is located in Missouri, USA. It is administered by the Division of State Parks of the Missouri Department of Natural Resources.
+
+Why: It is part of the Missouri state parks system.
 
 ## Saint Joe State Park (`mosaintjoe`) - story has 107 characters (the place check needs 120 to 620)
 

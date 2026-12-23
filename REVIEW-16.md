@@ -1,5 +1,11 @@
 # REVIEW-16.md
 
+## Waimea Canyon State Park (`hiwaimeacanyon`)
+
+**Story** (47 words): Waimea Canyon State Park encompasses 1,866 acres on the island of Kauaɢi in the United States. Also known as the Grand Canyon of the Pacific, the canyon is approximately ten miles long and up to 3,000 feet deep. It provides a wilderness area with numerous hiking trails.
+
+**Why it matters** (32 words): The canyon was formed by a deep incision of the Waimea River arising from the extreme rainfall on the island's central peak, Mount Waiɢaleɢale, which is among the wettest places on earth.
+
 ## Backbone State Park (`iabackbone`)
 
 **Story** (40 words): Backbone State Park is Iowa's oldest state park, dedicated in 1920 in the USA. It measures 2,001 acres and is heavily forested, mainly in species of oak and maple, featuring a steep ridge of bedrock carved by the Maquoketa River.
@@ -17,6 +23,12 @@
 **Story** (47 words): Geode State Park is located in Iowa, USA, in Henry County bordering Des Moines County. Joining the Iowa park system in 1937, the 1,640-acre park features Lake Geode, which was built in 1950. A display of geodes with crystal formations can be seen at the park office.
 
 **Why it matters** (33 words): The park is managed by the Iowa Department of Natural Resources. Its prime attraction, Lake Geode, is well known for excellent fishing for largemouth bass, bluegill, crappie, channel catfish, bullhead, and red-eared sunfish.
+
+## George Wyth State Park (`iageorgewyth`)
+
+**Story** (33 words): George Wyth Memorial State Park is a public recreation area located in Black Hawk County, Iowa, United States, on the Cedar River. Dedicated in 1940, it features camping, trails, and four different lakes.
+
+**Why it matters** (26 words): The park provides a natural habitat where various animals and plants interact, such as big brown bats preying on vexans mosquitoes and white-tailed deer eating bellwort.
 
 ## Green Valley State Park (`iagreenvalley`)
 
@@ -77,16 +89,4 @@
 **Story** (44 words): Ledges State Park is located in Boone County, Iowa, United States, designated in 1924 as one of the first state parks. It features a sandstone gorge carved by Pea's Creek, a tributary of the Des Moines River, with bluffs up to 100 feet high.
 
 **Why it matters** (31 words): The park played an important role in the reintroduction of white-tailed deer across Iowa following the species's decline and extirpation from most parts of the state by the early 20th century.
-
-## Nine Eagles State Park (`ianineeagles`)
-
-**Story** (37 words): Nine Eagles State Park covers 1,100 acres in Decatur County, Iowa, United States, near Davis City. Located within a hilly area, it includes a 64-acre lake and 9 miles of hiking trails through forest and prairie landscapes.
-
-**Why it matters** (22 words): The park offers a 3-mile trail around the lake and features forest and prairie landscapes with amenities for fishing, boating, and camping.
-
-## Pikes Peak State Park (`iapikespeak`)
-
-**Story** (46 words): Pikes Peak State Park is a state park in Clayton County, Iowa, United States. It is nearly a thousand acres in extent and features a 500-foot bluff overlooking the Upper Mississippi River. The land was never cleared and largely remains as it was before the settlers.
-
-**Why it matters** (40 words): It is part of a larger complex of parks, reserves, and refuges which include Effigy Mounds National Monument and the Upper Mississippi River National Wildlife and Fish Refuge. The Northeast Iowa Legacy Trail System will connect elements of these sites.
 

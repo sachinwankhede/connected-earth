@@ -1,5 +1,17 @@
 # REVIEW-19.md
 
+## Winchester Lake State Park (`idwinchesterlake`)
+
+**Story** (48 words): Winchester Lake State Park covers 418 acres on the southern edge of Winchester in Lewis County, Idaho, United States. The state park surrounds 104-acre Winchester Lake at the base of the Craig Mountains. Common wildlife includes white-tailed deer, Canada geese, muskrats, bald eagles, Columbian ground squirrels, and raccoons.
+
+**Why it matters** (26 words): The park provides a natural habitat where animals such as white-tailed deer, Canada geese, muskrats, bald eagles, Columbian ground squirrels, and raccoons live near Winchester Lake.
+
+## Adeline Jay Geo-Karis Illinois Beach State Park (`iladelinejaygeokar`)
+
+**Story** (41 words): Adeline Jay Geo-Karis Illinois Beach State Park spans 4,160 acres along Lake Michigan in northeast Illinois. It includes six miles of shoreline, dune areas, wetlands, prairie, and black oak savanna. The park was created starting in 1948 and renamed in 2010.
+
+**Why it matters** (27 words): Together with lands to the north, it forms the Chiwaukee Prairie Illinois Beach Lake Plain, which is an internationally recognized wetland of importance under the Ramsar Convention.
+
 ## Buffalo Rock State Park (`ilbuffalorock`)
 
 **Story** (42 words): Buffalo Rock State Park is an Illinois state park on 298 acres in LaSalle County, Illinois, United States. Its sandstone bluffs were carved by the Illinois River, and the park features the Effigy Tumuli art exhibit with five earth art animal sculptures.
@@ -60,12 +72,6 @@
 
 **Why it matters** (22 words): The Department of Natural Resources closed the park from November 2008 to February 2009 due to budget cuts before it was reopened.
 
-## Lake Murphysboro State Park (`illakemurphysboro`)
-
-**Story** (40 words): Lake Murphysboro State Park is an Illinois state park in Jackson County, United States, covering 1,022 acres. The famous 2015 it do go down video was filmed in the lake, right before the dam drop to the Big Muddy River.
-
-**Why it matters** (22 words): The park is located in the United States and features a lake connected to the Big Muddy River via a dam drop.
-
 ## Lincoln's New Salem State Historic Site (`illincolnsnewsalem`)
 
 **Story** (34 words): Lincoln's New Salem State Historic Site covers 700 acres in Illinois and includes extensive woodlands. It is a reconstruction of the former village of New Salem, where Abraham Lincoln lived from 1831 to 1837.
@@ -83,10 +89,4 @@
 **Story** (38 words): Matthiessen State Park is located in Illinois, United States, near Oglesby in LaSalle County. Growing to 1,938 acres, the state park features a stream flowing from Matthiessen Lake to the Vermilion River, creating canyons, waterfalls, and rock formations.
 
 **Why it matters** (33 words): Mineral springs throughout the park provide salt lick spots for the large white-tail deer population. Frogs, toads, and salamanders live on the canyon floors, and cliff swallows nest in the eroded canyon walls.
-
-## Moraine Hills State Park (`ilmorrainehills`)
-
-**Story** (35 words): Moraine Hills State Park is an Illinois state park covering 2,200 acres in McHenry County, United States. Opened to the public in October 1976, it surrounds Lake Defiance and includes land near the Fox River.
-
-**Why it matters** (18 words): The park provides a natural area in Illinois where various local species and the decomposer community are recorded.
 

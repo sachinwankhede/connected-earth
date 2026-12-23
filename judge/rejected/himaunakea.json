@@ -1,28 +1,28 @@
 {
  "verdict": "flag",
  "problems": [
-  "Wild pigs and sheep can be hunted in the area."
+  "Wild pigs and sheep can be hunted in the area"
  ],
- "reason": "Mentioning hunting is not suitable for a children-friendly nature atlas.",
+ "reason": "The mention of hunting is inappropriate for a children-friendly nature atlas.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Mauna Kea State Recreation Area is a protected area located at the southern base of Mauna Kea in Hawaii, USA. Covering 20.5 acres, the park features dry shrublands that get cold at night due to the elevation. Wild pigs and sheep can be hunted in the area.",
+ "story": "Mauna Kea State Recreation Area is a protected area in Hawaii at the southern base of Mauna Kea, covering 20.5 acres at an elevation of about 6,500 feet. Wild pigs and sheep can be hunted in the area, and the dry shrublands get cold at night.",
  "matters": "Wild pigs and sheep can be hunted in the area. The dry shrublands get cold at night due to the elevation.",
  "id": "himaunakea",
  "name": "Mauna Kea State Recreation Area",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 2520,
+  "promptTokenCount": 2523,
   "candidatesTokenCount": 55,
-  "totalTokenCount": 2575,
+  "totalTokenCount": 2578,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 2520
+    "tokenCount": 2523
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T20:14:05+00:00",
- "rejected": "Wild pigs and sheep can be hunted in the area."
+ "at": "2026-12-23T21:06:03+00:00",
+ "rejected": "Wild pigs and sheep can be hunted in the area"
 }

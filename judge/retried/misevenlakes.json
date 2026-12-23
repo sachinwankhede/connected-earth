@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "create a large lake from seven small lakes"
+ ],
+ "reason": "The source text states that the dam was built to create one large lake (Decoup Lake) from seven small lakes, but the text implies the current park still consists of seven small lakes, which is inaccurate.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Seven Lakes State Park is a public recreation area covering 1,434 acres in Oakland County, Michigan. It features 230 acres of water in six named lakes, including Big Seven Lake.",
+ "matters": "The state park sits in the Flint River watershed, where a dam was built on Swartz Creek to create a large lake from seven small lakes.",
+ "id": "misevenlakes",
+ "name": "Seven Lakes State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1541,
+  "candidatesTokenCount": 67,
+  "totalTokenCount": 1608,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1541
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-07T03:27:59+00:00",
+ "rejected": "create a large lake from seven small lakes"
+}

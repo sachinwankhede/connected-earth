@@ -1,5 +1,29 @@
 # REVIEW-65.md
 
+## Ottawa National Wildlife Refuge (`usottawanationalwildlife`)
+
+**Story** (33 words): Ottawa National Wildlife Refuge is located in Ohio, USA. Established in 1961 and covering about 7,000 acres, this refuge provides an ideal habitat for migratory birds, waterfowl, native wildlife, and several bald eagles.
+
+**Why it matters** (18 words): The refuge helps protect remnants of the Lake Erie coastal wetlands and parts of the Great Black Swamp.
+
+## Padre Island National Seashore (`uspadreislandnationalsea`)
+
+**Story** (47 words): Padre Island National Seashore is the world's longest barrier island, located on Padre Island off the coast of South Texas, USA. Developed 4,500 to 5,000 years ago, it is part of the world's longest natural barrier bar system and hosts pristine beach, dune, and tidal flat environments.
+
+**Why it matters** (28 words): The park provides a nesting beach for endangered Kemp's ridley sea turtles and serves as an important habitat along the Central Flyway, a major migratory route for birds.
+
+## Pee Dee National Wildlife Refuge (`uspeedeenationalwildlife`)
+
+**Story** (41 words): Situated along the Pee Dee River, Pee Dee National Wildlife Refuge contains 8,443 acres in Anson and Richmond Counties, North Carolina. Established in October 1963, it provides wintering habitat for geese and other migratory waterfowl, including mallard, ring-necked and wood ducks.
+
+**Why it matters** (23 words): The refuge supports a small population of wintering Southern James Bay Canada geese and remains an important wintering area for thousands of ducks.
+
+## Pictured Rocks National Lakeshore (`uspicturedrocksnationall`)
+
+**Story** (36 words): Pictured Rocks National Lakeshore is located in the Upper Peninsula of Michigan, United States, extending along Lake Superior. Designated in 1966, it was America's first national lakeshore and features colorful sandstone cliffs, waterfalls, and sand dunes.
+
+**Why it matters** (27 words): The U.S. Congress authorized the lakeshore to preserve a significant portion of the diminishing United States shoreline and its related geographic and scientific features for the public.
+
 ## Piedmont National Wildlife Refuge (`uspiedmontnationalwildli`)
 
 **Story** (43 words): Piedmont National Wildlife Refuge is a 35,000-acre National Wildlife Refuge established in 1939 and located in central Georgia, USA. It consists primarily of metamorphic rocks and is an upland forest dominated by loblolly pine on the ridges with hardwoods along the creek bottoms.
@@ -65,28 +89,4 @@
 **Story** (45 words): Saint Croix National Scenic Riverway is a federally protected system of riverways located in eastern Minnesota and northwestern Wisconsin. It protects 252 miles of river, including the St. Croix River and the Namekagon River, and is the largest scenic riverway east of the Mississippi River.
 
 **Why it matters** (21 words): It is one of the original eight National Wild and Scenic Rivers and is managed overall by the National Park Service.
-
-## Salt Plains National Wildlife Refuge (`ussaltplainsnationalwild`)
-
-**Story** (41 words): Salt Plains National Wildlife Refuge is located in northern Oklahoma along Great Salt Plains Lake. Established in March 1930, it contains 32,080 acres of protected land. The area is home to about 312 species of birds and 30 species of mammals.
-
-**Why it matters** (21 words): The refuge serves as a resting and breeding ground for migratory waterfowl and provides critical habitat for the endangered whooping crane.
-
-## Sam D. Hamilton Noxubee National Wildlife Refuge (`ussamdhamiltonnoxubeenat`)
-
-**Story** (43 words): Sam D. Hamilton Noxubee National Wildlife Refuge is a National Wildlife Refuge located in the U.S. state of Mississippi, in Noxubee, Oktibbeha, and Winston Counties. Established in 1940, the refuge covers 48,000 acres, with approximately 44,500 acres consisting of bottomland and upland forest.
-
-**Why it matters** (31 words): The refuge serves as a resting and feeding area for migratory birds and as an example of proper land stewardship, providing a safe haven for migratory bird species and other animals.
-
-## San Bernardino National Forest (`ussanbernardinonationalf`)
-
-**Story** (36 words): San Bernardino National Forest is a United States national forest in Southern California. It encompasses 823,816 acres and includes seven wilderness areas. The forest features residential communities, resorts, and the two tallest waterfalls in Southern California.
-
-**Why it matters** (21 words): The reserve was created for the protection of watersheds and water resources. It contains an estimated 87,400 acres of old growth.
-
-## San Juan National Forest (`ussanjuannationalforest`)
-
-**Story** (41 words): The San Juan National Forest covers over 1,878,846 acres in western Colorado. Theodore Roosevelt created the forest by proclamation on June 3, 1905. It contains two alpine wilderness areas, the Weminuche and South San Juan, as well as the Piedra Area.
-
-**Why it matters** (36 words): The forest contains four officially designated wilderness areas that are part of the National Wilderness Preservation System. It also borders the Uncompahgre National Forest to the north and the Rio Grande National Forest to the east.
 

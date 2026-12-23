@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Tettegouche State Park is a Minnesota state park on the north shore of Lake Superior in the USA. It is 9,346 acres and contains six inland lakes, four waterfalls, and a beach. Peregrine falcons nest in the cliffs along Lake Superior.",
+ "matters": "The park is bordered to the north by the Finland State Forest and shares the Red Dot motorized trail with it. It provides habitat for wildlife such as white-tail deer, moose, and black bear.",
+ "id": "mntettegouche",
+ "name": "Tettegouche State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2237,
+  "candidatesTokenCount": 37,
+  "totalTokenCount": 2274,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2237
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T21:09:48+00:00"
+}

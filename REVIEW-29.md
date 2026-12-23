@@ -1,5 +1,11 @@
 # REVIEW-29.md
 
+## Rangeley Lake State Park (`merangeleylake`)
+
+**Story** (35 words): Rangeley Lake State Park is located in Maine, USA, occupying 870 acres on the southern shore of Rangeley Lake in Franklin County. Created in 1960, the park features a campground, swimming beach, and hiking trails.
+
+**Why it matters** (22 words): The park's lake houses landlocked salmon and brook trout. The park is managed by the Maine Department of Agriculture, Conservation and Forestry.
+
 ## Range Ponds State Park (`merangeponds`)
 
 **Story** (50 words): Range Ponds State Park is a public recreation area wrapping around the eastern end of Lower Range Pond in the town of Poland in Androscoggin County, Maine. Created in 1965 after the State Park and Recreation Commission acquired over 500 acres of land, it features mature pine and hardwood forests.
@@ -20,9 +26,9 @@
 
 ## Trout Pond (`metroutpond`)
 
-**Story** (36 words): Trout Pond is located near Wardensville in Hardy County, West Virginia, USA, and is the state's only natural lake. It was created by a sinkhole that filled with water from mountain streams running off Long Mountain.
+**Story** (34 words): Trout Pond is located near Wardensville in Hardy County, West Virginia, USA, and is the state's only natural lake. It is situated in the Trout Pond Recreation Area of the George Washington National Forest.
 
-**Why it matters** (24 words): The small lake is situated in the Trout Pond Recreation Area of the George Washington National Forest and has long been stocked with trout.
+**Why it matters** (21 words): Trout Pond was created by a sinkhole that filled with water from a series of mountain streams running off Long Mountain.
 
 ## Algonac State Park (`mialgonac`)
 
@@ -41,6 +47,12 @@
 **Story** (39 words): Craig Lake State Park is a remote public recreation area covering 9,732 acres in Baraga County in the Upper Peninsula of the state of Michigan. The state park features several lakes that are accessible only by foot or paddling.
 
 **Why it matters** (21 words): Nearby protected areas include McCormick Wilderness and two areas owned by The Nature Conservancy: Wilderness Lakes Reserve and Slate River Timberlands.
+
+## Fisherman's Island State Park (`mifishermansisland`)
+
+**Story** (37 words): Fisherman's Island State Park is a public recreation area of 2,678 acres sitting on six miles of Lake Michigan shoreline southwest of Charlevoix, Michigan. It is named for Fisherman Island, located some 900 feet from the mainland.
+
+**Why it matters** (24 words): The park's interior terrain consists largely of rolling dunes covered with maple, birch and aspen broken up by bogs of cedar and black spruce.
 
 ## Grand Mere State Park (`migrandmere`)
 
@@ -77,16 +89,4 @@
 **Story** (40 words): Ludington State Park occupies 4,800 acres in Michigan, USA, between Lake Michigan and Hamlin Lake. Established in 1927, the state park features the 112-foot-high Big Sable Point Lighthouse, which dates from 1876. It is crossed by the Big Sable River.
 
 **Why it matters** (34 words): The state park encompasses multiple ecosystems including sand dune, forest, wetlands, and marshlands. It contains the southern 2,820 acres of the Big Sable Dunes complex, while the Nordhouse Dunes Wilderness preserves the northern half.
-
-## Mackinac National Park (`mimackinac`)
-
-**Story** (41 words): Mackinac National Park was a United States national park that existed from 1875 to 1895 on Mackinac Island in northern Michigan. It covered 1,044 acres and was created in response to the growing popularity of the island as a summer resort.
-
-**Why it matters** (28 words): It was the second U.S. national park after Yellowstone National Park. In 1895, it was turned over to the state of Michigan and became Mackinac Island State Park.
-
-## Negwegon State Park (`minegwegon`)
-
-**Story** (37 words): Negwegon State Park is an undeveloped public recreation area covering 4,118 acres of Lake Huron in Michigan, USA. The state park includes lowland areas with small ridges, mature pine forest, open meadows, and a long sand beach.
-
-**Why it matters** (20 words): In 2016, Negwegon State Park, Thompson's Harbor State Park, and Rockport State Park were designated as Michigan dark sky preserves.
 

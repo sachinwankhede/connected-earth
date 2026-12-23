@@ -1,5 +1,11 @@
 # REVIEW-23.md
 
+## Green River Lake State Park (`kygreenriverlake`)
+
+**Story** (29 words): Green River Lake State Park is located in Taylor County, Kentucky, four miles south of Campbellsville. Opened in 1969, the park encompasses 1,331 acres and features Green River Lake.
+
+**Why it matters** (23 words): The park provides a public recreation area with a major lake feature that is populated with bass, bluegill, catfish, crappie, walleye, and muskie.
+
 ## Jenny Wiley State Resort Park (`kyjennywileystater`)
 
 **Story** (42 words): Jenny Wiley State Resort Park covers 2,871 acres in Kentucky, USA, with Dewey Lake as its centerpiece. Founded on January 1, 1954, it was named for Virginia Jenny Wiley, a pioneer woman and captivity survivor. The area features a moist Appalachian environment.
@@ -83,10 +89,4 @@
 **Story** (20 words): C. Bickham Dickson Park is located in Louisiana, USA. Species recorded near the location include the bobcat, raccoon, and whitetaileddee.
 
 **Why it matters** (18 words): The area supports species occurrence records and biotic interactions tracked within about 1.5 km of the park location.
-
-## Chemin-A-Haut State Park (`lacheminahaut`)
-
-**Story** (39 words): Chemin-A-Haut State Park is a 503-acre site located in northern Morehouse Parish, Louisiana. Much of the park is on a high bluff overlooking winding Bayou Bartholomew. Chemin-A-Haut was one of the earliest additions to the Louisiana State Park system.
-
-**Why it matters** (33 words): Bayou Bartholomew contains over 115 fish species, one of the highest counts of any stream in North America. The Nature Conservancy in Louisiana acquired the 247-acre DeBlieux tract to add to the park.
 

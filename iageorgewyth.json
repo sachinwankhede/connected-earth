@@ -1,0 +1,21 @@
+{
+ "story": "George Wyth Memorial State Park is a public recreation area located in Black Hawk County, Iowa, United States, on the Cedar River. Dedicated in 1940, it features camping, trails, and four different lakes.",
+ "matters": "The park provides a natural habitat where various animals and plants interact, such as big brown bats preying on vexans mosquitoes and white-tailed deer eating bellwort.",
+ "id": "iageorgewyth",
+ "name": "George Wyth State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2545,
+  "candidatesTokenCount": 89,
+  "totalTokenCount": 2634,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2545
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T20:59:02+00:00"
+}

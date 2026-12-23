@@ -1,5 +1,29 @@
 # REVIEW-60.md
 
+## Comanche National Grassland (`uscomanchenationalgrassl`)
+
+**Story** (25 words): Comanche National Grassland is located in southeastern Colorado, United States, and covers 463,373 acres. Established in 1960, it contains prairie grasslands, canyons, and ancient petroglyphs.
+
+**Why it matters** (15 words): The area provides a habitat for wildlife such as pronghorn and the lesser prairie chicken.
+
+## Crab Orchard National Wildlife Refuge (`uscraborchardnationalwil`)
+
+**Story** (37 words): Crab Orchard National Wildlife Refuge covers 43,890 acres in southern Illinois, primarily in Williamson County. It centers on Crab Orchard Lake and includes hardwood forest, wetlands, and lakes. Wintering numbers of Canada geese can peak at 200,000.
+
+**Why it matters** (33 words): The refuge provides significant resting areas for migratory birds utilizing the Mississippi Flyway. Its primary wildlife management objective is to satisfy the food and resting needs of wintering Canada geese and other wildlife.
+
+## Craters of the Moon National Monument (`uscratersofthemoonnation`)
+
+**Story** (41 words): Craters of the Moon National Monument and Preserve is located in central Idaho in the USA. It features three major lava fields and about 400 square miles of sagebrush steppe grasslands. The area includes volcanic cones, lava tubes, and basaltic lava.
+
+**Why it matters** (32 words): The monument is part of the Snake River Plain volcanic province and the Lava Beds of Idaho. It belongs to a landscape where older lava fields support drought-resistant plants such as sagebrush.
+
+## Crescent Lake National Wildlife Refuge (`uscrescentlakenationalwi`)
+
+**Story** (33 words): Crescent Lake National Wildlife Refuge is located in the U.S. state of Nebraska and includes 45,818 acres. It contains the largest protected continuous sand dunes in the U.S. and a dozen small lakes.
+
+**Why it matters** (24 words): The refuge was protected in 1931 to ensure wetlands would continue to be protected, providing migratory bird species and other animals a safe haven.
+
 ## Croatan National Forest (`uscroatannationalforest`)
 
 **Story** (49 words): The Croatan National Forest is located on the Atlantic coast of North Carolina and was established on July 29, 1936. It covers 159,885 acres of coastal land with pine forests, salt estuaries, bogs, and pocosins. The area is home to wildlife including black bears, bobcats, alligators, and carnivorous plants.
@@ -65,28 +89,4 @@
 **Story** (47 words): Ebey's Landing National Historical Reserve is a rural historic district on Whidbey Island in the Puget Sound, Washington, United States. Authorized on November 10, 1978, it spans 209.06 acres of federally owned property. The reserve preserves historic farms still under cultivation in the prairies of Whidbey Island.
 
 **Why it matters** (35 words): The reserve is part of the National Park Service and includes the Admiralty Inlet Natural Area Preserve, Fort Casey State Park, Fort Ebey State Park, and a section of the Pacific Northwest National Scenic Trail.
-
-## Effigy Mounds National Monument (`useffigymoundsnationalmo`)
-
-**Story** (32 words): Effigy Mounds National Monument covers 2,526 acres in northeastern Iowa. It preserves more than 200 prehistoric mounds built by pre-Columbian Mound Builder cultures. Some of these effigy mounds are shaped like animals.
-
-**Why it matters** (28 words): The monument is located in the Driftless Area, a region that escaped glaciation during the last ice age. It is adjacent to several wildlife refuges and state forests.
-
-## El Malpais National Monument (`uselmalpaisnationalmonum`)
-
-**Story** (42 words): El Malpais National Monument is located in western New Mexico, in the Southwestern United States. It became a National Monument in 1987. The park features an extremely barren and dramatic volcanic field with lava flows, cinder cones, lava tubes, and ice caves.
-
-**Why it matters** (36 words): The lava flows and associated lava-tubes provide a unique and critical roosting habitat for bats. These underground structures offer stable temperatures, protection, and proximity to limited water resources, making them essential hibernacula for diverse bat species.
-
-## Finger Lakes National Forest (`usfingerlakesnationalfor`)
-
-**Story** (37 words): The Finger Lakes National Forest is the only National Forest in New York and encompasses 16,259 acres of Seneca and Schuyler counties. It has over 30 miles of interconnecting trails that traverse gorges, ravines, pastures, and woodlands.
-
-**Why it matters** (20 words): It is an administrative unit of the Green Mountain National Forest and includes the preservation of historic and archaeological sites.
-
-## Florissant Fossil Beds National Monument (`usflorissantfossilbedsna`)
-
-**Story** (42 words): Florissant Fossil Beds National Monument is located in Colorado, USA. Established in 1969, the monument preserves a 34 million year old Eocene lake environment. It features an estimated 30 preserved redwood stumps that are among the largest petrified stumps in the world.
-
-**Why it matters** (24 words): The site matters because it protects paper shales holding exceptionally preserved insect and plant fossils, offering a detailed record of ancient geology and history.
 

@@ -1,5 +1,17 @@
 # REVIEW-18.md
 
+## Hells Gate State Park (`idhellsgate`)
+
+**Story** (44 words): Hells Gate State Park is located in Idaho, USA, on the southern edge of Lewiston at the Snake River's downstream entrance to Hells Canyon. Covering 960 acres, it sits at the lowest elevation of any Idaho state park at 733 feet above sea level.
+
+**Why it matters** (36 words): The public recreation area was created by the U.S. Army Corps of Engineers to mitigate the construction of the Lower Granite Dam, and the Idaho Department of Parks and Recreation began leasing the site in 1973.
+
+## Henrys Lake State Park (`idhenryslake`)
+
+**Story** (36 words): Henrys Lake State Park is a public recreation area located on the south shore of Henrys Lake in Fremont County, Idaho, U.S. Occupying 585 acres, the park is home to moose, swans, pelicans, and cutthroat trout.
+
+**Why it matters** (21 words): The park provides a natural habitat for various wildlife including moose, pronghorn, swans, pelicans, waterfowl, sandhill cranes, cutthroat trout, and cutbow.
+
 ## Heyburn State Park (`idheyburn`)
 
 **Story** (54 words): Heyburn State Park in Idaho, USA, was founded in 1908 and is the oldest state or provincial park in the Pacific Northwest. It covers 5,744 acres of land and 2,332 acres of water on three lakes: Benewah, Chatcolet, and Hidden. Ponderosa pines, some over 400 years old, grow on mountain sides overlooking grassy hills.
@@ -77,16 +89,4 @@
 **Story** (43 words): Three Island Crossing State Park is located in Glenns Ferry, Idaho, United States, and interprets a ford of the Snake River on the Oregon Trail. Opened as a state park in 1971, the area features camping, cabins, disk golf, and a visitors center.
 
 **Why it matters** (15 words): Residential animals of this state park feature deer, waterfowl, fox, swans, songbirds, pelicans, and eagles.
-
-## Winchester Lake State Park (`idwinchesterlake`)
-
-**Story** (48 words): Winchester Lake State Park covers 418 acres on the southern edge of Winchester in Lewis County, Idaho, United States. The state park surrounds 104-acre Winchester Lake at the base of the Craig Mountains. Common wildlife includes white-tailed deer, Canada geese, muskrats, bald eagles, Columbian ground squirrels, and raccoons.
-
-**Why it matters** (26 words): The park provides a natural habitat where animals such as white-tailed deer, Canada geese, muskrats, bald eagles, Columbian ground squirrels, and raccoons live near Winchester Lake.
-
-## Adeline Jay Geo-Karis Illinois Beach State Park (`iladelinejaygeokar`)
-
-**Story** (41 words): Adeline Jay Geo-Karis Illinois Beach State Park spans 4,160 acres along Lake Michigan in northeast Illinois. It includes six miles of shoreline, dune areas, wetlands, prairie, and black oak savanna. The park was created starting in 1948 and renamed in 2010.
-
-**Why it matters** (27 words): Together with lands to the north, it forms the Chiwaukee Prairie Illinois Beach Lake Plain, which is an internationally recognized wetland of importance under the Ramsar Convention.
 

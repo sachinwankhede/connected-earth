@@ -1,5 +1,29 @@
 # REVIEW-70.md
 
+## Chippokes Plantation State Park (`vachippokesplantat`)
+
+**Story** (39 words): Chippokes Plantation State Park is a Virginia state park located in rural Surry County on the south side of the James River. Having passed its 400th anniversary, it is one of the oldest continuously farmed properties in North America.
+
+**Why it matters** (25 words): This park is part of the Captain John Smith Chesapeake National Historic Trail and includes a riverfront exhibiting a large amount of marine fossil deposits.
+
+## Douthat State Park (`vadouthat`)
+
+**Story** (59 words): Douthat State Park is a state park located in the Allegheny Mountains in Virginia. The park is 4,545 acres total with a 50-acre lake, making it the third-largest Virginia state park after Pocahontas State Park and Fairy Stone State Park. It is one of the six original Virginia state parks, built in the 1930s by the Civilian Conservation Corps.
+
+**Why it matters** (39 words): Wilson Creek flows down from the mountains and into Douthat Lake beside Lakeside Campground, and continues downstream of the dam's spillway. The area is home to wildlife such as the North American beaver, white-tailed deer, and American black bear.
+
+## Fairy Stone State Park (`vafairystone`)
+
+**Story** (38 words): Fairy Stone State Park is located in Patrick County, Virginia. It is 4,741 acres and is named for the cross-shaped fairy stones commonly found in the vicinity. Some of its features were built by the Civilian Conservation Corps.
+
+**Why it matters** (17 words): It is the largest of the original Virginia six state parks that opened on June 15, 1936.
+
+## False Cape State Park (`vafalsecape`)
+
+**Story** (38 words): False Cape State Park covers 4,321 acres on the Currituck Banks Peninsula in Virginia, USA. Undeveloped portions of the park were dedicated as the False Cape Natural Area Preserve in 2002. The area features low-lying shrubs and sand.
+
+**Why it matters** (16 words): Undeveloped portions of the park were dedicated as the False Cape Natural Area Preserve in 2002.
+
 ## First Landing State Park (`vafirstlanding`)
 
 **Story** (46 words): First Landing State Park is located on the Chesapeake Bay in Virginia, USA, covering 2,888 acres. Built by the Civilian Conservation Corps in the 1930s, it is Virginia's most popular state park and marks the site where members of the Virginia Company first landed in 1607.
@@ -65,28 +89,4 @@
 **Story** (32 words): Powhatan State Park is a state park located along the James River in Virginia, in Powhatan County. The park is 1,565 acres total with two miles of riverfront and opened in 2013.
 
 **Why it matters** (27 words): The park has five trails open that go through a number of diverse habitats including field edge, upland pine and mature hardwoods, providing opportunities for viewing wildlife.
-
-## Seven Bends State Park (`vasevenbends`)
-
-**Story** (43 words): Seven Bends State Park is located in the U.S. state of Virginia, near the historic Seven Bends region of the North Fork Shenandoah River. Opening to the public in late 2019, it is Virginia's 41st state park and covers 1,066 acres of land.
-
-**Why it matters** (34 words): The park protects the natural resources of the river and surrounding landscape, while its eastern boundary is bounded by Powell Mountain in the Massanutten Mountain range and the George Washington and Jefferson National Forests.
-
-## Sky Meadows State Park (`vaskymeadows`)
-
-**Story** (39 words): Sky Meadows State Park is a 1,862-acre park in the Virginia state park system. Located in extreme northwest Fauquier County, Virginia in the Blue Ridge Mountains, it features preserved woodland, meadow, and swamp, as well as the Appalachian Trail.
-
-**Why it matters** (26 words): With a combination of meadows, grazed fields, forest, scrub, and streams, it has a wide variety of ecological zones and is a year-round bird watching site.
-
-## Smith Mountain Lake State Park (`vasmithmountainlak`)
-
-**Story** (33 words): Smith Mountain Lake State Park is a state park along the shores of Smith Mountain Lake in Bedford County, Virginia near Huddleston. It covers 1,148 acres and opened to the public in 1983.
-
-**Why it matters** (25 words): Primarily a recreational area, it offers water-related activities, camping, picnicking, and hiking facilities, along with interpretive ecological activities at its Visitor Center and Discovery Center.
-
-## Westmoreland State Park (`vawestmoreland`)
-
-**Story** (41 words): Westmoreland State Park covers 1,321 acres in Westmoreland County, Virginia, along the Potomac River. Opened in June 1936, the park features the Horsehead Cliffs with embedded fossil remains of porpoises, whales, and sharks from as long as 15 million years ago.
-
-**Why it matters** (32 words): The park is listed on the National Register of Historic Places as a national historic district and is close to historical sites featuring earlier eras, including George Washington's birthplace and Stratford Hall.
 

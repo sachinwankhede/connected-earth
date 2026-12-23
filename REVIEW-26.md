@@ -1,5 +1,11 @@
 # REVIEW-26.md
 
+## Middlesex Fells Reservation (`mamiddlesexfellsre`)
+
+**Story** (33 words): Middlesex Fells Reservation is a state park covering more than 2,200 acres in Massachusetts, United States. Initiated in 1891, the public recreation area surrounds multiple reservoirs and features over 100 miles of trails.
+
+**Why it matters** (32 words): The park surrounds reservoirs that are part of the water supply system for the town of Winchester and metropolitan Boston's waterworks. Fells Connector Parkways connect the park to the Mystic River Reservation.
+
 ## Moore State Park (`mamoore`)
 
 **Story** (36 words): Moore State Park is a 737-acre public recreation area located in the town of Paxton, Massachusetts, United States. Features of the state park include historical building foundations, a restored sawmill, Eames Pond, waterfalls and mill chutes.
@@ -81,12 +87,6 @@
 ## Gunpowder Falls State Park (`mdgunpowderfalls`)
 
 **Story** (43 words): Gunpowder Falls State Park is a Maryland state park established in 1959, covering 15,088 acres in northeastern Baltimore County and western Harford County. Its natural features range from tidal marshes to rugged interior slopes, and it is made up of six non-contiguous areas.
-
-**Why it matters** (24 words): The park was established to protect the Gunpowder River and the Big and Little Gunpowder Falls, whose stream valleys primarily make up the park.
-
-## Gunpowder Falls State Park (`mdgunpowderfallssp`)
-
-**Story** (35 words): Gunpowder Falls State Park is a Maryland state park established in 1959. It covers 15,088 acres in northeastern Baltimore County and western Harford County, Maryland, featuring natural landscapes from tidal marshes to rugged interior slopes.
 
 **Why it matters** (24 words): The park was established to protect the Gunpowder River and the Big and Little Gunpowder Falls, whose stream valleys primarily make up the park.
 

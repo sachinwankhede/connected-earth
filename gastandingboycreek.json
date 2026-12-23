@@ -1,0 +1,21 @@
+{
+ "story": "Standing Boy Creek State Park is located in the U.S. state of Georgia. Standing Boy Creek is a stream that is a tributary to the Chattahoochee River, and its name is the English translation of an old Native American name.",
+ "matters": "The stream connects to the Chattahoochee River, and the area provides habitat for recorded species such as the White-tailed deer and the Northern Cardinal.",
+ "id": "gastandingboycreek",
+ "name": "Standing Boy Creek State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3177,
+  "candidatesTokenCount": 97,
+  "totalTokenCount": 3274,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3177
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T20:58:12+00:00"
+}

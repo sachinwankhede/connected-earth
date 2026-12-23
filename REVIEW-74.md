@@ -1,5 +1,29 @@
 # REVIEW-74.md
 
+## Durmitor National Park (`whdurmitor`)
+
+**Story** (33 words): Durmitor National Park is located in northwestern Montenegro and covers an area of 390 square kilometers. Founded in 1952, it includes the massif of Durmitor and features 18 glacial lakes nicknamed mountain eyes.
+
+**Why it matters** (23 words): Durmitor National Park is the largest protected area in Montenegro and was inscribed on the list of UNESCO World Heritage Sites in 1980.
+
+## Etosha National Park (`whetosha`)
+
+**Story** (38 words): Etosha National Park is a national park in northwestern Namibia. It spans an area of 22,270 km2 and was named after the large Etosha pan. The area is home to hundreds of species of mammals, birds and reptiles.
+
+**Why it matters** (13 words): The park shelters several threatened and endangered species such as the black rhinoceros.
+
+## Los Glaciares National Park (`whglaciares`)
+
+**Story** (54 words): Los Glaciares National Park is a federal protected area in Santa Cruz Province, Argentina. Established on 11 May 1937, it covers an area of 726,927 ha and borders Torres del Paine National Park to the south in Chilean territory. The park hosts a representative sample of Magellanic subpolar forest and west Patagonian steppe biodiversity.
+
+**Why it matters** (34 words): In 1981, the area was declared a World Heritage Site by UNESCO. It features the largest ice cap outside of Antarctica, Greenland, and Iceland, feeding 47 large glaciers such as the Perito Moreno Glacier.
+
+## Gros Morne National Park (`whgrosmorne`)
+
+**Story** (49 words): Gros Morne National Park covers 1,805 km2 on the west coast of Newfoundland, Canada. Named after Newfoundland's second-highest mountain peak, it features coastal, forest, bog, and alpine habitats. The park protects eroded remnants of a mountain range formed 1.2 billion years ago and showcases the process of continental drift.
+
+**Why it matters** (38 words): The park was designated a UNESCO World Heritage Site in 1987 for its geological history and exceptional scenery, illustrating the concept of plate tectonics. It also supports a wide range of terrestrial and marine wildlife across its habitats.
+
 ## Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site (`whgwaiihaanas`)
 
 **Story** (51 words): Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site is located in British Columbia, Canada. It protects an archipelago of 138 islands, covering nearly 5,000 square kilometres from mountain top to ocean depth. The landscapes vary from deep fjords to rugged mountains and coastal temperate rainforest.
@@ -65,28 +89,4 @@
 **Story** (39 words): The Monarch Butterfly Biosphere Reserve is located in Mexico within the Trans-Mexican Volcanic Belt pine-oak forests ecoregion, on the border of Michoacan and State of Mexico. Millions of butterflies arrive in the reserve annually to inhabit oyamel fir forests.
 
 **Why it matters** (30 words): The reserve is a World Heritage Site containing most of the overwintering sites of the eastern population of the monarch butterfly, serving to protect the butterfly species and its habitat.
-
-## Nahanni National Park Reserve (`whnahanni`)
-
-**Story** (43 words): Nahanni National Park Reserve is located in the Northwest Territories, Canada, protecting a portion of the Mackenzie Mountains Natural Region. The park features the South Nahanni River, which flows through four deep canyons, and includes Virginia Falls, where the river plunges 90 m.
-
-**Why it matters** (23 words): The park provides appropriate year-round or seasonal habitat for ten special-concern, threatened, or endangered species, including the grizzly bear, woodland caribou, and wolverine.
-
-## Fernando de Noronha Archipelago (`whnoronha`)
-
-**Story** (43 words): Fernando de Noronha is an archipelago of 21 islands and islets extending over 26 square kilometres in the Atlantic Ocean, part of the state of Pernambuco, Brazil. Established in 1988, 70% of its area is a national marine park featuring volcanic rock formations.
-
-**Why it matters** (27 words): In 2001, UNESCO designated the islands as a World Heritage Site because of their importance as a feeding ground for tuna, sharks, sea turtles, and marine mammals.
-
-## Ogasawara Islands (`whogasawara`)
-
-**Story** (45 words): The Ogasawara Islands are a Japanese archipelago of over 30 subtropical and tropical islands located in Japan. The group as a whole has a total area of 84 square kilometers. Because of their isolation, many of their animals and plants have undergone unique evolutionary processes.
-
-**Why it matters** (26 words): They were named a Natural World Heritage Site in 2011 and are home to endemic species like the Bonin flying fox, which lives in subtropical forests.
-
-## El Pinacate and Gran Desierto de Altar Biosphere Reserve (`whpinacate`)
-
-**Story** (54 words): El Pinacate and Gran Desierto de Altar Biosphere Reserve covers an area of 2,695.05 square kilometres in the Sonoran Desert in northwest Mexico. It is a UNESCO World Heritage Site featuring a volcanic shield, active dunes, and the highest concentration of Maar craters. NASA sent astronauts to train there for walking on the Moon.
-
-**Why it matters** (34 words): The reserve shelters threatened endemic species including the Sonoran pronghorn, bighorn sheep, gila monster, and desert tortoise. It forms part of a larger desert ecosystem that spans northwest Mexico and the southwestern United States.
 

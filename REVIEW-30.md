@@ -1,5 +1,17 @@
 # REVIEW-30.md
 
+## Mackinac National Park (`mimackinac`)
+
+**Story** (37 words): Mackinac National Park was a United States national park located on Mackinac Island in northern Michigan that existed from 1875 to 1895. It was the second U.S. national park after Yellowstone National Park and covered 1,044 acres.
+
+**Why it matters** (30 words): The park was created in response to the growing popularity of the island as a summer resort and later became Mackinac Island State Park, the first state park in Michigan.
+
+## Negwegon State Park (`minegwegon`)
+
+**Story** (36 words): Negwegon State Park is an undeveloped public recreation area in Michigan, USA, covering 4,118 acres. The park includes lowland areas with small ridges, mature pine forest, open meadows, and a long sand beach on Lake Huron.
+
+**Why it matters** (20 words): In 2016, Negwegon State Park, Thompson's Harbor State Park, and Rockport State Park were designated as Michigan dark sky preserves.
+
 ## Porcupine Mountains Wilderness State Park (`miporcupinemountai`)
 
 **Story** (44 words): The Porcupine Mountains span the northwestern Upper Peninsula of Michigan, near Lake Superior. At two billion years old, they are part of one of the oldest mountain chains in the world. The area is home to white-tailed deer, black bears, moose, and gray wolves.
@@ -20,9 +32,9 @@
 
 ## Seven Lakes State Park (`misevenlakes`)
 
-**Story** (30 words): Seven Lakes State Park is a public recreation area covering 1,434 acres in Oakland County, Michigan. It features 230 acres of water in six named lakes, including Big Seven Lake.
+**Story** (33 words): Seven Lakes State Park is a public recreation area covering 1,434 acres in Oakland County, Michigan. It features six named lakes containing 230 acres of water, including Big Seven Lake and Dickinson Lake.
 
-**Why it matters** (26 words): The state park sits in the Flint River watershed, where a dam was built on Swartz Creek to create a large lake from seven small lakes.
+**Why it matters** (30 words): The park includes a dam built on Swartz Creek in the Flint River watershed, which created a body of water from seven small lakes before the state purchased the site.
 
 ## Silver Lake State Park (`misilverlake`)
 
@@ -77,16 +89,4 @@
 **Story** (43 words): Fred Meijer White Pine Trail State Park is a 92-mile long linear state park located in the U.S. state of Michigan, extending from northern Grand Rapids to Cadillac. The park lies on a path graded for the former Grand Rapids and Indiana Railroad.
 
 **Why it matters** (28 words): The trail is connected to other trail systems in the state, including the Kent Trails system, the Musketawa Trail, and the Pere Marquette State Trail in Reed City.
-
-## Wilderness State Park (`miwilderness`)
-
-**Story** (30 words): Wilderness State Park covers 12,800 acres in Northern Michigan, bordering Lake Michigan. It features 26 miles of shoreline, diverse forested dune and swale complexes, wetlands, camping areas, and hiking trails.
-
-**Why it matters** (29 words): The state park's cobble beach areas provide an excellent habitat for the federally endangered piping plover, and it supports animals that are part of the northern Great Lakes ecosystem.
-
-## Banning State Park (`mnbanning`)
-
-**Story** (43 words): Banning State Park is a state park in Pine County, Minnesota, United States, stretched along 10 miles of the Kettle River. The park features 1.5 miles of churning rapids, dramatic sandstone rock formations, large potholes carved by the river, and Robinson Ice Cave.
-
-**Why it matters** (22 words): Robinson Ice Cave is gated to protect the little brown bats, big brown bats, and Keen's myotis bats that hibernate in it.
 

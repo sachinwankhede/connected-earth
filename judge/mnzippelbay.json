@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Zippel Bay State Park is a state park located in Lake of the Woods County, Minnesota in the United States. Established in 1959, the park is home to a diverse population of jack pine, birch, and quaking aspen trees, along with various wildlife.",
+ "matters": "The bay in the park is one of four known breeding areas for the rare piping plover, which is nearing extinction in the Great Lakes region of North America.",
+ "id": "mnzippelbay",
+ "name": "Zippel Bay State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2465,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2510,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2465
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T21:10:04+00:00"
+}

@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "A forty-mile section of the Appalachian Trail traverses the length of the park."
+ ],
+ "reason": "The source text states that Maryland's 40-mile section of the Appalachian Trail traverses the length of the park, but it does not state that the entire 40-mile section is contained within the park itself.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "South Mountain State Park runs for nearly the entire length of South Mountain through Washington and Frederick counties in Maryland, USA. A forty-mile section of the Appalachian Trail traverses the length of the park.",
+ "matters": "The park is contiguous with several other national, state and local parks on the mountain, including the Chesapeake and Ohio Canal National Historical Park, Gathland State Park, Washington Monument State Park, Greenbrier State Park and Pen Mar County Park.",
+ "id": "mdsouthmountainsb",
+ "name": "South Mountain State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1884,
+  "candidatesTokenCount": 92,
+  "totalTokenCount": 1976,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1884
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T21:29:34+00:00",
+ "rejected": "A forty-mile section of the Appalachian Trail traverses the length of the park.; near-duplicate of the draft for mdsouthmountain"
+}

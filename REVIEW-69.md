@@ -1,5 +1,29 @@
 # REVIEW-69.md
 
+## Fremont Indian State Park and Museum (`utfremontindian`)
+
+**Story** (41 words): Fremont Indian State Park and Museum is a state park located in Sevier County, Utah in the Clear Creek Canyon. The site was discovered during the construction of Interstate 70, and thousands of artifacts have been excavated from the ancient village.
+
+**Why it matters** (21 words): The park interprets archaeological remains of the Fremont culture. The Fremont Indians were agriculturalists who lived from about 400 to 1300.
+
+## Goblin Valley State Park (`utgoblinvalley`)
+
+**Story** (47 words): Goblin Valley State Park is a state park in Emery County, Utah in the United States. The park is known for its thousands of hoodoos, referred to locally as goblins. The distinct shapes of these rocks result from an erosion-resistant layer of rock atop relatively softer sandstone.
+
+**Why it matters** (35 words): Goblin Valley State Park and nearby Bryce Canyon National Park contain some of the largest occurrences of hoodoos in the world. The unique stone formations in Goblin Valley result from the weathering of Entrada sandstone.
+
+## Gunlock State Park (`utgunlock`)
+
+**Story** (46 words): Gunlock State Park is a state park of Utah, United States, adjoining the 266-acre Gunlock Reservoir that impounds the Santa Clara River. The park is located approximately 15 miles northwest of St George. The reservoir dam was constructed in 1970 for irrigation water and flood control.
+
+**Why it matters** (24 words): The park and reservoir are named after the nearby community of Gunlock. The town was named after William Gunlock Will Hamblin, its first settler.
+
+## Huntington State Park (`uthuntington`)
+
+**Story** (27 words): Huntington State Park is a state park of Utah, United States, featuring a warm-water reservoir completed in 1966. The park is located near the town of Huntington.
+
+**Why it matters** (17 words): The warm-water reservoir supports largemouth bass, bluegill, and many migratory birds, specifically waterfowl sighted in this area.
+
 ## Hyrum State Park (`uthyrum`)
 
 **Story** (32 words): Hyrum State Park is a state park and reservoir in the northeastern part of Utah, United States. It consists of 265 acres surrounding a 450-acre reservoir and was named for Hyrum Smith.
@@ -65,28 +89,4 @@
 **Story** (31 words): Caledon State Park is a 2,587-acre state park located in King George, Virginia, established in 1659 as Caledon Plantation. A portion of the park is known as the Caledon Natural Area.
 
 **Why it matters** (27 words): The park provides a habitat for bald eagles along the Potomac River. Its natural area was designated a National Natural Landmark for its old-growth oak-tulip poplar forest.
-
-## Chippokes Plantation State Park (`vachippokesplantat`)
-
-**Story** (39 words): Chippokes Plantation State Park is a Virginia state park located in rural Surry County on the south side of the James River. Having passed its 400th anniversary, it is one of the oldest continuously farmed properties in North America.
-
-**Why it matters** (25 words): This park is part of the Captain John Smith Chesapeake National Historic Trail and includes a riverfront exhibiting a large amount of marine fossil deposits.
-
-## Douthat State Park (`vadouthat`)
-
-**Story** (59 words): Douthat State Park is a state park located in the Allegheny Mountains in Virginia. The park is 4,545 acres total with a 50-acre lake, making it the third-largest Virginia state park after Pocahontas State Park and Fairy Stone State Park. It is one of the six original Virginia state parks, built in the 1930s by the Civilian Conservation Corps.
-
-**Why it matters** (39 words): Wilson Creek flows down from the mountains and into Douthat Lake beside Lakeside Campground, and continues downstream of the dam's spillway. The area is home to wildlife such as the North American beaver, white-tailed deer, and American black bear.
-
-## Fairy Stone State Park (`vafairystone`)
-
-**Story** (38 words): Fairy Stone State Park is located in Patrick County, Virginia. It is 4,741 acres and is named for the cross-shaped fairy stones commonly found in the vicinity. Some of its features were built by the Civilian Conservation Corps.
-
-**Why it matters** (17 words): It is the largest of the original Virginia six state parks that opened on June 15, 1936.
-
-## False Cape State Park (`vafalsecape`)
-
-**Story** (38 words): False Cape State Park covers 4,321 acres on the Currituck Banks Peninsula in Virginia, USA. Undeveloped portions of the park were dedicated as the False Cape Natural Area Preserve in 2002. The area features low-lying shrubs and sand.
-
-**Why it matters** (16 words): Undeveloped portions of the park were dedicated as the False Cape Natural Area Preserve in 2002.
 

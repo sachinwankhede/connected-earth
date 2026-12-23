@@ -1,5 +1,29 @@
 # REVIEW-64.md
 
+## Modoc National Forest (`usmodocnationalforest`)
+
+**Story** (50 words): Modoc National Forest is a 1,654,392-acre U.S. national forest located in Northeastern California. Established on November 29, 1904, it protects parts of Modoc, Lassen, and Siskiyou counties, and was named for the Modoc people. Most of the forest was covered by immense lava flows occurring over the last 500,000 years.
+
+**Why it matters** (37 words): The eastern part of the forest contains the Warner Mountains, and the South Warner Wilderness lies within the forest. Due to elevation and precipitation differences, the forest hosts a large number of plant species, including old-growth areas.
+
+## Mojave National Preserve (`usmojavenationalpreserve`)
+
+**Story** (42 words): Mojave National Preserve is a US National Preserve located in the Mojave Desert of California, Nevada, USA. Established in 1994, it spans 1,542,776 acres and features the Kelso Dunes, volcanic formations, and the largest and densest Joshua tree forest in the world.
+
+**Why it matters** (27 words): The preserve shelters the endangered desert tortoise population, as well as the prairie falcon and the bighorn sheep, which are both at a risk within the preserve.
+
+## Monomoy National Wildlife Refuge (`usmonomoynationalwildlif`)
+
+**Story** (53 words): Monomoy National Wildlife Refuge is a federal national wildlife refuge in the United States consisting of 3 offshore barrier islands and a parcel of land on the mainland called the Morris Island unit. Established in 1944, it covers 7,604 acres with varied habitats of oceans, salt and freshwater marshes, dunes, and freshwater ponds.
+
+**Why it matters** (24 words): The refuge's goal is to provide habitat for migratory birds. The offshore islands contain sensitive ecosystems and provide critically important habitat for threatened shorebirds.
+
+## Monte Vista National Wildlife Refuge (`usmontevistanationalwild`)
+
+**Story** (44 words): Monte Vista National Wildlife Refuge is located in southern Colorado in the San Luis Valley. Established in 1953, it features diverse wetland habitats ranging from shallow wet meadows to open water. Up to 20,000 greater sandhill cranes pass through in the spring and fall.
+
+**Why it matters** (31 words): It provides a habitat for wildlife, particularly waterfowl, and serves as a major stopover for migrating greater sandhill cranes moving between New Mexico and the northern United States and southern Canada.
+
 ## Montezuma Castle National Monument (`usmontezumacastlenationa`)
 
 **Story** (37 words): Montezuma Castle National Monument protects a well-preserved cliff dwelling located in Camp Verde, Arizona. Constructed as early as 1125 AD by the Southern Sinagua people, the five-story structure sits up a limestone cliff and features stone-and-mortar masonry.
@@ -65,28 +89,4 @@
 **Story** (41 words): The Ottawa National Forest is a national forest that covers 1.0 million acre in the Upper Peninsula of the U.S. state of Michigan. Established in 1931, it is home to several clans of progeny and features numerous rocky wetlands and waterfalls.
 
 **Why it matters** (15 words): The forested area is rich in water and forms a highly characteristic boreal forest ecosystem.
-
-## Ottawa National Wildlife Refuge (`usottawanationalwildlife`)
-
-**Story** (33 words): Ottawa National Wildlife Refuge is located in Ohio, USA. Established in 1961 and covering about 7,000 acres, this refuge provides an ideal habitat for migratory birds, waterfowl, native wildlife, and several bald eagles.
-
-**Why it matters** (18 words): The refuge helps protect remnants of the Lake Erie coastal wetlands and parts of the Great Black Swamp.
-
-## Padre Island National Seashore (`uspadreislandnationalsea`)
-
-**Story** (47 words): Padre Island National Seashore is the world's longest barrier island, located on Padre Island off the coast of South Texas, USA. Developed 4,500 to 5,000 years ago, it is part of the world's longest natural barrier bar system and hosts pristine beach, dune, and tidal flat environments.
-
-**Why it matters** (28 words): The park provides a nesting beach for endangered Kemp's ridley sea turtles and serves as an important habitat along the Central Flyway, a major migratory route for birds.
-
-## Pee Dee National Wildlife Refuge (`uspeedeenationalwildlife`)
-
-**Story** (41 words): Situated along the Pee Dee River, Pee Dee National Wildlife Refuge contains 8,443 acres in Anson and Richmond Counties, North Carolina. Established in October 1963, it provides wintering habitat for geese and other migratory waterfowl, including mallard, ring-necked and wood ducks.
-
-**Why it matters** (23 words): The refuge supports a small population of wintering Southern James Bay Canada geese and remains an important wintering area for thousands of ducks.
-
-## Pictured Rocks National Lakeshore (`uspicturedrocksnationall`)
-
-**Story** (36 words): Pictured Rocks National Lakeshore is located in the Upper Peninsula of Michigan, United States, extending along Lake Superior. Designated in 1966, it was America's first national lakeshore and features colorful sandstone cliffs, waterfalls, and sand dunes.
-
-**Why it matters** (27 words): The U.S. Congress authorized the lakeshore to preserve a significant portion of the diminishing United States shoreline and its related geographic and scientific features for the public.
 

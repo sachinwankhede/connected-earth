@@ -1,5 +1,29 @@
 # REVIEW-80.md
 
+## Names Hill (`wynameshill`)
+
+**Story** (47 words): Names Hill is a bluff located on the bank of the Green River in the U.S. state of Wyoming. Travelers on the Oregon and California trails carved their names into the rock. The site was listed on the National Register of Historic Places on April 16, 1969.
+
+**Why it matters** (21 words): It is one of three notable recording areas along the emigrant trails in Wyoming along with Register Cliff and Independence Rock.
+
+## Sinks Canyon State Park (`wysinkscanyon`)
+
+**Story** (42 words): Sinks Canyon State Park is located in Wyoming, USA, in the Wind River Range. It features a river flowing into an underground limestone cavern called the Sinks and emerging at the Rise. Wildlife in the area includes mule deer and prairie rattlesnakes.
+
+**Why it matters** (38 words): Large portions of the canyon were purchased by the state to be set aside as a wildlife habitat and to protect the fishery. Above the canyon there are several lakes and other recreational areas offering access to trails.
+
+## South Pass City / Edness K Wilkins (`wysouthpasscityedn`)
+
+**Story** (30 words): South Pass City / Edness K Wilkins is located in Wyoming, USA. It is home to many species such as the pronghorn, mule deer, white-tailed deer, and the black-capped chickadee.
+
+**Why it matters** (23 words): The area supports various animals and plants like fringed-sage and fragrant sumac, which form part of local feeding links recorded in the region.
+
+## Trail End (`wytrailend`)
+
+**Story** (46 words): Trail End is a historic home located in Sheridan, Wyoming. Built from 1908 to 1913, the 13,748 square foot house is one of the few examples of Flemish Revival architecture in Wyoming. It was built and inhabited by Wyoming governor and U.S. Senator John B. Kendrick.
+
+**Why it matters** (25 words): The Sheridan County Historical Society purchased Trail End in 1969, saving it from threatened destruction and opening it to the public as a community museum.
+
 ## Band-e Amir National Park (`xafghan`)
 
 **Story** (37 words): Band-e Amir National Park is located in the central Bamyan Province of Afghanistan. Established on 22 May 2009, it protects a chain of six intensely blue lakes created by natural travertine dams high in the Hindu Kush.
@@ -65,28 +89,4 @@
 **Story** (43 words): Pirin National Park spans the Pirin Mountains in southwestern Bulgaria, covering an area of 403.56 square kilometers. Established in 1962, it features 118 glacial lakes and includes Vihren, Bulgaria's second highest summit. The park is home to diverse wildlife and ancient coniferous forests.
 
 **Why it matters** (31 words): The park protects functioning ecosystems and natural landscapes within the Rodope montane mixed forests ecoregion. Its entire territory is part of the European Union network of nature protection areas Natura 2000.
-
-## W National Park and Arly (Burkina Faso) (`xburkina`)
-
-**Story** (43 words): W National Park and Arly are located in Burkina Faso, Niger, and Benin. The regional park covers some 10,000 km2 around a meander in the Niger River. It features wetlands, sandstone hills, and savanna, and is home to African elephants, hippos, and lions.
-
-**Why it matters** (26 words): The park provides a home for some of West Africa's last wild African elephants and is one of the last strongholds for the Northwest African cheetah.
-
-## Kibira National Park (`xburundi`)
-
-**Story** (40 words): Kibira National Park covers 400 km2 of northwestern Burundi atop the mountains of the Congo-Nile Divide. It features primary montane rainforest, which is the only montane forest in all of Burundi, and is home to chimpanzees and black-and-white colobus monkeys.
-
-**Why it matters** (35 words): It is considered the most important site in Burundi for the conservation of montane-forest birds. Additionally, the water from its forests accounts for over three-quarters of the water that goes into the country's largest dam.
-
-## Tonlé Sap Biosphere Reserve (`xcambodia`)
-
-**Story** (49 words): Tonle Sap Biosphere Reserve is a unique ecological phenomenon and the largest freshwater lake in Southeast Asia, located in central Cambodia. During the rainy season, the Mekong River reverses the flow of the Tonle Sap River, causing the lake to expand into an enormous wetland area supporting diverse wildlife.
-
-**Why it matters** (27 words): The wetlands serve as an important breeding area for fish from the lake and the Mekong River, while supporting a tremendous amount of rare and endangered biodiversity.
-
-## Zapata Swamp (`xcuba`)
-
-**Story** (46 words): The Zapata Swamp is located on the Zapata Peninsula in the southern Matanzas Province of Cuba, less than 150 kilometres southeast of Havana. Spanning over 4,000 km2, it is home to over 900 plant species, 175 bird species, 31 reptile species, and the endemic Cuban crocodile.
-
-**Why it matters** (33 words): It is the best preserved wetland in all of the Antilles and is part of the larger Ciénaga de Zapata Biosphere Reserve, which is the largest protected area in Cuba and the Caribbean.
 

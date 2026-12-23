@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1175 passed, 121 flagged. Read only these; the judge flags or passes and never edits.
+1183 passed, 117 flagged. Read only these; the judge flags or passes and never edits.
 
 ## De Gray State Park (`ardegray`)
 
@@ -134,11 +134,11 @@ Why: It supports various wildlife species within its ecosystem, including the fe
 
 ## Mauna Kea State Recreation Area (`himaunakea`)
 
-Problems: Wild pigs and sheep can be hunted in the area.
+Problems: Wild pigs and sheep can be hunted in the area
 
-Judge: Mentioning hunting is not suitable for a children-friendly nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The mention of hunting is inappropriate for a children-friendly nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Mauna Kea State Recreation Area is a protected area located at the southern base of Mauna Kea in Hawaii, USA. Covering 20.5 acres, the park features dry shrublands that get cold at night due to the elevation. Wild pigs and sheep can be hunted in the area.
+Story: Mauna Kea State Recreation Area is a protected area in Hawaii at the southern base of Mauna Kea, covering 20.5 acres at an elevation of about 6,500 feet. Wild pigs and sheep can be hunted in the area, and the dry shrublands get cold at night.
 
 Why: Wild pigs and sheep can be hunted in the area. The dry shrublands get cold at night due to the elevation.
 
@@ -211,16 +211,6 @@ Judge: The source text identifies the site as a historical site, not a forest, a
 Story: Cahokia Mounds State Historical Site is a forest located in Illinois, USA. It is home to animals such as the whitetaileddee and the groundhog.
 
 Why: The site records species in the area and forms part of the region's environment.
-
-## Lake Murphysboro State Park (`illakemurphysboro`)
-
-Problems: The famous 2015 it do go down video was filmed in the lake
-
-Judge: The inclusion of internet meme culture is not appropriate for a children-friendly nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Lake Murphysboro State Park is an Illinois state park in Jackson County, United States, covering 1,022 acres. The famous 2015 it do go down video was filmed in the lake, right before the dam drop to the Big Muddy River.
-
-Why: The park is located in the United States and features a lake connected to the Big Muddy River via a dam drop.
 
 ## Brown County State Park (`inbrowncounty`)
 
@@ -344,31 +334,31 @@ Why: The species are the most often recorded in GBIF within about 1.7 km of the 
 
 ## Rosaryville State Park (`mdrosaryvillesp`)
 
-Problems: The text states the park was established in 1976, but the source indicates the state purchased the property in 1973 and the park was established on the site in 1976 by the Maryland Department of Natural Resources following a deed from the Duvalls.
+Problems: The text states the State of Maryland purchased Mount Airy in 1973 from Peter and Esther D. Duvall.; The text states Peter and Esther D. Duvall deeded their property to the Maryland Department of Natural Resources in 1976.
 
-Judge: The text provides an incomplete and slightly inaccurate timeline regarding the establishment of the park compared to the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The source text clarifies that the state purchased the property from the family of Ann Bowie Smith in 1973, while the Duvalls deeded their property to the state in 1976, making the claims in the texts factually incorrect and contradictory. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Rosaryville State Park is a Maryland state park with historical features located in Rosaryville, Prince George's County, Maryland. The park includes the restored Mount Airy Mansion and offers hiking, biking, and equestrian trails for day-use.
+Story: Rosaryville State Park is a Maryland state park with historical features located in Rosaryville, Prince George's County, Maryland. The park includes the restored Mount Airy Mansion and provides hiking, biking and equestrian trails for day-use.
 
-Why: The State of Maryland purchased Mt. Airy in 1973 to add it to Rosaryville State Park, which was established on the site in 1976.
+Why: The State of Maryland purchased Mount Airy in 1973 to add it to Rosaryville State Park. Peter and Esther D. Duvall deeded their property to the Maryland Department of Natural Resources, which established the park on the site in 1976.
 
 ## South Mountain State Park (`mdsouthmountain`)
 
 Problems: near-duplicate of the draft for mdsouthmountainsb
 
-Judge: The provided texts accurately reflect the information found in the source text and are written in a clear, appropriate tone for children. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: South Mountain State Park is a Maryland state park that runs for nearly the entire length of South Mountain through Washington and Frederick counties in Maryland. Maryland's 40-mile section of the Appalachian Trail traverses the length of the park.
+Story: South Mountain State Park is a Maryland state park running for nearly the entire length of South Mountain through Washington and Frederick counties. Maryland's 40-mile section of the Appalachian Trail traverses the length of the park.
 
 Why: The park is contiguous with several other national, state and local parks on the mountain, including the Chesapeake and Ohio Canal National Historical Park, Gathland State Park, Washington Monument State Park, Greenbrier State Park and Pen Mar County Park.
 
 ## South Mountain State Park (`mdsouthmountainsb`)
 
-Problems: A forty-mile section of the Appalachian Trail traverses the length of the park.; near-duplicate of the draft for mdsouthmountain
+Problems: near-duplicate of the draft for mdsouthmountain
 
-Judge: The source text states that Maryland's 40-mile section of the Appalachian Trail traverses the length of the park, but it does not state that the entire 40-mile section is contained within the park itself. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The texts are accurate based on the provided source material and are written in a tone appropriate for children. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: South Mountain State Park runs for nearly the entire length of South Mountain through Washington and Frederick counties in Maryland, USA. A forty-mile section of the Appalachian Trail traverses the length of the park.
+Story: South Mountain State Park is a Maryland state park that runs for nearly the entire length of South Mountain through Washington and Frederick counties in Maryland. Maryland's 40-mile section of the Appalachian Trail traverses the length of the park.
 
 Why: The park is contiguous with several other national, state and local parks on the mountain, including the Chesapeake and Ohio Canal National Historical Park, Gathland State Park, Washington Monument State Park, Greenbrier State Park and Pen Mar County Park.
 
@@ -394,13 +384,13 @@ Why: The park supports a recorded variety of species and living organisms within
 
 ## Trout Pond (`metroutpond`)
 
-Problems: The location 'Maine, USA' in the source text contradicts the location 'West Virginia, USA' in the provided texts.
+Problems: The source text states the location is in Maine, USA, while the story claims it is in West Virginia, USA.
 
-Judge: The source text explicitly identifies the location as Maine, USA, which contradicts the information provided in the story and why it matters texts. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The provided source text explicitly identifies the location as Maine, USA, which contradicts the geographical information provided in the story. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Trout Pond is located near Wardensville in Hardy County, West Virginia, USA, and is the state's only natural lake. It was created by a sinkhole that filled with water from mountain streams running off Long Mountain.
+Story: Trout Pond is located near Wardensville in Hardy County, West Virginia, USA, and is the state's only natural lake. It is situated in the Trout Pond Recreation Area of the George Washington National Forest.
 
-Why: The small lake is situated in the Trout Pond Recreation Area of the George Washington National Forest and has long been stocked with trout.
+Why: Trout Pond was created by a sinkhole that filled with water from a series of mountain streams running off Long Mountain.
 
 ## Kal-Haven Trail Sesq. State Park (`mikalhaventrailses`)
 
@@ -411,26 +401,6 @@ Judge: Including poison sumac in a list for children is inappropriate as it is a
 Story: Kal-Haven Trail Sesq. State Park is located in Michigan, USA. It features species such as swamp milkweed, poison sumac, American hemp, spotted cranesbill, buttonwillow, and pale bridewort.
 
 Why: The park provides habitat recorded in GBIF for various species including birds and plants.
-
-## Mackinac National Park (`mimackinac`)
-
-Problems: It covered 1,044 acres
-
-Judge: The source text specifies that the national park covered 821 acres, while the fort retained 103 acres, making the 1,044 figure inaccurate for the park itself. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Mackinac National Park was a United States national park that existed from 1875 to 1895 on Mackinac Island in northern Michigan. It covered 1,044 acres and was created in response to the growing popularity of the island as a summer resort.
-
-Why: It was the second U.S. national park after Yellowstone National Park. In 1895, it was turned over to the state of Michigan and became Mackinac Island State Park.
-
-## Negwegon State Park (`minegwegon`)
-
-Problems: The text states the park covers 4,118 acres of Lake Huron, but the source states the park's 4,118 acres are on land and occupy the southern tip of Thunder Bay.
-
-Judge: The text incorrectly implies the park is underwater or consists of the lake itself, rather than being a park located on the shore of the lake. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Negwegon State Park is an undeveloped public recreation area covering 4,118 acres of Lake Huron in Michigan, USA. The state park includes lowland areas with small ridges, mature pine forest, open meadows, and a long sand beach.
-
-Why: In 2016, Negwegon State Park, Thompson's Harbor State Park, and Rockport State Park were designated as Michigan dark sky preserves.
 
 ## River Bend Township Park (`miriverbendtownshi`)
 
@@ -444,13 +414,13 @@ Why: The species are the most often recorded in GBIF within about 1.5 km of the 
 
 ## Seven Lakes State Park (`misevenlakes`)
 
-Problems: create a large lake from seven small lakes
+Problems: The text states the dam created a body of water from seven small lakes, but the source says it created one large lake, Decoup Lake, from seven small lakes.
 
-Judge: The source text states that the dam was built to create one large lake (Decoup Lake) from seven small lakes, but the text implies the current park still consists of seven small lakes, which is inaccurate. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The description of the dam's purpose is inaccurate compared to the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Seven Lakes State Park is a public recreation area covering 1,434 acres in Oakland County, Michigan. It features 230 acres of water in six named lakes, including Big Seven Lake.
+Story: Seven Lakes State Park is a public recreation area covering 1,434 acres in Oakland County, Michigan. It features six named lakes containing 230 acres of water, including Big Seven Lake and Dickinson Lake.
 
-Why: The state park sits in the Flint River watershed, where a dam was built on Swartz Creek to create a large lake from seven small lakes.
+Why: The park includes a dam built on Swartz Creek in the Flint River watershed, which created a body of water from seven small lakes before the state purchased the site.
 
 ## Mississippi River Floodplain (`mississippi`)
 
@@ -464,33 +434,23 @@ Why: The area is an important element of the Mississippi Flyway, which is a bird
 
 ## Judge C. R. Magney State Park (`mnjudgecrmagney`)
 
-Problems: The text claims the Brule River disappears into a pothole, but the source text clarifies that this is a popular misunderstanding and the water actually rejoins the river downstream.
+Problems: The text claims the water 'reemerges underground downstream' while the source states it 'simply flows back into the Brule River shortly below the falls'.
 
-Judge: The story presents a debunked geological mystery as a factual description of the waterfall's behavior, which is misleading. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The description of the Devil's Kettle phenomenon is scientifically inaccurate according to the provided source text, which clarifies that the water does not flow underground but rejoins the river surface. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Judge C. R. Magney State Park is a state park in the U.S. state of Minnesota, on Lake Superior's North Shore. It is best known for the Devil's Kettle, an unusual waterfall and rock formation in which half of the Brule River disappears into a pothole.
+Story: Judge C. R. Magney State Park is a state park in the U.S. state of Minnesota, on Lake Superior's North Shore. It is best known for the Devil's Kettle, an unusual waterfall and rock formation where half of the Brule River disappears into a pothole and reemerges underground downstream.
 
-Why: The park supports a wide variety of flora and fauna, including large mammals like white-tailed deer, moose, black bears, red foxes, and timber wolves in its remote northern section.
+Why: With an elevation change of 1,000 feet, the park supports a wide variety of flora and fauna, including Laurentian Mixed Forest and large mammals such as moose, black bears, and timber wolves.
 
 ## Scenic State Park (`mnscenic`)
 
-Problems: The WHY IT MATTERS text omits the virgin pine forests' context and lists lakes not mentioned in the STORY.
+Problems: The WHY IT MATTERS text omits the lakes mentioned in the SOURCE TEXT that are also part of the park.
 
-Judge: The WHY IT MATTERS text is inconsistent with the STORY and fails to explain why the park matters, instead providing a redundant list of geographical features. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The WHY IT MATTERS text is incomplete because it fails to mention all the lakes listed in the source text, making the information provided misleading. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
 Story: Scenic State Park is a Minnesota state park near Bigfork in Itasca County. Established in 1921, it encompasses 3,936 acres of virgin pine forests that surround Sandwick Lake and Coon Lake. The Ojibwe tribe had previously used the area for hunting.
 
-Why: The park includes virgin pine forests that surround Sandwick Lake and Coon Lake, and also encompasses portions of Lake of the Isles, Tell Lake, Cedar Lake, and Pine Lake.
-
-## Edward "ted" and Pat Jones-confluence Point State Park (`moedwardtedandp`)
-
-Problems: The text claims the park is a forest.
-
-Judge: The source text identifies the park as a confluence point and lists it as a state park, but does not define it as a forest. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Edward "ted" and Pat Jones-confluence Point State Park is a forest located in Missouri, USA.
-
-Why: The park is in Missouri, USA, where state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
+Why: The park surrounds Sandwick Lake and Coon Lake, and also includes portions of Lake of the Isles, Tell Lake, Cedar Lake, and Pine Lake.
 
 ## Lake Wappappello State Park (`molakewappappello`)
 

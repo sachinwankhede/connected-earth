@@ -1,5 +1,17 @@
 # REVIEW-31.md
 
+## Wilderness State Park (`miwilderness`)
+
+**Story** (30 words): Wilderness State Park covers 12,800 acres in Northern Michigan, bordering Lake Michigan. It features 26 miles of shoreline, diverse forested dune and swale complexes, wetlands, camping areas, and hiking trails.
+
+**Why it matters** (29 words): The state park's cobble beach areas provide an excellent habitat for the federally endangered piping plover, and it supports animals that are part of the northern Great Lakes ecosystem.
+
+## Banning State Park (`mnbanning`)
+
+**Story** (43 words): Banning State Park is a state park in Pine County, Minnesota, United States, stretched along 10 miles of the Kettle River. The park features 1.5 miles of churning rapids, dramatic sandstone rock formations, large potholes carved by the river, and Robinson Ice Cave.
+
+**Why it matters** (22 words): Robinson Ice Cave is gated to protect the little brown bats, big brown bats, and Keen's myotis bats that hibernate in it.
+
 ## Bear Head Lake State Park (`mnbearheadlake`)
 
 **Story** (47 words): Bear Head Lake State Park is a state park of Minnesota, United States, established in 1961 in Saint Louis County. It covers about 5,540 acres and entirely surrounds Bear Head Lake and three other fishing lakes, providing ready access to outdoor recreation in the Boundary Waters region.
@@ -17,6 +29,12 @@
 **Story** (47 words): Crow Wing State Park is a state park of Minnesota, United States, located at the confluence of the Mississippi and Crow Wing Rivers. Authorized in 1959, the area lies on an outwash plain and features oak forest, red, white, and jack pine, aspen, prairie, and wetland openings.
 
 **Why it matters** (30 words): The park is home to wildlife species such as coyote, white-tailed deer, eagle, beaver, hawk, muskrat, waterfowl, fox, and various songbirds. It also interprets the site of Old Crow Wing.
+
+## Forestville Mystery Cave State Park (`mnforestvillemyste`)
+
+**Story** (45 words): Forestville Mystery Cave State Park is a state park in Minnesota. It occupies approximately 3,170 acres and contains Mystery Cave, which has over 13 miles of passages in two rock layers. The park also contains a range of wildlife and the restored village of Forestville.
+
+**Why it matters** (40 words): The park is in the Driftless Area, which is noted for its karst topography including sinkholes and caves. It provides habitat for a range of wildlife from relatively rare species such as glacial snails and timber rattlesnakes to common species.
 
 ## Fort Snelling State Park (`mnfortsnelling`)
 
@@ -62,31 +80,13 @@
 
 ## Judge C. R. Magney State Park (`mnjudgecrmagney`)
 
-**Story** (46 words): Judge C. R. Magney State Park is a state park in the U.S. state of Minnesota, on Lake Superior's North Shore. It is best known for the Devil's Kettle, an unusual waterfall and rock formation in which half of the Brule River disappears into a pothole.
+**Story** (49 words): Judge C. R. Magney State Park is a state park in the U.S. state of Minnesota, on Lake Superior's North Shore. It is best known for the Devil's Kettle, an unusual waterfall and rock formation where half of the Brule River disappears into a pothole and reemerges underground downstream.
 
-**Why it matters** (29 words): The park supports a wide variety of flora and fauna, including large mammals like white-tailed deer, moose, black bears, red foxes, and timber wolves in its remote northern section.
+**Why it matters** (32 words): With an elevation change of 1,000 feet, the park supports a wide variety of flora and fauna, including Laurentian Mixed Forest and large mammals such as moose, black bears, and timber wolves.
 
 ## Lake Bronson State Park (`mnlakebronson`)
 
 **Story** (31 words): Lake Bronson State Park is a state park located in the northwestern corner of Minnesota. The park features a reservoir created in 1937 and represents a transition between prairie and forest.
 
 **Why it matters** (15 words): The park supports a variety of wildlife within its transition area between prairie and forest.
-
-## Lake Vermilion-Soudan Underground Mine State Park (`mnlakevermilionsou`)
-
-**Story** (45 words): Lake Vermilion-Soudan Underground Mine State Park is located in Minnesota, USA, on the south shore of Lake Vermilion in the Vermilion Range. It sits at the site of Minnesota's oldest, deepest, and richest iron mine, which was donated to the State of Minnesota in 1965.
-
-**Why it matters** (18 words): The site has been designated a U.S. National Historic Landmark and includes the Stuntz Bay Boathouse Historic District.
-
-## Maplewood State Park (`mnmaplewood`)
-
-**Story** (41 words): Maplewood State Park is a state park in Minnesota, United States, located in Otter Tail County in the Leaf Mountains. Established in 1965, the park encompasses 9,250 acres and is known for its hardwood trees providing a display of fall colors.
-
-**Why it matters** (20 words): The state park preserves a pre-contact habitation site occupied in two different periods within a forest and prairie transition zone.
-
-## Mille Lacs Kathio State Park (`mnmillelacskathio`)
-
-**Story** (30 words): Mille Lacs Kathio State Park is a Minnesota state park on Mille Lacs Lake. The park preserves habitation sites and mound groups that document Dakota Indian culture and Ojibwe-Dakota relationships.
-
-**Why it matters** (18 words): The park contains 19 identified archaeological sites, making it one of the most significant archaeological collections in Minnesota.
 

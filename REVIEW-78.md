@@ -1,5 +1,29 @@
 # REVIEW-78.md
 
+## Babcock State Park (`wvbabcock`)
+
+**Story** (48 words): Babcock State Park is a state park located along the New River Gorge on 4,127 acres wooded in Fayette County, West Virginia. It is located approximately 20 miles away from the New River Gorge Bridge. Located near the park headquarters, the Glade Creek Grist Mill is commonly photographed.
+
+**Why it matters** (36 words): The park provides a home for various species including the American black bear, white-tailed deer, and North American beaver. Animals in the park interact with local plants and each other as part of the natural ecosystem.
+
+## Blackwater Falls State Park (`wvblackwaterfalls`)
+
+**Story** (48 words): Blackwater Falls State Park is located in the Allegheny Mountains of Tucker County, West Virginia, US. The centerpiece of the park is Blackwater Falls, a 62-foot cascade where the Blackwater River leaves Canaan Valley and enters Blackwater Canyon. It protects upland forest featuring red spruce and eastern hemlock.
+
+**Why it matters** (33 words): The park protects upland forest and provides habitat for various species including white-tailed deer and American black bears. Visitors can access the area through hiking trails and view the falls from scenic overlooks.
+
+## Blennerhassett Island Historical State Park (`wvblennerhassettis`)
+
+**Story** (49 words): Blennerhassett Island Historical State Park is located on Blennerhassett Island, a small island in the Ohio River in Wood County, West Virginia, USA. The property was the site of a Palladian mansion owned by Harman Blennerhassett and his wife Margaret Agnew, and a detailed replica can now be toured.
+
+**Why it matters** (27 words): The state park operates in conjunction with the Blennerhassett Museum of Regional History, which features exhibits focusing on the regional history of west and central West Virginia.
+
+## Bluestone Lake State Park (`wvbluestonelake`)
+
+**Story** (26 words): Bluestone Lake State Park is located in West Virginia, USA. Animals living near this location include the American black bear, white-tailed deer, and eastern gray squirrel.
+
+**Why it matters** (15 words): Wildlife interactions recorded here include the American black bear eating red oak and white-tailed deer.
+
 ## Cacapon Resort State Park (`wvcacaponresort`)
 
 **Story** (33 words): Opened in 1933, the 6,115-acre Cacapon Resort State Park is located on the eastern slopes of Cacapon Mountain in Morgan County, West Virginia, USA. Panorama Overlook is the highest point in the park.
@@ -65,28 +89,4 @@
 **Story** (57 words): Stonewall Jackson Lake State Park is a state park along the shores of Stonewall Jackson Lake in the U.S. state of West Virginia. The original park was completed in 1990 and consisted of a campground, marina, multi-purpose building, and park offices. For marketing purposes, the resort is referred to as Stonewall Resort and Stonewall Resort State Park.
 
 **Why it matters** (19 words): The park provides fishing and boating in Stonewall Jackson Lake, which is an impoundment on the West Fork River.
-
-## Tygart Lake State Park (`wvtygartlake`)
-
-**Story** (33 words): Tygart Lake State Park sits on 391 acres along the shores of Tygart Lake in Taylor County near Grafton, West Virginia, United States. Visitors can enjoy hiking trails, boating, fishing, swimming, and camping.
-
-**Why it matters** (19 words): The park provides a natural habitat for various recorded local species including white-tailed deer, sugar maple, and white oak.
-
-## Watoga State Park (`wvwatoga`)
-
-**Story** (39 words): Watoga State Park is the largest of West Virginia's state parks, covering slightly over 10,100 acres near Seebert in Pocahontas County. Its name comes from the Cherokee word for starry waters, and it first opened on July 1, 1937.
-
-**Why it matters** (27 words): The park is home to one of the darkest night skies of all of West Virginia State Parks and contains the 400-acre Fred E. Brooks Memorial Arboretum.
-
-## Bear River State Park (`wybearriver`)
-
-**Story** (43 words): Bear River State Park is a public recreation area straddling the Bear River on the east side of the city of Evanston, Wyoming. Established in 1991, the 324-acre state park offers wildlife viewing that includes a small herd of captive bison and elk.
-
-**Why it matters** (27 words): The state park is at the eastern terminus of the Bear River Greenway, a trail system developed by the city that connects the park with downtown Evanston.
-
-## Boysen State Park (`wyboysen`)
-
-**Story** (35 words): Boysen State Park covers more than 35,000 acres in Wyoming, USA, surrounding the Boysen Reservoir in Fremont County. Established in 1956, the public recreation area sits at the south end of the Owl Creek Mountains.
-
-**Why it matters** (23 words): The park surrounds the Boysen Reservoir, which is an impoundment of the north-flowing Wind River at the mouth of the Wind River Canyon.
 

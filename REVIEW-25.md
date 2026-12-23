@@ -1,5 +1,11 @@
 # REVIEW-25.md
 
+## State Capitol Park (`lastatecapitol`)
+
+**Story** (22 words): State Capitol Park is located in Louisiana, USA. It is home to species such as white clover, virginian juniper, and southern dewberry.
+
+**Why it matters** (15 words): The park supports various living species recorded within about 1.5 km of the park location.
+
 ## Tickfaw State Park (`latickfaw`)
 
 **Story** (27 words): Tickfaw State Park is located in Louisiana, United States, and opened in May 1999. It covers 1,200 acres and features four different ecosystems with trails and boardwalks.
@@ -83,10 +89,4 @@
 **Story** (23 words): Medfield Charles River State Reservation is located in Massachusetts, USA. It is a place where species like the americanbeaver and coyote are found.
 
 **Why it matters** (18 words): It is home to recorded species within about 1.5 km of the park location, including plants and animals.
-
-## Middlesex Fells Reservation (`mamiddlesexfellsre`)
-
-**Story** (33 words): Middlesex Fells Reservation is a state park covering more than 2,200 acres in Massachusetts, United States. Initiated in 1891, the public recreation area surrounds multiple reservoirs and features over 100 miles of trails.
-
-**Why it matters** (32 words): The park surrounds reservoirs that are part of the water supply system for the town of Winchester and metropolitan Boston's waterworks. Fells Connector Parkways connect the park to the Mystic River Reservation.
 

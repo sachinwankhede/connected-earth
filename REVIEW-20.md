@@ -1,5 +1,11 @@
 # REVIEW-20.md
 
+## Moraine Hills State Park (`ilmorrainehills`)
+
+**Story** (35 words): Moraine Hills State Park is an Illinois state park covering 2,200 acres in McHenry County, United States. Opened to the public in October 1976, it surrounds Lake Defiance and includes land near the Fox River.
+
+**Why it matters** (18 words): The park provides a natural area in Illinois where various local species and the decomposer community are recorded.
+
 ## Nauvoo State Park (`ilnauvoo`)
 
 **Story** (41 words): Nauvoo State Park is an Illinois state park on 148 acres in Hancock County, Illinois, United States near the banks of the Mississippi River. It contains a 13-acre manmade lake named Lake Horton, the Rheinberger House Museum, and Illinois’ oldest vineyard.
@@ -83,10 +89,4 @@
 **Story** (41 words): O'Bannon Woods State Park covers two thousand acres in the state of Indiana, located thirty-two miles west of Louisville, Kentucky. Its main attraction is Wyandotte Caves, which contain over nine miles of caverns and one of the world's largest underground mountains.
 
 **Why it matters** (20 words): The Blue River runs through the park, and the Indiana DNR lists it as one of their seven hidden jewels.
-
-## Ouabache State Park (`inouabache`)
-
-**Story** (41 words): Ouabache State Park is located in Indiana, USA, near Bluffton, Indiana. The Wabash River runs through the park. It was originally the Wells County State Forest and Game Preserve formed in the early 1930s before becoming a state park in 1983.
-
-**Why it matters** (29 words): The park was known as the Greatest Wildlife Laboratory in the U.S. because it was once the greatest producer of chicks of pheasants and quails in the United States.
 

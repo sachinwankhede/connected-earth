@@ -1,5 +1,29 @@
 # REVIEW-77.md
 
+## Kinnickinnic State Park (`wikinnickinnic`)
+
+**Story** (33 words): Kinnickinnic State Park covers 1,242 acres in Wisconsin, USA, where the Kinnickinnic River joins the St. Croix River. The mouth of the river forms a sandy delta where boaters can picnic and camp.
+
+**Why it matters** (29 words): The park provides a home for various animals including white-tailed deer and bald eagles, and the Kinnickinnic Valley is visited by more than 140 species of birds during migration.
+
+## Menominee River State Park and Recreation Area (`wimenomineeriver`)
+
+**Story** (49 words): Menominee River State Park and Recreation Area is located in northeast Wisconsin, United States, in the towns of Niagara, Pembine, and Beecher in Marinette County. Created in 2010, the 7,652-acre park comprises an undeveloped northern unit and a southern portion with primitive hiking trails and canoe and walk-in campsites.
+
+**Why it matters** (29 words): The park is part of a two-state protected area along the Menominee River that began with donations in 1997 by the Richard King Mellon Foundation and The Conservation Fund.
+
+## Mill Bluff State Park (`wimillbluffstatepa`)
+
+**Story** (55 words): Mill Bluff State Park is a state park in west-central Wisconsin, United States, located near the village of Camp Douglas. It protects several prominent sandstone bluffs 80 feet to 200 feet high that formed as sea stacks 12,000 years ago in Glacial Lake Wisconsin. Several of the bluffs bear 400-year-old petroglyphs shaped like bird tracks.
+
+**Why it matters** (28 words): The park is a unit of the Ice Age National Scientific Reserve and lies in the Driftless Area, a part of the American Midwest that was never glaciated.
+
+## Mirror Lake State Park (`wimirrorlake`)
+
+**Story** (35 words): Mirror Lake State Park is a Wisconsin state park in the Wisconsin Dells region. It contains Mirror Lake, which is a narrow reservoir with steep sandstone sides. The lakeshore is covered in a pine-oak forest.
+
+**Why it matters** (33 words): The northwest corner of the park was added to the Wisconsin State Natural Areas Program because of its botanical quality and is listed as the Mirror Lake Pine Oak Forest State Natural Area.
+
 ## Newport State Park (`winewport`)
 
 **Story** (45 words): Newport State Park is a 2,373-acre Wisconsin state park at the tip of Door Peninsula near Europe Lake. Protecting 11 miles of shoreline on Lake Michigan, Newport is Wisconsin's only wilderness-designated state park. In 2017, the International Dark-Sky Association named Newport a Dark Sky Park.
@@ -65,28 +89,4 @@
 **Story** (45 words): Audra State Park is a West Virginia state park located on 355 acres in southwestern Barbour County. It is a hilly, secondary forest area bisected by the Middle Fork River and established around the remnants of an early 19th-century gristmill and the community of Audra.
 
 **Why it matters** (38 words): The park serves as the put-in point for a 6.6 mile kayak run along the Middle Fork River and the Tygart Valley River to its confluence with the Buckhannon River, and it is the site of Alum Cave.
-
-## Babcock State Park (`wvbabcock`)
-
-**Story** (48 words): Babcock State Park is a state park located along the New River Gorge on 4,127 acres wooded in Fayette County, West Virginia. It is located approximately 20 miles away from the New River Gorge Bridge. Located near the park headquarters, the Glade Creek Grist Mill is commonly photographed.
-
-**Why it matters** (36 words): The park provides a home for various species including the American black bear, white-tailed deer, and North American beaver. Animals in the park interact with local plants and each other as part of the natural ecosystem.
-
-## Blackwater Falls State Park (`wvblackwaterfalls`)
-
-**Story** (48 words): Blackwater Falls State Park is located in the Allegheny Mountains of Tucker County, West Virginia, US. The centerpiece of the park is Blackwater Falls, a 62-foot cascade where the Blackwater River leaves Canaan Valley and enters Blackwater Canyon. It protects upland forest featuring red spruce and eastern hemlock.
-
-**Why it matters** (33 words): The park protects upland forest and provides habitat for various species including white-tailed deer and American black bears. Visitors can access the area through hiking trails and view the falls from scenic overlooks.
-
-## Blennerhassett Island Historical State Park (`wvblennerhassettis`)
-
-**Story** (49 words): Blennerhassett Island Historical State Park is located on Blennerhassett Island, a small island in the Ohio River in Wood County, West Virginia, USA. The property was the site of a Palladian mansion owned by Harman Blennerhassett and his wife Margaret Agnew, and a detailed replica can now be toured.
-
-**Why it matters** (27 words): The state park operates in conjunction with the Blennerhassett Museum of Regional History, which features exhibits focusing on the regional history of west and central West Virginia.
-
-## Bluestone Lake State Park (`wvbluestonelake`)
-
-**Story** (26 words): Bluestone Lake State Park is located in West Virginia, USA. Animals living near this location include the American black bear, white-tailed deer, and eastern gray squirrel.
-
-**Why it matters** (15 words): Wildlife interactions recorded here include the American black bear eating red oak and white-tailed deer.
 

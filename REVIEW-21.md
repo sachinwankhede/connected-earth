@@ -1,5 +1,11 @@
 # REVIEW-21.md
 
+## Ouabache State Park (`inouabache`)
+
+**Story** (41 words): Ouabache State Park is located in Indiana, USA, near Bluffton, Indiana. The Wabash River runs through the park. It was originally the Wells County State Forest and Game Preserve formed in the early 1930s before becoming a state park in 1983.
+
+**Why it matters** (29 words): The park was known as the Greatest Wildlife Laboratory in the U.S. because it was once the greatest producer of chicks of pheasants and quails in the United States.
+
 ## Pokagon State Park (`inpokagon`)
 
 **Story** (36 words): Pokagon State Park is an Indiana state park located in the northeastern part of the state. Created in 1925, the 1,260-acre park features rolling terrain created by the Wisconsin Glacier, wetlands, and the Potawatomi Nature Preserve.
@@ -83,10 +89,4 @@
 **Story** (55 words): Glen Elder State Park is located on the north shore of Waconda Lake in north-central Kansas in the Smoky Hills region of the Great Plains. The park sits on the reservoir, which was formed after the construction of Glen Elder Dam. It features a visitor center, hiking trails, swimming beaches, and the Waconda Heritage Village.
 
 **Why it matters** (29 words): The reservoir and surrounding land provide habitats for fish species like walleye and channel catfish, game animals such as deer and turkeys, and visiting bald eagles and golden eagles.
-
-## Kanopolis State Park (`kskanopolis`)
-
-**Story** (36 words): Kanopolis State Park is located in the Smoky Hills region of the U.S. state of Kansas. Established in 1958, the park contains a reservoir, desert plants such as yucca, a prairie dog town, and sandstone canyons.
-
-**Why it matters** (27 words): The park includes a wildlife area of rolling hills, bluffs and woods. Game includes pheasant, quail, prairie chickens, deer, beaver, wild turkey, squirrels, rabbits, coyotes and waterfowl.
 

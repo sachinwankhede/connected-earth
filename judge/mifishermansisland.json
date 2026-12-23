@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Fisherman's Island State Park is a public recreation area of 2,678 acres sitting on six miles of Lake Michigan shoreline southwest of Charlevoix, Michigan. It is named for Fisherman Island, located some 900 feet from the mainland.",
+ "matters": "The park's interior terrain consists largely of rolling dunes covered with maple, birch and aspen broken up by bogs of cedar and black spruce.",
+ "id": "mifishermansisland",
+ "name": "Fisherman's Island State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1583,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1628,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1583
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T21:07:56+00:00"
+}

@@ -1,5 +1,5 @@
 {
- "story": "South Mountain State Park is a Maryland state park that runs for nearly the entire length of South Mountain through Washington and Frederick counties in Maryland. Maryland's 40-mile section of the Appalachian Trail traverses the length of the park.",
+ "story": "South Mountain State Park is a Maryland state park running for nearly the entire length of South Mountain through Washington and Frederick counties. Maryland's 40-mile section of the Appalachian Trail traverses the length of the park.",
  "matters": "The park is contiguous with several other national, state and local parks on the mountain, including the Chesapeake and Ohio Canal National Historical Park, Gathland State Park, Washington Monument State Park, Greenbrier State Park and Pen Mar County Park.",
  "id": "mdsouthmountain",
  "name": "South Mountain State Park",
@@ -7,8 +7,8 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 1938,
-  "candidatesTokenCount": 106,
-  "totalTokenCount": 2044,
+  "candidatesTokenCount": 109,
+  "totalTokenCount": 2047,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -17,5 +17,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-05T14:13:08+00:00"
+ "at": "2026-12-23T21:00:54+00:00"
 }

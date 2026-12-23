@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text states the park was established in 1976, but the source indicates the state purchased the property in 1973 and the park was established on the site in 1976 by the Maryland Department of Natural Resources following a deed from the Duvalls."
+ ],
+ "reason": "The text provides an incomplete and slightly inaccurate timeline regarding the establishment of the park compared to the source text.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Rosaryville State Park is a Maryland state park with historical features located in Rosaryville, Prince George's County, Maryland. The park includes the restored Mount Airy Mansion and offers hiking, biking, and equestrian trails for day-use.",
+ "matters": "The State of Maryland purchased Mt. Airy in 1973 to add it to Rosaryville State Park, which was established on the site in 1976.",
+ "id": "mdrosaryvillesp",
+ "name": "Rosaryville State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2420,
+  "candidatesTokenCount": 109,
+  "totalTokenCount": 2529,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2420
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-06T21:29:03+00:00",
+ "rejected": "The text states the park was established in 1976, but the source indicates the state purchased the property in 1973 and the park was established on the site in 1976 by the Maryland Department of Natural Resources following a deed from the Duvalls."
+}

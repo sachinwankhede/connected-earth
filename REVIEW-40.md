@@ -1,5 +1,29 @@
 # REVIEW-40.md
 
+## Little Missouri State Park (`ndlittlemissouri`)
+
+**Story** (31 words): Little Missouri State Park is a public recreation area covering over 6,000 acres in North Dakota, USA. Much of the state park consists of badlands terrain that is accessible by trail.
+
+**Why it matters** (16 words): The park offers more than 45 miles of trails and campgrounds for hiking and equestrian use.
+
+## Myron Atkinson Park (`ndmyronatkinson`)
+
+**Story** (25 words): Myron Atkinson Park is located in North Dakota, USA. It is home to living species such as the House Sparrow, Black-capped Chickadee, and Fox squirrel.
+
+**Why it matters** (15 words): The park shelters various wildlife species and plants, including the Common sunflower and Ashly goldenrod.
+
+## Pioneer State Library Park (`ndpioneerstatelibr`)
+
+**Story** (25 words): Pioneer State Library Park is located in North Dakota, USA. It is home to various species including the American Robin, House Sparrow, and Fox squirrel.
+
+**Why it matters** (22 words): The park supports local wildlife interactions, such as the Black-capped Chickadee eating Common sunflower and the Hunt Bumble Bee eating Spear Thistle.
+
+## Turtle River State Park (`ndturtleriver`)
+
+**Story** (43 words): Turtle River State Park is a public recreation area occupying 775 acres on the Turtle River, two miles north of the community of Arvilla in Grand Forks County, North Dakota. Established in 1934, the state park saw development by the Civilian Conservation Corps.
+
+**Why it matters** (18 words): The park provides a public recreation area where activities include camping, cross-country skiing, fishing, hiking, and mountain biking.
+
 ## Chadron State Park (`nechadron`)
 
 **Story** (41 words): Chadron State Park is a public recreation area located in Nebraska, USA, in the northwestern portion of the state. Opened in 1921, it is Nebraska's oldest state park. The park includes a portion of the Pine Ridge escarpment and Chadron Creek.
@@ -65,28 +89,4 @@
 **Story** (49 words): Echo Lake State Park is a public recreation area in North Conway, New Hampshire, that features 15.7-acre Echo Lake and two rock ledges with scenic views, Cathedral Ledge and White Horse Ledge. In 1899 and 1900, the ledges were purchased and later deeded to the State of New Hampshire.
 
 **Why it matters** (27 words): In 1943, the Society for the Protection of New Hampshire Forests joined with the state to raise funds to buy Echo Lake, protecting it from commercial development.
-
-## Forest Lake State Park (`nhforestlake`)
-
-**Story** (36 words): Forest Lake State Park is a 397-acre state park located in Dalton, New Hampshire. It offers a 200-foot sandy beach on the shore of Forest Lake. Visitors can enjoy swimming, picnicking, mountain biking, fishing, and boating.
-
-**Why it matters** (29 words): The park provides a home for various animals including the Ruffed Grouse, Snowshoe hare, and American black bear that find food sources such as Canadian Bunchberry within the area.
-
-## Franconia Notch State Park (`nhfranconianotch`)
-
-**Story** (53 words): Franconia Notch State Park is a public recreation area and nature preserve in New Hampshire, United States. It straddles eight miles of Interstate 93 as it passes through a mountain pass between the Kinsman Range and Franconia Range in the White Mountains. Eagle Cliffs are named for the eagles that sometimes roost there.
-
-**Why it matters** (25 words): The park features Eagle Cliffs where eagles sometimes roost, and it connects to nearby mountain trails including the Franconia Ridge Trail and the Appalachian Trail.
-
-## Greenfield State Park (`nhgreenfield`)
-
-**Story** (33 words): Greenfield State Park is a public recreation area covering 400 acres in Greenfield, New Hampshire, USA. The park features ponds, bogs, and a forest that extends to the shore of undeveloped Otter Lake.
-
-**Why it matters** (19 words): The park provides a natural habitat supporting various species such as the Black-capped Chickadee, Mallard, and American red squirrel.
-
-## Hampton Beach State Park (`nhhamptonbeach`)
-
-**Story** (40 words): Hampton Beach State Park is a 50-acre state park in the community of Hampton Beach, New Hampshire, United States. It is located on the southeastern edge of New Hampshire on a peninsula where the Hampton River meets the Atlantic Ocean.
-
-**Why it matters** (25 words): The park features a large beach and provides a setting where species such as the Monarch butterfly eat plants like Groundsel tree and White Clover.
 

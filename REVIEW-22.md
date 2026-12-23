@@ -1,5 +1,11 @@
 # REVIEW-22.md
 
+## Kanopolis State Park (`kskanopolis`)
+
+**Story** (36 words): Kanopolis State Park is located in the Smoky Hills region of the U.S. state of Kansas. Established in 1958, the park contains a reservoir, desert plants such as yucca, a prairie dog town, and sandstone canyons.
+
+**Why it matters** (27 words): The park includes a wildlife area of rolling hills, bluffs and woods. Game includes pheasant, quail, prairie chickens, deer, beaver, wild turkey, squirrels, rabbits, coyotes and waterfowl.
+
 ## Kaw River State Park (`kskawriver`)
 
 **Story** (31 words): Kaw River State Park is a state park in Topeka, Kansas, USA, covering 76 acres. The property was donated to the state in 2005 and officially opened on September 4, 2010.
@@ -83,10 +89,4 @@
 **Story** (41 words): Greenbo Lake State Resort Park is located in Kentucky, USA, in the northeastern part of the commonwealth. It is centered on the 300-acre Greenbo Lake and features a lodge, a campground, and over 25 miles of hiking, biking and horseback trails.
 
 **Why it matters** (21 words): The park provides a natural habitat for species such as the white-tailed deer, raccoon, and American beaver found within the region.
-
-## Green River Lake State Park (`kygreenriverlake`)
-
-**Story** (29 words): Green River Lake State Park is located in Taylor County, Kentucky, four miles south of Campbellsville. Opened in 1969, the park encompasses 1,331 acres and features Green River Lake.
-
-**Why it matters** (23 words): The park provides a public recreation area with a major lake feature that is populated with bass, bluegill, catfish, crappie, walleye, and muskie.
 

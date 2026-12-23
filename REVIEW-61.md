@@ -1,5 +1,29 @@
 # REVIEW-61.md
 
+## Effigy Mounds National Monument (`useffigymoundsnationalmo`)
+
+**Story** (32 words): Effigy Mounds National Monument covers 2,526 acres in northeastern Iowa. It preserves more than 200 prehistoric mounds built by pre-Columbian Mound Builder cultures. Some of these effigy mounds are shaped like animals.
+
+**Why it matters** (28 words): The monument is located in the Driftless Area, a region that escaped glaciation during the last ice age. It is adjacent to several wildlife refuges and state forests.
+
+## El Malpais National Monument (`uselmalpaisnationalmonum`)
+
+**Story** (42 words): El Malpais National Monument is located in western New Mexico, in the Southwestern United States. It became a National Monument in 1987. The park features an extremely barren and dramatic volcanic field with lava flows, cinder cones, lava tubes, and ice caves.
+
+**Why it matters** (36 words): The lava flows and associated lava-tubes provide a unique and critical roosting habitat for bats. These underground structures offer stable temperatures, protection, and proximity to limited water resources, making them essential hibernacula for diverse bat species.
+
+## Finger Lakes National Forest (`usfingerlakesnationalfor`)
+
+**Story** (37 words): The Finger Lakes National Forest is the only National Forest in New York and encompasses 16,259 acres of Seneca and Schuyler counties. It has over 30 miles of interconnecting trails that traverse gorges, ravines, pastures, and woodlands.
+
+**Why it matters** (20 words): It is an administrative unit of the Green Mountain National Forest and includes the preservation of historic and archaeological sites.
+
+## Florissant Fossil Beds National Monument (`usflorissantfossilbedsna`)
+
+**Story** (42 words): Florissant Fossil Beds National Monument is located in Colorado, USA. Established in 1969, the monument preserves a 34 million year old Eocene lake environment. It features an estimated 30 preserved redwood stumps that are among the largest petrified stumps in the world.
+
+**Why it matters** (24 words): The site matters because it protects paper shales holding exceptionally preserved insect and plant fossils, offering a detailed record of ancient geology and history.
+
 ## Fort Pulaski National Monument (`usfortpulaskinationalmon`)
 
 **Story** (43 words): Fort Pulaski National Monument is located on Cockspur Island between Savannah and Tybee Island, Georgia. President Calvin Coolidge declared Fort Pulaski a National Monument on October 15, 1924, and the site includes most of Cockspur Island and all of the adjacent McQueens Island.
@@ -65,28 +89,4 @@
 **Story** (26 words): The Gila River Waterfowl Management Area is located in Arizona, USA. It is home to many recorded species including the Mourning Dove, Coyote, and Great Egret.
 
 **Why it matters** (19 words): This area supports diverse wildlife species such as birds, mammals, reptiles, and insects that interact within the local ecosystem.
-
-## Gulf Islands National Seashore (`usgulfislandsnationalsea`)
-
-**Story** (41 words): Gulf Islands National Seashore preserves natural and historic resources along the Gulf of Mexico barrier islands of Florida, Alabama, and Mississippi. Authorized on January 8, 1971, the seashore features sparkling white quartz sand beaches, nature trails, wildlife sanctuaries, and historic fortifications.
-
-**Why it matters** (28 words): The protected regions include mainland areas and parts of seven islands, offering special protection to parts of Petit Bois Island and Horn Island within the Gulf Islands Wilderness.
-
-## Hagerman Fossil Beds National Monument (`ushagermanfossilbedsnati`)
-
-**Story** (47 words): Hagerman Fossil Beds National Monument is a 4,351-acre Pliocene-age site located in Idaho, USA, near Hagerman. It is internationally significant for protecting one of the richest known fossil deposits from the Blancan North American Land Mammal Age, including the largest known concentration of the fossil Hagerman horse.
-
-**Why it matters** (27 words): The monument protects fossils dating from 3.07 million to at least 4 million years ago that represent at least 200 species, such as Camelops and Lontra weiri.
-
-## Hart Mountain National Antelope Refuge (`ushartmountainnationalan`)
-
-**Story** (37 words): Hart Mountain National Antelope Refuge is a National Wildlife Refuge on Hart Mountain in southeastern Oregon. Created in 1936, it protects more than 422 square miles and spans habitats ranging from high desert to shallow playa lakes.
-
-**Why it matters** (33 words): The refuge protects more than 300 species of wildlife, including pronghorn, bighorn sheep, mule deer, sage grouse, and Great Basin redband trout. It is among the largest wildlife habitats containing no domestic livestock.
-
-## Hiawatha National Forest (`ushiawathanationalforest`)
-
-**Story** (60 words): Hiawatha National Forest is a 894,836-acre National Forest in the Upper Peninsula of the state of Michigan in the United States. Many wildlife species roam in this forest including Great Lakes wolves, white-tailed deer, golden eagles, black bears, moose, coyotes, bobcats, bald eagles, beavers, red foxes, river otters, Canadian lynxes, hawks, muskrats, weasels, sandhill cranes, minks, cougars, and wild turkeys.
-
-**Why it matters** (36 words): The forest has over 100 miles of shoreline and both units have shoreline on both Lake Superior and Lake Michigan. The east unit also has shoreline on Lake Huron and includes Round Island and its lighthouse.
 

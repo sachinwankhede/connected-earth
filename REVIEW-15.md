@@ -1,5 +1,11 @@
 # REVIEW-15.md
 
+## Lydgate State Park (`hilydgate`)
+
+**Story** (29 words): Lydgate State Park is a forest located in Hawaii, USA. It is home to species such as the Zebra Dove, the Gold dust day gecko, and the House mouse.
+
+**Why it matters** (22 words): It supports various wildlife species within its ecosystem, including the feral cat that preys on the House mouse and the Wild boar.
+
 ## Makena State Park (`himakena`)
 
 **Story** (35 words): Makena State Park is a 165-acre beachside park in Makena on the island of Maui, Hawaii. Located just south of Wailea, it contains three separate beaches and a dormant volcanic cinder cone named Puʻu Ōlaʻi.
@@ -14,7 +20,7 @@
 
 ## Mauna Kea State Recreation Area (`himaunakea`)
 
-**Story** (47 words): Mauna Kea State Recreation Area is a protected area located at the southern base of Mauna Kea in Hawaii, USA. Covering 20.5 acres, the park features dry shrublands that get cold at night due to the elevation. Wild pigs and sheep can be hunted in the area.
+**Story** (46 words): Mauna Kea State Recreation Area is a protected area in Hawaii at the southern base of Mauna Kea, covering 20.5 acres at an elevation of about 6,500 feet. Wild pigs and sheep can be hunted in the area, and the dry shrublands get cold at night.
 
 **Why it matters** (21 words): Wild pigs and sheep can be hunted in the area. The dry shrublands get cold at night due to the elevation.
 
@@ -83,10 +89,4 @@
 **Story** (46 words): Wailua River State Park is located on the eastern side of the Hawaiian island of Kauai. The park consists primarily of the Wailua River valley, which is the only navigable river in Hawaii. Visitors to this park can kayak, take riverboat cruises, and explore the rainforest.
 
 **Why it matters** (32 words): The park includes the Wailua Complex of Heiaus, a National Historic Landmark that was once the center of chiefly power on the island. Its historical sites are irreplaceable to the Hawaiian culture.
-
-## Waimea Canyon State Park (`hiwaimeacanyon`)
-
-**Story** (47 words): Waimea Canyon State Park encompasses 1,866 acres on the island of Kauaɢi in the United States. Also known as the Grand Canyon of the Pacific, the canyon is approximately ten miles long and up to 3,000 feet deep. It provides a wilderness area with numerous hiking trails.
-
-**Why it matters** (32 words): The canyon was formed by a deep incision of the Waimea River arising from the extreme rainfall on the island's central peak, Mount Waiɢaleɢale, which is among the wettest places on earth.
 

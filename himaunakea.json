@@ -1,5 +1,5 @@
 {
- "story": "Mauna Kea State Recreation Area is a protected area located at the southern base of Mauna Kea in Hawaii, USA. Covering 20.5 acres, the park features dry shrublands that get cold at night due to the elevation. Wild pigs and sheep can be hunted in the area.",
+ "story": "Mauna Kea State Recreation Area is a protected area in Hawaii at the southern base of Mauna Kea, covering 20.5 acres at an elevation of about 6,500 feet. Wild pigs and sheep can be hunted in the area, and the dry shrublands get cold at night.",
  "matters": "Wild pigs and sheep can be hunted in the area. The dry shrublands get cold at night due to the elevation.",
  "id": "himaunakea",
  "name": "Mauna Kea State Recreation Area",
@@ -7,8 +7,8 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 2566,
-  "candidatesTokenCount": 95,
-  "totalTokenCount": 2661,
+  "candidatesTokenCount": 98,
+  "totalTokenCount": 2664,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -17,5 +17,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T20:06:22+00:00"
+ "at": "2026-12-23T20:58:46+00:00"
 }

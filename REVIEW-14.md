@@ -18,6 +18,12 @@
 
 **Why it matters** (21 words): The park contributed to the 1996 Summer Olympics by developing a training facility at Lake Russell for athletes from several countries.
 
+## Standing Boy Creek State Park (`gastandingboycreek`)
+
+**Story** (40 words): Standing Boy Creek State Park is located in the U.S. state of Georgia. Standing Boy Creek is a stream that is a tributary to the Chattahoochee River, and its name is the English translation of an old Native American name.
+
+**Why it matters** (24 words): The stream connects to the Chattahoochee River, and the area provides habitat for recorded species such as the White-tailed deer and the Northern Cardinal.
+
 ## Sweetwater Creek State Park (`gasweetwatercreek`)
 
 **Story** (39 words): Sweetwater Creek State Park is a state park in Georgia, USA, located in east Douglas County. Named after Sweetwater Creek which runs through it, the park features wooded walking and hiking trails, the George Sparks Reservoir, and mill ruins.
@@ -83,10 +89,4 @@
 **Story** (28 words): Koke'e State Park includes 4,345 acres of mountainous terrain in Hawaii, United States. The park features native vegetation, native forest birds, and scenic cliffside views on a plateau.
 
 **Why it matters** (18 words): The park provides a home for native forest birds and native vegetation within its mesic and wet forests.
-
-## Lydgate State Park (`hilydgate`)
-
-**Story** (29 words): Lydgate State Park is a forest located in Hawaii, USA. It is home to species such as the Zebra Dove, the Gold dust day gecko, and the House mouse.
-
-**Why it matters** (22 words): It supports various wildlife species within its ecosystem, including the feral cat that preys on the House mouse and the Wild boar.
 

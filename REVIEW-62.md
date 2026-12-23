@@ -1,5 +1,29 @@
 # REVIEW-62.md
 
+## Gulf Islands National Seashore (`usgulfislandsnationalsea`)
+
+**Story** (41 words): Gulf Islands National Seashore preserves natural and historic resources along the Gulf of Mexico barrier islands of Florida, Alabama, and Mississippi. Authorized on January 8, 1971, the seashore features sparkling white quartz sand beaches, nature trails, wildlife sanctuaries, and historic fortifications.
+
+**Why it matters** (28 words): The protected regions include mainland areas and parts of seven islands, offering special protection to parts of Petit Bois Island and Horn Island within the Gulf Islands Wilderness.
+
+## Hagerman Fossil Beds National Monument (`ushagermanfossilbedsnati`)
+
+**Story** (47 words): Hagerman Fossil Beds National Monument is a 4,351-acre Pliocene-age site located in Idaho, USA, near Hagerman. It is internationally significant for protecting one of the richest known fossil deposits from the Blancan North American Land Mammal Age, including the largest known concentration of the fossil Hagerman horse.
+
+**Why it matters** (27 words): The monument protects fossils dating from 3.07 million to at least 4 million years ago that represent at least 200 species, such as Camelops and Lontra weiri.
+
+## Hart Mountain National Antelope Refuge (`ushartmountainnationalan`)
+
+**Story** (37 words): Hart Mountain National Antelope Refuge is a National Wildlife Refuge on Hart Mountain in southeastern Oregon. Created in 1936, it protects more than 422 square miles and spans habitats ranging from high desert to shallow playa lakes.
+
+**Why it matters** (33 words): The refuge protects more than 300 species of wildlife, including pronghorn, bighorn sheep, mule deer, sage grouse, and Great Basin redband trout. It is among the largest wildlife habitats containing no domestic livestock.
+
+## Hiawatha National Forest (`ushiawathanationalforest`)
+
+**Story** (60 words): Hiawatha National Forest is a 894,836-acre National Forest in the Upper Peninsula of the state of Michigan in the United States. Many wildlife species roam in this forest including Great Lakes wolves, white-tailed deer, golden eagles, black bears, moose, coyotes, bobcats, bald eagles, beavers, red foxes, river otters, Canadian lynxes, hawks, muskrats, weasels, sandhill cranes, minks, cougars, and wild turkeys.
+
+**Why it matters** (36 words): The forest has over 100 miles of shoreline and both units have shoreline on both Lake Superior and Lake Michigan. The east unit also has shoreline on Lake Huron and includes Round Island and its lighthouse.
+
 ## Horicon National Wildlife Refuge (`ushoriconnationalwildlif`)
 
 **Story** (52 words): Horicon National Wildlife Refuge is located in Wisconsin, USA, and covers the northern two-thirds of Horicon Marsh. It spans approximately 21,400 acres, or 87 square kilometers, and is managed by the U.S. Fish and Wildlife Service. The refuge provides a habitat for ducks, pelicans, great blue herons, and millions of migrating waterfowl.
@@ -65,28 +89,4 @@
 **Story** (37 words): Lake Meredith National Recreation Area is located in Texas, USA, about 30 miles north of Amarillo in the Texas Panhandle. Its main attraction is 10,000-acre Lake Meredith, a reservoir created by Sanford Dam on the Canadian River.
 
 **Why it matters** (14 words): Alibates Flint Quarries National Monument is located adjacent to Lake Meredith National Recreation Area.
-
-## Lake Roosevelt National Recreation Area (`uslakerooseveltnationalr`)
-
-**Story** (50 words): Lake Roosevelt National Recreation Area is located in eastern Washington state. Established in 1946, it encompasses the 130-mile long Franklin D. Roosevelt Lake between Grand Coulee Dam and Northport. The recreation area provides opportunities for fishing, swimming, canoeing, boating, hunting, camping, and visiting historic Fort Spokane and St. Paul's Mission.
-
-**Why it matters** (32 words): The recreation area is a unit of the National Park Service and was created by a memorandum of agreement with the Spokane Tribe, Colville Indian Reservation, and United States Bureau of Reclamation.
-
-## Lava Beds National Monument (`uslavabedsnationalmonume`)
-
-**Story** (26 words): Lava Beds National Monument is located in northeastern California. It includes more than 46,000 acres and has the largest concentration of lava tubes in North America.
-
-**Why it matters** (21 words): The monument has lava tubes and a semi-arid desert environment that support a wide diversity of plant life and native wildlife.
-
-## Little Pend Oreille National Wildlife Refuge (`uslittlependoreillenatio`)
-
-**Story** (38 words): The Little Pend Oreille National Wildlife Refuge is located east of Colville, Washington, along the west slope of the Selkirk Mountain Range. It is the only mountainous, mixed-conifer forest refuge outside Alaska and the largest in Washington state.
-
-**Why it matters** (21 words): Wildlife found in the refuge include numerous songbirds, bald eagles, elk, black bears, timber wolves, cougars, moose, beavers, and white-tailed deer.
-
-## Loess Bluffs National Wildlife Refuge (`usloessbluffsnationalwil`)
-
-**Story** (57 words): Loess Bluffs National Wildlife Refuge is located in northwestern Missouri, United States, and covers 7,350 acres along the eastern edge of the Missouri River floodplain. Established in 1935 by President Franklin D. Roosevelt, it features impoundments, dikes, and a trail built by the Civilian Conservation Corps. It serves as a vital refuge and breeding ground for wildlife.
-
-**Why it matters** (36 words): During spring and fall migrations, the refuge acts as a chokepoint for hundreds of thousands of ducks and geese on the Central Flyway. It also shelters hundreds of wintering bald eagles and thousands of trumpeter swans.
 

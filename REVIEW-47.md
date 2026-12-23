@@ -1,5 +1,29 @@
 # REVIEW-47.md
 
+## Letchworth State Park (`nyletchworth`)
+
+**Story** (48 words): Letchworth State Park is a 14,427-acre New York State Park located in Livingston and Wyoming Counties in western Upstate New York. The park is roughly 17 miles long, following the course of the Genesee River as it flows north through a deep gorge and over several large waterfalls.
+
+**Why it matters** (38 words): The park features three large waterfalls on the Genesee River and as many as 50 waterfalls found on tributaries that flow into it. The bedrock exposed in the gorge is Devonian in age and holds many marine fossils.
+
+## Montauk Point State Park (`nymontaukpoint`)
+
+**Story** (39 words): Montauk Point State Park is a 3.49-square-kilometre state park located in New York, USA. It is situated at the eastern tip of Long Island in the Town of East Hampton, Suffolk County, and features the historic Montauk Point Light.
+
+**Why it matters** (20 words): Montauk Point is the easternmost point of the South Fork of Long Island, and thus also of New York State.
+
+## Robert Moses State Park (`nyrobertmoses`)
+
+**Story** (49 words): Robert Moses State Park is a state park in southern Suffolk County, New York, covering 875 acres on the western end of Fire Island. Established in 1908, it is the oldest state park on Long Island and is known for its five miles of beaches on the Atlantic Ocean.
+
+**Why it matters** (30 words): The park facilitates access to the Fire Island National Seashore immediately to the east and is set among native trees and beach vegetation where animals like the white-tailed deer live.
+
+## Sampson State Park (`nysampson`)
+
+**Story** (41 words): Sampson State Park is a state park located in Seneca County, New York, on the east shore of Seneca Lake. The 2,070-acre state park is situated on the site of the former Sampson Naval Training Station and Sampson Air Force Base.
+
+**Why it matters** (30 words): The park provides a home for wildlife and plant species such as the Virginian Juniper, American beech, and Bur oak, while preserving the history of a former military training site.
+
 ## Sterling Forest State Park (`nysterlingforest`)
 
 **Story** (31 words): Sterling Forest State Park covers 22,180 acres in the Ramapo Mountains in Orange County, New York. Established in 1998, the state park features lakes, reservoirs, and an eastern hardwood forest habitat.
@@ -65,28 +89,4 @@
 **Story** (41 words): Lake Hope State Park is a public recreation area located in Vinton County, Ohio, five miles northeast of Zaleski. Established in 1937 as Lake Hope Forest Park, it encompasses 2,983 acres within Zaleski State Forest and is centered on Lake Hope.
 
 **Why it matters** (29 words): The park is named after the former mining village of Hope, Ohio, with one original building still standing and the old town located under the waters of the lake.
-
-## Lake Milton State Park (`ohlakemilton`)
-
-**Story** (36 words): Lake Milton State Park is in Lake Milton, Ohio, and covers 1,700 acres. The state park features a lake formed by a dam and offers boating, swimming, fishing, and a storybook trail that opened in 2022.
-
-**Why it matters** (18 words): The park provides a natural area in Ohio, USA, where visitors can enjoy bird watching and outdoor activities.
-
-## Maumee Bay State Park (`ohmaumeebay`)
-
-**Story** (40 words): Maumee Bay State Park is a public recreation area located in Ohio, United States. It covers 1,336 acres on the shores of Lake Erie. The site was acquired by the state in 1974 and became a state park in 1975.
-
-**Why it matters** (15 words): Major features of the state park include a nature center and a two-mile-long interpretive boardwalk.
-
-## Mosquito Creek State Park (`ohmosquitocreek`)
-
-**Story** (24 words): Mosquito Creek State Park is located in Ohio, USA. It is home to many recorded species including the Canada goose, Mallard, and White-tailed deer.
-
-**Why it matters** (19 words): The park provides a habitat for various wildlife species such as the North American beaver and the Fox squirrel.
-
-## Rocky Fork State Park (`ohrockyfork`)
-
-**Story** (41 words): Rocky Fork State Park is a public recreation area located in Highland County, Ohio, United States. Its central feature is 2,080-acre Rocky Fork Lake and its 31 miles of shoreline. The lake was added to the state park system in 1950.
-
-**Why it matters** (25 words): Two significant archaeological sites dating from the Hopewellian period are located in the park, the Rocky Fork Park Group and the Rocky Fork Park Site.
 

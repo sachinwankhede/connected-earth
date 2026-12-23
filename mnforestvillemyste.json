@@ -1,0 +1,21 @@
+{
+ "story": "Forestville Mystery Cave State Park is a state park in Minnesota. It occupies approximately 3,170 acres and contains Mystery Cave, which has over 13 miles of passages in two rock layers. The park also contains a range of wildlife and the restored village of Forestville.",
+ "matters": "The park is in the Driftless Area, which is noted for its karst topography including sinkholes and caves. It provides habitat for a range of wildlife from relatively rare species such as glacial snails and timber rattlesnakes to common species.",
+ "id": "mnforestvillemyste",
+ "name": "Forestville Mystery Cave State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3025,
+  "candidatesTokenCount": 121,
+  "totalTokenCount": 3146,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3025
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T21:04:08+00:00"
+}

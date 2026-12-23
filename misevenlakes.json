@@ -1,14 +1,14 @@
 {
- "story": "Seven Lakes State Park is a public recreation area covering 1,434 acres in Oakland County, Michigan. It features 230 acres of water in six named lakes, including Big Seven Lake.",
- "matters": "The state park sits in the Flint River watershed, where a dam was built on Swartz Creek to create a large lake from seven small lakes.",
+ "story": "Seven Lakes State Park is a public recreation area covering 1,434 acres in Oakland County, Michigan. It features six named lakes containing 230 acres of water, including Big Seven Lake and Dickinson Lake.",
+ "matters": "The park includes a dam built on Swartz Creek in the Flint River watershed, which created a body of water from seven small lakes before the state purchased the site.",
  "id": "misevenlakes",
  "name": "Seven Lakes State Park",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 1599,
-  "candidatesTokenCount": 81,
-  "totalTokenCount": 1680,
+  "candidatesTokenCount": 88,
+  "totalTokenCount": 1687,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -17,5 +17,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-05T22:30:35+00:00"
+ "at": "2026-12-23T21:03:52+00:00"
 }

@@ -1,28 +1,28 @@
 {
  "verdict": "flag",
  "problems": [
-  "The text claims the Brule River disappears into a pothole, but the source text clarifies that this is a popular misunderstanding and the water actually rejoins the river downstream."
+  "The text claims the water 'reemerges underground downstream' while the source states it 'simply flows back into the Brule River shortly below the falls'."
  ],
- "reason": "The story presents a debunked geological mystery as a factual description of the waterfall's behavior, which is misleading.",
+ "reason": "The description of the Devil's Kettle phenomenon is scientifically inaccurate according to the provided source text, which clarifies that the water does not flow underground but rejoins the river surface.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Judge C. R. Magney State Park is a state park in the U.S. state of Minnesota, on Lake Superior's North Shore. It is best known for the Devil's Kettle, an unusual waterfall and rock formation in which half of the Brule River disappears into a pothole.",
- "matters": "The park supports a wide variety of flora and fauna, including large mammals like white-tailed deer, moose, black bears, red foxes, and timber wolves in its remote northern section.",
+ "story": "Judge C. R. Magney State Park is a state park in the U.S. state of Minnesota, on Lake Superior's North Shore. It is best known for the Devil's Kettle, an unusual waterfall and rock formation where half of the Brule River disappears into a pothole and reemerges underground downstream.",
+ "matters": "With an elevation change of 1,000 feet, the park supports a wide variety of flora and fauna, including Laurentian Mixed Forest and large mammals such as moose, black bears, and timber wolves.",
  "id": "mnjudgecrmagney",
  "name": "Judge C. R. Magney State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 3207,
-  "candidatesTokenCount": 88,
-  "totalTokenCount": 3295,
+  "promptTokenCount": 3218,
+  "candidatesTokenCount": 97,
+  "totalTokenCount": 3315,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 3207
+    "tokenCount": 3218
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-11T13:15:27+00:00",
- "rejected": "The text claims the Brule River disappears into a pothole, but the source text clarifies that this is a popular misunderstanding and the water actually rejoins the river downstream."
+ "at": "2026-12-23T21:09:16+00:00",
+ "rejected": "The text claims the water 'reemerges underground downstream' while the source states it 'simply flows back into the Brule River shortly below the falls'."
 }
