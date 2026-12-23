@@ -324,7 +324,7 @@ def record_counts(root, tab, stage='main'):
            ('Trophic levels with their rule and day', sum(1 for r in rows if (r.get('tlFrom') or {}).get('rule') and day(r.get('tlFrom'))), len(rows), 'Species and groups', 'Where the facts came from'),
            ('Species with a description on the page', len(desc), len(rows), 'Species and groups', 'What the page shows (a stored sentence, or the role sentence the build makes)'),
            ('Species descriptions with their rule', sum(1 for r in desc if (r.get('descFrom') or {}).get('rule')), len(desc), 'Species and groups', 'Where the facts came from')]
-    import place_inputs; recs = place_inputs.PlaceInputs(root).recs; d = os.path.join(root, 'data', 'places'); n = txt = st = stored = web = webrec = 0
+    import admission, place_inputs; recs = place_inputs.PlaceInputs(root).recs; d = os.path.join(root, 'data', 'places'); n = txt = st = stored = web = webrec = 0
     for f in sorted(os.listdir(d)):
         if not f.endswith('.json') or f in data_audit.SKIP: continue
         try: e = _load(root, os.path.join(d, f))
@@ -332,7 +332,7 @@ def record_counts(root, tab, stage='main'):
         if not isinstance(e, dict) or 'nodes' not in e or (e.get('stage') == 'pilot') != (stage == 'pilot'): continue
         n += 1; r = recs.get(e.get('id')) or {}
         if (e.get('textFrom') or {}).get('rule') and day(e.get('textFrom')): txt += 1
-        if e.get('story'): st += 1; stored += bool((r.get('story') or {}).get('at'))
+        if e.get('story'): st += 1; stored += admission.story_sourced(r.get('story'))
         webrec += bool((r.get('web') or {}).get('at'))
     import validate_data; gaps = len(validate_data.base_node_gaps(root))
     out += [('Places with all four base nodes (sunlight, rainfall, soil, decomposers)', n - gaps, n, 'Places', 'Every place has its base nodes'),
