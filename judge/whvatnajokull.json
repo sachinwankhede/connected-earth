@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source material and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Vatnajökull National Park in Iceland covers 14,967 km2, making it Europe's second largest national park. Established on June 7, 2008, and inscribed as a World Heritage Site on July 5, 2019, it encompasses the vast Vatnajökull glacier and features a landscape shaped by rivers, glacial ice, and volcanic and geothermal activity.",
+ "matters": "Areas near the glacier and around Snæfell provide an important habitat for reindeer and pink-footed geese. The park aims to preserve unimpaired natural beauty for future generations.",
+ "id": "whvatnajokull",
+ "name": "Vatnajökull National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7889,
+  "candidatesTokenCount": 37,
+  "totalTokenCount": 7926,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7889
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T02:19:51+00:00"
+}

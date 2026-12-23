@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Natural System of Wrangel Island Reserve is in Chukotka, Russia, with an area of 7,600 km2. It is roughly the size of Crete and features a central belt of low-relief mountains. The island was home to the last surviving population of woolly mammoths.",
+ "matters": "It serves as a vital breeding ground for polar bears with the highest density of dens in the world. The reserve also protects diverse Arctic plants and numerous seabird colonies.",
+ "id": "whwrangel",
+ "name": "Natural System of Wrangel Island Reserve",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7443,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 7488,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7443
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T02:20:54+00:00"
+}

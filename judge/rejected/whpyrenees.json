@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the area is a \"polar and mountain area\"."
+ ],
+ "reason": "The source text identifies the place as 'Polar & mountain' in a technical file, but describing a Pyrenean site as 'polar' is confusing and factually misleading for children, as it is a temperate mountain region.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Pyrénées - Mont Perdu is situated in France and Spain. It is a polar and mountain area featuring high mountain topography, limestone formations, and deep canyons carved by repeated glaciations. Animals such as the Pyrenean chamois and alpine marmot live in this region.",
+ "matters": "The park was included in the cross-border Pyrénées - Mont Perdu World Heritage Site because of its spectacular geologic landforms. It protects high mountain topography and shelters various species of raptors and mammals.",
+ "id": "whpyrenees",
+ "name": "Pyrénées - Mont Perdu",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5608,
+  "candidatesTokenCount": 89,
+  "totalTokenCount": 5697,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5608
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T02:16:57+00:00",
+ "rejected": "The text claims the area is a \"polar and mountain area\"."
+}

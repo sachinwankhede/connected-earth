@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source material and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The Ogasawara Islands are a Japanese archipelago of over 30 subtropical and tropical islands located in Japan. The group as a whole has a total area of 84 square kilometers. Because of their isolation, many of their animals and plants have undergone unique evolutionary processes.",
+ "matters": "They were named a Natural World Heritage Site in 2011 and are home to endemic species like the Bonin flying fox, which lives in subtropical forests.",
+ "id": "whogasawara",
+ "name": "Ogasawara Islands",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7334,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 7379,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7334
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T02:15:53+00:00"
+}

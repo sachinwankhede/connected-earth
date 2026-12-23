@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Chippewa Moraine State Recreation Area is located in northwestern Chippewa County, Wisconsin, United States. It preserves numerous glacial landforms and is largely undeveloped.",
+ "matters": "The abundance and quality of its geological features led to its inclusion in the Ice Age National Scientific Reserve. The Ice Age National Scenic Trail passes through the park.",
+ "id": "wichippewamoraine",
+ "name": "Chippewa Moraine State Recreation Area",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1280,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1325,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1280
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T02:22:12+00:00"
+}

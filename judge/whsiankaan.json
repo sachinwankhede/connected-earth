@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, supported by the source material, and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Sian Ka'an Biosphere Reserve is located in Quintana Roo, Mexico. Established in 1986 and named a UNESCO World Heritage Site in 1987, it covers 5,280 square kilometers. Part of the reserve is on land and part is in the Caribbean Sea, including a section of coral reef.",
+ "matters": "It is part of the Mesoamerican Barrier Reef System, which is the second-longest reef system in the world. The reserve also supports threatened, endangered, and migratory species through conservation projects.",
+ "id": "whsiankaan",
+ "name": "Sian Ka'an Biosphere Reserve",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6135,
+  "candidatesTokenCount": 36,
+  "totalTokenCount": 6171,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6135
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T02:17:28+00:00"
+}

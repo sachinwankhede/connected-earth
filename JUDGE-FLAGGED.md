@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-958 passed, 130 flagged. Read only these; the judge flags or passes and never edits.
+981 passed, 132 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -1301,4 +1301,24 @@ Judge: The Laponian Area is a larger UNESCO World Heritage site that includes Sa
 Story: Sarek National Park is located in the Jokkmokk Municipality, Lapland in northern Sweden, and was established in 1909. The park covers an area of 1,977 square kilometres and is among the oldest national parks in Europe. It is the most mountainous region in Sweden, featuring about 100 glaciers and six peaks over 2,000 metres.
 
 Why: The park is adjacent to Padjelanta and Stora Sjöfallet national parks, forming a combined protected area of approximately 5,500 square kilometres. It also provides a remote alpine habitat for various arctic and mountain species such as reindeer and wolverines.
+
+## Pyrénées - Mont Perdu (`whpyrenees`)
+
+Problems: The text claims the area is a "polar and mountain area".
+
+Judge: The source text identifies the place as 'Polar & mountain' in a technical file, but describing a Pyrenean site as 'polar' is confusing and factually misleading for children, as it is a temperate mountain region. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Pyrénées - Mont Perdu is situated in France and Spain. It is a polar and mountain area featuring high mountain topography, limestone formations, and deep canyons carved by repeated glaciations. Animals such as the Pyrenean chamois and alpine marmot live in this region.
+
+Why: The park was included in the cross-border Pyrénées - Mont Perdu World Heritage Site because of its spectacular geologic landforms. It protects high mountain topography and shelters various species of raptors and mammals.
+
+## Whale Sanctuary of El Vizcaíno (`whvizcaino`)
+
+Problems: The text claims the sanctuary is an important habitat for harbor seals, California sea lions, northern elephant seals, blue whales, and four species of endangered marine turtles.; The text claims the sanctuary is an important refuge for waterfowl in the winter.
+
+Judge: The source text attributes these specific species and the waterfowl refuge status to the Ojo de Liebre Lagoon, which is a site within the reserve, rather than the entire Whale Sanctuary of El Vizcaíno as a whole. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: The Whale Sanctuary of El Vizcaíno is located in Baja California Sur, Mexico, and covers an area of over 24,930 square kilometers. Created in 1988, it is the largest wildlife refuge in Mexico. The sanctuary serves as an important habitat for reproducing and wintering gray whales.
+
+Why: It is an important habitat for reproducing and wintering gray whales, harbor seals, California sea lions, northern elephant seals, blue whales, and four species of endangered marine turtles. It also serves as an important refuge for waterfowl in the winter.
 

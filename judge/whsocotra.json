@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Socotra is a Yemeni island in the Indian Ocean situated between the Gulf of Aden, the Guardafui Channel and the Arabian Sea. The island measures 132 km in length and 42 km across at its widest, and it is unusual in hosting a large number of species that are endemic.",
+ "matters": "About a third of its plant life is found nowhere else on Earth, and the archipelago lies within the Horn of Africa biodiversity hotspot.",
+ "id": "whsocotra",
+ "name": "Socotra Archipelago",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7312,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 7357,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7312
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T02:18:00+00:00"
+}

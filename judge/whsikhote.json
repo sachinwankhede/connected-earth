@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate based on the provided source material and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Central Sikhote-Alin is a forest region in Primorsky Krai, Russia. Founded on February 10, 1935, the zapovednik covers 401,428 ha. It protects a population of the sable and the endangered Siberian tiger.",
+ "matters": "The region is placed on the World Heritage List for its importance to the survival of endangered species such as the Amur tiger.",
+ "id": "whsikhote",
+ "name": "Central Sikhote-Alin",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5401,
+  "candidatesTokenCount": 44,
+  "totalTokenCount": 5445,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5401
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T02:17:45+00:00"
+}

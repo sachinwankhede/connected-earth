@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Buckhorn State Park is a 6,990-acre Wisconsin state park southeast of Necedah. It occupies a peninsula on Castle Rock Lake, a reservoir formed at the confluence of the Wisconsin and Yellow rivers.",
+ "matters": "A portion of the park is preserved as Buckhorn Barrens, part of the Wisconsin State Natural Areas Program. Land purchases made between 1974 and 2009 aim to allow the land to return to a natural state.",
+ "id": "wibuckhorn",
+ "name": "Buckhorn State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1752,
+  "candidatesTokenCount": 38,
+  "totalTokenCount": 1790,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1752
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T02:21:56+00:00"
+}

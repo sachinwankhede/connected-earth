@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, supported by the source, and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Big Bay State Park is a state park of Wisconsin, United States, on Madeline Island, the largest of 22 Apostle Islands in Lake Superior. The 2,350-acre park has picturesque sandstone bluffs and caves and a 1.5-mile-long sand beach.",
+ "matters": "It encloses unique habitat types including lakeside dunes, sphagnum bogs, and old-growth forest. Bald eagles return annually to the park to nest and rear offspring.",
+ "id": "wibigbay",
+ "name": "Big Bay State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1729,
+  "candidatesTokenCount": 35,
+  "totalTokenCount": 1764,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1729
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T02:21:41+00:00"
+}

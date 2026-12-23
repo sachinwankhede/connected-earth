@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source material and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Shiretoko National Park covers most of the Shiretoko Peninsula on the island of Hokkaido, Japan. The 70 kilometres long peninsula is best known as the home of Japan's largest population of brown bears and features temperate and subalpine mixed forests.",
+ "matters": "In 2005, UNESCO designated the area a World Heritage Site in recognition of the peninsula being the southernmost point where sea ice usually forms in the Northern Hemisphere.",
+ "id": "whshiretoko",
+ "name": "Shiretoko",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6241,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 6286,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6241
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T02:17:12+00:00"
+}
