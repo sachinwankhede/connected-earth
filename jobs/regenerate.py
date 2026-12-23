@@ -195,6 +195,14 @@ def _recs(w):   # the place input records, read once per writer
 
 
 def promote(w, place, changes):
+    """`_promoted`, and a place that moves to main takes the base nodes it lacks with it: main has none without them (N7, owner 23 Dec, Yellowstone)."""
+    out = _promoted(w, place, changes)
+    if out.get('stage') != 'main': return out
+    full = dict(place, **out); bn, br = base_nodes(full, getattr(w, 'tab', {}))
+    return dict(out, nodes=list(full['nodes']) + bn, raw=list(full.get('raw') or []) + br) if bn else out
+
+
+def _promoted(w, place, changes):
     """`changes` plus `stage: main` when the place is pilot and, with the changes, has no missing data (the floors) and no bad data: the missing part is gathered, so it moves to main (owner 8 Dec 2026). The place writer checks it again."""
     if place.get('stage') != 'pilot': return changes
     full = dict(place, **changes)
