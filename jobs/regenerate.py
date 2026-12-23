@@ -459,9 +459,20 @@ def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None, 
                 r = w.update(pid, {'sources': dated}, dry=dry)
                 out.append({'id': pid, 'status': r['status'], 'added': [], 'dated': True, 'reason': r.get('reason'), 'errors': r.get('errors')}); continue
             out.append(dict({'id': pid, 'status': 'unchanged', 'reason': 'no new species with a sourced link'}, **({'missing': miss} if miss else {}))); continue
-        changes = promote(w, p, dict({'nodes': nodes, 'raw': raw, 'ev': ev}, **({'sources': dated} if dated else {})))
-        r = w.update(pid, changes, dry=dry, area='search')
-        if r['status'] == 'updated' and added and not dry:   # the species just added carry `search`: give them a GBIF record now (a species with none keeps `search` and is listed)
+        unpromoted = dict({'nodes': nodes, 'raw': raw, 'ev': ev}, **({'sources': dated} if dated else {}))
+        changes = promote(w, p, unpromoted)
+        area = 'search'
+        if changes.get('stage') == 'main' and p.get('stage') == 'pilot':   # a place enters main only with a record for every species, so the new ones get theirs before the write, not after it (owner 23 Dec, Yellowstone)
+            import place_inputs
+            old = set(place_inputs.species_of(p, _sp_rows(root))); got = {}
+            new = set(place_inputs.species_of(dict(p, nodes=changes.get('nodes') or nodes), _sp_rows(root))) - old
+            if new:
+                try: got = (evidence or gbif_evidence)(dict(p, nodes=changes.get('nodes') or nodes), rings, root, km=(want if isinstance(want, float) else 6.0), have=old)[0]
+                except Exception as ex: evs.setdefault(pid, {})['upgrade_error'] = str(ex)
+                if new <= set(got): area = {s: got[s] for s in new}
+                else: changes = unpromoted   # a new species has no record: the place stays in pilot, with every node
+        r = w.update(pid, changes, dry=dry, area=area)
+        if r['status'] == 'updated' and added and not dry and area == 'search':   # the species just added carry `search`: give them a GBIF record now (a species with none keeps `search` and is listed)
             try: evs.setdefault(pid, {})['upgraded'] = evidence_only(dict(p, nodes=nodes), rings, root, dry, evidence)['recorded']
             except Exception as ex: evs.setdefault(pid, {})['upgrade_error'] = str(ex)
         out.append({'id': pid, 'status': r['status'], 'added': added, **({'cd_links': len(cd_raw)} if cd_raw else {}), **({'promoted': True} if changes.get('stage') == 'main' else {}), 'reason': r.get('reason'), 'errors': r.get('errors'), **({'missing': miss} if miss else {})})
