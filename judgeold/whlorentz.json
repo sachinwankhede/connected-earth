@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information in the source text and are written in a tone appropriate for children.",
+ "story": "Lorentz National Park is an Indonesian national park located in the southwest of western New Guinea. Covering 25,056 km2, it is the largest national park in Southeast Asia and was declared a World Heritage Site by UNESCO in 1999.",
+ "matters": "It is one of the most ecologically diverse national parks in the world, containing a full altitudinal array of ecosystems from marine areas and mangroves to equatorial glaciers.",
+ "page": "Lorentz National Park",
+ "id": "whlorentz",
+ "name": "Lorentz National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1697,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1742,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1697
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:45:46+00:00"
+}

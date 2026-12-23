@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information in the source text and are written in a tone appropriate for children.",
+ "story": "Hirkan National Park covers 40,358 hectares in the Talysh region of Azerbaijan. Established in 2004 and enlarged in 2008, the park is 99% covered by forests in a mountainous region and protects humid subtropical and temperate forests.",
+ "matters": "The park belongs to the Caspian Hyrcanian mixed forests ecoregion and shelters many endemic plant and animal species, including the Caucasian leopard.",
+ "page": "Hirkan National Park",
+ "id": "xazer",
+ "name": "Hirkan National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1802,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1847,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1802
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:56:35+00:00"
+}

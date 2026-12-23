@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and use language appropriate for a children's nature atlas.",
+ "story": "Tubbataha Reef sits in the middle of the Sulu Sea, Philippines. Two large atolls and the smaller Jessie Beazley Reef cover 97,030 hectares, 150 km southeast of Puerto Princesa. UNESCO listed it in December 1993.",
+ "matters": "It is a pristine coral reef with a 100-m perpendicular wall and a very high density of marine species. The North Islet nests birds and marine turtles.",
+ "page": "Tubbataha Reefs Natural Park",
+ "id": "whtubbataha",
+ "name": "Tubbataha Reefs Natural Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3582,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 3630,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3582
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:52:28+00:00"
+}

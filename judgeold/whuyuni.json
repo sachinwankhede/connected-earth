@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in an appropriate tone for a children's atlas.",
+ "story": "Eduardo Avaroa Andean Fauna National Reserve covers 714,745 hectares of southwestern Bolivia, featuring mountainous, desert-like landscapes and high-altitude lakes. Established in December 1973, it is home to vicuñas, pumas, and three flamingo species.",
+ "matters": "The reserve protects an extreme environment and species adapted to high altitudes, serving as an important habitat for birds and part of the larger Los Lípez Ramsar site.",
+ "page": "Eduardo Avaroa Andean Fauna National Reserve",
+ "id": "whuyuni",
+ "name": "Eduardo Avaroa Andean Fauna National Reserve",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3068,
+  "candidatesTokenCount": 49,
+  "totalTokenCount": 3117,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3068
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:53:04+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "story": "Phong Nha–Kẻ Bàng National Park in central Vietnam protects one of the world's two largest karst regions, with 300 caves and grottoes. A 2009 survey put the discovered cave length at about 126 km. The park borders Hin Namno National Park in Laos.",
+ "matters": "Sơn Đoòng Cave was found in that 2009 survey. The limestone forest shelters the threatened Hatinh langur, found primarily in Quảng Bình Province.",
+ "page": "Phong Nha-Kẻ Bàng National Park",
+ "id": "whphongnha",
+ "name": "Phong Nha-Kẻ Bàng National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7878,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 7923,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7878
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:48:03+00:00"
+}

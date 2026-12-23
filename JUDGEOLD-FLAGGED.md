@@ -1,6 +1,6 @@
 # Older stories flagged by the judge
 
-185 passed, 66 flagged.
+224 passed, 77 flagged.
 
 ## Frank Jackson State Park (`alfrankjackson`)
 
@@ -572,6 +572,26 @@ Story: Mana Pools National Park in northern Zimbabwe covers 2,196 km² of the lo
 
 Why: As the lakes dry up, large animals gather in search of water, making it one of Africa's most renowned game-viewing regions. More than 350 bird species have been recorded.
 
+## Manú National Park (`whmanu`)
+
+Problems: The source text does not mention the specific names of the native peoples listed in the WHY IT MATTERS text.
+
+Source page: Manú National Park
+
+Story: Manú National Park is a national park and biosphere reserve located in the regions of Madre de Dios and Cusco in Peru. Established on 29 May 1973, it covers an area of 1,716,295.22 hectares. It protects lowland rainforests, cloud forests and Andean grasslands.
+
+Why: It protects a diverse number of ecosystems and provides a home for native communities and native peoples living in voluntary isolation, including the Yora, Mashco-Piro, Matsiguenka, Harakmbut and Yine.
+
+## Mount Kenya National Park/Natural Forest (`whmountkenya`)
+
+Problems: The claim that the mountain 'stood 7,000 m high before glaciation' is incorrect as the source states it was 7,000 m high before glaciation, but the glaciation itself is what eroded it to its current state, and the text implies it was a volcano that stood that high, whereas the source clarifies it was a stratovolcano that was potentially up to 7,000 m high.
+
+Source page: Mount Kenya
+
+Story: Mount Kenya, 16.5 km south of the equator, is Africa's second highest mountain. Its peaks are Batian at 5,199 m, Nelion at 5,188 m and Point Lenana at 4,985 m. The national park was gazetted in 1949 and became a World Heritage Site in 1997.
+
+Why: It is a volcano that stood 7,000 m high before glaciation, and an ice cap covered it for thousands of years. The park is a primary water tower for the region.
+
 ## Ngorongoro Conservation Area (`whngorongoro`)
 
 Problems: The text claims the conservation area is part of the Great Migration range of millions of wildebeest, zebras and gazelles, but the source text specifies the migration involves 1.7 million wildebeest, 260,000 zebra, and 470,000 gazelles.
@@ -581,6 +601,16 @@ Source page: Ngorongoro Conservation Area
 Story: Ngorongoro Crater in Tanzania is 610 metres deep, and its floor covers 260 square kilometres. It formed when a volcano collapsed two to three million years ago. The conservation area is part of the Great Migration range of millions of wildebeest, zebras and gazelles.
 
 Why: Fossils at Olduvai Gorge show hominids have lived here for at least 1.75 million years. The Serengeti and Kenya's Maasai Mara share the Great Migration.
+
+## Sichuan Giant Panda Sanctuaries (`whpanda`)
+
+Problems: The STORY states the sanctuaries cover 'seven nature reserves' while the SOURCE TEXT lists eight.
+
+Source page: Sichuan Giant Panda Sanctuaries
+
+Story: The Sichuan Giant Panda Sanctuaries cover 9,245 km² of the Qionglai and Jiajin Mountains in southwest China, in nature reserves and scenic parks. They were listed as a World Heritage Site in 2006.
+
+Why: The site is home to more than 30% of the world's giant pandas. Outside the tropical rainforests, it is among the botanically richest sites in the world, with 5,000 to 6,000 plant species.
 
 ## Plitvice Lakes National Park (`whplitvice`)
 
@@ -602,6 +632,36 @@ Story: The Putorana Plateau is a mountainous area in Russia located in Krasnoyar
 
 Why: The reserve was set up to protect the world's largest herd of wild reindeer as well as snow sheep. It contains complete subarctic and arctic ecosystems in an isolated mountain range.
 
+## Royal Manas National Park (`whroyalmanas`)
+
+Problems: Across the border, Manas is known for rare wildlife such as the golden langur and pygmy hog.
+
+Source page: Royal Manas National Park
+
+Story: Royal Manas National Park is Bhutan's oldest national park, at 1,057 km². The government calls it the conservation showpiece of the Kingdom. It directly abuts Manas National Park in Assam, India, a World Heritage Site.
+
+Why: Habitats range from lowland tropical forest to permanent ice fields. Across the border, Manas is known for rare wildlife such as the golden langur and pygmy hog.
+
+## Central Sikhote-Alin (`whsikhote`)
+
+Problems: Central Sikhote-Alin is a forest region in Primorsky Krai, Russia.
+
+Source page: Sikhote-Alin Nature Reserve
+
+Story: Central Sikhote-Alin is a forest region in Primorsky Krai, Russia. Founded on February 10, 1935, the zapovednik covers 401,428 ha. It protects a population of the sable and the endangered Siberian tiger.
+
+Why: The region is placed on the World Heritage List for its importance to the survival of endangered species such as the Amur tiger.
+
+## Socotra Archipelago (`whsocotra`)
+
+Problems: The source text states the island is 125 km long and 45 km wide, while the story claims 132 km in length and 42 km across.
+
+Source page: Socotra
+
+Story: Socotra is a Yemeni island in the Indian Ocean situated between the Gulf of Aden, the Guardafui Channel and the Arabian Sea. The island measures 132 km in length and 42 km across at its widest, and it is unusual in hosting a large number of species that are endemic.
+
+Why: About a third of its plant life is found nowhere else on Earth, and the archipelago lies within the Horn of Africa biodiversity hotspot.
+
 ## Torres del Paine National Park (`whtorres`)
 
 Problems: The text states the granite peaks rise 2,500 metres above sea level, but the source text specifies the highest mountain of the group, Paine Grande, is 2,884 metres.
@@ -622,6 +682,36 @@ Story: Ujung Kulon National Park covers the westernmost tip of Java, 1,056.95 km
 
 Why: It is also cited for the Javan rhinoceros, the most threatened rhino species. The Javan rhino is critically endangered and one of five rhino species left.
 
+## Virunga National Park (`whvirunga`)
+
+Problems: The text claims 'More than 3,000 species are recorded', while the source text states 'More than 3,000 faunal and floral species have been recorded'.
+
+Source page: Virunga National Park
+
+Story: Virunga National Park, created in 1925, covers 7,800 km² in eastern DR Congo. It rises from 680 m in the Semliki valley to 5,109 m in the Rwenzori Mountains, and holds two active volcanoes, Nyiragongo and Nyamuragira.
+
+Why: More than 3,000 species are recorded, over 300 endemic to the Albertine Rift, including the eastern gorilla. It has been on the World Heritage in Danger list since 1994 because of civil unrest and increased human presence.
+
+## Whale Sanctuary of El Vizcaíno (`whvizcaino`)
+
+Problems: The source text does not mention harbor seals or blue whales.
+
+Source page: El Vizcaíno Biosphere Reserve
+
+Story: The Whale Sanctuary of El Vizcaíno is located in Baja California Sur, Mexico, and covers an area of over 24,930 square kilometers. Created in 1988, it is the largest wildlife refuge in Mexico. The sanctuary serves as an important habitat for reproducing and wintering gray whales.
+
+Why: It is an important habitat for reproducing and wintering gray whales, harbor seals, California sea lions, northern elephant seals, blue whales, and four species of endangered marine turtles. It also serves as an important refuge for waterfowl in the winter.
+
+## Yakushima (`whyakushima`)
+
+Problems: The text claims the national park was 'Established in 1964' and 'covers 325.53 square kilometres'.
+
+Source page: Yakushima
+
+Story: Yakushima is a forest in Kagoshima, Japan, where 42 percent of the island is within the borders of the Yakushima National Park. Established in 1964, the national park covers 325.53 square kilometres and includes mountains and marine areas. It features ancient cedar trees called Yakusugi and is home to the Yakushima macaque.
+
+Why: Yakushima is the largest nesting ground for the endangered loggerhead sea turtle in the North Pacific, and its ancient forest has been a natural World Heritage Site since 1993.
+
 ## Zapata Swamp (`xcuba`)
 
 Problems: The text states the Ciénaga de Zapata Biosphere Reserve is over 4,000 km2, but the source text states it is over 6,000 km2.
@@ -631,6 +721,26 @@ Source page: Zapata Swamp
 Story: The Zapata Swamp is located on the Zapata Peninsula in the southern Matanzas Province of Cuba, less than 150 kilometres southeast of Havana. Spanning over 4,000 km2, it is home to over 900 plant species, 175 bird species, 31 reptile species, and the endemic Cuban crocodile.
 
 Why: It is the best preserved wetland in all of the Antilles and is part of the larger Ciénaga de Zapata Biosphere Reserve, which is the largest protected area in Cuba and the Caribbean.
+
+## Lake Abbe (`xdjibouti`)
+
+Problems: The lake is part of a chain of six connected lakes and belongs to the wetland ecosystem of Djibouti
+
+Source page: Lake Abbe
+
+Story: Lake Abbe is a salt lake lying on the Ethiopia-Djibouti border. It is the ultimate destination of the Awash River, at the center of the Afar Depression, and is known for its flamingos and steam-spewing limestone chimneys.
+
+Why: The lake is part of a chain of six connected lakes and belongs to the wetland ecosystem of Djibouti, which includes large lakes and salt pans.
+
+## Monte Alén National Park (`xeqguinea`)
+
+Problems: established in 1990
+
+Source page: Monte Alén National Park
+
+Story: Monte Al&eacute;n National Park is located near the center of Equatorial Guinea and was established in 1990. Covering an area of 2,000 km2, it is the country's largest national park. The park features the goliath frog, which is the biggest frog in the world.
+
+Why: The park supports significant populations of many bird species and includes 105 mammal species such as gorillas and chimpanzees.
 
 ## Peneda-Gerês National Park (`xportugal`)
 

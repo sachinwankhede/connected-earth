@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims 'More than 3,000 species are recorded', while the source text states 'More than 3,000 faunal and floral species have been recorded'."
+ ],
+ "reason": "The text omits the distinction between faunal and floral species, which is a significant scientific clarification provided in the source text.",
+ "story": "Virunga National Park, created in 1925, covers 7,800 km² in eastern DR Congo. It rises from 680 m in the Semliki valley to 5,109 m in the Rwenzori Mountains, and holds two active volcanoes, Nyiragongo and Nyamuragira.",
+ "matters": "More than 3,000 species are recorded, over 300 endemic to the Albertine Rift, including the eastern gorilla. It has been on the World Heritage in Danger list since 1994 because of civil unrest and increased human presence.",
+ "page": "Virunga National Park",
+ "id": "whvirunga",
+ "name": "Virunga National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5501,
+  "candidatesTokenCount": 94,
+  "totalTokenCount": 5595,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5501
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:54:27+00:00",
+ "rejected": "The text claims 'More than 3,000 species are recorded', while the source text states 'More than 3,000 faunal and floral species have been recorded'."
+}

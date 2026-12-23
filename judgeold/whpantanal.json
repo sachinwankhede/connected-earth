@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "story": "The Pantanal is the world's largest tropical wetland and flooded grassland. About 80% of its floodplains go under water in the rainy season. It holds one of the largest jaguar populations on Earth, plus capybara and yacare caiman. A 1996 count put caimans at 10 million.",
+ "matters": "It shelters migratory birds, nursery grounds for aquatic life, and refuges for yacare caiman, deer and jaguars. It has 463 bird species and 269 fish species.",
+ "page": "Pantanal",
+ "id": "whpantanal",
+ "name": "Pantanal Conservation Area",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3606,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3651,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3606
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:47:47+00:00"
+}

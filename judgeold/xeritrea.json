@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for a children's nature atlas.",
+ "story": "The Dahlak Archipelago is an Eritrean island group located in the Red Sea, measuring around 643 square km. It consists of two larger and 124 smaller islands, with coral reefs, shoals, and mangroves supporting dolphins, dugongs, sharks, turtles, seabirds, and waders.",
+ "matters": "The archipelago has been designated an Important Bird Area because it supports significant populations of spotted sandgrouse, white-eyed gulls, lesser crested terns, lesser kestrels, sooty falcons, greater hoopoe-larks, blackstarts, and cinereous buntings.",
+ "page": "Dahlak Archipelago",
+ "id": "xeritrea",
+ "name": "Dahlak Archipelago",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1825,
+  "candidatesTokenCount": 51,
+  "totalTokenCount": 1876,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1825
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:07:03+00:00"
+}

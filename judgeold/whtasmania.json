@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for a children's nature atlas.",
+ "story": "The Tasmanian Wilderness World Heritage Area is located in Tasmania, Australia. Covering 15,800 km2, it is one of the largest conservation areas in Australia and one of the last expanses of temperate wilderness in the world.",
+ "matters": "It is home to unique fauna like the Tasmanian devil and includes extensive temperate rainforests, supporting high plant diversity and ancient species.",
+ "page": "Tasmanian Wilderness",
+ "id": "whtasmania",
+ "name": "Tasmanian Wilderness World Heritage Area",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4043,
+  "candidatesTokenCount": 50,
+  "totalTokenCount": 4093,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4043
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:51:56+00:00"
+}

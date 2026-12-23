@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The STORY states the sanctuaries cover 'seven nature reserves' while the SOURCE TEXT lists eight."
+ ],
+ "reason": "The text contains a factual error regarding the number of nature reserves compared to the provided source data.",
+ "story": "The Sichuan Giant Panda Sanctuaries cover 9,245 km² of the Qionglai and Jiajin Mountains in southwest China, in nature reserves and scenic parks. They were listed as a World Heritage Site in 2006.",
+ "matters": "The site is home to more than 30% of the world's giant pandas. Outside the tropical rainforests, it is among the botanically richest sites in the world, with 5,000 to 6,000 plant species.",
+ "page": "Sichuan Giant Panda Sanctuaries",
+ "id": "whpanda",
+ "name": "Sichuan Giant Panda Sanctuaries",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 966,
+  "candidatesTokenCount": 67,
+  "totalTokenCount": 1033,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 966
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:47:29+00:00",
+ "rejected": "The STORY states the sanctuaries cover 'seven nature reserves' while the SOURCE TEXT lists eight."
+}

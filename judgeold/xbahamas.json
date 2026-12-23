@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "story": "The Exuma Cays Land and Sea Park is a protected area in the Exuma Cays of the Bahamas. Established in 1958, it extends from Shroud Cay in the north to Bell Cay in the south. Its headquarters are on Warderick Wells.",
+ "matters": "All fishing is prohibited within the boundaries of the park, making it a protected replenishment zone. This helps marine species reach adulthood and restock areas outside the park.",
+ "page": "Exuma Cays Land and Sea Park",
+ "id": "xbahamas",
+ "name": "Exuma Cays Land and Sea Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1181,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1226,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1181
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:56:55+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information in the source text and are written in a tone appropriate for children.",
+ "story": "Los Haitises National Park is located on the remote northeast coast of the Dominican Republic and was established in 1976. It features a limestone karst plateau with conical hills, sinkholes, caverns, and a large area of mangrove forest.",
+ "matters": "The park contains a great diversity of mammals and birds, including rare species endemic to the island. It holds the largest population in the world of the endemic Ridgway's hawk.",
+ "page": "Los Haitises National Park",
+ "id": "xdomrep",
+ "name": "Los Haitises National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1713,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1758,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1713
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:01:48+00:00"
+}

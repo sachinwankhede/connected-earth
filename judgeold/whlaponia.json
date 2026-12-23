@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for a children's nature atlas.",
+ "story": "Sarek National Park is located in the Jokkmokk Municipality, Lapland in northern Sweden, and was established in 1909. The park covers an area of 1,977 square kilometres and is among the oldest national parks in Europe. It is the most mountainous region in Sweden, featuring about 100 glaciers and six peaks over 2,000 metres.",
+ "matters": "The park is adjacent to Padjelanta and Stora Sjöfallet national parks, forming a combined protected area of approximately 5,500 square kilometres. It also provides a remote alpine habitat for various arctic and mountain species such as reindeer and wolverines.",
+ "page": "Sarek National Park",
+ "id": "whlaponia",
+ "name": "Laponian Area",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7547,
+  "candidatesTokenCount": 50,
+  "totalTokenCount": 7597,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7547
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:44:49+00:00"
+}

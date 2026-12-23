@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information in the source text and are written in a tone appropriate for children.",
+ "story": "Kinabalu Park in Sabah, Malaysian Borneo surrounds Mount Kinabalu, at 4,095.2 metres the highest mountain on Borneo. Established in 1964, it became Malaysia's first World Heritage Site in December 2000.",
+ "matters": "It holds more than 4,500 species of plants and animals. UNESCO identifies it as a Centre of Plant Diversity for Southeast Asia, with at least half of Borneo's plant species.",
+ "page": "Kinabalu National Park",
+ "id": "whkinabalu",
+ "name": "Kinabalu Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1337,
+  "candidatesTokenCount": 37,
+  "totalTokenCount": 1374,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1337
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:44:33+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, supported by the source, and written in a tone appropriate for children.",
+ "story": "Simien Mountains National Park in northern Ethiopia is the country's largest, covering the highest parts of the range including Ras Dashan, Ethiopia's highest point. It was established in 1969.",
+ "matters": "It shelters the endangered Ethiopian wolf and walia ibex, a wild goat found nowhere else, along with gelada. People have lived and farmed in the Simien region for at least 2,000 years.",
+ "page": "Semien Mountains National Park",
+ "id": "whsimien",
+ "name": "Simien Mountains National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2085,
+  "candidatesTokenCount": 43,
+  "totalTokenCount": 2128,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2085
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:50:52+00:00"
+}

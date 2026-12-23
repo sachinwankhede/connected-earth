@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the source material and are written in an appropriate tone for children.",
+ "story": "El Imposible National Park is a tropical forest and protected area in western El Salvador. Established on January 1, 1989, it covers 38.20 km² within the Apaneca llamatepec mountain range, and supports wildlife including pumas, oncillas, wild boars, king hawks and black-crested eagles.",
+ "matters": "The park encompasses eight rivers that contribute to the watershed of Barra de Santiago and the coastal mangrove forests. In 1992, it was included on UNESCO's World Heritage Tentative List.",
+ "page": "El Imposible National Park",
+ "id": "xelsalvador",
+ "name": "El Imposible National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 601,
+  "candidatesTokenCount": 33,
+  "totalTokenCount": 634,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 601
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:02:39+00:00"
+}

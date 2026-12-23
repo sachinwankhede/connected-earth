@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "established in 1990"
+ ],
+ "reason": "The source text states the park was declared a national park in 2000, contradicting the 1990 date provided in the story.",
+ "story": "Monte Al&eacute;n National Park is located near the center of Equatorial Guinea and was established in 1990. Covering an area of 2,000 km2, it is the country's largest national park. The park features the goliath frog, which is the biggest frog in the world.",
+ "matters": "The park supports significant populations of many bird species and includes 105 mammal species such as gorillas and chimpanzees.",
+ "page": "Monte Alén National Park",
+ "id": "xeqguinea",
+ "name": "Monte Alén National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1366,
+  "candidatesTokenCount": 69,
+  "totalTokenCount": 1435,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1366
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:06:07+00:00",
+ "rejected": "established in 1990"
+}

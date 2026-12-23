@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "story": "Ulu Temburong National Park is the first national park to be established in Brunei, protected since 1991. Covering 550 square kilometres in eastern Brunei, the park contains unspoiled jungle and is known as the Green Jewel of Brunei.",
+ "matters": "It is an important ecotourism centre and part of the Heart of Borneo international conservation agreement, supporting forest habitats and threatened bird species.",
+ "page": "Ulu Temburong National Park",
+ "id": "xbrunei",
+ "name": "Ulu Temburong National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1901,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1946,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1901
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:59:35+00:00"
+}

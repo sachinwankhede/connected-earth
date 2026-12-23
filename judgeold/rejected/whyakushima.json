@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the national park was 'Established in 1964' and 'covers 325.53 square kilometres'."
+ ],
+ "reason": "The provided source text does not contain information regarding the establishment date or the specific area size of the Yakushima National Park.",
+ "story": "Yakushima is a forest in Kagoshima, Japan, where 42 percent of the island is within the borders of the Yakushima National Park. Established in 1964, the national park covers 325.53 square kilometres and includes mountains and marine areas. It features ancient cedar trees called Yakusugi and is home to the Yakushima macaque.",
+ "matters": "Yakushima is the largest nesting ground for the endangered loggerhead sea turtle in the North Pacific, and its ancient forest has been a natural World Heritage Site since 1993.",
+ "page": "Yakushima",
+ "id": "whyakushima",
+ "name": "Yakushima",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2517,
+  "candidatesTokenCount": 83,
+  "totalTokenCount": 2600,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2517
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:56:02+00:00",
+ "rejected": "The text claims the national park was 'Established in 1964' and 'covers 325.53 square kilometres'."
+}

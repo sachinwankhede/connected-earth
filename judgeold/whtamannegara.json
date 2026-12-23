@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in an appropriate tone for children.",
+ "story": "Taman Negara in Peninsular Malaysia covers 4,343 km² and is estimated to be more than 130 million years old. It was established in 1938 and 1939 as King George V National Park. Mount Tahan, at 2,187 m, is the peninsula's highest point.",
+ "matters": "It is an important conservation area for endangered Malayan tigers and Asian elephants. It lies on the traditional lands of Orang Asli groups such as the Batek, whose use rights are recognised in law.",
+ "page": "Taman Negara",
+ "id": "whtamannegara",
+ "name": "Taman Negara National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1923,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1968,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1923
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:51:40+00:00"
+}

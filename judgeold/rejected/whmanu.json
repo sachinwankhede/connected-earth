@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The source text does not mention the specific names of the native peoples listed in the WHY IT MATTERS text."
+ ],
+ "reason": "The list of specific native tribes (Yora, Mashco-Piro, etc.) is not present in the provided source text, making it an unsupported claim.",
+ "story": "Manú National Park is a national park and biosphere reserve located in the regions of Madre de Dios and Cusco in Peru. Established on 29 May 1973, it covers an area of 1,716,295.22 hectares. It protects lowland rainforests, cloud forests and Andean grasslands.",
+ "matters": "It protects a diverse number of ecosystems and provides a home for native communities and native peoples living in voluntary isolation, including the Yora, Mashco-Piro, Matsiguenka, Harakmbut and Yine.",
+ "page": "Manú National Park",
+ "id": "whmanu",
+ "name": "Manú National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2074,
+  "candidatesTokenCount": 85,
+  "totalTokenCount": 2159,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2074
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:46:02+00:00",
+ "rejected": "The source text does not mention the specific names of the native peoples listed in the WHY IT MATTERS text."
+}

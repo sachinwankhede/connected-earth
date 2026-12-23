@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and use language appropriate for a children's nature atlas.",
+ "story": "The Wet Tropics of Queensland is about 8,940 km² of very wet forest with the oldest continuously surviving tropical rainforests on Earth. It is 0.1% of Australia's land but holds 50% of its species, including the southern cassowary and the musky rat-kangaroo.",
+ "matters": "Many plants and animals here live nowhere else in the world. The southern cassowary is threatened and is often killed by motor vehicles.",
+ "page": "Wet Tropics of Queensland",
+ "id": "whwettropics",
+ "name": "Wet Tropics of Queensland",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1834,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 1882,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1834
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:55:30+00:00"
+}

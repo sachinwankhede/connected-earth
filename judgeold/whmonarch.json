@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "story": "The Monarch Butterfly Biosphere Reserve is located in Mexico within the Trans-Mexican Volcanic Belt pine-oak forests ecoregion, on the border of Michoacan and State of Mexico. Millions of butterflies arrive in the reserve annually to inhabit oyamel fir forests.",
+ "matters": "The reserve is a World Heritage Site containing most of the overwintering sites of the eastern population of the monarch butterfly, serving to protect the butterfly species and its habitat.",
+ "page": "Monarch Butterfly Biosphere Reserve",
+ "id": "whmonarch",
+ "name": "Monarch Butterfly Biosphere Reserve",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5185,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 5230,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5185
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:46:18+00:00"
+}

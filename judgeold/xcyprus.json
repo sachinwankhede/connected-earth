@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in an appropriate tone for children.",
+ "story": "The Troodos Mountains are the largest mountain range in Cyprus, located roughly in the centre of the island with Mount Olympus as the highest peak. The range covers a third of Cyprus and features many endemic plants and animals.",
+ "matters": "The mountains are home to the endangered Cyprus mouflon, which is the national animal of Cyprus. They also shelter a rich bird population including Bonelli's eagle.",
+ "page": "Troodos Mountains",
+ "id": "xcyprus",
+ "name": "Troodos Mountains",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1381,
+  "candidatesTokenCount": 37,
+  "totalTokenCount": 1418,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1381
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:00:41+00:00"
+}

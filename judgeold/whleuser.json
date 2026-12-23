@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "story": "Gunung Leuser National Park covers 7,927 km² of northern Sumatra, straddling Aceh and North Sumatra. About 40% of it is steep and over 1,500 m high. With two other parks, it forms the Tropical Rainforest Heritage of Sumatra.",
+ "matters": "It is one of the two remaining habitats of the Sumatran orangutan, which is critically endangered and lives only in northern Sumatra. An orangutan sanctuary operates at Bukit Lawang.",
+ "page": "Gunung Leuser National Park",
+ "id": "whleuser",
+ "name": "Gunung Leuser National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2542,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2587,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2542
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:45:13+00:00"
+}

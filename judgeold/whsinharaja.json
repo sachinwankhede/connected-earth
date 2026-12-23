@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "story": "Sinharaja Forest Reserve is the last virgin rainforest left in Sri Lanka, covering 36,000 hectares. Over 60% of its trees are endemic. It is home to 19 of Sri Lanka's 20 endemic birds.",
+ "matters": "Total vegetation density is estimated at 240,000 plants per hectare. Endemic species include the green pit viper and the Sri Lankan birdwing butterfly.",
+ "page": "Sinharaja Forest Reserve",
+ "id": "whsinharaja",
+ "name": "Sinharaja Forest Reserve",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1210,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 1256,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1210
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:51:08+00:00"
+}

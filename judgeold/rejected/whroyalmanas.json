@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "Across the border, Manas is known for rare wildlife such as the golden langur and pygmy hog."
+ ],
+ "reason": "The text implies these species are only found across the border in India, while the source text confirms they are also found within Royal Manas National Park.",
+ "story": "Royal Manas National Park is Bhutan's oldest national park, at 1,057 km². The government calls it the conservation showpiece of the Kingdom. It directly abuts Manas National Park in Assam, India, a World Heritage Site.",
+ "matters": "Habitats range from lowland tropical forest to permanent ice fields. Across the border, Manas is known for rare wildlife such as the golden langur and pygmy hog.",
+ "page": "Royal Manas National Park",
+ "id": "whroyalmanas",
+ "name": "Royal Manas National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 879,
+  "candidatesTokenCount": 68,
+  "totalTokenCount": 947,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 879
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:48:51+00:00",
+ "rejected": "Across the border, Manas is known for rare wildlife such as the golden langur and pygmy hog."
+}

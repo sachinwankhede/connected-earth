@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The claim that the mountain 'stood 7,000 m high before glaciation' is incorrect as the source states it was 7,000 m high before glaciation, but the glaciation itself is what eroded it to its current state, and the text implies it was a volcano that stood that high, whereas the source clarifies it was a stratovolcano that was potentially up to 7,000 m high."
+ ],
+ "reason": "The text misrepresents the geological history by suggesting the mountain stood 7,000m high before glaciation as a definitive fact, whereas the source explains this as a potential height of the original crater before erosion.",
+ "story": "Mount Kenya, 16.5 km south of the equator, is Africa's second highest mountain. Its peaks are Batian at 5,199 m, Nelion at 5,188 m and Point Lenana at 4,985 m. The national park was gazetted in 1949 and became a World Heritage Site in 1997.",
+ "matters": "It is a volcano that stood 7,000 m high before glaciation, and an ice cap covered it for thousands of years. The park is a primary water tower for the region.",
+ "page": "Mount Kenya",
+ "id": "whmountkenya",
+ "name": "Mount Kenya National Park/Natural Forest",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7351,
+  "candidatesTokenCount": 164,
+  "totalTokenCount": 7515,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7351
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:46:34+00:00",
+ "rejected": "The claim that the mountain 'stood 7,000 m high before glaciation' is incorrect as the source states it was 7,000 m high before glaciation, but the glaciation itself is what eroded it to its current state, and the text implies it was a volcano that stood that high, whereas the source clarifies it was a stratovolcano that was potentially up to 7,000 m high."
+}

@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The lake is part of a chain of six connected lakes and belongs to the wetland ecosystem of Djibouti"
+ ],
+ "reason": "The source text states the chain of six lakes includes lakes in Ethiopia, not just Djibouti, making the claim that it belongs to the wetland ecosystem of Djibouti misleading.",
+ "story": "Lake Abbe is a salt lake lying on the Ethiopia-Djibouti border. It is the ultimate destination of the Awash River, at the center of the Afar Depression, and is known for its flamingos and steam-spewing limestone chimneys.",
+ "matters": "The lake is part of a chain of six connected lakes and belongs to the wetland ecosystem of Djibouti, which includes large lakes and salt pans.",
+ "page": "Lake Abbe",
+ "id": "xdjibouti",
+ "name": "Lake Abbe",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 984,
+  "candidatesTokenCount": 68,
+  "totalTokenCount": 1052,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 984
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T12:01:28+00:00",
+ "rejected": "The lake is part of a chain of six connected lakes and belongs to the wetland ecosystem of Djibouti"
+}

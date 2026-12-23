@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and use language appropriate for a general audience.",
+ "story": "Uvs Lake is a highly saline lake, Mongolia's largest by surface area at 3,350 km², lying 759 m above sea level. Its northeastern tip reaches Tuva, Russia. It is what remains of a huge saline sea that once covered a much larger area.",
+ "matters": "Its name comes from a word for the bitter dregs left when making airag, fermented mare milk, a reference to the lake's undrinkable salt water.",
+ "page": "Uvs Lake",
+ "id": "whuvs",
+ "name": "Uvs Nuur Basin",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1612,
+  "candidatesTokenCount": 44,
+  "totalTokenCount": 1656,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1612
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:52:45+00:00"
+}

@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "Central Sikhote-Alin is a forest region in Primorsky Krai, Russia."
+ ],
+ "reason": "The source text identifies the Sikhote-Alin Nature Reserve as being located on the slopes of Central Sikhote-Alin, but does not define Central Sikhote-Alin itself as a forest region.",
+ "story": "Central Sikhote-Alin is a forest region in Primorsky Krai, Russia. Founded on February 10, 1935, the zapovednik covers 401,428 ha. It protects a population of the sable and the endangered Siberian tiger.",
+ "matters": "The region is placed on the World Heritage List for its importance to the survival of endangered species such as the Amur tiger.",
+ "page": "Sikhote-Alin Nature Reserve",
+ "id": "whsikhote",
+ "name": "Central Sikhote-Alin",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 659,
+  "candidatesTokenCount": 76,
+  "totalTokenCount": 735,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 659
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:50:35+00:00",
+ "rejected": "Central Sikhote-Alin is a forest region in Primorsky Krai, Russia."
+}
