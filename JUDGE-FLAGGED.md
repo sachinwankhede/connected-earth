@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-981 passed, 132 flagged. Read only these; the judge flags or passes and never edits.
+985 passed, 133 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -1321,4 +1321,14 @@ Judge: The source text attributes these specific species and the waterfowl refug
 Story: The Whale Sanctuary of El Vizcaíno is located in Baja California Sur, Mexico, and covers an area of over 24,930 square kilometers. Created in 1988, it is the largest wildlife refuge in Mexico. The sanctuary serves as an important habitat for reproducing and wintering gray whales.
 
 Why: It is an important habitat for reproducing and wintering gray whales, harbor seals, California sea lions, northern elephant seals, blue whales, and four species of endangered marine turtles. It also serves as an important refuge for waterfowl in the winter.
+
+## Devil's Lake State Park (`widevilslakestatep`)
+
+Problems: The text states the park contains approximately eleven miles of the Ice Age Trail, while the source text specifies the park contains approximately eleven miles of the 1,200-mile Ice Age Trail, but also lists the Ice Age National Scenic Trail as 13.7 miles within the park.
+
+Judge: The information regarding the length of the Ice Age Trail within the park is inconsistent with the source text provided. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Devil's Lake State Park is located in the Baraboo Range in eastern Sauk County, Wisconsin, United States. It encompasses 9,217 acres and is the largest state park in Wisconsin. The park is known for its quartzite bluffs along Devil's Lake.
+
+Why: The Southern portion of the Baraboo Hills is a National Natural Landmark and one of the Last Great Places. The park contains approximately eleven miles of the Ice Age Trail.
 

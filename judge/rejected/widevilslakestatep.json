@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text states the park contains approximately eleven miles of the Ice Age Trail, while the source text specifies the park contains approximately eleven miles of the 1,200-mile Ice Age Trail, but also lists the Ice Age National Scenic Trail as 13.7 miles within the park."
+ ],
+ "reason": "The information regarding the length of the Ice Age Trail within the park is inconsistent with the source text provided.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Devil's Lake State Park is located in the Baraboo Range in eastern Sauk County, Wisconsin, United States. It encompasses 9,217 acres and is the largest state park in Wisconsin. The park is known for its quartzite bluffs along Devil's Lake.",
+ "matters": "The Southern portion of the Baraboo Hills is a National Natural Landmark and one of the Last Great Places. The park contains approximately eleven miles of the Ice Age Trail.",
+ "id": "widevilslakestatep",
+ "name": "Devil's Lake State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3614,
+  "candidatesTokenCount": 111,
+  "totalTokenCount": 3725,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3614
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T02:38:11+00:00",
+ "rejected": "The text states the park contains approximately eleven miles of the Ice Age Trail, while the source text specifies the park contains approximately eleven miles of the 1,200-mile Ice Age Trail, but also lists the Ice Age National Scenic Trail as 13.7 miles within the park."
+}

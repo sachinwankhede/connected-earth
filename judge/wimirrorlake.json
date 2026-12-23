@@ -1,0 +1,26 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "All facts in the story and why it matters are accurate, fully supported by the source text, and written in a clear and child-friendly manner.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Mirror Lake State Park is a Wisconsin state park in the Wisconsin Dells region. It contains Mirror Lake, which is a narrow reservoir with steep sandstone sides. The lakeshore is covered in a pine-oak forest.",
+ "matters": "The northwest corner of the park was added to the Wisconsin State Natural Areas Program because of its botanical quality and is listed as the Mirror Lake Pine Oak Forest State Natural Area.",
+ "id": "wimirrorlake",
+ "name": "Mirror Lake State Park",
+ "model": "gemini-3.8-flash",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2571,
+  "candidatesTokenCount": 54,
+  "totalTokenCount": 2928,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2571
+   }
+  ],
+  "thoughtsTokenCount": 303,
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T02:54:01+00:00"
+}
