@@ -3,7 +3,7 @@
 import os, sys
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 LIMITS = {'index.html': 3_600_000, 'pilot/index.html': 4_200_000}
-SPECIES_ROWS_TOTAL = 5_150_000   # 21 Dec #1921 step 3: the stored role-v1 sentences are gone (5,465,079 down to 5,121,591); the limit falls with them, about 28 KB of room
+SPECIES_ROWS_TOTAL = 5_200_000   # 22 Dec #2120: every taxon row now records where its description comes from (descFrom, about 40 bytes a row, 519 rows); 5,164,272 after the run, about 35 KB of room
 TAXONOMY_MAX = 200_000   # data/species/taxonomy_review.json (#254; the matches themselves are in the species rows since #1802; not published)
 DIETS_MAX = 3_000_000   # data/diets/: every consumer file together (#256; about 1.9 MB today; not published, the build joins it into the place web files)
 WEB_MAX = 250_000      # one place's web file
