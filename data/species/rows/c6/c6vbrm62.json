@@ -29,6 +29,11 @@
   "rank": "SPECIES",
   "src": "gbif"
  },
+ "cons": {
+  "c": "LC",
+  "q": "Q7234627",
+  "at": "2026-12-19"
+ },
  "nameFrom": {
   "src": "gbif",
   "at": "2026-12-19",

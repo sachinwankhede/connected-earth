@@ -29,6 +29,11 @@
   "rank": "SPECIES",
   "src": "gbif"
  },
+ "cons": {
+  "c": "EN",
+  "q": "Q1517264",
+  "at": "2026-12-18"
+ },
  "nameFrom": {
   "src": "wikidata",
   "id": "Q1517264",

@@ -1,5 +1,5 @@
 {
- "latin": "Nannopterum auritum",
+ "latin": "Phalacrocorax auritus",
  "name": "Double-crested cormorant",
  "tl": 3,
  "wiki": "Double-crested cormorant",
@@ -15,24 +15,6 @@
   "rev": 1387544718,
   "at": "2026-12-18"
  },
- "tax": {
-  "at": "2026-11-04",
-  "class": "Aves",
-  "conf": 100,
-  "family": "Phalacrocoracidae",
-  "gname": "Nannopterum auritum (R.P.Lesson, 1831)",
-  "key": 9275717,
-  "kingdom": "Animalia",
-  "match": "exact",
-  "order": "Suliformes",
-  "phylum": "Chordata",
-  "rank": "SPECIES",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
- },
  "nameFrom": {
   "src": "wikipedia-title",
   "at": "2026-12-19"
@@ -43,5 +25,23 @@
  },
  "descFrom": {
   "rule": "legacy"
+ },
+ "tax": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Suliformes",
+  "family": "Phalacrocoracidae",
+  "rank": "SPECIES",
+  "key": 2481875,
+  "match": "exact",
+  "conf": 100,
+  "gname": "Phalacrocorax auritus (Lesson, 1831)",
+  "src": "gbif",
+  "at": "2026-12-23"
+ },
+ "cons": {
+  "none": true,
+  "at": "2026-12-23"
  }
 }

@@ -58,7 +58,8 @@ def fill(root, ask, size=150, limit=0, again=False, pause=2):
         found = {k: dict(v, at=today) for k, v in by_id(parse(got, unknown), sid_of).items() if k in batch}; have.update(found)
         nones.update({k: {'none': True, 'at': today} for k in batch if k not in found})   # asked, and Wikidata has no status
         if pause: time.sleep(pause)
-    c, _ = recheck.fill_cons(root, dry=False, cons=have)   # each species' status goes in its own row
+    kept = {k: r['cons'] for k, r in tab.items() if (r.get('cons') or {}).get('c') and k not in have and k not in nones}   # fill_cons clears any status it is not given: hand it the ones not asked again (23 Dec: 2,217 were wiped)
+    c, _ = recheck.fill_cons(root, dry=False, cons=dict(kept, **have))   # each species' status goes in its own row
     w = rowlib.Rows(root)
     for k, n in nones.items(): w.update(k, {'cons': n})
     return c, len(nones), have, unknown

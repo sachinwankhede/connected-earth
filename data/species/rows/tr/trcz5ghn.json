@@ -29,6 +29,11 @@
   "rank": "SPECIES",
   "src": "gbif"
  },
+ "cons": {
+  "c": "NT",
+  "q": "Q1137143",
+  "at": "2026-12-18"
+ },
  "nameFrom": {
   "src": "wikipedia-redirect",
   "at": "2026-12-19"

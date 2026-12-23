@@ -28,6 +28,11 @@
   "rank": "SPECIES",
   "src": "gbif"
  },
+ "cons": {
+  "c": "CR",
+  "q": "Q595832",
+  "at": "2026-12-18"
+ },
  "nameFrom": {
   "src": "wikipedia-redirect",
   "at": "2026-12-19"
