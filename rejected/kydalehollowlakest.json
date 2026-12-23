@@ -1,14 +1,14 @@
 {
- "story": "Dale Hollow Lake State Park is located on the Frogue Peninsula on the northern shore of Dale Hollow Reservoir in Clinton and Cumberland counties in Kentucky, USA. The park comprises 3,400 acres while the lake comprises 27,600 acres.",
- "matters": "The source text does not state why the place matters for nature.",
+ "story": "Dale Hollow Lake State Park is located on the Frogue Peninsula on the northern shore of Dale Hollow Reservoir in Clinton and Cumberland counties, Kentucky. The park comprises 3,400 acres, and the lake comprises 27,600 acres.",
+ "matters": "Dale Hollow Lake State Resort Park is a Kentucky state park.",
  "id": "kydalehollowlakest",
  "name": "Dale Hollow Lake State Park",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 1432,
-  "candidatesTokenCount": 76,
-  "totalTokenCount": 1508,
+  "candidatesTokenCount": 74,
+  "totalTokenCount": 1506,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -17,6 +17,6 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T17:05:25+00:00",
- "rejected": "matters has 64 characters (the place check needs 80 to 520)"
+ "at": "2026-12-23T18:47:03+00:00",
+ "rejected": "matters has 60 characters (the place check needs 80 to 520)"
 }

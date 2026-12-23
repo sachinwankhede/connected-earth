@@ -1,5 +1,23 @@
 # REVIEW-66.md
 
+## Seedskadee National Wildlife Refuge (`usseedskadeenationalwild`)
+
+**Story** (30 words): Seedskadee National Wildlife Refuge is located in western Sweetwater County in the state of Wyoming. Established in 1965, it covers 26,400 acres and includes 36 miles of the Green River.
+
+**Why it matters** (19 words): The refuge was established to mitigate wildlife habitat loss resulting from dam construction and shelters birds, mammals, and fish.
+
+## Seney National Wildlife Refuge (`usseneynationalwildlifer`)
+
+**Story** (48 words): The Seney National Wildlife Refuge is a managed wetland in Schoolcraft County in the U.S. state of Michigan, established in 1935. It covers an area of 95,212 acres and contains the Strangmoor Bog National Natural Landmark. River otters, beavers, moose, black bears, and wolves live in the refuge.
+
+**Why it matters** (30 words): The Seney National Wildlife Refuge's Canada goose project is considered to be one of the key programs in re-establishing the Canada goose as a major wetland bird of North America.
+
+## Sevilleta National Wildlife Refuge (`ussevilletanationalwildl`)
+
+**Story** (31 words): Sevilleta National Wildlife Refuge covers 230,000 acres in New Mexico, established on December 28, 1973. The Rio Salado and the Rio Grande flow through it, and four major biomes unite here.
+
+**Why it matters** (23 words): The refuge hosts the endangered southwestern willow flycatcher, critical habitat for the threatened southwestern yellow-billed cuckoo, and the endangered Rio Grande silvery minnow.
+
 ## Shawnee National Forest (`usshawneenationalforest`)
 
 **Story** (58 words): Shawnee National Forest is a United States National Forest located in the Shawnee Hills of Southern Illinois, United States. It consists of approximately 498,615 acres of federally managed lands and is the single largest publicly owned body of land in Illinois. President Franklin D. Roosevelt declared these purchase units to be the Shawnee National Forest in September 1939.
@@ -71,22 +89,4 @@
 **Story** (43 words): The Tensas River National Wildlife Refuge is a protected wildlife area located in northeastern Louisiana, USA, established in 1980 by Congress. It is situated in the upper basin of the Tensas River and features concentrations of ducks, geese, raptors, wading birds, and shorebirds.
 
 **Why it matters** (24 words): The refuge is the last documented home of the ivory-billed woodpecker and has one of the last concentrations of the threatened Louisiana black bear.
-
-## Thunder Basin National Grassland (`usthunderbasinnationalgr`)
-
-**Story** (53 words): Thunder Basin National Grassland is located in northeastern Wyoming in the Powder River Basin between the Big Horn Mountains and the Black Hills. The Grassland ranges in elevation from 3,600 to 5,200 feet and features a semi-arid climate. It is home to over 100 species of birds, large herbivores, small mammals, and predators.
-
-**Why it matters** (37 words): Thunder Basin National Grassland is found along the transition zone between the Great Plains to the east and the sagebrush steppe to the west. Active black-tailed prairie dog colonies support breeding habitat for the imperiled mountain plover.
-
-## Tonto National Forest (`ustontonationalforest`)
-
-**Story** (44 words): The Tonto National Forest is located in Arizona, USA, and encompasses 2,873,200 acres. It is the largest of the six national forests in Arizona and the ninth largest in the United States. Its scenery ranges from the Sonoran Desert to the ponderosa pine forests.
-
-**Why it matters** (22 words): The Tonto National Forest provides a home for many wildlife species, including bald eagles, New Mexico black bears, and American peregrine falcons.
-
-## Tonto National Monument (`ustontonationalmonument`)
-
-**Story** (43 words): Tonto National Monument is located in the Superstition Mountains, in Gila County of central Arizona. It lies on the northeastern edge of the Sonoran Desert ecoregion, featuring well-preserved cliff dwellings occupied by the Salado culture during the 13th, 14th, and early 15th centuries.
-
-**Why it matters** (31 words): The area includes a lush riparian area supported by the Salt River and is surrounded by the Tonto National Forest, serving as a home for native animals and characteristic saguaro cacti.
 

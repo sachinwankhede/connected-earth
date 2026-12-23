@@ -1,5 +1,23 @@
 # REVIEW-63.md
 
+## Lower Klamath National Wildlife Refuge (`uslowerklamathnationalwi`)
+
+**Story** (49 words): Lower Klamath National Wildlife Refuge is a National Wildlife Refuge of the United States on the border between California and Oregon. Established by President Theodore Roosevelt in 1908, it was the first waterfowl refuge in the United States. It includes shallow freshwater marshes, open water, grassy uplands, and croplands.
+
+**Why it matters** (30 words): Refuge objectives include the protection of habitat for flora and fauna, including migrating waterfowl, and preserving the biodiversity of the Klamath Basin. It works to integrate wetlands and sustainable agriculture.
+
+## Lyndon B. Johnson National Grassland (`uslyndonbjohnsonnational`)
+
+**Story** (48 words): Lyndon B. Johnson National Grassland covers 20,309 acres in the Great Plains of the northern part of Texas near Decatur. Named after former U.S. president Lyndon B. Johnson, it is located primarily in the northern part of Wise County, with a small portion extending into southern Montague County.
+
+**Why it matters** (31 words): The national grassland is administered together with all four national forests and two national grasslands located entirely in Texas, and serves as recreation and grazing land for cattle and other livestock.
+
+## Maggie L. Walker (`usmaggielwalker`)
+
+**Story** (34 words): Maggie L. Walker is located in Virginia, USA, in the historic Jackson Ward neighborhood of Richmond. Walker's restored and furnished home has been designated a National Historic Site operated by the National Park Service.
+
+**Why it matters** (27 words): The site honors Maggie Lena Walker, an American businessperson and teacher who became the first African-American woman to charter a bank and serve as a bank president.
+
 ## Manistee National Forest (`usmanisteenationalforest`)
 
 **Story** (28 words): The Manistee National Forest is located in northwest lower Michigan and covers 540,187 acres. It features sandy terrain covered with trees, numerous lakes, and frontage on Lake Michigan.
@@ -71,22 +89,4 @@
 **Story** (47 words): Moosehorn National Wildlife Refuge is located in Maine, USA. The Baring Division covers 20,016 acres and the Edmunds Division covers 8,735 acres. The refuge provides important feeding and nesting habitat for many bird species, including waterfowl, wading birds, shorebirds, upland game birds, songbirds, and birds of prey.
 
 **Why it matters** (30 words): The refuge manages the land to protect trust resources, which include migratory birds, endangered species, and wetlands. It is one of the northernmost National Wildlife Refuges in the Atlantic Flyway.
-
-## Natural Bridges National Monument (`usnaturalbridgesnational`)
-
-**Story** (40 words): Natural Bridges National Monument is located in southeast Utah, at the junction of White Canyon and Armstrong Canyon. It features three natural bridges named Kachina, Owachomo, and Sipapu, which were formed through erosion by water flowing in the stream bed.
-
-**Why it matters** (38 words): The monument protects a landscape featuring unique geological formations and native plant and animal species. Much of the ground is covered in communities of cryptobiotic soil crusts that prevent soil erosion and promote the retention of soil nutrients.
-
-## Nebraska National Forest (`usnebraskanationalforest`)
-
-**Story** (48 words): The Nebraska National Forest is a United States national forest located in western Nebraska, covering 141,864 acres. It began in 1902 as an experiment by botany professor Charles Edwin Bessey to grow trees on treeless sandhills. At one point it was the largest man-made forest in the world.
-
-**Why it matters** (33 words): The artificial forest allows multiple bird species to colonize the area, including the red-breasted nuthatch and the pine siskin. It also includes the Soldier Creek Wilderness and the Pine Ridge National Recreation Area.
-
-## Oconee National Forest (`usoconeenationalforest`)
-
-**Story** (34 words): The Oconee National Forest is located in central Georgia, USA, spread over eight counties. It is organized into one ranger district and features two major man-made lakes within its boundaries on the Oconee River.
-
-**Why it matters** (27 words): The forest includes the Oconee River Recreation Area, Redlands Recreation area on Lake Oconee, and Lake Sinclair Recreation Area, which offer camping, boating, fishing, swimming, and picnicking.
 

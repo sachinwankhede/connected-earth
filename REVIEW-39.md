@@ -1,5 +1,23 @@
 # REVIEW-39.md
 
+## Stone Mountain State Park (`ncstonemountain`)
+
+**Story** (46 words): Stone Mountain State Park is a 14,353-acre North Carolina state park in North Carolina, USA. Its centerpiece is Stone Mountain, a dome of exposed granite rising sharply over 600 feet above the surrounding terrain. The mountain is known for its barren sides and distinctive brown-gray color.
+
+**Why it matters** (26 words): Because the mountain is the best example of a monadnock in massive granite in North Carolina, it was designated a National Natural Landmark in May 1974.
+
+## William B. Umstead State Park (`ncwilliambumstead`)
+
+**Story** (39 words): William B. Umstead State Park is a North Carolina state park in the United States. It covers 5,442 acres nestled between the expanding cities of Raleigh, Cary, and Durham. Part of the East Coast Greenway runs through the park.
+
+**Why it matters** (35 words): The park is part of the Southeastern mixed forests ecoregion. It contains the Piedmont Beech Natural Area, which is a National Natural Landmark that protects a mixed mesophytic forest and maturing stands of beech trees.
+
+## Cross Ranch State Park (`ndcrossranch`)
+
+**Story** (49 words): Cross Ranch State Park is a public recreation area covering 569 acres on the west bank of the Missouri River in Oliver County, North Dakota. The state park and nature preserve provide 16 miles of trails for hiking and cross-country skiing, and offer kayaking, canoeing, cabins, yurts, and campsites.
+
+**Why it matters** (40 words): The Nature Conservancy's Cross Ranch Nature Preserve lies adjacent to the state park and features a roaming herd of more than 200 adult bison. The land was part of an 11,000-acre ranch owned in the late 1800s by A.G. Gaines.
+
 ## Fort Abraham Lincoln State Park (`ndfortabrahamlinco`)
 
 **Story** (38 words): Fort Abraham Lincoln State Park is a North Dakota state park located 7 miles south of Mandan, United States. The park is home to the replica Mandan On-A-Slant Indian Village and reconstructed military buildings including the Custer House.
@@ -71,22 +89,4 @@
 **Story** (45 words): Indian Cave State Park is a public recreation and historic preservation area covering nearly 3,400 acres along the Missouri River in southeast Nebraska. The state park preserves a cave with prehistoric petroglyphs as well as the partially reconstructed village of St. Deroin established in 1853.
 
 **Why it matters** (28 words): The state park preserves a cave with prehistoric petroglyphs that are believed to be several thousand years old. It also includes part of the former Nemaha Half-Breed Reservation.
-
-## Niobrara State Park (`neniobrara`)
-
-**Story** (45 words): Niobrara State Park is located in the northeast corner of Nebraska at the confluence of the Missouri and Niobrara rivers. The present-day site opened in 1987 after the purchase of 1,231 acres of higher land. White-tailed deer and wild turkeys roam the park by day.
-
-**Why it matters** (19 words): The park includes the Niobrara River Bridge, a decommissioned railroad bridge listed on the National Register of Historic Places.
-
-## Platte River State Park (`neplatteriver`)
-
-**Story** (45 words): Platte River State Park is a public recreation area encompassing 453 acres on the southern bluffs of the Platte River two miles west of Louisville, Nebraska. Created on August 13, 1982, the state park has a relatively steep, rolling topography with much of it forested.
-
-**Why it matters** (24 words): The state park is part of the Platte River Valley, where improvements have been announced to upgrade visitor experiences at four public recreation areas.
-
-## Ponca State Park (`neponca`)
-
-**Story** (43 words): Ponca State Park is a public recreation area located on the banks of the Missouri River in northeastern Nebraska, USA. Created in 1934, its approximately 2,100 acres are situated among high bluffs and steep, forested hills adjacent to the Missouri National Recreational River.
-
-**Why it matters** (35 words): The park is noted for its biodiversity, where eastern woodland flowers grow among prairie plants. It is also known for concentrations of waterfowl that congregate during spring and fall migrations, along with wintering bald eagles.
 

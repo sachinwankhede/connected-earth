@@ -1,5 +1,23 @@
 # REVIEW-84.md
 
+## Deosai National Park (`xpakistan`)
+
+**Story** (50 words): Deosai National Park protects 843 square kilometres of high-elevation alpine plain in Pakistan. Situated at an average elevation of 4,114 metres above sea level, it is the second highest plateau in the world. The park is home to rich flora and fauna of the Karakoram-West Tibetan Plateau alpine steppe eco-region.
+
+**Why it matters** (34 words): The national park was established to protect the survival of the critically endangered Himalayan brown bear and its habitat. The plateau is currently home to the most significant and stable Himalayan brown bear population.
+
+## Judean Desert and Wadi Qelt (`xpalestine`)
+
+**Story** (38 words): The Judean Desert and Wadi Qelt stretch across the West Bank and Israel, descending from the Judean Mountains to the Dead Sea. This dry desert and valley region features deep ravines, perennial springs, and a well-preserved natural environment.
+
+**Why it matters** (37 words): The desert and wadi support a unique variety of flora and fauna, including rock hyraxes and Nubian ibex living on the cliffs. It is also recognized as an Important Bird Area for its populations of wild birds.
+
+## Varirata National Park and the Owen Stanley foothills (`xpng`)
+
+**Story** (31 words): Varirata National Park and the Owen Stanley foothills are located in Papua New Guinea. This forest area is home to wildlife including the Raggiana bird-of-paradise, hooded pitohui, and spectacled flying fox.
+
+**Why it matters** (25 words): The park provides a habitat for forest species such as the Raggiana bird-of-paradise, which is an important seed disperser of fruiting trees in New Guinea.
+
 ## Peneda-Gerês National Park (`xportugal`)
 
 **Story** (45 words): Peneda-Geres National Park covers an area of 695.9 km2 in Norte Region, Portugal. Created in May 1971, it is the oldest protected area and the only national park in the country. Precipitous valleys crossed by high flowing streams host lush temperate broadleaf and mixed forests.
@@ -71,22 +89,4 @@
 **Story** (34 words): Lag Badana National Park is a national park of Somalia located on the far southern coast, next to the border with Kenya. It was the first national park to be established in the country.
 
 **Why it matters** (20 words): The protected area is considered a Lion Conservation Unit and has been designated an Important Bird Area by BirdLife International.
-
-## Daallo Forest (`xsomaliland`)
-
-**Story** (44 words): Daallo Forest is a national park located in the eastern Sanaag region of Somaliland, forming part of the Ogo Mountains. The reserve features an unspoiled wilderness with dense evergreen forest on a limestone and gypsum escarpment, where some trees are over 1000 years old.
-
-**Why it matters** (29 words): The site is designated an Important Bird Area by BirdLife International and supports high-elevation species and characteristic fauna of the North Somali mountains such as the endemic Warsangli linnet.
-
-## The Sudd (Ramsar wetland) (`xssudan`)
-
-**Story** (41 words): The Sudd is a vast swamp in South Sudan formed by the White Nile's Bahr al-Jabal section. Designated as a Ramsar Wetland in 2006, it covers an area of 57,000 square kilometres and features meandering channels, lagoons, and floating papyrus fields.
-
-**Why it matters** (27 words): The Sudd is one of the world's largest wetlands and the largest freshwater wetland in the Nile Basin, storing floodwaters and trapping sediments from the Bahr al-Jabal.
-
-## Central Suriname Nature Reserve (`xsuriname`)
-
-**Story** (56 words): The Central Suriname Nature Reserve is a conservation unit in Suriname that preserves an area of pristine tropical rainforest. Created in 1998, it covers 16,000 square kilometres of montane and lowland primary forest, including granite domes and sections of the Guyana Highlands. It is known for large mammals like the jaguar and eight species of primates.
-
-**Why it matters** (37 words): It is in the Guianan moist forests ecoregion and protects a pristine tropical rainforest ecosystem with over 5,000 different plants and endemic plant species. The reserve is supported for protected-area planning and management by Conservation International Suriname.
 

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, supported by the source, and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Lincoln State Park is a state park of Indiana, United States located in southern Indiana in Spencer County. Established in 1932, it encompasses 1,747 acres and has 10 miles of trails. It provides access to many sites important to Abraham Lincoln during his childhood.",
+ "matters": "The state park contains the Sarah Lincoln Woods Nature Preserve and receives about 235,000 visitors annually.",
+ "id": "inlincoln",
+ "name": "Lincoln State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2833,
+  "candidatesTokenCount": 43,
+  "totalTokenCount": 2876,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2833
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T18:51:16+00:00"
+}

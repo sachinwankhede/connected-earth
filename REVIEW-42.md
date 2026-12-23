@@ -1,5 +1,23 @@
 # REVIEW-42.md
 
+## Hacklebarney State Park (`njhacklebarney`)
+
+**Story** (42 words): Hacklebarney State Park is located in the U.S. state of New Jersey. The park has 978 acres and features the Black River running through the middle of it. Wildlife living within the park includes the black bear, fox, woodchuck, deer, and squirrels.
+
+**Why it matters** (34 words): The park shelters many endangered plants including the American ginseng, leatherwood, and Virginia pennywort. Other parks in the Black River region include the Black River Wildlife Management Area and the Black River County Park.
+
+## High Point State Park (`njhighpoint`)
+
+**Story** (57 words): High Point State Park sits in the Skylands Region of northwestern New Jersey, United States, covering 15,413 acres. The highest point in the state of New Jersey sits in the northern reaches of the park at elevation 1,803 feet. Dedicated as a park in 1923, the land was donated by Colonel Anthony R. and Susie Dryden Kuser.
+
+**Why it matters** (39 words): The Appalachian Trail follows a rocky ridge through the park to the south and drops off the ridge through hemlock gorges to the north. Visitors can use trails for hiking and cross-country skiing and areas for camping and fishing.
+
+## Island Beach State Park (`njislandbeach`)
+
+**Story** (49 words): Island Beach State Park is a New Jersey state park located on the Barnegat Peninsula in Ocean County, United States. It is the largest reserve of undeveloped barrier island in New Jersey. The park features a primary dune, a narrow maritime forest, tidal marshes, creeks, ponds, and open water.
+
+**Why it matters** (31 words): The park includes the Sedge Island Marine Conservation Zone, which is home to blue crabs, herons, and other marine birds. It also provides osprey nests and bird blinds for bird watching.
+
 ## Kittatinny Valley State Park (`njkittatinnyvalley`)
 
 **Story** (53 words): Kittatinny Valley State Park is located in New Jersey, USA, and features glacial lakes, limestone outcroppings, former railroads, and a small airport. Lake Aeroflex and Gardner's Pond form part of the headwaters of the Pequest River. The park is home to wildlife such as whitetail deer, wild turkeys, songbirds, beavers, muskrats, and squirrels.
@@ -71,22 +89,4 @@
 **Story** (36 words): Wawayanda State Park is a 34,350-acre state park located in northern New Jersey. It features 60 miles of hiking trails, including a 20 miles stretch of the Appalachian Trail, and includes Wawayanda Mountain and Wawayanda Lake.
 
 **Why it matters** (25 words): The park is part of the Northeastern coastal forests ecoregion and is home to the red-shouldered hawk, the barred owl and the great blue heron.
-
-## Bluewater Lake State Park (`nmbluewaterlake`)
-
-**Story** (42 words): Bluewater Lake State Park is located in Prewitt, New Mexico, United States, in the Zuni Mountains. The state park encompasses approximately 3,000 acres, and the lake has a surface area of approximately 1,200 acres. It is popular for fishing and bird watching.
-
-**Why it matters** (29 words): The park is home or a migration stop for 68 different species of birds, and the lake is stocked with rainbow trout, cutthroat trout, tiger muskie and channel catfish.
-
-## Bottomless Lakes State Park (`nmbottomlesslakes`)
-
-**Story** (41 words): Bottomless Lakes State Park is a state park in New Mexico, established in 1933 as the first state park in New Mexico. It takes its name from nine small, deep lakes located along the eastern escarpment of the Pecos River valley.
-
-**Why it matters** (24 words): Four endangered species can be found in the park, including the Pecos pupfish, the Rainwater killifish, the cricket frog, and the Eastern Barking Frog.
-
-## Brantley Lake State Park (`nmbrantleylake`)
-
-**Story** (41 words): Brantley Lake State Park is a state park of New Mexico, United States, located north of Carlsbad. The park takes its name from Brantley Lake, a man-made reservoir created when Brantley Dam was built across the Pecos River in the 1980s.
-
-**Why it matters** (29 words): The lake is the southernmost lake in New Mexico and has a surface area that varies due to the inconsistent flow of the Pecos River and the arid climate.
 

@@ -1,5 +1,23 @@
 # REVIEW-47.md
 
+## Burr Oak State Park (`ohburroak`)
+
+**Story** (42 words): Burr Oak State Park is a public recreation area in Ohio, USA, dedicated in 1952. The park covers 2,593 acres and is centered at Burr Oak Lake, which has an area of 664 acres. It is named for the burr oak tree.
+
+**Why it matters** (14 words): The park borders the Wayne National Forest and the Sunday Creek State Wildlife Area.
+
+## Cowan Lake State Park (`ohcowanlake`)
+
+**Story** (36 words): Cowan Lake State Park is a public recreation area in southwestern Ohio. Established in 1968, the park has a surface area of 695 acres. It is known for a variety of birds that attract birdwatching enthusiasts.
+
+**Why it matters** (23 words): The park lies atop limestone that is laden with fossils. Cowan Lake is surrounded by a deciduous forest of beech and maple trees.
+
+## East Fork State Park (`oheastfork`)
+
+**Story** (43 words): East Fork State Park is a public recreation area located in Clermont County, Ohio, in the United States. It covers 4,870 acres around the East Fork of the Little Miami River and features William H. Harsha Lake, a 2,107-acre reservoir created in 1978.
+
+**Why it matters** (30 words): The park maintains the 33-mile Steve Newman World-Walker perimeter trail and offers camping, hiking, swimming, and boating opportunities. Its lake contains fish such as largemouth bass, smallmouth bass, and bluegill.
+
 ## East Harbor State Park (`oheastharbor`)
 
 **Story** (28 words): East Harbor State Park is located in Ohio, USA, on the shores of Lake Erie. The public recreation area includes beach, campground, marina, and wetland wildlife preserve areas.
@@ -71,22 +89,4 @@
 **Story** (42 words): Stonelick State Park is located in Wayne Township, Clermont County, Ohio, United States. The state park covers 1,058 acres of land and 200 acres of water. The land for the park was acquired in 1948, and a dam was completed in 1950.
 
 **Why it matters** (24 words): The lake was dredged in the 1990s to restore the contamination levels of the lake to those that are safe for wildlife and swimming.
-
-## Sycamore State Park (`ohsycamore`)
-
-**Story** (46 words): Sycamore State Park is a 2,384-acre protected woodlands and public recreation park located in Ohio, United States. Dedicated as a state park in November 1979, it holds a ceremonial mound built by the Adena Native Americans who resided in Ohio around 800 B.C. to 700 A.D.
-
-**Why it matters** (28 words): The park is situated along Wolf Creek, which is a tributary of the Miami River in Montgomery County, Ohio, and it features fertile soil that attracted early settlers.
-
-## West Branch State Park (`ohwestbranch`)
-
-**Story** (32 words): West Branch State Park is located in Ohio, USA, east of Ravenna on the west branch of the Mahoning River. The public recreation area opened in 1966 and encompasses land and water.
-
-**Why it matters** (18 words): The Michael J. Kirwan Reservoir was developed for recreation, water supply, flood control, and fish and wildlife management.
-
-## Wolf Run State Park (`ohwolfrun`)
-
-**Story** (31 words): Wolf Run State Park is a public recreation area located in Ohio, in the United States. It is a 1,338-acre public recreation area featuring hiking on trails and Wolf Run Lake.
-
-**Why it matters** (24 words): The state park features hiking on trails that include a section of the Buckeye Trail, plus swimming, boating, and fishing on Wolf Run Lake.
 

@@ -1,10 +1,28 @@
 # REVIEW-21.md
 
+## Prophetstown State Park (`inprophetstown`)
+
+**Story** (38 words): Prophetstown State Park is located in Indiana, USA. Established in 2004, the park commemorates a Native American village founded in 1808 by Shawnee leaders Tecumseh and his brother Tenskwatawa. It features an open-air museum and a 1920s-era farmstead.
+
+**Why it matters** (26 words): The park provides a living history of a Native American village and a 1920s farmstead, offering insight into the historical and cultural significance of the region.
+
+## Shades State Park (`inshades`)
+
+**Story** (44 words): Shades State Park is located in Indiana, United States, and features steep sandstone cliffs formed when Indiana was covered by ocean hundreds of millions of years ago. Sugar Creek runs through the park. Visitors can canoe and view the small, convex Silver Cascade waterfall.
+
+**Why it matters** (36 words): The park shares similar features with Turkey Run State Park, including steep ravines, slate and sandstone valleys, and small waterfalls. It also includes the Pine Hills Nature Preserve, which protects deep canyons formed by Indian Creek.
+
+## Summit Lake State Park (`insummitlake`)
+
+**Story** (30 words): Summit Lake State Park is located near New Castle in east-central Indiana, USA. The park covers 2,680 acres, including an 800-acre lake, and became Indiana's 19th state park in 1988.
+
+**Why it matters** (30 words): The park is a mix of woodlands, old fields, wetlands, and prairie restoration areas that provide a wide range of flora and fauna, including more than 100 species of birds.
+
 ## Turkey Run State Park (`inturkeyrun`)
 
-**Story** (53 words): Turkey Run State Park is Indiana's second state park, located in Parke County along State Road 47. Established in 1916, it spans a forested area featuring deep gorges and sandstone canyons formed by glacial meltwaters. The park includes historical sites, a suspension bridge across Sugar Creek, and Rocky Hollow Falls Canyon Nature Preserve.
+**Story** (47 words): Turkey Run State Park is Indiana's second state park, located in Parke County in the west-central part of the state. The first parcel of land was purchased for $40,200 in 1916. The park features a gorge system formed by Sugar Creek cutting down through Mansfield sandstone bedrock.
 
-**Why it matters** (29 words): The park protects a rugged gorge system carved into Mansfield sandstone by glacial waters. It shares the Sugar Creek corridor and a similar landscape with nearby Shades State Park.
+**Why it matters** (28 words): The park includes Rocky Hollow Falls Canyon Nature Preserve and is located about 5 miles southwest of Shades State Park, sharing the same major drainage along Sugar Creek.
 
 ## Versailles State Park (`inversailles`)
 
@@ -71,22 +89,4 @@
 **Story** (44 words): Meade State Park is a state park located southwest of the city of Meade in Meade County, Kansas, United States. The park features an 80-acre lake that contains bluegill, channel cat, and largemouth bass, alongside a 440-acre campsite and wildlife area with hiking trails.
 
 **Why it matters** (24 words): The lake allows year-round fishing, and the wildlife area provides a habitat for various recorded species including the mourning dove, deermouse, and American robin.
-
-## Perry State Park (`ksperry`)
-
-**Story** (35 words): Perry State Park is a state park located in Jefferson County, near Ozawkie, Kansas, United States. Authorized by the state legislature in 1967, it features camping, a beach, hiking, and a fishing and boating area.
-
-**Why it matters** (32 words): The park is located 20 miles northeast of Topeka and was brought to fruition in 1968 through an agreement between the Kansas Parks and Resources and the U.S. Army Corps of Engineers.
-
-## Pomona State Park (`kspomona`)
-
-**Story** (36 words): Pomona State Park is located on the south shore of Pomona Lake in Osage County, Kansas, United States. Previously called Vassar State Park, it offers facilities for swimming, hiking, and picnicking across a dozen different campgrounds.
-
-**Why it matters** (14 words): The Flint Hills Trail, a 91-mile-long hiking and bicycling trail, passes near the park.
-
-## Prairie Dog State Park (`ksprairiedog`)
-
-**Story** (31 words): Prairie Dog State Park is located in Kansas, United States. Established in 1967, the 1,100-acre park holds a thriving colony of about 300 prairie dogs that were introduced in the 1980s.
-
-**Why it matters** (28 words): The park is named after the creek that feeds into the Keith Sebelius Reservoir and features historical structures including an 1890s adobe house and an 1886 school house.
 

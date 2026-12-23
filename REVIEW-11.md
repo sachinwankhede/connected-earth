@@ -60,6 +60,12 @@
 
 **Why it matters** (28 words): The park contains one of the largest stands of southern live oak remaining on the east coast of Florida. Its wildlife includes white-tailed deer, barred owls, and raccoons.
 
+## Colt Creek State Park (`flcoltcreek`)
+
+**Story** (41 words): Colt Creek State Park is a Florida State Park in Central Florida, covering 5,067 acres. It opened to the public on January 20, 2007, and is home to animal species including the American bald eagle, Southern fox squirrel, and gopher tortoise.
+
+**Why it matters** (36 words): The park is part of the Green Swamp Wilderness Area, which is a major recharge area for the Floridan Aquifer. Water that flows off the property eventually makes its way to four of Florida's major rivers.
+
 ## Dunns Creek State Park (`fldunnscreek`)
 
 **Story** (36 words): Dunns Creek State Park is a Florida State Park in Florida, USA, covering a 6,302-acre property. It provides outflow from Crescent Lake to the St Johns River and features a history of Native American burial mounds.
@@ -83,10 +89,4 @@
 **Story** (23 words): Faver-Dykes State Park is a Florida State Park located in Florida, USA. It borders Pellicer Creek, which is a designated state canoe trail.
 
 **Why it matters** (23 words): Wildlife of the park includes white-tailed deer, bobcats, and river otters, as well as many birds such as bald eagles, falcons, and hawks.
-
-## Highlands Hammock State Park (`flhighlandshammock`)
-
-**Story** (37 words): Highlands Hammock State Park covers 9,000 acres in Highlands County, Florida, west of Sebring. Opened in 1931, it features old-growth forest with an old-growth bald cypress swamp and trees believed to be over a thousand years old.
-
-**Why it matters** (26 words): Part of the natural area is recognized by the Old-Growth Forest Network. The park shelters wildlife including white-tailed deer, American alligators, and the rare Florida panther.
 

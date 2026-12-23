@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the historical and botanical information provided in the source text while maintaining a tone appropriate for a children's nature atlas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Keaīwa Heiau State Recreation Area is located on Oʻahu, Hawaiʻi, at the summit of a hill and neighborhood called ʻAiea Heights. It contains the ruins of a temple erected in the 16th century by Kakuhihewa, the 15th Aliʻi ʻAimoku of Oahu. Visitors can view native ohia lehua and koa trees along the trail.",
+ "matters": "The site features abundant medicinal herbs that were used by kahuna as an ancient herbal clinic for medicinal healing. Its reputed healing powers still draw visitors who leave temple offerings.",
+ "id": "hikeaiwaheiau",
+ "name": "Keaīwa Heiau State Recreation Area",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3896,
+  "candidatesTokenCount": 51,
+  "totalTokenCount": 3947,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3896
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T18:48:33+00:00"
+}

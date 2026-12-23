@@ -1,5 +1,23 @@
 # REVIEW-24.md
 
+## Lake Bistineau State Park (`lalakebistineau`)
+
+**Story** (38 words): Lake Bistineau State Park is located in Doyline in Webster Parish, in the U.S. state of Louisiana. Opened in 1938, it is one of twenty-two state parks in Louisiana. The park offers over 10 miles of hiking trails.
+
+**Why it matters** (21 words): Lake Bistineau was created by a flood after a log jam in 1800, and construction on a dam began in 1935.
+
+## Lake Bruin State Park (`lalakebruin`)
+
+**Story** (53 words): Lake Bruin State Park is a state park located in Louisiana on the shore of Lake Bruin. The park was initially a fish hatchery operated from 1928 until 1956 before joining the State Parks System. Baldcypress is the major tree in the park, which is home to many species of birds and fish.
+
+**Why it matters** (27 words): Lake Bruin was originally part of the Mississippi River before it changed its course, and the park now provides habitats for local birds, fish, and baldcypress trees.
+
+## Lake Claiborne State Park (`lalakeclaiborne`)
+
+**Story** (30 words): Lake Claiborne State Park is a recreation site located in northwestern Louisiana, USA. Opened in 1974, the site is 643 acres in size and provides access to scenic Lake Claiborne.
+
+**Why it matters** (20 words): The park provides access to scenic Lake Claiborne, which is a 6,400-acre man-made water body formed by damming Bayou D'Arbonne.
+
 ## Lake Fausse Pointe State Park (`lalakefaussepointe`)
 
 **Story** (53 words): Lake Fausse Pointe State Park is located in Iberia Parish, Louisiana and St. Martin Parish, Louisiana, USA. The park is 6,000 acres in size and was once the home of the Chitimacha Indians. It is home to a number of wild animal species, including whitetail deer, raccoons, black bears, armadillos, alligators, and bobcats.
@@ -71,22 +89,4 @@
 **Story** (39 words): The Blackstone River and Canal Heritage State Park is located in Massachusetts, USA, and covers 1,000 acres. The state park recalls the role of canals in transporting goods and features trails used by the Nipmuc people of central Massachusetts.
 
 **Why it matters** (29 words): The park is the midpoint of the Blackstone River Valley National Heritage Corridor of the National Park System, in the region where the industrial revolution was born in America.
-
-## Blue Hills Reservation (`mabluehillsreserva`)
-
-**Story** (48 words): Blue Hills Reservation is a 7,000-acre state park located in Norfolk County, Massachusetts, United States. It sits approximately ten miles south of downtown Boston and features diverse ecology including marshes, swamps, and an Atlantic white cedar bog. Sailors named the area for the bluish hue of its mountains.
-
-**Why it matters** (34 words): The reservation shelters endangered species in Massachusetts, such as the timber rattlesnake and copperhead snake. It also serves as one of the largest parcels of undeveloped conservation land within the Greater Boston metropolitan area.
-
-## Boston Harbor Islands National and State Park (`mabostonharborisla`)
-
-**Story** (48 words): Boston Harbor Islands National and State Park is situated among the islands of Boston Harbor, Massachusetts. Established on November 12, 1996, the park is made up of 34 islands and peninsulas. It contains an extensive array of habitats, including intertidal and subtidal zones, rocky beaches, and coastal bluffs.
-
-**Why it matters** (33 words): Because of the park's abundance of healthy habitat for shorebirds, the park was designated a Massachusetts Important Bird Area. The park surveys bird species as indicators for the ecological health of the park.
-
-## Callahan State Park (`macallahan`)
-
-**Story** (33 words): Callahan State Park is a public recreation area covering 958 acres mostly in Framingham and Marlborough, Massachusetts. The park opened in 1970 and is home to a wide variety of trees and wildlife.
-
-**Why it matters** (23 words): The Bay Circuit Trail crosses through the park, which has 7 miles of trails for hiking, mountain biking, cross-country skiing, and horseback riding.
 

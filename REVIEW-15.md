@@ -1,5 +1,17 @@
 # REVIEW-15.md
 
+## Malaekahana State Recreation Area (`himalaekahana`)
+
+**Story** (25 words): Malaekahana State Recreation Area is a forest located in Hawaii, USA. It is home to species such as the Zebra Dove and the Yellow `Ilima.
+
+**Why it matters** (14 words): It supports various species including birds and insects that interact within the forest environment.
+
+## Mauna Kea State Recreation Area (`himaunakea`)
+
+**Story** (31 words): Mauna Kea State Recreation Area covers 20.5 acres at the southern base of Mauna Kea in Hawaii. The park features dry shrublands that get cold at night due to the elevation.
+
+**Why it matters** (10 words): Wild pigs and sheep can be hunted in the area.
+
 ## Nā Pali Coast State Park (`hinapalicoast`)
 
 **Story** (36 words): Nā Pali Coast State Park is a 6,175-acre state park located in Hawaii on the northwest side of Kauaɵi. Formed five million years ago, it features cliffs rising up to 4,000 feet above the Pacific Ocean.
@@ -14,9 +26,9 @@
 
 ## Palaʻau State Park (`hipalaau`)
 
-**Story** (49 words): Palaau State Park is the sole state park on the Hawaiian island of Molokai, located in Hawaii, USA. It offers a panoramic view of the Kalaupapa settlement and its historical leper colony. Amenities include campsites, a picnic shelter, and a hiking trail leading to a distinctive phallic rock formation.
+**Story** (49 words): Palaʻau State Park is the sole state park on the Hawaiian island of Molokai in the USA. It offers a panoramic view of the Kalaupapa settlement and its historical leper colony. The park includes campsites, a picnic shelter, and a hiking trail leading to a distinctive phallic rock formation.
 
-**Why it matters** (25 words): The forest park is a habitat for various recorded species, including the Koa tree and native Ohelo, as well as several bird and insect species.
+**Why it matters** (21 words): The park provides amenities like campsites and hiking trails while overlooking the historical leper colony of the Kalaupapa settlement on Molokai.
 
 ## Polihale State Park (`hipolihale`)
 
@@ -77,16 +89,4 @@
 **Story** (40 words): Backbone State Park is Iowa's oldest state park, dedicated in 1920 in the USA. It measures 2,001 acres and is heavily forested, mainly in species of oak and maple, featuring a steep ridge of bedrock carved by the Maquoketa River.
 
 **Why it matters** (26 words): The park is part of the Driftless Area, remaining unglaciated during the last Ice Age with ancient dolomite formations and active springs, caves, sinkholes, and karsts.
-
-## Elk Rock State Park (`iaelkrock`)
-
-**Story** (45 words): Elk Rock State Park is a public recreation area in Marion County, Iowa, United States, situated on both upstream banks of Red Rock Reservoir. Native American inhabitation dates back five thousand years. The park comprises its main area and the smaller Mile Long Bridge area.
-
-**Why it matters** (22 words): Red Rock serves as a stopping point for migratory birds and other waterfowl. Two hundred species of birds have been seen here.
-
-## Geode State Park (`iageode`)
-
-**Story** (33 words): Geode State Park is a forest located in Iowa, USA. It covers 1,640 acres and features Lake Geode, which was built in 1950. The park is named for Iowa's state rock, the geode.
-
-**Why it matters** (21 words): The park provides a natural area along the Skunk River where animals like white-tailed deer and northern cardinals can be found.
 

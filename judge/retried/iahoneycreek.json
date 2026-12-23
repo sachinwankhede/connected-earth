@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The source text states the park is in Iowa, USA, while the story claims it is in Oklahoma."
+ ],
+ "reason": "The location of the park is factually incorrect based on the provided source text.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Honey Creek State Park is a 30-acre Oklahoma state park located on Grand Lake, near the city of Grove in Delaware County. It provides access to Grand Lake for fishing and boating.",
+ "matters": "The park provides a habitat where species like the Monarch butterfly interact with plants such as Missouri ironweed and Button Eryngo.",
+ "id": "iahoneycreek",
+ "name": "Honey Creek State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2171,
+  "candidatesTokenCount": 67,
+  "totalTokenCount": 2238,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2171
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T04:30:59+00:00",
+ "rejected": "The source text states the park is in Iowa, USA, while the story claims it is in Oklahoma."
+}

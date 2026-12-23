@@ -1,5 +1,23 @@
 # REVIEW-23.md
 
+## Lake Barkley State Resort Park (`kylakebarkleystate`)
+
+**Story** (30 words): Lake Barkley State Resort Park is a public recreation area on the eastern shore of Lake Barkley in Trigg County, Kentucky, United States. It sits five miles west of Cadiz.
+
+**Why it matters** (24 words): The state park is one of three Kentucky parks near Land Between the Lakes, which is an isthmus between Kentucky Lake and Lake Barkley.
+
+## Lake Cumberland State Resort Park (`kylakecumberlandst`)
+
+**Story** (23 words): Lake Cumberland State Resort Park is a public recreation area located in Russell County, Kentucky, United States. The state park encompasses 3,117 acres.
+
+**Why it matters** (14 words): The major feature of the park is Lake Cumberland, which covers approximately 50,250 acres.
+
+## Natural Bridge State Resort Park (`kynaturalbridgesta`)
+
+**Story** (43 words): Natural Bridge State Resort Park is a public recreation area located in Kentucky, USA, featuring a natural sandstone arch formed by weathering over millions of years. Founded in 1895, the approximately 2,300-acre state park contains unique sandstone rock formations, including the Balanced Rock.
+
+**Why it matters** (34 words): In 1981, around 1,200 acres of the land was dedicated as a nature preserve to protect ecological communities and rare species habitat, having previously recorded the first federally endangered Virginia big-eared bats in Kentucky.
+
 ## Perryville Battlefield State Historic Site (`kyperryvillebattle`)
 
 **Story** (43 words): Perryville Battlefield State Historic Site is a park near Perryville, Kentucky. The site became part of the Kentucky State Park System in 1936. An interpretive museum is located near the site where many Confederate soldiers killed in the Battle of Perryville were buried.
@@ -71,22 +89,4 @@
 **Story** (52 words): Fontainebleau State Park is located in St. Tammany Parish, Louisiana, on the north shore of Lake Pontchartrain. The park is 2,800 acres in size and was once the site of a sugar cane plantation and brickyard. It has a multitude of habitats for birds and is surrounded on three sides by water.
 
 **Why it matters** (27 words): The park was added to the National Register of Historic Places in 1999. The visitor center highlights the history of the land owned by Bernard de Marigny.
-
-## Lake Bistineau State Park (`lalakebistineau`)
-
-**Story** (38 words): Lake Bistineau State Park is located in Doyline in Webster Parish, in the U.S. state of Louisiana. Opened in 1938, it is one of twenty-two state parks in Louisiana. The park offers over 10 miles of hiking trails.
-
-**Why it matters** (21 words): Lake Bistineau was created by a flood after a log jam in 1800, and construction on a dam began in 1935.
-
-## Lake Bruin State Park (`lalakebruin`)
-
-**Story** (53 words): Lake Bruin State Park is a state park located in Louisiana on the shore of Lake Bruin. The park was initially a fish hatchery operated from 1928 until 1956 before joining the State Parks System. Baldcypress is the major tree in the park, which is home to many species of birds and fish.
-
-**Why it matters** (27 words): Lake Bruin was originally part of the Mississippi River before it changed its course, and the park now provides habitats for local birds, fish, and baldcypress trees.
-
-## Lake Claiborne State Park (`lalakeclaiborne`)
-
-**Story** (30 words): Lake Claiborne State Park is a recreation site located in northwestern Louisiana, USA. Opened in 1974, the site is 643 acres in size and provides access to scenic Lake Claiborne.
-
-**Why it matters** (20 words): The park provides access to scenic Lake Claiborne, which is a 6,400-acre man-made water body formed by damming Bayou D'Arbonne.
 

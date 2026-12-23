@@ -1,5 +1,17 @@
 # REVIEW-16.md
 
+## Elk Rock State Park (`iaelkrock`)
+
+**Story** (45 words): Elk Rock State Park is a public recreation area in Marion County, Iowa, United States, situated on both upstream banks of Red Rock Reservoir. Native American inhabitation dates back five thousand years. The park comprises its main area and the smaller Mile Long Bridge area.
+
+**Why it matters** (22 words): Red Rock serves as a stopping point for migratory birds and other waterfowl. Two hundred species of birds have been seen here.
+
+## Geode State Park (`iageode`)
+
+**Story** (33 words): Geode State Park is a forest located in Iowa, USA. It covers 1,640 acres and features Lake Geode, which was built in 1950. The park is named for Iowa's state rock, the geode.
+
+**Why it matters** (21 words): The park provides a natural area along the Skunk River where animals like white-tailed deer and northern cardinals can be found.
+
 ## Green Valley State Park (`iagreenvalley`)
 
 **Story** (46 words): Green Valley State Park is located in Union County, Iowa, in the United States, featuring Green Valley Lake and land around it. Dedicated as a state park on September 20, 1953, it has nearly 10 miles of hiking trails passing through wetlands, woodlands, and prairie remnants.
@@ -8,9 +20,9 @@
 
 ## Honey Creek State Park (`iahoneycreek`)
 
-**Story** (32 words): Honey Creek State Park is a 30-acre Oklahoma state park located on Grand Lake, near the city of Grove in Delaware County. It provides access to Grand Lake for fishing and boating.
+**Story** (42 words): The Honey Creek Area at Grand Lake State Park, previously Honey Creek State Park, is a 30-acre Oklahoma state park located on Grand Lake near the city of Grove in Delaware County. It provides access to Grand Lake for fishing and boating.
 
-**Why it matters** (21 words): The park provides a habitat where species like the Monarch butterfly interact with plants such as Missouri ironweed and Button Eryngo.
+**Why it matters** (19 words): The park provides access to Grand Lake and features various facilities like a lighted boat ramp and fishing docks.
 
 ## Lacey-Keosauqua State Park (`ialaceykeosauqua`)
 
@@ -32,9 +44,9 @@
 
 ## Lake Macbride State Park (`ialakemacbride`)
 
-**Story** (40 words): Lake Macbride State Park covers 2,180 acres in Johnson County, Iowa, USA, near the city of Solon. The park is centered on Lake Macbride and features 7 miles of hiking and multi-use trails that travel through forests and restored prairie.
+**Story** (37 words): Lake Macbride State Park is a 2,180-acre state park located in Johnson County, Iowa, United States, near the city of Solon. Both the park and the 900-acre Lake Macbride are named for Iowa conservationist Thomas Huston Macbride.
 
-**Why it matters** (24 words): The park is a popular fishing site where the rare spotted bass can be found in the lake, alongside muskellunge, walleye, and channel catfish.
+**Why it matters** (26 words): Lake Macbride is a popular fishing site where the rare spotted bass can be found, and it is also home to muskellunge, walleye, and channel catfish.
 
 ## Lake Manawa State Park (`ialakemanawa`)
 
@@ -50,9 +62,9 @@
 
 ## Lake Wapello State Park (`ialakewapello`)
 
-**Story** (36 words): Lake Wapello State Park is located in Davis County in the U.S. state of Iowa, west of the town of Drakesville. The park focuses on recreational use of Lake Wapello, which is a 289-acre natural lake.
+**Story** (34 words): Lake Wapello State Park is a state park located in Davis County in the U.S. state of Iowa, west of the town of Drakesville. It contains Lake Wapello, which is a 289-acre natural lake.
 
-**Why it matters** (17 words): The park contains Lake Wapello and features several hiking trails, including a 6.6-mile trail circumnavigating the lake.
+**Why it matters** (17 words): The park focuses on recreational use of Lake Wapello and supports swimming, boating, fishing, camping, and hiking.
 
 ## Ledges State Park (`ialedges`)
 
@@ -68,25 +80,13 @@
 
 ## Pikes Peak State Park (`iapikespeak`)
 
-**Story** (36 words): Pikes Peak State Park is a forest in Iowa, United States, covering nearly a thousand acres in Clayton County. It features a 500-foot bluff overlooking the Upper Mississippi River opposite the confluence of the Wisconsin River.
+**Story** (46 words): Pikes Peak State Park is a state park in Clayton County, Iowa, United States. It is nearly a thousand acres in extent and features a 500-foot bluff overlooking the Upper Mississippi River. The land was never cleared and largely remains as it was before the settlers.
 
-**Why it matters** (23 words): It is part of a larger complex of parks, reserves, and refuges which will be connected by the Northeast Iowa Legacy Trail System.
+**Why it matters** (40 words): It is part of a larger complex of parks, reserves, and refuges which include Effigy Mounds National Monument and the Upper Mississippi River National Wildlife and Fish Refuge. The Northeast Iowa Legacy Trail System will connect elements of these sites.
 
 ## Prairie Rose State Park (`iaprairierose`)
 
 **Story** (39 words): Prairie Rose State Park is a state park in Shelby County, Iowa, United States, located near the city of Harlan. Established in 1962, the 422-acre park surrounds the 218-acre Prairie Rose Lake, a manmade reservoir created in the 1950s.
 
 **Why it matters** (24 words): Fish living in the lake include bass, bluegill, channel catfish, and crappie, while a spillway holds other kinds of fish like carp and gar.
-
-## Rock Creek State Park (`iarockcreek`)
-
-**Story** (41 words): Rock Creek State Park is a state park in Jasper County, Iowa, United States, located near the city of Kellogg. Dedicated in 1952, the 1,697-acre park includes a 602-acre lake, picnic grounds, camping grounds, and trails for horseback riding and hiking.
-
-**Why it matters** (23 words): The park's proximity to Grinnell as well as a connecting bike path make the park a popular destination for students at Grinnell College.
-
-## Springbrook State Park (`iaspringbrook`)
-
-**Story** (44 words): Springbrook State Park is a state park in Guthrie County, Iowa, United States, designated in 1926. It features a 17-acre spring-fed lake and timber-covered rolling hills along the Middle Raccoon River. Wildlife such as deer, red-tailed hawks, and bald eagles are often found here.
-
-**Why it matters** (31 words): Located between the Des Moines River Valley and the Raccoon River Valley, the park connects to Big Creek State Park and Ledges State Park via the 160-mile Central Iowa Bike Route.
 

@@ -1,5 +1,23 @@
 # REVIEW-62.md
 
+## Jefferson National Forest (`usjeffersonnationalfores`)
+
+**Story** (45 words): Jefferson National Forest was formed on April 21, 1936, in Virginia, West Virginia, Kentucky, and Tennessee. It was combined with another forest into an administrative entity covering land in the Appalachian Mountains. Animals such as the black bear, bobcat, and white-tailed deer inhabit the forests.
+
+**Why it matters** (28 words): The forests contain approximately 230,000 acres of old-growth forests representing all of the major forest communities found within them. The mountainous terrain supports over 50 species of trees.
+
+## John Day Fossil Beds National Monument (`usjohndayfossilbedsnatio`)
+
+**Story** (40 words): John Day Fossil Beds National Monument is located in east-central Oregon. It covers 13,944 acres of semi-desert shrublands, riparian zones, and colorful badlands across three separate units. The park is known for its well-preserved layers of fossil plants and mammals.
+
+**Why it matters** (31 words): The monument preserves fossil plants and mammals that lived in the region between the late Eocene and the late Miocene. Paleontologists have been studying these important fossils since the 19th century.
+
+## Kaibab National Forest (`uskaibabnationalforest`)
+
+**Story** (46 words): Kaibab National Forest borders both the north and south rims of the Grand Canyon in north-central Arizona, United States. Its 1.6 million acres is divided into three sections and features trees like ponderosa pine, aspen, and oak, alongside wildlife such as mule deer and Abert's squirrels.
+
+**Why it matters** (33 words): The forest includes four designated wilderness areas and shelters various native animals and plants. Part of the area is set aside for the protection of game animals and birds as a breeding place.
+
 ## Katahdin Woods and Waters National Monument (`uskatahdinwoodsandwaters`)
 
 **Story** (45 words): Katahdin Woods and Waters National Monument spans 87,563 acres of mountains and forestland in northern Penobscot County, Maine. President Barack Obama proclaimed the land as a national monument on August 24, 2016. Native animals found here include moose, bobcats, bald eagles, salmon, and Canada lynx.
@@ -71,22 +89,4 @@
 **Story** (45 words): Lost Trail National Wildlife Refuge is an 8,834-acre National Wildlife Refuge located in Montana, established in 1999. The refuge consists of prairie and wetlands, and has a wide diversity of plant and animal species. It is part of the Western Montana National Wildlife Refuge Complex.
 
 **Why it matters** (30 words): Both the threatened grizzly bear and the endangered gray wolf live in the region, while the refuge itself provides a home for over 100 species of birds and many mammals.
-
-## Lower Klamath National Wildlife Refuge (`uslowerklamathnationalwi`)
-
-**Story** (49 words): Lower Klamath National Wildlife Refuge is a National Wildlife Refuge of the United States on the border between California and Oregon. Established by President Theodore Roosevelt in 1908, it was the first waterfowl refuge in the United States. It includes shallow freshwater marshes, open water, grassy uplands, and croplands.
-
-**Why it matters** (30 words): Refuge objectives include the protection of habitat for flora and fauna, including migrating waterfowl, and preserving the biodiversity of the Klamath Basin. It works to integrate wetlands and sustainable agriculture.
-
-## Lyndon B. Johnson National Grassland (`uslyndonbjohnsonnational`)
-
-**Story** (48 words): Lyndon B. Johnson National Grassland covers 20,309 acres in the Great Plains of the northern part of Texas near Decatur. Named after former U.S. president Lyndon B. Johnson, it is located primarily in the northern part of Wise County, with a small portion extending into southern Montague County.
-
-**Why it matters** (31 words): The national grassland is administered together with all four national forests and two national grasslands located entirely in Texas, and serves as recreation and grazing land for cattle and other livestock.
-
-## Maggie L. Walker (`usmaggielwalker`)
-
-**Story** (34 words): Maggie L. Walker is located in Virginia, USA, in the historic Jackson Ward neighborhood of Richmond. Walker's restored and furnished home has been designated a National Historic Site operated by the National Park Service.
-
-**Why it matters** (27 words): The site honors Maggie Lena Walker, an American businessperson and teacher who became the first African-American woman to charter a bank and serve as a bank president.
 

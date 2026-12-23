@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate to the source material and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Colt Creek State Park is a Florida State Park in Central Florida, covering 5,067 acres. It opened to the public on January 20, 2007, and is home to animal species including the American bald eagle, Southern fox squirrel, and gopher tortoise.",
+ "matters": "The park is part of the Green Swamp Wilderness Area, which is a major recharge area for the Floridan Aquifer. Water that flows off the property eventually makes its way to four of Florida's major rivers.",
+ "id": "flcoltcreek",
+ "name": "Colt Creek State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4053,
+  "candidatesTokenCount": 41,
+  "totalTokenCount": 4094,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4053
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T18:47:59+00:00"
+}

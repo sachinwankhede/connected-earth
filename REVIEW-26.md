@@ -1,5 +1,23 @@
 # REVIEW-26.md
 
+## Mount Tom State Reservation (`mamounttomstateres`)
+
+**Story** (40 words): Mount Tom State Reservation is located in the Connecticut River Valley region of Massachusetts, just north of the city of Springfield. It encompasses the Mount Tom Range. The reservation is noted for its high cliffs, rugged scenery, and biological diversity.
+
+**Why it matters** (20 words): The 180 km Metacomet-Monadnock Trail passes through the reservation. It is also a popular place to observe seasonal raptor migrations.
+
+## Nickerson State Park (`manickerson`)
+
+**Story** (48 words): Nickerson State Park is a public recreation area of more than 1,900 acres located on Cape Cod in Brewster, Massachusetts, United States. The park was donated in 1934 by Addie Nickerson and became the Commonwealth's first state park. Its sandy soil and scrub pines surround many kettle ponds.
+
+**Why it matters** (30 words): The bicycle trails bring riders to white pine stands, spruce stands, a cedar swamp, pond views, and woodlands. Trout are stocked yearly in Cliff, Flax, Little Cliff, and Higgins ponds.
+
+## Salisbury Beach State Reservation (`masalisburybeachst`)
+
+**Story** (40 words): Salisbury Beach State Reservation is a public recreation area on the Atlantic Ocean in the town of Salisbury, Massachusetts. The land was acquired for use as a state park in 1931. It features a 3.8-mile-long beach on the Atlantic Ocean.
+
+**Why it matters** (21 words): Notable wildlife includes harbor seals, which are often found on Badgers Rocks in the Merrimack River in the fall and winter.
+
 ## Stony Brook Reservation (`mastonybrookreserv`)
 
 **Story** (41 words): Stony Brook Reservation is a woodland park in Boston and Dedham, Massachusetts. Established in 1894, it is part of the state park system of Massachusetts and contains the headwaters of Stony Brook. Park elevations range from Mother Brook to Bellevue Hill.
@@ -71,22 +89,4 @@
 **Story** (48 words): North Point State Park is a Maryland state park located on the Chesapeake Bay in Edgemere, Baltimore County, Maryland. The area was first occupied by humans 9000 years ago, and members of the Susquehannock inhabited the area. The park includes the site of the former Bay Shore Park.
 
 **Why it matters** (27 words): Black Marsh, a 667-acre state wildlands area, makes up half the park's area. The park provides beach access and features restored remnants of the old amusement park.
-
-## Patapsco Valley State Park (`mdpatapscovalleysp`)
-
-**Story** (42 words): Patapsco Valley State Park is a Maryland state park extending along 32 miles of the Patapsco River south and west of the city of Baltimore, Maryland. Established in 1907, it encompasses over 14,000 acres of land, making it Maryland's largest state park.
-
-**Why it matters** (28 words): The park was established to protect the valley's forest and water resources. Civilian Conservation Corps workers performed tree plantings for erosion control and silt management around the dam.
-
-## Point Lookout State Park (`mdpointlookoutsp`)
-
-**Story** (57 words): Point Lookout State Park is a Maryland state park occupying the southernmost tip of a peninsula formed by the confluence of the Chesapeake Bay and the Potomac River in St. Mary's County, Maryland. The park preserves the Point Lookout Light, which was built in 1830, and the site of an American Civil War prisoner of war camp.
-
-**Why it matters** (24 words): The park preserves historical remains from the American Civil War, including a mass grave of Confederate prisoners of war and the Point Lookout Light.
-
-## Rocks Sp (`mdrockssp`)
-
-**Story** (21 words): Rocks Sp is located in Maryland, USA. Species found in this park include the tufted titmouse, northern cardinal, and american beaver.
-
-**Why it matters** (18 words): The park provides a habitat for various animals and plants recorded within about 1.5 km of the location.
 

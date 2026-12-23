@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the Wikipedia source text regarding the park's size, location, and its relationship to the Minidoka National Wildlife Refuge and Lake Walcott.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Lake Walcott State Park covers 65 acres on the western shore of Lake Walcott in Idaho, United States. The public recreation area sits near the Minidoka Dam east of Acequia.",
+ "matters": "The Minidoka National Wildlife Refuge adjoins the park and Lake Walcott, which is an 8,000-acre impoundment of the Snake River.",
+ "id": "idlakewalcott",
+ "name": "Lake Walcott State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1437,
+  "candidatesTokenCount": 54,
+  "totalTokenCount": 1491,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1437
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T18:50:42+00:00"
+}

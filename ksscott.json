@@ -1,21 +1,21 @@
 {
- "story": "Lake Scott State Park is a 1,020-acre Kansas state park in Scott County, United States, established in 1928. It surrounds a spring-fed freshwater lake and is home to El Cuartelejo, the only known Indian pueblo in Kansas.",
- "matters": "The site holds the ruined Taos Pueblo, which was built in 1664 by Indians escaping Spanish colonial rule in New Mexico. The foundations were reconstructed and designated a National Historic Landmark.",
+ "story": "Lake Scott State Park is a 1,020-acre Kansas state park in Scott County, United States, established in 1928. The park surrounds Lake Scott, a spring-fed freshwater lake, and features trails where wild animals like deer, beaver, and bobcat can be observed.",
+ "matters": "The park is home to the only known Indian pueblo in Kansas, El Cuartelejo, which is a designated National Historic Landmark.",
  "id": "ksscott",
  "name": "Scott State Park",
  "model": "gemini-3.5-flash-lite",
- "prompt": "stories-3",
+ "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 2194,
-  "candidatesTokenCount": 107,
-  "totalTokenCount": 2301,
+  "promptTokenCount": 2238,
+  "candidatesTokenCount": 100,
+  "totalTokenCount": 2338,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 2194
+    "tokenCount": 2238
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-04T02:15:40+00:00"
+ "at": "2026-12-23T18:46:10+00:00"
 }

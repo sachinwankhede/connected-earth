@@ -1,10 +1,28 @@
 # REVIEW-22.md
 
+## Perry State Park (`ksperry`)
+
+**Story** (35 words): Perry State Park is a state park located in Jefferson County, near Ozawkie, Kansas, United States. Authorized by the state legislature in 1967, it features camping, a beach, hiking, and a fishing and boating area.
+
+**Why it matters** (32 words): The park is located 20 miles northeast of Topeka and was brought to fruition in 1968 through an agreement between the Kansas Parks and Resources and the U.S. Army Corps of Engineers.
+
+## Pomona State Park (`kspomona`)
+
+**Story** (36 words): Pomona State Park is located on the south shore of Pomona Lake in Osage County, Kansas, United States. Previously called Vassar State Park, it offers facilities for swimming, hiking, and picnicking across a dozen different campgrounds.
+
+**Why it matters** (14 words): The Flint Hills Trail, a 91-mile-long hiking and bicycling trail, passes near the park.
+
+## Prairie Dog State Park (`ksprairiedog`)
+
+**Story** (31 words): Prairie Dog State Park is located in Kansas, United States. Established in 1967, the 1,100-acre park holds a thriving colony of about 300 prairie dogs that were introduced in the 1980s.
+
+**Why it matters** (28 words): The park is named after the creek that feeds into the Keith Sebelius Reservoir and features historical structures including an 1890s adobe house and an 1886 school house.
+
 ## Scott State Park (`ksscott`)
 
-**Story** (37 words): Lake Scott State Park is a 1,020-acre Kansas state park in Scott County, United States, established in 1928. It surrounds a spring-fed freshwater lake and is home to El Cuartelejo, the only known Indian pueblo in Kansas.
+**Story** (41 words): Lake Scott State Park is a 1,020-acre Kansas state park in Scott County, United States, established in 1928. The park surrounds Lake Scott, a spring-fed freshwater lake, and features trails where wild animals like deer, beaver, and bobcat can be observed.
 
-**Why it matters** (31 words): The site holds the ruined Taos Pueblo, which was built in 1664 by Indians escaping Spanish colonial rule in New Mexico. The foundations were reconstructed and designated a National Historic Landmark.
+**Why it matters** (21 words): The park is home to the only known Indian pueblo in Kansas, El Cuartelejo, which is a designated National Historic Landmark.
 
 ## Tuttle Creek State Parks (`kstuttlecreekstate`)
 
@@ -56,9 +74,9 @@
 
 ## Jenny Wiley State Resort Park (`kyjennywileystater`)
 
-**Story** (39 words): Jenny Wiley State Resort Park covers 2,871 acres in Kentucky, USA, featuring Dewey Lake as its centerpiece. Founded on January 1, 1954, it was named for pioneer woman Virginia Jenny Wiley. The area lies in a moist Appalachian environment.
+**Story** (42 words): Jenny Wiley State Resort Park covers 2,871 acres in Kentucky, USA, with Dewey Lake as its centerpiece. Founded on January 1, 1954, it was named for Virginia Jenny Wiley, a pioneer woman and captivity survivor. The area features a moist Appalachian environment.
 
-**Why it matters** (21 words): The park preserves a moist Appalachian environment that includes Dewey Lake and a trail marking the path Wiley took to escape.
+**Why it matters** (30 words): The park lies in the Levisa Fork river area and the Big Sandy Valley. Fishing is very popular at Dewey Lake, which held the Kentucky record for largest tiger muskie.
 
 ## John James Audubon State Park (`kyjohnjamesaudubon`)
 
@@ -71,22 +89,4 @@
 **Story** (41 words): Kentucky Dam Village State Resort Park is a public recreation area located on the northern shore of Kentucky Lake in Marshall County, Kentucky, United States. The state park features a convention center, 18-hole golf course, and lighted runway for light aircraft.
 
 **Why it matters** (22 words): The park provides a public recreation area featuring a convention center, an 18-hole golf course, and a lighted runway for light aircraft.
-
-## Lake Barkley State Resort Park (`kylakebarkleystate`)
-
-**Story** (30 words): Lake Barkley State Resort Park is a public recreation area on the eastern shore of Lake Barkley in Trigg County, Kentucky, United States. It sits five miles west of Cadiz.
-
-**Why it matters** (24 words): The state park is one of three Kentucky parks near Land Between the Lakes, which is an isthmus between Kentucky Lake and Lake Barkley.
-
-## Lake Cumberland State Resort Park (`kylakecumberlandst`)
-
-**Story** (23 words): Lake Cumberland State Resort Park is a public recreation area located in Russell County, Kentucky, United States. The state park encompasses 3,117 acres.
-
-**Why it matters** (14 words): The major feature of the park is Lake Cumberland, which covers approximately 50,250 acres.
-
-## Natural Bridge State Resort Park (`kynaturalbridgesta`)
-
-**Story** (40 words): Natural Bridge State Resort Park is a public recreation area located in Kentucky, USA, featuring a natural sandstone arch spanning 78 feet. Founded in 1895, the approximately 2,300-acre state park includes unique rock formations and over 20 miles of trails.
-
-**Why it matters** (38 words): In 1981, land within the state park was dedicated into the nature preserves system to protect ecological communities and rare species habitat, including providing a home where the first federally endangered Virginia big-eared bats in Kentucky were recorded.
 

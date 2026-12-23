@@ -1,5 +1,23 @@
 # REVIEW-59.md
 
+## Cherokee National Forest (`uscherokeenationalforest`)
+
+**Story** (52 words): The Cherokee National Forest is located in the U.S. states of Tennessee and North Carolina. Created on June 14, 1920, it covers an estimated area of 655,598 acres. The forest is home to mammalian species such as black bear, raccoon, coyote, skunk, opossum, beaver, bobcat, chipmunk, river otter, woodchuck, and white-tailed deer.
+
+**Why it matters** (29 words): The forest is part of the National Wilderness Preservation System through eleven official wilderness areas. It contains notable sites including the Appalachian Trail and supports diverse recreation and wildlife.
+
+## Chickasaw National Recreation Area (`uschickasawnationalrecre`)
+
+**Story** (40 words): Chickasaw National Recreation Area is located in south-central Oklahoma in the foothills of the Arbuckle Mountains near Sulphur in Murray County. It covers 9,888.83 acres, with water covering 2,409 acres. The park preserves partially forested hills, springs, streams, and lakes.
+
+**Why it matters** (22 words): The park preserves natural fresh and mineral springs that were originally protected to prevent developers from turning them into a private resort.
+
+## Chickasaw National Wildlife Refuge (`uschickasawnationalwildl`)
+
+**Story** (38 words): Chickasaw National Wildlife Refuge is a 25,006-acre National Wildlife Refuge located along the Mississippi River in West Tennessee. Established in 1985, the area is noted for a diversity of wildlife, notably white-tailed deer, wild turkey, beaver, and waterfowl.
+
+**Why it matters** (17 words): The refuge protects a diverse range of animals and habitats along the Mississippi River in West Tennessee.
+
 ## Chimborazo Park (`uschimborazopark`)
 
 **Story** (54 words): Chimborazo Park is a park and historic land site in Richmond, Virginia, United States. Created in 1874, the park was the site of Chimborazo Hospital, one of the world's largest military hospitals. The site is now owned by the National Park Service and is used as a visitor center for Richmond National Battlefield Park.
@@ -71,22 +89,4 @@
 **Story** (36 words): Cumberland Island National Seashore preserves most of Cumberland Island in Camden County, Georgia, the largest of Georgia's Golden Isles. The seashore features beaches and dunes, marshes, and freshwater lakes. It includes the 9,886-acre Cumberland Island Wilderness.
 
 **Why it matters** (29 words): The park contains at least 23 distinct ecological communities, making it the largest and most biodiverse of Georgia's barrier islands with a dense diversity of coastal flora and fauna.
-
-## Curlew National Grassland (`uscurlewnationalgrasslan`)
-
-**Story** (40 words): Curlew National Grassland is a National Grassland located in Oneida and Power counties in the state of Idaho, USA. It has a land area of 47,790 acres, and the land used to make it was purchased between 1934 and 1942.
-
-**Why it matters** (28 words): The primary goal of the grassland was to improve soil and vegetation in the area. It is administered by the Forest Service together with the Caribou-Targhee National Forest.
-
-## Dale Bumpers White River National Wildlife Refuge (`usdalebumperswhiterivern`)
-
-**Story** (55 words): Dale Bumpers White River National Wildlife Refuge is a wildlife refuge located in Desha, Monroe, Phillips, and Arkansas counties in the U.S. state of Arkansas. Created in 1935, it encompasses 90 miles of the lower 100 miles of the White River and is home to four active bald eagle nests and a black bear population.
-
-**Why it matters** (32 words): The refuge lies within the Mississippi lowland forests ecoregion and has the largest concentration of wintering mallard ducks in the Mississippi Flyway. It is also classified as a Wetland of International Importance.
-
-## Delaware Water Gap National Recreation Area (`usdelawarewatergapnation`)
-
-**Story** (49 words): The Delaware Water Gap National Recreation Area is a 70,000-acre national recreation area administered by the National Park Service in northwest New Jersey and northeast Pennsylvania. It features the Delaware Water Gap, a mountain pass where the river cuts between Blue Mountain and Kittatinny Mountain, and includes numerous waterfalls.
-
-**Why it matters** (26 words): The park includes Worthington State Forest and a section of the long-distance Appalachian Trail, and preserves historical sites from early Dutch settlement and the Minisink region.
 

@@ -1,28 +1,29 @@
 {
  "verdict": "flag",
  "problems": [
-  "The texts mention a trail marking the path Wiley took to escape."
+  "survivor of captivity",
+  "murdered her brother and four children by tomahawk"
  ],
- "reason": "The source text describes the Jenny Wiley Trail as marking the path she took to escape her captors, which involves graphic historical violence unsuitable for a children's nature atlas.",
+ "reason": "The text includes graphic and violent historical details about the namesake that are inappropriate for a children's nature atlas.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Jenny Wiley State Resort Park covers 2,871 acres in Kentucky, USA, featuring Dewey Lake as its centerpiece. Founded on January 1, 1954, it was named for pioneer woman Virginia Jenny Wiley. The area lies in a moist Appalachian environment.",
- "matters": "The park preserves a moist Appalachian environment that includes Dewey Lake and a trail marking the path Wiley took to escape.",
+ "story": "Jenny Wiley State Resort Park covers 2,871 acres in Kentucky, USA, with Dewey Lake as its centerpiece. Founded on January 1, 1954, it was named for Virginia Jenny Wiley, a pioneer woman and captivity survivor. The area features a moist Appalachian environment.",
+ "matters": "The park lies in the Levisa Fork river area and the Big Sandy Valley. Fishing is very popular at Dewey Lake, which held the Kentucky record for largest tiger muskie.",
  "id": "kyjennywileystater",
  "name": "Jenny Wiley State Resort Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 1862,
-  "candidatesTokenCount": 77,
-  "totalTokenCount": 1939,
+  "promptTokenCount": 1879,
+  "candidatesTokenCount": 73,
+  "totalTokenCount": 1952,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1862
+    "tokenCount": 1879
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-06T04:02:38+00:00",
- "rejected": "The texts mention a trail marking the path Wiley took to escape."
+ "at": "2026-12-23T18:52:20+00:00",
+ "rejected": "survivor of captivity; murdered her brother and four children by tomahawk"
 }

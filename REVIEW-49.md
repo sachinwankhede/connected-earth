@@ -1,5 +1,23 @@
 # REVIEW-49.md
 
+## Osage Hills State Park (`okosagehills`)
+
+**Story** (47 words): Osage Hills State Park is a 1,100-acre Oklahoma state park located in eastern Osage County, near the cities of Pawhuska and Bartlesville. Built beginning in 1935, it is one of the seven original parks constructed for the State of Oklahoma by members of the Civilian Conservation Corps.
+
+**Why it matters** (16 words): Wildlife is abundant in the park and includes whitetail deer, wild turkey, bobcat, raccoon, and more.
+
+## Quartz Mountain State Resort Park (`okquartzmountainst`)
+
+**Story** (27 words): Quartz Mountain State Resort Park is located in Oklahoma, USA. It is home to wildlife and plants such as the white-tailed deer, raccoon, and Texas live oak.
+
+**Why it matters** (17 words): The park provides a habitat for various recorded species including the mourning dove and the northern cardinal.
+
+## Robbers Cave State Park (`okrobberscavestate`)
+
+**Story** (49 words): Robbers Cave State Park is a state park located in the scenic, hilly woodlands of the Sans Bois Mountains of southeast Oklahoma. The park and adjoining wildlife management area covers more than 8,000 acres and includes three lakes. It is historically notable as a former hideout for infamous outlaws.
+
+**Why it matters** (35 words): The park encompasses three lakes created by dams built on Fourche Maline Creek, a tributary of Poteau River. It offers visitors acres of discovery and enjoyment including trout fishing in season, boating, and hiking trails.
+
 ## Western Hills Guest Ranch/sequoya Sp State Resort (`okwesternhillsgues`)
 
 **Story** (27 words): Western Hills Guest Ranch/sequoya Sp State Resort is located in Oklahoma, USA. This place is home to animals such as the white-tailed deer, raccoon, and Virginia opossum.
@@ -71,22 +89,4 @@
 **Story** (34 words): Codorus State Park covers 3,500 acres in southwestern York County, Pennsylvania. The park was created around Lake Marburg, an artificial lake covering 1,275 acres, and is named for Codorus Creek, which forms the lake.
 
 **Why it matters** (30 words): The park provides a home for wildlife such as white-tailed deer, eastern gray squirrels, and northern cardinals, and offers a public space for fishing, boating, and hiking along the lakeshore.
-
-## Elk State Park (`paelk`)
-
-**Story** (36 words): Elk State Park is a Pennsylvania state park in Jones Township, Elk County and Sergeant Township, McKean County, covering 3,192 acres. Inside the park sits East Branch Clarion River Lake, a man-made lake covering 1,160 acres.
-
-**Why it matters** (23 words): The park provides woods open to hunting, and hunters use it to gain access to nearby State Game Lands and Elk State Forest.
-
-## Evansburg State Park (`paevansburg`)
-
-**Story** (31 words): Evansburg State Park covers 3,349 acres in Montgomery County, Pennsylvania in the United States. Established in 1979, the park features a variety of habitats including forests, meadows, old fields, and farmlands.
-
-**Why it matters** (25 words): Evansburg State Park was established to protect the rural qualities of the area and to provide outdoor recreational opportunities for the people of southeastern Pennsylvania.
-
-## French Creek State Park (`pafrenchcreek`)
-
-**Story** (48 words): French Creek State Park is a 7,730-acre Pennsylvania state park located in northern Chester County and southern Berks County along French Creek. It is located in the Hopewell Big Woods and features extensive forests, hiking and equestrian trails, and two lakes named Hopewell Lake and Scotts Run Lake.
-
-**Why it matters** (29 words): The park is located in the Hopewell Big Woods and is home to second growth forests made up of a mixture of oak, maple and other mostly hardwood trees.
 

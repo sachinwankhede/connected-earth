@@ -3,26 +3,26 @@
  "problems": [
   "The text claims the park occupies 15,776 acres, while the source text states it occupies 15,543 acres."
  ],
- "reason": "The acreage figure provided in the story is inconsistent with the description section of the source text.",
+ "reason": "The acreage figure provided in the story is inconsistent with the specific value given in the source text's description section.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Brown County State Park is located in the United States in the center of the southern half of the state of Indiana. Occupying 15,776 acres, it is by far the largest of 24 state parks in Indiana. The park opened in 1929 and is known for its scenic views of the hills of southern Indiana.",
- "matters": "Two portions of the park have been designated as nature preserves giving them additional protection from development. The 3,349-acre Ten O'Clock Line Nature Preserve contains yellowwood trees and is the home of some of Indiana's deep forest species.",
+ "story": "Brown County State Park is located in the United States in the center of the southern half of the state of Indiana. Occupying 15,776 acres, it is by far the largest of 24 state parks in Indiana. The park is known for its scenic views of the hills of southern Indiana and a wide variety of trees.",
+ "matters": "The area includes portions designated as nature preserves that provide additional protection from development, such as Ogle Hollow Nature Preserve and Ten O'Clock Line Nature Preserve. These preserves contain rare yellowwood trees and deep forest species.",
  "id": "inbrowncounty",
  "name": "Brown County State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 3771,
-  "candidatesTokenCount": 79,
-  "totalTokenCount": 3850,
+  "promptTokenCount": 3760,
+  "candidatesTokenCount": 84,
+  "totalTokenCount": 3844,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 3771
+    "tokenCount": 3760
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T12:38:40+00:00",
+ "at": "2026-12-23T18:50:57+00:00",
  "rejected": "The text claims the park occupies 15,776 acres, while the source text states it occupies 15,543 acres."
 }

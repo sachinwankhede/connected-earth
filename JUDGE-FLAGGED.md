@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1162 passed, 128 flagged. Read only these; the judge flags or passes and never edits.
+1171 passed, 122 flagged. Read only these; the judge flags or passes and never edits.
 
 ## De Gray State Park (`ardegray`)
 
@@ -122,16 +122,6 @@ Story: Kaena Point State Park is a forest located in Hawaii, USA. It is home to 
 
 Why: It supports a variety of species including birds and insects found within the region.
 
-## Keaīwa Heiau State Recreation Area (`hikeaiwaheiau`)
-
-Problems: spot check (Claude, 12 Dec): the Kind label (Forest) leaks into the story ("is a forest")
-
-Judge: spot check (Claude, 12 Dec): the Kind label (Forest) leaks into the story ("is a forest") (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Keaīwa Heiau State Recreation Area is a forest located on Oʻahu, Hawaiʻi, featuring the ruins of a 16th-century stone temple. The recreation area includes camping facilities and a trail where native ohia lehua and koa trees may be viewed.
-
-Why: The site contains abundant medicinal herbs that were used as an ancient herbal clinic by kahuna for healing medicine. Visitors still leave temple offerings here hoping to experience medicinal benefits.
-
 ## Lydgate State Park (`hilydgate`)
 
 Problems: Lydgate State Park is a forest; the feral cat that preys on the House mouse and the Wild boar
@@ -144,63 +134,43 @@ Why: It supports various wildlife species within its ecosystem, including the fe
 
 ## Palaʻau State Park (`hipalaau`)
 
-Problems: The term "phallic rock formation" is inappropriate for a children-friendly nature atlas.
+Problems: The phrase 'distinctive phallic rock formation' is unsuited to children.
 
-Judge: The text includes sexually explicit terminology that is unsuitable for a children's audience. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The description of the rock formation uses adult-oriented terminology that is inappropriate for a children-friendly nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Palaau State Park is the sole state park on the Hawaiian island of Molokai, located in Hawaii, USA. It offers a panoramic view of the Kalaupapa settlement and its historical leper colony. Amenities include campsites, a picnic shelter, and a hiking trail leading to a distinctive phallic rock formation.
+Story: Palaʻau State Park is the sole state park on the Hawaiian island of Molokai in the USA. It offers a panoramic view of the Kalaupapa settlement and its historical leper colony. The park includes campsites, a picnic shelter, and a hiking trail leading to a distinctive phallic rock formation.
 
-Why: The forest park is a habitat for various recorded species, including the Koa tree and native Ohelo, as well as several bird and insect species.
+Why: The park provides amenities like campsites and hiking trails while overlooking the historical leper colony of the Kalaupapa settlement on Molokai.
 
 ## Honey Creek State Park (`iahoneycreek`)
 
-Problems: The source text states the park is in Iowa, USA, while the story claims it is in Oklahoma.
+Problems: The texts describe Honey Creek State Park as being in Oklahoma, but the source file identifies the park as being in Iowa.
 
-Judge: The location of the park is factually incorrect based on the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The provided texts describe a completely different location than the one defined in the source file. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Honey Creek State Park is a 30-acre Oklahoma state park located on Grand Lake, near the city of Grove in Delaware County. It provides access to Grand Lake for fishing and boating.
+Story: The Honey Creek Area at Grand Lake State Park, previously Honey Creek State Park, is a 30-acre Oklahoma state park located on Grand Lake near the city of Grove in Delaware County. It provides access to Grand Lake for fishing and boating.
 
-Why: The park provides a habitat where species like the Monarch butterfly interact with plants such as Missouri ironweed and Button Eryngo.
+Why: The park provides access to Grand Lake and features various facilities like a lighted boat ramp and fishing docks.
 
 ## Lake Macbride State Park (`ialakemacbride`)
 
-Problems: On September 22, 2026, a 5th-grade student and his teacher drowned in Lake Macbride
+Problems: The text mentions a drowning incident involving a student and teacher.
 
-Judge: The source text contains a tragic event involving the death of a student and teacher, which is inappropriate for a children-friendly nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The source text contains a report of a tragic drowning incident which is not suitable for a children-friendly nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Lake Macbride State Park covers 2,180 acres in Johnson County, Iowa, USA, near the city of Solon. The park is centered on Lake Macbride and features 7 miles of hiking and multi-use trails that travel through forests and restored prairie.
+Story: Lake Macbride State Park is a 2,180-acre state park located in Johnson County, Iowa, United States, near the city of Solon. Both the park and the 900-acre Lake Macbride are named for Iowa conservationist Thomas Huston Macbride.
 
-Why: The park is a popular fishing site where the rare spotted bass can be found in the lake, alongside muskellunge, walleye, and channel catfish.
+Why: Lake Macbride is a popular fishing site where the rare spotted bass can be found, and it is also home to muskellunge, walleye, and channel catfish.
 
 ## Lake Wapello State Park (`ialakewapello`)
 
-Problems: The text claims Lake Wapello is a 'natural lake' while the source text does not explicitly confirm this and Wikipedia often describes such park lakes as man-made reservoirs.
+Problems: 289-acre natural lake
 
-Judge: The source text provided does not contain information confirming the lake is natural, and describing it as such may be factually incorrect based on typical state park lake origins. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The source text describes Lake Wapello as a 289-acre lake, but it does not state that it is a natural lake; in fact, state park lakes in Iowa are typically man-made reservoirs. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Lake Wapello State Park is located in Davis County in the U.S. state of Iowa, west of the town of Drakesville. The park focuses on recreational use of Lake Wapello, which is a 289-acre natural lake.
+Story: Lake Wapello State Park is a state park located in Davis County in the U.S. state of Iowa, west of the town of Drakesville. It contains Lake Wapello, which is a 289-acre natural lake.
 
-Why: The park contains Lake Wapello and features several hiking trails, including a 6.6-mile trail circumnavigating the lake.
-
-## Pikes Peak State Park (`iapikespeak`)
-
-Problems: Spot check: the story calls a state park a forest (kind-label leak, "is a forest").
-
-Judge: The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Pikes Peak State Park is a forest in Iowa, United States, covering nearly a thousand acres in Clayton County. It features a 500-foot bluff overlooking the Upper Mississippi River opposite the confluence of the Wisconsin River.
-
-Why: It is part of a larger complex of parks, reserves, and refuges which will be connected by the Northeast Iowa Legacy Trail System.
-
-## Stone State Park (`iastone`)
-
-Problems: Spot check: the story calls a state park a forest (kind-label leak, "is a forest").
-
-Judge: The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Stone State Park is a forest located in Iowa, United States, in the bluffs and ravines adjacent to the Big Sioux River. It consists of almost 1,600 acres in Woodbury and Plymouth Counties, overlooking the South Dakota-Iowa border. Wild turkey and white-tailed deer are found in the park.
-
-Why: The park is near the northernmost extent of the Loess Hills and features a transition from clay bluffs and prairie to sedimentary rock hills and bur oak forest.
+Why: The park focuses on recreational use of Lake Wapello and supports swimming, boating, fishing, camping, and hiking.
 
 ## Glade Creek State Park (`idgladecreek`)
 
@@ -214,13 +184,13 @@ Why: The park provides a habitat for various animals such as the pinesiskin, Ame
 
 ## Harriman State Park (`idharriman`)
 
-Problems: The text claims the park is situated on the 11,000-acre Harriman Wildlife Refuge, but the source text states it is situated on the 11,000-acre Harriman State Park (which is the park itself, not a separate refuge).
+Problems: Harriman Wildlife Refuge
 
-Judge: The text incorrectly identifies the park as being located on a 'Harriman Wildlife Refuge', whereas the source text clarifies that the park itself is the 11,000-acre area. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The source text identifies the area as Harriman State Park, not a 'Harriman Wildlife Refuge'. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Harriman State Park is a public recreation area situated on the 11,000-acre Harriman Wildlife Refuge in eastern Idaho, United States. It serves as a habitat for various wildlife, including elk, moose, sandhill cranes, trumpeter swans, and the occasional black or grizzly bear. Henrys Fork, a fly-fishing stream of note, winds through park meadows for eight miles.
+Story: Harriman State Park is a public recreation area situated on the 11,000-acre Harriman Wildlife Refuge in Fremont County, located in eastern Idaho, United States. It features Henrys Fork, a fly-fishing stream of note, and serves as a habitat for wildlife including elk, moose, sandhill cranes, trumpeter swans, and bears.
 
-Why: Two-thirds of the trumpeter swans that winter in the contiguous United States spend the season in Harriman State Park. The state park is located within the Henry's Fork Caldera, which is part of the Greater Yellowstone Ecosystem.
+Why: The state park is located within the Henrys Fork Caldera, which is part of the Greater Yellowstone Ecosystem. Two-thirds of the trumpeter swans that winter in the contiguous United States spend the season here.
 
 ## Cahokia Mounds State Historical Site (`ilcahokiamoundssta`)
 
@@ -236,51 +206,21 @@ Why: The site records species in the area and forms part of the region's environ
 
 Problems: The text claims the park occupies 15,776 acres, while the source text states it occupies 15,543 acres.
 
-Judge: The acreage figure provided in the story is inconsistent with the description section of the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The acreage figure provided in the story is inconsistent with the specific value given in the source text's description section. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Brown County State Park is located in the United States in the center of the southern half of the state of Indiana. Occupying 15,776 acres, it is by far the largest of 24 state parks in Indiana. The park opened in 1929 and is known for its scenic views of the hills of southern Indiana.
+Story: Brown County State Park is located in the United States in the center of the southern half of the state of Indiana. Occupying 15,776 acres, it is by far the largest of 24 state parks in Indiana. The park is known for its scenic views of the hills of southern Indiana and a wide variety of trees.
 
-Why: Two portions of the park have been designated as nature preserves giving them additional protection from development. The 3,349-acre Ten O'Clock Line Nature Preserve contains yellowwood trees and is the home of some of Indiana's deep forest species.
-
-## Lincoln State Park (`inlincoln`)
-
-Problems: The text states the gravesite of Nancy Hanks Lincoln is in the park, but the source says it is in the adjacent Lincoln Boyhood National Memorial.
-
-Judge: The text incorrectly claims the gravesite of Nancy Hanks Lincoln is within the park, contradicting the source text which specifies it is in the adjacent National Memorial. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Lincoln State Park is located in southern Indiana in Spencer County. Established in 1932, the park encompasses 1,747 acres and includes two lakes, campgrounds, and the Sarah Lincoln Woods Nature Preserve.
-
-Why: The park provides access to many sites important to Abraham Lincoln during his childhood, including the gravesite of his mother Nancy Hanks Lincoln.
+Why: The area includes portions designated as nature preserves that provide additional protection from development, such as Ogle Hollow Nature Preserve and Ten O'Clock Line Nature Preserve. These preserves contain rare yellowwood trees and deep forest species.
 
 ## Mounds State Park (`inmounds`)
 
-Problems: The text states there are ten ceremonial earthworks, but the source text says there are 11 total (seven enclosures and four additional earthworks).
+Problems: The text mentions 'ten ceremonial mounds' while the source states there are 'seven enclosures and four additional earthworks' (totaling 11) and 'ten earthworks' in another section.; The text claims the earthworks were 'a dedication to the Sun God and Earth Mother' as a fact, whereas the source presents this as a theory or interpretation.
 
-Judge: The count of earthworks provided in the text contradicts the specific breakdown provided in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The text contains factual inaccuracies regarding the count of earthworks and presents speculative interpretations of their purpose as established facts. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Mounds State Park is located near Anderson, Indiana. Archaeological surveys show that people have used the land for about 10,000 years. The park features ten ceremonial earthworks built by the prehistoric Adena culture and later used by the Hopewell culture.
+Story: Mounds State Park is a state park near Anderson, Indiana featuring Native American heritage, and ten ceremonial mounds built by the prehistoric Adena culture. Archaeological surveys have shown that people have used the land for about 10,000 years.
 
-Why: The earthworks serve as a dedicated site of Native American heritage, featuring ancient ceremonial enclosures and mounds built as a dedication to the Sun God and Earth Mother.
-
-## Turkey Run State Park (`inturkeyrun`)
-
-Problems: The text claims Turkey Run is Indiana's second state park, but the source text states McCormick's Creek State Park was the first and Turkey Run was the second.
-
-Judge: The claim that Turkey Run is Indiana's second state park is technically supported by the source, but the phrasing in the STORY implies it is a definitive fact about its status without clarifying the context of the first park, and the source text explicitly identifies McCormick's Creek as the first, making the STORY's presentation slightly misleading for a children's atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Turkey Run State Park is Indiana's second state park, located in Parke County along State Road 47. Established in 1916, it spans a forested area featuring deep gorges and sandstone canyons formed by glacial meltwaters. The park includes historical sites, a suspension bridge across Sugar Creek, and Rocky Hollow Falls Canyon Nature Preserve.
-
-Why: The park protects a rugged gorge system carved into Mansfield sandstone by glacial waters. It shares the Sugar Creek corridor and a similar landscape with nearby Shades State Park.
-
-## Scott State Park (`ksscott`)
-
-Problems: The text claims the site holds the 'ruined Taos Pueblo', but the source states the site is the location of the 'El Cuartelejo' ruins, which were built by Taos Indians.
-
-Judge: The text incorrectly identifies the site as the 'Taos Pueblo' itself, rather than a pueblo built by Taos people, which is a confusing and inaccurate representation of the historical site. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Lake Scott State Park is a 1,020-acre Kansas state park in Scott County, United States, established in 1928. It surrounds a spring-fed freshwater lake and is home to El Cuartelejo, the only known Indian pueblo in Kansas.
-
-Why: The site holds the ruined Taos Pueblo, which was built in 1664 by Indians escaping Spanish colonial rule in New Mexico. The foundations were reconstructed and designated a National Historic Landmark.
+Why: The park preserves a complex of earthworks created as a dedication to the Sun God and Earth Mother, including the Great Mound.
 
 ## Tuttle Creek State Parks (`kstuttlecreekstate`)
 
@@ -294,23 +234,23 @@ Why: Recorded species at Tuttle Creek State Parks include birds and plants such 
 
 ## Jenny Wiley State Resort Park (`kyjennywileystater`)
 
-Problems: The texts mention a trail marking the path Wiley took to escape.
+Problems: survivor of captivity; murdered her brother and four children by tomahawk
 
-Judge: The source text describes the Jenny Wiley Trail as marking the path she took to escape her captors, which involves graphic historical violence unsuitable for a children's nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The text includes graphic and violent historical details about the namesake that are inappropriate for a children's nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Jenny Wiley State Resort Park covers 2,871 acres in Kentucky, USA, featuring Dewey Lake as its centerpiece. Founded on January 1, 1954, it was named for pioneer woman Virginia Jenny Wiley. The area lies in a moist Appalachian environment.
+Story: Jenny Wiley State Resort Park covers 2,871 acres in Kentucky, USA, with Dewey Lake as its centerpiece. Founded on January 1, 1954, it was named for Virginia Jenny Wiley, a pioneer woman and captivity survivor. The area features a moist Appalachian environment.
 
-Why: The park preserves a moist Appalachian environment that includes Dewey Lake and a trail marking the path Wiley took to escape.
+Why: The park lies in the Levisa Fork river area and the Big Sandy Valley. Fishing is very popular at Dewey Lake, which held the Kentucky record for largest tiger muskie.
 
 ## Natural Bridge State Resort Park (`kynaturalbridgesta`)
 
-Problems: The text states the bats were recorded in 1981, but the source says they were found in the 1950s.
+Problems: The text states the park was 'Founded in 1895', but the source indicates it was founded as a private tourist attraction in 1895 and only became a state park in 1926.
 
-Judge: The date provided in the text for the first recording of the Virginia big-eared bats contradicts the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The text conflates the date the site was first used as a private attraction with the date it was established as a state park, which is misleading. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Natural Bridge State Resort Park is a public recreation area located in Kentucky, USA, featuring a natural sandstone arch spanning 78 feet. Founded in 1895, the approximately 2,300-acre state park includes unique rock formations and over 20 miles of trails.
+Story: Natural Bridge State Resort Park is a public recreation area located in Kentucky, USA, featuring a natural sandstone arch formed by weathering over millions of years. Founded in 1895, the approximately 2,300-acre state park contains unique sandstone rock formations, including the Balanced Rock.
 
-Why: In 1981, land within the state park was dedicated into the nature preserves system to protect ecological communities and rare species habitat, including providing a home where the first federally endangered Virginia big-eared bats in Kentucky were recorded.
+Why: In 1981, around 1,200 acres of the land was dedicated as a nature preserve to protect ecological communities and rare species habitat, having previously recorded the first federally endangered Virginia big-eared bats in Kentucky.
 
 ## Perryville Battlefield State Historic Site (`kyperryvillebattle`)
 

@@ -1,14 +1,14 @@
 {
- "story": "Lake Murphysboro State Park is an Illinois state park in Jackson County, United States, covering 1,022 acres. The famous 2015 it do go down video was filmed in the lake.",
- "matters": "The lake is located right before the dam drop to the Big Muddy River.",
+ "story": "Lake Murphysboro State Park is an Illinois state park covering 1,022 acres in Jackson County, Illinois, United States. The famous 2015 it do go down video was filmed in the lake right before the dam drop to the Big Muddy River.",
+ "matters": "The park features a lake that connects via a dam drop to the Big Muddy River.",
  "id": "illakemurphysboro",
  "name": "Lake Murphysboro State Park",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 1491,
-  "candidatesTokenCount": 77,
-  "totalTokenCount": 1568,
+  "candidatesTokenCount": 91,
+  "totalTokenCount": 1582,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -17,6 +17,6 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T17:03:49+00:00",
- "rejected": "matters has 69 characters (the place check needs 80 to 520)"
+ "at": "2026-12-23T18:44:09+00:00",
+ "rejected": "matters has 77 characters (the place check needs 80 to 520)"
 }

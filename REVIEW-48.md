@@ -1,5 +1,23 @@
 # REVIEW-48.md
 
+## Sycamore State Park (`ohsycamore`)
+
+**Story** (46 words): Sycamore State Park is a 2,384-acre protected woodlands and public recreation park located in Ohio, United States. Dedicated as a state park in November 1979, it holds a ceremonial mound built by the Adena Native Americans who resided in Ohio around 800 B.C. to 700 A.D.
+
+**Why it matters** (28 words): The park is situated along Wolf Creek, which is a tributary of the Miami River in Montgomery County, Ohio, and it features fertile soil that attracted early settlers.
+
+## West Branch State Park (`ohwestbranch`)
+
+**Story** (32 words): West Branch State Park is located in Ohio, USA, east of Ravenna on the west branch of the Mahoning River. The public recreation area opened in 1966 and encompasses land and water.
+
+**Why it matters** (18 words): The Michael J. Kirwan Reservoir was developed for recreation, water supply, flood control, and fish and wildlife management.
+
+## Wolf Run State Park (`ohwolfrun`)
+
+**Story** (31 words): Wolf Run State Park is a public recreation area located in Ohio, in the United States. It is a 1,338-acre public recreation area featuring hiking on trails and Wolf Run Lake.
+
+**Why it matters** (24 words): The state park features hiking on trails that include a section of the Buckeye Trail, plus swimming, boating, and fishing on Wolf Run Lake.
+
 ## Arrowhead State Park (`okarrowhead`)
 
 **Story** (34 words): Arrowhead State Park is an Oklahoma state park area located in northern Pittsburg County on a peninsula of Eufaula Lake. The park covers 2,200 acres and offers tent sites, RV sites, and equestrian trails.
@@ -71,22 +89,4 @@
 **Story** (24 words): Okmulgee/dripping State Park is located in Oklahoma, USA. It is home to species such as the Fragrant sumac, Eastern Persimmon, White-tailed deer, and Raccoon.
 
 **Why it matters** (27 words): Species at Okmulgee/dripping State Park interact within local food webs, with records showing animals like the Carolina Chickadee eating Eastern Persimmon and the White-tailed deer eating Virginia-creeper.
-
-## Osage Hills State Park (`okosagehills`)
-
-**Story** (47 words): Osage Hills State Park is a 1,100-acre Oklahoma state park located in eastern Osage County, near the cities of Pawhuska and Bartlesville. Built beginning in 1935, it is one of the seven original parks constructed for the State of Oklahoma by members of the Civilian Conservation Corps.
-
-**Why it matters** (16 words): Wildlife is abundant in the park and includes whitetail deer, wild turkey, bobcat, raccoon, and more.
-
-## Quartz Mountain State Resort Park (`okquartzmountainst`)
-
-**Story** (27 words): Quartz Mountain State Resort Park is located in Oklahoma, USA. It is home to wildlife and plants such as the white-tailed deer, raccoon, and Texas live oak.
-
-**Why it matters** (17 words): The park provides a habitat for various recorded species including the mourning dove and the northern cardinal.
-
-## Robbers Cave State Park (`okrobberscavestate`)
-
-**Story** (49 words): Robbers Cave State Park is a state park located in the scenic, hilly woodlands of the Sans Bois Mountains of southeast Oklahoma. The park and adjoining wildlife management area covers more than 8,000 acres and includes three lakes. It is historically notable as a former hideout for infamous outlaws.
-
-**Why it matters** (35 words): The park encompasses three lakes created by dams built on Fourche Maline Creek, a tributary of Poteau River. It offers visitors acres of discovery and enjoyment including trout fishing in season, boating, and hiking trails.
 

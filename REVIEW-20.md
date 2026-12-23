@@ -1,10 +1,28 @@
 # REVIEW-20.md
 
+## Rock Cut State Park (`ilrockcut`)
+
+**Story** (46 words): Rock Cut State Park is a state park of the U.S. state of Illinois located in Winnebago County. It covers 3,254 acres and envelops Pierce Lake and Olson Lake. Wildlife and plants grow abundantly due to the plentiful supply of water and moisture throughout the park.
+
+**Why it matters** (26 words): Rock Cut State Park has one of the largest and few remaining grassland and wildflower prairies left. Waterfowl, hawks, and other birds can be frequently spotted.
+
+## Siloam Springs State Park (`ilsiloamsprings`)
+
+**Story** (44 words): Siloam Springs State Park is an Illinois state park on 3,323 acres in Adams and Brown counties, Illinois, United States. It features flatlands, forested gullies, steep wooded valleys, ridge tops, and scenic crests, and is home to deer, wild turkeys, squirrels, rabbits, and raccoons.
+
+**Why it matters** (26 words): The park provides a natural home for several species native to Illinois and contains deciduous woodlands consisting of white oak, red oak, and shagbark hickory timber.
+
+## Silver Springs State Fish and Wildlife Area (`ilsilversprings`)
+
+**Story** (48 words): Silver Springs State Fish and Wildlife Area is an Illinois state park on 1,350 acres in Kendall County, Illinois, United States. Established in the late 1960s, the park is named for the natural spring within its boundaries and features four distinct bodies of water including the Fox River.
+
+**Why it matters** (23 words): The park includes areas of native prairie restoration and deciduous forests and wetlands that are populated with species of mammals, birds, and insects.
+
 ## Brown County State Park (`inbrowncounty`)
 
-**Story** (55 words): Brown County State Park is located in the United States in the center of the southern half of the state of Indiana. Occupying 15,776 acres, it is by far the largest of 24 state parks in Indiana. The park opened in 1929 and is known for its scenic views of the hills of southern Indiana.
+**Story** (57 words): Brown County State Park is located in the United States in the center of the southern half of the state of Indiana. Occupying 15,776 acres, it is by far the largest of 24 state parks in Indiana. The park is known for its scenic views of the hills of southern Indiana and a wide variety of trees.
 
-**Why it matters** (38 words): Two portions of the park have been designated as nature preserves giving them additional protection from development. The 3,349-acre Ten O'Clock Line Nature Preserve contains yellowwood trees and is the home of some of Indiana's deep forest species.
+**Why it matters** (36 words): The area includes portions designated as nature preserves that provide additional protection from development, such as Ogle Hollow Nature Preserve and Ten O'Clock Line Nature Preserve. These preserves contain rare yellowwood trees and deep forest species.
 
 ## Charlestown State Park (`incharlestown`)
 
@@ -26,9 +44,9 @@
 
 ## Lincoln State Park (`inlincoln`)
 
-**Story** (31 words): Lincoln State Park is located in southern Indiana in Spencer County. Established in 1932, the park encompasses 1,747 acres and includes two lakes, campgrounds, and the Sarah Lincoln Woods Nature Preserve.
+**Story** (44 words): Lincoln State Park is a state park of Indiana, United States located in southern Indiana in Spencer County. Established in 1932, it encompasses 1,747 acres and has 10 miles of trails. It provides access to many sites important to Abraham Lincoln during his childhood.
 
-**Why it matters** (23 words): The park provides access to many sites important to Abraham Lincoln during his childhood, including the gravesite of his mother Nancy Hanks Lincoln.
+**Why it matters** (16 words): The state park contains the Sarah Lincoln Woods Nature Preserve and receives about 235,000 visitors annually.
 
 ## McCormick's Creek State Park (`inmccormickscreek`)
 
@@ -44,9 +62,9 @@
 
 ## Mounds State Park (`inmounds`)
 
-**Story** (40 words): Mounds State Park is located near Anderson, Indiana. Archaeological surveys show that people have used the land for about 10,000 years. The park features ten ceremonial earthworks built by the prehistoric Adena culture and later used by the Hopewell culture.
+**Story** (38 words): Mounds State Park is a state park near Anderson, Indiana featuring Native American heritage, and ten ceremonial mounds built by the prehistoric Adena culture. Archaeological surveys have shown that people have used the land for about 10,000 years.
 
-**Why it matters** (28 words): The earthworks serve as a dedicated site of Native American heritage, featuring ancient ceremonial enclosures and mounds built as a dedication to the Sun God and Earth Mother.
+**Why it matters** (22 words): The park preserves a complex of earthworks created as a dedication to the Sun God and Earth Mother, including the Great Mound.
 
 ## O'Bannon Woods State Park (`inobannonwoods`)
 
@@ -71,22 +89,4 @@
 **Story** (37 words): Potato Creek State Park is located in the north-central part of Indiana, USA. The park includes Worster Lake, old fields, mature woodlands, restored prairies, and diverse restored wetlands. Native resident birds and migratory birds visit the area.
 
 **Why it matters** (22 words): In 2006, the area was internationally designated as an important bird area because of the migratory and native resident birds it supports.
-
-## Prophetstown State Park (`inprophetstown`)
-
-**Story** (38 words): Prophetstown State Park is located in Indiana, USA. Established in 2004, the park commemorates a Native American village founded in 1808 by Shawnee leaders Tecumseh and his brother Tenskwatawa. It features an open-air museum and a 1920s-era farmstead.
-
-**Why it matters** (26 words): The park provides a living history of a Native American village and a 1920s farmstead, offering insight into the historical and cultural significance of the region.
-
-## Shades State Park (`inshades`)
-
-**Story** (44 words): Shades State Park is located in Indiana, United States, and features steep sandstone cliffs formed when Indiana was covered by ocean hundreds of millions of years ago. Sugar Creek runs through the park. Visitors can canoe and view the small, convex Silver Cascade waterfall.
-
-**Why it matters** (36 words): The park shares similar features with Turkey Run State Park, including steep ravines, slate and sandstone valleys, and small waterfalls. It also includes the Pine Hills Nature Preserve, which protects deep canyons formed by Indian Creek.
-
-## Summit Lake State Park (`insummitlake`)
-
-**Story** (30 words): Summit Lake State Park is located near New Castle in east-central Indiana, USA. The park covers 2,680 acres, including an 800-acre lake, and became Indiana's 19th state park in 1988.
-
-**Why it matters** (30 words): The park is a mix of woodlands, old fields, wetlands, and prairie restoration areas that provide a wide range of flora and fauna, including more than 100 species of birds.
 

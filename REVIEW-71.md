@@ -1,5 +1,23 @@
 # REVIEW-71.md
 
+## Bomoseen State Park (`vtbomoseen`)
+
+**Story** (42 words): Bomoseen State Park is a 3,576-acre state park located in the Taconic Mountains on the western shore of Lake Bomoseen, Vermont, USA. Its boundaries surround nearby Glen Lake and forested land comprising the camping area that is Half Moon Pond State Park.
+
+**Why it matters** (30 words): The Glen Lake Trail connects the Bomoseen campground with the Half Moon campground. Park rangers offer interpretive programs including night hikes, campfire programs, amphibian explorations, and nature crafts and games.
+
+## Burton Island State Park (`vtburtonisland`)
+
+**Story** (30 words): Burton Island State Park is a state park in northwest Vermont, United States. It comprises Burton Island, an island of 253 acres located off St. Albans Point in Lake Champlain.
+
+**Why it matters** (23 words): The park is near other islands of Lake Champlain that are state parks, including Woods Island State Park and Knight Island State Park.
+
+## Button Bay State Park (`vtbuttonbay`)
+
+**Story** (46 words): Button Bay State Park is a 253-acre state park located on the shore of Button Bay on Lake Champlain in Ferrisburgh, Vermont, United States. The park includes the Button Point Natural Area, featuring a 2-acre Button Island and an 8-acre peninsula with a mature forest stand.
+
+**Why it matters** (25 words): The park provides a home for wildlife watching and includes the Button Point Natural Area, which features a mature forest stand on an 8-acre peninsula.
+
 ## Camel's Hump State Park (`vtcamelshump`)
 
 **Story** (37 words): Camel's Hump State Park is a state park in the U.S. state of Vermont, covering 21,224 acres as of 2017. The park straddles the northern Green Mountains and features Camel's Hump, the third highest mountain in Vermont.
@@ -71,22 +89,4 @@
 **Story** (24 words): Perry Holbrook Memorial State Park is located in Vermont, USA. It is home to species such as the Moose, Snowshoe hare, and Black-capped Chickadee.
 
 **Why it matters** (20 words): Wildlife interactions recorded here include the Moose eating Striped maple and the Snowshoe hare eating Canada Yew and Canadian Bunchberry.
-
-## Sentinel Rock State Park (`vtsentinelrock`)
-
-**Story** (31 words): Sentinel Rock State Park covers 356 acres in Westmore, Vermont. Named after a huge glacial boulder called Sentinel Rock, the park features a parking area, interpretative signage, and ADA accessible trails.
-
-**Why it matters** (28 words): The land was donated to the state in 1997 by owner Windsor Wright, and portions of the park continue to be managed as sustainable agricultural and forest land.
-
-## Woodford State Park (`vtwoodford`)
-
-**Story** (40 words): Woodford State Park is a 398-acre state park surrounding Adams Reservoir in Woodford, Vermont. Designated a state park in 1963, it is located at an elevation of 2400 feet in the Green Mountain National Forest along the Molly Stark Byway.
-
-**Why it matters** (28 words): The park is located in the Green Mountain National Forest and provides a habitat for various recorded species including the moose, American black bear, and North American beaver.
-
-## Beacon Rock State Park (`wabeaconrock`)
-
-**Story** (44 words): Beacon Rock State Park is a geologic preserve and public recreation area in Skamania County, Washington, United States. Established in 1935, the park covers 4,464 acres and features an 848-foot basalt volcanic plug named Beacon Rock on the north shore of the Columbia River.
-
-**Why it matters** (28 words): The park includes 9,500 feet of Columbia River shoreline and forested uplands with hiking trails that lead to the summit of Hamilton Mountain and views of Bonneville Dam.
 

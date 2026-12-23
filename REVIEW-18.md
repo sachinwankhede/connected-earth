@@ -1,5 +1,23 @@
 # REVIEW-18.md
 
+## Lake Cascade State Park (`idlakecascade`)
+
+**Story** (58 words): Lake Cascade State Park is a public recreation area in Valley County, Idaho, United States. It consists of multiple units totaling 500 acres around Lake Cascade, which covers 27,000 acres. The state park is home to waterfowl, deer, rainbow trout, raccoon, eagles, black bear, owls, fox, songbirds, badger, coho salmon, elk, cougar, hawks, smallmouth bass, perch, and skunk.
+
+**Why it matters** (18 words): The state park surrounds Lake Cascade, which is an impoundment of the North Fork of the Payette River.
+
+## Lake Walcott State Park (`idlakewalcott`)
+
+**Story** (30 words): Lake Walcott State Park covers 65 acres on the western shore of Lake Walcott in Idaho, United States. The public recreation area sits near the Minidoka Dam east of Acequia.
+
+**Why it matters** (20 words): The Minidoka National Wildlife Refuge adjoins the park and Lake Walcott, which is an 8,000-acre impoundment of the Snake River.
+
+## Land of the Yankee Fork State Park (`idlandoftheyankeef`)
+
+**Story** (41 words): Land of the Yankee Fork State Park is a history-oriented public recreation area covering 521 acres in Custer County, Idaho, United States. Created in 1990, the park interprets Idaho's frontier mining history and includes the ghost towns Bayhorse, Bonanza, and Custer.
+
+**Why it matters** (20 words): The park is operated by the Idaho Department of Parks and Recreation in cooperation with the United States Forest Service.
+
 ## Lucky Peak State Park (`idluckypeak`)
 
 **Story** (44 words): Lucky Peak State Park is a public recreation area covering a total of 240 acres in Ada County, Idaho, near Boise. Created in 1956, the park features units with a sandy beach, boat ramps, and picnicking along Lucky Peak Lake and the Boise River.
@@ -71,22 +89,4 @@
 **Story** (42 words): Buffalo Rock State Park is an Illinois state park on 298 acres in LaSalle County, Illinois, United States. Its sandstone bluffs were carved by the Illinois River, and the park features the Effigy Tumuli art exhibit with five earth art animal sculptures.
 
 **Why it matters** (35 words): The park provides a home and viewing opportunities for many animals, including three American bison, bald eagles, and white-tailed deer. Its trails and sandstone bluffs connect visitors to the natural landscape of the Illinois River.
-
-## Cahokia Mounds State Historical Site (`ilcahokiamoundssta`)
-
-**Story** (24 words): Cahokia Mounds State Historical Site is a forest located in Illinois, USA. It is home to animals such as the whitetaileddee and the groundhog.
-
-**Why it matters** (14 words): The site records species in the area and forms part of the region's environment.
-
-## Castle Rock State Park (`ilcastlerock`)
-
-**Story** (40 words): Castle Rock State Park is a state park in Illinois, United States. One of two parks by this name in the United States, it is home to various plants and animals such as the Eastern white pine and white-tailed deer.
-
-**Why it matters** (25 words): It supports many recorded species like the Black-capped Chickadee and white-tailed deer, which interact with plants like the Eastern white pine within the United States.
-
-## Cave-in-Rock State Park (`ilcaveinrock`)
-
-**Story** (50 words): Cave-in-Rock State Park covers 204 acres in Hardin County, Illinois, in the United States. The main feature is a historic riverside cave worn into the limestone bluffs of the Ohio River by wind, water, and earthquakes. Native Americans used the cave for thousands of years, and outlaws later hid there.
-
-**Why it matters** (31 words): The park provides public access to the Ohio River for camping and hiking, including hikes to the historic cave. It has been a recognized landmark of river tourism since the 1810s.
 

@@ -1,5 +1,23 @@
 # REVIEW-65.md
 
+## Point Reyes National Seashore (`uspointreyesnationalseas`)
+
+**Story** (46 words): Point Reyes National Seashore is a park preserve located on the Point Reyes Peninsula in Marin County, California. It covers 71,028 acres and features wild coastal beaches, headlands, estuaries, and uplands. No other U.S. national park south of Alaska hosts breeding hoofed megafauna and marine megafauna.
+
+**Why it matters** (28 words): The park is part of the Golden Gate Biosphere Network and provides rich habitats that support a high diversity of wildlife, including dozens of rare and endangered plants.
+
+## Port Louisa National Wildlife Refuge (`usportlouisanationalwild`)
+
+**Story** (45 words): Port Louisa National Wildlife Refuge covers 10,780 acres on the Mississippi River at the border of Illinois and Iowa. It is divided into four divisions: Louisa, Horseshoe Bend, Big Timber, and Keithsburg. It is the northernmost refuge in the Mark Twain National Wildlife Refuge Complex.
+
+**Why it matters** (37 words): The refuge was established for the protection of migratory birds and is located along the Mississippi Flyway, a major route for migrating waterfowl. Key goals include conserving wildlife habitats and restoring floodplain functions in the river corridor.
+
+## Quivira National Wildlife Refuge (`usquiviranationalwildlif`)
+
+**Story** (31 words): Quivira National Wildlife Refuge in south central Kansas, United States, includes rare inland marshes and sand dunes covered with prairie grasses. Created in 1955, it reaches a size of 22,135 acres.
+
+**Why it matters** (27 words): Its proximity to the Central Flyway migration route and salt marshes provide a home for a large variety of birds, including endangered least terns and whooping cranes.
+
 ## Red Rock Lakes National Wildlife Refuge (`usredrocklakesnationalwi`)
 
 **Story** (59 words): Red Rock Lakes National Wildlife Refuge is a remote refuge located in the high elevation of the Centennial Valley in the southwestern region of the U.S. state of Montana. Established in 1935, it covers 65,810.25 acres of high elevation prairie and forested uplands. The refuge is best known as the primary location for saving the trumpeter swan from extinction.
@@ -71,22 +89,4 @@
 **Story** (44 words): Scotts Bluff National Monument is located in western Nebraska, United States. It protects over 3,000 acres of towering bluffs, mixed-grass prairie, rugged badlands, and a riparian area along the North Platte River. The site was designated as a National Monument on December 12, 1919.
 
 **Why it matters** (25 words): The monument preserves historic overland trail remnants that served as an important landmark on the Oregon Trail, California Trail, Pony Express Trail, and Mormon Trail.
-
-## Seedskadee National Wildlife Refuge (`usseedskadeenationalwild`)
-
-**Story** (30 words): Seedskadee National Wildlife Refuge is located in western Sweetwater County in the state of Wyoming. Established in 1965, it covers 26,400 acres and includes 36 miles of the Green River.
-
-**Why it matters** (19 words): The refuge was established to mitigate wildlife habitat loss resulting from dam construction and shelters birds, mammals, and fish.
-
-## Seney National Wildlife Refuge (`usseneynationalwildlifer`)
-
-**Story** (48 words): The Seney National Wildlife Refuge is a managed wetland in Schoolcraft County in the U.S. state of Michigan, established in 1935. It covers an area of 95,212 acres and contains the Strangmoor Bog National Natural Landmark. River otters, beavers, moose, black bears, and wolves live in the refuge.
-
-**Why it matters** (30 words): The Seney National Wildlife Refuge's Canada goose project is considered to be one of the key programs in re-establishing the Canada goose as a major wetland bird of North America.
-
-## Sevilleta National Wildlife Refuge (`ussevilletanationalwildl`)
-
-**Story** (31 words): Sevilleta National Wildlife Refuge covers 230,000 acres in New Mexico, established on December 28, 1973. The Rio Salado and the Rio Grande flow through it, and four major biomes unite here.
-
-**Why it matters** (23 words): The refuge hosts the endangered southwestern willow flycatcher, critical habitat for the threatened southwestern yellow-billed cuckoo, and the endangered Rio Grande silvery minnow.
 

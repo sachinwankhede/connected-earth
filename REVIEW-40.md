@@ -1,5 +1,23 @@
 # REVIEW-40.md
 
+## Niobrara State Park (`neniobrara`)
+
+**Story** (45 words): Niobrara State Park is located in the northeast corner of Nebraska at the confluence of the Missouri and Niobrara rivers. The present-day site opened in 1987 after the purchase of 1,231 acres of higher land. White-tailed deer and wild turkeys roam the park by day.
+
+**Why it matters** (19 words): The park includes the Niobrara River Bridge, a decommissioned railroad bridge listed on the National Register of Historic Places.
+
+## Platte River State Park (`neplatteriver`)
+
+**Story** (45 words): Platte River State Park is a public recreation area encompassing 453 acres on the southern bluffs of the Platte River two miles west of Louisville, Nebraska. Created on August 13, 1982, the state park has a relatively steep, rolling topography with much of it forested.
+
+**Why it matters** (24 words): The state park is part of the Platte River Valley, where improvements have been announced to upgrade visitor experiences at four public recreation areas.
+
+## Ponca State Park (`neponca`)
+
+**Story** (43 words): Ponca State Park is a public recreation area located on the banks of the Missouri River in northeastern Nebraska, USA. Created in 1934, its approximately 2,100 acres are situated among high bluffs and steep, forested hills adjacent to the Missouri National Recreational River.
+
+**Why it matters** (35 words): The park is noted for its biodiversity, where eastern woodland flowers grow among prairie plants. It is also known for concentrations of waterfowl that congregate during spring and fall migrations, along with wintering bald eagles.
+
 ## Smith Falls State Park (`nesmithfalls`)
 
 **Story** (40 words): Smith Falls State Park covers 250 acres in Nebraska, USA, and features the highest waterfall in the state at 63 feet. The narrow canyon provides a cool, sheltered microclimate that is home to paper birch and a grove of aspens.
@@ -71,22 +89,4 @@
 **Story** (26 words): Miller State Park is the oldest state-run park in New Hampshire, USA. Established in 1891, the 533-acre park is centered on Pack Monadnock, a 2,290-foot mountain.
 
 **Why it matters** (20 words): The mountain is home to the Pack Monadnock Raptor Observatory, which draws regional birdwatchers who observe the autumn hawk migration.
-
-## Northwood Meadows State Park (`nhnorthwoodmeadows`)
-
-**Story** (33 words): Northwood Meadows State Park covers 674.5 acres in the town of Northwood, New Hampshire. The state purchased the land in 1990. The wooded park features a vast wetlands area containing Burtt Wildlife Pond.
-
-**Why it matters** (26 words): The park abuts the Forest Peters Wildlife Management Area. It includes a pond created by a dammed brook where animals like the North American beaver live.
-
-## Pawtuckaway State Park (`nhpawtuckaway`)
-
-**Story** (50 words): Pawtuckaway State Park is a 5,500-acre preserve in New Hampshire, United States, named for Pawtuckaway Lake and the Pawtuckaway Mountains. It features ancient volcanic ring dikes dating from 130 to 110 million years ago and extends from the west shore of the lake to the west side of the mountains.
-
-**Why it matters** (18 words): The park lies within the Northeastern coastal forests ecoregion. Its level is managed for recreational and environmental uses.
-
-## Pillsbury State Park (`nhpillsbury`)
-
-**Story** (44 words): Pillsbury State Park is a state park located mainly in Washington and partially in Goshen, New Hampshire, in the United States. It is home to the headwaters of the Ashuelot River and contains one of the more rustic campgrounds in the state park system.
-
-**Why it matters** (11 words): Hiking trails connect the park to the 51-mile-long Monadnock-Sunapee Greenway trail.
 

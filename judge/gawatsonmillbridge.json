@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Watson Mill Bridge State Park is a 1,018-acre Georgia state park located in Georgia, USA, near Comer and Carlton on the South Fork of the Broad River. It is named for the Watson Mill Bridge, built in 1885, which is the longest original-site covered bridge in Georgia.",
+ "matters": "The site is listed on the National Register of Historic Places as the Watson Mill Covered Bridge and Mill Historic District.",
+ "id": "gawatsonmillbridge",
+ "name": "Watson Mill Bridge State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1696,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1741,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1696
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T18:48:16+00:00"
+}

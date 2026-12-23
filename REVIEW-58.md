@@ -1,5 +1,23 @@
 # REVIEW-58.md
 
+## Buffalo Gap National Grassland (`usbuffalogapnationalgras`)
+
+**Story** (40 words): Buffalo Gap National Grassland is located primarily in southwestern South Dakota, United States, and is the second largest National Grassland. Its characteristics include mixed prairie and chalky badlands, and it surrounds Badlands National Park and Minuteman Missile National Historic Site.
+
+**Why it matters** (27 words): In the Conata Basin region of the grassland, a federal reintroduction program has established a small but sustainable population of black-footed ferrets, which were previously extirpated mammals.
+
+## Buffalo Lake National Wildlife Refuge (`usbuffalolakenationalwil`)
+
+**Story** (38 words): Buffalo Lake National Wildlife Refuge is a protected area in Randall County in the Texas Panhandle. It covers 7,664 acres of shortgrass prairies, marshes, woodlands, and canyon walls. The area forms a home for migratory and year-round wildlife.
+
+**Why it matters** (22 words): The refuge forms a habitat for black-tailed prairie dogs and burrowing owls. Its shallow lake provides key roosting habitat for migrating birds.
+
+## Canaveral National Seashore (`uscanaveralnationalseash`)
+
+**Story** (41 words): Canaveral National Seashore is located on a barrier island between New Smyrna Beach and Titusville, Florida, in Volusia and Brevard Counties. Created on January 3, 1975, the park occupies 57,662 acres and features 24 miles of beaches, dunes, and mangrove wetlands.
+
+**Why it matters** (29 words): The park is home to more than 1,000 plant species and 310 bird species. It also represents the longest expanse of undeveloped land along the East Coast of Florida.
+
 ## Cape Hatteras National Seashore (`uscapehatterasnationalse`)
 
 **Story** (42 words): Cape Hatteras National Seashore is the first national seashore, stretching over 70 miles of barrier islands from Bodie Island to Ocracoke Island in North Carolina. Congress authorized the park on August 17, 1937, and it was officially established on January 12, 1953.
@@ -71,22 +89,4 @@
 **Story** (34 words): Chequamegon National Forest is a U.S. National Forest in northern Wisconsin. Established in 1933, the area comprises three units totaling 865,825 acres. The land, trees and vegetation are part of the North Woods ecoregion.
 
 **Why it matters** (30 words): The forest is part of the upper Great Lakes region and includes the Moquah Barrens Research Natural Area, along with officially designated wilderness areas of the National Wilderness Preservation System.
-
-## Cherokee National Forest (`uscherokeenationalforest`)
-
-**Story** (52 words): The Cherokee National Forest is located in the U.S. states of Tennessee and North Carolina. Created on June 14, 1920, it covers an estimated area of 655,598 acres. The forest is home to mammalian species such as black bear, raccoon, coyote, skunk, opossum, beaver, bobcat, chipmunk, river otter, woodchuck, and white-tailed deer.
-
-**Why it matters** (29 words): The forest is part of the National Wilderness Preservation System through eleven official wilderness areas. It contains notable sites including the Appalachian Trail and supports diverse recreation and wildlife.
-
-## Chickasaw National Recreation Area (`uschickasawnationalrecre`)
-
-**Story** (40 words): Chickasaw National Recreation Area is located in south-central Oklahoma in the foothills of the Arbuckle Mountains near Sulphur in Murray County. It covers 9,888.83 acres, with water covering 2,409 acres. The park preserves partially forested hills, springs, streams, and lakes.
-
-**Why it matters** (22 words): The park preserves natural fresh and mineral springs that were originally protected to prevent developers from turning them into a private resort.
-
-## Chickasaw National Wildlife Refuge (`uschickasawnationalwildl`)
-
-**Story** (38 words): Chickasaw National Wildlife Refuge is a 25,006-acre National Wildlife Refuge located along the Mississippi River in West Tennessee. Established in 1985, the area is noted for a diversity of wildlife, notably white-tailed deer, wild turkey, beaver, and waterfowl.
-
-**Why it matters** (17 words): The refuge protects a diverse range of animals and habitats along the Mississippi River in West Tennessee.
 

@@ -32,15 +32,15 @@ Why: The park is a critical link in the Chino-Puente Hills wildlife corridor. It
 
 ## Red Rock Canyon State Park (`caredrockcanyon`) - matters has 74 characters (the place check needs 80 to 520)
 
-Story: Red Rock Canyon State Park is located in Kern County, California, in the United States. It is a state park listed among various places called Red Rock Canyon.
+Story: Red Rock Canyon State Park is located in Kern County, California, USA. It is one of the places known as Red Rock Canyon.
 
-Why: The park is associated with species occurrence records in California, USA.
+Why: The park is listed among parks named Red Rock Canyon in the United States.
 
 ## Sleeping Giant State Park (`ctsleepinggiant`) - names not in the research text: States, United
 
-Story: Sleeping Giant State Park is a rugged mountain located in Connecticut, United States, that looks like a slumbering human figure. The state park covers 1,500 acres and was created in 1924. It features a historic stone observation tower built by the Works Progress Administration in the 1930s.
+Story: Sleeping Giant State Park is a rugged mountain located in Connecticut, United States, that looks like a giant human sleeping on their back. Created in 1924, the park covers 1,500 acres and features a stone observation tower built in the 1930s.
 
-Why: The park is part of the Metacomet Ridge and generates varied terrain that is home to several plant and animal species that are state-listed or globally rare. It also serves as an important seasonal raptor migration path.
+Why: The park belongs to the Metacomet Ridge and features rare microclimates like oak savannas and hemlock ravines. It is also an important seasonal raptor migration path.
 
 ## Sunnybrook State Park (`ctsunnybrook`) - names not in the research text: States, United
 
@@ -104,15 +104,15 @@ Why: The park is home to the oopu alamo o, an endemic Hawaiian species of goby f
 
 ## Ha'ena State Park (`hihaena`) - names not in the research text: Kaua'i
 
-Story: Ha'ena State Park is a state park on the north shore of the Hawaiian island of Kaua'i. The 230-acre park covers an area where the Kuhio Highway ends, often called the end of the road. It provides access to beaches, trails, and ancient Hawaiian sites including sea caves estimated to be more than 4,000 years old.
+Story: Ha'ena State Park is a state park on the north shore of the Hawaiian island of Kaua'i. Covering 230 acres, it is often called the end of the road and provides access to beaches, trails, and ancient Hawaiian sites including sea caves estimated to be more than 4,000 years old.
 
-Why: The park provides access to the Kalalau Trail trailhead, an 11-mile footpath that is the only land access to Nā Pali Coast State Park. It is also an environmental, cultural, and historically unique destination management example.
+Why: The park provides the Kalalau Trail trailhead, which is the only land access to Nā Pali Coast State Park. It also features archaeological sites associated with the hula, including a heiau dedicated to Laka.
 
-## Makena State Park (`himakena`) - matters has 70 characters (the place check needs 80 to 520)
+## Makena State Park (`himakena`) - matters has 58 characters (the place check needs 80 to 520)
 
-Story: Makena State Park is a 165-acre beachside park in Makena on the island of Maui, Hawaii. Located just south of Wailea, it contains three separate beaches and a dormant volcanic cinder cone.
+Story: Makena State Park is a 165-acre beachside park in Makena on the island of Maui, Hawaii. Located just south of Wailea, it contains three separate beaches and a dormant volcanic cinder cone called Pu'u Ola'i.
 
-Why: Just to the south of the park is the Ahihi Kinau Natural Area Reserve.
+Why: Just to the south is the Ahihi Kinau Natural Area Reserve.
 
 ## Waimea Canyon State Park (`hiwaimeacanyon`) - names not in the research text: Kauai
 
@@ -156,11 +156,11 @@ Story: Illini State Park is a forest covering 510 acres in LaSalle County, Illin
 
 Why: The park is located in Illinois, USA.
 
-## Lake Murphysboro State Park (`illakemurphysboro`) - matters has 69 characters (the place check needs 80 to 520)
+## Lake Murphysboro State Park (`illakemurphysboro`) - matters has 77 characters (the place check needs 80 to 520)
 
-Story: Lake Murphysboro State Park is an Illinois state park in Jackson County, United States, covering 1,022 acres. The famous 2015 it do go down video was filmed in the lake.
+Story: Lake Murphysboro State Park is an Illinois state park covering 1,022 acres in Jackson County, Illinois, United States. The famous 2015 it do go down video was filmed in the lake right before the dam drop to the Big Muddy River.
 
-Why: The lake is located right before the dam drop to the Big Muddy River.
+Why: The park features a lake that connects via a dam drop to the Big Muddy River.
 
 ## Nauvoo State Park (`ilnauvoo`) - names not in the research text: Illinois'
 
@@ -186,11 +186,11 @@ Story: Shakamak Prairie Nature Preserve is located in Indiana, USA.
 
 Why: It is a nature preserve that provides a habitat for various recorded species.
 
-## Dale Hollow Lake State Park (`kydalehollowlakest`) - matters has 64 characters (the place check needs 80 to 520)
+## Dale Hollow Lake State Park (`kydalehollowlakest`) - matters has 60 characters (the place check needs 80 to 520)
 
-Story: Dale Hollow Lake State Park is located on the Frogue Peninsula on the northern shore of Dale Hollow Reservoir in Clinton and Cumberland counties in Kentucky, USA. The park comprises 3,400 acres while the lake comprises 27,600 acres.
+Story: Dale Hollow Lake State Park is located on the Frogue Peninsula on the northern shore of Dale Hollow Reservoir in Clinton and Cumberland counties, Kentucky. The park comprises 3,400 acres, and the lake comprises 27,600 acres.
 
-Why: The source text does not state why the place matters for nature.
+Why: Dale Hollow Lake State Resort Park is a Kentucky state park.
 
 ## Greenbo Lake State Resort Park (`kygreenbolakestate`) - matters has 64 characters (the place check needs 80 to 520)
 

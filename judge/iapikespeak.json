@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in an appropriate tone for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Pikes Peak State Park is a state park in Clayton County, Iowa, United States. It is nearly a thousand acres in extent and features a 500-foot bluff overlooking the Upper Mississippi River. The land was never cleared and largely remains as it was before the settlers.",
+ "matters": "It is part of a larger complex of parks, reserves, and refuges which include Effigy Mounds National Monument and the Upper Mississippi River National Wildlife and Fish Refuge. The Northeast Iowa Legacy Trail System will connect elements of these sites.",
+ "id": "iapikespeak",
+ "name": "Pikes Peak State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1716,
+  "candidatesTokenCount": 37,
+  "totalTokenCount": 1753,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1716
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T18:49:52+00:00"
+}

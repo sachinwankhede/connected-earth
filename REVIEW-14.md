@@ -1,5 +1,11 @@
 # REVIEW-14.md
 
+## Providence Canyon Outdoor Recreation Area (`gaprovidencecanyon`)
+
+**Story** (36 words): Providence Canyon Outdoor Recreation Area is located in Georgia, USA. It is a place where bayberry, floweringdogwo, blackjackoak, sarsaparillavi, arrowwood, whiteoak, northerncardin, tuftedtitmouse, carolinachicka, easterntigersw, gulffritillary, whitetaileddee, americancrow, carolinawren, whiteeyedvireo, raccoon, and greenanole can be found.
+
+**Why it matters** (19 words): The park provides a habitat for various species recorded in GBIF within about 1.5 km of the park location.
+
 ## Reed Bingham State Park (`gareedbingham`)
 
 **Story** (46 words): Reed Bingham State Park is a 1,613 acre Georgia state park located in Colquitt County and Cook County. The park surrounds a 375-acre lake and features a 3.5 mile long Coastal Plains Nature Trail going through a baldcypress swamp, a pitcher plant bog, and sandhill area.
@@ -29,6 +35,12 @@
 **Story** (43 words): Unicoi State Park is a 1,050-acre forest established in 1954 in Georgia, USA, located in the northeastern portion of the state. Its centerpiece is Unicoi Lake on Smith Creek, and the park is especially popular in October when the autumn leaves change colors.
 
 **Why it matters** (25 words): The park provides a habitat for various animals such as the black bear, white-tailed deer, and gray fox, while offering access to Anna Ruby Falls.
+
+## Watson Mill Bridge State Park (`gawatsonmillbridge`)
+
+**Story** (47 words): Watson Mill Bridge State Park is a 1,018-acre Georgia state park located in Georgia, USA, near Comer and Carlton on the South Fork of the Broad River. It is named for the Watson Mill Bridge, built in 1885, which is the longest original-site covered bridge in Georgia.
+
+**Why it matters** (21 words): The site is listed on the National Register of Historic Places as the Watson Mill Covered Bridge and Mill Historic District.
 
 ## Northern Gulf of Mexico (`gulf`)
 
@@ -62,9 +74,9 @@
 
 ## Keaīwa Heiau State Recreation Area (`hikeaiwaheiau`)
 
-**Story** (39 words): Keaīwa Heiau State Recreation Area is a forest located on Oʻahu, Hawaiʻi, featuring the ruins of a 16th-century stone temple. The recreation area includes camping facilities and a trail where native ohia lehua and koa trees may be viewed.
+**Story** (53 words): Keaīwa Heiau State Recreation Area is located on Oʻahu, Hawaiʻi, at the summit of a hill and neighborhood called ʻAiea Heights. It contains the ruins of a temple erected in the 16th century by Kakuhihewa, the 15th Aliʻi ʻAimoku of Oahu. Visitors can view native ohia lehua and koa trees along the trail.
 
-**Why it matters** (30 words): The site contains abundant medicinal herbs that were used as an ancient herbal clinic by kahuna for healing medicine. Visitors still leave temple offerings here hoping to experience medicinal benefits.
+**Why it matters** (30 words): The site features abundant medicinal herbs that were used by kahuna as an ancient herbal clinic for medicinal healing. Its reputed healing powers still draw visitors who leave temple offerings.
 
 ## Koke'e State Park (`hikokee`)
 
@@ -77,16 +89,4 @@
 **Story** (29 words): Lydgate State Park is a forest located in Hawaii, USA. It is home to species such as the Zebra Dove, the Gold dust day gecko, and the House mouse.
 
 **Why it matters** (22 words): It supports various wildlife species within its ecosystem, including the feral cat that preys on the House mouse and the Wild boar.
-
-## Malaekahana State Recreation Area (`himalaekahana`)
-
-**Story** (25 words): Malaekahana State Recreation Area is a forest located in Hawaii, USA. It is home to species such as the Zebra Dove and the Yellow `Ilima.
-
-**Why it matters** (14 words): It supports various species including birds and insects that interact within the forest environment.
-
-## Mauna Kea State Recreation Area (`himaunakea`)
-
-**Story** (31 words): Mauna Kea State Recreation Area covers 20.5 acres at the southern base of Mauna Kea in Hawaii. The park features dry shrublands that get cold at night due to the elevation.
-
-**Why it matters** (10 words): Wild pigs and sheep can be hunted in the area.
 

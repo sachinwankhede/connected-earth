@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text states there are ten ceremonial earthworks, but the source text says there are 11 total (seven enclosures and four additional earthworks)."
+ ],
+ "reason": "The count of earthworks provided in the text contradicts the specific breakdown provided in the source text.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Mounds State Park is located near Anderson, Indiana. Archaeological surveys show that people have used the land for about 10,000 years. The park features ten ceremonial earthworks built by the prehistoric Adena culture and later used by the Hopewell culture.",
+ "matters": "The earthworks serve as a dedicated site of Native American heritage, featuring ancient ceremonial enclosures and mounds built as a dedication to the Sun God and Earth Mother.",
+ "id": "inmounds",
+ "name": "Mounds State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2681,
+  "candidatesTokenCount": 79,
+  "totalTokenCount": 2760,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2681
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-05T22:34:05+00:00",
+ "rejected": "The text states there are ten ceremonial earthworks, but the source text says there are 11 total (seven enclosures and four additional earthworks)."
+}

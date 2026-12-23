@@ -1,0 +1,21 @@
+{
+ "story": "Lake Walcott State Park covers 65 acres on the western shore of Lake Walcott in Idaho, United States. The public recreation area sits near the Minidoka Dam east of Acequia.",
+ "matters": "The Minidoka National Wildlife Refuge adjoins the park and Lake Walcott, which is an 8,000-acre impoundment of the Snake River.",
+ "id": "idlakewalcott",
+ "name": "Lake Walcott State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1491,
+  "candidatesTokenCount": 91,
+  "totalTokenCount": 1582,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1491
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T18:43:38+00:00"
+}

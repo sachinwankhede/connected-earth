@@ -1,5 +1,11 @@
 # REVIEW-12.md
 
+## Highlands Hammock State Park (`flhighlandshammock`)
+
+**Story** (37 words): Highlands Hammock State Park covers 9,000 acres in Highlands County, Florida, west of Sebring. Opened in 1931, it features old-growth forest with an old-growth bald cypress swamp and trees believed to be over a thousand years old.
+
+**Why it matters** (26 words): Part of the natural area is recognized by the Old-Growth Forest Network. The park shelters wildlife including white-tailed deer, American alligators, and the rare Florida panther.
+
 ## Hillsborough River State Park (`flhillsboroughrive`)
 
 **Story** (42 words): Hillsborough River State Park is located in Florida, USA, covering over 1,369 hectares or 3,383 acres. Created in 1938, it is one of the eight original Florida State Parks and features a swiftly flowing section of the Hillsborough River with small rapids.
@@ -83,10 +89,4 @@
 **Story** (44 words): Black Rock Mountain State Park covers 1,743 acres in Rabun County, Georgia, in the Blue Ridge Mountains. Established in 1952, it is the state's highest state park and features sheer cliffs of dark-colored biotite gneiss, four peaks over 3,000 feet, and Black Rock Lake.
 
 **Why it matters** (39 words): The park provides hiking trails through forests and mountain streams that connect to the Eastern Continental Divide and flow into the Chattooga River. It shelters diverse plant-filled coves and offers vistas extending into the Great Smoky Mountains National Park.
-
-## Chattahoochee Bend State Park (`gachattahoocheeben`)
-
-**Story** (41 words): Chattahoochee Bend State Park is located in Coweta County, Georgia, and covers 2,910 acres of forest along a bend in the Chattahoochee River. It is one of the state's largest state parks and opened to the public on July 1, 2011.
-
-**Why it matters** (24 words): The park provides a natural habitat for wildlife including black bears, white-tailed deer, and various bird species across its forest ecosystem in Georgia, USA.
 

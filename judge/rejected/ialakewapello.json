@@ -1,28 +1,28 @@
 {
  "verdict": "flag",
  "problems": [
-  "The text claims Lake Wapello is a 'natural lake' while the source text does not explicitly confirm this and Wikipedia often describes such park lakes as man-made reservoirs."
+  "289-acre natural lake"
  ],
- "reason": "The source text provided does not contain information confirming the lake is natural, and describing it as such may be factually incorrect based on typical state park lake origins.",
+ "reason": "The source text describes Lake Wapello as a 289-acre lake, but it does not state that it is a natural lake; in fact, state park lakes in Iowa are typically man-made reservoirs.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Lake Wapello State Park is located in Davis County in the U.S. state of Iowa, west of the town of Drakesville. The park focuses on recreational use of Lake Wapello, which is a 289-acre natural lake.",
- "matters": "The park contains Lake Wapello and features several hiking trails, including a 6.6-mile trail circumnavigating the lake.",
+ "story": "Lake Wapello State Park is a state park located in Davis County in the U.S. state of Iowa, west of the town of Drakesville. It contains Lake Wapello, which is a 289-acre natural lake.",
+ "matters": "The park focuses on recreational use of Lake Wapello and supports swimming, boating, fishing, camping, and hiking.",
  "id": "ialakewapello",
  "name": "Lake Wapello State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 1358,
-  "candidatesTokenCount": 97,
-  "totalTokenCount": 1455,
+  "promptTokenCount": 1351,
+  "candidatesTokenCount": 82,
+  "totalTokenCount": 1433,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1358
+    "tokenCount": 1351
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-05T04:32:41+00:00",
- "rejected": "The text claims Lake Wapello is a 'natural lake' while the source text does not explicitly confirm this and Wikipedia often describes such park lakes as man-made reservoirs."
+ "at": "2026-12-23T18:49:37+00:00",
+ "rejected": "289-acre natural lake"
 }

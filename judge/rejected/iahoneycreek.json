@@ -1,28 +1,28 @@
 {
  "verdict": "flag",
  "problems": [
-  "The source text states the park is in Iowa, USA, while the story claims it is in Oklahoma."
+  "The texts describe Honey Creek State Park as being in Oklahoma, but the source file identifies the park as being in Iowa."
  ],
- "reason": "The location of the park is factually incorrect based on the provided source text.",
+ "reason": "The provided texts describe a completely different location than the one defined in the source file.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Honey Creek State Park is a 30-acre Oklahoma state park located on Grand Lake, near the city of Grove in Delaware County. It provides access to Grand Lake for fishing and boating.",
- "matters": "The park provides a habitat where species like the Monarch butterfly interact with plants such as Missouri ironweed and Button Eryngo.",
+ "story": "The Honey Creek Area at Grand Lake State Park, previously Honey Creek State Park, is a 30-acre Oklahoma state park located on Grand Lake near the city of Grove in Delaware County. It provides access to Grand Lake for fishing and boating.",
+ "matters": "The park provides access to Grand Lake and features various facilities like a lighted boat ramp and fishing docks.",
  "id": "iahoneycreek",
  "name": "Honey Creek State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 2171,
-  "candidatesTokenCount": 67,
-  "totalTokenCount": 2238,
+  "promptTokenCount": 2178,
+  "candidatesTokenCount": 71,
+  "totalTokenCount": 2249,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 2171
+    "tokenCount": 2178
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-05T04:30:59+00:00",
- "rejected": "The source text states the park is in Iowa, USA, while the story claims it is in Oklahoma."
+ "at": "2026-12-23T18:49:05+00:00",
+ "rejected": "The texts describe Honey Creek State Park as being in Oklahoma, but the source file identifies the park as being in Iowa."
 }

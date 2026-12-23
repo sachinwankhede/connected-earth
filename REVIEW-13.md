@@ -1,5 +1,11 @@
 # REVIEW-13.md
 
+## Chattahoochee Bend State Park (`gachattahoocheeben`)
+
+**Story** (41 words): Chattahoochee Bend State Park is located in Coweta County, Georgia, and covers 2,910 acres of forest along a bend in the Chattahoochee River. It is one of the state's largest state parks and opened to the public on July 1, 2011.
+
+**Why it matters** (24 words): The park provides a natural habitat for wildlife including black bears, white-tailed deer, and various bird species across its forest ecosystem in Georgia, USA.
+
 ## Cloudland Canyon State Park (`gacloudlandcanyon`)
 
 **Story** (34 words): Cloudland Canyon State Park covers 3,485 acres on the western edge of Lookout Mountain in Georgia, USA. The canyon is more than 1,000 feet deep and features rugged geology, waterfalls, and steep sandstone bluffs.
@@ -83,10 +89,4 @@
 **Story** (27 words): Panola Mountain is a 100-acre granite monadnock located in Rockdale County, Georgia. Its peak reaches 946 feet above sea level, rising 260 feet above the South River.
 
 **Why it matters** (18 words): Due to its delicate ecological features, Panola Mountain was designated a National Natural Landmark on December 16, 1980.
-
-## Providence Canyon Outdoor Recreation Area (`gaprovidencecanyon`)
-
-**Story** (36 words): Providence Canyon Outdoor Recreation Area is located in Georgia, USA. It is a place where bayberry, floweringdogwo, blackjackoak, sarsaparillavi, arrowwood, whiteoak, northerncardin, tuftedtitmouse, carolinachicka, easterntigersw, gulffritillary, whitetaileddee, americancrow, carolinawren, whiteeyedvireo, raccoon, and greenanole can be found.
-
-**Why it matters** (19 words): The park provides a habitat for various species recorded in GBIF within about 1.5 km of the park location.
 
