@@ -26,6 +26,15 @@ def research_revision(research_dir, pid):
     return None
 
 
+def source_revision(path, title):
+    """The revision the place's own source entry records for `title` (research text saved before #1795 has no revision line), else None: the same rule as the `storysrc` change in lib/places.py."""
+    import places
+    try: place = json.load(open(path, encoding='utf-8'))
+    except (OSError, ValueError): return None
+    page, rev, _ = places._source_read(place, title)
+    return rev if page == title else None
+
+
 def select(drafts_dir, data_dir, n, research_dir=None):
     """-> (chosen drafts in id order, flagged {id: record}, counts). A draft counts as passed only when the judge's pass file exists and its flag file does not.
     With `research_dir` (a checkout of the `research` branch) every draft is checked again against the CURRENT rules (gemini_stories.check, with the place's Kind label) before it can be chosen: a draft written before a rule
@@ -101,7 +110,7 @@ def main():
         for d in chosen:
             try: title = json.load(open(os.path.join(data, d['id'] + '.json'), encoding='utf-8')).get('imgwiki')   # the page the story was written from (#1898)
             except (OSError, ValueError): title = None
-            rev = research_revision(opt('--research', None), d['id'])
+            rev = research_revision(opt('--research', None), d['id']) or source_revision(os.path.join(data, d['id'] + '.json'), title)
             pi.set_story(d['id'], d.get('model') or 'unknown', (d.get('judge') or {}).get('model') or 'unknown', title=title, rev=rev)
         pi.commit()
     open(out, 'w', encoding='utf-8').write(body(chosen, flagged, c))
