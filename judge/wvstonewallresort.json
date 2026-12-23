@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate to the source material and written in a neutral, accessible tone suitable for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Stonewall Jackson Lake State Park is a state park along the shores of Stonewall Jackson Lake in the U.S. state of West Virginia. The original park was completed in 1990 and consisted of a campground, marina, multi-purpose building, and park offices. For marketing purposes, the resort is referred to as Stonewall Resort and Stonewall Resort State Park.",
+ "matters": "The park provides fishing and boating in Stonewall Jackson Lake, which is an impoundment on the West Fork River.",
+ "id": "wvstonewallresort",
+ "name": "Stonewall Resort State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3134,
+  "candidatesTokenCount": 44,
+  "totalTokenCount": 3178,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3134
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T04:39:41+00:00"
+}
