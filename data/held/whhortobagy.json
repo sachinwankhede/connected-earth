@@ -22,6 +22,11 @@
 "id": "horse",
 "sp": "c7wx775s",
 "xh": 0.17
+},
+{
+"id": "alk",
+"sp": "alkaline-soils",
+"xh": 0.3
 }
 ],
 "raw": [
@@ -59,6 +64,11 @@
 [
 "reed",
 "goose"
+],
+[
+"alk",
+"grass",
+"r"
 ]
 ]
 }

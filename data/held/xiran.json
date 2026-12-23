@@ -7,6 +7,11 @@
 "id": "marten",
 "sp": "sgmq9c2g",
 "xh": 0.12
+},
+{
+"id": "rain",
+"sp": "caspian-moisture-and-rain",
+"xh": 0.5
 }
 ],
 "raw": [
@@ -25,6 +30,26 @@
 [
 "marten",
 "wolf"
+],
+[
+"rain",
+"beech",
+"r"
+],
+[
+"rain",
+"oak",
+"r"
+],
+[
+"rain",
+"hornbeam",
+"r"
+],
+[
+"rain",
+"bracken",
+"r"
 ]
 ]
 }

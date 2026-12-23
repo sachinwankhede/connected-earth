@@ -1,0 +1,27 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "nutr",
+"sp": "nutrients",
+"xh": 0.62
+}
+],
+"raw": [
+[
+"nutr",
+"seagrass",
+"r"
+],
+[
+"nutr",
+"macroalgae",
+"r"
+],
+[
+"decomp",
+"nutr",
+"r"
+]
+]
+}

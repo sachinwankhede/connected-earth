@@ -16,6 +16,11 @@
 "id": "leafcutter",
 "sp": "pjt8xvnp",
 "xh": 0.26
+},
+{
+"id": "soil",
+"sp": "poor-acidic-soils",
+"xh": 0.65
 }
 ],
 "raw": [
@@ -43,6 +48,16 @@
 [
 "sun",
 "qualea",
+"r"
+],
+[
+"soil",
+"qualea",
+"r"
+],
+[
+"soil",
+"wolfapple",
 "r"
 ]
 ]

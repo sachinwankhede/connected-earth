@@ -1,0 +1,17 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "current",
+"sp": "cold-nutrient-rich-current",
+"xh": 0.35
+}
+],
+"raw": [
+[
+"current",
+"kelp",
+"r"
+]
+]
+}

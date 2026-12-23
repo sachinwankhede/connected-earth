@@ -1,0 +1,27 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "aquifer",
+"sp": "aquifer-water",
+"xh": 0.4
+}
+],
+"raw": [
+[
+"aquifer",
+"cranberry",
+"r"
+],
+[
+"aquifer",
+"pitcher",
+"r"
+],
+[
+"aquifer",
+"pitchpine",
+"r"
+]
+]
+}
