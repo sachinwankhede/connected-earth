@@ -70,7 +70,8 @@ def select(drafts_dir, data_dir, n, research_dir=None):
             if why: stale += 1; stale_why[pid] = why; continue
         chosen.append(dict(drafts[pid], judge=passed[pid]))
     unjudged = sorted(i for i in drafts if i not in passed and i not in flagged)
-    return chosen[:n], flagged, dict(drafts=len(drafts), passed=len(passed), flagged=len(flagged), rejected=len(rejected), unjudged=len(unjudged), qualified=len(chosen), has_story=has_story, missing_place=missing, short=short, stale=stale, stale_why=stale_why)
+    newest = sorted(chosen, key=lambda d: str(d.get('at') or ''), reverse=True)[:n]   # the newest drafts make the batch: a place written again is not left behind older ones
+    return sorted(newest, key=lambda d: d['id']), flagged, dict(drafts=len(drafts), passed=len(passed), flagged=len(flagged), rejected=len(rejected), unjudged=len(unjudged), qualified=len(chosen), has_story=has_story, missing_place=missing, short=short, stale=stale, stale_why=stale_why)
 
 def spot_ids(chosen, k=10):
     """k evenly spaced items (all of them when there are fewer)."""

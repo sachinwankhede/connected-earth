@@ -21,7 +21,13 @@ class Test(unittest.TestCase):
         f = os.path.join(tempfile.mkdtemp(), 'x.json'); json.dump({'at': '2026-12-11T13:05:13+00:00'}, open(f, 'w'))
         src = lambda at: {'sources': [{'url': 'https://en.wikipedia.org/wiki/X', 'at': at, 'rev': 7}]}
         self.assertTrue(g.old_draft(f, src('2026-12-23')))
-        self.assertFalse(g.old_draft(f, src('2026-12-11')))
+        self.assertTrue(g.old_draft(f, src('2026-12-11')))   # same day: not known to be from the page
+        self.assertFalse(g.old_draft(f, src('2026-12-10')))
+        json.dump({'at': '2026-12-11', 'article': 'X'}, open(f, 'w'))
+        s = src('2026-12-23'); s['sources'][0]['title'] = 'Wikipedia: X'
+        self.assertFalse(g.old_draft(f, s))
+        s['sources'][0]['title'] = 'Wikipedia: Y'
+        self.assertTrue(g.old_draft(f, s))
         self.assertFalse(g.old_draft(f, {'sources': []}))
 
 

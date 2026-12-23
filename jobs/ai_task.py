@@ -67,7 +67,7 @@ class Stories(Task):
         out = []; self.kinds = {}   # the Kind label by place, kept out of the saved record
         for pid, name, where, kind in self.g.todo(in_dir, out_dir, again):
             src = open(os.path.join(in_dir, 'research', pid + '.md'), encoding='utf-8').read()
-            out.append(Item(pid, name, 'PLACE: %s (%s)\n\nSOURCE TEXT:\n%s' % (name, where, self.g.strip_kind(src)[:self.g.RESEARCH_CHARS]), src)); self.kinds[pid] = kind   # the Kind label is for the app, not a fact the writer may use (#1311)
+            out.append(Item(pid, name, 'PLACE: %s (%s)\n\nSOURCE TEXT:\n%s' % (name, where, self.g.strip_kind(src)[:self.g.RESEARCH_CHARS]), src, {'article': (self.g.article_read(src) or ('',))[0]})); self.kinds[pid] = kind   # the Kind label is for the app, not a fact the writer may use (#1311)
         return out
     def check(self, answer, source, item=None): return self.g.check(answer, source, getattr(self, 'kinds', {}).get(item.id if item else None, ''))
     def review(self, out_dir): self.g.review(out_dir)
