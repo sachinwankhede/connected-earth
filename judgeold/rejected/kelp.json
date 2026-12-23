@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims 'sunflower sea stars eat urchins and abalone' while the source text only identifies them as a keystone species that helps control sea urchin abundance."
+ ],
+ "reason": "The claim about the sunflower sea star's diet is not supported by the provided source text, which does not explicitly state that they eat abalone.",
+ "story": "In ideal conditions, giant kelp grows 30–60 cm a day and forms a forest that shelters many animals. Urchins, abalone and kelp crabs eat the kelp. Sea otters eat all three, and sunflower sea stars eat urchins and abalone.",
+ "matters": "Kelp is called an ecosystem engineer because it provides the physical home for the whole community. It grows fastest in upwelling months and dies back when nutrients drop, days shorten or storms increase.",
+ "page": "Kelp forest",
+ "id": "kelp",
+ "name": "Monterey Bay Kelp Forest",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4943,
+  "candidatesTokenCount": 95,
+  "totalTokenCount": 5038,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4943
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:14:10+00:00",
+ "rejected": "The text claims 'sunflower sea stars eat urchins and abalone' while the source text only identifies them as a keystone species that helps control sea urchin abundance."
+}

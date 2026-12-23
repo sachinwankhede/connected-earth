@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The STORY claims the parks include 'Lodgepole pine forests' and 'Engelmann spruce', which are not mentioned in the source text."
+ ],
+ "reason": "The text includes specific botanical information about tree species that is not supported by the provided source text.",
+ "story": "The Canadian Rocky Mountain Parks World Heritage Site has seven contiguous parks: Banff, Jasper, Kootenay, Yoho, Hamber, Mount Assiniboine and Mount Robson. They hold mountains, glaciers and hot springs. Lodgepole pine forests grow at lower elevations and Engelmann spruce higher up, below the treeline.",
+ "matters": "The parks hold the headwaters of the North Saskatchewan, Athabasca, Columbia and Fraser rivers. The Columbia Icefield is the largest uninterrupted glacial mass in the Rockies.",
+ "page": "Canadian Rocky Mountain Parks",
+ "id": "whbanff",
+ "name": "Canadian Rocky Mountain Parks",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 800,
+  "candidatesTokenCount": 77,
+  "totalTokenCount": 877,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 800
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:22:55+00:00",
+ "rejected": "The STORY claims the parks include 'Lodgepole pine forests' and 'Engelmann spruce', which are not mentioned in the source text."
+}

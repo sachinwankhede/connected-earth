@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The park covers everything above the tree line and the montane forest belt above 1,820 metres."
+ ],
+ "reason": "The source text states the park covers the mountain but does not define its boundaries as starting exactly at 1,820 metres, and the claim that it covers 'everything above the tree line' is not supported by the provided text.",
+ "story": "Kilimanjaro in Tanzania is the highest mountain in Africa at 5,895 metres, and the tallest free-standing mountain in the world. Its slopes pass through montane forest and cloud forest up to an ice cap with the largest glaciers in Africa. Several species live only on this mountain.",
+ "matters": "The park covers everything above the tree line and the montane forest belt above 1,820 metres. It protects species found nowhere else.",
+ "page": "Mount Kilimanjaro",
+ "id": "whkilimanjaro",
+ "name": "Kilimanjaro National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7916,
+  "candidatesTokenCount": 102,
+  "totalTokenCount": 8018,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7916
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:37:59+00:00",
+ "rejected": "The park covers everything above the tree line and the montane forest belt above 1,820 metres."
+}

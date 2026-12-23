@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and use language appropriate for a children's nature atlas.",
+ "story": "The Amazon is a moist broadleaf rainforest covering most of the Amazon basin of South America: about 6 million square kilometres of forest shared by nine nations. Strangler figs and cecropia feed the canopy, fish such as tambaqui feed in the flooded forest, and jaguars, black caimans, harpy eagles and anacondas sit at the top.",
+ "matters": "The Amazon holds over half of all the rainforest left on Earth. Brazil has 60% of it, Peru 13% and Colombia 10%, and it includes 3,344 indigenous territories, so its future is shared by many countries and peoples.",
+ "page": "Amazon rainforest",
+ "id": "amazon",
+ "name": "Amazon Rainforest",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6985,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 7033,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6985
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:09:45+00:00"
+}

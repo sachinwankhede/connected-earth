@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "story": "Kakadu in Australia's Northern Territory covers 19,804 km², the country's second-largest national park, and is a World Heritage Site. An explorer named its three Alligator Rivers for the many crocodiles he saw. Magpie geese live on its floodplains and swamps.",
+ "matters": "Aboriginal traditional owners have lived here for around 60,000 years and now manage the park jointly with Parks Australia. Feral buffalo, pigs, cats, foxes and rabbits compete with native wildlife.",
+ "page": "Kakadu National Park",
+ "id": "whkakadu",
+ "name": "Kakadu National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6890,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 6935,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6890
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:37:28+00:00"
+}

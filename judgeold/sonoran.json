@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "story": "The Sonoran Desert covers about 260,000 km². Two rainy seasons give it more plant species than any other desert. The saguaro grows wild only here. Its flowers need cross-pollination, and birds such as the Gila woodpecker visit them.",
+ "matters": "Warm winters and two seasons of rain let more kinds of plants grow here than in any other desert. The animals that visit saguaro flowers help the cactus reproduce.",
+ "page": "Sonoran Desert",
+ "id": "sonoran",
+ "name": "Sonoran Desert",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3052,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3097,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3052
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:18:47+00:00"
+}

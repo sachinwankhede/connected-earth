@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "story": "Hawaiʻi Volcanoes National Park on the island of Hawaiʻi has two active volcanoes: Kīlauea, one of the world's most active, and Mauna Loa, the world's largest shield volcano. Its climates run from lush tropical rain forest to the arid Kaʻū Desert.",
+ "matters": "UNESCO named it an International Biosphere Reserve in 1980 and a World Heritage Site in 1987. Scientists study how the Hawaiian Islands form here.",
+ "page": "Hawaii Volcanoes National Park",
+ "id": "nphawaiivolcanoes",
+ "name": "Hawaiʻi Volcanoes National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4975,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 5020,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4975
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:16:45+00:00"
+}

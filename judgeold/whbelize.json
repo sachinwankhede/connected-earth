@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in an appropriate tone for children.",
+ "story": "The Belize Barrier Reef is a 300-kilometre section of the 900-kilometre Mesoamerican Barrier Reef System, the second largest coral reef system in the world. It includes three atolls and the Great Blue Hole at Lighthouse Reef. Darwin called it \"the most remarkable reef in the West Indies.\"",
+ "matters": "It has 70 hard coral species, 36 soft coral species and 500 fish species. About 90% of the reef still needs researching, so an estimated 10% of its species have been discovered.",
+ "page": "Belize Barrier Reef",
+ "id": "whbelize",
+ "name": "Belize Barrier Reef Reserve System",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1463,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1508,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1463
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:23:11+00:00"
+}

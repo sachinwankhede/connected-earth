@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The park opened in 1970."
+ ],
+ "reason": "The source text states the park opened as Lightwood Knot Creek State Park in 1970, not as Frank Jackson State Park.",
+ "story": "Frank Jackson State Park is a forest area in Alabama, USA, that covers 2,050 acres. It wraps around Lake Frank Jackson in the city of Opp and opened in 1970.",
+ "matters": "The park features Lake Frank Jackson, which is an impoundment of Lightwood Knot Creek.",
+ "page": "Frank Jackson State Park",
+ "id": "alfrankjackson",
+ "name": "Frank Jackson State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 511,
+  "candidatesTokenCount": 68,
+  "totalTokenCount": 579,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 511
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:08:22+00:00",
+ "rejected": "The park opened in 1970."
+}

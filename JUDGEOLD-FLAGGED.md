@@ -1,6 +1,16 @@
 # Older stories flagged by the judge
 
-155 passed, 46 flagged.
+185 passed, 66 flagged.
+
+## Frank Jackson State Park (`alfrankjackson`)
+
+Problems: The park opened in 1970.
+
+Source page: Frank Jackson State Park
+
+Story: Frank Jackson State Park is a forest area in Alabama, USA, that covers 2,050 acres. It wraps around Lake Frank Jackson in the city of Opp and opened in 1970.
+
+Why: The park features Lake Frank Jackson, which is an impoundment of Lightwood Knot Creek.
 
 ## Old Davidsonville State Park (`arolddavidsonville`)
 
@@ -62,6 +72,26 @@ Story: Chesapeake Bay is the largest estuary in the United States. Small fish li
 
 Why: Since the mid-20th century the bay has become emptier, with fewer crabs, oysters and watermen. Restoration begun in the 1990s shows potential for the native oyster to grow.
 
+## Lone Mesa State Park (`colonemesa`)
+
+Problems: Lone Mesa State Park is a closed-access forest park
+
+Source page: Lone Mesa State Park
+
+Story: Lone Mesa State Park is a closed-access forest park in Colorado located 23 miles north of Dolores. It is currently undergoing development and planning and is restricted to hunting, volunteer and educational programs.
+
+Why: Several local endemic species have been located or described in the park including Physaria puvinata Gutierrezia elegens and Pakera mancosana.
+
+## Congo Rainforest (`congo`)
+
+Problems: The claim that forest elephants eat the leaves, seeds and fruit of at least 96 plants and spread seeds at least 5 km is not supported by the SOURCE TEXT.; The claim that forest elephants in Central Africa have fallen about 86% in 31 years is not supported by the SOURCE TEXT.
+
+Source page: Congo Basin
+
+Story: The Congo Basin holds the largest rainforest in Africa, 300 million hectares, second only to the Amazon, and acts as a global carbon sink. Forest elephants eat the leaves, seeds and fruit of at least 96 plants and spread seeds at least 5 km, helping keep the forest diverse.
+
+Why: Forest elephants in Central Africa have fallen about 86% in 31 years and are now Critically Endangered. Eight sites in the basin are World Heritage sites, five of them listed as in danger.
+
 ## Everglades (`everglades`)
 
 Problems: The text claims the Everglades is 'a slow river about 60 miles wide and more than 100 miles long'.; The text claims Burmese pythons 'sit at the top of its food web'.
@@ -71,6 +101,26 @@ Source page: Everglades National Park
 Story: The Everglades is flooded grassland in southern Florida: a slow river about 60 miles wide and more than 100 miles long, flowing south across limestone to Florida Bay. It swings from flooding in the wet season to drought in the dry season, and alligators, Florida panthers and, now, invasive Burmese pythons sit at the top of its food web.
 
 Why: Through the 20th century the Everglades lost much of its habitat and suffered serious environmental degradation. What remains is one of the largest wetland systems in North America, and every species in it depends on the water moving through it.
+
+## Great Lakes (Lake Michigan) (`greatlakes`)
+
+Problems: The STORY claims that alewives feed cormorants, which is not supported by the SOURCE TEXT.
+
+Source page: Lake Michigan
+
+Story: Lake Michigan is the world's largest lake lying fully in one country. Overfishing and sea lamprey wiped out lake trout, so alewives grew in number unchecked. Pacific salmon were later introduced as predators. Now alewives feed Chinook salmon, lake trout and cormorants.
+
+Why: Joined to Lake Huron through the Straits of Mackinac, it acts as one lake, the largest body of fresh water on Earth by surface area. Introduced fish now support a popular salmon sport fishery.
+
+## Monterey Bay Kelp Forest (`kelp`)
+
+Problems: The text claims 'sunflower sea stars eat urchins and abalone' while the source text only identifies them as a keystone species that helps control sea urchin abundance.
+
+Source page: Kelp forest
+
+Story: In ideal conditions, giant kelp grows 30–60 cm a day and forms a forest that shelters many animals. Urchins, abalone and kelp crabs eat the kelp. Sea otters eat all three, and sunflower sea stars eat urchins and abalone.
+
+Why: Kelp is called an ecosystem engineer because it provides the physical home for the whole community. It grows fastest in upwelling months and dies back when nutrients drop, days shorten or storms increase.
 
 ## Biscayne National Park (`npbiscayne`)
 
@@ -111,6 +161,16 @@ Source page: Denali National Park and Preserve
 Story: Denali National Park and Preserve in Interior Alaska covers 9,446 square miles, more than New Hampshire. Forest at the lowest elevations gives way to tundra, then to glaciers and bare rock around North America's highest mountain. Arctic ground squirrels live here, and Dall sheep appear on the park's coin.
 
 Why: Three habitats stack up one above another, from taiga to tundra to ice. The Arctic ground squirrel lives farther north than any other squirrel.
+
+## Glacier Bay National Park and Preserve (`npglacierbay`)
+
+Problems: The text states it became part of a binational World Heritage Site in 1979, but the source text indicates it was added to the site in 1992.
+
+Source page: Glacier Bay National Park and Preserve
+
+Story: Glacier Bay National Park and Preserve in Southeast Alaska, west of Juneau, was proclaimed a national monument in 1925. Congress made it a national park and preserve in 1980. It became part of a binational World Heritage Site in 1979 and a UNESCO Biosphere Reserve in 1986.
+
+Why: The preserve protects part of the Alsek River and its fish and wildlife habitats. Since 1994 the Park Service has worked with Hoonah and Yakutat Tlingit organizations to manage the park.
 
 ## Grand Canyon National Park (`npgrandcanyon`)
 
@@ -212,6 +272,16 @@ Story: White Sands National Park in New Mexico protects the southern 41% of a 27
 
 Why: At least 45 species live only in this park, 40 of them moths. Several animals here are white or off-white.
 
+## Wrangell-St. Elias National Park and Preserve (`npwrangell`)
+
+Problems: Nabesna Glacier is the world's longest valley glacier.
+
+Source page: Wrangell–St. Elias National Park and Preserve
+
+Story: Wrangell–St. Elias National Park and Preserve in south-central Alaska is the largest in the United States, at 13,175,799 acres. Volcanism and glaciation shaped it. Malaspina Glacier is the largest piedmont glacier in North America, and Nabesna Glacier is the world's longest valley glacier.
+
+Why: It holds most of the highest peaks in the United States and Canada, within 10 miles of tidewater. It is part of a binational World Heritage Site.
+
 ## Yosemite National Park (`npyosemite`)
 
 Problems: Records show nutcrackers eating whitebark pine, deer eating fireweed, and black bears, coyotes and cougars eating deer.
@@ -252,6 +322,26 @@ Story: Olympic's Hoh Rainforest is among the rainiest places in the United State
 
 Why: Olympic National Park is a World Heritage Site and a biosphere reserve. Inside it the forest is protected from commercial exploitation, but much of the forest along the river below the park was logged within the last century.
 
+## Missouri Tallgrass Prairie (`prairie`)
+
+Problems: Missouri Tallgrass Prairie is located in Missouri, USA, at coordinates 37.5, -94.6.; The preserve protects a nationally significant example of the once vast tallgrass prairie ecosystem.
+
+Source page: Tallgrass Prairie National Preserve
+
+Story: Missouri Tallgrass Prairie is located in Missouri, USA, at coordinates 37.5, -94.6. This grassland supports species such as bluestem, bison, deer, and the greater prairie-chicken.
+
+Why: The tallgrass prairie ecosystem is home to diverse species like milkweed, voles, and badgers. Very little of the original tallgrass prairie remains across North America.
+
+## Sahara Desert (`sahara`)
+
+Problems: The text claims 'Fennec foxes and horned vipers both hunt jerboas' which is not supported by the source text.
+
+Source page: Sahara
+
+Story: The Sahara covers 9 million km², about 31% of Africa, and is the largest hot desert in the world. Its driest parts often get no rain for years. Fennec foxes and horned vipers both hunt jerboas.
+
+Why: For several hundred thousand years the Sahara has swung between desert and grassland in a 20,000-year cycle. Changes in Earth's axis move the North African monsoon, and the desert follows.
+
 ## Serengeti (`serengeti`)
 
 Problems: The claim that the lion population is 'now only 60% of its original size' is not supported by the source text.; The claim that 'acacia trees returned' because 'their grazing left less to burn' is not supported by the source text.
@@ -271,6 +361,16 @@ Source page: Great Smoky Mountains National Park
 Story: Great Smoky Mountains National Park covers 2,114 km² across Tennessee and North Carolina. Oaks feed deer, squirrels, turkeys and black bears. Bears also eat berries and deer, and bobcats hunt deer.
 
 Why: It is one of the largest protected areas in the eastern United States. About 1,500 black bears live here, roughly two per square mile.
+
+## Southern Ocean (Antarctic Peninsula) (`southernocean`)
+
+Problems: The claim that Antarctic krill is 'about 500 million metric tons in all' is not supported by the source text.; The claim that 'blue and humpback whales all eat krill' is not supported by the source text.
+
+Source page: Antarctic Peninsula
+
+Story: The Antarctic Peninsula is 80% ice-covered. Antarctic krill is one of the most abundant animals on the planet, about 500 million metric tons in all. Adélie and gentoo penguins, crabeater and fur seals, and blue and humpback whales all eat krill.
+
+Why: The peninsula has warmed over the past 50 years. Sea ice has shrunk, ice-dependent Adélie penguins are declining locally and ice-tolerant gentoo penguins are increasing. Krill is also suffering from overfishing.
 
 ## Urban St. Louis (`stlurban`)
 
@@ -301,6 +401,76 @@ Source page: Golden Mountains of Altai
 Story: The Golden Mountains of Altai cover 16,178 km² of Russia, including the Altai and Katun Reserves, Lake Teletskoye, Mount Belukha and the Ukok Plateau. UNESCO notes the most complete sequence of altitude zones in central Siberia, from steppe to alpine vegetation.
 
 Why: The region protects globally endangered mammals such as the snow leopard, Altai argali and Siberian ibex. Its permafrost has also preserved frozen Scythian burial mounds.
+
+## Atlantic Forest South-East Reserves (`whatlantic`)
+
+Problems: The southern muriqui, the largest New World monkey, now lives only in specific areas of this forest.
+
+Source page: Atlantic Forest
+
+Story: The Atlantic Forest is a moist broadleaf forest along Brazil's coast, reaching inland to Paraguay and Argentina's Misiones Province. When the Portuguese arrived it covered 1,000,000 to 1,500,000 km², the second largest rainforest after the Amazon. Over 85% of it has since been deforested.
+
+Why: It has high biodiversity and endemism, and its loss threatens many plant and animal species. The southern muriqui, the largest New World monkey, now lives only in specific areas of this forest.
+
+## Bale Mountains National Park (`whbale`)
+
+Problems: The giant root-rat, which lives only in the Bale Mountains.
+
+Source page: Bale Mountains National Park
+
+Story: Bale Mountains National Park covers about 2,150 km² of southeastern Ethiopia, much of it above 3,000 m. Its highest point, Mount Tullu Dimtu, reaches 4,385 m. It was inscribed on the World Heritage List in 2023.
+
+Why: Its Afromontane habitats have one of the highest rates of animal endemism of any land habitat. The Ethiopian wolf hunts Afroalpine rodents here, including the giant root-rat, which lives only in the Bale Mountains.
+
+## Canadian Rocky Mountain Parks (`whbanff`)
+
+Problems: The STORY claims the parks include 'Lodgepole pine forests' and 'Engelmann spruce', which are not mentioned in the source text.
+
+Source page: Canadian Rocky Mountain Parks
+
+Story: The Canadian Rocky Mountain Parks World Heritage Site has seven contiguous parks: Banff, Jasper, Kootenay, Yoho, Hamber, Mount Assiniboine and Mount Robson. They hold mountains, glaciers and hot springs. Lodgepole pine forests grow at lower elevations and Engelmann spruce higher up, below the treeline.
+
+Why: The parks hold the headwaters of the North Saskatchewan, Athabasca, Columbia and Fraser rivers. The Columbia Icefield is the largest uninterrupted glacial mass in the Rockies.
+
+## Bwindi Impenetrable National Park (`whbwindi`)
+
+Problems: The text claims 'About 400 mountain gorillas live here', while the source text states a 2018 census estimated 459 individuals.
+
+Source page: Bwindi Impenetrable National Park
+
+Story: Bwindi Impenetrable National Park in southwestern Uganda covers 321 square kilometres of lowland and montane forest, reached only on foot. It holds 120 mammal species, 350 birds and more than 1,000 flowering plants. About 400 mountain gorillas live here, half the world's population.
+
+Why: It is one of the most diverse forests in East Africa. Fourteen gorilla groups live in four sectors of the park.
+
+## Cape Floral Region Protected Areas (`whcapefloral`)
+
+Problems: It holds over 9,000 vascular plant species
+
+Source page: Table Mountain National Park
+
+Story: The Cape Floral Region at the southern tip of South Africa is the smallest of the world's six floral kingdoms. It holds over 9,000 vascular plant species, 69 percent of them endemic. Table Mountain National Park, proclaimed in 1998, is part of the World Heritage Site.
+
+Why: Much of this diversity belongs to fynbos, a fire-prone, Mediterranean-type shrubland. Fynbos still faces severe human-caused threats.
+
+## Primeval Beech Forests of the Carpathians (`whcarpathian`)
+
+Problems: 93 component parts in 18 European countries
+
+Source page: Poloniny National Park
+
+Story: The Ancient and Primeval Beech Forests of the Carpathians is a World Heritage Site of 93 component parts in 18 European countries, all European beech. Poloniny National Park in Slovakia includes selected areas of it, and forests cover about 80% of the park.
+
+Why: Poloniny has the highest concentration of old-growth forest in Slovakia. It adjoins Poland's Bieszczady National Park, and together they form the East Carpathian Biosphere Reserve.
+
+## Comoé National Park (`whcomoe`)
+
+Problems: The text states it was added to the World Heritage in Danger list in 2003, but fails to mention it was removed from that list in 2017.
+
+Source page: Comoé National Park
+
+Story: Comoé National Park in northeastern Ivory Coast is the largest protected area in West Africa, at 11,500 km². It ranges from humid Guinea savanna to the dry Sudanian zone, and holds patches of rainforest usually found much further south.
+
+Why: It was added to the World Heritage in Danger list in 2003 because of poaching, absence of management and overgrazing by cattle. These problems intensified after the First Ivorian Civil War.
 
 ## Jim Corbett National Park (`whcorbett`)
 
@@ -342,6 +512,16 @@ Story: Los Glaciares National Park in Santa Cruz, Argentina is the country's lar
 
 Why: Because the ice cap is so large, its glaciers begin at only 1,500 m and slide down to 200 m. The endangered south Andean deer lives in these mountains.
 
+## Ha Long Bay - Cat Ba Archipelago (`whhalong`)
+
+Problems: The source text does not support the claim that the Cat Ba langur has 'fewer than 70 left'.
+
+Source page: Ha Long Bay
+
+Story: Hạ Long Bay in northeastern Vietnam has 1,969 islets, most of them limestone, across about 1,553 km². Its name means descending dragon. The limestone has been forming for 500 million years, and its karst has evolved for 20 million.
+
+Why: The bay is home to 14 endemic plant species and 60 endemic animal species. Nearby Cát Bà Island is the only home of the critically endangered Cat Ba langur, with fewer than 70 left.
+
 ## Volcanoes of Kamchatka (`whkamchatka`)
 
 Problems: Six World Heritage sites make up the group.
@@ -351,6 +531,26 @@ Source page: Volcanoes of Kamchatka
 Story: The Volcanoes of Kamchatka in eastern Russia hold around 160 volcanoes, 29 of them active. The highest, Klyuchevskaya Sopka at 4,750 m, is the largest active volcano in the Northern Hemisphere. Six World Heritage sites make up the group.
 
 Why: Central Kamchatka holds Eurasia's famous Geyser Valley, partly destroyed by a mudslide in June 2007. The Kamchatka brown bear, the biggest brown bear in Eurasia, lives on the peninsula.
+
+## Kaziranga National Park (`whkaziranga`)
+
+Problems: The text claims the park is a 'Tiger Reserve since 2006', but the source text states it was declared a Tiger Reserve in 2007.
+
+Source page: Kaziranga National Park
+
+Story: Kaziranga National Park in Assam, India, lies on the edge of the Brahmaputra River. Dense tropical broadleaf forest is mixed with tall elephant grass and marsh around many beels. It hosts Indian rhinoceros, Asian elephant, wild water buffalo, swamp deer, tiger and fishing cat.
+
+Why: It is an Important Bird Area and a Tiger Reserve since 2006. It began as a reserve forest in 1905, created to protect the dwindling Indian rhinoceros.
+
+## Kilimanjaro National Park (`whkilimanjaro`)
+
+Problems: The park covers everything above the tree line and the montane forest belt above 1,820 metres.
+
+Source page: Mount Kilimanjaro
+
+Story: Kilimanjaro in Tanzania is the highest mountain in Africa at 5,895 metres, and the tallest free-standing mountain in the world. Its slopes pass through montane forest and cloud forest up to an ice cap with the largest glaciers in Africa. Several species live only on this mountain.
+
+Why: The park covers everything above the tree line and the montane forest belt above 1,820 metres. It protects species found nowhere else.
 
 ## Kruger National Park (`whkruger`)
 

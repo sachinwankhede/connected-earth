@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims 'About 400 mountain gorillas live here', while the source text states a 2018 census estimated 459 individuals."
+ ],
+ "reason": "The number of mountain gorillas provided in the text is outdated and contradicts the specific census data found in the source text.",
+ "story": "Bwindi Impenetrable National Park in southwestern Uganda covers 321 square kilometres of lowland and montane forest, reached only on foot. It holds 120 mammal species, 350 birds and more than 1,000 flowering plants. About 400 mountain gorillas live here, half the world's population.",
+ "matters": "It is one of the most diverse forests in East Africa. Fourteen gorilla groups live in four sectors of the park.",
+ "page": "Bwindi Impenetrable National Park",
+ "id": "whbwindi",
+ "name": "Bwindi Impenetrable National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3161,
+  "candidatesTokenCount": 86,
+  "totalTokenCount": 3247,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3161
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:23:27+00:00",
+ "rejected": "The text claims 'About 400 mountain gorillas live here', while the source text states a 2018 census estimated 459 individuals."
+}

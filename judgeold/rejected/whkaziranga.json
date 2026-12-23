@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the park is a 'Tiger Reserve since 2006', but the source text states it was declared a Tiger Reserve in 2007."
+ ],
+ "reason": "The date provided for the Tiger Reserve designation is incorrect according to the source text.",
+ "story": "Kaziranga National Park in Assam, India, lies on the edge of the Brahmaputra River. Dense tropical broadleaf forest is mixed with tall elephant grass and marsh around many beels. It hosts Indian rhinoceros, Asian elephant, wild water buffalo, swamp deer, tiger and fishing cat.",
+ "matters": "It is an Important Bird Area and a Tiger Reserve since 2006. It began as a reserve forest in 1905, created to protect the dwindling Indian rhinoceros.",
+ "page": "Kaziranga National Park",
+ "id": "whkaziranga",
+ "name": "Kaziranga National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5375,
+  "candidatesTokenCount": 81,
+  "totalTokenCount": 5456,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5375
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:37:43+00:00",
+ "rejected": "The text claims the park is a 'Tiger Reserve since 2006', but the source text states it was declared a Tiger Reserve in 2007."
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for a children's nature atlas.",
+ "story": "Cocos Island is a volcanic island in the Pacific Ocean administered by Costa Rica. It has an area of approximately 23.85 square kilometers and has been designated a Costa Rican National Park since 1978. Surrounded by deep waters, the island is known for its populations of hammerhead sharks, rays, and dolphins.",
+ "matters": "Cocos Island National Park became a UNESCO World Heritage Site due to the unique ecology of the island and its surrounding waters. Scuba divers admire the area for its populations of large marine species.",
+ "page": "Cocos Island",
+ "id": "whcocos",
+ "name": "Cocos Island National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5428,
+  "candidatesTokenCount": 50,
+  "totalTokenCount": 5478,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5428
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:33:56+00:00"
+}

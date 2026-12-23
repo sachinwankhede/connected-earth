@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and use language appropriate for a children's nature atlas.",
+ "story": "The Great Barrier Reef is the world's largest coral reef system, over 2,900 reefs off Queensland built by billions of coral polyps. Parrotfish and surgeonfish graze its algae, turtles and dugongs graze seagrass, and crown-of-thorns starfish eat coral.",
+ "matters": "The reef has lost more than half its coral cover since 1985. Bleaching and starfish outbreaks did the damage, but fast-growing Acropora coral drove the strongest recovery in 36 years in 2022.",
+ "page": "Great Barrier Reef",
+ "id": "reef",
+ "name": "Great Barrier Reef",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6818,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 6866,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6818
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:17:55+00:00"
+}

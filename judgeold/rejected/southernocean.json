@@ -1,0 +1,29 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The claim that Antarctic krill is 'about 500 million metric tons in all' is not supported by the source text.",
+  "The claim that 'blue and humpback whales all eat krill' is not supported by the source text."
+ ],
+ "reason": "The texts contain specific numerical data and biological claims about krill and whale diets that are not present in the provided source text.",
+ "story": "The Antarctic Peninsula is 80% ice-covered. Antarctic krill is one of the most abundant animals on the planet, about 500 million metric tons in all. Adélie and gentoo penguins, crabeater and fur seals, and blue and humpback whales all eat krill.",
+ "matters": "The peninsula has warmed over the past 50 years. Sea ice has shrunk, ice-dependent Adélie penguins are declining locally and ice-tolerant gentoo penguins are increasing. Krill is also suffering from overfishing.",
+ "page": "Antarctic Peninsula",
+ "id": "southernocean",
+ "name": "Southern Ocean (Antarctic Peninsula)",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6485,
+  "candidatesTokenCount": 107,
+  "totalTokenCount": 6592,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6485
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:19:04+00:00",
+ "rejected": "The claim that Antarctic krill is 'about 500 million metric tons in all' is not supported by the source text.; The claim that 'blue and humpback whales all eat krill' is not supported by the source text."
+}

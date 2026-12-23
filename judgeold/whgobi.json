@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in an appropriate tone for children.",
+ "story": "Gobi Gurvansaikhan National Park in southern Mongolia is the country's largest, at nearly 27,000 km². Its name means Gobi Three Beauties, after three subranges of the Gurvan Saikhan Mountains. The Khongoryn Els dunes are called the Singing Sands.",
+ "matters": "Rare animals here include the elusive snow leopard and the Gobi camel. Yolyn Am, a mountain valley, holds a large ice field through most of the year.",
+ "page": "Gobi Gurvansaikhan National Park",
+ "id": "whgobi",
+ "name": "Gobi Gurvan Saikhan National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 843,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 888,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 843
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:35:38+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The claim that forest elephants eat the leaves, seeds and fruit of at least 96 plants and spread seeds at least 5 km is not supported by the SOURCE TEXT.",
+  "The claim that forest elephants in Central Africa have fallen about 86% in 31 years is not supported by the SOURCE TEXT."
+ ],
+ "reason": "The provided texts contain specific biological and statistical data about forest elephants that are not present in the source text.",
+ "story": "The Congo Basin holds the largest rainforest in Africa, 300 million hectares, second only to the Amazon, and acts as a global carbon sink. Forest elephants eat the leaves, seeds and fruit of at least 96 plants and spread seeds at least 5 km, helping keep the forest diverse.",
+ "matters": "Forest elephants in Central Africa have fallen about 86% in 31 years and are now Critically Endangered. Eight sites in the basin are World Heritage sites, five of them listed as in danger.",
+ "page": "Congo Basin",
+ "id": "congo",
+ "name": "Congo Rainforest",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2932,
+  "candidatesTokenCount": 117,
+  "totalTokenCount": 3049,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2932
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:11:25+00:00",
+ "rejected": "The claim that forest elephants eat the leaves, seeds and fruit of at least 96 plants and spread seeds at least 5 km is not supported by the SOURCE TEXT.; The claim that forest elephants in Central Africa have fallen about 86% in 31 years is not supported by the SOURCE TEXT."
+}

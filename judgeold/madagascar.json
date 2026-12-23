@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in an appropriate tone for children.",
+ "story": "Grandidier's baobabs store water in trunks up to three metres wide. They flower at night, when fork-marked lemurs and hawk moths carry pollen between trees. Fossas hunt tenrecs and giant jumping rats. Extinct giants like the elephant bird may once have spread baobab seeds.",
+ "matters": "The baobab is endangered. Farmland has replaced much of its forest, and few young trees are growing up.",
+ "page": "Adansonia grandidieri",
+ "id": "madagascar",
+ "name": "Madagascar Dry Forest",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1913,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1958,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1913
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:14:26+00:00"
+}

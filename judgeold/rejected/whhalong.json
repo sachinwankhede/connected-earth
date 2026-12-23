@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The source text does not support the claim that the Cat Ba langur has 'fewer than 70 left'."
+ ],
+ "reason": "The source text mentions the Cat Ba langur but does not provide a specific population count, making the claim in the text unsupported.",
+ "story": "Hạ Long Bay in northeastern Vietnam has 1,969 islets, most of them limestone, across about 1,553 km². Its name means descending dragon. The limestone has been forming for 500 million years, and its karst has evolved for 20 million.",
+ "matters": "The bay is home to 14 endemic plant species and 60 endemic animal species. Nearby Cát Bà Island is the only home of the critically endangered Cat Ba langur, with fewer than 70 left.",
+ "page": "Ha Long Bay",
+ "id": "whhalong",
+ "name": "Ha Long Bay - Cat Ba Archipelago",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6952,
+  "candidatesTokenCount": 80,
+  "totalTokenCount": 7032,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6952
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:35:57+00:00",
+ "rejected": "The source text does not support the claim that the Cat Ba langur has 'fewer than 70 left'."
+}

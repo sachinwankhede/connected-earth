@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information in the source text and are written in a tone appropriate for children.",
+ "story": "Swiss Alps Jungfrau-Aletsch is located in south-western Switzerland between the cantons of Bern and Valais. The protected site covers an area of 82,388 ha and contains the largest glaciated area in western Eurasia, including the Aletsch Glacier. It is home to animals such as the chamois, alpine ibex, and red deer.",
+ "matters": "The area is the first World Natural Heritage site in the Alps and comprises the largest continuous area of ice in the Alps. It shelters numerous plant and vertebrate species adapted to high altitudes and extreme weather.",
+ "page": "Swiss Alps Jungfrau-Aletsch",
+ "id": "whjungfrau",
+ "name": "Swiss Alps Jungfrau-Aletsch",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2016,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2061,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2016
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:36:16+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in an appropriate tone for a children's atlas.",
+ "story": "Canaima National Park covers 30,000 km² of southeastern Venezuela, roughly the size of Belgium. About 65% is tepuis, flat-topped sandstone mountains with vertical walls. Auyantepui is the site of Angel Falls, the world's highest waterfall at 979 metres.",
+ "matters": "The Pemon people live here and have an intimate relationship with the tepuis. A 2017 IUCN assessment listed the park as an area of significant concern, citing ineffective protection and management.",
+ "page": "Canaima National Park",
+ "id": "whcanaima",
+ "name": "Canaima National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1812,
+  "candidatesTokenCount": 49,
+  "totalTokenCount": 1861,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1812
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:26:19+00:00"
+}

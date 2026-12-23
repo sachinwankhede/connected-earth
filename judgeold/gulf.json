@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information in the source text regarding the Gulf Islands National Seashore and the Gulf Islands Wilderness, and the language is appropriate for a children's nature atlas.",
+ "story": "Gulf Islands National Seashore preserves natural and historic resources along the Gulf of Mexico barrier islands of Florida, Alabama, and Mississippi. The protected regions include mainland areas and parts of seven islands. The barrier islands started forming 4500 to 5400 years ago.",
+ "matters": "The seashore includes the 4,080 acres Gulf Islands Wilderness, offering special protection to parts of Petit Bois Island and Horn Island in Mississippi.",
+ "page": "Gulf of Mexico",
+ "id": "gulf",
+ "name": "Northern Gulf of Mexico",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7134,
+  "candidatesTokenCount": 61,
+  "totalTokenCount": 7195,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7134
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:12:13+00:00"
+}

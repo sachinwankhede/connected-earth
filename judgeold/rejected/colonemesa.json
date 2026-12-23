@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "Lone Mesa State Park is a closed-access forest park"
+ ],
+ "reason": "The source text describes it as a state park, not a forest park, and the scientific names in the second text contain typos not present in the source.",
+ "story": "Lone Mesa State Park is a closed-access forest park in Colorado located 23 miles north of Dolores. It is currently undergoing development and planning and is restricted to hunting, volunteer and educational programs.",
+ "matters": "Several local endemic species have been located or described in the park including Physaria puvinata Gutierrezia elegens and Pakera mancosana.",
+ "page": "Lone Mesa State Park",
+ "id": "colonemesa",
+ "name": "Lone Mesa State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 408,
+  "candidatesTokenCount": 59,
+  "totalTokenCount": 467,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 408
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:11:10+00:00",
+ "rejected": "Lone Mesa State Park is a closed-access forest park"
+}

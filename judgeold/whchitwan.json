@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for a children's nature atlas.",
+ "story": "Chitwan National Park in southern Nepal covers 952.63 square kilometres of the Terai, from river valleys at about 100 metres up to 815 metres in the Sivalik Hills. It was Nepal's first national park, founded in 1973, and became a World Heritage Site in 1984.",
+ "matters": "In 1950 its forest and grasslands covered over 2,600 square kilometres and held about 800 rhinos. Nepal's first conservation law, in 1957, protected rhinos and their habitat.",
+ "page": "Chitwan National Park",
+ "id": "whchitwan",
+ "name": "Chitwan National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3651,
+  "candidatesTokenCount": 50,
+  "totalTokenCount": 3701,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3651
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:33:40+00:00"
+}

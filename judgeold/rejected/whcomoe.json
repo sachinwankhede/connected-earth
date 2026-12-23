@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text states it was added to the World Heritage in Danger list in 2003, but fails to mention it was removed from that list in 2017."
+ ],
+ "reason": "The text presents the park as still being on the 'World Heritage in Danger' list, which is outdated and misleading according to the source text.",
+ "story": "Comoé National Park in northeastern Ivory Coast is the largest protected area in West Africa, at 11,500 km². It ranges from humid Guinea savanna to the dry Sudanian zone, and holds patches of rainforest usually found much further south.",
+ "matters": "It was added to the World Heritage in Danger list in 2003 because of poaching, absence of management and overgrazing by cattle. These problems intensified after the First Ivorian Civil War.",
+ "page": "Comoé National Park",
+ "id": "whcomoe",
+ "name": "Comoé National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2586,
+  "candidatesTokenCount": 97,
+  "totalTokenCount": 2683,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2586
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:34:14+00:00",
+ "rejected": "The text states it was added to the World Heritage in Danger list in 2003, but fails to mention it was removed from that list in 2017."
+}

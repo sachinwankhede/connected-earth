@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "story": "Virgin Islands National Park preserves about 60% of the land on Saint John, more than 5,500 acres of adjacent ocean, and nearly all of Hassel Island. It is well known for snorkeling and diving, and has miles of trails through tropical rainforest.",
+ "matters": "Laurance Rockefeller's Jackson Hole Preserve donated its land in 1956 on condition that it be protected from development. After hurricanes Irma and Maria in 2017, visits fell from 304,408 in 2017 to 112,287 in 2018.",
+ "page": "Virgin Islands National Park",
+ "id": "npvirginislands",
+ "name": "Virgin Islands National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3149,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3194,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3149
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:17:04+00:00"
+}

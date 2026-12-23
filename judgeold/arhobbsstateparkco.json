@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information in the source text and are written in an appropriate tone for children.",
+ "story": "Hobbs State Park – Conservation Area is a 12,056-acre Arkansas state park located in Benton, Carroll, and Madison Counties, United States. It was bought in 1979 and sits just south of Beaver Lake, featuring limestone formations, creeks, and extensive trails for recreation.",
+ "matters": "The protected forest provides a natural habitat for diverse wildlife including black bears, coyotes, and white-tailed deer. It is managed jointly by Arkansas State Parks, the Arkansas Natural Heritage Commission, and the Arkansas Game and Fish Commission.",
+ "page": "Hobbs State Park – Conservation Area",
+ "id": "arhobbsstateparkco",
+ "name": "Hobbs State Park – Conservation Area",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1354,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1399,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1354
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:10:33+00:00"
+}

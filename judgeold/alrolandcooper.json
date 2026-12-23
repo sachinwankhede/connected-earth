@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and use language appropriate for children.",
+ "story": "Roland Cooper State Park is a 236-acre state park located six miles north of Camden, Alabama, on the eastern shore of Dannelly Reservoir. Opened in 1969 as Bridgeport State Park, it was renamed in the 1970s for state senator William Roland Cooper and features cottages, a campground, fishing, and boating facilities.",
+ "matters": "The park is situated on Dannelly Reservoir, which is a 22,000-acre impoundment of the Alabama River known locally as the Millers Ferry Reservoir.",
+ "page": "Roland Cooper State Park",
+ "id": "alrolandcooper",
+ "name": "Roland Cooper State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 600,
+  "candidatesTokenCount": 42,
+  "totalTokenCount": 642,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 600
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:08:54+00:00"
+}

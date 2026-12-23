@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "story": "Aldabra, in the Outer Islands of the Seychelles, is the world's second-largest coral atoll, 1,120 km southwest of Victoria. It has no surface freshwater. Arab seafarers named it for its harsh, sun-baked environment.",
+ "matters": "It is home to the Aldabra giant tortoise, one of the largest tortoises in the world. Many other Indian Ocean giant tortoises were driven to extinction by European sailors.",
+ "page": "Aldabra",
+ "id": "whaldabra",
+ "name": "Aldabra Atoll",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5712,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 5757,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5712
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:19:20+00:00"
+}

@@ -1,0 +1,29 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "Missouri Tallgrass Prairie is located in Missouri, USA, at coordinates 37.5, -94.6.",
+  "The preserve protects a nationally significant example of the once vast tallgrass prairie ecosystem."
+ ],
+ "reason": "The source text identifies the location as the Tallgrass Prairie National Preserve in Kansas, not Missouri, and the provided coordinates and name are factually incorrect based on the source.",
+ "story": "Missouri Tallgrass Prairie is located in Missouri, USA, at coordinates 37.5, -94.6. This grassland supports species such as bluestem, bison, deer, and the greater prairie-chicken.",
+ "matters": "The tallgrass prairie ecosystem is home to diverse species like milkweed, voles, and badgers. Very little of the original tallgrass prairie remains across North America.",
+ "page": "Tallgrass Prairie National Preserve",
+ "id": "prairie",
+ "name": "Missouri Tallgrass Prairie",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1713,
+  "candidatesTokenCount": 108,
+  "totalTokenCount": 1821,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1713
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:17:39+00:00",
+ "rejected": "Missouri Tallgrass Prairie is located in Missouri, USA, at coordinates 37.5, -94.6.; The preserve protects a nationally significant example of the once vast tallgrass prairie ecosystem."
+}

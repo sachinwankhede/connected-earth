@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims 'Fennec foxes and horned vipers both hunt jerboas' which is not supported by the source text."
+ ],
+ "reason": "The source text does not mention jerboas or the specific hunting habits of fennec foxes and horned vipers.",
+ "story": "The Sahara covers 9 million km², about 31% of Africa, and is the largest hot desert in the world. Its driest parts often get no rain for years. Fennec foxes and horned vipers both hunt jerboas.",
+ "matters": "For several hundred thousand years the Sahara has swung between desert and grassland in a 20,000-year cycle. Changes in Earth's axis move the North African monsoon, and the desert follows.",
+ "page": "Sahara",
+ "id": "sahara",
+ "name": "Sahara Desert",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7237,
+  "candidatesTokenCount": 81,
+  "totalTokenCount": 7318,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7237
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:18:12+00:00",
+ "rejected": "The text claims 'Fennec foxes and horned vipers both hunt jerboas' which is not supported by the source text."
+}

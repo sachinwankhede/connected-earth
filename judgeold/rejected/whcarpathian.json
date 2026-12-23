@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "93 component parts in 18 European countries"
+ ],
+ "reason": "The source text does not support the claim that the World Heritage Site consists of 93 parts in 18 countries; it only mentions sites in Slovakia and Ukraine.",
+ "story": "The Ancient and Primeval Beech Forests of the Carpathians is a World Heritage Site of 93 component parts in 18 European countries, all European beech. Poloniny National Park in Slovakia includes selected areas of it, and forests cover about 80% of the park.",
+ "matters": "Poloniny has the highest concentration of old-growth forest in Slovakia. It adjoins Poland's Bieszczady National Park, and together they form the East Carpathian Biosphere Reserve.",
+ "page": "Poloniny National Park",
+ "id": "whcarpathian",
+ "name": "Primeval Beech Forests of the Carpathians",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1131,
+  "candidatesTokenCount": 61,
+  "totalTokenCount": 1192,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1131
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:32:53+00:00",
+ "rejected": "93 component parts in 18 European countries"
+}

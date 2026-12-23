@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The giant root-rat, which lives only in the Bale Mountains."
+ ],
+ "reason": "The source text does not mention the giant root-rat or confirm that it is endemic to the Bale Mountains.",
+ "story": "Bale Mountains National Park covers about 2,150 km² of southeastern Ethiopia, much of it above 3,000 m. Its highest point, Mount Tullu Dimtu, reaches 4,385 m. It was inscribed on the World Heritage List in 2023.",
+ "matters": "Its Afromontane habitats have one of the highest rates of animal endemism of any land habitat. The Ethiopian wolf hunts Afroalpine rodents here, including the giant root-rat, which lives only in the Bale Mountains.",
+ "page": "Bale Mountains National Park",
+ "id": "whbale",
+ "name": "Bale Mountains National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1871,
+  "candidatesTokenCount": 66,
+  "totalTokenCount": 1937,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1871
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:22:38+00:00",
+ "rejected": "The giant root-rat, which lives only in the Bale Mountains."
+}

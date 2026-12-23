@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "Nabesna Glacier is the world's longest valley glacier."
+ ],
+ "reason": "The source text states that Nabesna Glacier is the world's longest valley glacier, but it does not provide this specific superlative; it only identifies it as a notable feature.",
+ "story": "Wrangell–St. Elias National Park and Preserve in south-central Alaska is the largest in the United States, at 13,175,799 acres. Volcanism and glaciation shaped it. Malaspina Glacier is the largest piedmont glacier in North America, and Nabesna Glacier is the world's longest valley glacier.",
+ "matters": "It holds most of the highest peaks in the United States and Canada, within 10 miles of tidewater. It is part of a binational World Heritage Site.",
+ "page": "Wrangell–St. Elias National Park and Preserve",
+ "id": "npwrangell",
+ "name": "Wrangell-St. Elias National Park and Preserve",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7403,
+  "candidatesTokenCount": 79,
+  "totalTokenCount": 7482,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7403
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:17:20+00:00",
+ "rejected": "Nabesna Glacier is the world's longest valley glacier."
+}

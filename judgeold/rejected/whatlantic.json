@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The southern muriqui, the largest New World monkey, now lives only in specific areas of this forest."
+ ],
+ "reason": "The source text does not mention the southern muriqui or its status as the largest New World monkey.",
+ "story": "The Atlantic Forest is a moist broadleaf forest along Brazil's coast, reaching inland to Paraguay and Argentina's Misiones Province. When the Portuguese arrived it covered 1,000,000 to 1,500,000 km², the second largest rainforest after the Amazon. Over 85% of it has since been deforested.",
+ "matters": "It has high biodiversity and endemism, and its loss threatens many plant and animal species. The southern muriqui, the largest New World monkey, now lives only in specific areas of this forest.",
+ "page": "Atlantic Forest",
+ "id": "whatlantic",
+ "name": "Atlantic Forest South-East Reserves",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3497,
+  "candidatesTokenCount": 71,
+  "totalTokenCount": 3568,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3497
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:22:23+00:00",
+ "rejected": "The southern muriqui, the largest New World monkey, now lives only in specific areas of this forest."
+}

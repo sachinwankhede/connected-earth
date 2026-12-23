@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text states it became part of a binational World Heritage Site in 1979, but the source text indicates it was added to the site in 1992."
+ ],
+ "reason": "The date provided for the park's inclusion in the World Heritage Site is incorrect according to the source text.",
+ "story": "Glacier Bay National Park and Preserve in Southeast Alaska, west of Juneau, was proclaimed a national monument in 1925. Congress made it a national park and preserve in 1980. It became part of a binational World Heritage Site in 1979 and a UNESCO Biosphere Reserve in 1986.",
+ "matters": "The preserve protects part of the Alsek River and its fish and wildlife habitats. Since 1994 the Park Service has worked with Hoonah and Yakutat Tlingit organizations to manage the park.",
+ "page": "Glacier Bay National Park and Preserve",
+ "id": "npglacierbay",
+ "name": "Glacier Bay National Park and Preserve",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5589,
+  "candidatesTokenCount": 90,
+  "totalTokenCount": 5679,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5589
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:16:14+00:00",
+ "rejected": "The text states it became part of a binational World Heritage Site in 1979, but the source text indicates it was added to the site in 1992."
+}

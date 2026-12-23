@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The STORY claims that alewives feed cormorants, which is not supported by the SOURCE TEXT."
+ ],
+ "reason": "The source text does not mention cormorants as part of the food web involving alewives, making this claim unsupported.",
+ "story": "Lake Michigan is the world's largest lake lying fully in one country. Overfishing and sea lamprey wiped out lake trout, so alewives grew in number unchecked. Pacific salmon were later introduced as predators. Now alewives feed Chinook salmon, lake trout and cormorants.",
+ "matters": "Joined to Lake Huron through the Straits of Mackinac, it acts as one lake, the largest body of fresh water on Earth by surface area. Introduced fish now support a popular salmon sport fishery.",
+ "page": "Lake Michigan",
+ "id": "greatlakes",
+ "name": "Great Lakes (Lake Michigan)",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6018,
+  "candidatesTokenCount": 76,
+  "totalTokenCount": 6094,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6018
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T11:11:57+00:00",
+ "rejected": "The STORY claims that alewives feed cormorants, which is not supported by the SOURCE TEXT."
+}
