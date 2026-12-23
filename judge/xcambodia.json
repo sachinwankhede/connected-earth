@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source material and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Tonle Sap Biosphere Reserve is a unique ecological phenomenon and the largest freshwater lake in Southeast Asia, located in central Cambodia. During the rainy season, the Mekong River reverses the flow of the Tonle Sap River, causing the lake to expand into an enormous wetland area supporting diverse wildlife.",
+ "matters": "The wetlands serve as an important breeding area for fish from the lake and the Mekong River, while supporting a tremendous amount of rare and endangered biodiversity.",
+ "id": "xcambodia",
+ "name": "Tonlé Sap Biosphere Reserve",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6614,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 6659,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6614
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T10:40:00+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source material and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Mount Nimba Strict Nature Reserve covers 175.4 km2 in Guinea and Côte d'Ivoire. Established in 1943 and 1944, it is a protected area and UNESCO World Heritage Site featuring exceptional flora and fauna.",
+ "matters": "The reserve lies within the Guinean Forests of West Africa Biodiversity Hotspot and shelters rare animals such as the western chimpanzee and the Nimba otter shrew.",
+ "id": "xguinea",
+ "name": "Mount Nimba Strict Nature Reserve",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5385,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 5430,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5385
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T10:45:21+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information in the source file and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Vikos-Aos National Park spans 12,600 hectares of mountainous terrain in the region of Epirus in northwestern Greece, featuring deep canyons and dense forests. Founded in 1973, it is home to a rich variety of flora and large mammals like the brown bear.",
+ "matters": "The park is part of the Natura 2000 ecological network and a UNESCO Geopark, serving as one of the last European strongholds for the brown bear and providing a valuable habitat for nature conservation in Greece.",
+ "id": "xgreece",
+ "name": "Vikos-Aoös National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 8115,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 8160,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 8115
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T10:44:31+00:00"
+}

@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the park shelters the lynx, but the lynx is not listed in the provided species list or the Wikipedia text for Oulanka National Park."
+ ],
+ "reason": "The text includes a species (lynx) that is not supported by the provided source text.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Oulanka National Park covers 270 square kilometres in the Northern Ostrobothnia and Lapland regions of Finland. Established in 1956, the park is a combination of northern, southern, and eastern nature featuring untouched boreal forest, mires, and a unique river ecosystem with rapids.",
+ "matters": "The park shelters endangered species such as the bear, lynx, and wolverine, alongside a rich variety of animal and plant species that thrive in its nutrient-rich soil.",
+ "id": "xfinland",
+ "name": "Oulanka National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7776,
+  "candidatesTokenCount": 82,
+  "totalTokenCount": 7858,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7776
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T10:43:25+00:00",
+ "rejected": "The text claims the park shelters the lynx, but the lynx is not listed in the provided species list or the Wikipedia text for Oulanka National Park."
+}

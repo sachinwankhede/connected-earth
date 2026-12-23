@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source material and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Kibira National Park covers 400 km2 of northwestern Burundi atop the mountains of the Congo-Nile Divide. It features primary montane rainforest, which is the only montane forest in all of Burundi, and is home to chimpanzees and black-and-white colobus monkeys.",
+ "matters": "It is considered the most important site in Burundi for the conservation of montane-forest birds. Additionally, the water from its forests accounts for over three-quarters of the water that goes into the country's largest dam.",
+ "id": "xburundi",
+ "name": "Kibira National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5767,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 5812,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5767
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T10:39:43+00:00"
+}

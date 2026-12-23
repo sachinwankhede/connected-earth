@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Saunders Island is part of the Falkland Islands, an archipelago in the South Atlantic Ocean on the Patagonian Shelf. The islands lie at the boundary of the subantarctic oceanic and tundra climate zones. They feature mountain ranges and large bird populations, such as the black-browed albatross.",
+ "matters": "The region provides breeding and nesting habitats for seabirds and marine mammals. These populations are part of wider southern ocean ecosystems where species like the black-browed albatross forage over shelf areas.",
+ "id": "xfalkland",
+ "name": "Falkland Islands: Saunders Island and surrounding sea",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6059,
+  "candidatesTokenCount": 37,
+  "totalTokenCount": 6096,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6059
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T10:42:53+00:00"
+}

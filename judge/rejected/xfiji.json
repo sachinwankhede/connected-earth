@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text states the forest is the water catchment for 'Nausori and Nasinu creek', but the source text says it is the water catchment for 'Nausori and Nasinu creek' (which is grammatically incorrect in the source and likely refers to the towns or regions, not a single creek)."
+ ],
+ "reason": "The text contains a factual error regarding the water catchment, as it misinterprets the source text's mention of Nausori and Nasinu, which are locations, not a single creek.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Colo-i-Suva Forest Reserve is a nature reserve near Suva in Fiji. Established in 1872, it covers two and a half square kilometres of verdant rainforests renowned for tropical flora and birds. The Waisila Creek flows through the park.",
+ "matters": "The forest is part of the Queen's Commonwealth Canopy and serves as the water catchment for Nausori and Nasinu creek.",
+ "id": "xfiji",
+ "name": "Colo-i-Suva Forest Reserve",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3173,
+  "candidatesTokenCount": 131,
+  "totalTokenCount": 3304,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3173
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T10:43:09+00:00",
+ "rejected": "The text states the forest is the water catchment for 'Nausori and Nasinu creek', but the source text says it is the water catchment for 'Nausori and Nasinu creek' (which is grammatically incorrect in the source and likely refers to the towns or regions, not a single creek)."
+}

@@ -1,0 +1,29 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the African gray parrot is the main habitat of the region, which is not supported by the source text.",
+  "The text mentions the African gray parrot as an endangered species in the subregion, which is not supported by the source text."
+ ],
+ "reason": "The source text mentions the African gray parrot in the context of Orango National Park, but does not state it is the main habitat of the entire Bijagós Archipelago or provide information about its conservation status.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The Bijag3s Archipelago Biosphere Reserve is located in the Atlantic Ocean off the coast of Guinea-Bissau and consists of about 88 islands and islets spanning an area of 12,958 square kilometres. Declared a UNESCO Biosphere Reserve in 1996 and a World Heritage Site in 2025, the area features mangroves, palm forests, and coastal savanna supporting various waterbirds, flamingos, and pelicans.",
+ "matters": "The mangroves play a crucial role for the reproduction of molluscs, fish, and sea turtles. The region is also the main habitat of the African gray parrot, which is an endangered species in the subregion.",
+ "id": "xguineabissau",
+ "name": "Bijagós Archipelago Biosphere Reserve",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5353,
+  "candidatesTokenCount": 123,
+  "totalTokenCount": 5476,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5353
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T10:45:37+00:00",
+ "rejected": "The text claims the African gray parrot is the main habitat of the region, which is not supported by the source text.; The text mentions the African gray parrot as an endangered species in the subregion, which is not supported by the source text."
+}

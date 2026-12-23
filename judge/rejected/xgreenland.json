@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text mentions 'Arctic wolves' as a species present in the park, but the source text only lists 'Greenland wolf'."
+ ],
+ "reason": "The text uses a common name for the wolf population that is not supported by the provided source text, which specifically identifies them as Greenland wolves.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Northeast Greenland National Park is the world's largest national park, protecting 972,000 km2 of the interior and northeastern coast of Greenland. Established in 1974, it is the northernmost national park in the world and has no permanent human population.",
+ "matters": "The park provides a crucial home for coastal populations of musk oxen, polar bears, walrus, and Arctic wolves, as well as a large portion of the world population of musk oxen.",
+ "id": "xgreenland",
+ "name": "Northeast Greenland National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7381,
+  "candidatesTokenCount": 84,
+  "totalTokenCount": 7465,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7381
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T10:45:06+00:00",
+ "rejected": "The text mentions 'Arctic wolves' as a species present in the park, but the source text only lists 'Greenland wolf'."
+}

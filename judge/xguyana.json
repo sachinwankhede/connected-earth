@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, supported by the source, and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Iwokrama Forest is a 3,716 square kilometres nature reserve located in central Guyana in the Guiana Shield. The area is covered with lowland tropical forest and is bordered by rivers, mountains, highlands, and savannahs.",
+ "matters": "The reserve is part of the Guiana Shield and provides a natural habitat for various animals such as the jaguar and the black caiman.",
+ "id": "xguyana",
+ "name": "Iwokrama Forest",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6406,
+  "candidatesTokenCount": 43,
+  "totalTokenCount": 6449,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6406
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T10:45:56+00:00"
+}

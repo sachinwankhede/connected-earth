@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text regarding the park's location, establishment, size, and status as a UNESCO World Heritage site, using language appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Kolkheti National Park covers an area of 28,940 hectares in western Georgia. Established between 1998 and 1999, it lies on a coastal plain on the Black Sea and features wetlands and forests.",
+ "matters": "The park protects unique forests and wetlands with high numbers of threatened species and is part of the Colchic Rainforests and Wetlands UNESCO World Heritage site.",
+ "id": "xgeorgia",
+ "name": "Kolkheti National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7591,
+  "candidatesTokenCount": 61,
+  "totalTokenCount": 7652,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7591
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T10:43:56+00:00"
+}

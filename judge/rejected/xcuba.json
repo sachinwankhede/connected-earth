@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the Zapata Swamp is 'the largest protected area in Cuba and the Caribbean', but the source text states the Ciénaga de Zapata Biosphere Reserve is the largest."
+ ],
+ "reason": "The text incorrectly equates the swamp itself with the larger Biosphere Reserve when describing the size of the protected area.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The Zapata Swamp is located on the Zapata Peninsula in the southern Matanzas Province of Cuba, less than 150 kilometres southeast of Havana. Spanning over 4,000 km2, it is home to over 900 plant species, 175 bird species, 31 reptile species, and the endemic Cuban crocodile.",
+ "matters": "It is the best preserved wetland in all of the Antilles and is part of the larger Ciénaga de Zapata Biosphere Reserve, which is the largest protected area in Cuba and the Caribbean.",
+ "id": "xcuba",
+ "name": "Zapata Swamp",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5762,
+  "candidatesTokenCount": 88,
+  "totalTokenCount": 5850,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5762
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T10:40:16+00:00",
+ "rejected": "The text claims the Zapata Swamp is 'the largest protected area in Cuba and the Caribbean', but the source text states the Ciénaga de Zapata Biosphere Reserve is the largest."
+}

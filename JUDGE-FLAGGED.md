@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1040 passed, 137 flagged. Read only these; the judge flags or passes and never edits.
+1058 passed, 144 flagged. Read only these; the judge flags or passes and never edits.
 
 ## Chilkat State Park (`akchilkat`)
 
@@ -1371,4 +1371,74 @@ Judge: The source text indicates that coyotes eat gopher snakes, but the phrasin
 Story: Guernsey Reservoir State Park is located in Wyoming, USA. It is home to various species such as the common sunflower, American goldfinch, and coyote.
 
 Why: The park provides a habitat for recorded species where animals like the American goldfinch eat common sunflowers and coyotes prey on gopher snakes.
+
+## Zapata Swamp (`xcuba`)
+
+Problems: The text claims the Zapata Swamp is 'the largest protected area in Cuba and the Caribbean', but the source text states the Ciénaga de Zapata Biosphere Reserve is the largest.
+
+Judge: The text incorrectly equates the swamp itself with the larger Biosphere Reserve when describing the size of the protected area. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: The Zapata Swamp is located on the Zapata Peninsula in the southern Matanzas Province of Cuba, less than 150 kilometres southeast of Havana. Spanning over 4,000 km2, it is home to over 900 plant species, 175 bird species, 31 reptile species, and the endemic Cuban crocodile.
+
+Why: It is the best preserved wetland in all of the Antilles and is part of the larger Ciénaga de Zapata Biosphere Reserve, which is the largest protected area in Cuba and the Caribbean.
+
+## Lake Abbe (`xdjibouti`)
+
+Problems: The text claims the lake is part of a chain of six connected lakes.
+
+Judge: The source text states that Lake Abbe is one of a chain of six connected lakes, but the 'Why it matters' text incorrectly identifies this chain as belonging to the wetland ecosystem of Djibouti, whereas the source clarifies that the chain includes lakes in Ethiopia and only a small part of the flats of Lake Abbe are in Djibouti. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Lake Abbe is a salt lake lying on the Ethiopia-Djibouti border. It is the ultimate destination of the Awash River, at the center of the Afar Depression, and is known for its flamingos and steam-spewing limestone chimneys.
+
+Why: The lake is part of a chain of six connected lakes and belongs to the wetland ecosystem of Djibouti, which includes large lakes and salt pans.
+
+## El Imposible National Park (`xelsalvador`)
+
+Problems: The text mentions 'wild boars', 'king hawks' and 'black-crested eagles' which are not supported by the provided source text.
+
+Judge: The STORY includes species that are not listed in the provided research file or the Wikipedia text section, making the claim unsupported. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: El Imposible National Park is a tropical forest and protected area in western El Salvador. Established on January 1, 1989, it covers 38.20 km² within the Apaneca llamatepec mountain range, and supports wildlife including pumas, oncillas, wild boars, king hawks and black-crested eagles.
+
+Why: The park encompasses eight rivers that contribute to the watershed of Barra de Santiago and the coastal mangrove forests. In 1992, it was included on UNESCO's World Heritage Tentative List.
+
+## Colo-i-Suva Forest Reserve (`xfiji`)
+
+Problems: The text states the forest is the water catchment for 'Nausori and Nasinu creek', but the source text says it is the water catchment for 'Nausori and Nasinu creek' (which is grammatically incorrect in the source and likely refers to the towns or regions, not a single creek).
+
+Judge: The text contains a factual error regarding the water catchment, as it misinterprets the source text's mention of Nausori and Nasinu, which are locations, not a single creek. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Colo-i-Suva Forest Reserve is a nature reserve near Suva in Fiji. Established in 1872, it covers two and a half square kilometres of verdant rainforests renowned for tropical flora and birds. The Waisila Creek flows through the park.
+
+Why: The forest is part of the Queen's Commonwealth Canopy and serves as the water catchment for Nausori and Nasinu creek.
+
+## Oulanka National Park (`xfinland`)
+
+Problems: The text claims the park shelters the lynx, but the lynx is not listed in the provided species list or the Wikipedia text for Oulanka National Park.
+
+Judge: The text includes a species (lynx) that is not supported by the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Oulanka National Park covers 270 square kilometres in the Northern Ostrobothnia and Lapland regions of Finland. Established in 1956, the park is a combination of northern, southern, and eastern nature featuring untouched boreal forest, mires, and a unique river ecosystem with rapids.
+
+Why: The park shelters endangered species such as the bear, lynx, and wolverine, alongside a rich variety of animal and plant species that thrive in its nutrient-rich soil.
+
+## Northeast Greenland National Park (`xgreenland`)
+
+Problems: The text mentions 'Arctic wolves' as a species present in the park, but the source text only lists 'Greenland wolf'.
+
+Judge: The text uses a common name for the wolf population that is not supported by the provided source text, which specifically identifies them as Greenland wolves. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Northeast Greenland National Park is the world's largest national park, protecting 972,000 km2 of the interior and northeastern coast of Greenland. Established in 1974, it is the northernmost national park in the world and has no permanent human population.
+
+Why: The park provides a crucial home for coastal populations of musk oxen, polar bears, walrus, and Arctic wolves, as well as a large portion of the world population of musk oxen.
+
+## Bijagós Archipelago Biosphere Reserve (`xguineabissau`)
+
+Problems: The text claims the African gray parrot is the main habitat of the region, which is not supported by the source text.; The text mentions the African gray parrot as an endangered species in the subregion, which is not supported by the source text.
+
+Judge: The source text mentions the African gray parrot in the context of Orango National Park, but does not state it is the main habitat of the entire Bijagós Archipelago or provide information about its conservation status. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: The Bijag3s Archipelago Biosphere Reserve is located in the Atlantic Ocean off the coast of Guinea-Bissau and consists of about 88 islands and islets spanning an area of 12,958 square kilometres. Declared a UNESCO Biosphere Reserve in 1996 and a World Heritage Site in 2025, the area features mangroves, palm forests, and coastal savanna supporting various waterbirds, flamingos, and pelicans.
+
+Why: The mangroves play a crucial role for the reproduction of molluscs, fish, and sea turtles. The region is also the main habitat of the African gray parrot, which is an endangered species in the subregion.
 
