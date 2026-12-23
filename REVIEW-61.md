@@ -1,17 +1,5 @@
 # REVIEW-61.md
 
-## Fossil Butte National Monument (`usfossilbuttenationalmon`)
-
-**Story** (46 words): Fossil Butte National Monument is located 15 miles west of Kemmerer, Wyoming, United States, and covers 13 square miles. It was established as a national monument on October 23, 1972, and centers on an assemblage of Eocene Epoch animal and plant fossils associated with Fossil Lake.
-
-**Why it matters** (28 words): It preserves the best paleontological record of Cenozoic aquatic communities in North America and possibly the world within the Green River Formation, which is the ancient lake bed.
-
-## Francis Marion National Forest (`usfrancismarionnationalf`)
-
-**Story** (31 words): The Francis Marion National Forest is located north of Charleston, South Carolina, and covers 263,904 acres. It lies entirely within the Middle Atlantic coastal forests ecoregion and the Subtropical coniferous forest.
-
-**Why it matters** (19 words): The Forest Service administers wilderness areas, experimental forests, timber production, and protection and management of wildlife and the watershed.
-
 ## Fredericksburg and Spot. National Military Park (`usfredericksburgandspotn`)
 
 **Story** (30 words): Fredericksburg and Spot. National Military Park is a forest located in Virginia, USA. It is home to plants and animals such as mountain laurel, white oak, and the northern cardinal.
@@ -32,9 +20,9 @@
 
 ## George Washington Memorial Parkway (`usgeorgewashingtonmemori`)
 
-**Story** (28 words): The George Washington Memorial Parkway is a forest spanning the District of Columbia, Maryland, and Virginia, United States. It runs along the south bank of the Potomac River.
+**Story** (43 words): The George Washington Memorial Parkway is a 25-mile-long limited-access parkway located in the District of Columbia, Maryland, and Virginia, United States. Maintained by the National Park Service, it runs along the south bank of the Potomac River from Mount Vernon to McLean, Virginia.
 
-**Why it matters** (16 words): The parkway provides protection for the Potomac Palisades and connects various historic sites and natural areas.
+**Why it matters** (27 words): The parkway connects to the Potomac Palisades and serves as an extension of the District of Columbia park system, protecting natural and historic areas along the river.
 
 ## George Washington National Forest (`usgeorgewashingtonnation`)
 
@@ -89,4 +77,16 @@
 **Story** (52 words): Horicon National Wildlife Refuge is located in Wisconsin, USA, and covers the northern two-thirds of Horicon Marsh. It spans approximately 21,400 acres, or 87 square kilometers, and is managed by the U.S. Fish and Wildlife Service. The refuge provides a habitat for ducks, pelicans, great blue herons, and millions of migrating waterfowl.
 
 **Why it matters** (31 words): Millions of waterfowl, including over 200,000 Canada geese, migrate through the marsh. The area serves as a vital resting and nesting location for migratory birds and is a designated Ramsar site.
+
+## Iroquois National Wildlife Refuge (`usiroquoisnationalwildli`)
+
+**Story** (32 words): The Iroquois National Wildlife Refuge is located in western New York. Created in 1958, it covers 10,828 acres and is a home for white-tailed deer, muskrat, raccoon, beaver, bobcat, and other wildlife.
+
+**Why it matters** (29 words): It matters as a key resting spot and important bird area for waterfowl and other migratory birds. Along with two wildlife management areas, it constitutes the Alabama Swamp Complex.
+
+## J. Clark Salyer National Wildlife Refuge (`usjclarksalyernationalwi`)
+
+**Story** (37 words): J. Clark Salyer National Wildlife Refuge is located along the Souris River in north-central North Dakota. Designated in 1935 as the Lower Souris National Wildlife Refuge, it covers 58,693 acres and extends southward for approximately 45 miles.
+
+**Why it matters** (23 words): The refuge features an extremely flat topography with a high density of temporary wetlands in an area that was once Glacial Lake Souris.
 

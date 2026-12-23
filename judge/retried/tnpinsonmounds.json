@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The Eastern Citadel enclosure is described as enclosing 'approximately 06 square kilometres (1,500 acres)' in the source text, but the source text actually states it encloses 'approximately 06 square kilometres (1,500 acres)' which is a mathematical error in the source itself, and the text claims it is a 'geometric enclosure' while the source text notes it is a 'semicircle'."
+ ],
+ "reason": "The source text contains a significant error regarding the size of the enclosure (0.6 square kilometers is not 1,500 acres) and the description of the enclosure as a 'geometric enclosure' is misleading when the source specifies it is a semicircle.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The Pinson Mounds are located in Tennessee, USA, in Madison County. This prehistoric Native American complex includes mounds and an earthen geometric enclosure built during the Middle Woodland period.",
+ "matters": "The complex is part of Pinson Mounds State Archaeological Park and is the largest group of Middle Woodland mounds in the United States.",
+ "id": "tnpinsonmounds",
+ "name": "Pinson Mounds",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3643,
+  "candidatesTokenCount": 168,
+  "totalTokenCount": 3811,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3643
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T14:20:25+00:00",
+ "rejected": "The Eastern Citadel enclosure is described as enclosing 'approximately 06 square kilometres (1,500 acres)' in the source text, but the source text actually states it encloses 'approximately 06 square kilometres (1,500 acres)' which is a mathematical error in the source itself, and the text claims it is a 'geometric enclosure' while the source text notes it is a 'semicircle'."
+}

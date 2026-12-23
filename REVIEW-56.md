@@ -1,11 +1,5 @@
 # REVIEW-56.md
 
-## Lake Mineral Wells State Park & Trailway (`txlakemineralwells`)
-
-**Story** (28 words): Lake Mineral Wells State Park & Trailway is a state park located in Mineral Wells, Parker County, Texas, United States. It opened in 1981 and covers 3,282.5 acres.
-
-**Why it matters** (20 words): It is the only state park in Texas which protects part of the Western Cross Timbers and Mineral Wells Trailway.
-
 ## Lake Somerville Trailway State Park (`txlakesomervilletr`)
 
 **Story** (27 words): Lake Somerville Trailway State Park is located in Texas, USA. It is home to many species such as the American beauty-berry, Yaupon, Purple Passionflower, and White-tailed deer.
@@ -89,4 +83,10 @@
 **Story** (35 words): Agate Fossil Beds National Monument is a U.S. National Monument near Harrison, Nebraska, featuring a valley of the Niobrara River. Authorized on June 5, 1965, and established on June 14, 1997, it preserves grass-covered plains.
 
 **Why it matters** (20 words): The site is best known for a large number of well-preserved Miocene fossils found on Carnegie Hill and University Hill.
+
+## Alligator River National Wildlife Refuge (`usalligatorrivernational`)
+
+**Story** (39 words): The Alligator River National Wildlife Refuge is a 152,000-acre National Wildlife Refuge located in eastern North Carolina along the Atlantic Coast. It was established on March 14, 1984. The refuge attracts visitors worldwide for its red wolf howling programs.
+
+**Why it matters** (27 words): Refuge objectives are to protect and preserve unique wetland habitat types and associated wildlife species, including endangered species such as red wolves, red-cockaded woodpeckers and American alligators.
 

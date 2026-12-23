@@ -1,6 +1,6 @@
 {
- "story": "Legion State Park is located in Mississippi, USA. Developed by the Civilian Conservation Corps in the 1930s, it opened to the public in July 1937 and features the oldest structure within a Mississippi state park.",
- "matters": "The park is adjacent to Tombigbee National Forest and is managed by the Mississippi Department of Wildlife, Fisheries and Parks.",
+ "story": "Legion State Park is located in Mississippi, USA, on the north edge of the city of Louisville and adjacent to Tombigbee National Forest. Developed by the Civilian Conservation Corps in the 1930s, it opened to the public in July 1937. It includes Legion Lodge, which is the oldest structure within a Mississippi state park.",
+ "matters": "The park is managed by the Mississippi Department of Wildlife, Fisheries and Parks and entered the National Register of Historic Places in 1998 as Legion State Park Historic District.",
  "article": "Legion State Park",
  "id": "mslegionlake",
  "name": "Legion Lake State Park",
@@ -8,8 +8,8 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 1670,
-  "candidatesTokenCount": 89,
-  "totalTokenCount": 1759,
+  "candidatesTokenCount": 124,
+  "totalTokenCount": 1794,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -18,5 +18,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T21:29:47+00:00"
+ "at": "2026-12-23T21:57:57+00:00"
 }

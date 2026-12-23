@@ -14,9 +14,9 @@
 
 ## Saint Francois State Park (`mosaintfrancois`)
 
-**Story** (35 words): Saint Francois State Park is located in Missouri, USA. In the state of Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
+**Story** (54 words): Saint Francois State Park is located in Missouri, USA. In Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources. As of 2026 the division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
 
-**Why it matters** (29 words): As of 2026 the division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry, which together total more than 160,000 acres.
+**Why it matters** (23 words): The parks system includes approximately 3,500 campsites, 194 cabins, and 1,000 miles of trails, including the longest developed rails-to-trail project in the nation.
 
 ## Sam A. Baker State Park (`mosamabaker`)
 

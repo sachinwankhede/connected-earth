@@ -1,17 +1,5 @@
 # REVIEW-59.md
 
-## Chautauqua National Wildlife Refuge (`uschautauquanationalwild`)
-
-**Story** (50 words): The Chautauqua National Wildlife Refuge is located on the Illinois River in Mason County northeast of Havana, Illinois. It consists of 4,388 acres of Illinois River bottomland, nearly all of it wetland. In the winter of 2005 to 06, a nesting pair of bald eagles was observed in the refuge.
-
-**Why it matters** (34 words): The federal government acquired the parcel and began to manage it for wildlife refuge and flood control purposes. Continued agricultural runoff and siltation of the Illinois River have made much of Chautauqua Lake shallower.
-
-## Chequamegon National Forest (`uschequamegonnationalfor`)
-
-**Story** (34 words): Chequamegon National Forest is a U.S. National Forest in northern Wisconsin. Established in 1933, the area comprises three units totaling 865,825 acres. The land, trees and vegetation are part of the North Woods ecoregion.
-
-**Why it matters** (30 words): The forest is part of the upper Great Lakes region and includes the Moquah Barrens Research Natural Area, along with officially designated wilderness areas of the National Wilderness Preservation System.
-
 ## Cherokee National Forest (`uscherokeenationalforest`)
 
 **Story** (52 words): The Cherokee National Forest is located in the U.S. states of Tennessee and North Carolina. Created on June 14, 1920, it covers an estimated area of 655,598 acres. The forest is home to mammalian species such as black bear, raccoon, coyote, skunk, opossum, beaver, bobcat, chipmunk, river otter, woodchuck, and white-tailed deer.
@@ -89,4 +77,16 @@
 **Story** (49 words): The Croatan National Forest is located on the Atlantic coast of North Carolina and was established on July 29, 1936. It covers 159,885 acres of coastal land with pine forests, salt estuaries, bogs, and pocosins. The area is home to wildlife including black bears, bobcats, alligators, and carnivorous plants.
 
 **Why it matters** (36 words): The forest lies completely within the Middle Atlantic coastal forests ecoregion and provides vital habitats for the red-cockaded woodpecker. It also contains four officially designated wilderness areas that are part of the National Wilderness Preservation System.
+
+## Crooked River National Grassland (`uscrookedrivernationalgr`)
+
+**Story** (42 words): Crooked River National Grassland is located in Jefferson County in the north-central part of the U.S. state of Oregon. It has a land area of 173,629 acres. It contains two National Wild and Scenic Rivers, the Deschutes River and the Crooked River.
+
+**Why it matters** (16 words): The grassland is managed together with the Ochoco National Forest from Forest Service offices in Prineville.
+
+## Cumberland Island National Seashore (`uscumberlandislandnation`)
+
+**Story** (36 words): Cumberland Island National Seashore preserves most of Cumberland Island in Camden County, Georgia, the largest of Georgia's Golden Isles. The seashore features beaches and dunes, marshes, and freshwater lakes. It includes the 9,886-acre Cumberland Island Wilderness.
+
+**Why it matters** (29 words): The park contains at least 23 distinct ecological communities, making it the largest and most biodiverse of Georgia's barrier islands with a dense diversity of coastal flora and fauna.
 

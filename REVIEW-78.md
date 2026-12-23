@@ -1,17 +1,5 @@
 # REVIEW-78.md
 
-## Camp Creek State Park (`wvcampcreek`)
-
-**Story** (41 words): Camp Creek State Park is located in Mercer County, West Virginia, USA, and was created in 1987 by dividing a 550-acre area from Camp Creek State Forest. It features three campgrounds, picnic areas, and opportunities for fishing, hunting, and horseback riding.
-
-**Why it matters** (21 words): The park shelters various species recorded nearby, including the white-tailed deer, Eastern Tiger Swallowtail, and plants such as coneflower and partridgeberry.
-
-## Cass Scenic Railroad State Park (`wvcassscenicrailro`)
-
-**Story** (44 words): Cass Scenic Railroad State Park is located in Cass, Pocahontas County, West Virginia, USA. It includes the historic company town of Cass and a heritage railway founded in 1901. Visitors ride historic converted log cars pushed by geared logging locomotives up Back Allegheny Mountain.
-
-**Why it matters** (29 words): The park preserves a piece of the history of the timber industry in West Virginia, featuring the former company town and rare locomotives maintained by a dedicated shop crew.
-
 ## Cedar Creek State Park (`wvcedarcreek`)
 
 **Story** (30 words): Cedar Creek State Park is sited on 2,588 acres along Cedar Creek in Gilmer County, West Virginia. Two of the buildings at the park are historical restorations of pioneer days.
@@ -89,4 +77,16 @@
 **Story** (41 words): Buffalo Bill State Park surrounds a reservoir formed by the Buffalo Bill Dam in Park County, Wyoming. Established in 1957, the public recreation area occupies the Shoshone Canyon portion of the Shoshone River in the Absaroka Range of the Rocky Mountains.
 
 **Why it matters** (24 words): The park provides water for irrigation and downstream flood control, and its reservoir ecosystem supports various bird and plant species recorded in the area.
+
+## Curt Gowdy State Park (`wycurtgowdy`)
+
+**Story** (36 words): Curt Gowdy State Park is a public recreation area covering 3,395 acres in Wyoming, United States, established in 1971. The terrain consists of rolling hills and sharp granite outcroppings in the foothills of the Laramie Mountains.
+
+**Why it matters** (18 words): Wildlife that can be found in the park include white-tailed deer, mule deer, moose, and American black bears.
+
+## Fort Bridger (`wyfortbridger`)
+
+**Story** (48 words): Fort Bridger was established in 1842 as a 19th-century fur trading outpost in Wyoming, USA. It later became a vital resupply point for wagon trains on the Oregon, California, and Mormon Trails. The site features old standing buildings including the Pony Express barn and the Mormon protective wall.
+
+**Why it matters** (25 words): The site was established as a Wyoming Historical Landmark and Museum, and it hosts the Annual Fort Bridger Muzzle Loading Rendezvous every Labor Day weekend.
 

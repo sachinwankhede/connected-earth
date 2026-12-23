@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1184 passed, 111 flagged. Read only these; the judge flags or passes and never edits.
+1194 passed, 99 flagged. Read only these; the judge flags or passes and never edits.
 
 ## De Gray State Park (`ardegray`)
 
@@ -454,33 +454,33 @@ Why: The park surrounds Sandwick Lake and Coon Lake, and also includes portions 
 
 ## Edward "ted" and Pat Jones-confluence Point State Park (`moedwardtedandp`)
 
-Problems: near-duplicate of the draft for mosaintfrancois
-
-Judge: The texts accurately reflect the information provided in the source text regarding the park's administration and the scope of the Missouri state park system. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Edward "ted" and Pat Jones-confluence Point State Park is located in Missouri, USA. It is part of the state parks and state historic sites in Missouri administered by the Division of State Parks of the Missouri Department of Natural Resources.
-
-Why: The division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry, which together total more than 160,000 acres.
-
-## Saint Francois State Park (`mosaintfrancois`)
-
 Problems: near-duplicate of the draft for mobabler
 
-Judge: The texts are accurate based on the provided source material and are written in a tone appropriate for children. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The texts accurately reflect the information provided in the source text regarding the park's location and the administrative details of the Missouri state park system. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Saint Francois State Park is located in Missouri, USA. In the state of Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
+Story: Edward "ted" and Pat Jones-confluence Point State Park is located in Missouri, USA. In Missouri state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
 Why: As of 2026 the division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry, which together total more than 160,000 acres.
 
+## Saint Francois State Park (`mosaintfrancois`)
+
+Problems: near-duplicate of the draft for moedwardtedandp
+
+Judge: The provided texts accurately reflect the information found in the source material regarding the administration and statistics of the Missouri state park system. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Saint Francois State Park is located in Missouri, USA. In Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources. As of 2026 the division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
+
+Why: The parks system includes approximately 3,500 campsites, 194 cabins, and 1,000 miles of trails, including the longest developed rails-to-trail project in the nation.
+
 ## Legion Lake State Park (`mslegionlake`)
 
-Problems: Legion Lake State Park
+Problems: The text refers to the place as 'Legion Lake State Park' while the source text and the Wikipedia entry refer to it as 'Legion State Park'.
 
-Judge: The source text refers to the location as Legion State Park, but the story incorrectly names it Legion Lake State Park. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The name of the park is incorrectly stated in the provided text compared to the source material. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Legion State Park is located in Mississippi, USA. Developed by the Civilian Conservation Corps in the 1930s, it opened to the public in July 1937 and features the oldest structure within a Mississippi state park.
+Story: Legion State Park is located in Mississippi, USA, on the north edge of the city of Louisville and adjacent to Tombigbee National Forest. Developed by the Civilian Conservation Corps in the 1930s, it opened to the public in July 1937. It includes Legion Lodge, which is the oldest structure within a Mississippi state park.
 
-Why: The park is adjacent to Tombigbee National Forest and is managed by the Mississippi Department of Wildlife, Fisheries and Parks.
+Why: The park is managed by the Mississippi Department of Wildlife, Fisheries and Parks and entered the National Register of Historic Places in 1998 as Legion State Park Historic District.
 
 ## Manchester-Portsmouth RR Bed (`nhmanchesterportsm`)
 
@@ -542,105 +542,55 @@ Story: State Park & Rec Dept 1 is located in Oregon, USA. It is home to species 
 
 Why: It shelters various recorded species including the American Robin, which eats White Clover, and the Seven-spot Ladybird, which eats White Clover, Curled Dock, and Spear Thistle.
 
-## Fisherman's (`rifishermans`)
+## Raymond (`riraymond`)
 
-Problems: The STORY and WHY IT MATTERS describe a location in California, while the SOURCE TEXT identifies the place as being in Rhode Island.
+Problems: the place article "Raymond" is about the given name, so the story was written from the wrong page (spot check, PR 2243)
 
-Judge: The texts provide information about a completely different geographical location than the one specified in the source file. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The texts accurately reflect the species and feeding interactions recorded in the provided source data. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Marconi, formerly called Fisherman's, is an unincorporated community in Marin County, California, United States, located on the northeast shore of Tomales Bay. Inhabitants of an old Native American settlement called Fisherman's once shipped seafood from here via railroad.
+Story: Raymond is located in Rhode Island, USA. Species such as the Common Greenbrier, Stag's-horn Sumach, Asian Bittersweet, Red maple, Black-capped Chickadee, Tufted Titmouse, Northern Cardinal, Common Eastern Bumble Bee, Eastern gray squirrel, Blue Jay, American Crow, White-breasted Nuthatch, Raccoon, and Coyote are recorded near the park location.
 
-Why: The site was bought by the Marconi Wireless Company in 1913 to establish a transpacific wireless telegraph station before later being taken over by the federal government and the California State Parks system.
-
-## Cumberland Trail (`tncumberlandtrail`)
-
-Problems: Cumberland Road is also called Cumberland Trail
-
-Judge: The source text identifies these as two separate entities that may share a name, but the text incorrectly implies they are the same thing. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Cumberland Trail went through Cumberland Gap and is now part of the Justin P. Wilson Cumberland Trail State Park in Tennessee, USA.
-
-Why: Cumberland Road is also called Cumberland Trail and is now part of the National Road.
+Why: It supports various species that interact through feeding links, such as the Black-capped Chickadee, Tufted Titmouse, and Northern Cardinal eating Common Greenbrier and Asian Bittersweet.
 
 ## Fort Pillow State Historic Park (`tnfortpillow`)
 
-Problems: The texts omit the massacre of African-American Union troops.
+Problems: The texts describe a site of a massacre involving the killing of soldiers who were attempting to surrender.
 
-Judge: While the texts are factually accurate regarding the location and purpose, they describe a site of a documented massacre without any mention of the event, which is a significant omission for a historical site description intended for children. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The source text contains graphic descriptions of a massacre and the killing of prisoners, which is not suitable for a children-friendly nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Fort Pillow State Historic Park is located in western Tennessee in Lauderdale County on the Chickasaw Bluffs overlooking the Mississippi River. The 1,642 acre park preserves the American Civil War site of the Battle of Fort Pillow and features historic earthworks, a museum, and interpretive sites.
+Story: Fort Pillow State Historic Park is a state park located in western Tennessee in Lauderdale County on the Chickasaw Bluffs overlooking the Mississippi River. The 1,642 acre area preserves the American Civil War site of the Battle of Fort Pillow and has a museum and interpretive sites.
 
-Why: The site is rich in historic and archaeological significance, preserving the earthworks of a fort built in 1861 that controlled traffic on the Mississippi River during the American Civil War.
+Why: The park preserves historic earthworks that were added to the National Register of Historic Places in 1973 and designated as a National Historic Landmark in 1974.
 
 ## Natchez Trace State Park (`tnnatcheztrace`)
 
-Problems: The STORY claims the park covers more than 48,000 acres, but the SOURCE TEXT states the park was 10,154 acres.
+Problems: The text claims the park covers more than 48,000 acres, but the source states the park is 10,154 acres.
 
-Judge: The acreage figure provided in the STORY contradicts the specific historical size mentioned in the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The acreage stated in the story contradicts the specific park size provided in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Natchez Trace State Park is a state park located in western Tennessee, in the United States. It covers more than 48,000 acres and was named for the historic Natchez Trace woodland path. The area includes several wilderness trails, camping, horseback riding, and waterfront activities.
+Story: Natchez Trace State Park is a state park located in western Tennessee, in the United States. It covers more than 48,000 acres and was named for the historic Natchez Trace woodland path. The area includes four lakes, campgrounds, and hiking trails.
 
-Why: The park was built during the New Deal on land bought from residents who could no longer farm the land due to erosion. Along with woodlands, the land included four lakes.
-
-## Nathan Bedford Forrest State Park (`tnnathanbedfordfor`)
-
-Problems: The text refers to the 'Tennessee River Folklife Center', but the source text identifies it as the 'Tennessee River Folklife Museum'.
-
-Judge: The name of the facility is incorrectly stated in the provided text compared to the source material. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Nathan Bedford Forrest State Park is situated on the western shore of the Kentucky Lake impoundment of the Tennessee River in Benton County, Tennessee, in the southeastern United States. Established in 1929, the park consists of 2,587 acres. It features Pilot Knob, which is one of the highest points in West Tennessee.
-
-Why: The park encompasses part of Forrest's operational area during the 1864 Battle of Johnsonville and protects features like Pilot Knob alongside the Tennessee River Folklife Center.
+Why: The park was built during the New Deal on land bought from residents who could no longer farm due to erosion.
 
 ## Pickett (`tnpickett`)
 
-Problems: The text identifies Pickett as a park in Tennessee, but the provided source text only identifies Pickett as a surname and does not contain information about a park named Pickett.
+Problems: Pickett is located in Tennessee, USA.
 
-Judge: The story makes a claim about a place that is not supported by the provided source text, which only contains a list of people with the surname Pickett. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The source text identifies 'Pickett (tnpickett)' as a forest location, but the provided Wikipedia text only contains information about people with the surname Pickett, meaning the claim that the place is in Tennessee is not supported by the provided source. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Pickett is located in Tennessee, USA. Species recorded within about 2.2 km of the park location include black bear, white-tailed deer, and deermouse.
+Story: Pickett is located in Tennessee, USA. Species recorded within about 2.2 km of the park location include black bear, white-tailed deer, and tufted titmouse.
 
-Why: The location shelters various species recorded in GBIF, contributing to the local ecosystem.
+Why: The location supports various species recorded in GBIF, contributing to the local biodiversity of the region.
 
 ## Pinson Mounds (`tnpinsonmounds`)
 
-Problems: The Eastern Citadel enclosure is described as enclosing 'approximately 06 square kilometres (1,500 acres)' in the source text, but the source text actually states it encloses 'approximately 06 square kilometres (1,500 acres)' which is a mathematical error in the source itself, and the text claims it is a 'geometric enclosure' while the source text notes it is a 'semicircle'.
+Problems: Sauls' Mound, the second-highest surviving mound in the United States
 
-Judge: The source text contains a significant error regarding the size of the enclosure (0.6 square kilometers is not 1,500 acres) and the description of the enclosure as a 'geometric enclosure' is misleading when the source specifies it is a semicircle. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The source text specifies that Sauls' Mound is the second-highest prehistoric mound in the United States, not the second-highest mound of any kind. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: The Pinson Mounds are located in Tennessee, USA, in Madison County. This prehistoric Native American complex includes mounds and an earthen geometric enclosure built during the Middle Woodland period.
+Story: Pinson Mounds is located in Tennessee, USA, within the region known as the Eastern Woodlands. The prehistoric complex covers approximately 400 acres and includes 17 mounds built during the Middle Woodland period. It features Sauls' Mound, the second-highest surviving mound in the United States.
 
-Why: The complex is part of Pinson Mounds State Archaeological Park and is the largest group of Middle Woodland mounds in the United States.
-
-## Tims Ford State Park (`tntimsford`)
-
-Problems: The text states the park covers 3,546 acres, but the source indicates the park opened with 478 acres and expanded over time to a larger size, making the current total acreage unclear or potentially inaccurate as a static figure.
-
-Judge: The source text describes a history of multiple land acquisitions and expansions, meaning the figure of 3,546 acres is not clearly defined as the current total size or is potentially outdated based on the provided history. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Tims Ford State Park is situated in Tennessee, USA, in Franklin County on the north shore of Tims Ford Lake. Opened in 1978, the state park covers 3,546 acres and features steep terrain located in the Highland Rim province.
-
-Why: The park takes its name from Tims Ford Lake, which was formed by a hydroelectric dam over the Elk River.
-
-## Choke Canyon State Park (`txchokecanyon`)
-
-Problems: The text lists 'bald eagle' as a plant in the source text's plant section.
-
-Judge: The source text incorrectly categorizes 'bald eagle' as a plant, and the WHY IT MATTERS text repeats this error by implying it is a species found in the park, though the source text's plant list is clearly erroneous. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Choke Canyon State Park is a state park near Three Rivers, Texas, United States. It is composed of two units located on Choke Canyon Reservoir. The park features an array of wildlife, including a significant population of American alligator, white-tailed deer, and collared peccary.
-
-Why: The park is a premier birding destination, often visited for sightings of crested caracara, bald eagle, and various bird species.
-
-## Lake Mineral Wells State Park & Trailway (`txlakemineralwells`)
-
-Problems: It is the only state park in Texas which protects part of the Western Cross Timbers and Mineral Wells Trailway.
-
-Judge: The source text does not support the claim that it is the only state park in Texas that protects these areas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Lake Mineral Wells State Park & Trailway is a state park located in Mineral Wells, Parker County, Texas, United States. It opened in 1981 and covers 3,282.5 acres.
-
-Why: It is the only state park in Texas which protects part of the Western Cross Timbers and Mineral Wells Trailway.
+Why: The Pinson Mounds are part of Pinson Mounds State Archaeological Park and are situated amidst three distinctive biotic zones including oak forests, cypress forests, and beech forests.
 
 ## Beltrami Wildlife Management Area (`usbeltramiwildlifemanage`)
 
@@ -652,93 +602,23 @@ Story: Beltrami Wildlife Management Area is located in Minnesota, USA. Recorded 
 
 Why: The American black bear lives here and has a recorded feeding link to the groundhog and lowbush blueberry found within the area.
 
-## Bosque Del Apache National Wildlife Refuge (`usbosquedelapachenationa`)
-
-Problems: The text mentions 'coyotes that prey on Canada geese, mule deer, and American coots'.
-
-Judge: While the source confirms coyotes eat these species, describing predation in detail is often considered too graphic or frightening for a general children's nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Bosque Del Apache National Wildlife Refuge is located in New Mexico, USA. It is home to species such as the coyote, mule deer, and Canada goose.
-
-Why: The refuge supports various interacting species, including coyotes that prey on Canada geese, mule deer, and American coots.
-
-## Canaveral National Seashore (`uscanaveralnationalseash`)
-
-Problems: The texts mention nude beaches and hunting.
-
-Judge: The inclusion of information regarding nude beaches and hunting is not suitable for a children-friendly nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Canaveral National Seashore is located on a barrier island between New Smyrna Beach and Titusville, Florida, in Volusia and Brevard Counties. Created on January 3, 1975, the park occupies 57,662 acres and features 24 miles of beaches, dunes, and mangrove wetlands.
-
-Why: The park is home to more than 1,000 plant species and 310 bird species. It also represents the longest expanse of undeveloped land along the East Coast of Florida.
-
-## George Washington Memorial Parkway (`usgeorgewashingtonmemori`)
-
-Problems: The George Washington Memorial Parkway is a forest
-
-Judge: The source text defines the place as a parkway (a road), not a forest, even though it contains natural areas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: The George Washington Memorial Parkway is a forest spanning the District of Columbia, Maryland, and Virginia, United States. It runs along the south bank of the Potomac River.
-
-Why: The parkway provides protection for the Potomac Palisades and connects various historic sites and natural areas.
-
-## Los Padres National Forest (`uslospadresnationalfores`)
-
-Problems: The American peregrine falcon is also entirely dependent on the forest for its survival.
-
-Judge: The source text states the falcon is dependent on the forest, but this is an ecological claim that is not supported by the provided source text, which only mentions it is present. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Los Padres National Forest is a United States national forest in southern and central California. The forest is approximately 3,050 square miles in area, and elevations range from sea level to 8,847 feet. Many rivers have their points of origin within the forest, including the Carmel, Salinas, and Cuyama.
-
-Why: The Los Padres Condor Range and River Protection Act of 1992 designated new wilderness that provides habitat for the endangered California condor. The American peregrine falcon is also entirely dependent on the forest for its survival.
-
-## Mojave National Preserve (`usmojavenationalpreserve`)
-
-Problems: The text claims the preserve is located in 'California, Nevada, USA', but the source states it is in 'California'.
-
-Judge: The location information provided in the STORY text is inaccurate according to the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Mojave National Preserve is a US National Preserve located in the Mojave Desert of California, Nevada, USA. Established in 1994, it spans 1,542,776 acres and features the Kelso Dunes, volcanic formations, and the largest and densest Joshua tree forest in the world.
-
-Why: The preserve shelters the endangered desert tortoise population, as well as the prairie falcon and the bighorn sheep, which are both at a risk within the preserve.
-
-## Ottawa National Forest (`usottawanationalforest`)
-
-Problems: The text claims the forest is home to "several clans of progeny" which is not supported by the source text.; The source text refers to "clans of the Ojibwa people" while the story uses the confusing and inaccurate term "clans of progeny".
-
-Judge: The story misrepresents the historical information provided in the source text by using the term 'progeny' instead of referring to the Ojibwa people. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: The Ottawa National Forest is a national forest that covers 1.0 million acre in the Upper Peninsula of the U.S. state of Michigan. Established in 1931, it is home to several clans of progeny and features numerous rocky wetlands and waterfalls.
-
-Why: The forested area is rich in water and forms a highly characteristic boreal forest ecosystem.
-
-## Plumas National Forest (`usplumasnationalforest`)
-
-Problems: The claim that the area is recognized by the Old-Growth Forest Network is not supported by the provided source text.
-
-Judge: The source text mentions the forest contains old-growth, but it does not state that the area is recognized by the Old-Growth Forest Network. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Plumas National Forest is a United States national forest located in northern California at the northern terminus of the Sierra Nevada mountain range. It was named after its primary watershed, the Rio de las Plumas, or Feather River, and was established on March 4, 1907. Part of the natural area is old-growth forest.
-
-Why: Part of the natural area is recognized by the Old-Growth Forest Network, containing mixed conifer forests of various pine, fir, cedar, and other tree types.
-
 ## Point Reyes National Seashore (`uspointreyesnationalseas`)
 
-Problems: The claim 'No other U.S. national park south of Alaska hosts breeding hoofed megafauna and marine megafauna' is inaccurate because the source text specifies 'breeding ungulate and pinniped megafauna' and defines megafauna as > 500 pounds, whereas the text uses broader, potentially confusing terms.
+Problems: The claim 'No other U.S. national park south of Alaska hosts breeding hoofed megafauna and marine megafauna' is inaccurate because the source text specifies 'breeding ungulate and pinniped megafauna' and defines megafauna as > 500 pounds, whereas the text uses broader, less precise terms.
 
-Judge: The text uses terminology that deviates from the source's specific definitions and scientific context, which could lead to misunderstandings about the park's unique status. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The text uses imprecise terminology ('hoofed megafauna' and 'marine megafauna') that deviates from the specific scientific definitions provided in the source text, potentially leading to confusion. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Point Reyes National Seashore is a park preserve located on the Point Reyes Peninsula in Marin County, California. It covers 71,028 acres and features wild coastal beaches, headlands, estuaries, and uplands. No other U.S. national park south of Alaska hosts breeding hoofed megafauna and marine megafauna.
+Story: Point Reyes National Seashore is a park preserve located on the Point Reyes Peninsula in Marin County, California. It covers 71,028 acres and is maintained by the US National Park Service as an important nature preserve. The peninsula includes wild coastal beaches, headlands, estuaries, and uplands.
 
-Why: The park is part of the Golden Gate Biosphere Network and provides rich habitats that support a high diversity of wildlife, including dozens of rare and endangered plants.
+Why: It is part of the Golden Gate Biosphere Network, recognized in the World Network of Biosphere Reserves. No other U.S. national park south of Alaska hosts breeding hoofed megafauna and marine megafauna.
 
 ## San Bernardino National Forest (`ussanbernardinonationalf`)
 
-Problems: The text claims the forest was officially designated as John Wayne National Forest.
+Problems: The text claims the forest is 'officially designated as John Wayne National Forest'.
 
-Judge: The source text mentions a 2026 executive order renaming the forest, which is a fictional or future-dated claim not suitable for a factual nature atlas for children. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The source text indicates that the name change to 'John Wayne National Forest' is based on a fictional or future-dated executive order (EO 14440) dated December 4, 2026, which is not a reliable or established fact for a nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: San Bernardino National Forest is a United States national forest in Southern California. It encompasses 823,816 acres and includes seven wilderness areas. The forest features residential communities, resorts, and the two tallest waterfalls in Southern California.
+Story: San Bernardino National Forest is a United States national forest in Southern California. It encompasses 823,816 acres and includes seven wilderness areas. The forest features the two tallest waterfalls in Southern California and Lost Lake.
 
 Why: The reserve was created for the protection of watersheds and water resources. It contains an estimated 87,400 acres of old growth.
 

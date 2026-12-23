@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Plumas National Forest is a 1,146,000-acre United States national forest located in northern California at the northern terminus of the Sierra Nevada mountain range. It was named after its primary watershed, the Rio de las Plumas, or Feather River, and parts of it are recognized as old-growth forest.",
+ "matters": "The natural area is recognized by the Old-Growth Forest Network and includes old-growth mixed conifer forests containing species such as Coast Douglas-fir, Ponderosa pine, and Jeffrey pine.",
+ "id": "usplumasnationalforest",
+ "name": "Plumas National Forest",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3222,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3267,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3222
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T22:10:50+00:00"
+}

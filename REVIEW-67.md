@@ -1,17 +1,5 @@
 # REVIEW-67.md
 
-## Tamarac National Wildlife Refuge (`ustamaracnationalwildlif`)
-
-**Story** (45 words): Tamarac National Wildlife Refuge is a National Wildlife Refuge of the United States. It lies in the glacial lake country of northwestern Minnesota in Becker County. Established in 1938, it covers 42,724 acres and features rolling forested hills, lakes, rivers, marshes, bogs, and shrub swamps.
-
-**Why it matters** (40 words): The refuge lies in the heart of one of the most diverse vegetative transition zones in North America, where northern hardwood forests, coniferous forests and the tallgrass prairie converge. This diversity brings a wealth of both woodland and prairie wildlife.
-
-## Tensas River National Wildlife Refuge (`ustensasrivernationalwil`)
-
-**Story** (43 words): The Tensas River National Wildlife Refuge is a protected wildlife area located in northeastern Louisiana, USA, established in 1980 by Congress. It is situated in the upper basin of the Tensas River and features concentrations of ducks, geese, raptors, wading birds, and shorebirds.
-
-**Why it matters** (24 words): The refuge is the last documented home of the ivory-billed woodpecker and has one of the last concentrations of the threatened Louisiana black bear.
-
 ## Thunder Basin National Grassland (`usthunderbasinnationalgr`)
 
 **Story** (53 words): Thunder Basin National Grassland is located in northeastern Wyoming in the Powder River Basin between the Big Horn Mountains and the Black Hills. The Grassland ranges in elevation from 3,600 to 5,200 feet and features a semi-arid climate. It is home to over 100 species of birds, large herbivores, small mammals, and predators.
@@ -89,4 +77,16 @@
 **Story** (47 words): Wichita Mountains Wildlife Refuge is located in southwestern Oklahoma near Lawton. Measuring about 59,020 acres, it has protected unique wildlife habitats since 1901 and is the oldest managed wildlife facility in the United States Fish and Wildlife Service system. The refuge hosts a great diversity of species.
 
 **Why it matters** (23 words): The refuge was important in saving the American buffalo from extinction. It is also one of the remaining homes of the black-capped vireo.
+
+## Willamette National Forest (`uswillamettenationalfore`)
+
+**Story** (55 words): The Willamette National Forest is located in the central portion of the Cascade Range of the U.S. state of Oregon. It comprises 1,678,031 acres and features seven major mountain peaks and old-growth forests. The forest is home to over 300 species of fish and wildlife, including the northern spotted owl, bald eagle, and black bear.
+
+**Why it matters** (34 words): The forest is central to the famous controversy between the logging industry and the endangered species status of the northern spotted owl. It also provides high-quality drinking water to Eugene, Salem, Corvallis, and Albany.
+
+## Willapa National Wildlife Refuge (`uswillapanationalwildlif`)
+
+**Story** (43 words): Willapa National Wildlife Refuge is located on the shores of Willapa Bay in Washington, United States. It comprises 11,000 acres of sand dunes, beaches, mudflats, grasslands, marshes, and coniferous forest. The refuge is home to Roosevelt elk, black bear, shorebirds, and spawning salmon.
+
+**Why it matters** (37 words): The refuge preserves many unique ecosystems including salt marshes, muddy tideflats, rain drenched old growth forests, and coastal dunes. It is home to several threatened and endangered species including the snowy plover, marbled murrelets, and brown pelican.
 

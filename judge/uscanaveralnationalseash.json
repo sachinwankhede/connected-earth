@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for a children's nature atlas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Canaveral National Seashore is located between New Smyrna Beach and Titusville, Florida, in Volusia and Brevard Counties. Created on January 3, 1975, it occupies 57,662 acres and is the longest expanse of undeveloped land along the East Coast of Florida.",
+ "matters": "The park is home to more than 1,000 plant species and 310 bird species, and consists of beaches, dunes, mangrove wetlands, and a large portion of the Mosquito Lagoon.",
+ "id": "uscanaveralnationalseash",
+ "name": "Canaveral National Seashore",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2876,
+  "candidatesTokenCount": 50,
+  "totalTokenCount": 2926,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2876
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T22:09:31+00:00"
+}

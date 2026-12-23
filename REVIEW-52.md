@@ -8,9 +8,9 @@
 
 ## Scarborough Beach (`riscarboroughbeach`)
 
-**Story** (27 words): Scarborough Beach is located in Rhode Island, United States. It is a place where species such as the Rugosa Rose, Song Sparrow, and Harp seal are found.
+**Story** (26 words): Scarborough Beach is located in Rhode Island, United States. It is a place that includes species such as the Rugosa Rose, Song Sparrow, and Harp seal.
 
-**Why it matters** (15 words): The location supports various animals and plants, including the Eastern cottontail, Groundhog, and White-tailed deer.
+**Why it matters** (17 words): The location shelters various living species including the Eastern cottontail, Groundhog, White-tailed deer, and American herring gull.
 
 ## Snake Den State Park (`risnakeden`)
 

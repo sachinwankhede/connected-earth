@@ -1,17 +1,5 @@
 # REVIEW-77.md
 
-## Pattison State Park (`wipattison`)
-
-**Story** (35 words): Pattison State Park is a state park in northwestern Douglas County, Wisconsin, United States. Established in 1920, the 1,436-acre park is located on the Black River and contains Big Manitou Falls and Little Manitou Falls.
-
-**Why it matters** (31 words): The park was created after Martin Pattison purchased land along the Black River and donated it to the state to save Big Manitou Falls from being destroyed by a power dam.
-
-## Peninsula State Park (`wipeninsula`)
-
-**Story** (42 words): Peninsula State Park is a 3,776-acre Wisconsin state park with eight miles of Green Bay shoreline in Door County. Established in 1909, it is the third largest state park in Wisconsin and features 150-foot bluffs, a lighthouse, and an 18-hole golf course.
-
-**Why it matters** (27 words): The park provides a natural monument and an outdoor playground that affords a resting place where visitors can share in the pleasure and benefits of outdoor life.
-
 ## Pine-Popple Wild Rivers (`wipinepopplewildri`)
 
 **Story** (21 words): Pine-Popple Wild Rivers is located in Wisconsin, USA. Animals such as the black bear, American beaver, and white-tailed deer live there.
@@ -89,4 +77,16 @@
 **Story** (33 words): Opened in 1933, the 6,115-acre Cacapon Resort State Park is located on the eastern slopes of Cacapon Mountain in Morgan County, West Virginia, USA. Panorama Overlook is the highest point in the park.
 
 **Why it matters** (25 words): The park features New Deal Resources added to the National Register of Historic Places as the New Deal Resources in Cacapon State Park Historic District.
+
+## Camp Creek State Park (`wvcampcreek`)
+
+**Story** (41 words): Camp Creek State Park is located in Mercer County, West Virginia, USA, and was created in 1987 by dividing a 550-acre area from Camp Creek State Forest. It features three campgrounds, picnic areas, and opportunities for fishing, hunting, and horseback riding.
+
+**Why it matters** (21 words): The park shelters various species recorded nearby, including the white-tailed deer, Eastern Tiger Swallowtail, and plants such as coneflower and partridgeberry.
+
+## Cass Scenic Railroad State Park (`wvcassscenicrailro`)
+
+**Story** (44 words): Cass Scenic Railroad State Park is located in Cass, Pocahontas County, West Virginia, USA. It includes the historic company town of Cass and a heritage railway founded in 1901. Visitors ride historic converted log cars pushed by geared logging locomotives up Back Allegheny Mountain.
+
+**Why it matters** (29 words): The park preserves a piece of the history of the timber industry in West Virginia, featuring the former company town and rare locomotives maintained by a dedicated shop crew.
 

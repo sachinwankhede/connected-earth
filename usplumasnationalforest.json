@@ -1,14 +1,15 @@
 {
- "story": "Plumas National Forest is a United States national forest located in northern California at the northern terminus of the Sierra Nevada mountain range. It was named after its primary watershed, the Rio de las Plumas, or Feather River, and was established on March 4, 1907. Part of the natural area is old-growth forest.",
- "matters": "Part of the natural area is recognized by the Old-Growth Forest Network, containing mixed conifer forests of various pine, fir, cedar, and other tree types.",
+ "story": "Plumas National Forest is a 1,146,000-acre United States national forest located in northern California at the northern terminus of the Sierra Nevada mountain range. It was named after its primary watershed, the Rio de las Plumas, or Feather River, and parts of it are recognized as old-growth forest.",
+ "matters": "The natural area is recognized by the Old-Growth Forest Network and includes old-growth mixed conifer forests containing species such as Coast Douglas-fir, Ponderosa pine, and Jeffrey pine.",
+ "article": "Plumas National Forest",
  "id": "usplumasnationalforest",
  "name": "Plumas National Forest",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 3246,
-  "candidatesTokenCount": 112,
-  "totalTokenCount": 3358,
+  "candidatesTokenCount": 117,
+  "totalTokenCount": 3363,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -17,5 +18,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-22T14:12:47+00:00"
+ "at": "2026-12-23T22:04:54+00:00"
 }

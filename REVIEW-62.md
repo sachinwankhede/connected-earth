@@ -1,17 +1,5 @@
 # REVIEW-62.md
 
-## Iroquois National Wildlife Refuge (`usiroquoisnationalwildli`)
-
-**Story** (32 words): The Iroquois National Wildlife Refuge is located in western New York. Created in 1958, it covers 10,828 acres and is a home for white-tailed deer, muskrat, raccoon, beaver, bobcat, and other wildlife.
-
-**Why it matters** (29 words): It matters as a key resting spot and important bird area for waterfowl and other migratory birds. Along with two wildlife management areas, it constitutes the Alabama Swamp Complex.
-
-## J. Clark Salyer National Wildlife Refuge (`usjclarksalyernationalwi`)
-
-**Story** (37 words): J. Clark Salyer National Wildlife Refuge is located along the Souris River in north-central North Dakota. Designated in 1935 as the Lower Souris National Wildlife Refuge, it covers 58,693 acres and extends southward for approximately 45 miles.
-
-**Why it matters** (23 words): The refuge features an extremely flat topography with a high density of temporary wetlands in an area that was once Glacial Lake Souris.
-
 ## Jefferson National Forest (`usjeffersonnationalfores`)
 
 **Story** (45 words): Jefferson National Forest was formed on April 21, 1936, in Virginia, West Virginia, Kentucky, and Tennessee. It was combined with another forest into an administrative entity covering land in the Appalachian Mountains. Animals such as the black bear, bobcat, and white-tailed deer inhabit the forests.
@@ -89,4 +77,16 @@
 **Story** (57 words): Lolo National Forest is a national forest located in western Montana, United States, with the western boundary being the state of Idaho. Created in 1906, the forest spans 2 million acres and includes four wilderness areas. It features a transitional forest with a high number of different plant and tree species influenced by continental and maritime weather.
 
 **Why it matters** (29 words): The forest shelters 1,500 plant species, 60 species of mammals, 20 varieties of fish, and 300 species of birds, including large mammals like the grizzly, black bear, and cougar.
+
+## Los Padres National Forest (`uslospadresnationalfores`)
+
+**Story** (48 words): Los Padres National Forest is a United States national forest in southern and central California. It is approximately 3,050 square miles in area and includes most of the mountainous land along the California coast from Ventura to Monterey. Many rivers have their points of origin within the forest.
+
+**Why it matters** (36 words): Many threatened and endangered species live within the forest, including the California condor, for whom the United States Forest Service manages sanctuaries. The American peregrine falcon is also entirely dependent on the forest for its survival.
+
+## Lost Trail National Wildlife Refuge (`uslosttrailnationalwildl`)
+
+**Story** (45 words): Lost Trail National Wildlife Refuge is an 8,834-acre National Wildlife Refuge located in Montana, established in 1999. The refuge consists of prairie and wetlands, and has a wide diversity of plant and animal species. It is part of the Western Montana National Wildlife Refuge Complex.
+
+**Why it matters** (30 words): Both the threatened grizzly bear and the endangered gray wolf live in the region, while the refuge itself provides a home for over 100 species of birds and many mammals.
 

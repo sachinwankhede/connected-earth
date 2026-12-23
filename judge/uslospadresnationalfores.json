@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate based on the provided source material and use language appropriate for a children's nature atlas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Los Padres National Forest is a United States national forest in southern and central California. It is approximately 3,050 square miles in area and includes most of the mountainous land along the California coast from Ventura to Monterey. Many rivers have their points of origin within the forest.",
+ "matters": "Many threatened and endangered species live within the forest, including the California condor, for whom the United States Forest Service manages sanctuaries. The American peregrine falcon is also entirely dependent on the forest for its survival.",
+ "id": "uslospadresnationalfores",
+ "name": "Los Padres National Forest",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6032,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 6078,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6032
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T22:10:03+00:00"
+}

@@ -1,28 +1,28 @@
 {
  "verdict": "flag",
  "problems": [
-  "Legion Lake State Park"
+  "The text refers to the place as 'Legion Lake State Park' while the source text and the Wikipedia entry refer to it as 'Legion State Park'."
  ],
- "reason": "The source text refers to the location as Legion State Park, but the story incorrectly names it Legion Lake State Park.",
+ "reason": "The name of the park is incorrectly stated in the provided text compared to the source material.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Legion State Park is located in Mississippi, USA. Developed by the Civilian Conservation Corps in the 1930s, it opened to the public in July 1937 and features the oldest structure within a Mississippi state park.",
- "matters": "The park is adjacent to Tombigbee National Forest and is managed by the Mississippi Department of Wildlife, Fisheries and Parks.",
+ "story": "Legion State Park is located in Mississippi, USA, on the north edge of the city of Louisville and adjacent to Tombigbee National Forest. Developed by the Civilian Conservation Corps in the 1930s, it opened to the public in July 1937. It includes Legion Lodge, which is the oldest structure within a Mississippi state park.",
+ "matters": "The park is managed by the Mississippi Department of Wildlife, Fisheries and Parks and entered the National Register of Historic Places in 1998 as Legion State Park Historic District.",
  "id": "mslegionlake",
  "name": "Legion Lake State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 1613,
-  "candidatesTokenCount": 45,
-  "totalTokenCount": 1658,
+  "promptTokenCount": 1648,
+  "candidatesTokenCount": 80,
+  "totalTokenCount": 1728,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1613
+    "tokenCount": 1648
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T21:37:00+00:00",
- "rejected": "Legion Lake State Park"
+ "at": "2026-12-23T22:06:18+00:00",
+ "rejected": "The text refers to the place as 'Legion Lake State Park' while the source text and the Wikipedia entry refer to it as 'Legion State Park'."
 }

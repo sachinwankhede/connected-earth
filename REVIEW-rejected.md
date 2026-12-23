@@ -546,6 +546,12 @@ Story: The East Bay Bikepath is a 14.5-mile paved rail trail located in Rhode Is
 
 Why: The path is part of the East Coast Greenway, which is a 3,000-mile system of trails connecting the Canada-US border in Maine to Key West.
 
+## Cumberland Trail (`tncumberlandtrail`) - matters has 76 characters (the place check needs 80 to 520)
+
+Story: Cumberland Trail went through Cumberland Gap and is located in Tennessee, USA. It is now part of the Justin P. Wilson Cumberland Trail State Park.
+
+Why: It is part of the Justin P. Wilson Cumberland Trail State Park in Tennessee.
+
 ## Radnor Lake State Natural Area (`tnradnorlake`) - story has 63 words (limit 60)
 
 Story: Radnor Lake State Natural Area is a state natural area and state park in Oak Hill, Tennessee within Nashville. Created in 1914 by the Louisville and Nashville Railroad Company, the 1,368 acres nature preserve features unpaved trails surrounding the lake. Visitors enjoy wildlife native to Middle Tennessee, including river otters, beavers, mink, muskrat, wild turkey, bald eagle, bobcat, coyote, and the white-tailed deer.
@@ -569,6 +575,12 @@ Why: Where the Chihuahuan Desert meets the Southern Plains, Bitter Lake is one o
 Story: Black Hills National Forest is located in southwestern South Dakota and northeastern Wyoming, United States, covering an area of over 1.25 million acres. Created as a forest reserve in 1897, the forest encompasses three distinct mountain ranges and features Black Elk Peak, the highest peak east of the Rocky Mountains in the United States. It is predominantly ponderosa pine and provides habitat for elk, mule deer, pronghorn, white-tailed deer, and numerous bird species.
 
 Why: The forest includes Black Elk Wilderness and is surrounded by separate areas administered by the National Park Service such as Jewel Cave National Monument, Mount Rushmore National Memorial, and Wind Cave National Park.
+
+## Bosque Del Apache National Wildlife Refuge (`usbosquedelapachenationa`) - matters has 41 words (limit 40)
+
+Story: Bosque del Apache National Wildlife Refuge is a national wildlife refuge located in southern New Mexico. Founded in 1939, it is a favorite spot to observe sandhill cranes, which spend the fall and winter in the area.
+
+Why: It hosts rare bird species like the southwestern subspecies of the willow flycatcher and the western distinct population segment of the yellow-billed cuckoo, as well as the last known population of the New Mexico meadow jumping mouse along the Rio Grande.
 
 ## Columbia National Wildlife Refuge (`uscolumbianationalwildli`) - matters has 48 words (limit 40)
 

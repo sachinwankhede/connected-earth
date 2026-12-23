@@ -1,28 +1,28 @@
 {
  "verdict": "flag",
  "problems": [
-  "The location of Fisherman's is described as Marin County, California, while the source text identifies it as Rhode Island."
+  "The STORY and WHY IT MATTERS describe a location in California, while the SOURCE TEXT identifies the place as being in Rhode Island."
  ],
- "reason": "The provided texts describe a location in California, but the source text explicitly defines the place as being in Rhode Island.",
+ "reason": "The texts provide information about a completely different geographical location than the one specified in the source file.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Marconi, formerly called Fisherman's, is located in Marin County, California, United States, on the northeast shore of Tomales Bay. Inhabitants of an old Native American settlement shipped seafood from here via railroad before the Marconi Wireless Company established a transpacific wireless telegraph station in 1913.",
- "matters": "The site was taken over by the federal government, later became an addiction-recovery facility, and was taken over by the California State Parks system in the 1980s to be operated as the Marconi Conference Center State Historic Park.",
+ "story": "Marconi, formerly called Fisherman's, is an unincorporated community in Marin County, California, United States, located on the northeast shore of Tomales Bay. Inhabitants of an old Native American settlement called Fisherman's once shipped seafood from here via railroad.",
+ "matters": "The site was bought by the Marconi Wireless Company in 1913 to establish a transpacific wireless telegraph station before later being taken over by the federal government and the California State Parks system.",
  "id": "rifishermans",
  "name": "Fisherman's",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 2118,
-  "candidatesTokenCount": 77,
-  "totalTokenCount": 2195,
+  "promptTokenCount": 2099,
+  "candidatesTokenCount": 75,
+  "totalTokenCount": 2174,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 2118
+    "tokenCount": 2099
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-22T12:29:18+00:00",
- "rejected": "The location of Fisherman's is described as Marin County, California, while the source text identifies it as Rhode Island."
+ "at": "2026-12-23T21:39:55+00:00",
+ "rejected": "The STORY and WHY IT MATTERS describe a location in California, while the SOURCE TEXT identifies the place as being in Rhode Island."
 }

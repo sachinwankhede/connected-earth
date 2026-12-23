@@ -1,28 +1,28 @@
 {
  "verdict": "flag",
  "problems": [
-  "The text claims the forest was officially designated as John Wayne National Forest."
+  "The text claims the forest is 'officially designated as John Wayne National Forest'."
  ],
- "reason": "The source text mentions a 2026 executive order renaming the forest, which is a fictional or future-dated claim not suitable for a factual nature atlas for children.",
+ "reason": "The source text indicates that the name change to 'John Wayne National Forest' is based on a fictional or future-dated executive order (EO 14440) dated December 4, 2026, which is not a reliable or established fact for a nature atlas.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "San Bernardino National Forest is a United States national forest in Southern California. It encompasses 823,816 acres and includes seven wilderness areas. The forest features residential communities, resorts, and the two tallest waterfalls in Southern California.",
+ "story": "San Bernardino National Forest is a United States national forest in Southern California. It encompasses 823,816 acres and includes seven wilderness areas. The forest features the two tallest waterfalls in Southern California and Lost Lake.",
  "matters": "The reserve was created for the protection of watersheds and water resources. It contains an estimated 87,400 acres of old growth.",
  "id": "ussanbernardinonationalf",
  "name": "San Bernardino National Forest",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 5090,
-  "candidatesTokenCount": 79,
-  "totalTokenCount": 5169,
+  "promptTokenCount": 5087,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 5193,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 5090
+    "tokenCount": 5087
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T00:17:34+00:00",
- "rejected": "The text claims the forest was officially designated as John Wayne National Forest."
+ "at": "2026-12-23T22:14:39+00:00",
+ "rejected": "The text claims the forest is 'officially designated as John Wayne National Forest'."
 }

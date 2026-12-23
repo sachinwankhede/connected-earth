@@ -8,9 +8,9 @@
 
 ## Lake Wappappello State Park (`molakewappappello`)
 
-**Story** (43 words): Lake Wappappello State Park is located in Missouri, USA. Species found in the area include sugar hackberry, flowering dogwood, sweetgum, black oak, post oak, Florida maple, common eastern bumble bee, white-tailed deer, pileated woodpecker, Turkey Vulture, red-bellied woodpecker, blue jay, and white-breasted nuthatch.
+**Story** (21 words): Lake Wappappello State Park is located in Missouri, USA. Species found in the park include the whitetaileddee and the Turkey Vulture.
 
-**Why it matters** (30 words): The park is part of the Missouri state parks system in the U.S. state of Missouri, administered by the Division of State Parks of the Missouri Department of Natural Resources.
+**Why it matters** (18 words): The park is part of the state parks system of Missouri, administered by the Division of State Parks.
 
 ## Lewis and Clark State Park (`molewisandclark`)
 

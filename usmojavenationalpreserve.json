@@ -1,14 +1,15 @@
 {
  "story": "Mojave National Preserve is a US National Preserve located in the Mojave Desert of California, Nevada, USA. Established in 1994, it spans 1,542,776 acres and features the Kelso Dunes, volcanic formations, and the largest and densest Joshua tree forest in the world.",
- "matters": "The preserve shelters the endangered desert tortoise population, as well as the prairie falcon and the bighorn sheep, which are both at a risk within the preserve.",
+ "matters": "The endangered desert tortoise population faces a significant threat within the preserve. Additionally, the prairie falcon and the bighorn sheep are both at a risk within the preserve.",
+ "article": "Mojave National Preserve",
  "id": "usmojavenationalpreserve",
  "name": "Mojave National Preserve",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 4135,
-  "candidatesTokenCount": 113,
-  "totalTokenCount": 4248,
+  "candidatesTokenCount": 108,
+  "totalTokenCount": 4243,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -17,5 +18,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-22T13:19:21+00:00"
+ "at": "2026-12-23T22:04:21+00:00"
 }

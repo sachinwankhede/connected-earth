@@ -1,28 +1,28 @@
 {
  "verdict": "flag",
  "problems": [
-  "The text identifies Pickett as a park in Tennessee, but the provided source text only identifies Pickett as a surname and does not contain information about a park named Pickett."
+  "Pickett is located in Tennessee, USA."
  ],
- "reason": "The story makes a claim about a place that is not supported by the provided source text, which only contains a list of people with the surname Pickett.",
+ "reason": "The source text identifies 'Pickett (tnpickett)' as a forest location, but the provided Wikipedia text only contains information about people with the surname Pickett, meaning the claim that the place is in Tennessee is not supported by the provided source.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Pickett is located in Tennessee, USA. Species recorded within about 2.2 km of the park location include black bear, white-tailed deer, and deermouse.",
- "matters": "The location shelters various species recorded in GBIF, contributing to the local ecosystem.",
+ "story": "Pickett is located in Tennessee, USA. Species recorded within about 2.2 km of the park location include black bear, white-tailed deer, and tufted titmouse.",
+ "matters": "The location supports various species recorded in GBIF, contributing to the local biodiversity of the region.",
  "id": "tnpickett",
  "name": "Pickett",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 2218,
-  "candidatesTokenCount": 92,
+  "promptTokenCount": 2222,
+  "candidatesTokenCount": 88,
   "totalTokenCount": 2310,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 2218
+    "tokenCount": 2222
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-22T14:19:23+00:00",
- "rejected": "The text identifies Pickett as a park in Tennessee, but the provided source text only identifies Pickett as a surname and does not contain information about a park named Pickett."
+ "at": "2026-12-23T22:08:13+00:00",
+ "rejected": "Pickett is located in Tennessee, USA."
 }

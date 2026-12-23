@@ -18,12 +18,6 @@
 
 **Why it matters** (16 words): The park was named for the Chickasaw Indians who once inhabited West Tennessee and Northern Mississippi.
 
-## Cumberland Trail (`tncumberlandtrail`)
-
-**Story** (22 words): Cumberland Trail went through Cumberland Gap and is now part of the Justin P. Wilson Cumberland Trail State Park in Tennessee, USA.
-
-**Why it matters** (15 words): Cumberland Road is also called Cumberland Trail and is now part of the National Road.
-
 ## Edgar Evins State Park (`tnedgarevins`)
 
 **Story** (30 words): Edgar Evins State Park is a state park in DeKalb County, Tennessee, in the southeastern United States. The park consists of 6,300 acres along the shores of Center Hill Lake.
@@ -32,9 +26,9 @@
 
 ## Fort Pillow State Historic Park (`tnfortpillow`)
 
-**Story** (46 words): Fort Pillow State Historic Park is located in western Tennessee in Lauderdale County on the Chickasaw Bluffs overlooking the Mississippi River. The 1,642 acre park preserves the American Civil War site of the Battle of Fort Pillow and features historic earthworks, a museum, and interpretive sites.
+**Story** (47 words): Fort Pillow State Historic Park is a state park located in western Tennessee in Lauderdale County on the Chickasaw Bluffs overlooking the Mississippi River. The 1,642 acre area preserves the American Civil War site of the Battle of Fort Pillow and has a museum and interpretive sites.
 
-**Why it matters** (30 words): The site is rich in historic and archaeological significance, preserving the earthworks of a fort built in 1861 that controlled traffic on the Mississippi River during the American Civil War.
+**Why it matters** (26 words): The park preserves historic earthworks that were added to the National Register of Historic Places in 1973 and designated as a National Historic Landmark in 1974.
 
 ## Frozen Head State Park (`tnfrozenhead`)
 
@@ -62,15 +56,15 @@
 
 ## Natchez Trace State Park (`tnnatcheztrace`)
 
-**Story** (44 words): Natchez Trace State Park is a state park located in western Tennessee, in the United States. It covers more than 48,000 acres and was named for the historic Natchez Trace woodland path. The area includes several wilderness trails, camping, horseback riding, and waterfront activities.
+**Story** (41 words): Natchez Trace State Park is a state park located in western Tennessee, in the United States. It covers more than 48,000 acres and was named for the historic Natchez Trace woodland path. The area includes four lakes, campgrounds, and hiking trails.
 
-**Why it matters** (31 words): The park was built during the New Deal on land bought from residents who could no longer farm the land due to erosion. Along with woodlands, the land included four lakes.
+**Why it matters** (21 words): The park was built during the New Deal on land bought from residents who could no longer farm due to erosion.
 
 ## Nathan Bedford Forrest State Park (`tnnathanbedfordfor`)
 
-**Story** (52 words): Nathan Bedford Forrest State Park is situated on the western shore of the Kentucky Lake impoundment of the Tennessee River in Benton County, Tennessee, in the southeastern United States. Established in 1929, the park consists of 2,587 acres. It features Pilot Knob, which is one of the highest points in West Tennessee.
+**Story** (51 words): Nathan Bedford Forrest State Park covers 2,587 acres of Benton County, Tennessee, in the southeastern United States. Established in 1929, the park is situated on the western shore of the Kentucky Lake impoundment of the Tennessee River. It features Pilot Knob, which is one of the highest points in West Tennessee.
 
-**Why it matters** (26 words): The park encompasses part of Forrest's operational area during the 1864 Battle of Johnsonville and protects features like Pilot Knob alongside the Tennessee River Folklife Center.
+**Why it matters** (29 words): The park encompasses part of the operational area of the 1864 Battle of Johnsonville and features the Tennessee River Folklife Center, which interprets life in the lower Tennessee Valley.
 
 ## Norris Dam State Park (`tnnorrisdam`)
 
@@ -86,7 +80,13 @@
 
 ## Pickett (`tnpickett`)
 
-**Story** (23 words): Pickett is located in Tennessee, USA. Species recorded within about 2.2 km of the park location include black bear, white-tailed deer, and deermouse.
+**Story** (24 words): Pickett is located in Tennessee, USA. Species recorded within about 2.2 km of the park location include black bear, white-tailed deer, and tufted titmouse.
 
-**Why it matters** (13 words): The location shelters various species recorded in GBIF, contributing to the local ecosystem.
+**Why it matters** (16 words): The location supports various species recorded in GBIF, contributing to the local biodiversity of the region.
+
+## Pickwick Landing State Park (`tnpickwicklanding`)
+
+**Story** (41 words): Pickwick Landing State Park is a state park located in Hardin County, Tennessee, in the southeastern United States. It sits around the Pickwick Lake impoundment of the Tennessee River. Created in 1969, the park is named for a nineteenth-century riverboat stop.
+
+**Why it matters** (20 words): The park was formed when the State of Tennessee purchased the town of Pickwick Village from the Tennessee Valley Authority.
 

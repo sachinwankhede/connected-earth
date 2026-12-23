@@ -1,6 +1,6 @@
 {
- "story": "Marconi, formerly called Fisherman's, is an unincorporated community in Marin County, California, United States, located on the northeast shore of Tomales Bay. Inhabitants of an old Native American settlement called Fisherman's once shipped seafood from here via railroad.",
- "matters": "The site was bought by the Marconi Wireless Company in 1913 to establish a transpacific wireless telegraph station before later being taken over by the federal government and the California State Parks system.",
+ "story": "Marconi, formerly called Fisherman's, is located in Marin County, California, United States on the northeast shore of Tomales Bay. Inhabited originally by an old Native American settlement, the site later became a transpacific wireless telegraph station before the California State Parks system took it over in the 1980s.",
+ "matters": "The California State Parks system operates the site as the Marconi Conference Center State Historic Park.",
  "article": "Marconi, California",
  "id": "rifishermans",
  "name": "Fisherman's",
@@ -8,8 +8,8 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 2140,
-  "candidatesTokenCount": 102,
-  "totalTokenCount": 2242,
+  "candidatesTokenCount": 100,
+  "totalTokenCount": 2240,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -18,5 +18,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T21:34:50+00:00"
+ "at": "2026-12-23T21:58:29+00:00"
 }

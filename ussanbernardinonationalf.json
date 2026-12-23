@@ -1,14 +1,15 @@
 {
- "story": "San Bernardino National Forest is a United States national forest in Southern California. It encompasses 823,816 acres and includes seven wilderness areas. The forest features residential communities, resorts, and the two tallest waterfalls in Southern California.",
+ "story": "San Bernardino National Forest is a United States national forest in Southern California. It encompasses 823,816 acres and includes seven wilderness areas. The forest features the two tallest waterfalls in Southern California and Lost Lake.",
  "matters": "The reserve was created for the protection of watersheds and water resources. It contains an estimated 87,400 acres of old growth.",
+ "article": "San Bernardino National Forest",
  "id": "ussanbernardinonationalf",
  "name": "San Bernardino National Forest",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 5144,
-  "candidatesTokenCount": 93,
-  "totalTokenCount": 5237,
+  "candidatesTokenCount": 90,
+  "totalTokenCount": 5234,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -17,5 +18,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-22T14:17:58+00:00"
+ "at": "2026-12-23T22:05:27+00:00"
 }

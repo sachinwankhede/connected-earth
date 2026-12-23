@@ -38,9 +38,9 @@
 
 ## Harriman State Park (`nyharriman`)
 
-**Story** (44 words): Harriman State Park is a 48,556-acre state park located in Rockland and Orange counties in the U.S. state of New York. It is the state's second largest state park and features 31 lakes, multiple streams, public camping areas, and over 200 miles of trails.
+**Story** (58 words): Harriman State Park is a state park in the U.S. state of New York, located in Rockland and Orange counties 30 miles north of New York City. Covering 48,556 acres, it is the state's second largest and features 31 lakes, multiple streams, and over 200 miles of trails. Mary Harriman proposed the creation of the park in 1909.
 
-**Why it matters** (31 words): The park lies within the Northeastern coastal forests ecoregion and connects to other protected areas, bordering Bear Mountain State Park, the United States Military Academy forest reserve, and Sterling Forest reserve.
+**Why it matters** (33 words): The park lies within the Northeastern coastal forests ecoregion. On its northeastern edge, it borders Bear Mountain State Park and a forest reserve, while partly bordering the Sterling Forest reserve to the southwest.
 
 ## Heckscher State Park (`nyheckscher`)
 

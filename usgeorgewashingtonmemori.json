@@ -1,21 +1,22 @@
 {
+ "story": "The George Washington Memorial Parkway is a 25-mile-long limited-access parkway located in the District of Columbia, Maryland, and Virginia, United States. Maintained by the National Park Service, it runs along the south bank of the Potomac River from Mount Vernon to McLean, Virginia.",
+ "matters": "The parkway connects to the Potomac Palisades and serves as an extension of the District of Columbia park system, protecting natural and historic areas along the river.",
+ "article": "George Washington Memorial Parkway",
  "id": "usgeorgewashingtonmemori",
  "name": "George Washington Memorial Parkway",
- "story": "The George Washington Memorial Parkway is a forest spanning the District of Columbia, Maryland, and Virginia, United States. It runs along the south bank of the Potomac River.",
- "matters": "The parkway provides protection for the Potomac Palisades and connects various historic sites and natural areas.",
  "model": "gemini-3.5-flash-lite",
- "prompt": "stories-2",
+ "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 3562,
-  "candidatesTokenCount": 67,
-  "totalTokenCount": 3629,
+  "promptTokenCount": 3600,
+  "candidatesTokenCount": 100,
+  "totalTokenCount": 3700,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 3562
+    "tokenCount": 3600
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-11-13T11:43:13+00:00"
+ "at": "2026-12-23T22:03:18+00:00"
 }

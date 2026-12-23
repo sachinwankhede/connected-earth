@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the Wikipedia section of the source text.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Choke Canyon State Park is a state park near Three Rivers, Texas, United States. It is composed of the 1,100-acre Calliham Unit in McMullen County and the 385-acre South Shore Unit in Live Oak County. Both units are located on Choke Canyon Reservoir.",
+ "matters": "The park has an array of wildlife, with a significant population of American alligator, white-tailed deer, and collared peccary. It is also a premier birding destination.",
+ "id": "txchokecanyon",
+ "name": "Choke Canyon State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2382,
+  "candidatesTokenCount": 40,
+  "totalTokenCount": 2422,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2382
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-23T22:09:00+00:00"
+}

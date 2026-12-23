@@ -1,14 +1,15 @@
 {
- "story": "Los Padres National Forest is a United States national forest in southern and central California. The forest is approximately 3,050 square miles in area, and elevations range from sea level to 8,847 feet. Many rivers have their points of origin within the forest, including the Carmel, Salinas, and Cuyama.",
- "matters": "The Los Padres Condor Range and River Protection Act of 1992 designated new wilderness that provides habitat for the endangered California condor. The American peregrine falcon is also entirely dependent on the forest for its survival.",
+ "story": "Los Padres National Forest is a United States national forest in southern and central California. It is approximately 3,050 square miles in area and includes most of the mountainous land along the California coast from Ventura to Monterey. Many rivers have their points of origin within the forest.",
+ "matters": "Many threatened and endangered species live within the forest, including the California condor, for whom the United States Forest Service manages sanctuaries. The American peregrine falcon is also entirely dependent on the forest for its survival.",
+ "article": "Los Padres National Forest",
  "id": "uslospadresnationalfores",
  "name": "Los Padres National Forest",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 6065,
-  "candidatesTokenCount": 122,
-  "totalTokenCount": 6187,
+  "candidatesTokenCount": 114,
+  "totalTokenCount": 6179,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -17,5 +18,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-22T13:14:09+00:00"
+ "at": "2026-12-23T22:04:05+00:00"
 }

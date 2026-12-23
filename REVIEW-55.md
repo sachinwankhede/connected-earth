@@ -1,16 +1,10 @@
 # REVIEW-55.md
 
-## Pickwick Landing State Park (`tnpickwicklanding`)
-
-**Story** (41 words): Pickwick Landing State Park is a state park located in Hardin County, Tennessee, in the southeastern United States. It sits around the Pickwick Lake impoundment of the Tennessee River. Created in 1969, the park is named for a nineteenth-century riverboat stop.
-
-**Why it matters** (20 words): The park was formed when the State of Tennessee purchased the town of Pickwick Village from the Tennessee Valley Authority.
-
 ## Pinson Mounds (`tnpinsonmounds`)
 
-**Story** (29 words): The Pinson Mounds are located in Tennessee, USA, in Madison County. This prehistoric Native American complex includes mounds and an earthen geometric enclosure built during the Middle Woodland period.
+**Story** (44 words): Pinson Mounds is located in Tennessee, USA, within the region known as the Eastern Woodlands. The prehistoric complex covers approximately 400 acres and includes 17 mounds built during the Middle Woodland period. It features Sauls' Mound, the second-highest surviving mound in the United States.
 
-**Why it matters** (23 words): The complex is part of Pinson Mounds State Archaeological Park and is the largest group of Middle Woodland mounds in the United States.
+**Why it matters** (27 words): The Pinson Mounds are part of Pinson Mounds State Archaeological Park and are situated amidst three distinctive biotic zones including oak forests, cypress forests, and beech forests.
 
 ## Reelfoot National Wildlife Refuge (`tnreelfoot`)
 
@@ -26,9 +20,9 @@
 
 ## Tims Ford State Park (`tntimsford`)
 
-**Story** (39 words): Tims Ford State Park is situated in Tennessee, USA, in Franklin County on the north shore of Tims Ford Lake. Opened in 1978, the state park covers 3,546 acres and features steep terrain located in the Highland Rim province.
+**Story** (45 words): Tims Ford State Park is a state park in Franklin County, in the U.S. state of Tennessee, covering 3,546 acres on the north shore of Tims Ford Lake. It opened in 1978 with 478 acres and features steep terrain located in the Highland Rim province.
 
-**Why it matters** (20 words): The park takes its name from Tims Ford Lake, which was formed by a hydroelectric dam over the Elk River.
+**Why it matters** (31 words): The park takes its name from Tims Ford Lake, which was formed by a hydroelectric dam over the Elk River. It is managed by the Tennessee Department of Environment and Conservation.
 
 ## Bastrop State Park (`txbastrop`)
 
@@ -56,9 +50,9 @@
 
 ## Choke Canyon State Park (`txchokecanyon`)
 
-**Story** (44 words): Choke Canyon State Park is a state park near Three Rivers, Texas, United States. It is composed of two units located on Choke Canyon Reservoir. The park features an array of wildlife, including a significant population of American alligator, white-tailed deer, and collared peccary.
+**Story** (43 words): Choke Canyon State Park is a state park near Three Rivers, Texas, United States. It is composed of the 1,100-acre Calliham Unit in McMullen County and the 385-acre South Shore Unit in Live Oak County. Both units are located on Choke Canyon Reservoir.
 
-**Why it matters** (20 words): The park is a premier birding destination, often visited for sightings of crested caracara, bald eagle, and various bird species.
+**Why it matters** (26 words): The park has an array of wildlife, with a significant population of American alligator, white-tailed deer, and collared peccary. It is also a premier birding destination.
 
 ## Colorado Bend State Park (`txcoloradobend`)
 
@@ -89,4 +83,10 @@
 **Story** (37 words): Kickapoo Cavern State Park covers 6,368 acres along the Kinney and Edwards county line in Texas, United States, and opened in 1991. It features 20 known caves, including Kickapoo Cavern which is approximately .25 mile in length.
 
 **Why it matters** (22 words): Various uncommon species of reptiles and amphibians live in the park, including the Barking frog, Mottled Rock Rattlesnake, and Texas alligator lizard.
+
+## Lake Mineral Wells State Park & Trailway (`txlakemineralwells`)
+
+**Story** (28 words): Lake Mineral Wells State Park & Trailway is a state park located in Mineral Wells, Parker County, Texas, United States. It covers 3,282.5 acres and opened in 1981.
+
+**Why it matters** (20 words): It is the only state park in Texas which protects part of the Western Cross Timbers and Mineral Wells Trailway.
 
