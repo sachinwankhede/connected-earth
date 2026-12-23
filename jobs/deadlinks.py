@@ -49,6 +49,27 @@ def list_sources(place, disamb=()):
     """The indexes of the Wikipedia source entries of `place` whose page is a list ("List of Missouri state parks", #1982) or a disambiguation page ("Harriman State Park may refer to", #2003), which say nothing about the place itself."""
     return [i for i, s in enumerate(place.get('sources') or []) if LIST_TITLE.match(str(s.get('title') or '')) or (wiki_title(s) and wiki_title(s) in disamb)]
 
+def wrong_sources(place, pages):
+    """The indexes of a park's Wikipedia source entries whose page is about something else ("Raymond", "Pickett" for a park of that name, #1969): the title has no park word and the opening text speaks of no park and no natural feature. `pages(title)` gives the page's opening text, or None when it cannot be read (then the entry is kept)."""
+    import wikinames as W
+    out = []
+    if not place.get('park'): return out
+    for i, s in enumerate(place.get('sources') or []):
+        t = wiki_title(s)
+        if not t or W.TYPE.search(t): continue
+        x = pages(t)
+        if x and not (W.TYPE.search(x) or W.PARKTEXT.search(x) or W.FEATURE.search(x)): out.append(i)
+    return out
+
+def fix_wrong(place, bad, get, lookup, choose, revision_of, wurl, base, today):
+    """-> (changes or None, report text): the wrong entries go and the place's own article is looked for. With none found the page name (`imgwiki`, which the writer requires) stays."""
+    keep = [dict(s) for j, s in enumerate(place.get('sources') or []) if j not in bad]
+    wrong = ', '.join(wiki_title(place['sources'][j]) for j in bad)
+    ch, note = find_missing(dict(place, sources=keep), get, lookup, choose, revision_of, wurl, base, today)
+    if ch: return ch, 'wrong page %s replaced: %s' % (wrong, note)
+    if not keep: return None, 'wrong page %s left: no other source' % wrong
+    return {'sources': keep}, 'wrong page %s REMOVED (%s)' % (wrong, note)
+
 def fix_list(place, get, revision_of, speciessource, wurl, base, today, disamb=()):
     """-> (changes {'sources': [...]} or None, report text) for a place whose source is a list page: the place's own article (`imgwiki`, when Wikipedia has it and it is not itself a list) takes the entry's place with the revision and day read; with no such article the entry goes when the place keeps another source."""
     bad = set(list_sources(place, disamb)); srcs = place.get('sources') or []; keep = [dict(s) for j, s in enumerate(srcs) if j not in bad]
@@ -66,9 +87,10 @@ def find_missing(place, get, lookup, choose, revision_of, wurl, base, today):
     """-> (changes {'sources': [...], 'imgwiki': title} or None, report text) for a place that has no Wikipedia source at all (#2003, #1969): its own article is looked up the way a dead link is (the park-word title, a close name, the place's state, within 80 km). Nothing is added unless that finds exactly one article that is not a disambiguation page and Wikipedia gives its revision."""
     place_s = str(place.get('place') or ''); state = place_s[:-5] if place_s.endswith(', USA') else None
     if not state: return None, 'not a US place: left as it is'
-    pages = lookup(place['name'], state); skip = set()
+    import wikinames
+    name = wikinames.FIXES.get(place.get('id'), place['name']); pages = lookup(name, state); skip = set()
     for _ in range(3):   # a disambiguation page is not an article: look for the next close page ("Cumberland Trail" is one; the park is "Justin P. Wilson Cumberland Trail State Park", 22 Dec)
-        pg, note = choose(place['name'], state, place['lat'], place['lon'], pages, skip)
+        pg, note = choose(name, state, place['lat'], place['lon'], pages, skip)
         if not pg: return None, note + (' (no Wikipedia source and no close article)' if not skip else ' (the close pages found are disambiguation pages: %s)' % ', '.join(sorted(skip)))
         if not disambiguation(get, [pg['title']]): break
         skip.add(pg['title'])
@@ -78,7 +100,7 @@ def find_missing(place, get, lookup, choose, revision_of, wurl, base, today):
     srcs = [dict(x) for x in place.get('sources') or []]; srcs.insert(0, {'title': 'Wikipedia: ' + base(pg['title']), 'url': wurl(pg['title']), 'at': today, 'rev': rev})
     return {'sources': srcs, 'imgwiki': pg['title']}, 'no Wikipedia source: now %r (%s)' % (pg['title'], note or 'close name, same state, within 80 km')
 
-def lines(root, today, get, lookup, choose, revision_of, speciessource, wurl, base, limit=60, pilot=False, disamb=()):
+def lines(root, today, get, lookup, choose, revision_of, speciessource, wurl, base, limit=60, pilot=False, disamb=(), pages=None):
     """-> ([updateplaces lines], [report rows]). A place with no close match is only reported."""
     out, rep = [], []
     for f in sorted(glob.glob(os.path.join(root, 'data', 'places', '*.json'))):
@@ -88,6 +110,12 @@ def lines(root, today, get, lookup, choose, revision_of, speciessource, wurl, ba
         if list_sources(p, disamb):   # #1982, #2003: a list or disambiguation page is not the place's source; fixed first, a dead link is looked at on a later run
             if len(out) + len(rep) >= limit: break
             ch, note = fix_list(p, get, revision_of, speciessource, wurl, base, today, disamb)
+            if ch: out.append({'id': p['id'], 'set': ch})
+            rep.append((p['id'], note)); continue
+        bad = wrong_sources(p, pages) if pages else []
+        if bad:
+            if len(out) + len(rep) >= limit: break
+            ch, note = fix_wrong(p, bad, get, lookup, choose, revision_of, wurl, base, today)
             if ch: out.append({'id': p['id'], 'set': ch})
             rep.append((p['id'], note)); continue
         if not any(str(s.get('title') or '').startswith('Wikipedia:') for s in p.get('sources') or []):   # #2003: no Wikipedia source at all: look for the place's own article
@@ -126,7 +154,13 @@ if __name__ == '__main__':
         if isinstance(p, dict) and (p.get('stage') == 'pilot') == bool(a.pilot):
             ts.update(wiki_title(x) for x in p.get('sources') or []); ts.add(str(p.get('imgwiki') or ''))
     disamb = disambiguation(wm.get, ts); print('%d Wikipedia titles are disambiguation pages' % len(disamb))
-    ls, rep = lines(ROOT, datetime.date.today().isoformat(), wm.get, wikinames.lookup, wikinames.choose, speciessource.revision_of, speciessource, wikinames.wurl, wikinames.base, a.max, a.pilot, disamb)
+    want = sorted({wiki_title(x) for f in glob.glob(os.path.join(ROOT, 'data', 'places', '*.json')) if os.path.basename(f) not in ('links.json', 'order.json', 'species.json', 'bounds.json') for p in [json.load(open(f, encoding='utf-8'))] if isinstance(p, dict) and p.get('park') and (p.get('stage') == 'pilot') == bool(a.pilot) for x in p.get('sources') or [] if wiki_title(x) and not wikinames.TYPE.search(wiki_title(x))})
+    texts = {}
+    for i in range(0, len(want), 20):
+        for t in want[i:i + 20]:
+            got = wikinames._pages('titles=' + __import__('urllib.parse').parse.quote(t), True)
+            if got: texts[t] = got[0]['extract']
+    ls, rep = lines(ROOT, datetime.date.today().isoformat(), wm.get, wikinames.lookup, wikinames.choose, speciessource.revision_of, speciessource, wikinames.wurl, wikinames.base, a.max, a.pilot, disamb, texts.get)
     json.dump(ls, open(a.out, 'w'))
     open(a.report, 'w').write('# Dead Wikipedia links: %d places given a real article, %d left\n\n| Place | Result |\n|---|---|\n' % (len(ls), len(rep) - len(ls)) + '\n'.join('| %s | %s |' % r for r in rep) + '\n')
     given = {x['id'] for x in ls}
