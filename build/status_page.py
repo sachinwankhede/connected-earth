@@ -352,6 +352,7 @@ def pilot_missing(root):
     tab = _table(root); full = os.path.join(root, 'data', 'places'); c = dict(pilot=0, main=0, species=0, plants=0, links=0, photo=0, ready=0)
     import place_pics
     man = place_pics.load(root)['pics']   # one record file per place (#2020), or the old combined list
+    import place_inputs; recs = place_inputs.PlaceInputs(root).recs
     for f in sorted(os.listdir(full)):
         if not f.endswith('.json'): continue
         try: e = json.load(open(os.path.join(full, f), encoding='utf-8'))
@@ -363,7 +364,7 @@ def pilot_missing(root):
         except (KeyError, TypeError, ValueError, SystemExit): continue
         ph = e.get('id') in man or e.get('imgwiki') in man
         for k in ('species', 'plants', 'links'): c[k] += any(x.startswith(k) for x in w)
-        c['photo'] += not ph; c['ready'] += not w and ph
+        c['photo'] += not ph; c['ready'] += not w and ph and not admission.unsourced(species.join(e, tab), root, recs)   # owner 22 Dec (#2122): ready means sourced too
     return c
 
 
