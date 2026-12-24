@@ -1,5 +1,11 @@
 # REVIEW-70.md
 
+## Sand Hollow State Park (`utsandhollow`)
+
+**Story** (35 words): Sand Hollow State Park is located in Utah, United States, near the town of Hurricane. Dedicated in April 2003, it features a 1,322-acre reservoir and an extensive off highway vehicle recreation area on Sand Mountain.
+
+**Why it matters** (24 words): The park surrounds the Sand Hollow Reservoir and quickly became a popular site for camping, fishing, boating, and ATV riding on nearby sand dunes.
+
 ## Snow Canyon State Park (`utsnowcanyon`)
 
 **Story** (50 words): Snow Canyon State Park is a state park in Utah located in the Red Cliffs Desert Reserve near the cities of Ivins and St. George in Washington County. Designated a state park in 1958, it features a canyon carved from red and white Navajo sandstone, lava tubes, and sand dunes.
@@ -8,7 +14,7 @@
 
 ## Starvation State Park (`utstarvation`)
 
-**Story** (49 words): Fred Hayes State Park at Starvation is a state park in Duchesne County, Utah, United States, featuring the Starvation Reservoir. Established in 1972, the park is known for its scenic high-desert landscape and diverse fishery. Wildlife such as the North American beaver and Gray fox live in the area.
+**Story** (37 words): Fred Hayes State Park at Starvation is a state park in Duchesne County, Utah, United States, featuring the Starvation Reservoir. Established in 1972, the park features a scenic high-desert landscape and is popular for fishing and boating.
 
 **Why it matters** (23 words): The reservoir is fed by the Strawberry River in the Uinta Basin, and is part of the Central Utah Project – Bonneville Unit.
 
@@ -83,10 +89,4 @@
 **Story** (40 words): Hungry Mother State Park is a state park located in southwestern Virginia in Smyth County on Hungry Mother Creek. Opened in June 1936, it features a 108-acre lake with a sandy beach and was built by the Civilian Conservation Corps.
 
 **Why it matters** (28 words): The park was added to the National Register of Historic Places in 2007. It is one of the six original Virginia state parks built in the early-mid 1930s.
-
-## James River State Park (`vajamesriver`)
-
-**Story** (45 words): James River State Park is located along the James River in Buckingham County, Virginia. Opened June 20, 1999, it preserves part of the route of the Kanawha Canal and portions of the river. The park features more than 130 acres of native warm season grasses.
-
-**Why it matters** (32 words): Very few areas of this size with warm season grasses still exist in the Eastern United States. These fields are maintained by periodic prescribed fire to facilitate growth of the native grasses.
 

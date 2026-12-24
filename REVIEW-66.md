@@ -1,5 +1,11 @@
 # REVIEW-66.md
 
+## Port Louisa National Wildlife Refuge (`usportlouisanationalwild`)
+
+**Story** (45 words): Port Louisa National Wildlife Refuge covers 10,780 acres on the Mississippi River at the border of Illinois and Iowa. It is divided into four divisions: Louisa, Horseshoe Bend, Big Timber, and Keithsburg. It is the northernmost refuge in the Mark Twain National Wildlife Refuge Complex.
+
+**Why it matters** (37 words): The refuge was established for the protection of migratory birds and is located along the Mississippi Flyway, a major route for migrating waterfowl. Key goals include conserving wildlife habitats and restoring floodplain functions in the river corridor.
+
 ## Quivira National Wildlife Refuge (`usquiviranationalwildlif`)
 
 **Story** (31 words): Quivira National Wildlife Refuge in south central Kansas, United States, includes rare inland marshes and sand dunes covered with prairie grasses. Created in 1955, it reaches a size of 22,135 acres.
@@ -83,10 +89,4 @@
 **Story** (30 words): Seedskadee National Wildlife Refuge is located in western Sweetwater County in the state of Wyoming. Established in 1965, it covers 26,400 acres and includes 36 miles of the Green River.
 
 **Why it matters** (19 words): The refuge was established to mitigate wildlife habitat loss resulting from dam construction and shelters birds, mammals, and fish.
-
-## Seney National Wildlife Refuge (`usseneynationalwildlifer`)
-
-**Story** (48 words): The Seney National Wildlife Refuge is a managed wetland in Schoolcraft County in the U.S. state of Michigan, established in 1935. It covers an area of 95,212 acres and contains the Strangmoor Bog National Natural Landmark. River otters, beavers, moose, black bears, and wolves live in the refuge.
-
-**Why it matters** (30 words): The Seney National Wildlife Refuge's Canada goose project is considered to be one of the key programs in re-establishing the Canada goose as a major wetland bird of North America.
 

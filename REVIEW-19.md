@@ -1,5 +1,11 @@
 # REVIEW-19.md
 
+## Round Lake State Park (`idroundlake`)
+
+**Story** (37 words): Round Lake State Park covers 142 acres in Idaho, USA, surrounding a 55-acre lake formed from glacial activity in the Pleistocene. The park is home to black bear, moose, grizzly bear, waterfowl, beaver, various songbirds, and deer.
+
+**Why it matters** (20 words): This state park provides a home for wildlife such as black bear, moose, grizzly bear, waterfowl, beaver, songbirds, and deer.
+
 ## Thousand Springs State Park (`idthousandsprings`)
 
 **Story** (47 words): Thousand Springs State Park is in Idaho, USA, and consists of multiple units created in 2005. It features lakes and wetlands, including Billingsley Creek, Malad Gorge, Niagara Springs, and Ritter Island. The Earl M. Hardy Box Canyon Springs Nature Preserve contains the eleventh-largest spring in North America.
@@ -83,10 +89,4 @@
 **Story** (29 words): Illini State Park covers 510 acres in LaSalle County, Illinois, United States. It entered into the state park system in 1934 and was dedicated a year later in 1935.
 
 **Why it matters** (22 words): The Department of Natural Resources closed the park from November 2008 to February 2009 due to budget cuts before it was reopened.
-
-## Lake Murphysboro State Park (`illakemurphysboro`)
-
-**Story** (39 words): Lake Murphysboro State Park is an Illinois state park in Jackson County, Illinois, United States. It covers 1,022 acres and features a lake where a famous video was filmed right before the dam drop to the Big Muddy River.
-
-**Why it matters** (20 words): The park contains various recorded species such as the tuliptree, eastern redbud, black sumac, sweetgum, prairie trillium, and Davis sedge.
 

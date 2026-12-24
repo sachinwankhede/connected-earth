@@ -1,5 +1,11 @@
 # REVIEW-59.md
 
+## Buffalo Lake National Wildlife Refuge (`usbuffalolakenationalwil`)
+
+**Story** (38 words): Buffalo Lake National Wildlife Refuge is a protected area in Randall County in the Texas Panhandle. It covers 7,664 acres of shortgrass prairies, marshes, woodlands, and canyon walls. The area forms a home for migratory and year-round wildlife.
+
+**Why it matters** (22 words): The refuge forms a habitat for black-tailed prairie dogs and burrowing owls. Its shallow lake provides key roosting habitat for migrating birds.
+
 ## Canaveral National Seashore (`uscanaveralnationalseash`)
 
 **Story** (40 words): Canaveral National Seashore is located between New Smyrna Beach and Titusville, Florida, in Volusia and Brevard Counties. Created on January 3, 1975, it occupies 57,662 acres and is the longest expanse of undeveloped land along the East Coast of Florida.
@@ -83,10 +89,4 @@
 **Story** (52 words): The Cherokee National Forest is located in the U.S. states of Tennessee and North Carolina. Created on June 14, 1920, it covers an estimated area of 655,598 acres. The forest is home to mammalian species such as black bear, raccoon, coyote, skunk, opossum, beaver, bobcat, chipmunk, river otter, woodchuck, and white-tailed deer.
 
 **Why it matters** (29 words): The forest is part of the National Wilderness Preservation System through eleven official wilderness areas. It contains notable sites including the Appalachian Trail and supports diverse recreation and wildlife.
-
-## Chickasaw National Recreation Area (`uschickasawnationalrecre`)
-
-**Story** (40 words): Chickasaw National Recreation Area is located in south-central Oklahoma in the foothills of the Arbuckle Mountains near Sulphur in Murray County. It covers 9,888.83 acres, with water covering 2,409 acres. The park preserves partially forested hills, springs, streams, and lakes.
-
-**Why it matters** (22 words): The park preserves natural fresh and mineral springs that were originally protected to prevent developers from turning them into a private resort.
 

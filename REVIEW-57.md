@@ -1,5 +1,11 @@
 # REVIEW-57.md
 
+## Monahans Sandhills State Park (`txmonahanssandhill`)
+
+**Story** (49 words): Monahans Sandhills State Park is a 3,840-acre state park located in the southern Llano Estacado in Ward County and Winkler County, Texas, United States. Opened in 1957, the park features sand dunes up to 70 feet high. Animals such as the American badger and coyote are relatively common here.
+
+**Why it matters** (31 words): Although desert-like, the park is part of a semi-arid ecosystem characterized by groundwater and windblown sand. Small groves of Havard oaks help stabilize the sand dunes with their extensive root systems.
+
 ## Mustang Island State Park (`txmustangisland`)
 
 **Story** (60 words): Mustang Island State Park covers 3,954 acres on a coastal barrier island in Nueces County, Texas, United States, and opened to the public in 1979. Believed to have formed around 2,500 years ago, the island features sand dunes and a 5-mile beachfront on the Gulf of Mexico. Animals living there include the coyote, alongside many waterfowl, shorebirds, and migratory songbirds.
@@ -83,10 +89,4 @@
 **Story** (33 words): Apache National Forest was established by the U.S. Forest Service in Arizona and New Mexico on July 1, 1908. It includes four wilderness areas that are part of the National Wilderness Preservation System.
 
 **Why it matters** (17 words): In 1974 the entire forest was administratively combined with Sitgreaves National Forest to create Apache-Sitgreaves National Forests.
-
-## Apostle Islands National Lakeshore (`usapostleislandsnational`)
-
-**Story** (40 words): The Apostle Islands National Lakeshore consists of 21 islands and shoreline encompassing 69,540 acres in northern Wisconsin, on the shore of Lake Superior. Established in 1970, it is known for its historic lighthouses, sandstone sea caves, and old-growth remnant forests.
-
-**Why it matters** (26 words): The national lakeshore contains natural animal habitats and supports larger wildlife such as white-tailed deer and black bears, alongside smaller mammals and over 800 plant species.
 

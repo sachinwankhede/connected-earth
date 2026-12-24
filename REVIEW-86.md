@@ -1,5 +1,11 @@
 # REVIEW-86.md
 
+## The Sudd (Ramsar wetland) (`xssudan`)
+
+**Story** (35 words): The Sudd is a vast swamp in South Sudan, formed by the White Nile's Baḥr al-Jabal section. Designated as a Ramsar Wetland of International Importance in 2006, it covers an area of 57,000 square kilometres.
+
+**Why it matters** (27 words): It is one of the world's largest wetlands and the largest freshwater wetland in the Nile Basin, playing an important role in storing floodwaters and trapping sediments.
+
 ## Central Suriname Nature Reserve (`xsuriname`)
 
 **Story** (56 words): The Central Suriname Nature Reserve is a conservation unit in Suriname that preserves an area of pristine tropical rainforest. Created in 1998, it covers 16,000 square kilometres of montane and lowland primary forest, including granite domes and sections of the Guyana Highlands. It is known for large mammals like the jaguar and eight species of primates.
@@ -83,10 +89,4 @@
 **Story** (40 words): The Bombay Hook National Wildlife Refuge is a 15,978-acre National Wildlife Refuge located in Delaware, USA, along Delaware Bay. Established on March 16, 1937, it protects wildlife and serves as a refuge and breeding ground for migratory and wintering waterfowl.
 
 **Why it matters** (33 words): The refuge is a focal point for waterfowl migrating along the Atlantic Flyway and for shorebirds visiting Delaware Bay, which is the second largest staging area for spring migratory shorebirds in North America.
-
-## Okefenokee National Wildlife Refuge (`xusga`)
-
-**Story** (39 words): The Okefenokee National Wildlife Refuge is a 402,000-acre National Wildlife Refuge located in Georgia and Florida, United States. Established in 1937, it protects a majority of the Okefenokee Swamp and is home to an abundance of plants and animals.
-
-**Why it matters** (27 words): The Okefenokee Swamp is one of the world's largest intact freshwater ecosystems and is world renowned for its amphibian populations that serve as bio-indicators of global health.
 

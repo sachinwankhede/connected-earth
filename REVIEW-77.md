@@ -1,5 +1,11 @@
 # REVIEW-77.md
 
+## Yakushima (`whyakushima`)
+
+**Story** (52 words): Yakushima is a forest in Kagoshima, Japan, where 42 percent of the island is within the borders of the Yakushima National Park. Established in 1964, the national park covers 325.53 square kilometres and includes mountains and marine areas. It features ancient cedar trees called Yakusugi and is home to the Yakushima macaque.
+
+**Why it matters** (29 words): Yakushima is the largest nesting ground for the endangered loggerhead sea turtle in the North Pacific, and its ancient forest has been a natural World Heritage Site since 1993.
+
 ## Yasuní National Park (`whyasuni`)
 
 **Story** (33 words): Yasuní National Park covers roughly 10,000 km2 within Amazonian Ecuador, between the Napo and Curaray Rivers. It is primarily rain forest and home to many animal species, including monkeys, jaguars, and harpy eagles.
@@ -83,10 +89,4 @@
 **Story** (21 words): Pine-Popple Wild Rivers is located in Wisconsin, USA. Animals such as the black bear, American beaver, and white-tailed deer live there.
 
 **Why it matters** (17 words): The location is recorded in GBIF with species occurrences within about 3.4 km of the park location.
-
-## Rib Mountain State Park (`wiribmountain`)
-
-**Story** (50 words): Rib Mountain State Park is a state park located in central Marathon County, Wisconsin, United States. The 1,528-acre park sits on Rib Mountain, a 1,942 feet monadnock located southwest of downtown Wausau. The ridge served as a lookout and navigational landmark for both the local Ojibwe and early European explorers.
-
-**Why it matters** (30 words): The park sits on top of a long tall and narrow ridge of quartzite that rises from the relatively flat central Wisconsin plain and dates back to the Penokean orogeny.
 

@@ -1,5 +1,11 @@
 # REVIEW-56.md
 
+## Reelfoot National Wildlife Refuge (`tnreelfoot`)
+
+**Story** (34 words): Reelfoot National Wildlife Refuge covers 10,428 acres in Northwest Tennessee and Western Kentucky, consisting primarily of a buffer zone around Reelfoot Lake. Established in 1941, it formed after the New Madrid earthquakes of 1811-1812.
+
+**Why it matters** (28 words): It is one of the Mississippi River Basin's richest locations for waterfowl, aquatic life, and other wildlife, and uses stricter conservation practices on agricultural land to lessen siltation.
+
 ## South Cumberland State Park (`tnsouthcumberland`)
 
 **Story** (34 words): South Cumberland State Park is a state park located in Tennessee, USA, on the Cumberland Plateau. Established in 1978, the park contains 12,166 acres and features over a dozen large waterfalls, including Foster Falls.
@@ -83,10 +89,4 @@
 **Story** (27 words): Lake Somerville Trailway State Park is located in Texas, USA. It is home to many species such as the American beauty-berry, Yaupon, Purple Passionflower, and White-tailed deer.
 
 **Why it matters** (21 words): The park supports various animals and plants that interact within the region, including the Northern Cardinal, Raccoon, and Black Rat Snake.
-
-## Monahans Sandhills State Park (`txmonahanssandhill`)
-
-**Story** (49 words): Monahans Sandhills State Park is a 3,840-acre state park located in the southern Llano Estacado in Ward County and Winkler County, Texas, United States. Opened in 1957, the park features sand dunes up to 70 feet high. Animals such as the American badger and coyote are relatively common here.
-
-**Why it matters** (31 words): Although desert-like, the park is part of a semi-arid ecosystem characterized by groundwater and windblown sand. Small groves of Havard oaks help stabilize the sand dunes with their extensive root systems.
 

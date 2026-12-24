@@ -1,5 +1,11 @@
 # REVIEW-85.md
 
+## Judean Desert and Wadi Qelt (`xpalestine`)
+
+**Story** (38 words): The Judean Desert and Wadi Qelt stretch across the West Bank and Israel, descending from the Judean Mountains to the Dead Sea. This dry desert and valley region features deep ravines, perennial springs, and a well-preserved natural environment.
+
+**Why it matters** (37 words): The desert and wadi support a unique variety of flora and fauna, including rock hyraxes and Nubian ibex living on the cliffs. It is also recognized as an Important Bird Area for its populations of wild birds.
+
 ## Varirata National Park and the Owen Stanley foothills (`xpng`)
 
 **Story** (31 words): Varirata National Park and the Owen Stanley foothills are located in Papua New Guinea. This forest area is home to wildlife including the Raggiana bird-of-paradise, hooded pitohui, and spectacled flying fox.
@@ -83,10 +89,4 @@
 **Story** (44 words): Daallo Forest is a national park located in the eastern Sanaag region of Somaliland, forming part of the Ogo Mountains. The reserve features an unspoiled wilderness with dense evergreen forest on a limestone and gypsum escarpment, where some trees are over 1000 years old.
 
 **Why it matters** (29 words): The site is designated an Important Bird Area by BirdLife International and supports high-elevation species and characteristic fauna of the North Somali mountains such as the endemic Warsangli linnet.
-
-## The Sudd (Ramsar wetland) (`xssudan`)
-
-**Story** (35 words): The Sudd is a vast swamp in South Sudan, formed by the White Nile's Baḥr al-Jabal section. Designated as a Ramsar Wetland of International Importance in 2006, it covers an area of 57,000 square kilometres.
-
-**Why it matters** (27 words): It is one of the world's largest wetlands and the largest freshwater wetland in the Nile Basin, playing an important role in storing floodwaters and trapping sediments.
 

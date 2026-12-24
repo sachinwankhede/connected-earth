@@ -50,9 +50,9 @@
 
 ## Saint Francois State Park (`mosaintfrancois`)
 
-**Story** (31 words): Saint Francois State Park is located in Missouri, USA. The parks and historic sites in Missouri are administered by the Division of State Parks of the Missouri Department of Natural Resources.
+**Story** (46 words): Saint Francois State Park is located in Missouri, USA. In Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources. As of 2026 the division manages a total of 93 parks and historic sites.
 
-**Why it matters** (15 words): The parks system in Missouri includes numerous campsites, cabins, and a large network of trails.
+**Why it matters** (25 words): The parks system in Missouri includes approximately 3,500 campsites, 194 cabins, and 1,000 miles of trails, including the longest developed rails-to-trail project in the nation.
 
 ## Saint Joe State Park (`mosaintjoe`)
 

@@ -14,21 +14,15 @@
 
 ## Beaver Lake State Park (`ndbeaverlake`)
 
-**Story** (47 words): Beaver Lake State Park is a public recreation area located in Logan County, North Dakota. The state park occupies 273 acres of land on the western shore of Beaver Lake. Local residents promoted its creation to honor early settlers who lived on the shores of the lake.
+**Story** (50 words): Beaver Lake State Park is a public recreation area occupying 273 acres of land on the western shore of Beaver Lake in Logan County, North Dakota. The park was created to honor early settlers who lived on the shores of the lake, with dedication ceremonies taking place in July 1932.
 
-**Why it matters** (27 words): Dedication ceremonies for the park took place in July 1932. Later, in 1933, the water level of Beaver Lake was raised with the damming of Beaver Creek.
+**Why it matters** (32 words): The park honors the early settlers who lived on the shores of Beaver Lake and provides a public recreation area with a stone monument memorializing the work of the Works Progress Administration.
 
 ## Cross Ranch State Park (`ndcrossranch`)
 
 **Story** (49 words): Cross Ranch State Park is a public recreation area covering 569 acres on the west bank of the Missouri River in Oliver County, North Dakota. The state park and nature preserve provide 16 miles of trails for hiking and cross-country skiing, and offer kayaking, canoeing, cabins, yurts, and campsites.
 
 **Why it matters** (40 words): The Nature Conservancy's Cross Ranch Nature Preserve lies adjacent to the state park and features a roaming herd of more than 200 adult bison. The land was part of an 11,000-acre ranch owned in the late 1800s by A.G. Gaines.
-
-## Fort Abraham Lincoln State Park (`ndfortabrahamlinco`)
-
-**Story** (59 words): Fort Abraham Lincoln State Park is a North Dakota state park located 7 miles south of Mandan. The park is home to the replica Mandan On-A-Slant Indian Village and reconstructed military buildings including the Custer House. In 1907, President Theodore Roosevelt signed the deed to the original fort's land over to the state as Fort Abraham Lincoln State Park.
-
-**Why it matters** (27 words): The Mandan Indian tribe established a village at the confluence of the Missouri and Heart Rivers in about 1575. The Mandan tribe lived on farming and hunting.
 
 ## Fort Ransom State Park (`ndfortransom`)
 
@@ -89,4 +83,10 @@
 **Story** (35 words): Eugene T. Mahoney State Park is a public recreation area located on the Platte River in Nebraska, USA, near Ashland. Opened in 1991, the park features a 70-foot observation tower overlooking the Platte River Valley.
 
 **Why it matters** (19 words): The park provides habitat and feeding interactions for species such as the Northern Cardinal, American Robin, and Eastern cottontail.
+
+## Fort Robinson State Park (`nefortrobinson`)
+
+**Story** (38 words): Fort Robinson State Park is located in northwest Nebraska in the Pine Ridge region. Covering 22,000 acres, this public recreation and historic preservation area features historic buildings and sites like the 1904 blacksmith shop and the post cemetery.
+
+**Why it matters** (30 words): The park preserves a former U.S. Army fort that played a major role in the Sioux Wars and later served as a remount depot and World War II prisoner-of-war camp.
 

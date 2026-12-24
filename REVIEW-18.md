@@ -1,5 +1,11 @@
 # REVIEW-18.md
 
+## Farragut State Park (`idfarragut`)
+
+**Story** (39 words): Farragut State Park is a public recreation area in northern Idaho at the southern tip of Lake Pend Oreille in the Coeur d'Alene Mountains. The 4,000-acre state park was formerly the Farragut Naval Training Station during World War II.
+
+**Why it matters** (20 words): The residential animals of this state park include bass, trout, white-tailed deer, moose, elk, mountain goat, cougar, and black bear.
+
 ## Glade Creek State Park (`idgladecreek`)
 
 **Story** (29 words): Glade Creek State Park is located in Idaho, USA. The species recorded here include dwarf red whortleberry, bearberry honeysuckle, bog bilberry, scrub pine, Engelmann spruce, and Cascade mountain ash.
@@ -83,10 +89,4 @@
 **Story** (48 words): Priest Lake State Park is a public recreation area in Bonner County, Idaho, United States. It covers 755 acres in the Selkirk Mountains about 30 miles from the Canada–United States border. The state park consists of three units near the southern, eastern and northern shores of Priest Lake.
 
 **Why it matters** (21 words): The park provides a public recreation area consisting of three units near the southern, eastern and northern shores of Priest Lake.
-
-## Round Lake State Park (`idroundlake`)
-
-**Story** (37 words): Round Lake State Park covers 142 acres in Idaho, USA, surrounding a 55-acre lake formed from glacial activity in the Pleistocene. The park is home to black bear, moose, grizzly bear, waterfowl, beaver, various songbirds, and deer.
-
-**Why it matters** (20 words): This state park provides a home for wildlife such as black bear, moose, grizzly bear, waterfowl, beaver, songbirds, and deer.
 

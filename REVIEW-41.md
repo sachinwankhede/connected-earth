@@ -1,11 +1,5 @@
 # REVIEW-41.md
 
-## Fort Robinson State Park (`nefortrobinson`)
-
-**Story** (36 words): Fort Robinson State Park is a public recreation and historic preservation area located in northwest Nebraska. It is a 22,000-acre park established in 1956. The park features historic buildings and a museum focusing on its history.
-
-**Why it matters** (21 words): The park preserves the site of a former U.S. Army fort and historic district associated with the Sioux and Cheyenne wars.
-
 ## Indian Cave State Park (`neindiancave`)
 
 **Story** (45 words): Indian Cave State Park is a public recreation and historic preservation area covering nearly 3,400 acres along the Missouri River in southeast Nebraska. The state park preserves a cave with prehistoric petroglyphs as well as the partially reconstructed village of St. Deroin established in 1853.
@@ -89,4 +83,10 @@
 **Story** (54 words): Jericho Mountain State Park is located in the White Mountains in Berlin, New Hampshire, United States. Created in 2005, the park was formed with the acquisition of two properties including a city park centered on Jericho Lake and a private property to the south. It offers trail riding, camping, swimming, fishing, canoeing, and picnicking.
 
 **Why it matters** (22 words): The park contains fifty to sixty miles of ATV trails and is the only major state-owned ATV riding area in New Hampshire.
+
+## Manchester-Portsmouth RR Bed (`nhmanchesterportsm`)
+
+**Story** (25 words): Manchester-Portsmouth RR Bed is located in New Hampshire, USA. It is a place where species like the Cardinalflower, Common Milkweed, and Black-capped Chickadee are found.
+
+**Why it matters** (19 words): It matters because it hosts recorded species interactions, such as the Common Eastern Bumble Bee eating the Narrow-leaf Mountain-mint.
 

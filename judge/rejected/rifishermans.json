@@ -1,28 +1,29 @@
 {
  "verdict": "flag",
  "problems": [
-  "The texts describe a location in California, but the source file identifies the place as being in Rhode Island."
+  "Fisherman's, formerly called Marconi",
+  "Rhode Island, USA"
  ],
- "reason": "The provided texts contradict the primary location data in the source file, making the information factually incorrect for the specified place.",
+ "reason": "The text incorrectly states the name history and location of the place, which the source identifies as being in Rhode Island, not California.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Marconi, formerly called Fisherman's, is an unincorporated community and state historic park in Marin County, California, United States. It is located on the northeast shore of Tomales Bay.",
- "matters": "The site was an old Native American settlement where inhabitants shipped seafood via railroad. In 1913, it became a transpacific wireless telegraph station.",
+ "story": "Fisherman's, formerly called Marconi, is located in Marin County, California, United States on the northeast shore of Tomales Bay. Inhabited by an old Native American settlement, the site was later a transpacific wireless telegraph station before the California State Parks system took it over in the 1980s.",
+ "matters": "The site is operated by the California State Parks system as the Marconi Conference Center State Historic Park.",
  "id": "rifishermans",
  "name": "Fisherman's",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 2077,
-  "candidatesTokenCount": 75,
-  "totalTokenCount": 2152,
+  "promptTokenCount": 2093,
+  "candidatesTokenCount": 74,
+  "totalTokenCount": 2167,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 2077
+    "tokenCount": 2093
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T13:19:01+00:00",
- "rejected": "The texts describe a location in California, but the source file identifies the place as being in Rhode Island."
+ "at": "2026-12-24T14:44:35+00:00",
+ "rejected": "Fisherman's, formerly called Marconi; Rhode Island, USA"
 }

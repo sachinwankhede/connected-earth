@@ -1,10 +1,16 @@
 # REVIEW-69.md
 
+## Wupatki National Monument (`uswupatkinationalmonumen`)
+
+**Story** (31 words): Wupatki National Monument is located in north-central Arizona, near Flagstaff. Established in 1924, it spans 35,422 acres and is rich in Native American archaeological sites built by the Ancient Pueblo People.
+
+**Why it matters** (20 words): The monument is administered by the National Park Service in close conjunction with the nearby Sunset Crater Volcano National Monument.
+
 ## Antelope Island State Park (`utantelopeisland`)
 
-**Story** (40 words): Antelope Island State Park is located in Utah, USA, and is protected as the largest of ten islands within the Great Salt Lake. Covering an area of 42 square miles, it holds populations of pronghorn, mule deer, and American bison.
+**Story** (38 words): Antelope Island State Park is the largest of ten islands located within the Great Salt Lake in Utah, covering an area of 42 square miles. It holds populations of pronghorn, bighorn sheep, American bison, and millions of waterfowl.
 
-**Why it matters** (19 words): The Antelope Island bison herd has proven to be a valuable genetic pool for bison breeding and conservation purposes.
+**Why it matters** (32 words): The Antelope Island bison herd is one of the largest and oldest publicly owned American bison herds in the United States, providing a valuable genetic pool for bison breeding and conservation purposes.
 
 ## Coral Pink Sand Dunes State Park (`utcoralpinksanddun`)
 
@@ -83,10 +89,4 @@
 **Story** (53 words): Kodachrome Basin is a state park of Utah, United States, situated 5,800 feet above sea level. Designated a state park in 1962, the area features rare sandstone spires and columns called sand pipes. Native Americans were the first to wander through the area, and cattlemen later used the basin as a winter pasture.
 
 **Why it matters** (27 words): The geologic interests of the park include sandstone spires that are rarely found elsewhere. Visitors can enjoy photography, wildlife watching, camping, and hiking the park's several trails.
-
-## Sand Hollow State Park (`utsandhollow`)
-
-**Story** (35 words): Sand Hollow State Park is located in Utah, United States, near the town of Hurricane. Dedicated in April 2003, it features a 1,322-acre reservoir and an extensive off highway vehicle recreation area on Sand Mountain.
-
-**Why it matters** (24 words): The park surrounds the Sand Hollow Reservoir and quickly became a popular site for camping, fishing, boating, and ATV riding on nearby sand dunes.
 

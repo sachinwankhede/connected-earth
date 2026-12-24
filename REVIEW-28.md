@@ -1,5 +1,11 @@
 # REVIEW-28.md
 
+## St. Mary's River State Park (`mdstmarysriversp`)
+
+**Story** (37 words): St. Mary's River State Park is a Maryland state park located in St. Mary's County, Maryland. The park consists of two sites, including a 250-acre St. Mary's Lake and a second 2,200-acre site that is largely undeveloped.
+
+**Why it matters** (26 words): Managed by the Maryland Department of Natural Resources, the park features a trail around St. Mary's Lake and provides a protected habitat for various wildlife species.
+
 ## Tuckahoe Sp (`mdtuckahoesp`)
 
 **Story** (27 words): Tuckahoe Sp is located in Maryland, USA. Species found in the park include poisonivy, americanholly, asianbitterswe, americanbeech, sweetgum, pacificmistlet, northerncardin, carolinachicka, redwingedblack, americanbeaver, carolinawren, redbelliedwood, and easternratsnak.
@@ -83,10 +89,4 @@
 **Story** (46 words): Holbrook Island Sanctuary State Park is located in Maine, USA. Established in 1971, it occupies 1,345 acres on Penobscot Bay in the town of Brooksville. The site includes upland forest and meadows, wetland marshes and ponds, and rocky mainland shores in addition to off-shore Holbrook Island.
 
 **Why it matters** (29 words): The park has been maintained in its original state with minimal modern improvements. It features a variety of coastal habitats traversed by old trails for hiking and cross-country skiing.
-
-## Lily Bay State Park (`melilybay`)
-
-**Story** (31 words): Lily Bay State Park occupies 924 acres in Maine, USA, on the shores of Moosehead Lake. Established in 1961, the state park was named for the wild lilies near its shores.
-
-**Why it matters** (15 words): The park is located on Moosehead Lake, which is the largest lake in New England.
 

@@ -1,25 +1,25 @@
 {
  "verdict": "ok",
  "problems": [],
- "reason": "The texts are accurate based on the provided source material and are written in a tone appropriate for children.",
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Lyman Lake State Park is located in Arizona, USA. Dedicated on July 1, 1961, it was made Arizona's first recreational State Park. The park contains Lyman Reservoir, which is the largest lake in the region and is fed by run-offs from Mount Baldy and Escudilla Mountain.",
- "matters": "The park provides a habitat for various species including Fremont cottonwood and leafy pondweed. Mallards eat leafy pondweed found in the area.",
+ "story": "Lyman Lake State Park is located in Arizona, USA. It was officially dedicated on July 1, 1961, making it Arizona's first recreational State Park. The park features a reservoir on the Little Colorado River that is fed by run-offs from nearby Mount Baldy and Escudilla Mountain.",
+ "matters": "The park provides a warm water reservoir containing largemouth bass, channel catfish, crappie, carp, and a few walleye. It is the largest lake in the region and attracts anglers, campers, and water skiers.",
  "id": "azlymanlake",
  "name": "Lyman Lake State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 1887,
-  "candidatesTokenCount": 44,
-  "totalTokenCount": 1931,
+  "promptTokenCount": 1904,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 1950,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1887
+    "tokenCount": 1904
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T13:13:11+00:00"
+ "at": "2026-12-24T14:41:23+00:00"
 }

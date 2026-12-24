@@ -1,5 +1,11 @@
 # REVIEW-34.md
 
+## Grand Gulf State Park (`mograndgulf`)
+
+**Story** (37 words): Grand Gulf State Park is located in Missouri, USA. In the U.S. state of Missouri both state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
+
+**Why it matters** (19 words): The division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
+
 ## Great River National Wildlife Refuge (`mogreatriver`)
 
 **Story** (41 words): The Great River National Wildlife Refuge protects approximately 11,600 acres along 120 miles of the Mississippi River, stretching north of St. Louis, Missouri. Three separate units are located in the floodplain, on both the Illinois and Missouri sides of the river.
@@ -36,17 +42,11 @@
 
 **Why it matters** (25 words): The rare pale green orchid can be found in the natural area, which also features pin oak, swamp white oak, bur oak, and silver maple.
 
-## Lake of The Ozarks State Park (`molakeoftheozarks`)
-
-**Story** (44 words): Lake of The Ozarks State Park is located in Missouri, USA. Species found in the park include the tufted titmouse, bumblebee, great spangled fritillary, white-tailed deer, eastern chipmunks, groundhogs, eastern cottontails, blue jays, red-bellied woodpeckers, American crows, white-breasted nuthatches, turkey vultures, raccoons, and coyotes.
-
-**Why it matters** (28 words): The park is part of the state parks and state historic sites in Missouri administered by the Division of State Parks of the Missouri Department of Natural Resources.
-
 ## Lake Wappappello State Park (`molakewappappello`)
 
-**Story** (43 words): Lake Wappappello State Park is located in Missouri, USA. Species found within the park include sugar hackberry, flowering dogwood, sweetgum, black oak, post oak, Florida maple, common eastern bumble bee, white-tailed deer, pileated woodpecker, Turkey Vulture, red-bellied woodpecker, blue jay, and white-breasted nuthatch.
+**Story** (31 words): Lake Wappappello State Park is in Missouri, USA. It is part of the Missouri state parks system managed by the Division of State Parks of the Missouri Department of Natural Resources.
 
-**Why it matters** (30 words): The park is part of the Missouri state parks system in the U.S. state of Missouri, administered by the Division of State Parks of the Missouri Department of Natural Resources.
+**Why it matters** (12 words): The parks system includes trails, campsites, cabins, and historic sites across Missouri.
 
 ## Lewis and Clark State Park (`molewisandclark`)
 

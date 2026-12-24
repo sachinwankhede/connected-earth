@@ -110,9 +110,9 @@ Why: The park is home to the oopu alamo o, an endemic Hawaiian species of goby f
 
 ## Ha'ena State Park (`hihaena`) - names not in the research text: Kaua'i
 
-Story: Ha'ena State Park is a state park on the north shore of the Hawaiian island of Kaua'i. Covering 230 acres, it marks the endpoint of the Kuhio Highway and is often called the end of the road. The park provides access to beaches, trails, and ancient Hawaiian sites including sea caves.
+Story: Ha'ena State Park is a state park on the north shore of the Hawaiian island of Kaua'i. The 230-acre park covers 93 ha and provides access to beaches, trails, and ancient Hawaiian sites including sea caves estimated to be more than 4,000 years old.
 
-Why: The park provides access to the Kalalau Trail, an 11-mile footpath that is the only land access to Na Pali Coast State Park. It is an environmentally, culturally, and historically unique destination management example.
+Why: The park provides the Kalalau Trail trailhead, an 11-mile footpath that is the only land access to Nā Pali Coast State Park. It is an environment that is environmentally, culturally, or historically unique.
 
 ## Makena State Park (`himakena`) - matters has 58 characters (the place check needs 80 to 520)
 
@@ -222,11 +222,11 @@ Story: Fontainebleau State Park is located in St. Tammany Parish, Louisiana, on 
 
 Why: The park has a multitude of habitats for birds.
 
-## Wells State Park (`mawells`) - story has 112 characters (the place check needs 120 to 620)
+## Wells State Park (`mawells`) - story has 113 characters (the place check needs 120 to 620)
 
-Story: Wells State Park is located in Massachusetts, USA, and refers to Wells State Park in Massachusetts and Michigan.
+Story: Wells State Park is located in Massachusetts, USA. It refers to a state park found in Massachusetts and Michigan.
 
-Why: The park includes species occurrence records from GBIF such as buckthorn and canadagoose.
+Why: The park includes species occurrence records from GBIF within about 1.5 km of the park location.
 
 ## Greenbrier Sp (`mdgreenbriersp`) - story has 108 characters (the place check needs 120 to 620)
 
@@ -336,11 +336,11 @@ Story: Harry S Truman State Park occupies 1,440 acres on a peninsula on Truman L
 
 Why: Truman Lake is a 55,600-acre impoundment of the Osage River.
 
-## Lake of The Ozarks State Park (`molakeoftheozarks`) - story has 58 characters (the place check needs 120 to 620)
+## Lake of The Ozarks State Park (`molakeoftheozarks`) - story has 105 characters (the place check needs 120 to 620)
 
-Story: Lake of The Ozarks State Park is located in Missouri, USA.
+Story: Lake of The Ozarks State Park is located in Missouri, USA. It is part of the Missouri state parks system.
 
-Why: In the U.S. state of Missouri both state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
+Why: The parks system in Missouri is administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
 ## Lake Wappappello State Park (`molakewappappello`) - story has 103 characters (the place check needs 120 to 620)
 
@@ -372,11 +372,11 @@ Story: Flathead Lake/Wild Horse Island State Park is located in Montana, USA. It
 
 Why: It shelters various species including the bald eagle and the black bear.
 
-## Smith River State Park (`mtsmithriver`) - story has 63 words (limit 60)
+## Smith River State Park (`mtsmithriver`) - story has 69 words (limit 60)
 
-Story: Smith River State Park is a protected river corridor and virtual park owned and operated by the state of Montana in the United States. The park consists of the state-owned Smith River, a put-in access point, boat camps on the shore, and a take-out point. The Smith River is a 110-mile long river passing between the Big Belt Mountains and Little Belt Mountains.
+Story: Smith River State Park is a protected river corridor and virtual park owned and operated by the state of Montana in the United States. The park consists of the state-owned Smith River, a put-in access point, boat camps on the shore, and a take-out point. The Smith River is the only river in the state of Montana where a permit is required to boat or float on the river.
 
-Why: The park manages the 58.9-mile Smith River Corridor, which passes through the Smith River Canyon Valley and features spectacular mountain scenery and a wild trout fishery management plan.
+Why: The Smith River is a 110-mile long river which begins about 2.5 miles southwest of White Sulphur Springs, Montana, and continues on a north-westerly and northerly course, passing between the Big Belt Mountains and Little Belt Mountains, before reaching a confluence with the Missouri River at Ulm, Montana.
 
 ## Bald Head Island State Natural Area (`ncbaldheadisland`) - matters has 76 characters (the place check needs 80 to 520)
 
@@ -408,11 +408,11 @@ Story: Beaver Lake State Park is a public recreation area in Logan County, North
 
 Why: The park honors the early settlers who lived on the shores of Beaver Lake and features a stone monument memorializing work done by laborers in the 1930s.
 
-## Fort Abraham Lincoln State Park (`ndfortabrahamlinco`) - matters has 42 words (limit 40)
+## Fort Abraham Lincoln State Park (`ndfortabrahamlinco`) - story has 61 words (limit 60)
 
-Story: Fort Abraham Lincoln State Park is a North Dakota state park located 7 miles south of Mandan, North Dakota, United States. President Theodore Roosevelt signed the deed to the original fort's land over to the state in 1907. The park is home to the replica Mandan On-A-Slant Indian Village and reconstructed military buildings including the Custer House.
+Story: Fort Abraham Lincoln State Park is a North Dakota state park located 7 miles south of Mandan, United States. The park is home to the replica Mandan On-A-Slant Indian Village and reconstructed military buildings including the Custer House. In 1907, President Theodore Roosevelt signed the deed to the original fort's land over to the state as Fort Abraham Lincoln State Park.
 
-Why: The Mandan Indian tribe established a village at the confluence of the Missouri and Heart Rivers in about 1575. The park's historical museum and interpretive tours preserve the culture and history of On-A-Slant Village, Fort Abraham Lincoln, and Fort Lincoln State Park.
+Why: The Mandan Indian tribe established a village at the confluence of the Missouri and Heart Rivers in about 1575, building earth lodges and thriving by hunting bison and growing a number of crops.
 
 ## Fort Robinson State Park (`nefortrobinson`) - numbers not in the research text: 19
 

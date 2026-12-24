@@ -1,5 +1,11 @@
 # REVIEW-55.md
 
+## Big Hill Pond State Park (`tnbighillpond`)
+
+**Story** (30 words): Big Hill Pond State Park is located in the southwestern part of McNairy County in southwestern Tennessee. The park covers an area of 4,138 acres and features Travis McNatt Lake.
+
+**Why it matters** (25 words): The floodplains of the Tuscumbia River and Cypress Creek contain small oxbow lakes and sloughs that provide desirable habitat for waterfowl, other wildlife, and fish.
+
 ## Big Ridge State Park (`tnbigridge`)
 
 **Story** (50 words): Big Ridge State Park is a state park in Union County, Tennessee, in the southeastern United States, covering 3,687 acres on the southern shore of the Norris Reservoir. Most of the park is coated in a second-growth southern hardwood forest. Wildlife species include white-tail deer, beaver, heron, and wood duck.
@@ -22,7 +28,7 @@
 
 **Story** (45 words): Fort Pillow State Historic Park is located in western Tennessee in Lauderdale County on the Chickasaw Bluffs overlooking the Mississippi River. The 1,642 acre park preserves the American Civil War site of the Battle of Fort Pillow and features earthworks, a museum, and interpretive sites.
 
-**Why it matters** (23 words): The park is rich in historic and archaeological significance, preserving the remains of historic earthworks where the Battle of Fort Pillow took place.
+**Why it matters** (32 words): The park preserves the site of the Battle of Fort Pillow and its historic earthworks, which were added to the National Register of Historic Places and designated as a National Historic Landmark.
 
 ## Frozen Head State Park (`tnfrozenhead`)
 
@@ -50,9 +56,9 @@
 
 ## Nathan Bedford Forrest State Park (`tnnathanbedfordfor`)
 
-**Story** (41 words): Nathan Bedford Forrest State Park covers 2,587 acres of Benton County in Tennessee, USA. Situated on the western shore of the Kentucky Lake impoundment of the Tennessee River, the park includes Pilot Knob, one of the highest points in West Tennessee.
+**Story** (47 words): Nathan Bedford Forrest State Park is situated on the western shore of the Kentucky Lake impoundment of the Tennessee River in Benton County, Tennessee. Established in 1929, the park consists of 2,587 acres. It features Pilot Knob, which is one of the highest points in West Tennessee.
 
-**Why it matters** (29 words): The park encompasses part of Forrest's operational area during the 1864 Battle of Johnsonville and features the Tennessee River Folklife Center, which interprets life in the lower Tennessee Valley.
+**Why it matters** (33 words): The park encompasses part of Forrest's operational area during the 1864 Battle of Johnsonville. It also contains Pilot Knob and the Tennessee River Folklife Center, which interprets life in the lower Tennessee Valley.
 
 ## Norris Dam State Park (`tnnorrisdam`)
 
@@ -83,10 +89,4 @@
 **Story** (44 words): Pinson Mounds is located in Tennessee, USA, within the region known as the Eastern Woodlands. The prehistoric complex covers approximately 400 acres and includes 17 mounds built during the Middle Woodland period. It features Sauls' Mound, the second-highest surviving mound in the United States.
 
 **Why it matters** (27 words): The Pinson Mounds are part of Pinson Mounds State Archaeological Park and are situated amidst three distinctive biotic zones including oak forests, cypress forests, and beech forests.
-
-## Reelfoot National Wildlife Refuge (`tnreelfoot`)
-
-**Story** (34 words): Reelfoot National Wildlife Refuge covers 10,428 acres in Northwest Tennessee and Western Kentucky, consisting primarily of a buffer zone around Reelfoot Lake. Established in 1941, it formed after the New Madrid earthquakes of 1811-1812.
-
-**Why it matters** (28 words): It is one of the Mississippi River Basin's richest locations for waterfowl, aquatic life, and other wildlife, and uses stricter conservation practices on agricultural land to lessen siltation.
 

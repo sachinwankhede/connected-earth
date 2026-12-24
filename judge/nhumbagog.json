@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, child-friendly, and fully supported by the provided source text.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Umbagog National Wildlife Refuge is located in Coös County, New Hampshire, and Oxford County, Maine. It protects over 25,650 acres of wetland and forested upland habitat along Umbagog Lake. Situated at the southern range of the boreal forests and the northern range of the deciduous forests, the area is a transition zone providing homes to species of both habitat types.",
+ "matters": "The diversity of exceptional habitats provides excellent breeding and foraging areas for migratory birds, endangered species, resident wildlife, and rare plants. It is situated at the southern range of the boreal forests and the northern range of the deciduous forests.",
+ "id": "nhumbagog",
+ "name": "Umbagog National Wildlife Refuge",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3335,
+  "candidatesTokenCount": 42,
+  "totalTokenCount": 3377,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3335
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T14:44:04+00:00"
+}

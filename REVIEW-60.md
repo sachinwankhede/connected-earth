@@ -1,5 +1,11 @@
 # REVIEW-60.md
 
+## Chickasaw National Recreation Area (`uschickasawnationalrecre`)
+
+**Story** (40 words): Chickasaw National Recreation Area is located in south-central Oklahoma in the foothills of the Arbuckle Mountains near Sulphur in Murray County. It covers 9,888.83 acres, with water covering 2,409 acres. The park preserves partially forested hills, springs, streams, and lakes.
+
+**Why it matters** (22 words): The park preserves natural fresh and mineral springs that were originally protected to prevent developers from turning them into a private resort.
+
 ## Chickasaw National Wildlife Refuge (`uschickasawnationalwildl`)
 
 **Story** (38 words): Chickasaw National Wildlife Refuge is a 25,006-acre National Wildlife Refuge located along the Mississippi River in West Tennessee. Established in 1985, the area is noted for a diversity of wildlife, notably white-tailed deer, wild turkey, beaver, and waterfowl.
@@ -83,10 +89,4 @@
 **Story** (40 words): Curlew National Grassland is a National Grassland located in Oneida and Power counties in the state of Idaho, USA. It has a land area of 47,790 acres, and the land used to make it was purchased between 1934 and 1942.
 
 **Why it matters** (28 words): The primary goal of the grassland was to improve soil and vegetation in the area. It is administered by the Forest Service together with the Caribou-Targhee National Forest.
-
-## Dale Bumpers White River National Wildlife Refuge (`usdalebumperswhiterivern`)
-
-**Story** (55 words): Dale Bumpers White River National Wildlife Refuge is a wildlife refuge located in Desha, Monroe, Phillips, and Arkansas counties in the U.S. state of Arkansas. Created in 1935, it encompasses 90 miles of the lower 100 miles of the White River and is home to four active bald eagle nests and a black bear population.
-
-**Why it matters** (32 words): The refuge lies within the Mississippi lowland forests ecoregion and has the largest concentration of wintering mallard ducks in the Mississippi Flyway. It is also classified as a Wetland of International Importance.
 

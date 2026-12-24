@@ -1,5 +1,11 @@
 # REVIEW-62.md
 
+## Gateway Arch National Park (`usgatewayarchnationalpar`)
+
+**Story** (55 words): Gateway Arch National Park is a national park of the United States located in St. Louis, Missouri. It is the smallest national park in the United States at 91 acres, and it is maintained by the National Park Service. The park features the Gateway Arch, the Old Courthouse, and the museum at the Gateway Arch.
+
+**Why it matters** (36 words): The park commemorates the Louisiana Purchase and the subsequent westward movement of American explorers and pioneers, the first civil government west of the Mississippi River, and the debate over slavery raised by the Dred Scott case.
+
 ## Gateway National Recreation Area (`usgatewaynationalrecreat`)
 
 **Story** (41 words): Gateway National Recreation Area is a 26,607-acre national recreation area located in New York City and Monmouth County, New Jersey. Created in 1972, it provides recreational opportunities like ocean swimming, bird watching, boating, hiking, and camping in a dense urban environment.
@@ -83,10 +89,4 @@
 **Story** (45 words): Jefferson National Forest was formed on April 21, 1936, in Virginia, West Virginia, Kentucky, and Tennessee. It was combined with another forest into an administrative entity covering land in the Appalachian Mountains. Animals such as the black bear, bobcat, and white-tailed deer inhabit the forests.
 
 **Why it matters** (28 words): The forests contain approximately 230,000 acres of old-growth forests representing all of the major forest communities found within them. The mountainous terrain supports over 50 species of trees.
-
-## John Day Fossil Beds National Monument (`usjohndayfossilbedsnatio`)
-
-**Story** (40 words): John Day Fossil Beds National Monument is located in east-central Oregon. It covers 13,944 acres of semi-desert shrublands, riparian zones, and colorful badlands across three separate units. The park is known for its well-preserved layers of fossil plants and mammals.
-
-**Why it matters** (31 words): The monument preserves fossil plants and mammals that lived in the region between the late Eocene and the late Miocene. Paleontologists have been studying these important fossils since the 19th century.
 

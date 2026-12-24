@@ -1,5 +1,11 @@
 # REVIEW-65.md
 
+## Nebraska National Forest (`usnebraskanationalforest`)
+
+**Story** (48 words): The Nebraska National Forest is a United States national forest located in western Nebraska, covering 141,864 acres. It began in 1902 as an experiment by botany professor Charles Edwin Bessey to grow trees on treeless sandhills. At one point it was the largest man-made forest in the world.
+
+**Why it matters** (33 words): The artificial forest allows multiple bird species to colonize the area, including the red-breasted nuthatch and the pine siskin. It also includes the Soldier Creek Wilderness and the Pine Ridge National Recreation Area.
+
 ## Oconee National Forest (`usoconeenationalforest`)
 
 **Story** (34 words): The Oconee National Forest is located in central Georgia, USA, spread over eight counties. It is organized into one ranger district and features two major man-made lakes within its boundaries on the Oconee River.
@@ -83,10 +89,4 @@
 **Story** (46 words): Point Reyes National Seashore is a park preserve located on the Point Reyes Peninsula in Marin County, California. It covers 71,028 acres and is maintained by the US National Park Service as an important nature preserve. The peninsula includes wild coastal beaches, headlands, estuaries, and uplands.
 
 **Why it matters** (32 words): It is part of the Golden Gate Biosphere Network, recognized in the World Network of Biosphere Reserves. No other U.S. national park south of Alaska hosts breeding hoofed megafauna and marine megafauna.
-
-## Port Louisa National Wildlife Refuge (`usportlouisanationalwild`)
-
-**Story** (45 words): Port Louisa National Wildlife Refuge covers 10,780 acres on the Mississippi River at the border of Illinois and Iowa. It is divided into four divisions: Louisa, Horseshoe Bend, Big Timber, and Keithsburg. It is the northernmost refuge in the Mark Twain National Wildlife Refuge Complex.
-
-**Why it matters** (37 words): The refuge was established for the protection of migratory birds and is located along the Mississippi Flyway, a major route for migrating waterfowl. Key goals include conserving wildlife habitats and restoring floodplain functions in the river corridor.
 

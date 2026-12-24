@@ -1,5 +1,11 @@
 # REVIEW-33.md
 
+## Dr. Edmund A. Babler Memorial State Park (`mobabler`)
+
+**Story** (35 words): Dr. Edmund A. Babler Memorial State Park is located in Missouri, USA. In the U.S. state of Missouri, state parks are administered by the Division of State Parks of the Missouri Department of Natural Resources.
+
+**Why it matters** (22 words): As of 2026, the division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
+
 ## Bennett Spring State Park (`mobennettspring`)
 
 **Story** (41 words): Bennett Spring State Park is a public recreation area in Missouri, USA, located in Bennett Springs. Centered on a spring that flows into the Niangua River, the park offers trout fishing for rainbow and brown trout, camping, hiking trails, and canoeing.
@@ -56,9 +62,9 @@
 
 ## Edward "ted" and Pat Jones-confluence Point State Park (`moedwardtedandp`)
 
-**Story** (40 words): Edward "ted" and Pat Jones-confluence Point State Park is located in Missouri, USA. It is part of the state parks and state historic sites in Missouri administered by the Division of State Parks of the Missouri Department of Natural Resources.
+**Story** (41 words): Edward "ted" and Pat Jones-confluence Point State Park is located in Missouri, USA. In the U.S. state of Missouri both state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
-**Why it matters** (26 words): It belongs to the Missouri state parks system, which includes a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
+**Why it matters** (19 words): The division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
 
 ## Elephant Rocks State Park (`moelephantrocks`)
 
@@ -83,10 +89,4 @@
 **Story** (52 words): Graham Cave State Park is a public recreation area consisting of 386 acres located in the U.S. state of Missouri in Montgomery County. The park includes the 82-acre Graham Cave Glades Natural Area which protects sandstone and dolomite glades. Its namesake cave has an entrance 120 feet wide and 60 feet high.
 
 **Why it matters** (35 words): The park protects an historically important Pre-Columbian archaeological site dating back to as early as 10,000 years ago. It was the first archaeological site in the United States to be designated a National Historical Landmark.
-
-## Grand Gulf State Park (`mograndgulf`)
-
-**Story** (37 words): Grand Gulf State Park is located in Missouri, USA. In the U.S. state of Missouri both state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
-
-**Why it matters** (19 words): The division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
 

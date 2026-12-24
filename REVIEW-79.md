@@ -1,5 +1,11 @@
 # REVIEW-79.md
 
+## Droop Mountain Battlefield State Park (`wvdroopmountainbat`)
+
+**Story** (46 words): Droop Mountain Battlefield State Park in Pocahontas County, West Virginia, was dedicated on July 4, 1928, as the first state park in West Virginia. It was the site of the Battle of Droop Mountain, the last major battle of the American Civil War in the state.
+
+**Why it matters** (23 words): The park is near Beartown State Park and Watoga State Park and was placed on the National Register of Historic Places in 1970.
+
 ## Holly River State Park (`wvhollyriver`)
 
 **Story** (48 words): Holly River State Park is a state park located in Webster County, West Virginia. Situated on the Left Fork of the Holly River near the town of Hacker Valley, it is the second largest park in the West Virginia state park system with a total of 8,294 acres.
@@ -83,10 +89,4 @@
 **Story** (53 words): Fort Fred Steele State Historic Site is located in Wyoming, USA, where the railroad crossed the North Platte River in Carbon County, Wyoming. Built in 1868, the fort was established to protect the newly built Union Pacific Railroad from attacks by Native Americans during construction of the transcontinental railroad in the United States.
 
 **Why it matters** (29 words): The fort was one of three forts built on the line, alongside Fort Sanders and Fort D.A. Russell. It provided both military protection and law enforcement for the region.
-
-## Fort Phil Kearny (`wyfortphilkearny`)
-
-**Story** (37 words): Fort Phil Kearny was an outpost of the United States Army that existed in the late 1860s in present-day northeastern Wyoming along the Bozeman Trail. Construction began in 1866 under the direction of Colonel Henry B. Carrington.
-
-**Why it matters** (38 words): Today, the fort and the nearby Fetterman and Wagon Box battle sites are maintained by the State of Wyoming as the Fort Phil Kearny State Historic Site, and the location was designated a National Historic Landmark in 1960.
 

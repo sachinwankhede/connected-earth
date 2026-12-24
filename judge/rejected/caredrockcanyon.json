@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The source text lists the location as 35.3895, -108.178, which is in New Mexico, not Kern County, California."
+ ],
+ "reason": "The source text contains conflicting geographical data, and the location provided in the source text for the park does not match the county mentioned.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Red Rock Canyon State Park is located in Kern County, California, USA. It is one of the places known as Red Rock Canyon.",
+ "matters": "The park is associated with California, USA, and features various species recorded in GBIF.",
+ "id": "caredrockcanyon",
+ "name": "Red Rock Canyon State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1581,
+  "candidatesTokenCount": 93,
+  "totalTokenCount": 1674,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1581
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T14:41:41+00:00",
+ "rejected": "The source text lists the location as 35.3895, -108.178, which is in New Mexico, not Kern County, California."
+}

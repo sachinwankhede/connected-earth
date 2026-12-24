@@ -1,11 +1,5 @@
 # REVIEW-42.md
 
-## Manchester-Portsmouth RR Bed (`nhmanchesterportsm`)
-
-**Story** (25 words): Manchester-Portsmouth RR Bed is located in New Hampshire, USA. It is a place where species like the Cardinalflower, Common Milkweed, and Black-capped Chickadee are found.
-
-**Why it matters** (19 words): It matters because it hosts recorded species interactions, such as the Common Eastern Bumble Bee eating the Narrow-leaf Mountain-mint.
-
 ## Miller State Park (`nhmiller`)
 
 **Story** (26 words): Miller State Park is the oldest state-run park in New Hampshire, USA. Established in 1891, the 533-acre park is centered on Pack Monadnock, a 2,290-foot mountain.
@@ -47,6 +41,12 @@
 **Story** (29 words): Mount Sunapee State Park is a public recreation area in Newbury, New Hampshire. The nearly 3,000 acres include most of Mount Sunapee and a beach area on Lake Sunapee.
 
 **Why it matters** (25 words): The park is linked to southern New Hampshire by the Monadnock-Sunapee Greenway and connects to several other state parks and forests via the Sunapee-Ragged-Kearsarge Greenway.
+
+## Umbagog National Wildlife Refuge (`nhumbagog`)
+
+**Story** (60 words): Umbagog National Wildlife Refuge is located in Coös County, New Hampshire, and Oxford County, Maine. It protects over 25,650 acres of wetland and forested upland habitat along Umbagog Lake. Situated at the southern range of the boreal forests and the northern range of the deciduous forests, the area is a transition zone providing homes to species of both habitat types.
+
+**Why it matters** (40 words): The diversity of exceptional habitats provides excellent breeding and foraging areas for migratory birds, endangered species, resident wildlife, and rare plants. It is situated at the southern range of the boreal forests and the northern range of the deciduous forests.
 
 ## Weeks State Park (`nhweeks`)
 

@@ -1,5 +1,11 @@
 # REVIEW-78.md
 
+## Rib Mountain State Park (`wiribmountain`)
+
+**Story** (50 words): Rib Mountain State Park is a state park located in central Marathon County, Wisconsin, United States. The 1,528-acre park sits on Rib Mountain, a 1,942 feet monadnock located southwest of downtown Wausau. The ridge served as a lookout and navigational landmark for both the local Ojibwe and early European explorers.
+
+**Why it matters** (30 words): The park sits on top of a long tall and narrow ridge of quartzite that rises from the relatively flat central Wisconsin plain and dates back to the Penokean orogeny.
+
 ## Richard Bong State Recreation Area (`wirichardbong`)
 
 **Story** (45 words): Richard Bong State Recreation Area is a 4,515-acre unit of the state park system located in the town of Brighton, in Kenosha County, Wisconsin, USA. This managed prairie contains a wildlife preserve where great egrets, sandhill cranes, and great blue herons are known to nest.
@@ -83,10 +89,4 @@
 **Story** (30 words): Cedar Creek State Park is sited on 2,588 acres along Cedar Creek in Gilmer County, West Virginia. Two of the buildings at the park are historical restorations of pioneer days.
 
 **Why it matters** (16 words): The park features historical buildings including a log cabin and the Pine Run One Room School.
-
-## Droop Mountain Battlefield State Park (`wvdroopmountainbat`)
-
-**Story** (46 words): Droop Mountain Battlefield State Park in Pocahontas County, West Virginia, was dedicated on July 4, 1928, as the first state park in West Virginia. It was the site of the Battle of Droop Mountain, the last major battle of the American Civil War in the state.
-
-**Why it matters** (23 words): The park is near Beartown State Park and Watoga State Park and was placed on the National Register of Historic Places in 1970.
 

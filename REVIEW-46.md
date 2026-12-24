@@ -1,5 +1,11 @@
 # REVIEW-46.md
 
+## North Cascades National Park (`npnorthcascades`)
+
+**Story** (37 words): North Cascades National Park is a national park of the United States in Washington. At more than 500,000 acres, it features rugged mountain peaks, the most expansive glacial system in the contiguous United States, and vast forests.
+
+**Why it matters** (30 words): The park features the highest degree of flora biodiversity of any American national park and has one of the earliest and longest lasting research programs dedicated to studying climate change.
+
 ## Rocky Mountain National Park (`nprockymountain`)
 
 **Story** (44 words): Rocky Mountain National Park is located in north-central Colorado, within the Front Range of the Rocky Mountains. Established on January 26, 1915, the park encompasses 265,461 acres of federal land. It features mountains, alpine lakes, and wildlife ranging from wooded forests to mountain tundra.
@@ -83,10 +89,4 @@
 **Story** (42 words): Washoe Lake State Park occupies over 3,700 acres on the southeast shore of Washoe Lake in Washoe County, Nevada. Opened in 1977, the state park preserves the scenic beauty of the area. Commonly seen wildlife include mule deer, hawk, coyotes, and eagles.
 
 **Why it matters** (26 words): Its protected status ensures that the park will remain in its natural state for years to come despite the encroaching cities of Reno and Carson City.
-
-## Whitewater Park At Rock (`nvwhitewaterparkat`)
-
-**Story** (26 words): Whitewater Park At Rock is located in Nevada, USA. Animals such as the bobcat and coyote live there, alongside mule deer, Canada geese, and house sparrows.
-
-**Why it matters** (21 words): The park provides a habitat for various species, including the mule deer, which is preyed upon by both bobcats and coyotes.
 

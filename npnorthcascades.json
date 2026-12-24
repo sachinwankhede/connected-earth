@@ -1,0 +1,22 @@
+{
+ "story": "North Cascades National Park is a national park of the United States in Washington. At more than 500,000 acres, it features rugged mountain peaks, the most expansive glacial system in the contiguous United States, and vast forests.",
+ "matters": "The park features the highest degree of flora biodiversity of any American national park and has one of the earliest and longest lasting research programs dedicated to studying climate change.",
+ "article": "North Cascades National Park",
+ "id": "npnorthcascades",
+ "name": "North Cascades National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 7079,
+  "candidatesTokenCount": 97,
+  "totalTokenCount": 7176,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7079
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T14:38:16+00:00"
+}

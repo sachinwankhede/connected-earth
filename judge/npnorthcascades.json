@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source material and are written in a tone appropriate for a general audience.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "North Cascades National Park is a national park of the United States in Washington. At more than 500,000 acres, it features rugged mountain peaks, the most expansive glacial system in the contiguous United States, and vast forests.",
+ "matters": "The park features the highest degree of flora biodiversity of any American national park and has one of the earliest and longest lasting research programs dedicated to studying climate change.",
+ "id": "npnorthcascades",
+ "name": "North Cascades National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7022,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 7070,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7022
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T14:44:19+00:00"
+}

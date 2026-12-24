@@ -1,5 +1,11 @@
 # REVIEW-58.md
 
+## Apostle Islands National Lakeshore (`usapostleislandsnational`)
+
+**Story** (40 words): The Apostle Islands National Lakeshore consists of 21 islands and shoreline encompassing 69,540 acres in northern Wisconsin, on the shore of Lake Superior. Established in 1970, it is known for its historic lighthouses, sandstone sea caves, and old-growth remnant forests.
+
+**Why it matters** (26 words): The national lakeshore contains natural animal habitats and supports larger wildlife such as white-tailed deer and black bears, alongside smaller mammals and over 800 plant species.
+
 ## Arapaho National Wildlife Refuge (`usarapahonationalwildlif`)
 
 **Story** (36 words): Arapaho National Wildlife Refuge is a United States National Wildlife Refuge located in north-central Colorado. Established in 1967, it was created in part to furnish waterfowl with a suitable place to nest and rear their young.
@@ -83,10 +89,4 @@
 **Story** (40 words): Buffalo Gap National Grassland is located primarily in southwestern South Dakota, United States, and is the second largest National Grassland. Its characteristics include mixed prairie and chalky badlands, and it surrounds Badlands National Park and Minuteman Missile National Historic Site.
 
 **Why it matters** (27 words): In the Conata Basin region of the grassland, a federal reintroduction program has established a small but sustainable population of black-footed ferrets, which were previously extirpated mammals.
-
-## Buffalo Lake National Wildlife Refuge (`usbuffalolakenationalwil`)
-
-**Story** (38 words): Buffalo Lake National Wildlife Refuge is a protected area in Randall County in the Texas Panhandle. It covers 7,664 acres of shortgrass prairies, marshes, woodlands, and canyon walls. The area forms a home for migratory and year-round wildlife.
-
-**Why it matters** (22 words): The refuge forms a habitat for black-tailed prairie dogs and burrowing owls. Its shallow lake provides key roosting habitat for migrating birds.
 

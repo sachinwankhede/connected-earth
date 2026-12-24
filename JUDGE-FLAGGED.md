@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1215 passed, 87 flagged. Read only these; the judge flags or passes and never edits.
+1213 passed, 90 flagged. Read only these; the judge flags or passes and never edits.
 
 ## De Gray State Park (`ardegray`)
 
@@ -51,6 +51,16 @@ Judge: The texts use an outdated name for the park, which is confusing and inacc
 Story: Yuma Quartermaster Depot State Historic Park is an Arizona state park in the city of Yuma, Arizona, US. The depot was established by the U.S. Army in 1864 to store and distribute supplies to frontier army posts.
 
 Why: The site was an important quartermaster depot during the 1870s, where goods were shipped up the Colorado River for distribution to the desert frontier forts in the Southwestern United States territories.
+
+## Red Rock Canyon State Park (`caredrockcanyon`)
+
+Problems: The source text lists the location as 35.3895, -108.178, which is in New Mexico, not Kern County, California.
+
+Judge: The source text contains conflicting geographical data, and the location provided in the source text for the park does not match the county mentioned. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Red Rock Canyon State Park is located in Kern County, California, USA. It is one of the places known as Red Rock Canyon.
+
+Why: The park is associated with California, USA, and features various species recorded in GBIF.
 
 ## Mueller State Park (`comueller`)
 
@@ -462,6 +472,16 @@ Story: Scenic State Park is a Minnesota state park near Bigfork in Itasca County
 
 Why: The park surrounds Sandwick Lake and Coon Lake, and also includes portions of Lake of the Isles, Tell Lake, Cedar Lake, and Pine Lake.
 
+## Edward "ted" and Pat Jones-confluence Point State Park (`moedwardtedandp`)
+
+Problems: near-duplicate of the draft for mobabler
+
+Judge: The provided texts accurately reflect the information found in the source document regarding the park's location and the administrative role of the Missouri Department of Natural Resources. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Edward "ted" and Pat Jones-confluence Point State Park is located in Missouri, USA. In the U.S. state of Missouri both state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
+
+Why: The division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
+
 ## Grand Gulf State Park (`mograndgulf`)
 
 Problems: near-duplicate of the draft for mobabler
@@ -544,13 +564,13 @@ Why: It shelters various recorded species including the American Robin, which ea
 
 ## Fisherman's (`rifishermans`)
 
-Problems: The texts describe a location in California, but the source file identifies the place as being in Rhode Island.
+Problems: Fisherman's, formerly called Marconi; Rhode Island, USA
 
-Judge: The provided texts contradict the primary location data in the source file, making the information factually incorrect for the specified place. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The text incorrectly states the name history and location of the place, which the source identifies as being in Rhode Island, not California. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Marconi, formerly called Fisherman's, is an unincorporated community and state historic park in Marin County, California, United States. It is located on the northeast shore of Tomales Bay.
+Story: Fisherman's, formerly called Marconi, is located in Marin County, California, United States on the northeast shore of Tomales Bay. Inhabited by an old Native American settlement, the site was later a transpacific wireless telegraph station before the California State Parks system took it over in the 1980s.
 
-Why: The site was an old Native American settlement where inhabitants shipped seafood via railroad. In 1913, it became a transpacific wireless telegraph station.
+Why: The site is operated by the California State Parks system as the Marconi Conference Center State Historic Park.
 
 ## Raymond (`riraymond`)
 
@@ -561,16 +581,6 @@ Judge: The texts accurately reflect the species and feeding interactions recorde
 Story: Raymond is located in Rhode Island, USA. Species such as the Common Greenbrier, Stag's-horn Sumach, Asian Bittersweet, Red maple, Black-capped Chickadee, Tufted Titmouse, Northern Cardinal, Common Eastern Bumble Bee, Eastern gray squirrel, Blue Jay, American Crow, White-breasted Nuthatch, Raccoon, and Coyote are recorded near the park location.
 
 Why: It supports various species that interact through feeding links, such as the Black-capped Chickadee, Tufted Titmouse, and Northern Cardinal eating Common Greenbrier and Asian Bittersweet.
-
-## Fort Pillow State Historic Park (`tnfortpillow`)
-
-Problems: The texts describe a site of a massacre involving the slaughter of troops.
-
-Judge: The content includes graphic descriptions of historical violence and massacres which are not suitable for a children-friendly nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Fort Pillow State Historic Park is located in western Tennessee in Lauderdale County on the Chickasaw Bluffs overlooking the Mississippi River. The 1,642 acre park preserves the American Civil War site of the Battle of Fort Pillow and features earthworks, a museum, and interpretive sites.
-
-Why: The park is rich in historic and archaeological significance, preserving the remains of historic earthworks where the Battle of Fort Pillow took place.
 
 ## Pickett (`tnpickett`)
 
@@ -652,6 +662,16 @@ Story: Jordan River OHV/ Modelport State Park is located in Utah, USA. It is hom
 
 Why: The park shelters various animals and plants that interact within the local ecosystem, including the Red fox which preys on the Mallard and North American beaver.
 
+## Starvation State Park (`utstarvation`)
+
+Problems: The STORY text refers to the park as 'Starvation State Park' while the source text states it was renamed to 'Fred Hayes State Park at Starvation' in 2019.
+
+Judge: The name used in the STORY is outdated according to the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Fred Hayes State Park at Starvation is a state park in Duchesne County, Utah, United States, featuring the Starvation Reservoir. Established in 1972, the park features a scenic high-desert landscape and is popular for fishing and boating.
+
+Why: The reservoir is fed by the Strawberry River in the Uinta Basin, and is part of the Central Utah Project – Bonneville Unit.
+
 ## Button Bay State Park (`vtbuttonbay`)
 
 Problems: The text states the Button Point Natural Area is a 14-acre site, but the story claims it is an 8-acre peninsula.
@@ -661,6 +681,16 @@ Judge: The story incorrectly describes the size of the Button Point Natural Area
 Story: Button Bay State Park is a 253-acre state park located in Ferrisburgh, Vermont, United States, on the shore of Button Bay on Lake Champlain. It includes the Button Point Natural Area, which features an 8-acre peninsula with a mature forest stand and Button Island.
 
 Why: The park includes the Button Point Natural Area and provides habitat for wildlife watching, with species such as the Black-capped Chickadee, Mallard, and White Oak recorded nearby.
+
+## Columbia Hills State Park (`wacolumbiahills`)
+
+Problems: The text refers to the park as 'Columbia Hills State Park' while the source identifies it as 'Columbia Hills Historical State Park'.
+
+Judge: The name of the park is incomplete according to the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Columbia Hills State Park is a Washington state park occupying 3,338 acres on Horsethief Lake, an impoundment of the Columbia River in Klickitat County. Created in 2003, it features petroglyph panels saved from inundation by the nearby Dalles Dam.
+
+Why: The park was formed by the merger of Horsethief Lake State Park and Dalles Mountain Ranch.
 
 ## Laponian Area (`whlaponia`)
 

@@ -1,5 +1,11 @@
 # REVIEW-73.md
 
+## Woodford State Park (`vtwoodford`)
+
+**Story** (40 words): Woodford State Park is a 398-acre state park surrounding Adams Reservoir in Woodford, Vermont. Designated a state park in 1963, it is located at an elevation of 2400 feet in the Green Mountain National Forest along the Molly Stark Byway.
+
+**Why it matters** (28 words): The park is located in the Green Mountain National Forest and provides a habitat for various recorded species including the moose, American black bear, and North American beaver.
+
 ## Beacon Rock State Park (`wabeaconrock`)
 
 **Story** (44 words): Beacon Rock State Park is a geologic preserve and public recreation area in Skamania County, Washington, United States. Established in 1935, the park covers 4,464 acres and features an 848-foot basalt volcanic plug named Beacon Rock on the north shore of the Columbia River.
@@ -20,9 +26,9 @@
 
 ## Columbia Hills State Park (`wacolumbiahills`)
 
-**Story** (44 words): Columbia Hills State Park occupies 3,338 acres on Horsethief Lake in Klickitat County, Washington. It was created in 2003 with the merger of Horsethief Lake State Park and Dalles Mountain Ranch. The park features petroglyph panels saved from inundation by the nearby Dalles Dam.
+**Story** (39 words): Columbia Hills State Park is a Washington state park occupying 3,338 acres on Horsethief Lake, an impoundment of the Columbia River in Klickitat County. Created in 2003, it features petroglyph panels saved from inundation by the nearby Dalles Dam.
 
-**Why it matters** (22 words): The park is located on Horsethief Lake, an impoundment of the Columbia River, and includes recreation areas and protected historical petroglyph panels.
+**Why it matters** (16 words): The park was formed by the merger of Horsethief Lake State Park and Dalles Mountain Ranch.
 
 ## Deception Pass State Park (`wadeceptionpass`)
 
@@ -83,10 +89,4 @@
 **Story** (41 words): Riverside State Park is a Washington state park located in Washington, USA. The park protects 9,194 acres of Okanagan dry forest along the Spokane and Little Spokane rivers. It came into being with various gifts of land in 1933 and 1934.
 
 **Why it matters** (20 words): The park protects Okanagan dry forest along the Spokane and Little Spokane rivers and serves as a popular recreation area.
-
-## Squak Mountain (`wasquakmountain`)
-
-**Story** (48 words): Squak Mountain is the second most westerly mountain of the Issaquah Alps mountain chain in Washington state. Squak Mountain State Park was formed in 1972 from an initial land grant of 590 acres, and has since expanded to 1,545 acres. Much of the watershed drains into Lake Sammamish.
-
-**Why it matters** (32 words): The mountain has been preserved from development due to the dangers posed by abandoned mines from historical coal mining. Much of it is protected by Squak Mountain State Park and regional corridors.
 

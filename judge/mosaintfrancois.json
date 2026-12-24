@@ -1,25 +1,25 @@
 {
  "verdict": "ok",
  "problems": [],
- "reason": "The provided texts accurately reflect the administrative information found in the source text regarding the Missouri state park system.",
+ "reason": "The provided texts accurately reflect the information found in the source document regarding the administration and statistics of the Missouri state park system.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Saint Francois State Park is located in Missouri, USA. The parks and historic sites in Missouri are administered by the Division of State Parks of the Missouri Department of Natural Resources.",
- "matters": "The parks system in Missouri includes numerous campsites, cabins, and a large network of trails.",
+ "story": "Saint Francois State Park is located in Missouri, USA. In Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources. As of 2026 the division manages a total of 93 parks and historic sites.",
+ "matters": "The parks system in Missouri includes approximately 3,500 campsites, 194 cabins, and 1,000 miles of trails, including the longest developed rails-to-trail project in the nation.",
  "id": "mosaintfrancois",
  "name": "Saint Francois State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 2061,
-  "candidatesTokenCount": 44,
-  "totalTokenCount": 2105,
+  "promptTokenCount": 2112,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 2160,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 2061
+    "tokenCount": 2112
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T13:14:44+00:00"
+ "at": "2026-12-24T14:42:36+00:00"
 }

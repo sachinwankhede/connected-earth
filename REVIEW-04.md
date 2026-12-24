@@ -50,9 +50,9 @@
 
 ## Fort Verde State Historic Park (`azfortverdestatehi`)
 
-**Story** (47 words): Fort Verde State Historic Park is located in the town of Camp Verde, Arizona, and attempts to preserve parts of the Apache Wars-era fort as it appeared in the 1880s. Established in 1970, the park covers ten acres and features historic structures like the commanding officer quarters.
+**Story** (32 words): Fort Verde State Historic Park is in the town of Camp Verde, Arizona. Established in 1970, the small park preserves parts of the Apache Wars-era fort as it appeared in the 1880s.
 
-**Why it matters** (24 words): The fort is significant as the best preserved and least altered of any military post associated with General Crook’s campaign against the northern Apaches.
+**Why it matters** (24 words): It is significant as the best preserved and least altered of any military post associated with General Crook’s 1872-73 campaign against the northern Apaches.
 
 ## Homolovi Ruins State Park (`azhomoloviruins`)
 
@@ -80,9 +80,9 @@
 
 ## Lyman Lake State Park (`azlymanlake`)
 
-**Story** (46 words): Lyman Lake State Park is located in Arizona, USA. Dedicated on July 1, 1961, it was made Arizona's first recreational State Park. The park contains Lyman Reservoir, which is the largest lake in the region and is fed by run-offs from Mount Baldy and Escudilla Mountain.
+**Story** (46 words): Lyman Lake State Park is located in Arizona, USA. It was officially dedicated on July 1, 1961, making it Arizona's first recreational State Park. The park features a reservoir on the Little Colorado River that is fed by run-offs from nearby Mount Baldy and Escudilla Mountain.
 
-**Why it matters** (22 words): The park provides a habitat for various species including Fremont cottonwood and leafy pondweed. Mallards eat leafy pondweed found in the area.
+**Why it matters** (33 words): The park provides a warm water reservoir containing largemouth bass, channel catfish, crappie, carp, and a few walleye. It is the largest lake in the region and attracts anglers, campers, and water skiers.
 
 ## McFarland State Historic Park (`azmcfarlandstatehi`)
 

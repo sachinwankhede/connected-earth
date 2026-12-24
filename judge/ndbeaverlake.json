@@ -1,10 +1,10 @@
 {
  "verdict": "ok",
  "problems": [],
- "reason": "The provided texts are accurate, supported by the source material, and written in a tone appropriate for children.",
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Beaver Lake State Park is a public recreation area located in Logan County, North Dakota. The state park occupies 273 acres of land on the western shore of Beaver Lake. Local residents promoted its creation to honor early settlers who lived on the shores of the lake.",
- "matters": "Dedication ceremonies for the park took place in July 1932. Later, in 1933, the water level of Beaver Lake was raised with the damming of Beaver Creek.",
+ "story": "Beaver Lake State Park is a public recreation area occupying 273 acres of land on the western shore of Beaver Lake in Logan County, North Dakota. The park was created to honor early settlers who lived on the shores of the lake, with dedication ceremonies taking place in July 1932.",
+ "matters": "The park honors the early settlers who lived on the shores of Beaver Lake and provides a public recreation area with a stone monument memorializing the work of the Works Progress Administration.",
  "id": "ndbeaverlake",
  "name": "Beaver Lake State Park",
  "model": "gemini-3.1-flash-lite",
@@ -21,5 +21,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T13:15:05+00:00"
+ "at": "2026-12-24T14:42:53+00:00"
 }
