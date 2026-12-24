@@ -1,0 +1,58 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "calocedrus",
+"sp": "5nqj9q9g",
+"xh": 0.1
+},
+{
+"id": "muntjac",
+"sp": "gbn9bztf",
+"xh": 0.65
+},
+{
+"id": "saola",
+"sp": "v75h7vxk",
+"xh": 0.89
+},
+{
+"badge": "Keystone predator",
+"desc": "Wikipedia confirms the bear in the park. It is mostly a plant eater but also eats insects, grubs and carrion and kills hoofed animals such as muntjac and serow.",
+"id": "bear",
+"sp": "tkwvskw5",
+"xh": 0.5
+}
+],
+"raw": [
+[
+"rain",
+"calocedrus",
+"r"
+],
+[
+"sun",
+"calocedrus",
+"r"
+],
+[
+"calocedrus",
+"decomp",
+"d"
+],
+[
+"bear",
+"decomp",
+"d"
+],
+[
+"muntjac",
+"decomp",
+"d"
+],
+[
+"ferns",
+"saola"
+]
+]
+}

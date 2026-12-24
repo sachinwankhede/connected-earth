@@ -1,0 +1,45 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "narrowleafmoun",
+"rc": 1,
+"sp": "bh8wjq39",
+"xh": 0.572
+}
+],
+"raw": [
+[
+"narrowleafmoun",
+"commoneasternb"
+],
+[
+"narrowleafmoun",
+"syrphidfly"
+],
+[
+"narrowleafmoun",
+"easternbluebir"
+],
+[
+"sun",
+"narrowleafmoun",
+"r"
+],
+[
+"rain",
+"narrowleafmoun",
+"r"
+],
+[
+"soil",
+"narrowleafmoun",
+"r"
+],
+[
+"narrowleafmoun",
+"decomp",
+"d"
+]
+]
+}

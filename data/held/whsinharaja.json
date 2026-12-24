@@ -1,0 +1,19 @@
+{
+"ev": {},
+"nodes": [
+{
+"badge": "Keystone predator",
+"desc": "The island apex predator, living in forests across Sri Lanka. It hunts monkeys and other mammals, and no larger carnivore competes with it.",
+"id": "leopard",
+"sp": "k6dwm5mh",
+"xh": 0.5
+}
+],
+"raw": [
+[
+"leopard",
+"decomp",
+"d"
+]
+]
+}

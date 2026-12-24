@@ -1,0 +1,30 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "octopus",
+"sp": "85wfsw3n",
+"xh": 0.08
+},
+{
+"id": "monkseal",
+"sp": "6knf3v8w",
+"xh": 0.52
+},
+{
+"id": "blacktip",
+"sp": "23vshg2x",
+"xh": 0.82
+}
+],
+"raw": [
+[
+"octopus",
+"monkseal"
+],
+[
+"mullet",
+"blacktip"
+]
+]
+}

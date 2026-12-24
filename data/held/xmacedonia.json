@@ -1,0 +1,45 @@
+{
+"ev": {
+"fox>bear": [
+"g",
+"Ursus arctos",
+"Vulpes vulpes"
+],
+"mouse>bear": [
+"g",
+"Ursus arctos",
+"Apodemus sylvaticus"
+]
+},
+"nodes": [
+{
+"desc": "Omnivore of the mountains. GloBI records show it eating rodents, foxes, grapes and maize.",
+"id": "bear",
+"sp": "kq84tk34",
+"xh": 0.65
+}
+],
+"raw": [
+[
+"vine",
+"bear"
+],
+[
+"maize",
+"bear"
+],
+[
+"mouse",
+"bear"
+],
+[
+"fox",
+"bear"
+],
+[
+"bear",
+"decomp",
+"d"
+]
+]
+}

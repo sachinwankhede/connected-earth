@@ -1,0 +1,21 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "python",
+"sp": "rcbpcsm6",
+"xh": 0.3
+}
+],
+"raw": [
+[
+"rat",
+"python"
+],
+[
+"python",
+"decomp",
+"d"
+]
+]
+}

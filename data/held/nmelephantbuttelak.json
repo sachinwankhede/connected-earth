@@ -1,0 +1,53 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "jaggededgesunf",
+"rc": 8,
+"sp": "ns6kgwck",
+"xh": 0.715
+}
+],
+"raw": [
+[
+"jaggededgesunf",
+"whitewingeddov"
+],
+[
+"jaggededgesunf",
+"housefinch"
+],
+[
+"jaggededgesunf",
+"whitecrownedsp"
+],
+[
+"jaggededgesunf",
+"rocksquirrel"
+],
+[
+"jaggededgesunf",
+"americancoot"
+],
+[
+"sun",
+"jaggededgesunf",
+"r"
+],
+[
+"rain",
+"jaggededgesunf",
+"r"
+],
+[
+"soil",
+"jaggededgesunf",
+"r"
+],
+[
+"jaggededgesunf",
+"decomp",
+"d"
+]
+]
+}

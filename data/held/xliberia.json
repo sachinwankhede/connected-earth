@@ -1,0 +1,26 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "maxwell",
+"sp": "v7wz5h9d",
+"xh": 0.29
+},
+{
+"desc": "A forest eagle whose most common prey is monkeys. It also takes duikers.",
+"id": "eagle",
+"sp": "sgtngh6r",
+"xh": 0.68
+}
+],
+"raw": [
+[
+"colobus",
+"eagle"
+],
+[
+"maxwell",
+"eagle"
+]
+]
+}

@@ -1,0 +1,18 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "A scavenging bird of the high Andes that glides over the park's highland zone and feeds on carrion.",
+"id": "condor",
+"sp": "cm82s3gs",
+"xh": 0.8
+}
+],
+"raw": [
+[
+"condor",
+"decomp",
+"d"
+]
+]
+}

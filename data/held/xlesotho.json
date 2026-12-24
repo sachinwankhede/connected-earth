@@ -1,0 +1,51 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "eland",
+"sp": "whczt858",
+"xh": 0.24
+},
+{
+"desc": "A rock-dwelling mammal that feeds on grasses and shrubs near its cliff shelters.",
+"id": "hyrax",
+"sp": "g7jwbzd7",
+"xh": 0.4
+},
+{
+"id": "skaap",
+"sp": "g7gzbpzp",
+"xh": 0.62
+}
+],
+"raw": [
+[
+"frog",
+"skaap"
+],
+[
+"skaap",
+"heron"
+],
+[
+"eland",
+"cape",
+"s"
+],
+[
+"eland",
+"decomp",
+"d"
+],
+[
+"hyrax",
+"decomp",
+"d"
+],
+[
+"skaap",
+"decomp",
+"d"
+]
+]
+}

@@ -1,0 +1,91 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "gorilla",
+"sp": "vx736s3q",
+"xh": 0.05
+},
+{
+"id": "colobus",
+"sp": "kwj27b95",
+"xh": 0.38
+},
+{
+"desc": "Eats leaves, bark and fruit, and spreads the seeds of many trees in its dung, shaping forest tree diversity.",
+"id": "elephant",
+"sp": "qw5dj6v4",
+"xh": 0.49
+},
+{
+"id": "squirrel",
+"sp": "x8wv62ds",
+"xh": 0.82
+},
+{
+"id": "praomys",
+"sp": "5v8j7kfn",
+"xh": 0.93
+},
+{
+"id": "genet",
+"sp": "g3bmrnfs",
+"xh": 0.2
+},
+{
+"id": "python",
+"sp": "cg4sdb92",
+"xh": 0.5
+},
+{
+"desc": "In African rainforests leopards mostly take duikers and primates, and also rodents and other mammals.",
+"id": "leopard",
+"sp": "fmgpgtdv",
+"xh": 0.3
+}
+],
+"raw": [
+[
+"ficus",
+"colobus"
+],
+[
+"ficus",
+"elephant"
+],
+[
+"myrianthus",
+"colobus"
+],
+[
+"aframomum",
+"gorilla"
+],
+[
+"praomys",
+"genet"
+],
+[
+"praomys",
+"python"
+],
+[
+"squirrel",
+"python"
+],
+[
+"colobus",
+"eagle"
+],
+[
+"leopard",
+"decomp",
+"d"
+],
+[
+"elephant",
+"decomp",
+"d"
+]
+]
+}

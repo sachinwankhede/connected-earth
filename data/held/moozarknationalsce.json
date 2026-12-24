@@ -1,0 +1,62 @@
+{
+"ev": {
+"americanbeaver>bobcat": [
+"cd",
+"Lynx rufus",
+"Castor canadensis"
+],
+"easterngraysqu>bobcat": [
+"cd",
+"Lynx rufus",
+"Sciurus carolinensis"
+],
+"whitefootedmou>bobcat": [
+"cd",
+"Lynx rufus",
+"Peromyscus leucopus"
+]
+},
+"nodes": [
+{
+"id": "bobcat",
+"rc": 1,
+"sp": "vftqvdzq",
+"xh": 0.5
+}
+],
+"raw": [
+[
+"northerncardin",
+"bobcat"
+],
+[
+"indigobunting",
+"bobcat"
+],
+[
+"whitetaileddee",
+"bobcat"
+],
+[
+"raccoon",
+"bobcat"
+],
+[
+"bobcat",
+"decomp",
+"d"
+],
+[
+"americanbeaver",
+"bobcat"
+],
+[
+"whitefootedmou",
+"bobcat"
+],
+[
+"easterngraysqu",
+"bobcat"
+]
+]
+}

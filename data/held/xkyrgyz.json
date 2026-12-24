@@ -5,6 +5,25 @@
 "id": "climate",
 "sp": "cold-dry-continental-climate",
 "xh": 0.6
+},
+{
+"desc": "Mountain goat of steep rocky slopes. Eats grasses and herbs, and in winter twigs and needles of trees such as spruce and juniper.",
+"ic": "elk",
+"id": "ibex",
+"sp": "2mq2rstg",
+"xh": 0.1
+},
+{
+"id": "snake",
+"sp": "wwg4fwg5",
+"xh": 0.5
+},
+{
+"badge": "Apex predator",
+"desc": "Elusive mountain cat. In the Tian Shan its main prey includes Siberian ibex and argali, and it also takes marmots and voles.",
+"id": "leopard",
+"sp": "bt475t88",
+"xh": 0.7
 }
 ],
 "raw": [
@@ -17,6 +36,50 @@
 "climate",
 "spruce",
 "r"
+],
+[
+"sparrow",
+"snake"
+],
+[
+"ibex",
+"wolf"
+],
+[
+"ibex",
+"leopard"
+],
+[
+"ibex",
+"crow",
+"s"
+],
+[
+"ibex",
+"decomp",
+"d"
+],
+[
+"snake",
+"decomp",
+"d"
+],
+[
+"leopard",
+"decomp",
+"d"
+],
+[
+"shelduck",
+"snake"
+],
+[
+"magpie",
+"snake"
+],
+[
+"snake",
+"wolf"
 ]
 ]
 }

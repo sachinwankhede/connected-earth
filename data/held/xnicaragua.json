@@ -1,0 +1,26 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "A sociable forager that eats fruit and small animals on the forest floor.",
+"id": "coati",
+"sp": "qvn3pfbh",
+"xh": 0.12
+}
+],
+"raw": [
+[
+"coati",
+"jaguar"
+],
+[
+"coati",
+"decomp",
+"d"
+],
+[
+"coati",
+"harpy"
+]
+]
+}

@@ -1,0 +1,37 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "paca",
+"sp": "6z2rmt3p",
+"xh": 0.25
+}
+],
+"raw": [
+[
+"palm",
+"paca"
+],
+[
+"cissus",
+"paca"
+],
+[
+"paca",
+"ocelot"
+],
+[
+"paca",
+"jaguar"
+],
+[
+"paca",
+"puma"
+],
+[
+"paca",
+"decomp",
+"d"
+]
+]
+}

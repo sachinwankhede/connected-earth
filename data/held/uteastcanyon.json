@@ -1,0 +1,141 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "hookersonion",
+"rc": 2,
+"sp": "kp8vm5p7",
+"xh": 0.572
+},
+{
+"id": "muttonbluegras",
+"rc": 1,
+"sp": "f6mjm225",
+"xh": 0.715
+},
+{
+"id": "monarchbutterf",
+"rc": 3,
+"sp": "wzp7x2b4",
+"xh": 0.428
+},
+{
+"id": "mountaincotton",
+"rc": 3,
+"sp": "h52tgvts",
+"xh": 0.572
+}
+],
+"raw": [
+[
+"hookersonion",
+"mallard"
+],
+[
+"muttonbluegras",
+"mallard"
+],
+[
+"muttonbluegras",
+"canadagoose"
+],
+[
+"bigsagebrush",
+"mountaincotton"
+],
+[
+"foxtailbarley",
+"mountaincotton"
+],
+[
+"muttonbluegras",
+"mountaincotton"
+],
+[
+"muttonbluegras",
+"americanredsqu"
+],
+[
+"bigsagebrush",
+"monarchbutterf"
+],
+[
+"greatmullein",
+"monarchbutterf"
+],
+[
+"hookersonion",
+"monarchbutterf"
+],
+[
+"carpetvervain",
+"monarchbutterf"
+],
+[
+"muttonbluegras",
+"muledeer"
+],
+[
+"muttonbluegras",
+"blackbilledmag"
+],
+[
+"muttonbluegras",
+"americanrobin"
+],
+[
+"monarchbutterf",
+"americanrobin"
+],
+[
+"sun",
+"hookersonion",
+"r"
+],
+[
+"rain",
+"hookersonion",
+"r"
+],
+[
+"soil",
+"hookersonion",
+"r"
+],
+[
+"sun",
+"muttonbluegras",
+"r"
+],
+[
+"rain",
+"muttonbluegras",
+"r"
+],
+[
+"soil",
+"muttonbluegras",
+"r"
+],
+[
+"hookersonion",
+"decomp",
+"d"
+],
+[
+"muttonbluegras",
+"decomp",
+"d"
+],
+[
+"mountaincotton",
+"decomp",
+"d"
+],
+[
+"monarchbutterf",
+"decomp",
+"d"
+]
+]
+}

@@ -1,0 +1,45 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "typha",
+"sp": "t969nxzx",
+"xh": 0.5
+},
+{
+"id": "barbel",
+"sp": "gzjxstc8",
+"xh": 0.7
+},
+{
+"id": "heron",
+"sp": "88kkh9sb",
+"xh": 0.7
+}
+],
+"raw": [
+[
+"sun",
+"typha",
+"r"
+],
+[
+"flood",
+"typha",
+"r"
+],
+[
+"typha",
+"decomp",
+"d"
+],
+[
+"barbel",
+"cormorant"
+],
+[
+"barbel",
+"heron"
+]
+]
+}

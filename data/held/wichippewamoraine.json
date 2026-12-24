@@ -1,0 +1,41 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "arrowwood",
+"rc": 10,
+"sp": "594wcxw9",
+"xh": 0.142
+}
+],
+"raw": [
+[
+"arrowwood",
+"whitefootedmou"
+],
+[
+"arrowwood",
+"whitetaileddee"
+],
+[
+"sun",
+"arrowwood",
+"r"
+],
+[
+"rain",
+"arrowwood",
+"r"
+],
+[
+"soil",
+"arrowwood",
+"r"
+],
+[
+"arrowwood",
+"decomp",
+"d"
+]
+]
+}

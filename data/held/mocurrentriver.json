@@ -1,0 +1,109 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "purplepoppymal",
+"rc": 5,
+"sp": "557ktgjx",
+"xh": 0.142
+},
+{
+"id": "verbenacanaden",
+"rc": 3,
+"sp": "tjk3h263",
+"xh": 0.285
+},
+{
+"id": "dottedleaftier",
+"rc": 4,
+"sp": "5xdsz5d2",
+"xh": 0.393
+},
+{
+"id": "bobcat",
+"rc": 1,
+"sp": "vftqvdzq",
+"xh": 0.5
+}
+],
+"raw": [
+[
+"verbenacanaden",
+"northerncardin"
+],
+[
+"purplepoppymal",
+"dottedleaftier"
+],
+[
+"purplepoppymal",
+"westernhoneybe"
+],
+[
+"verbenacanaden",
+"westernhoneybe"
+],
+[
+"northerncardin",
+"bobcat"
+],
+[
+"groundhog",
+"bobcat"
+],
+[
+"raccoon",
+"bobcat"
+],
+[
+"sun",
+"purplepoppymal",
+"r"
+],
+[
+"rain",
+"purplepoppymal",
+"r"
+],
+[
+"soil",
+"purplepoppymal",
+"r"
+],
+[
+"sun",
+"verbenacanaden",
+"r"
+],
+[
+"rain",
+"verbenacanaden",
+"r"
+],
+[
+"soil",
+"verbenacanaden",
+"r"
+],
+[
+"purplepoppymal",
+"decomp",
+"d"
+],
+[
+"verbenacanaden",
+"decomp",
+"d"
+],
+[
+"dottedleaftier",
+"decomp",
+"d"
+],
+[
+"bobcat",
+"decomp",
+"d"
+]
+]
+}

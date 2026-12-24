@@ -5,6 +5,12 @@
 "id": "current",
 "sp": "cold-nutrient-rich-current",
 "xh": 0.35
+},
+{
+"desc": "Seen around the Falklands and recorded hunting seals and sea lions.",
+"id": "orca",
+"sp": "w8spc5mp",
+"xh": 0.7
 }
 ],
 "raw": [
@@ -12,6 +18,10 @@
 "current",
 "kelp",
 "r"
+],
+[
+"elephant",
+"orca"
 ]
 ]
 }

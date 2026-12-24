@@ -1,0 +1,31 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "algarrobo",
+"sp": "vxcmzsv8",
+"xh": 0.2
+}
+],
+"raw": [
+[
+"sun",
+"algarrobo",
+"r"
+],
+[
+"soil",
+"algarrobo",
+"r"
+],
+[
+"algarrobo",
+"parrot"
+],
+[
+"algarrobo",
+"decomp",
+"d"
+]
+]
+}

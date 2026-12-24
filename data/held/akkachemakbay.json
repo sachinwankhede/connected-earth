@@ -1,0 +1,111 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "arcticblackber",
+"rc": 7,
+"sp": "3r5d42tj",
+"xh": 0.858
+},
+{
+"id": "yellowheadbumb",
+"rc": 9,
+"sp": "3hf8gz4k",
+"xh": 0.285
+},
+{
+"id": "fuzzyhornedbum",
+"rc": 18,
+"sp": "jkbfrtvb",
+"xh": 0.715
+}
+],
+"raw": [
+[
+"salmonberry",
+"yellowheadbumb"
+],
+[
+"arcticblackber",
+"yellowheadbumb"
+],
+[
+"woollygeranium",
+"yellowheadbumb"
+],
+[
+"nootkalupine",
+"yellowheadbumb"
+],
+[
+"bogbilberry",
+"yellowheadbumb"
+],
+[
+"westerncolumbi",
+"yellowheadbumb"
+],
+[
+"salmonberry",
+"fuzzyhornedbum"
+],
+[
+"arcticblackber",
+"fuzzyhornedbum"
+],
+[
+"woollygeranium",
+"fuzzyhornedbum"
+],
+[
+"nootkalupine",
+"fuzzyhornedbum"
+],
+[
+"bogbilberry",
+"fuzzyhornedbum"
+],
+[
+"westerncolumbi",
+"fuzzyhornedbum"
+],
+[
+"arcticblackber",
+"commonraven"
+],
+[
+"arcticblackber",
+"hermitthrush"
+],
+[
+"sun",
+"arcticblackber",
+"r"
+],
+[
+"rain",
+"arcticblackber",
+"r"
+],
+[
+"soil",
+"arcticblackber",
+"r"
+],
+[
+"arcticblackber",
+"decomp",
+"d"
+],
+[
+"yellowheadbumb",
+"decomp",
+"d"
+],
+[
+"fuzzyhornedbum",
+"decomp",
+"d"
+]
+]
+}

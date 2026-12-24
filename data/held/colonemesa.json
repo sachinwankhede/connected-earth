@@ -1,0 +1,22 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "migratorygrass",
+"rc": 3,
+"sp": "4g68nw6q",
+"xh": 0.446
+}
+],
+"raw": [
+[
+"hungarianbrome",
+"migratorygrass"
+],
+[
+"migratorygrass",
+"decomp",
+"d"
+]
+]
+}

@@ -1,0 +1,124 @@
+{
+"ev": {
+"hippo>croc": [
+"ga",
+"Crocodylus niloticus",
+"Hippopotamus amphibius"
+],
+"hippo>lion": [
+"ga",
+"Panthera leo",
+"Hippopotamus amphibius"
+],
+"hippo>vulture": [
+"ga",
+"Necrosyrtes monachus",
+"Hippopotamus amphibius"
+]
+},
+"nodes": [
+{
+"desc": "Spends the day in water and grazes grasses on land at night; it lives in the Sudd shallows.",
+"id": "hippo",
+"sp": "2nrdg2qm",
+"xh": 0.59
+},
+{
+"desc": "A common fish of the Sudd that feeds largely on algae and plant material, and is prey for many larger animals.",
+"id": "tilapia",
+"sp": "nzhpt5dn",
+"xh": 0.76
+},
+{
+"id": "lungfish",
+"sp": "j88stznr",
+"xh": 0.1
+},
+{
+"id": "tigerfish",
+"sp": "884d64xk",
+"xh": 0.26
+},
+{
+"id": "shoebill",
+"sp": "w9bkwqj3",
+"xh": 0.42
+},
+{
+"desc": "A large fish-eating waterbird that uses the Sudd and its channels.",
+"id": "pelican",
+"sp": "npxr4r36",
+"xh": 0.58
+},
+{
+"desc": "A fish-eating eagle of African lakes and rivers that takes fish from the surface of open water.",
+"id": "fisheagle",
+"sp": "dqjwpmsv",
+"xh": 0.74
+},
+{
+"desc": "A top predator of South Sudan savannas that hunts grazing antelope such as kob and tiang.",
+"id": "lion",
+"no": [
+"badge"
+],
+"sp": "39352p6f",
+"xh": 0.7
+}
+],
+"raw": [
+[
+"phyto",
+"tilapia"
+],
+[
+"tilapia",
+"lungfish"
+],
+[
+"lungfish",
+"shoebill"
+],
+[
+"tilapia",
+"tigerfish"
+],
+[
+"tilapia",
+"pelican"
+],
+[
+"tilapia",
+"fisheagle"
+],
+[
+"tilapia",
+"croc"
+],
+[
+"tigerfish",
+"croc"
+],
+[
+"kob",
+"lion"
+],
+[
+"hippo",
+"vulture",
+"s"
+],
+[
+"hippo",
+"croc"
+],
+[
+"lechwe",
+"lion"
+],
+[
+"hippo",
+"lion"
+]
+]
+}

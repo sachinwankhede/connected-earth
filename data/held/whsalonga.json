@@ -1,0 +1,49 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Eats bark, leaves and many kinds of fruit, and spreads large seeds far from the parent tree. Hunting is the main threat in Salonga.",
+"id": "elephant",
+"sp": "qw5dj6v4",
+"xh": 0.05
+},
+{
+"desc": "Takes monkeys and duikers. Leopards are among the few predators of bonobos and sitatunga.",
+"id": "leopard",
+"sp": "bxcf25g3",
+"xh": 0.3
+}
+],
+"raw": [
+[
+"bonobo",
+"leopard"
+],
+[
+"marantaceae",
+"elephant"
+],
+[
+"fig",
+"elephant"
+],
+[
+"sitatunga",
+"leopard"
+],
+[
+"mangabey",
+"leopard"
+],
+[
+"elephant",
+"decomp",
+"d"
+],
+[
+"leopard",
+"decomp",
+"d"
+]
+]
+}

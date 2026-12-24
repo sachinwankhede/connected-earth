@@ -1,0 +1,42 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "mahogany",
+"sp": "dgm6vsvz",
+"xh": 0.27
+},
+{
+"desc": "A Pacific fruit tree grown by islanders for centuries; bats are recorded eating its fruit.",
+"id": "breadfruit",
+"sp": "4qdc5t87",
+"xh": 0.62
+}
+],
+"raw": [
+[
+"sun",
+"mahogany",
+"r"
+],
+[
+"mahogany",
+"decomp",
+"d"
+],
+[
+"sun",
+"breadfruit",
+"r"
+],
+[
+"breadfruit",
+"decomp",
+"d"
+],
+[
+"breadfruit",
+"flyingfox"
+]
+]
+}

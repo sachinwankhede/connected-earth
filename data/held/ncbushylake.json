@@ -1,0 +1,99 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "sassafras",
+"rc": 2,
+"sp": "gpscrcs8",
+"xh": 0.428
+},
+{
+"id": "grayfox",
+"rc": 1,
+"sp": "p5m7kkks",
+"xh": 0.672
+},
+{
+"id": "cottonmouth",
+"rc": 1,
+"sp": "4w7srxkd",
+"xh": 0.844
+}
+],
+"raw": [
+[
+"sassafras",
+"northerncardin"
+],
+[
+"sassafras",
+"easterntowhee"
+],
+[
+"sassafras",
+"tuftedtitmouse"
+],
+[
+"sassafras",
+"redbelliedwood"
+],
+[
+"dwarfpostoak",
+"grayfox"
+],
+[
+"catesbysoak",
+"grayfox"
+],
+[
+"smoothwinterbe",
+"grayfox"
+],
+[
+"creepingbluebe",
+"grayfox"
+],
+[
+"sassafras",
+"grayfox"
+],
+[
+"northerncardin",
+"cottonmouth"
+],
+[
+"sassafras",
+"blackbear"
+],
+[
+"sun",
+"sassafras",
+"r"
+],
+[
+"rain",
+"sassafras",
+"r"
+],
+[
+"soil",
+"sassafras",
+"r"
+],
+[
+"sassafras",
+"decomp",
+"d"
+],
+[
+"grayfox",
+"decomp",
+"d"
+],
+[
+"cottonmouth",
+"decomp",
+"d"
+]
+]
+}

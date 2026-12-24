@@ -1,0 +1,22 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "granulateambro",
+"rc": 6,
+"sp": "5d5tn2wb",
+"xh": 0.5
+}
+],
+"raw": [
+[
+"shumardoak",
+"granulateambro"
+],
+[
+"granulateambro",
+"decomp",
+"d"
+]
+]
+}

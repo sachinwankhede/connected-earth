@@ -1,0 +1,174 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "broadleafmilkw",
+"rc": 34,
+"sp": "f2qj7ks5",
+"xh": 0.142
+},
+{
+"id": "candelabrumcac",
+"rc": 13,
+"sp": "qjmjnfh5",
+"xh": 0.572
+},
+{
+"id": "antelopesage",
+"rc": 10,
+"sp": "bcdghbzm",
+"xh": 0.858
+},
+{
+"id": "pronghorn",
+"rc": 3,
+"sp": "r3kp6gx7",
+"xh": 0.787
+},
+{
+"id": "northernmockin",
+"rc": 68,
+"sp": "9zh5dmqw",
+"xh": 0.715
+},
+{
+"id": "bobcat",
+"rc": 1,
+"sp": "vftqvdzq",
+"xh": 0.5
+}
+],
+"raw": [
+[
+"candelabrumcac",
+"mourningdove"
+],
+[
+"antelopesage",
+"mourningdove"
+],
+[
+"broadleafmilkw",
+"checkeredmelon"
+],
+[
+"classenscactus",
+"pronghorn"
+],
+[
+"candelabrumcac",
+"pronghorn"
+],
+[
+"rockymountainz",
+"pronghorn"
+],
+[
+"antelopesage",
+"hornedlark"
+],
+[
+"broadleafmilkw",
+"northernmockin"
+],
+[
+"classenscactus",
+"northernmockin"
+],
+[
+"candelabrumcac",
+"northernmockin"
+],
+[
+"rockymountainz",
+"northernmockin"
+],
+[
+"antelopesage",
+"northernmockin"
+],
+[
+"mourningdove",
+"bobcat"
+],
+[
+"pronghorn",
+"bobcat"
+],
+[
+"sun",
+"broadleafmilkw",
+"r"
+],
+[
+"rain",
+"broadleafmilkw",
+"r"
+],
+[
+"soil",
+"broadleafmilkw",
+"r"
+],
+[
+"sun",
+"candelabrumcac",
+"r"
+],
+[
+"rain",
+"candelabrumcac",
+"r"
+],
+[
+"soil",
+"candelabrumcac",
+"r"
+],
+[
+"sun",
+"antelopesage",
+"r"
+],
+[
+"rain",
+"antelopesage",
+"r"
+],
+[
+"soil",
+"antelopesage",
+"r"
+],
+[
+"broadleafmilkw",
+"decomp",
+"d"
+],
+[
+"candelabrumcac",
+"decomp",
+"d"
+],
+[
+"antelopesage",
+"decomp",
+"d"
+],
+[
+"pronghorn",
+"decomp",
+"d"
+],
+[
+"northernmockin",
+"decomp",
+"d"
+],
+[
+"bobcat",
+"decomp",
+"d"
+]
+]
+}

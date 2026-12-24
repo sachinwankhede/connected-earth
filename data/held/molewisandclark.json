@@ -1,0 +1,320 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "groundivy",
+"rc": 2,
+"sp": "b9hqvx6b",
+"xh": 0.142
+},
+{
+"id": "virginiacreepe",
+"rc": 2,
+"sp": "qmw4v447",
+"xh": 0.285
+},
+{
+"id": "ribwortplantai",
+"rc": 2,
+"sp": "gspbd7hs",
+"xh": 0.428
+},
+{
+"id": "wildbluephlox",
+"rc": 1,
+"sp": "dnzjt764",
+"xh": 0.572
+},
+{
+"id": "blackraspberry",
+"rc": 1,
+"sp": "ms2pf28b",
+"xh": 0.715
+},
+{
+"id": "rumcherry",
+"rc": 1,
+"sp": "h98zbjb7",
+"xh": 0.858
+},
+{
+"id": "housemouse",
+"rc": 1,
+"sp": "x4vd8qzv",
+"xh": 0.876
+},
+{
+"id": "sun",
+"sp": "sunlight",
+"xh": 0.12
+},
+{
+"id": "rain",
+"sp": "rainfall",
+"xh": 0.34
+}
+],
+"raw": [
+[
+"groundivy",
+"northerncardin"
+],
+[
+"virginiacreepe",
+"northerncardin"
+],
+[
+"ribwortplantai",
+"northerncardin"
+],
+[
+"blackraspberry",
+"northerncardin"
+],
+[
+"rumcherry",
+"northerncardin"
+],
+[
+"blackraspberry",
+"blackcappedchi"
+],
+[
+"rumcherry",
+"blackcappedchi"
+],
+[
+"groundivy",
+"housesparrow"
+],
+[
+"virginiacreepe",
+"housesparrow"
+],
+[
+"ribwortplantai",
+"housesparrow"
+],
+[
+"blackraspberry",
+"housesparrow"
+],
+[
+"rumcherry",
+"housesparrow"
+],
+[
+"groundivy",
+"mourningdove"
+],
+[
+"groundivy",
+"eurasiancollar"
+],
+[
+"virginiacreepe",
+"eurasiancollar"
+],
+[
+"ribwortplantai",
+"eurasiancollar"
+],
+[
+"wildbluephlox",
+"eurasiancollar"
+],
+[
+"blackraspberry",
+"eurasiancollar"
+],
+[
+"rumcherry",
+"eurasiancollar"
+],
+[
+"groundivy",
+"bumblebee"
+],
+[
+"ribwortplantai",
+"bumblebee"
+],
+[
+"blackraspberry",
+"bumblebee"
+],
+[
+"rumcherry",
+"bumblebee"
+],
+[
+"virginiacreepe",
+"easterncottont"
+],
+[
+"ribwortplantai",
+"easterncottont"
+],
+[
+"blackraspberry",
+"easterncottont"
+],
+[
+"rumcherry",
+"easterncottont"
+],
+[
+"blackraspberry",
+"housemouse"
+],
+[
+"rumcherry",
+"housemouse"
+],
+[
+"groundivy",
+"europeanstarli"
+],
+[
+"ribwortplantai",
+"europeanstarli"
+],
+[
+"wildbluephlox",
+"europeanstarli"
+],
+[
+"blackraspberry",
+"europeanstarli"
+],
+[
+"rumcherry",
+"europeanstarli"
+],
+[
+"sun",
+"groundivy",
+"r"
+],
+[
+"rain",
+"groundivy",
+"r"
+],
+[
+"soil",
+"groundivy",
+"r"
+],
+[
+"sun",
+"virginiacreepe",
+"r"
+],
+[
+"rain",
+"virginiacreepe",
+"r"
+],
+[
+"soil",
+"virginiacreepe",
+"r"
+],
+[
+"sun",
+"ribwortplantai",
+"r"
+],
+[
+"rain",
+"ribwortplantai",
+"r"
+],
+[
+"soil",
+"ribwortplantai",
+"r"
+],
+[
+"sun",
+"wildbluephlox",
+"r"
+],
+[
+"rain",
+"wildbluephlox",
+"r"
+],
+[
+"soil",
+"wildbluephlox",
+"r"
+],
+[
+"sun",
+"blackraspberry",
+"r"
+],
+[
+"rain",
+"blackraspberry",
+"r"
+],
+[
+"soil",
+"blackraspberry",
+"r"
+],
+[
+"sun",
+"rumcherry",
+"r"
+],
+[
+"rain",
+"rumcherry",
+"r"
+],
+[
+"soil",
+"rumcherry",
+"r"
+],
+[
+"groundivy",
+"decomp",
+"d"
+],
+[
+"virginiacreepe",
+"decomp",
+"d"
+],
+[
+"ribwortplantai",
+"decomp",
+"d"
+],
+[
+"wildbluephlox",
+"decomp",
+"d"
+],
+[
+"blackraspberry",
+"decomp",
+"d"
+],
+[
+"rumcherry",
+"decomp",
+"d"
+],
+[
+"housemouse",
+"decomp",
+"d"
+]
+]
+}

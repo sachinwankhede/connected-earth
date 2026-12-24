@@ -1,0 +1,91 @@
+{
+"ev": {
+"seagrass>parrotfish": [
+"g",
+"Sparisoma viride",
+"Thalassia testudinum"
+]
+},
+"nodes": [
+{
+"desc": "Seagrass meadows shelter young fish and many small invertebrates. Turtles, parrotfish and sea urchins graze them, and dead leaves become detritus.",
+"id": "seagrass",
+"sp": "hwh5k8wp",
+"xh": 0.15
+},
+{
+"id": "scrub",
+"sp": "3j4xtcvq",
+"xh": 0.85
+},
+{
+"id": "conch",
+"sp": "zpfx83tr",
+"xh": 0.55
+},
+{
+"desc": "A large shark that preys on adult green turtles, among other prey.",
+"id": "tiger",
+"sp": "zmmj779f",
+"xh": 0.7
+}
+],
+"raw": [
+[
+"sun",
+"seagrass",
+"r"
+],
+[
+"sun",
+"scrub",
+"r"
+],
+[
+"seagrass",
+"turtle"
+],
+[
+"seagrass",
+"parrotfish"
+],
+[
+"scrub",
+"pigeon"
+],
+[
+"conch",
+"lobster"
+],
+[
+"turtle",
+"tiger"
+],
+[
+"conch",
+"grouper"
+],
+[
+"conch",
+"tiger"
+],
+[
+"parrotfish",
+"tiger"
+],
+[
+"grouper",
+"tiger"
+],
+[
+"seagrass",
+"decomp",
+"d"
+],
+[
+"tiger",
+"decomp",
+"d"
+]
+]
+}

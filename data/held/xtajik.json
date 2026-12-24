@@ -1,0 +1,53 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "A cliff-dwelling goat of steep, rocky ground above the tree line. It eats alpine grasses and herbs, and twigs in winter.",
+"id": "ibex",
+"sp": "2mq2rstg",
+"xh": 0.2
+},
+{
+"desc": "Wikipedia calls Himalayan wolves the main predator of argali, taking animals of any age, especially in deep winter snow.",
+"id": "wolf",
+"sp": "33g3nxxc",
+"xh": 0.45
+}
+],
+"raw": [
+[
+"ibex",
+"leopard"
+],
+[
+"ibex",
+"wolf"
+],
+[
+"marmot",
+"wolf"
+],
+[
+"ibex",
+"vulture",
+"s"
+],
+[
+"ibex",
+"decomp",
+"d"
+],
+[
+"lark",
+"wolf"
+],
+[
+"stoat",
+"wolf"
+],
+[
+"chough",
+"wolf"
+]
+]
+}

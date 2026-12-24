@@ -1,0 +1,18 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "The main predator of the mountain nyala, living in the Harenna Forest and surrounding woodland.",
+"id": "leopard",
+"sp": "fmgpgtdv",
+"xh": 0.5
+}
+],
+"raw": [
+[
+"leopard",
+"decomp",
+"d"
+]
+]
+}

@@ -1,0 +1,86 @@
+{
+"ev": {
+"hippo>palmvulture": [
+"g",
+"Gypohierax angolensis",
+"Hippopotamus amphibius"
+]
+},
+"nodes": [
+{
+"desc": "Coastal fish that grazes algae and detritus on mud and sand, a staple prey of inshore dolphins.",
+"id": "mullet",
+"sp": "5wdbndg8",
+"xh": 0.34
+},
+{
+"badge": "Keystone grazer",
+"desc": "Adults graze mainly seagrasses and algae. Tiger sharks are their main predator.",
+"id": "turtle",
+"sp": "ts9g3j79",
+"xh": 0.5
+},
+{
+"desc": "Rests in water and comes ashore at night to graze grass. Its carcasses feed vultures.",
+"id": "hippo",
+"sp": "2nrdg2qm",
+"xh": 0.82
+},
+{
+"desc": "Small scavenging vulture; GloBI records it feeding on hippo carcasses.",
+"id": "hooded",
+"sp": "tpf4sfcw",
+"xh": 0.9
+},
+{
+"badge": "Apex predator",
+"desc": "Main predator of adult green turtles, often hunting near nesting beaches.",
+"id": "tiger",
+"sp": "zmmj779f",
+"xh": 0.5
+}
+],
+"raw": [
+[
+"mullet",
+"osprey"
+],
+[
+"zoop",
+"mullet"
+],
+[
+"hippo",
+"hooded",
+"s"
+],
+[
+"hippo",
+"palmvulture",
+"s"
+],
+[
+"turtle",
+"tiger"
+],
+[
+"mullet",
+"tiger"
+],
+[
+"turtle",
+"hooded",
+"s"
+],
+[
+"mullet",
+"decomp",
+"d"
+],
+[
+"tiger",
+"decomp",
+"d"
+]
+]
+}

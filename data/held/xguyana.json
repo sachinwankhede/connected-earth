@@ -1,0 +1,47 @@
+{
+"ev": {
+"otter>jaguar": [
+"ga",
+"Panthera onca",
+"Pteronura brasiliensis"
+]
+},
+"nodes": [
+{
+"desc": "Hunts mostly fish, especially characins and catfish, in clear rivers of the Guianas and Amazon. Its numbers reflect river health.",
+"id": "otter",
+"sp": "vc6v45p8",
+"xh": 0.78
+},
+{
+"desc": "Top cat of the Americas, found in Guyana's forests and riverbanks. Takes capybara, peccaries, caiman and other prey as available.",
+"id": "jaguar",
+"sp": "4gjjzxz8",
+"xh": 0.5
+},
+{
+"desc": "Largest predator of the Amazon basin, living in rivers and swamps of southern Guyana. Eats fish including piranhas, and mammals.",
+"id": "caiman",
+"sp": "57b5gm44",
+"xh": 0.8
+}
+],
+"raw": [
+[
+"tapir",
+"jaguar"
+],
+[
+"agouti",
+"jaguar"
+],
+[
+"caiman",
+"jaguar"
+],
+[
+"otter",
+"jaguar"
+]
+]
+}

@@ -1,0 +1,23 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "A bamboo belt grows on the volcano slopes at roughly 2,300 to 2,600 m. Gorillas move into it when fresh shoots appear.",
+"id": "bamboo",
+"sp": "p6sjgbkj",
+"xh": 0.3
+}
+],
+"raw": [
+[
+"volcsoil",
+"bamboo",
+"r"
+],
+[
+"bamboo",
+"decomp",
+"d"
+]
+]
+}
