@@ -1,5 +1,11 @@
 # REVIEW-31.md
 
+## South Higgins Lake State Park (`misouthhigginslake`)
+
+**Story** (37 words): South Higgins Lake State Park is a public recreation area covering 1,364 acres in Michigan, USA. Opened in 1927, it features a mixed pine, oak and maple forest surrounding Marl Lake and portions of the Cut River.
+
+**Why it matters** (30 words): The park occupies one mile of shoreline on Higgins Lake and entirely surrounds Marl Lake, offering habitat for bird species that include nesting bald eagles, migratory loons, kingfisher and turkey.
+
 ## Mississippi River Floodplain (`mississippi`)
 
 **Story** (35 words): The Mississippi River Floodplain is located in the St. Louis region, across Missouri and Illinois. It features lakes and wetlands along the river corridor. Wildlife found here include the canvasback duck, white-tailed deer, and muskrat.
@@ -83,10 +89,4 @@
 **Story** (41 words): Frontenac State Park is a state park of Minnesota, United States, on the Mississippi River. The centerpiece of the park is a steep limestone bluff overlooking Lake Pepin. The park is notable both for its history and for its birdwatching opportunities.
 
 **Why it matters** (21 words): The park is located on the Mississippi Flyway and has been known for birdwatching since 1900, with 260 bird species sighted.
-
-## George H. Crosby Manitou State Park (`mngeorgehcrosbyman`)
-
-**Story** (38 words): George H. Crosby Manitou State Park is located in Minnesota, US. It covers 3,320 acres of land donated by George H. Crosby in 1955. The park is situated on the Manitou River and was intentionally left largely undeveloped.
-
-**Why it matters** (24 words): The park contains many undisturbed miles of fir, cedar, spruce, and northern hardwoods. It was the first backpacking campground in the state of Minnesota.
 

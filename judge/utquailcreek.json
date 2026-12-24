@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the Wikipedia section of the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Quail Creek State Park is located in Utah, United States, within Hurricane. Completed in 1985, it features a 600-acre reservoir with a maximum depth reaching up to 120 feet. Two dams form the reservoir, which is fed by water diverted from the Virgin River.",
+ "matters": "The reservoir is cold enough to sustain stocked rainbow trout, bullhead catfish, and crappie, while largemouth bass and bluegill thrive in the warmer, upper layers.",
+ "id": "utquailcreek",
+ "name": "Quail Creek State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2518,
+  "candidatesTokenCount": 50,
+  "totalTokenCount": 2568,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2518
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T23:01:03+00:00"
+}

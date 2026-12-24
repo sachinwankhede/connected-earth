@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate to the source and appropriate for the target audience.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Little Missouri National Grassland is a National Grassland located in western North Dakota, United States. At 1,028,051 acres, it is the largest grassland in the country. A predominant feature of the grassland is colorful and beautiful badlands.",
+ "matters": "The grassland includes threatened and endangered species that face potential long term negative impacts from oil and gas exploration, extraction, and distribution in the region.",
+ "id": "uslittlemissourinational",
+ "name": "Little Missouri National Grassland",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2303,
+  "candidatesTokenCount": 30,
+  "totalTokenCount": 2333,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2303
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T22:59:44+00:00"
+}

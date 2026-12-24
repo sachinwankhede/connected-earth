@@ -12,11 +12,23 @@
 
 **Why it matters** (30 words): It straddles the divide between the Great Basin and the Colorado River, providing habitats that range from sparse desert plants at lower elevations to aspen and conifers at higher elevations.
 
+## Don Edwards San Francisco Bay National Wildlife Refuge (`usdonedwardssanfrancisco`)
+
+**Story** (50 words): Don Edwards San Francisco Bay National Wildlife Refuge is located in California, USA, in the southern part of San Francisco Bay. Founded in 1974, it spans 30,000 acres of open bay, salt pond, salt marsh, mudflat, upland, and vernal pool habitats. It hosts over 280 species of birds each year.
+
+**Why it matters** (38 words): The refuge is located along the Pacific Flyway, where millions of shorebirds and waterfowl stop to refuel during migration. It also provides critical habitat to resident species like the endangered California clapper rail and salt marsh harvest mouse.
+
 ## Ebey's Landing National Historical Reserve (`usebeyslandingnationalhi`)
 
 **Story** (47 words): Ebey's Landing National Historical Reserve is a rural historic district on Whidbey Island in the Puget Sound, Washington, United States. Authorized on November 10, 1978, it spans 209.06 acres of federally owned property. The reserve preserves historic farms still under cultivation in the prairies of Whidbey Island.
 
 **Why it matters** (35 words): The reserve is part of the National Park Service and includes the Admiralty Inlet Natural Area Preserve, Fort Casey State Park, Fort Ebey State Park, and a section of the Pacific Northwest National Scenic Trail.
+
+## Edwin B. Forsythe National Wildlife Refuge (`usedwinbforsythenational`)
+
+**Story** (37 words): The Edwin B. Forsythe National Wildlife Refuge is located in southern and south-central New Jersey along the Atlantic coast. Created in 1984, it protects more than 40,000 acres of southern New Jersey coastal habitats and tidal wetlands.
+
+**Why it matters** (24 words): The refuge is located along most active flight paths of the Atlantic Flyway and provides vital habitat for migratory water birds and beach-nesting birds.
 
 ## Effigy Mounds National Monument (`useffigymoundsnationalmo`)
 
@@ -35,6 +47,12 @@
 **Story** (37 words): The Finger Lakes National Forest is the only National Forest in New York and encompasses 16,259 acres of Seneca and Schuyler counties. It has over 30 miles of interconnecting trails that traverse gorges, ravines, pastures, and woodlands.
 
 **Why it matters** (20 words): It is an administrative unit of the Green Mountain National Forest and includes the preservation of historic and archaeological sites.
+
+## Fish Springs National Wildlife Refuge (`usfishspringsnationalwil`)
+
+**Story** (46 words): Fish Springs National Wildlife Refuge is at the southern end of the Great Salt Lake Desert, part of the Great Basin in Juab County, Utah, United States. Serving as an oasis in the Great Basin Desert, it shelters fish, migratory birds, deer, coyotes, pronghorn, and cougars.
+
+**Why it matters** (22 words): The reserve features natural springs that feed wetlands, with fish left over from ancient Lake Bonneville which receded about 14,000 years ago.
 
 ## Florissant Fossil Beds National Monument (`usflorissantfossilbedsna`)
 
@@ -71,22 +89,4 @@
 **Story** (55 words): Gateway Arch National Park is a national park of the United States located in St. Louis, Missouri. It is the smallest national park in the United States at 91 acres, and it is maintained by the National Park Service. The park features the Gateway Arch, the Old Courthouse, and the museum at the Gateway Arch.
 
 **Why it matters** (36 words): The park commemorates the Louisiana Purchase and the subsequent westward movement of American explorers and pioneers, the first civil government west of the Mississippi River, and the debate over slavery raised by the Dred Scott case.
-
-## Gateway National Recreation Area (`usgatewaynationalrecreat`)
-
-**Story** (41 words): Gateway National Recreation Area is a 26,607-acre national recreation area located in New York City and Monmouth County, New Jersey. Created in 1972, it provides recreational opportunities like ocean swimming, bird watching, boating, hiking, and camping in a dense urban environment.
-
-**Why it matters** (34 words): It preserves and protects scarce or unique natural, cultural, and recreational resources, representing some of the last remnants of the original shoreline. It also serves as a nesting area for the threatened piping plover.
-
-## George Washington Memorial Parkway (`usgeorgewashingtonmemori`)
-
-**Story** (43 words): The George Washington Memorial Parkway is a 25-mile-long limited-access parkway located in the District of Columbia, Maryland, and Virginia, United States. Maintained by the National Park Service, it runs along the south bank of the Potomac River from Mount Vernon to McLean, Virginia.
-
-**Why it matters** (27 words): The parkway connects to the Potomac Palisades and serves as an extension of the District of Columbia park system, protecting natural and historic areas along the river.
-
-## George Washington National Forest (`usgeorgewashingtonnation`)
-
-**Story** (49 words): George Washington National Forest was established on May 16, 1918, as the Shenandoah National Forest and was renamed on June 28, 1932. It is located in Virginia, West Virginia, USA, in the Appalachian Mountains. The black bear, white-tailed deer, bobcat, bald eagles, weasel, otter, and marten inhabit the forests.
-
-**Why it matters** (39 words): The mountainous terrain supports a variety of plant life, including over 50 species of trees and over 2,000 species of shrubs and herbaceous plants. The forests contain old-growth forests representing all of the major forest communities found within them.
 

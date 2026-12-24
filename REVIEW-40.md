@@ -1,5 +1,11 @@
 # REVIEW-40.md
 
+## Mount Mitchell State Park (`ncmountmitchell`)
+
+**Story** (51 words): Mount Mitchell State Park is a 4,789-acre North Carolina state park established in 1915 in the United States. It includes the peak of Mount Mitchell, which is the highest peak east of the Mississippi River. The park also encompasses several other peaks that top out at over 6,000 feet in elevation.
+
+**Why it matters** (38 words): Lower Creek flows across the main trail and is one of the highest elevation perennial streams in the Appalachians. The park is home to various animal and plant species such as the American red squirrel and Red Spruce.
+
 ## Pettigrew State Park (`ncpettigrew`)
 
 **Story** (44 words): Pettigrew State Park is a North Carolina State Park in Tyrrell and Washington counties, United States. Covering 5,951 acres around Lake Phelps and the Scuppernong River, it surrounds one of the oldest lakes in the eastern United States and features an abundance of wildlife.
@@ -83,10 +89,4 @@
 **Story** (31 words): Little Missouri State Park is a public recreation area covering over 6,000 acres in North Dakota, USA. Much of the state park consists of badlands terrain that is accessible by trail.
 
 **Why it matters** (16 words): The park offers more than 45 miles of trails and campgrounds for hiking and equestrian use.
-
-## Myron Atkinson Park (`ndmyronatkinson`)
-
-**Story** (25 words): Myron Atkinson Park is located in North Dakota, USA. It is home to living species such as the House Sparrow, Black-capped Chickadee, and Fox squirrel.
-
-**Why it matters** (15 words): The park shelters various wildlife species and plants, including the Common sunflower and Ashly goldenrod.
 

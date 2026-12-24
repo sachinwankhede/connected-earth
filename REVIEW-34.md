@@ -1,5 +1,11 @@
 # REVIEW-34.md
 
+## Finger Lakes State Park (`mofingerlakes`)
+
+**Story** (59 words): Finger Lakes State Park is an unusual public recreation area in Boone County near the city of Columbia, Missouri, because the site was reclaimed after having been strip mined for coal. It consists of 1,138 acres and is adjacent to the Rocky Fork Lakes Conservation Area. The park features many hills and gullies crossed by trails for off-road vehicles.
+
+**Why it matters** (31 words): The park is one of two state parks in Missouri used for off-road vehicles. Its history is connected to mining, and it demonstrates the conversion of strip-mined land to recreational use.
+
 ## George Washington Carver National Monument (`mogeorgewashington`)
 
 **Story** (43 words): George Washington Carver National Monument is located in Newton County, Missouri, United States. Founded on July 14, 1943, by Franklin Delano Roosevelt, the 240-acre park preserves the boyhood home of George Washington Carver. His boyhood home consists of rolling hills, woodlands, and prairies.
@@ -83,10 +89,4 @@
 **Story** (37 words): Meramec State Park is a public recreation area located near Sullivan, Missouri, along the Meramec River. Acquired by the state in 1927, the park features diverse ecosystems such as hardwood forests and glades, alongside over 40 caves.
 
 **Why it matters** (33 words): The park borders the Meramec Conservation Area. It was once threatened by a dam project that would have permanently flooded much of the area and imperiled many species, including the endangered Indiana bat.
-
-## Middle Mississippi River National Wildlife Refuge (`momiddlemississippi`)
-
-**Story** (38 words): The Middle Mississippi River National Wildlife Refuge is located on the Mississippi River downstream from St. Louis, Missouri, and was established in May 2000. It consists of three parcels of Mississippi River bottomland, nearly all of it wetland.
-
-**Why it matters** (30 words): This refuge was created in response to the Great Flood of 1993, and the Fish and Wildlife Service plans to slowly return the parcels to the status of semi-natural bottomlands.
 

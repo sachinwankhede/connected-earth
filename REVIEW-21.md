@@ -1,5 +1,11 @@
 # REVIEW-21.md
 
+## Fort Benjamin Harrison State Park (`infortbenjaminharr`)
+
+**Story** (39 words): Fort Benjamin Harrison State Park is located in Lawrence, Indiana, United States, and features one of the largest hardwood forests in central Indiana. Fall Creek runs inside the park. Wildlife such as deer and turtles can be seen there.
+
+**Why it matters** (19 words): The park provides a natural forest habitat in central Indiana and includes a connection to the Fall Creek Greenway.
+
 ## Lincoln State Park (`inlincoln`)
 
 **Story** (44 words): Lincoln State Park is a state park of Indiana, United States located in southern Indiana in Spencer County. Established in 1932, it encompasses 1,747 acres and has 10 miles of trails. It provides access to many sites important to Abraham Lincoln during his childhood.
@@ -83,10 +89,4 @@
 **Story** (30 words): Cedar Bluff State Park is located in Kansas, United States, and covers 850 acres. It features juniper-lined limestone bluffs and is divided into two areas straddling the Cedar Bluff Reservoir.
 
 **Why it matters** (20 words): The park includes the Bluffton Area and the Page Creek Area, providing public recreation and natural habitats in Trego County.
-
-## Cheney State Park (`kscheney`)
-
-**Story** (32 words): Cheney State Park is a state park of Kansas in the United States, completed in 1964. Located in Kingman and Reno counties, it comprises 1,913 acres and straddles the 6,800-acre Cheney Reservoir.
-
-**Why it matters** (23 words): The adjacent 5,200-acre Cheney Wildlife Area provides opportunities for wildlife watching, nature photography, and hunting, featuring a refuge set aside for migratory waterfowl.
 

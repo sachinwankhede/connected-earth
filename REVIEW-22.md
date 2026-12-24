@@ -1,5 +1,11 @@
 # REVIEW-22.md
 
+## Cheney State Park (`kscheney`)
+
+**Story** (32 words): Cheney State Park is a state park of Kansas in the United States, completed in 1964. Located in Kingman and Reno counties, it comprises 1,913 acres and straddles the 6,800-acre Cheney Reservoir.
+
+**Why it matters** (23 words): The adjacent 5,200-acre Cheney Wildlife Area provides opportunities for wildlife watching, nature photography, and hunting, featuring a refuge set aside for migratory waterfowl.
+
 ## Crawford State Park (`kscrawfordstatepar`)
 
 **Story** (39 words): Crawford State Park is located in Kansas, United States. The 500-acre park resides on a 150-acre lake built by the Civilian Conservation Corps in the 1930s. Located on the edge of the Ozarks, the park features numerous redbud trees.
@@ -83,10 +89,4 @@
 **Story** (46 words): Barren River Lake State Resort Park covers 1,053 acres in Barren County, Kentucky, and extends into parts of Allen County and Monroe County. Dedicated in 1965, the park features Barren River Lake, an artificial lake created with the building of a 146-foot-high dam begun in 1960.
 
 **Why it matters** (26 words): Fishing is a major attraction at this park, and the lake contains several species of fish including crappie, smallmouth bass, white bass, and big channel catfish.
-
-## Big Bone Lick State Park (`kybigbonelick`)
-
-**Story** (37 words): Big Bone Lick State Park is located at Big Bone in Boone County, Kentucky. The name of the park comes from the Pleistocene megafauna fossils found there, including mammoths drawn to the location by a salt lick.
-
-**Why it matters** (26 words): The site holds historical significance with fossil deposits of giant creatures like mammoths and mastodons, and it preserves evidence of ancient animal activity and human habitation.
 

@@ -1,5 +1,11 @@
 # REVIEW-38.md
 
+## First Peoples Buffalo Jump State Park (`mtfirstpeoplesbuff`)
+
+**Story** (55 words): First Peoples Buffalo Jump State Park covers 1,481 acres in Cascade County, Montana, in the United States. It contains the Ulm Pishkun, a historic buffalo jump utilized by the Native American tribes of North America. The site features a cliff face that is approximately 1 mile long and was used to drive American bison over.
+
+**Why it matters** (30 words): The park is one of only three protected buffalo jumps in Montana and is a National Historic Landmark that preserves the history of communal bison hunting by Native American tribes.
+
 ## Fish Creek State Park (`mtfishcreek`)
 
 **Story** (35 words): Fish Creek State Park is a public recreation area covering 5,603 acres twelve miles west of Alberton, Montana. It is the second largest state park in Montana and is home to Montana's largest ponderosa pine.
@@ -83,10 +89,4 @@
 **Story** (50 words): Smith River State Park is a protected river corridor and virtual park located in Montana, in the United States. The site consists of the state-owned Smith River and spans a length of 58.9 miles. It features spectacular mountain scenery and passes between the Big Belt Mountains and Little Belt Mountains.
 
 **Why it matters** (34 words): The park shelters a wild trout fishery and various native species, including the American black bear, coyote, and mule deer. The Smith River is a navigable waterway where water and riverbed are state property.
-
-## Bushy Lake State Natural Area (`ncbushylake`)
-
-**Story** (22 words): Bushy Lake State Natural Area is located in North Carolina, USA. Animals that live there include the black bear and the cottonmouth.
-
-**Why it matters** (17 words): It is home to recorded species such as the black bear and cottonmouth within the park location.
 

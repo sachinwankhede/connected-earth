@@ -1,5 +1,11 @@
 # REVIEW-53.md
 
+## Nockamixon State Park (`panockamixon`)
+
+**Story** (30 words): Nockamixon State Park covers 5,286 acres in northern Bucks County, Pennsylvania. Opened in December 1973, its centerpiece is Lake Nockamixon, an artificial reservoir formed by a dam on Tohickon Creek.
+
+**Why it matters** (20 words): The park's name means place of soft soil in the Lenape language and it contains several historic Native American sites.
+
 ## Ohiopyle State Park (`paohiopyle`)
 
 **Story** (52 words): Ohiopyle State Park is a Pennsylvania state park situated on 20,500 acres between Chestnut Ridge and Laurel Hill in Fayette County, United States. The focal point is the more than 14 miles of the Youghiogheny River gorge that passes through the park. Opened to the public in 1965, it features several waterfalls.
@@ -83,10 +89,4 @@
 **Story** (53 words): Brenton Point State Park offers wide vistas of the Atlantic Ocean where it meets Narragansett Bay in Newport, Rhode Island. Occupying 89 acres at the southwestern tip of Aquidneck Island, the public recreation area was dedicated as a state park in 1974. Visitors can enjoy hiking paths and the annual Newport Kite Festival.
 
 **Why it matters** (32 words): The park provides a home for various plants and animals, including the Monarch butterfly which eats Seaside goldenrod. It also features a stone observation tower used to view the forest and ocean.
-
-## Burlingame State Park (`riburlingame`)
-
-**Story** (44 words): Burlingame State Park is a public recreation area located in the town of Charlestown, Rhode Island. Covering 3,100 acres, it features Watchaug Pond and opened as a campground in 1934. Mammals observed at the park include deer, rabbits, muskrat, mink, foxes, otters, and weasels.
-
-**Why it matters** (29 words): Up to 80 bird species nest in the park, and many more pass through during migration season. The campground's area abuts the Burlingame Management Area and Kimball Wildlife Sanctuary.
 

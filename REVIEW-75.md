@@ -1,10 +1,70 @@
 # REVIEW-75.md
 
+## Lowell Lake State Park (`vtlowelllake`)
+
+**Story** (53 words): Lowell Lake State Park is a day use state park on 102-acre Lowell Lake in Londonderry, Vermont, United States. Activities include non-motorized boating, shoreline fishing, and picnic facilities. The Lowell Lake Trail is a loop approximately 3.5 miles in length, which encircles the lake and features a Revolutionary War-era cemetery along the way.
+
+**Why it matters** (23 words): The park provides a natural habitat and ecosystem where species such as the North American beaver, moose, coyote, and eastern white pine interact.
+
+## Molly's Falls Pond State Park (`vtmollysfallspond`)
+
+**Story** (37 words): Molly's Falls Pond State Park is a state park in Cabot and Marshfield, Vermont. It covers 1,064 acres and surrounds Molly's Falls Pond, a reservoir also known as Marshfield Reservoir that was created in the late 1920s.
+
+**Why it matters** (25 words): The property was bought from the Vermont Land Trust with funds from the federal Forest Legacy Program to allow the State to acquire the land.
+
+## Mt. Philo State Park (`vtmtphilo`)
+
+**Story** (31 words): Mount Philo State Park is a state park located in Charlotte, Vermont. The 237-acre park protects the area around Mount Philo and was established in 1924 as Vermont's first state park.
+
+**Why it matters** (18 words): From September to November, Mount Philo is an excellent viewpoint for migrating raptors, including falcons, accipiters, and buteos.
+
+## Niquette Bay State Park (`vtniquettebay`)
+
+**Story** (36 words): Niquette Bay State Park is a 584 acres state park in Colchester, Vermont, on the shore of Lake Champlain. It features a swimming beach and hiking trails through the forested area leading down to the beach.
+
+**Why it matters** (20 words): The day-use park is located just off Route 2, about 4 miles from Sand Bar State Park in Milton, Vermont.
+
+## Perry Holbrook Memorial State Park (`vtperryholbrookmem`)
+
+**Story** (24 words): Perry Holbrook Memorial State Park is located in Vermont, USA. It is home to species such as the Moose, Snowshoe hare, and Black-capped Chickadee.
+
+**Why it matters** (20 words): Wildlife interactions recorded here include the Moose eating Striped maple and the Snowshoe hare eating Canada Yew and Canadian Bunchberry.
+
+## Sentinel Rock State Park (`vtsentinelrock`)
+
+**Story** (31 words): Sentinel Rock State Park covers 356 acres in Westmore, Vermont. Named after a huge glacial boulder called Sentinel Rock, the park features a parking area, interpretative signage, and ADA accessible trails.
+
+**Why it matters** (28 words): The land was donated to the state in 1997 by owner Windsor Wright, and portions of the park continue to be managed as sustainable agricultural and forest land.
+
+## Woodford State Park (`vtwoodford`)
+
+**Story** (40 words): Woodford State Park is a 398-acre state park surrounding Adams Reservoir in Woodford, Vermont. Designated a state park in 1963, it is located at an elevation of 2400 feet in the Green Mountain National Forest along the Molly Stark Byway.
+
+**Why it matters** (28 words): The park is located in the Green Mountain National Forest and provides a habitat for various recorded species including the moose, American black bear, and North American beaver.
+
+## Beacon Rock State Park (`wabeaconrock`)
+
+**Story** (44 words): Beacon Rock State Park is a geologic preserve and public recreation area in Skamania County, Washington, United States. Established in 1935, the park covers 4,464 acres and features an 848-foot basalt volcanic plug named Beacon Rock on the north shore of the Columbia River.
+
+**Why it matters** (28 words): The park includes 9,500 feet of Columbia River shoreline and forested uplands with hiking trails that lead to the summit of Hamilton Mountain and views of Bonneville Dam.
+
+## Blake Island (`wablakeisland`)
+
+**Story** (48 words): Blake Island is a Puget Sound island in Kitsap County, Washington, United States, that is preserved as Blake Island Marine State Park. The park covers 1,127 acres with five miles of shoreline. It is home to a variety of wildlife, including deer that sometimes swim from the mainland.
+
+**Why it matters** (24 words): The island is a state park managed by the Washington State Parks and Recreation Commission. It is reachable by tour boat or private watercraft.
+
+## Brooks Memorial State Park (`wabrooksmemorial`)
+
+**Story** (37 words): Brooks Memorial State Park is located in Washington, USA in the southern Cascade Mountains. Established after the state acquired land between 1944 and 1957, the 682-acre state park features hiking and equestrian trails through ponderosa pine forest.
+
+**Why it matters** (21 words): The park features a ponderosa pine forest along a prong of the Little Klickitat River and provides habitat for wildlife viewing.
+
 ## Columbia Hills State Park (`wacolumbiahills`)
 
-**Story** (37 words): Columbia Hills State Park is a Washington public recreation area occupying 3,338 acres on Horsethief Lake, an impoundment of the Columbia River. Created in 2003, it features petroglyph panels saved from inundation by the nearby Dalles Dam.
+**Story** (46 words): Columbia Hills State Park is a Washington public recreation area located in Klickitat County. It occupies 3,338 acres on Horsethief Lake, an impoundment of the Columbia River. The state park was created in 2003 with the merger of Horsethief Lake State Park and Dalles Mountain Ranch.
 
-**Why it matters** (20 words): The park provides a public space in Klickitat County for outdoor activities and preserves historical petroglyph panels from the region.
+**Why it matters** (19 words): Several petroglyph panels that were saved from inundation by the nearby Dalles Dam have been installed in the park.
 
 ## Deception Pass State Park (`wadeceptionpass`)
 
@@ -29,64 +89,4 @@
 **Story** (32 words): Lake Easton State Park is a 697-acre Washington public recreation area in Kittitas County. The state park sits in the eastern foothills of the Cascade Range and has shoreline on Lake Easton.
 
 **Why it matters** (22 words): The park provides habitat for wildlife viewing, featuring species such as the American black bear, Snowshoe hare, and various birds and plants.
-
-## Leadbetter Point State Park (`waleadbetterpoint`)
-
-**Story** (36 words): Leadbetter Point State Park is a nature preserve and public recreation area located sixteen miles north of Long Beach, Washington. It is bounded by the Pacific Ocean to the west and Willapa Bay to the east.
-
-**Why it matters** (20 words): The state park shares a border with the Willapa National Wildlife Refuge. Hines Marsh holds wintering grounds for trumpeter swans.
-
-## Miller Peninsula (`wamillerpeninsula`)
-
-**Story** (44 words): Miller Peninsula State Park is located on the north side of the Miller Peninsula in Washington, USA. It features 2,884 acres of public land that is mostly undeveloped. The peninsula is surrounded by Discovery Bay, the Strait of Juan de Fuca, and Sequim Bay.
-
-**Why it matters** (19 words): The park provides a home for various recorded species including the bald eagle and the yellow head bumble bee.
-
-## Mount Pilchuck State Park (`wamountpilchuck`)
-
-**Story** (39 words): Mount Pilchuck State Park is located in Washington, USA, covering 1,903 acres of alpine scenery on the western edges of the Cascade Mountains. It features Mount Pilchuck itself, an old fire lookout on the summit, and a three-mile trail.
-
-**Why it matters** (25 words): The surrounding area includes the Mount Baker-Snoqualmie National Forest and provides a home for wildlife such as the American black bear and the American pika.
-
-## Nisqually State Park (`wanisqually`)
-
-**Story** (33 words): Nisqually State Park covers 1,300 acres of Washington, USA, near Eatonville. It opened in January 2016 and is jointly managed by the Washington State Parks and Recreation Commission and the Nisqually Indian Tribe.
-
-**Why it matters** (37 words): The forested site features rivers that are known to be an important habitat for salmon. As of 2022, the park is surrounded by other protected lands including the UW Pack Experimental Forest and Nisqually Land Trust holdings.
-
-## Olallie State Park (`waolallie`)
-
-**Story** (41 words): Olallie State Park is a public recreation area featuring multiple waterfalls located in Washington, USA. The state park spans a 3.5-mile stretch along the South Fork of the Snoqualmie River. The most prominent feature of the park is 135-foot-high Twin Falls.
-
-**Why it matters** (21 words): The park features old-growth forests and five notable waterfalls. Park activities include fishing, hiking, mountain biking, bird watching, and rock climbing.
-
-## Riverside (`wariverside`)
-
-**Story** (41 words): Riverside State Park is a Washington state park located in Washington, USA. The park protects 9,194 acres of Okanagan dry forest along the Spokane and Little Spokane rivers. It came into being with various gifts of land in 1933 and 1934.
-
-**Why it matters** (20 words): The park protects Okanagan dry forest along the Spokane and Little Spokane rivers and serves as a popular recreation area.
-
-## Squak Mountain (`wasquakmountain`)
-
-**Story** (48 words): Squak Mountain is the second most westerly mountain of the Issaquah Alps mountain chain in Washington state. Squak Mountain State Park was formed in 1972 from an initial land grant of 590 acres, and has since expanded to 1,545 acres. Much of the watershed drains into Lake Sammamish.
-
-**Why it matters** (32 words): The mountain has been preserved from development due to the dangers posed by abandoned mines from historical coal mining. Much of it is protected by Squak Mountain State Park and regional corridors.
-
-## Steamboat Rock (`wasteamboatrock`)
-
-**Story** (25 words): Steamboat Rock State Park is located in Grant County, Washington, in the United States. Species found here include the Bull Pine, Squaw currant, and Coyote.
-
-**Why it matters** (19 words): The park provides a habitat for various recorded species, such as the American Goldfinch, House Finch, and Gopher snake.
-
-## Sucia Island (`wasuciaisland`)
-
-**Story** (47 words): Sucia Island is located in the San Juan Islands, San Juan County, Washington, United States, and is the largest of an archipelago of ten islands. The main island measures 2.259 square kilometers. In 2012, paleontologists discovered a fossilized femur bone from a theropod dinosaur on the shore.
-
-**Why it matters** (29 words): The island is part of Washington State Parks as Sucia Island Marine State Park and contains marine fossils brought to the surface by geologic folding of the Earth's crust.
-
-## Wallace Falls State Park (`wawallacefalls`)
-
-**Story** (31 words): Wallace Falls State Park is located in Washington, USA, along the Wallace River in Snohomish County. It encompasses 1,380 acres and features three waterfalls, three backcountry lakes, and old-growth coniferous forests.
-
-**Why it matters** (19 words): The public recreation area protects old-growth coniferous forests and river habitats on the west side of the Cascade Mountains.
 

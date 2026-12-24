@@ -1,5 +1,11 @@
 # REVIEW-47.md
 
+## Big Bend of the Colorado State Recreation Area (`nvbigbendofthecolo`)
+
+**Story** (40 words): Big Bend of the Colorado State Recreation Area is a 2,100-acre public recreation area on the west bank of the Colorado River in Nevada. It opened to the public in 1996 and has two miles of shoreline and riparian areas.
+
+**Why it matters** (17 words): The majority of its 2,100 acres consists of canyons and washes in the Lower Colorado River Valley.
+
 ## Cathedral Gorge State Park (`nvcathedralgorge`)
 
 **Story** (33 words): Cathedral Gorge State Park is located in Lincoln County, Nevada, covering almost 1,800 acres. It features a dramatic landscape of eroded soft bentonite clay and narrow slot canyons formed from an ancient lakebed.
@@ -83,10 +89,4 @@
 **Story** (41 words): Bear Mountain State Park is a state park located on the west bank of the Hudson River in Rockland and Orange counties, New York. It lies within the Northeastern coastal forests ecoregion and includes Bear Mountain, Dunderberg Mountain, and West Mountain.
 
 **Why it matters** (29 words): The park lies within the Northeastern coastal forests ecoregion and features the Trailside Museums and Zoo, which is home to a wide variety of local injured or rehabilitating animals.
-
-## Captree/Robert Moses State Park (`nycaptreerobertmos`)
-
-**Story** (39 words): Captree State Park is a 340-acre state park located in New York, United States. It is situated on the easternmost end of Jones Beach Island and overlooks the Fire Island Inlet. The park is home to the Captree Fleet.
-
-**Why it matters** (25 words): The park provides boating and fishing access to the Atlantic Ocean and Long Island's Great South Bay. Anglers typically target flounder, fluke, and sea bass.
 

@@ -1,0 +1,22 @@
+{
+ "story": "The Nez Perce National Forest is a 4,000,000-acre United States National Forest located in west-central Idaho. Established on July 1, 1908, it features mountains that provide wildlife habitat.",
+ "matters": "The mountains in this forest provide wildlife habitat for timber wolf, moose, black bear, cougar, elk, bald eagle, pine marten, and mountain goat.",
+ "article": "Nezperce National Forest",
+ "id": "usnezpercenationalforest",
+ "name": "Nezperce National Forest",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4034,
+  "candidatesTokenCount": 99,
+  "totalTokenCount": 4133,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4034
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T22:53:14+00:00"
+}

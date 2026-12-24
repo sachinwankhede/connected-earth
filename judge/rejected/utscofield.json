@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text mentions 'Red deer' as a species in the park, but the source text lists 'Red deer' (Cervus elaphus) which is not native to Utah and likely an error in the source data or its interpretation."
+ ],
+ "reason": "The inclusion of Red deer (Cervus elaphus) is biologically inaccurate for a park in Utah, as this species is not native to the region, making the text confusing and factually incorrect regarding the park's wildlife.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Scofield State Park is located in Carbon County, Utah, in the United States. It is part of the Utah State Parks system and features Scofield Reservoir on the Price River.",
+ "matters": "The reservoir and its watershed are used for fishing, hunting, camping, and other recreations while providing water and flood protection for nearby communities.",
+ "id": "utscofield",
+ "name": "Scofield State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3885,
+  "candidatesTokenCount": 126,
+  "totalTokenCount": 4011,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3885
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T23:01:19+00:00",
+ "rejected": "The text mentions 'Red deer' as a species in the park, but the source text lists 'Red deer' (Cervus elaphus) which is not native to Utah and likely an error in the source data or its interpretation."
+}

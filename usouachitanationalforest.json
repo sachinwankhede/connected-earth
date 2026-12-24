@@ -1,0 +1,22 @@
+{
+ "story": "The Ouachita National Forest is the oldest National Forest in the southern United States, lying in Arkansas and Oklahoma, USA. It encompasses 1,784,457 acres and includes most of the scenic Ouachita Mountain Range.",
+ "matters": "The endangered and rare maple-leaf oak occurs in the forest, which also contains extensive woodlands and vast unbroken reserves of old-growth forest making up a large virgin forest.",
+ "article": "Ouachita National Forest",
+ "id": "usouachitanationalforest",
+ "name": "Ouachita National Forest",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4701,
+  "candidatesTokenCount": 100,
+  "totalTokenCount": 4801,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4701
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T22:53:31+00:00"
+}

@@ -1,5 +1,11 @@
 # REVIEW-29.md
 
+## Camden Hills State Park (`mecamdenhills`)
+
+**Story** (42 words): Camden Hills State Park is a 5,710-acre public recreation area overlooking Penobscot Bay in the town of Camden, Maine. Developed during the 1930s by the Civilian Conservation Corps, the park features multi-use trails to Mount Battie and the tallest peak, Mount Megunticook.
+
+**Why it matters** (22 words): The park provides trails for hiking, horseback riding, mountain biking, cross-country skiing, snowmobiling, and snowshoeing, and includes ocean access and scenic locales.
+
 ## Grafton Notch State Park (`megraftonnotch`)
 
 **Story** (45 words): Grafton Notch State Park is located in Maine, USA, and occupies 3,129 acres surrounding Grafton Notch, the mountain pass between Old Speck Mountain and Baldpate Mountain. Mammalian species such as black bear, moose, fox, bobcat, coyote, fisher, and white-tailed deer roam on the hiking trails.
@@ -83,10 +89,4 @@
 **Story** (39 words): Craig Lake State Park is a remote public recreation area covering 9,732 acres in Baraga County in the Upper Peninsula of the state of Michigan. The state park features several lakes that are accessible only by foot or paddling.
 
 **Why it matters** (21 words): Nearby protected areas include McCormick Wilderness and two areas owned by The Nature Conservancy: Wilderness Lakes Reserve and Slate River Timberlands.
-
-## Fisherman's Island State Park (`mifishermansisland`)
-
-**Story** (37 words): Fisherman's Island State Park is a public recreation area of 2,678 acres sitting on six miles of Lake Michigan shoreline southwest of Charlevoix, Michigan. It is named for Fisherman Island, located some 900 feet from the mainland.
-
-**Why it matters** (24 words): The park's interior terrain consists largely of rolling dunes covered with maple, birch and aspen broken up by bogs of cedar and black spruce.
 

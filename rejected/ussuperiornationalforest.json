@@ -1,6 +1,7 @@
 {
  "story": "The Superior National Forest is located in the Arrowhead Region of the state of Minnesota between the Canada–United States border and the north shore of Lake Superior. Administered by the United States Forest Service, it comprises over 3,900,000 acres of woods and waters. It contains a small slice of true boreal forest and a mixed conifer-hardwood forest known as the North Woods.",
- "matters": "Northern Minnesota has the largest population of gray wolves in the lower 48 states, with approximately 300 to 400 wolves within the boundaries of this forest. This forest also has 163 nesting species of birds, the largest number of any national forest.",
+ "matters": "Northern Minnesota has the largest population of gray wolves in the lower 48 states, with approximately 300-400 wolves within the boundaries of this forest. The area is part of the greater Boundary Waters region along the border of Minnesota and the Canadian province of Ontario.",
+ "article": "Superior National Forest",
  "id": "ussuperiornationalforest",
  "name": "Superior National Forest",
  "model": "gemini-3.5-flash-lite",
@@ -17,6 +18,6 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-22T15:07:47+00:00",
+ "at": "2026-12-24T22:54:05+00:00",
  "rejected": "story has 62 words (limit 60)"
 }

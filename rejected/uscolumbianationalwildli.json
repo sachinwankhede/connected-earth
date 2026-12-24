@@ -1,22 +1,23 @@
 {
- "story": "Columbia National Wildlife Refuge lies in the middle of the Drumheller Channeled Scablands of central Washington. The refuge features a scenic mixture of rugged cliffs, canyons, lakes, and sagebrush grasslands. Mammals such as raccoons, mink, badger, elk, coyote, skunk, Canadian lynx, deer, bobcat, beaver, porcupine, river otter, muskrat, and cougar inhabit the area.",
- "matters": "The favorable mixture of lakes and surrounding irrigated croplands, combined with mild winters and refuge protection, attracts large numbers of migrating and wintering mallard ducks, Canada geese, and swans. The wildlife is supported by water routed from the Grand Coulee Dam as part of the Columbia Basin Project.",
+ "story": "Columbia National Wildlife Refuge lies in the middle of the Drumheller Channeled Scablands of central Washington. The refuge features a scenic mixture of rugged cliffs, canyons, lakes, and sagebrush grasslands. Mammals that inhabit the park include raccoon, mink, badger, elk, coyote, skunk, lynx, deer, bobcat, beaver, porcupine, river otter, muskrat, and cougar.",
+ "matters": "The favorable mixture of lakes and surrounding irrigated croplands attracts large numbers of migrating and wintering mallard ducks, Canada geese, and swans. The wildlife is supported by water routed from the Grand Coulee Dam as part of the Columbia Basin Project.",
+ "article": "Columbia National Wildlife Refuge",
  "id": "uscolumbianationalwildli",
  "name": "Columbia National Wildlife Refuge",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 3474,
-  "candidatesTokenCount": 155,
-  "totalTokenCount": 3629,
+  "promptTokenCount": 3688,
+  "candidatesTokenCount": 150,
+  "totalTokenCount": 3838,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 3474
+    "tokenCount": 3688
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-22T11:37:49+00:00",
- "rejected": "matters has 48 words (limit 40)"
+ "at": "2026-12-24T22:51:33+00:00",
+ "rejected": "matters has 41 words (limit 40)"
 }

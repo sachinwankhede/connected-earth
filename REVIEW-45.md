@@ -1,5 +1,11 @@
 # REVIEW-45.md
 
+## Cimarron Canyon State Park (`nmcimarroncanyon`)
+
+**Story** (53 words): Cimarron Canyon State Park is a state park in New Mexico, United States, located 3 miles east of Eagle Nest in the Colin Neblett Wildlife Area. The park extends for 8 miles along the Cimarron Canyon between Tolby Creek and Ute Park, where the Palisades Sill forms spectacular cliffs above the Cimarron River.
+
+**Why it matters** (19 words): The park is popular for trout fishing in the Cimarron River and its tributaries Clear Creek and Tolby Creek.
+
 ## City of Rocks State Park (`nmcityofrocks`)
 
 **Story** (46 words): City of Rocks State Park is a state park in New Mexico, consisting of large sculptured rock formations in the shape of pinnacles or boulders rising as high as 40 feet. The bedrock forming the park was created 34.9 million years ago by a volcanic eruption.
@@ -83,10 +89,4 @@
 **Story** (51 words): Villanueva State Park is a state park of New Mexico, United States, located on the banks of the Pecos River. Established in 1967, the park features red and yellow sandstone cliffs, cottonwood trees, and other native plants. The park sits in the shift from The Rocky Mountains and The Great Plains.
 
 **Why it matters** (27 words): The park offers hiking trails with historical markers and camping and picnicking sites. Visitors on the lookout trails of Villanueva State Park can view the Pecos River.
-
-## Biscayne National Park (`npbiscayne`)
-
-**Story** (37 words): Biscayne National Park is located south of Miami, Florida, in Miami-Dade County. The national park covers 172,971 acres, of which 9,075 acres are on land. It preserves Biscayne Bay and its offshore barrier reefs, including Elliott Key.
-
-**Why it matters** (25 words): As an extension of the Everglades ecosystem, the park protects four distinct ecosystems, including mangrove forests, shallow bay waters, coral limestone keys, and offshore reefs.
 

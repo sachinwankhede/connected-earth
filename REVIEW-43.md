@@ -1,5 +1,11 @@
 # REVIEW-43.md
 
+## Weeks State Park (`nhweeks`)
+
+**Story** (47 words): Weeks State Park is located in New Hampshire, USA. Built in 1912 for John Wingate Weeks, the 420-acre parcel occupies Prospect Mountain overlooking the Connecticut River. Given to the state in 1941 by Weeks' children, it features a historic estate, a stone observation tower, and hiking trails.
+
+**Why it matters** (35 words): The property connects to the early 20th-century conservation movement and John Wingate Weeks, who was a driving force in the passage of the Weeks Act allowing for the establishment of the White Mountain National Forest.
+
 ## Wellington State Park (`nhwellington`)
 
 **Story** (32 words): Wellington State Park is a public recreation area located on the southwest shore of Newfound Lake in New Hampshire, USA. Elizabeth R. Wellington turned over the land to the state in 1931.
@@ -83,10 +89,4 @@
 **Story** (53 words): Long Pond Ironworks State Park is located in the community of Hewitt, in West Milford, New Jersey, United States, covering an area of 145 acres. The park is known for its old stone walls, furnaces, and other remnants of a once industrious ironworking community that sits next to the swiftly flowing Wanaque River.
 
 **Why it matters** (32 words): The ironworks were founded in 1766 by Peter Hasenclever and produced iron for the Continental Army, the American forces in the War of 1812, and the Union Army during the Civil War.
-
-## Monmouth Battlefield State Park (`njmonmouthbattlefi`)
-
-**Story** (45 words): Monmouth Battlefield State Park is an 1,818-acre New Jersey state park on the border of Manalapan and Freehold Township in Monmouth County, United States. It preserves the ground on which the Battle of Monmouth of the American Revolutionary War was fought on June 28, 1778.
-
-**Why it matters** (30 words): The park preserves a rural eighteenth-century landscape of farmland, orchards, hedgerows, woods and wetlands that served as the setting for one of the largest and longest battles of the war.
 

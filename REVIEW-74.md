@@ -1,5 +1,65 @@
 # REVIEW-74.md
 
+## Smith Mountain Lake State Park (`vasmithmountainlak`)
+
+**Story** (33 words): Smith Mountain Lake State Park is a state park along the shores of Smith Mountain Lake in Bedford County, Virginia near Huddleston. It covers 1,148 acres and opened to the public in 1983.
+
+**Why it matters** (25 words): Primarily a recreational area, it offers water-related activities, camping, picnicking, and hiking facilities, along with interpretive ecological activities at its Visitor Center and Discovery Center.
+
+## Westmoreland State Park (`vawestmoreland`)
+
+**Story** (41 words): Westmoreland State Park covers 1,321 acres in Westmoreland County, Virginia, along the Potomac River. Opened in June 1936, the park features the Horsehead Cliffs with embedded fossil remains of porpoises, whales, and sharks from as long as 15 million years ago.
+
+**Why it matters** (32 words): The park is listed on the National Register of Historic Places as a national historic district and is close to historical sites featuring earlier eras, including George Washington's birthplace and Stratford Hall.
+
+## York River State Park (`vayorkriver`)
+
+**Story** (37 words): York River State Park is located near the unincorporated town of Croaker in James City County, Virginia on the south bank of the York River. It opened in 1980 and contains the historical Croaker Landing archaeological site.
+
+**Why it matters** (22 words): The site contains evidence of Native American habitation throughout the Woodland period and is listed in the National Register of Historic Places.
+
+## Allis State Park (`vtallis`)
+
+**Story** (36 words): Allis State Park is located in Brookfield, Vermont, and was established in 1928. Covering 625 acres of uplands, the park is built on land willed from Bear Mountain Farm and features the summit of Bear Hill.
+
+**Why it matters** (34 words): The park occupies part of a ridge in the watershed of Vermont's White River. It provides a natural habitat where species like the snowshoe hare and white-tailed deer live and feed on local trees.
+
+## Ascutney State Park (`vtascutney`)
+
+**Story** (37 words): Mount Ascutney State Park is a state park in the U.S. state of Vermont, founded in the 1930s. Its most significant feature is Mount Ascutney, which visitors can reach via hiking trails or a paved toll road.
+
+**Why it matters** (25 words): A significant portion of the park is listed on the National Register of Historic Places in recognition of its New Deal-era Civilian Conservation Corps legacy.
+
+## Bomoseen State Park (`vtbomoseen`)
+
+**Story** (42 words): Bomoseen State Park is a 3,576-acre state park located in the Taconic Mountains on the western shore of Lake Bomoseen, Vermont, USA. Its boundaries surround nearby Glen Lake and forested land comprising the camping area that is Half Moon Pond State Park.
+
+**Why it matters** (30 words): The Glen Lake Trail connects the Bomoseen campground with the Half Moon campground. Park rangers offer interpretive programs including night hikes, campfire programs, amphibian explorations, and nature crafts and games.
+
+## Burton Island State Park (`vtburtonisland`)
+
+**Story** (30 words): Burton Island State Park is a state park in northwest Vermont, United States. It comprises Burton Island, an island of 253 acres located off St. Albans Point in Lake Champlain.
+
+**Why it matters** (23 words): The park is near other islands of Lake Champlain that are state parks, including Woods Island State Park and Knight Island State Park.
+
+## Button Bay State Park (`vtbuttonbay`)
+
+**Story** (44 words): Button Bay State Park is a 253-acre state park located in Ferrisburgh, Vermont, United States, on the shore of Button Bay on Lake Champlain. It includes the Button Point Natural Area, which features an 8-acre peninsula with a mature forest stand and Button Island.
+
+**Why it matters** (27 words): The park includes the Button Point Natural Area and provides habitat for wildlife watching, with species such as the Black-capped Chickadee, Mallard, and White Oak recorded nearby.
+
+## Camel's Hump State Park (`vtcamelshump`)
+
+**Story** (37 words): Camel's Hump State Park is a state park in the U.S. state of Vermont, covering 21,224 acres as of 2017. The park straddles the northern Green Mountains and features Camel's Hump, the third highest mountain in Vermont.
+
+**Why it matters** (27 words): The park includes a 7,850-acre protected area in its heart that was established to protect scarce and rare plants, preserve natural habitat, and maintain a wilderness aspect.
+
+## Darling State Park (`vtdarling`)
+
+**Story** (24 words): Darling State Park is located in Vermont, USA. It is home to wildlife species including the American black bear and the American red squirrel.
+
+**Why it matters** (19 words): The park supports various living species such as the American black bear, which eats Canadian Bunchberry and Wild Sarsaparilla.
+
 ## Elmore State Park (`vtelmore`)
 
 **Story** (43 words): Elmore State Park is a state park located in Elmore, Vermont, United States. The park covers 755 acres, set between Lake Elmore and the summit of 2,608-foot Elmore Mountain. Some of its facilities were developed in the 1930s by the Civilian Conservation Corps.
@@ -29,64 +89,4 @@
 **Story** (45 words): Jamaica State Park is a 772-acre state park located on the shore of the West River in Vermont, United States. It features a nature center, the 211-acre Hamilton Falls Natural Area, and a section of the West River Trail leading up to Ball Mountain Dam.
 
 **Why it matters** (28 words): The park includes the 211-acre Hamilton Falls Natural Area where Cobb Brook has several waterfalls, including Hamilton Falls which drops 40 to 50 feet into a large pool.
-
-## Lowell Lake State Park (`vtlowelllake`)
-
-**Story** (53 words): Lowell Lake State Park is a day use state park on 102-acre Lowell Lake in Londonderry, Vermont, United States. Activities include non-motorized boating, shoreline fishing, and picnic facilities. The Lowell Lake Trail is a loop approximately 3.5 miles in length, which encircles the lake and features a Revolutionary War-era cemetery along the way.
-
-**Why it matters** (23 words): The park provides a natural habitat and ecosystem where species such as the North American beaver, moose, coyote, and eastern white pine interact.
-
-## Molly's Falls Pond State Park (`vtmollysfallspond`)
-
-**Story** (37 words): Molly's Falls Pond State Park is a state park in Cabot and Marshfield, Vermont. It covers 1,064 acres and surrounds Molly's Falls Pond, a reservoir also known as Marshfield Reservoir that was created in the late 1920s.
-
-**Why it matters** (25 words): The property was bought from the Vermont Land Trust with funds from the federal Forest Legacy Program to allow the State to acquire the land.
-
-## Mt. Philo State Park (`vtmtphilo`)
-
-**Story** (31 words): Mount Philo State Park is a state park located in Charlotte, Vermont. The 237-acre park protects the area around Mount Philo and was established in 1924 as Vermont's first state park.
-
-**Why it matters** (18 words): From September to November, Mount Philo is an excellent viewpoint for migrating raptors, including falcons, accipiters, and buteos.
-
-## Niquette Bay State Park (`vtniquettebay`)
-
-**Story** (36 words): Niquette Bay State Park is a 584 acres state park in Colchester, Vermont, on the shore of Lake Champlain. It features a swimming beach and hiking trails through the forested area leading down to the beach.
-
-**Why it matters** (20 words): The day-use park is located just off Route 2, about 4 miles from Sand Bar State Park in Milton, Vermont.
-
-## Perry Holbrook Memorial State Park (`vtperryholbrookmem`)
-
-**Story** (24 words): Perry Holbrook Memorial State Park is located in Vermont, USA. It is home to species such as the Moose, Snowshoe hare, and Black-capped Chickadee.
-
-**Why it matters** (20 words): Wildlife interactions recorded here include the Moose eating Striped maple and the Snowshoe hare eating Canada Yew and Canadian Bunchberry.
-
-## Sentinel Rock State Park (`vtsentinelrock`)
-
-**Story** (31 words): Sentinel Rock State Park covers 356 acres in Westmore, Vermont. Named after a huge glacial boulder called Sentinel Rock, the park features a parking area, interpretative signage, and ADA accessible trails.
-
-**Why it matters** (28 words): The land was donated to the state in 1997 by owner Windsor Wright, and portions of the park continue to be managed as sustainable agricultural and forest land.
-
-## Woodford State Park (`vtwoodford`)
-
-**Story** (40 words): Woodford State Park is a 398-acre state park surrounding Adams Reservoir in Woodford, Vermont. Designated a state park in 1963, it is located at an elevation of 2400 feet in the Green Mountain National Forest along the Molly Stark Byway.
-
-**Why it matters** (28 words): The park is located in the Green Mountain National Forest and provides a habitat for various recorded species including the moose, American black bear, and North American beaver.
-
-## Beacon Rock State Park (`wabeaconrock`)
-
-**Story** (44 words): Beacon Rock State Park is a geologic preserve and public recreation area in Skamania County, Washington, United States. Established in 1935, the park covers 4,464 acres and features an 848-foot basalt volcanic plug named Beacon Rock on the north shore of the Columbia River.
-
-**Why it matters** (28 words): The park includes 9,500 feet of Columbia River shoreline and forested uplands with hiking trails that lead to the summit of Hamilton Mountain and views of Bonneville Dam.
-
-## Blake Island (`wablakeisland`)
-
-**Story** (48 words): Blake Island is a Puget Sound island in Kitsap County, Washington, United States, that is preserved as Blake Island Marine State Park. The park covers 1,127 acres with five miles of shoreline. It is home to a variety of wildlife, including deer that sometimes swim from the mainland.
-
-**Why it matters** (24 words): The island is a state park managed by the Washington State Parks and Recreation Commission. It is reachable by tour boat or private watercraft.
-
-## Brooks Memorial State Park (`wabrooksmemorial`)
-
-**Story** (37 words): Brooks Memorial State Park is located in Washington, USA in the southern Cascade Mountains. Established after the state acquired land between 1944 and 1957, the 682-acre state park features hiking and equestrian trails through ponderosa pine forest.
-
-**Why it matters** (21 words): The park features a ponderosa pine forest along a prong of the Little Klickitat River and provides habitat for wildlife viewing.
 

@@ -1,0 +1,22 @@
+{
+ "story": "Fish Springs National Wildlife Refuge is at the southern end of the Great Salt Lake Desert, part of the Great Basin in Juab County, Utah, United States. Serving as an oasis in the Great Basin Desert, it shelters fish, migratory birds, deer, coyotes, pronghorn, and cougars.",
+ "matters": "The reserve features natural springs that feed wetlands, with fish left over from ancient Lake Bonneville which receded about 14,000 years ago.",
+ "article": "Fish Springs National Wildlife Refuge",
+ "id": "usfishspringsnationalwil",
+ "name": "Fish Springs National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3131,
+  "candidatesTokenCount": 103,
+  "totalTokenCount": 3234,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3131
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T22:52:24+00:00"
+}

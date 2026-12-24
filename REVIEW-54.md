@@ -1,5 +1,11 @@
 # REVIEW-54.md
 
+## Burlingame State Park (`riburlingame`)
+
+**Story** (44 words): Burlingame State Park is a public recreation area located in the town of Charlestown, Rhode Island. Covering 3,100 acres, it features Watchaug Pond and opened as a campground in 1934. Mammals observed at the park include deer, rabbits, muskrat, mink, foxes, otters, and weasels.
+
+**Why it matters** (29 words): Up to 80 bird species nest in the park, and many more pass through during migration season. The campground's area abuts the Burlingame Management Area and Kimball Wildlife Sanctuary.
+
 ## East Beach (`rieastbeach`)
 
 **Story** (39 words): East Beach or East State Beach is a seaside public recreation area on Quonochontaug Neck in the town of Charlestown, Rhode Island, United States. Established as East Beach State Park in 1967, the area encompasses three miles of oceanfront.
@@ -83,10 +89,4 @@
 **Story** (52 words): Cheraw State Park is located in the northeast corner of the U.S. state of South Carolina. It is the oldest State Park in the South Carolina Park System and the largest originating from the Civilian Conservation Corps. This large park is best known for its championship 18-hole golf course and Lake Juniper.
 
 **Why it matters** (27 words): The park provides a home for wildlife such as white-tailed deer, fox squirrels, and multiple bird species. Visitors can find catfish, bass, and bream in the lake.
-
-## Croft State Park (`sccroft`)
-
-**Story** (53 words): Croft State Park is a state park in Spartanburg County, South Carolina, located on land used during World War II as Camp Croft. The land was farmed from the late 18th century before the government sold 7,000 of its 19,000 acres to the state for use as a park that opened in 1949.
-
-**Why it matters** (30 words): The park provides a home for various wildlife species including the white-tailed deer, Northern cardinal, and Eastern gray squirrel. Visitors can fish on two lakes, including the 165-acre Lake Craig.
 

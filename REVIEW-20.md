@@ -1,5 +1,11 @@
 # REVIEW-20.md
 
+## Horseshoe Lake State Park (`ilhorshoelake`)
+
+**Story** (35 words): Horseshoe Lake State Park is located in Madison County, Illinois, United States. It covers approximately 2,960 acres and surrounds a large horseshoe-shaped lake called Horseshoe Lake, which is the second largest natural lake in Illinois.
+
+**Why it matters** (30 words): The park has connections to Madison County Transit's Schoolhouse Trail, which connects to over 85 miles of bike trail in Madison County and a trail leading to downtown St. Louis.
+
 ## Illini State Park (`ilillini`)
 
 **Story** (29 words): Illini State Park covers 510 acres in LaSalle County, Illinois, United States. It entered into the state park system in 1934 and was dedicated a year later in 1935.
@@ -83,10 +89,4 @@
 **Story** (34 words): Clifty Falls State Park is named for the waterfalls on Clifty Creek in Indiana, United States. It covers 1,416 acres in Jefferson County and features a canyon where the sun only shines during midday.
 
 **Why it matters** (21 words): The park features Clifty Creek, Little Clifty Creek, and a canyon with waterfalls including Big Clifty Falls and Little Clifty Falls.
-
-## Fort Benjamin Harrison State Park (`infortbenjaminharr`)
-
-**Story** (39 words): Fort Benjamin Harrison State Park is located in Lawrence, Indiana, United States, and features one of the largest hardwood forests in central Indiana. Fall Creek runs inside the park. Wildlife such as deer and turtles can be seen there.
-
-**Why it matters** (19 words): The park provides a natural forest habitat in central Indiana and includes a connection to the Fall Creek Greenway.
 

@@ -1,5 +1,11 @@
 # REVIEW-55.md
 
+## Croft State Park (`sccroft`)
+
+**Story** (53 words): Croft State Park is a state park in Spartanburg County, South Carolina, located on land used during World War II as Camp Croft. The land was farmed from the late 18th century before the government sold 7,000 of its 19,000 acres to the state for use as a park that opened in 1949.
+
+**Why it matters** (30 words): The park provides a home for various wildlife species including the white-tailed deer, Northern cardinal, and Eastern gray squirrel. Visitors can fish on two lakes, including the 165-acre Lake Craig.
+
 ## Edisto Beach State Park (`scedistobeach`)
 
 **Story** (52 words): Edisto Beach State Park is located on the coast of South Carolina, on Edisto Island. It was created in 1935 on land donated by the Edisto Company and developed by the Civilian Conservation Corps. The park features South Carolina's longest system of handicapped-accessible hiking and biking trails winding through a maritime forest.
@@ -83,10 +89,4 @@
 **Story** (43 words): Sesquicentennial State Park is located in the Sandhills region of South Carolina. The state park covers 1,419 acres and was established due to Columbia's Sesquicentennial Celebration in 1936. It includes a 30-acre lake and 12 miles of trails for hiking and mountain biking.
 
 **Why it matters** (26 words): The park provides a natural habitat for various wildlife species including white-tailed deer, eastern gray squirrels, and North American beavers. It also features a 30-acre lake.
-
-## Waccamaw National Wildlife Refuge (`scwaccamawnational`)
-
-**Story** (38 words): Waccamaw National Wildlife Refuge is located in South Carolina, USA, and contains lands adjacent to the Pee Dee River, the Little Pee Dee River, and the Waccamaw River near their confluence. Established in 1997, it covers 22,931 acres.
-
-**Why it matters** (24 words): It preserves valuable undeveloped coastal wetland and adjacent uplands that provide habitats for wildlife. Among the species protected there is the endangered red-cockaded woodpecker.
 

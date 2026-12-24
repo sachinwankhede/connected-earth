@@ -1,5 +1,11 @@
 # REVIEW-32.md
 
+## George H. Crosby Manitou State Park (`mngeorgehcrosbyman`)
+
+**Story** (38 words): George H. Crosby Manitou State Park is located in Minnesota, US. It covers 3,320 acres of land donated by George H. Crosby in 1955. The park is situated on the Manitou River and was intentionally left largely undeveloped.
+
+**Why it matters** (24 words): The park contains many undisturbed miles of fir, cedar, spruce, and northern hardwoods. It was the first backpacking campground in the state of Minnesota.
+
 ## Glacial Lakes State Park (`mnglaciallakes`)
 
 **Story** (38 words): Glacial Lakes State Park is located in Minnesota, USA, and was founded in 1963. It features many glacial landforms and covers rolling prairie in the Leaf Mountains. Signalness Lake is the largest body of water in the park.
@@ -83,10 +89,4 @@
 **Story** (41 words): Tettegouche State Park is a Minnesota state park on the north shore of Lake Superior in the USA. It is 9,346 acres and contains six inland lakes, four waterfalls, and a beach. Peregrine falcons nest in the cliffs along Lake Superior.
 
 **Why it matters** (34 words): The park is bordered to the north by the Finland State Forest and shares the Red Dot motorized trail with it. It provides habitat for wildlife such as white-tail deer, moose, and black bear.
-
-## Whitewater State Park (`mnwhitewater`)
-
-**Story** (41 words): Whitewater State Park is located in Minnesota, United States, in Winona County in the southeastern blufflands area of the state. The 2,700-acre park preserves a stretch of the Whitewater River surrounded by rocky bluffs. It features scenic overlooks and trout fishing.
-
-**Why it matters** (30 words): The park is located where the Rochester Plateau Subsection and the Blufflands Subsection meet, both of which are part of the Paleozoic Plateau section of the Eastern Broadleaf Forest Province.
 

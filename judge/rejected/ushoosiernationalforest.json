@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text states that in the Charles C. Deam Wilderness Area, 'mules and horses must be used to maintain hiking trails'."
+ ],
+ "reason": "The source text says that no motorized vehicles are allowed in the wilderness area, which necessitates the use of mules and horses for maintenance, but the phrasing in the text incorrectly implies that mules and horses are a mandatory requirement for all trail maintenance activities rather than a consequence of the vehicle restriction.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Hoosier National Forest is a property managed by the United States Forest Service in the hills of Southern Indiana, covering a total area of 204,303 acres. Much of the forest is over karst, which is responsible for the many caves in southern Indiana.",
+ "matters": "It includes the Charles C. Deam Wilderness Area, the only recognized wilderness area left in Indiana, where mules and horses must be used to maintain hiking trails.",
+ "id": "ushoosiernationalforest",
+ "name": "Hoosier National Forest",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4536,
+  "candidatesTokenCount": 113,
+  "totalTokenCount": 4649,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4536
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T22:56:58+00:00",
+ "rejected": "The text states that in the Charles C. Deam Wilderness Area, 'mules and horses must be used to maintain hiking trails'."
+}

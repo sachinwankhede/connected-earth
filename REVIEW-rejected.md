@@ -446,7 +446,7 @@ Why: The park supports various species including the black bear and red fox.
 
 ## Hyde Memorial State Park (`nmhydememorial`) - matters has 72 characters (the place check needs 80 to 520)
 
-Story: Hyde Memorial State Park is located in New Mexico, United States, 8 miles northeast of Santa Fe in the Sangre de Cristo Mountains. Summertime activities include hiking and camping, while the park is popular for tubing on the snow-covered hillsides in the winter.
+Story: Hyde Memorial State Park is located in New Mexico, United States, 8 miles northeast of Santa Fe in the Sangre de Cristo Mountains. Summertime activities include hiking and camping, and the park is popular for tubing on the snow-covered hillsides in the winter.
 
 Why: The park was listed on the National Register of Historic Places in 2021.
 
@@ -492,11 +492,11 @@ Story: Harriman State Park is a state park in the U.S. state of New York, locate
 
 Why: The park lies within the Northeastern coastal forests ecoregion. On its northeastern edge, it borders Bear Mountain State Park and a forest reserve, and it partly borders the Sterling Forest reserve to the southwest.
 
-## Moreau Lake State Park (`nymoreaulake`) - matters has 48 characters (the place check needs 80 to 520)
+## Moreau Lake State Park (`nymoreaulake`) - matters has 78 characters (the place check needs 80 to 520)
 
-Story: Moreau Lake State Park is a 6,250-acre state park located in Saratoga County, New York, United States. It is situated in the southwest part of the town of Moreau on US 9 off Interstate 87 and features over 20 mi of hiking trails.
+Story: Moreau Lake State Park is a 6,250-acre state park in Saratoga County, New York, United States. It is located in the southwest part of the town of Moreau on US 9 off Interstate 87.
 
-Why: The state park is located near the Hudson River.
+Why: The park is located near the Hudson River and has over 20 mi of hiking trails.
 
 ## Schunnemunk State Park (`nyschunnemunk`) - story has 51 characters (the place check needs 120 to 620)
 
@@ -560,9 +560,9 @@ Why: It hosts species such as the Northern Cardinal, Song Sparrow, and Eastern g
 
 ## East Bay Bikepath (`rieastbaybikepath`) - names not in the research text: Canada-US
 
-Story: The East Bay Bikepath is a 14.5-mile paved rail trail in Rhode Island. It originates in Providence and continues southeast to Bristol along the shoreline of Narragansett Bay.
+Story: The East Bay Bikepath is a 14.5-mile paved rail trail located in Rhode Island, USA. Originally opening in 1855 as a railroad line, the path now runs along the shoreline of Narragansett Bay from Providence to Bristol.
 
-Why: The path is part of the East Coast Greenway, which connects the Canada-US border in Maine to Key West.
+Why: The path is part of the East Coast Greenway, connecting the Canada-US border in Maine to Key West.
 
 ## Cumberland Trail (`tncumberlandtrail`) - matters has 76 characters (the place check needs 80 to 520)
 
@@ -570,11 +570,11 @@ Story: Cumberland Trail went through Cumberland Gap and is located in Tennessee,
 
 Why: It is part of the Justin P. Wilson Cumberland Trail State Park in Tennessee.
 
-## Natchez Trace State Park (`tnnatcheztrace`) - story has 68 words (limit 60)
+## Natchez Trace State Park (`tnnatcheztrace`) - matters has 45 words (limit 40)
 
-Story: Natchez Trace State Park is located in western Tennessee, in the United States, and covers more than 48,000 acres. It was named for the historic Natchez Trace woodland path, an important wilderness trail during the late 18th and early 19th centuries. The park was built during the New Deal on land bought from residents who could no longer farm due to erosion, and includes woodlands and four lakes.
+Story: Natchez Trace State Park is a state park located in western Tennessee, in the United States. It covers more than 48,000 acres and features woodlands, four lakes, and several wilderness trails. The park was named for the historic Natchez Trace woodland path.
 
-Why: The park was named for the historic Natchez Trace woodland path, which was an important wilderness trail used by Native Americans as a trade path for hundreds of years before European and American explorers, traders, and immigrants traveled it.
+Why: The park was built during the New Deal on land bought from residents who could no longer farm the land due to erosion. It was named for the historic Natchez Trace woodland path, an important wilderness trail during the late 18th and early 19th centuries.
 
 ## Radnor Lake State Natural Area (`tnradnorlake`) - story has 63 words (limit 60)
 
@@ -594,23 +594,23 @@ Story: Bitter Lake National Wildlife Refuge is located in central Chaves County,
 
 Why: Where the Chihuahuan Desert meets the Southern Plains, Bitter Lake is one of the most biologically significant wetland areas of the Pecos River basin. The Bitter Lake Group of lake and wetlands was listed as a National Natural Landmark in 1980.
 
-## Black Hills National Forest (`usblackhillsnationalfore`) - story has 73 words (limit 60)
+## Black Hills National Forest (`usblackhillsnationalfore`) - story has 64 words (limit 60)
 
-Story: Black Hills National Forest is located in southwestern South Dakota and northeastern Wyoming, United States, covering an area of over 1.25 million acres. Created as a forest reserve in 1897, the forest encompasses three distinct mountain ranges and features Black Elk Peak, the highest peak east of the Rocky Mountains in the United States. It is predominantly ponderosa pine and provides habitat for elk, mule deer, pronghorn, white-tailed deer, and numerous bird species.
+Story: Black Hills National Forest is located in southwestern South Dakota and northeastern Wyoming, United States. The forest has an area of over 1.25 million acres and encompasses three distinct mountain ranges: the Black Hills, the Elk Mountains, and the Bear Lodge Mountains. It is predominantly ponderosa pine and includes Black Elk Peak, the highest peak east of the Rocky Mountains in the United States.
 
-Why: The forest includes Black Elk Wilderness and is surrounded by separate areas administered by the National Park Service such as Jewel Cave National Monument, Mount Rushmore National Memorial, and Wind Cave National Park.
+Why: The forest contains the mountainous region known as the Black Hills and shelters wildlife such as elk, mule deer, pronghorn, and white-tailed deer. Its habitats also support birds along streams and near water sources.
 
-## Bosque Del Apache National Wildlife Refuge (`usbosquedelapachenationa`) - matters has 41 words (limit 40)
+## Bosque Del Apache National Wildlife Refuge (`usbosquedelapachenationa`) - matters has 43 words (limit 40)
 
-Story: Bosque del Apache National Wildlife Refuge is a national wildlife refuge located in southern New Mexico. Founded in 1939, it is a favorite spot to observe sandhill cranes, which spend the fall and winter in the area.
+Story: Bosque del Apache National Wildlife Refuge is located in southern New Mexico and was founded in 1939. It is a favorite spot to observe sandhill cranes, which spend the fall and winter in the area. The reserve is open year-round and provides safe harbor for its varied wildlife.
 
-Why: It hosts rare bird species like the southwestern subspecies of the willow flycatcher and the western distinct population segment of the yellow-billed cuckoo, as well as the last known population of the New Mexico meadow jumping mouse along the Rio Grande.
+Why: It hosts rare bird species including the southwestern subspecies of the willow flycatcher and the western distinct population segment of the yellow-billed cuckoo, and it is home to the last known population of the New Mexico meadow jumping mouse along the Rio Grande.
 
-## Columbia National Wildlife Refuge (`uscolumbianationalwildli`) - matters has 48 words (limit 40)
+## Columbia National Wildlife Refuge (`uscolumbianationalwildli`) - matters has 41 words (limit 40)
 
-Story: Columbia National Wildlife Refuge lies in the middle of the Drumheller Channeled Scablands of central Washington. The refuge features a scenic mixture of rugged cliffs, canyons, lakes, and sagebrush grasslands. Mammals such as raccoons, mink, badger, elk, coyote, skunk, Canadian lynx, deer, bobcat, beaver, porcupine, river otter, muskrat, and cougar inhabit the area.
+Story: Columbia National Wildlife Refuge lies in the middle of the Drumheller Channeled Scablands of central Washington. The refuge features a scenic mixture of rugged cliffs, canyons, lakes, and sagebrush grasslands. Mammals that inhabit the park include raccoon, mink, badger, elk, coyote, skunk, lynx, deer, bobcat, beaver, porcupine, river otter, muskrat, and cougar.
 
-Why: The favorable mixture of lakes and surrounding irrigated croplands, combined with mild winters and refuge protection, attracts large numbers of migrating and wintering mallard ducks, Canada geese, and swans. The wildlife is supported by water routed from the Grand Coulee Dam as part of the Columbia Basin Project.
+Why: The favorable mixture of lakes and surrounding irrigated croplands attracts large numbers of migrating and wintering mallard ducks, Canada geese, and swans. The wildlife is supported by water routed from the Grand Coulee Dam as part of the Columbia Basin Project.
 
 ## Don Edwards San Francisco Bay National Wildlife Refuge (`usdonedwardssanfrancisco`) - story has 62 words (limit 60)
 
@@ -664,7 +664,7 @@ Why: It protects one of the most important nesting sites and stopovers along the
 
 Story: The Superior National Forest is located in the Arrowhead Region of the state of Minnesota between the Canada–United States border and the north shore of Lake Superior. Administered by the United States Forest Service, it comprises over 3,900,000 acres of woods and waters. It contains a small slice of true boreal forest and a mixed conifer-hardwood forest known as the North Woods.
 
-Why: Northern Minnesota has the largest population of gray wolves in the lower 48 states, with approximately 300 to 400 wolves within the boundaries of this forest. This forest also has 163 nesting species of birds, the largest number of any national forest.
+Why: Northern Minnesota has the largest population of gray wolves in the lower 48 states, with approximately 300-400 wolves within the boundaries of this forest. The area is part of the greater Boundary Waters region along the border of Minnesota and the Canadian province of Ontario.
 
 ## Quail Creek State Park (`utquailcreek`) - story has 64 words (limit 60)
 

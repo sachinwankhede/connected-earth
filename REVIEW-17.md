@@ -1,5 +1,11 @@
 # REVIEW-17.md
 
+## Lake Manawa State Park (`ialakemanawa`)
+
+**Story** (31 words): Lake Manawa State Park is located in Council Bluffs, Iowa. It is based around Lake Manawa, which was created by Missouri River flooding during the late 1800s in southwest Council Bluffs.
+
+**Why it matters** (22 words): The park features a paved trail that connects to the Western Trails Center, Council Bluffs trail system, and the Wabash Trace trail.
+
 ## Lake of Three Fires State Park (`ialakeofthreefires`)
 
 **Story** (41 words): Lake of Three Fires State Park is a state park in Taylor County, Iowa, United States, covering 1,155 acres. Established in 1935, it is centered on an 85-acre lake and features camping facilities, six cabins, and ten miles of multi-use trails.
@@ -83,10 +89,4 @@
 **Story** (38 words): Dworshak State Park is a public recreation area covering 850 acres along the western shore of Dworshak Reservoir in Idaho, United States. The park comprises three units and provides opportunities for boating, fishing, camping, swimming, water-skiing, and hiking.
 
 **Why it matters** (17 words): Animals that inhabit this state park include deer, kokanee, osprey, black crappie, bass, trout, and bald eagles.
-
-## Eagle Island State Park (`ideagleisland`)
-
-**Story** (30 words): Eagle Island State Park is a public recreation area located in Idaho, USA. It covers 545 acres and is bordered by the north and south channels of the Boise River.
-
-**Why it matters** (20 words): The park provides a natural public recreation area featuring lakes and wetlands on the outskirts of the city of Eagle.
 

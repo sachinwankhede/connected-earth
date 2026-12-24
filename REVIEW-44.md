@@ -1,5 +1,11 @@
 # REVIEW-44.md
 
+## Monmouth Battlefield State Park (`njmonmouthbattlefi`)
+
+**Story** (45 words): Monmouth Battlefield State Park is an 1,818-acre New Jersey state park on the border of Manalapan and Freehold Township in Monmouth County, United States. It preserves the ground on which the Battle of Monmouth of the American Revolutionary War was fought on June 28, 1778.
+
+**Why it matters** (30 words): The park preserves a rural eighteenth-century landscape of farmland, orchards, hedgerows, woods and wetlands that served as the setting for one of the largest and longest battles of the war.
+
 ## Parvin State Park (`njparvin`)
 
 **Story** (53 words): Parvin State Park is a state park located in the southwestern part of New Jersey, situated around Parvin Lake on the edge of the Pine Barrens. In 1796, Lemuel Parvin settled in the area and dammed the Muddy Run stream to create Parvin Lake. The park includes pine forests, hardwood forests, and swamps.
@@ -83,10 +89,4 @@
 **Story** (35 words): Caballo Lake State Park is a state park of New Mexico, United States, located on the Rio Grande. Caballo Lake was created in the 1930s when the Caballo Dam was built across the Rio Grande.
 
 **Why it matters** (15 words): The primary attraction of the lake is fishing, with bass and walleye fishing most popular.
-
-## Cimarron Canyon State Park (`nmcimarroncanyon`)
-
-**Story** (53 words): Cimarron Canyon State Park is a state park in New Mexico, United States, located 3 miles east of Eagle Nest in the Colin Neblett Wildlife Area. The park extends for 8 miles along the Cimarron Canyon between Tolby Creek and Ute Park, where the Palisades Sill forms spectacular cliffs above the Cimarron River.
-
-**Why it matters** (19 words): The park is popular for trout fishing in the Cimarron River and its tributaries Clear Creek and Tolby Creek.
 

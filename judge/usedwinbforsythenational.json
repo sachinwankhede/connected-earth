@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The Edwin B. Forsythe National Wildlife Refuge is located in southern and south-central New Jersey along the Atlantic coast. Created in 1984, it protects more than 40,000 acres of southern New Jersey coastal habitats and tidal wetlands.",
+ "matters": "The refuge is located along most active flight paths of the Atlantic Flyway and provides vital habitat for migratory water birds and beach-nesting birds.",
+ "id": "usedwinbforsythenational",
+ "name": "Edwin B. Forsythe National Wildlife Refuge",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3936,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3981,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3936
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T22:56:00+00:00"
+}

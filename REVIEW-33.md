@@ -1,5 +1,11 @@
 # REVIEW-33.md
 
+## Whitewater State Park (`mnwhitewater`)
+
+**Story** (41 words): Whitewater State Park is located in Minnesota, United States, in Winona County in the southeastern blufflands area of the state. The 2,700-acre park preserves a stretch of the Whitewater River surrounded by rocky bluffs. It features scenic overlooks and trout fishing.
+
+**Why it matters** (30 words): The park is located where the Rochester Plateau Subsection and the Blufflands Subsection meet, both of which are part of the Paleozoic Plateau section of the Eastern Broadleaf Forest Province.
+
 ## Wild River State Park (`mnwildriver`)
 
 **Story** (50 words): Wild River State Park is a state park of Minnesota, United States, curving along 18 miles of the St. Croix River. Authorized in 1973, it is a mix of second-growth forest and meadow with scattered wetlands. Prevalent mammals include beaver, raccoon, river otter, fox, coyote, squirrel, mink, and white-tailed deer.
@@ -83,10 +89,4 @@
 **Story** (46 words): Elephant Rocks State Park is a geologic reserve in the Saint Francois Mountains in the U.S. state of Missouri. It features large granite boulders formed 1.4 billion years ago that resemble a train of pink circus elephants. The land was donated to the state in 1967.
 
 **Why it matters** (24 words): The park preserves a unique outcropping of Precambrian granite and includes an abandoned quarry. It is managed by the Missouri Department of Natural Resources.
-
-## Finger Lakes State Park (`mofingerlakes`)
-
-**Story** (59 words): Finger Lakes State Park is an unusual public recreation area in Boone County near the city of Columbia, Missouri, because the site was reclaimed after having been strip mined for coal. It consists of 1,138 acres and is adjacent to the Rocky Fork Lakes Conservation Area. The park features many hills and gullies crossed by trails for off-road vehicles.
-
-**Why it matters** (31 words): The park is one of two state parks in Missouri used for off-road vehicles. Its history is connected to mining, and it demonstrates the conversion of strip-mined land to recreational use.
 

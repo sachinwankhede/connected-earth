@@ -1,0 +1,22 @@
+{
+ "story": "Ha'ena State Park is a state park on the north shore of the Hawaiian island of Kauaʻi. Covering 230 acres, it provides access to beaches, trails, and ancient Hawaiian sites including sea caves estimated to be more than 4,000 years old.",
+ "matters": "The park is an environmentally, culturally, or historically unique destination management example for state parks. It connects to Nā Pali Coast State Park via the Kalalau Trail.",
+ "article": "Ha'ena State Park",
+ "id": "hihaena",
+ "name": "Ha'ena State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3689,
+  "candidatesTokenCount": 108,
+  "totalTokenCount": 3797,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3689
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T22:49:52+00:00"
+}

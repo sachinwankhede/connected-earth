@@ -1,5 +1,11 @@
 # REVIEW-42.md
 
+## Forest Lake State Park (`nhforestlake`)
+
+**Story** (36 words): Forest Lake State Park is a 397-acre state park located in Dalton, New Hampshire. It offers a 200-foot sandy beach on the shore of Forest Lake. Visitors can enjoy swimming, picnicking, mountain biking, fishing, and boating.
+
+**Why it matters** (29 words): The park provides a home for various animals including the Ruffed Grouse, Snowshoe hare, and American black bear that find food sources such as Canadian Bunchberry within the area.
+
 ## Franconia Notch State Park (`nhfranconianotch`)
 
 **Story** (53 words): Franconia Notch State Park is a public recreation area and nature preserve in New Hampshire, United States. It straddles eight miles of Interstate 93 as it passes through a mountain pass between the Kinsman Range and Franconia Range in the White Mountains. Eagle Cliffs are named for the eagles that sometimes roost there.
@@ -83,10 +89,4 @@
 **Story** (60 words): Umbagog National Wildlife Refuge is located in Coös County, New Hampshire, and Oxford County, Maine. It protects over 25,650 acres of wetland and forested upland habitat along Umbagog Lake. Situated at the southern range of the boreal forests and the northern range of the deciduous forests, the area is a transition zone providing homes to species of both habitat types.
 
 **Why it matters** (40 words): The diversity of exceptional habitats provides excellent breeding and foraging areas for migratory birds, endangered species, resident wildlife, and rare plants. It is situated at the southern range of the boreal forests and the northern range of the deciduous forests.
-
-## Weeks State Park (`nhweeks`)
-
-**Story** (47 words): Weeks State Park is located in New Hampshire, USA. Built in 1912 for John Wingate Weeks, the 420-acre parcel occupies Prospect Mountain overlooking the Connecticut River. Given to the state in 1941 by Weeks' children, it features a historic estate, a stone observation tower, and hiking trails.
-
-**Why it matters** (35 words): The property connects to the early 20th-century conservation movement and John Wingate Weeks, who was a driving force in the passage of the Weeks Act allowing for the establishment of the White Mountain National Forest.
 

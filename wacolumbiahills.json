@@ -1,22 +1,22 @@
 {
- "story": "Columbia Hills State Park is a Washington public recreation area occupying 3,338 acres on Horsethief Lake, an impoundment of the Columbia River. Created in 2003, it features petroglyph panels saved from inundation by the nearby Dalles Dam.",
- "matters": "The park provides a public space in Klickitat County for outdoor activities and preserves historical petroglyph panels from the region.",
+ "story": "Columbia Hills State Park is a Washington public recreation area located in Klickitat County. It occupies 3,338 acres on Horsethief Lake, an impoundment of the Columbia River. The state park was created in 2003 with the merger of Horsethief Lake State Park and Dalles Mountain Ranch.",
+ "matters": "Several petroglyph panels that were saved from inundation by the nearby Dalles Dam have been installed in the park.",
  "article": "Columbia Hills",
  "id": "wacolumbiahills",
  "name": "Columbia Hills State Park",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 2074,
-  "candidatesTokenCount": 95,
-  "totalTokenCount": 2169,
+  "promptTokenCount": 3903,
+  "candidatesTokenCount": 103,
+  "totalTokenCount": 4006,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 2074
+    "tokenCount": 3903
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T20:11:38+00:00"
+ "at": "2026-12-24T22:49:35+00:00"
 }

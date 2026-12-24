@@ -1,5 +1,23 @@
 # REVIEW-64.md
 
+## Gateway National Recreation Area (`usgatewaynationalrecreat`)
+
+**Story** (41 words): Gateway National Recreation Area is a 26,607-acre national recreation area located in New York City and Monmouth County, New Jersey. Created in 1972, it provides recreational opportunities like ocean swimming, bird watching, boating, hiking, and camping in a dense urban environment.
+
+**Why it matters** (34 words): It preserves and protects scarce or unique natural, cultural, and recreational resources, representing some of the last remnants of the original shoreline. It also serves as a nesting area for the threatened piping plover.
+
+## George Washington Memorial Parkway (`usgeorgewashingtonmemori`)
+
+**Story** (43 words): The George Washington Memorial Parkway is a 25-mile-long limited-access parkway located in the District of Columbia, Maryland, and Virginia, United States. Maintained by the National Park Service, it runs along the south bank of the Potomac River from Mount Vernon to McLean, Virginia.
+
+**Why it matters** (27 words): The parkway connects to the Potomac Palisades and serves as an extension of the District of Columbia park system, protecting natural and historic areas along the river.
+
+## George Washington National Forest (`usgeorgewashingtonnation`)
+
+**Story** (49 words): George Washington National Forest was established on May 16, 1918, as the Shenandoah National Forest and was renamed on June 28, 1932. It is located in Virginia, West Virginia, USA, in the Appalachian Mountains. The black bear, white-tailed deer, bobcat, bald eagles, weasel, otter, and marten inhabit the forests.
+
+**Why it matters** (39 words): The mountainous terrain supports a variety of plant life, including over 50 species of trees and over 2,000 species of shrubs and herbaceous plants. The forests contain old-growth forests representing all of the major forest communities found within them.
+
 ## Gifford Pinchot National Forest (`usgiffordpinchotnational`)
 
 **Story** (41 words): Gifford Pinchot National Forest is located in southern Washington, extending 116 km along the western slopes of the Cascade Range. It includes broad old-growth forests, high mountain meadows, several glaciers, and numerous volcanic peaks, with an area of 1.32 million acres.
@@ -42,6 +60,12 @@
 
 **Why it matters** (36 words): The forest has over 100 miles of shoreline and both units have shoreline on both Lake Superior and Lake Michigan. The east unit also has shoreline on Lake Huron and includes Round Island and its lighthouse.
 
+## Hoosier National Forest (`ushoosiernationalforest`)
+
+**Story** (43 words): Hoosier National Forest is a property managed by the United States Forest Service in the hills of Southern Indiana, covering a total area of 204,303 acres. Much of the forest is over karst, which is responsible for the many caves in southern Indiana.
+
+**Why it matters** (27 words): It includes the Charles C. Deam Wilderness Area, the only recognized wilderness area left in Indiana, where mules and horses must be used to maintain hiking trails.
+
 ## Horicon National Wildlife Refuge (`ushoriconnationalwildlif`)
 
 **Story** (52 words): Horicon National Wildlife Refuge is located in Wisconsin, USA, and covers the northern two-thirds of Horicon Marsh. It spans approximately 21,400 acres, or 87 square kilometers, and is managed by the U.S. Fish and Wildlife Service. The refuge provides a habitat for ducks, pelicans, great blue herons, and millions of migrating waterfowl.
@@ -65,28 +89,4 @@
 **Story** (45 words): Jefferson National Forest was formed on April 21, 1936, in Virginia, West Virginia, Kentucky, and Tennessee. It was combined with another forest into an administrative entity covering land in the Appalachian Mountains. Animals such as the black bear, bobcat, and white-tailed deer inhabit the forests.
 
 **Why it matters** (28 words): The forests contain approximately 230,000 acres of old-growth forests representing all of the major forest communities found within them. The mountainous terrain supports over 50 species of trees.
-
-## John Day Fossil Beds National Monument (`usjohndayfossilbedsnatio`)
-
-**Story** (40 words): John Day Fossil Beds National Monument is located in east-central Oregon. It covers 13,944 acres of semi-desert shrublands, riparian zones, and colorful badlands across three separate units. The park is known for its well-preserved layers of fossil plants and mammals.
-
-**Why it matters** (31 words): The monument preserves fossil plants and mammals that lived in the region between the late Eocene and the late Miocene. Paleontologists have been studying these important fossils since the 19th century.
-
-## Kaibab National Forest (`uskaibabnationalforest`)
-
-**Story** (46 words): Kaibab National Forest borders both the north and south rims of the Grand Canyon in north-central Arizona, United States. Its 1.6 million acres is divided into three sections and features trees like ponderosa pine, aspen, and oak, alongside wildlife such as mule deer and Abert's squirrels.
-
-**Why it matters** (33 words): The forest includes four designated wilderness areas and shelters various native animals and plants. Part of the area is set aside for the protection of game animals and birds as a breeding place.
-
-## Katahdin Woods and Waters National Monument (`uskatahdinwoodsandwaters`)
-
-**Story** (45 words): Katahdin Woods and Waters National Monument spans 87,563 acres of mountains and forestland in northern Penobscot County, Maine. President Barack Obama proclaimed the land as a national monument on August 24, 2016. Native animals found here include moose, bobcats, bald eagles, salmon, and Canada lynx.
-
-**Why it matters** (34 words): The monument is located on the eastern border of Maine's Baxter State Park and includes a section of the East Branch Penobscot River. The Penobscot Nation inhabited the area for more than 11,000 years.
-
-## Klamath Marsh National Wildlife Refuge (`usklamathmarshnationalwi`)
-
-**Story** (41 words): Klamath Marsh National Wildlife Refuge is located in Oregon, USA, and was established in 1958. Originally designated as Klamath Forest National Wildlife Refuge, it primarily consists of 40,000 acres. During summer months, visitors can canoe in Wocus Bay for wildlife observation.
-
-**Why it matters** (32 words): This large natural marsh provides important nesting, feeding, and resting habitat for waterfowl, while surrounding meadowlands and pine forests support diverse wildlife including sandhill cranes, great gray owls, and Rocky Mountain elk.
 

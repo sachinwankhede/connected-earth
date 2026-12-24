@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1240 passed, 89 flagged. Read only these; the judge flags or passes and never edits.
+1248 passed, 91 flagged. Read only these; the judge flags or passes and never edits.
 
 ## De Gray State Park (`ardegray`)
 
@@ -572,16 +572,6 @@ Story: Fort Pillow State Historic Park is located in western Tennessee in Lauder
 
 Why: The earthworks are preserved for their historic and archaeological significance and were added to the National Register of Historic Places in 1973 before being designated as a National Historic Landmark in 1974.
 
-## Natchez Trace State Park (`tnnatcheztrace`)
-
-Problems: The text claims the park covers more than 48,000 acres, but the source text states the park is 10,154 acres.
-
-Judge: The acreage figure provided in the story contradicts the specific park size mentioned in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Natchez Trace State Park is a state park located in western Tennessee, in the United States. It covers more than 48,000 acres and was built during the New Deal on land bought from residents who could no longer farm due to erosion. The park features woodlands, four lakes, and several wilderness trails.
-
-Why: The park was named for the historic Natchez Trace woodland path, an important wilderness trail during the late 18th and early 19th centuries. A western spur of the trace ran through part of the modern-day park.
-
 ## Pickett (`tnpickett`)
 
 Problems: Pickett is located in Tennessee, USA.
@@ -622,6 +612,16 @@ Story: The George Washington Memorial Parkway is a 25-mile-long limited-access p
 
 Why: The parkway connects to the Potomac Palisades and serves as an extension of the District of Columbia park system, protecting natural and historic areas along the river.
 
+## Hoosier National Forest (`ushoosiernationalforest`)
+
+Problems: The text states that in the Charles C. Deam Wilderness Area, 'mules and horses must be used to maintain hiking trails'.
+
+Judge: The source text says that no motorized vehicles are allowed in the wilderness area, which necessitates the use of mules and horses for maintenance, but the phrasing in the text incorrectly implies that mules and horses are a mandatory requirement for all trail maintenance activities rather than a consequence of the vehicle restriction. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Hoosier National Forest is a property managed by the United States Forest Service in the hills of Southern Indiana, covering a total area of 204,303 acres. Much of the forest is over karst, which is responsible for the many caves in southern Indiana.
+
+Why: It includes the Charles C. Deam Wilderness Area, the only recognized wilderness area left in Indiana, where mules and horses must be used to maintain hiking trails.
+
 ## Mojave National Preserve (`usmojavenationalpreserve`)
 
 Problems: says the preserve is in California and Nevada; the article says San Bernardino County, California (spot check, PR 2247)
@@ -652,6 +652,16 @@ Story: San Bernardino National Forest is a United States national forest in Sout
 
 Why: The reserve was created for the protection of watersheds and water resources. It contains an estimated 87,400 acres of old growth.
 
+## Sonny Bono Salton Sea National Wildlife Refuge (`ussonnybonosaltonseanati`)
+
+Problems: Established in 1930, the refuge has expanded to 37,900 acres today
+
+Judge: The source text states that 32,766 acres were set aside in 1930, not 37,900 acres. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: The Sonny Bono Salton Sea National Wildlife Refuge is located in the Imperial Valley of California, 40 miles north of the Mexican border. Established in 1930, the refuge has expanded to 37,900 acres today and provides sanctuary for hundreds of birds and wetland species.
+
+Why: Situated at the southern end of the Salton Sea, the refuge protects one of the most important nesting sites and stopovers along the Pacific Flyway.
+
 ## Jordan River OHV/ Modelport State Park (`utjordanriverohvmo`)
 
 Problems: The Red fox preys on the North American beaver.
@@ -662,6 +672,26 @@ Story: Jordan River OHV/ Modelport State Park is located in Utah, USA. It is hom
 
 Why: The park shelters various animals and plants that interact within the local ecosystem, including the Red fox which preys on the Mallard and North American beaver.
 
+## Scofield State Park (`utscofield`)
+
+Problems: The text mentions 'Red deer' as a species in the park, but the source text lists 'Red deer' (Cervus elaphus) which is not native to Utah and likely an error in the source data or its interpretation.
+
+Judge: The inclusion of Red deer (Cervus elaphus) is biologically inaccurate for a park in Utah, as this species is not native to the region, making the text confusing and factually incorrect regarding the park's wildlife. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Scofield State Park is located in Carbon County, Utah, in the United States. It is part of the Utah State Parks system and features Scofield Reservoir on the Price River.
+
+Why: The reservoir and its watershed are used for fishing, hunting, camping, and other recreations while providing water and flood protection for nearby communities.
+
+## Starvation State Park (`utstarvation`)
+
+Problems: The STORY text refers to the park as 'Starvation State Park' while the source text states it was renamed to 'Fred Hayes State Park at Starvation' in 2019.
+
+Judge: The name used in the STORY is outdated according to the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Fred Hayes State Park at Starvation is a state park in Duchesne County, Utah, United States, featuring the Starvation Reservoir. Established in 1972, the park features a scenic high-desert landscape and is popular for fishing and boating.
+
+Why: The reservoir is fed by the Strawberry River in the Uinta Basin, and is part of the Central Utah Project – Bonneville Unit.
+
 ## Button Bay State Park (`vtbuttonbay`)
 
 Problems: The text states the Button Point Natural Area is a 14-acre site, but the story claims it is an 8-acre peninsula.
@@ -671,16 +701,6 @@ Judge: The story incorrectly describes the size of the Button Point Natural Area
 Story: Button Bay State Park is a 253-acre state park located in Ferrisburgh, Vermont, United States, on the shore of Button Bay on Lake Champlain. It includes the Button Point Natural Area, which features an 8-acre peninsula with a mature forest stand and Button Island.
 
 Why: The park includes the Button Point Natural Area and provides habitat for wildlife watching, with species such as the Black-capped Chickadee, Mallard, and White Oak recorded nearby.
-
-## Columbia Hills State Park (`wacolumbiahills`)
-
-Problems: The text refers to the park as 'Columbia Hills State Park' while the source identifies it as 'Columbia Hills Historical State Park'.
-
-Judge: The name of the park is incomplete compared to the official name provided in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Columbia Hills State Park is a Washington public recreation area occupying 3,338 acres on Horsethief Lake, an impoundment of the Columbia River. Created in 2003, it features petroglyph panels saved from inundation by the nearby Dalles Dam.
-
-Why: The park provides a public space in Klickitat County for outdoor activities and preserves historical petroglyph panels from the region.
 
 ## Laponian Area (`whlaponia`)
 

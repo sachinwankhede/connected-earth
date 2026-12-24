@@ -1,5 +1,29 @@
 # REVIEW-65.md
 
+## John Day Fossil Beds National Monument (`usjohndayfossilbedsnatio`)
+
+**Story** (40 words): John Day Fossil Beds National Monument is located in east-central Oregon. It covers 13,944 acres of semi-desert shrublands, riparian zones, and colorful badlands across three separate units. The park is known for its well-preserved layers of fossil plants and mammals.
+
+**Why it matters** (31 words): The monument preserves fossil plants and mammals that lived in the region between the late Eocene and the late Miocene. Paleontologists have been studying these important fossils since the 19th century.
+
+## Kaibab National Forest (`uskaibabnationalforest`)
+
+**Story** (46 words): Kaibab National Forest borders both the north and south rims of the Grand Canyon in north-central Arizona, United States. Its 1.6 million acres is divided into three sections and features trees like ponderosa pine, aspen, and oak, alongside wildlife such as mule deer and Abert's squirrels.
+
+**Why it matters** (33 words): The forest includes four designated wilderness areas and shelters various native animals and plants. Part of the area is set aside for the protection of game animals and birds as a breeding place.
+
+## Katahdin Woods and Waters National Monument (`uskatahdinwoodsandwaters`)
+
+**Story** (45 words): Katahdin Woods and Waters National Monument spans 87,563 acres of mountains and forestland in northern Penobscot County, Maine. President Barack Obama proclaimed the land as a national monument on August 24, 2016. Native animals found here include moose, bobcats, bald eagles, salmon, and Canada lynx.
+
+**Why it matters** (34 words): The monument is located on the eastern border of Maine's Baxter State Park and includes a section of the East Branch Penobscot River. The Penobscot Nation inhabited the area for more than 11,000 years.
+
+## Klamath Marsh National Wildlife Refuge (`usklamathmarshnationalwi`)
+
+**Story** (41 words): Klamath Marsh National Wildlife Refuge is located in Oregon, USA, and was established in 1958. Originally designated as Klamath Forest National Wildlife Refuge, it primarily consists of 40,000 acres. During summer months, visitors can canoe in Wocus Bay for wildlife observation.
+
+**Why it matters** (32 words): This large natural marsh provides important nesting, feeding, and resting habitat for waterfowl, while surrounding meadowlands and pine forests support diverse wildlife including sandhill cranes, great gray owls, and Rocky Mountain elk.
+
 ## Kofa National Wildlife Refuge (`uskofanationalwildlifere`)
 
 **Story** (46 words): The Kofa National Wildlife Refuge is located in Arizona in the southwestern United States. Established in 1939, it encompasses over 665,400 acres of the Yuma Desert region of the Sonoran Desert. The rugged area features the Kofa Mountains and provides a home for desert bighorn sheep.
@@ -30,6 +54,12 @@
 
 **Why it matters** (21 words): The monument has lava tubes and a semi-arid desert environment that support a wide diversity of plant life and native wildlife.
 
+## Little Missouri National Grassland (`uslittlemissourinational`)
+
+**Story** (37 words): Little Missouri National Grassland is a National Grassland located in western North Dakota, United States. At 1,028,051 acres, it is the largest grassland in the country. A predominant feature of the grassland is colorful and beautiful badlands.
+
+**Why it matters** (25 words): The grassland includes threatened and endangered species that face potential long term negative impacts from oil and gas exploration, extraction, and distribution in the region.
+
 ## Little Pend Oreille National Wildlife Refuge (`uslittlependoreillenatio`)
 
 **Story** (38 words): The Little Pend Oreille National Wildlife Refuge is located east of Colville, Washington, along the west slope of the Selkirk Mountain Range. It is the only mountainous, mixed-conifer forest refuge outside Alaska and the largest in Washington state.
@@ -59,34 +89,4 @@
 **Story** (45 words): Lost Trail National Wildlife Refuge is an 8,834-acre National Wildlife Refuge located in Montana, established in 1999. The refuge consists of prairie and wetlands, and has a wide diversity of plant and animal species. It is part of the Western Montana National Wildlife Refuge Complex.
 
 **Why it matters** (30 words): Both the threatened grizzly bear and the endangered gray wolf live in the region, while the refuge itself provides a home for over 100 species of birds and many mammals.
-
-## Lower Klamath National Wildlife Refuge (`uslowerklamathnationalwi`)
-
-**Story** (49 words): Lower Klamath National Wildlife Refuge is a National Wildlife Refuge of the United States on the border between California and Oregon. Established by President Theodore Roosevelt in 1908, it was the first waterfowl refuge in the United States. It includes shallow freshwater marshes, open water, grassy uplands, and croplands.
-
-**Why it matters** (30 words): Refuge objectives include the protection of habitat for flora and fauna, including migrating waterfowl, and preserving the biodiversity of the Klamath Basin. It works to integrate wetlands and sustainable agriculture.
-
-## Lyndon B. Johnson National Grassland (`uslyndonbjohnsonnational`)
-
-**Story** (48 words): Lyndon B. Johnson National Grassland covers 20,309 acres in the Great Plains of the northern part of Texas near Decatur. Named after former U.S. president Lyndon B. Johnson, it is located primarily in the northern part of Wise County, with a small portion extending into southern Montague County.
-
-**Why it matters** (31 words): The national grassland is administered together with all four national forests and two national grasslands located entirely in Texas, and serves as recreation and grazing land for cattle and other livestock.
-
-## Maggie L. Walker (`usmaggielwalker`)
-
-**Story** (34 words): Maggie L. Walker is located in Virginia, USA, in the historic Jackson Ward neighborhood of Richmond. Walker's restored and furnished home has been designated a National Historic Site operated by the National Park Service.
-
-**Why it matters** (27 words): The site honors Maggie Lena Walker, an American businessperson and teacher who became the first African-American woman to charter a bank and serve as a bank president.
-
-## Manistee National Forest (`usmanisteenationalforest`)
-
-**Story** (28 words): The Manistee National Forest is located in northwest lower Michigan and covers 540,187 acres. It features sandy terrain covered with trees, numerous lakes, and frontage on Lake Michigan.
-
-**Why it matters** (20 words): It provides habitat for fish and wildlife while offering resources for local industry such as timber, minerals, and energy production.
-
-## Mark Twain National Forest (`usmarktwainnationalfores`)
-
-**Story** (46 words): Mark Twain National Forest spans 29 counties in the southern half of Missouri and was established on September 11, 1939. President Franklin D. Roosevelt signed it into existence after extensive logging disappeared by the 1920s. It features Greer Spring, the largest spring on National Forest land.
-
-**Why it matters** (31 words): The forest represents 11% of all forested land in Missouri and is mostly within the Ozarks, an ancient landscape featuring large permanent springs, caves, rocky barren glades, and old volcanic mountains.
 

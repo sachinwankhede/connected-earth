@@ -1,5 +1,11 @@
 # REVIEW-23.md
 
+## Big Bone Lick State Park (`kybigbonelick`)
+
+**Story** (37 words): Big Bone Lick State Park is located at Big Bone in Boone County, Kentucky. The name of the park comes from the Pleistocene megafauna fossils found there, including mammoths drawn to the location by a salt lick.
+
+**Why it matters** (26 words): The site holds historical significance with fossil deposits of giant creatures like mammoths and mastodons, and it preserves evidence of ancient animal activity and human habitation.
+
 ## Blue Licks Battlefield State Resort Park (`kybluelicksbattlef`)
 
 **Story** (41 words): Blue Licks Battlefield State Resort Park is located near Mount Olivet, Kentucky in Robertson and Nicholas counties. The park encompasses 148 acres and features a nature preserve containing a cedar glade. Animals formerly gathered here to lick salt deposits from springs.
@@ -83,10 +89,4 @@
 **Story** (31 words): Pine Mountain State Resort Park is located in Bell County, southeastern Kentucky, United States, on the Pine Mountain ridge in the Appalachians. Opened in 1924, it is Kentucky's first state park.
 
 **Why it matters** (19 words): A portion of the park is legally dedicated as a nature preserve by the Office of Kentucky Nature Preserves.
-
-## Taylorsville Lake State Park (`kytaylorsvillelake`)
-
-**Story** (34 words): Taylorsville Lake State Park is a public recreation area encompassing more than 1,650 acres in Spencer County, Kentucky. Its major feature is Taylorsville Lake, which extends into parts of Anderson County and Nelson County.
-
-**Why it matters** (26 words): Fishing is the main attraction because Taylorsville Lake is the most heavily stocked lake in the Commonwealth of Kentucky, known for its bluegill, bass, and crappie.
 

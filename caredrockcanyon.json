@@ -1,5 +1,5 @@
 {
- "story": "Red Rock Canyon State Park is a state park in California featuring scenic desert cliffs, buttes, and spectacular rock formations formed 3 million years ago. The park consists of approximately 27,000 acres within the Mojave Sector of the Tehachapi District of the California State Park System.",
+ "story": "Red Rock Canyon State Park is a state park in California featuring scenic desert cliffs, buttes, and rock formations formed 3 million years ago. It consists of approximately 27,000 acres within the Mojave Sector of the Tehachapi District of the California State Park System.",
  "matters": "Three overlapping desert ecosystems provide for wildlife that includes eagles, falcons, roadrunners, hawks, coyotes, kit foxes, bobcats, lizards, mice, and squirrels. The park also protects significant paleontology sites.",
  "article": "Red Rock Canyon State Park (California)",
  "id": "caredrockcanyon",
@@ -8,8 +8,8 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 3621,
-  "candidatesTokenCount": 114,
-  "totalTokenCount": 3735,
+  "candidatesTokenCount": 112,
+  "totalTokenCount": 3733,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -18,5 +18,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T20:03:43+00:00"
+ "at": "2026-12-24T22:47:55+00:00"
 }

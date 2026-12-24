@@ -1,0 +1,22 @@
+{
+ "story": "Don Edwards San Francisco Bay National Wildlife Refuge is located in California, USA, in the southern part of San Francisco Bay. Founded in 1974, it spans 30,000 acres of open bay, salt pond, salt marsh, mudflat, upland, and vernal pool habitats. It hosts over 280 species of birds each year.",
+ "matters": "The refuge is located along the Pacific Flyway, where millions of shorebirds and waterfowl stop to refuel during migration. It also provides critical habitat to resident species like the endangered California clapper rail and salt marsh harvest mouse.",
+ "article": "Don Edwards San Francisco Bay National Wildlife Refuge",
+ "id": "usdonedwardssanfrancisco",
+ "name": "Don Edwards San Francisco Bay National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 5304,
+  "candidatesTokenCount": 137,
+  "totalTokenCount": 5441,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5304
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T22:51:51+00:00"
+}

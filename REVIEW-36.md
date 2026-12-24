@@ -1,5 +1,11 @@
 # REVIEW-36.md
 
+## Stockton State Park (`mostockton`)
+
+**Story** (42 words): Stockton State Park is a public recreation area covering 2,176 acres in Missouri, USA. It occupies a peninsula on the shore of Stockton Lake, which was created in 1969. Species living in the area include the bald eagle and eastern gray squirrel.
+
+**Why it matters** (30 words): The park provides recreation on a peninsula situated between the Big Sac and Little Sac arms of Stockton Lake. The lake itself was formed when the Sac River was dammed.
+
 ## Swan Lake National Wildlife Refuge (`moswanlake`)
 
 **Story** (30 words): Swan Lake National Wildlife Refuge is a 10,795-acre National Wildlife Refuge established in 1937 in Chariton County, Missouri. It is located near the confluence of the Grand and Missouri Rivers.
@@ -10,7 +16,7 @@
 
 **Story** (51 words): Table Rock State Park is a public recreation area in the U.S. state of Missouri consisting of 356 acres located in Taney County and Stone County on Table Rock Lake along the southern side of the city of Branson. Its facilities include a marina, campgrounds, and trails for hiking and bicycling.
 
-**Why it matters** (25 words): The public recreation area provides a habitat and food source for local wildlife species such as the white-tailed deer, eastern gray squirrel, and wild birds.
+**Why it matters** (26 words): Wildlife such as the white-tailed deer, eastern gray squirrel, and wild birds live here in an area that features facilities like a marina, campgrounds, and trails.
 
 ## Thousand Hills State Park (`mothousandhills`)
 
@@ -83,10 +89,4 @@
 **Story** (31 words): Lake Lincoln State Park is a state park in the U.S. state of Mississippi, located southeast of Wesson. It features 550-acre Lake Lincoln where visitors can boat, swim, waterski, and fish.
 
 **Why it matters** (16 words): The park provides a nature trail, picnic areas, and overnight camping facilities for visitors in Mississippi.
-
-## Lake Lowndes State Park (`mslakelowndes`)
-
-**Story** (26 words): Lake Lowndes State Park is a public recreation area located in Mississippi, USA. It features 150-acre Lowndes Lake and seven miles of hiking and equestrian trails.
-
-**Why it matters** (15 words): The state park provides a public recreation area with boating, waterskiing, fishing, campsites, and cabins.
 
