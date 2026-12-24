@@ -147,4 +147,12 @@ class Story(PT.Base):
         with contextlib.redirect_stdout(io.StringIO()): self.assertEqual(A.main(['--file', f]), 1)
 
 
+class CiteArticleTests(unittest.TestCase):
+    def test_the_found_article_gets_the_day_it_was_read(self):
+        place = {'sources': [{'title': 'Wikipedia: Sirmilik', 'url': 'x', 'at': 'unknown'}, {'title': 'GBIF: x', 'at': '2026-01-01'}]}
+        A.cite_article(place, 'Sirmilik National Park', '2026-12-24', 123)
+        self.assertEqual(place['sources'][0], {'title': 'Wikipedia: Sirmilik National Park', 'url': 'https://en.wikipedia.org/wiki/Sirmilik_National_Park', 'at': '2026-12-24', 'rev': 123})
+        self.assertEqual(place['sources'][1], {'title': 'GBIF: x', 'at': '2026-01-01'})
+
+
 if __name__ == '__main__': unittest.main()

@@ -116,6 +116,16 @@ def article_step(place, full, wiki=None):
     return pg, note
 
 
+def cite_article(place, page, today, rev=None):
+    """Point the draft's Wikipedia source at the article that was found, with the day it was read and its revision (#1662). The draft marks that entry `unknown`: it was built from the name alone, before any page was read."""
+    import wikinames
+    for s in place.get('sources', []):
+        if not s.get('title', '').startswith('Wikipedia:'): continue
+        s.update(title='Wikipedia: ' + wikinames.base(page), url=wikinames.wurl(page), at=today)
+        if rev: s['rev'] = rev
+        else: s.pop('rev', None)
+
+
 def picture_step(place, scratch):
     """Look for a licensed picture in a scratch folder; returns (entry, jpg bytes, why)."""
     import place_photos as pp, placepictures as pic
@@ -178,8 +188,8 @@ def gather_for(root, key='', dry=False):
             if pg:
                 import wikinames
                 title = wikinames.base(pg['title']); place['name'] = title; place['short'] = wikinames.short(title); place['imgwiki'] = title
-                for s in place.get('sources', []):
-                    if s.get('title', '').startswith('Wikipedia:'): s['title'] = 'Wikipedia: ' + title; s['url'] = wikinames.wurl(pg['title'])
+                import speciessource, wm
+                cite_article(place, pg['title'], datetime.date.today().isoformat(), speciessource.revision_of(wm.get, pg['title']))
                 steps['article'] = {'result': 'found', 'detail': pg['title']}
             else: steps['article'] = {'result': 'missing', 'detail': note}; skip('outline', 'picture'); return steps, place, lambda: None
             osrc = None; opage = None
