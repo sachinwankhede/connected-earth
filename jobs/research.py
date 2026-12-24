@@ -42,10 +42,15 @@ def wiki_text(title):
     txt = re.sub(r'\n{3,}', '\n\n', txt).strip()
     return pages[0]['title'], txt[:WIKI_CHARS] + ('\n[...trimmed]' if len(txt) > WIKI_CHARS else '')
 
+GLOBI_FAILS = [0]   # failures in a row; after 3 the service is taken to be down and is not asked again this run
+
 def globi(eater, food):
-    if OFFLINE: return None
+    if OFFLINE or GLOBI_FAILS[0] >= 3: return None
     u = 'https://api.globalbioticinteractions.org/interaction?sourceTaxon=%s&targetTaxon=%s&interactionType=eats&type=json.v2&limit=5' % (urllib.parse.quote(eater), urllib.parse.quote(food))
-    d = wm.get(u)
+    try: d = wm.get(u)
+    except RuntimeError as e:   # one failing lookup must not stop a whole batch: the link is shown as "not queried"
+        GLOBI_FAILS[0] += 1; print('globi: %s' % e); return None
+    GLOBI_FAILS[0] = 0
     return d if isinstance(d, list) else None
 
 def species_line(sp):
