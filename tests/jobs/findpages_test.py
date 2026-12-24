@@ -26,11 +26,16 @@ class Wrong(unittest.TestCase):
         self.assertEqual(D.wrong_sources(self.PLACE, lambda t: 'Raymond is a lake and park.'), [])
         self.assertEqual(D.wrong_sources(self.PLACE, lambda t: None), [])
 
+    def test_a_page_with_exactly_the_name_can_still_be_wrong(self):
+        place = {'park': True, 'name': 'Pickett', 'sources': [{'title': 'Wikipedia: Pickett', 'url': 'https://en.wikipedia.org/wiki/Pickett'}]}
+        self.assertEqual(D.wrong_sources(place, lambda t: 'Pickett is a surname.'), [0])
+
     def test_species_and_own_articles_are_kept(self):
         for name, title, text in (('Bandelier National Monument', 'Bandelier National Monument', 'A United States national monument.'),
                                   ('Monarch Butterfly Biosphere Reserve', 'Monarch butterfly', 'The monarch is a milkweed butterfly species.'),
                                   ('Kruger National Park', 'Impala', 'The impala is a medium-sized antelope.'),
-                                  ('Western Caucasus', 'Western Caucasus', 'A World Heritage site.')):
+                                  ('Western Caucasus', 'Western Caucasus', 'A World Heritage site.'),
+                                  ('Independence Rock', 'Independence Rock', 'A large granite rock.')):
             place = {'park': True, 'name': name, 'sources': [{'title': 'Wikipedia: ' + title, 'url': 'https://en.wikipedia.org/wiki/' + title.replace(' ', '_')}]}
             self.assertEqual(D.wrong_sources(place, lambda t: text), [], title)
 

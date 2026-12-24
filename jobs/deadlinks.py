@@ -67,17 +67,17 @@ def list_sources(place, disamb=()):
     """The indexes of the Wikipedia source entries of `place` whose page is a list ("List of Missouri state parks", #1982) or a disambiguation page ("Harriman State Park may refer to", #2003), which say nothing about the place itself."""
     return [i for i, s in enumerate(place.get('sources') or []) if LIST_TITLE.match(str(s.get('title') or '')) or (wiki_title(s) and wiki_title(s) in disamb)]
 
-SPECIES = re.compile(r'\b(species|subspecies|genus|reef|wetlands?|reserve|sanctuary|archipelago|ancient)\b', re.I)   # what a real source of a place speaks of
+SPECIES = re.compile(r'\b(species|subspecies|genus|reef|wetlands?|reserve|sanctuary|archipelago|ancient|rock|region|protected area|world heritage|seashore|monument|mountains?|range)\b', re.I)   # what a real source of a place speaks of
 
 def _words(text): return re.findall(r'[a-z0-9]+', str(text or '').lower().replace("'", '').replace('’', ''))
 
 def namesake(title, name):
-    """The title is made only of words from the place's name but is not the whole name ("Raymond" for "Raymond State Park"): the mistake of picking a page from part of a name."""
+    """The title is made only of words from the place's name ("Raymond", "Pickett"): the page may have been picked from the name alone, so its text is checked."""
     t = _words(title.split(' (')[0]); n = _words(name)
-    return bool(t) and t != n and set(t) <= set(n)
+    return bool(t) and set(t) <= set(n)
 
 def wrong_sources(place, pages):
-    """The indexes of a park's Wikipedia source entries whose page is about something else ("Raymond", "Pickett" for a park of that name, #1969): the title is only part of the place's name, has no park word, and the opening text speaks of no park, natural feature or species. Any other article (a species the park lists, the place under another name) is a real source and stays. `pages(title)` gives the page's opening text, or None when it cannot be read (then the entry is kept)."""
+    """The indexes of a park's Wikipedia source entries whose page is about something else ("Raymond", "Pickett" for a park of that name, #1969): the title is made of the place's name, has no park word, and the opening text speaks of no park, natural feature, protected site or species. Any other article (a species the park lists, the place under another name) is a real source and stays. `pages(title)` gives the page's opening text, or None when it cannot be read (then the entry is kept)."""
     import wikinames as W
     out = []
     if not place.get('park'): return out
