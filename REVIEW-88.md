@@ -1,5 +1,41 @@
 # REVIEW-88.md
 
+## Connecticut River Estuary (`xusct`)
+
+**Story** (42 words): The Connecticut River Estuary is located in the United States in Connecticut, where the Connecticut River discharges into Long Island Sound between Old Saybrook and Old Lyme. It is home to diverse species such as the American shad, osprey, and smooth cordgrass.
+
+**Why it matters** (25 words): The estuary features smooth cordgrass, which acts as an environmental engineer by accumulating sediment and building up land at the seaward edge of salt marshes.
+
+## Rock Creek Park (`xusdc`)
+
+**Story** (50 words): Rock Creek Park is a large urban park that bisects the Northwest quadrant of Washington, D.C. Created by Act of Congress in 1890, the park comprises 1,754 acres generally along Rock Creek, a tributary of the Potomac River. It is the oldest natural urban park in the National Park System.
+
+**Why it matters** (28 words): The parklands follow the course of Rock Creek across the D.C.-Maryland border to connect with Rock Creek Stream Valley Park and Rock Creek Regional Park in Montgomery County.
+
+## Delaware Bay and Bombay Hook (`xusde`)
+
+**Story** (40 words): The Bombay Hook National Wildlife Refuge is a 15,978-acre National Wildlife Refuge located in Delaware, USA, along Delaware Bay. Established on March 16, 1937, it protects wildlife and serves as a refuge and breeding ground for migratory and wintering waterfowl.
+
+**Why it matters** (33 words): The refuge is a focal point for waterfowl migrating along the Atlantic Flyway and for shorebirds visiting Delaware Bay, which is the second largest staging area for spring migratory shorebirds in North America.
+
+## Okefenokee National Wildlife Refuge (`xusga`)
+
+**Story** (39 words): The Okefenokee National Wildlife Refuge is a 402,000-acre National Wildlife Refuge located in Georgia and Florida, United States. Established in 1937, it protects a majority of the Okefenokee Swamp and is home to an abundance of plants and animals.
+
+**Why it matters** (27 words): The Okefenokee Swamp is one of the world's largest intact freshwater ecosystems and is world renowned for its amphibian populations that serve as bio-indicators of global health.
+
+## Konza Prairie and the Flint Hills (`xusks`)
+
+**Story** (53 words): The Konza Prairie Biological Station is an 8,616-acre protected area of native tallgrass prairie in the Flint Hills of northeastern Kansas. Owned by The Nature Conservancy and Kansas State University, it is located approximately 10 kilometres south of Manhattan, Kansas. A herd of approximately 200 bison graze on 2,400 acres of its hills.
+
+**Why it matters** (32 words): It serves as a natural laboratory for the study of ecological patterns and processes in native tallgrass prairie ecosystems, and is one of 26 sites within the Long Term Ecological Research Network.
+
+## Cape Cod National Seashore (`xusma`)
+
+**Story** (41 words): Cape Cod National Seashore is a US national seashore on Cape Cod in Massachusetts. Created on August 7, 1961, by President John F. Kennedy, it spans 43,607 acres. It includes ponds, woods, and beachfront of the Atlantic coastal pine barrens ecoregion.
+
+**Why it matters** (30 words): It encompasses habitats like shifting sand dunes and shores that support wildlife such as piping plovers and grey seals. Conservation efforts here include the restoration of the Herring River estuary.
+
 ## Platte River sandhill crane migration (central Platte valley) (`xusne`)
 
 **Story** (45 words): The Platte River sandhill crane migration takes place in the central Platte valley in Nebraska, USA. Fossil evidence in the river valley indicates this crane stopover has been active for over 10 million years. Up to 450,000 lesser sandhill cranes migrate through the area annually.
@@ -53,10 +89,4 @@
 **Story** (31 words): Espiritu Santo Highland Forest is in Vanuatu. The island belongs to the archipelago of Vanuatu in the Pacific region of Melanesia. Vanuatu's highest peak is Mount Tabwemasana in west-central Espiritu Santo.
 
 **Why it matters** (19 words): The island provides habitat for various species including the Pacific imperial pigeon, swamp harrier, and the fawn leaf-nosed bat.
-
-## South Luangwa National Park (`xzambia`)
-
-**Story** (52 words): South Luangwa National Park covers 9,050 square kilometres in eastern Zambia in the valley of the Luangwa River. It was founded as a game reserve in 1938 and became a national park in 1972. The meandering Luangwa River and its lagoons support over 400 bird species and more than 60 mammal species.
-
-**Why it matters** (37 words): The park spans two woodland savannah eco-regions and shares a lion conservation unit status with North Luangwa National Park. Its river and lagoons support abundant wildlife, including hippopotamuses whose dung fertilises the waters to sustain fish populations.
 

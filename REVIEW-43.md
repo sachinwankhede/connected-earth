@@ -1,5 +1,11 @@
 # REVIEW-43.md
 
+## Wellington State Park (`nhwellington`)
+
+**Story** (32 words): Wellington State Park is a public recreation area located on the southwest shore of Newfound Lake in New Hampshire, USA. Elizabeth R. Wellington turned over the land to the state in 1931.
+
+**Why it matters** (20 words): The park features the largest freshwater swimming beach in the New Hampshire state park system and offers activities like hiking.
+
 ## White Lake State Park (`nhwhitelake`)
 
 **Story** (36 words): White Lake State Park is a public recreation area in Tamworth, New Hampshire, in the United States. It covers 902.7 acres and surrounds White Lake, which is a typical glacial lake. The park is open year-round.
@@ -83,10 +89,4 @@
 **Story** (45 words): Monmouth Battlefield State Park is an 1,818-acre New Jersey state park on the border of Manalapan and Freehold Township in Monmouth County, United States. It preserves the ground on which the Battle of Monmouth of the American Revolutionary War was fought on June 28, 1778.
 
 **Why it matters** (30 words): The park preserves a rural eighteenth-century landscape of farmland, orchards, hedgerows, woods and wetlands that served as the setting for one of the largest and longest battles of the war.
-
-## Parvin State Park (`njparvin`)
-
-**Story** (53 words): Parvin State Park is a state park located in the southwestern part of New Jersey, situated around Parvin Lake on the edge of the Pine Barrens. In 1796, Lemuel Parvin settled in the area and dammed the Muddy Run stream to create Parvin Lake. The park includes pine forests, hardwood forests, and swamps.
-
-**Why it matters** (28 words): The park is in an area of transition between the Pine Barrens and hardwood forest, making its ecology unusually diverse. The endangered swamp pink grows in the park.
 

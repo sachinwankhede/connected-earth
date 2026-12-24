@@ -1,21 +1,22 @@
 {
- "story": "East Beach State Beach is a recreation area located in Rhode Island, United States. It features coastal areas with species such as the Rugosa Rose and Virginian Juniper.",
- "matters": "The park provides habitat and feeding interactions for species like the Common Eastern Bumble Bee and the Black-capped Chickadee.",
+ "story": "East Beach or East State Beach is a seaside public recreation area on Quonochontaug Neck in the town of Charlestown, Rhode Island, United States. Established as East Beach State Park in 1967, the area encompasses three miles of oceanfront.",
+ "matters": "The state beach abuts Ninigret National Wildlife Refuge and the state began setting up this natural reserve in a major way by acquiring additional parcels.",
+ "article": "East Beach State Beach",
  "id": "rieastbeach",
  "name": "East Beach",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 1931,
-  "candidatesTokenCount": 66,
-  "totalTokenCount": 1997,
+  "promptTokenCount": 3394,
+  "candidatesTokenCount": 99,
+  "totalTokenCount": 3493,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1931
+    "tokenCount": 3394
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-12T18:24:40+00:00"
+ "at": "2026-12-24T19:02:12+00:00"
 }

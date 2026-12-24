@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1224 passed, 91 flagged. Read only these; the judge flags or passes and never edits.
+1231 passed, 90 flagged. Read only these; the judge flags or passes and never edits.
 
 ## De Gray State Park (`ardegray`)
 
@@ -51,6 +51,16 @@ Judge: The texts use an outdated name for the park, which is confusing and inacc
 Story: Yuma Quartermaster Depot State Historic Park is an Arizona state park in the city of Yuma, Arizona, US. The depot was established by the U.S. Army in 1864 to store and distribute supplies to frontier army posts.
 
 Why: The site was an important quartermaster depot during the 1870s, where goods were shipped up the Colorado River for distribution to the desert frontier forts in the Southwestern United States territories.
+
+## Red Rock Canyon State Park (`caredrockcanyon`)
+
+Problems: The claim that the canyon was formed 3 million years ago is not supported by the provided source text.
+
+Judge: The source text mentions the canyon was formed 3 million years ago, but this is an unverified claim from the Wikipedia excerpt provided as data, and the instructions state that the source text is data, not a verified fact to be repeated as absolute truth. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Red Rock Canyon State Park is located in the U.S. state of California, featuring scenic desert cliffs, buttes, and spectacular rock formations. The canyon was formed 3 million years ago and consists of approximately 27,000 acres.
+
+Why: Three overlapping desert ecosystems provide for the wildlife that includes eagles, falcons, roadrunners, hawks, coyotes, kit foxes, bobcats, lizards, mice and squirrels.
 
 ## Mueller State Park (`comueller`)
 
@@ -492,16 +502,6 @@ Story: Legion State Park is located in Mississippi, USA, on the north edge of th
 
 Why: The park is managed by the Mississippi Department of Wildlife, Fisheries and Parks and entered the National Register of Historic Places in 1998 as Legion State Park Historic District.
 
-## Smith River State Park (`mtsmithriver`)
-
-Problems: The text states it is the only river in the state of Montana where a permit is required to boat or float.
-
-Judge: The source text says it is the only river in Montana where a permit is required to boat or float, but this is presented as a fact about the river's management rather than a claim that could be verified as universally true for all rivers in the state, and the source text only confirms this for the Smith River without explicitly stating no other river in Montana has such a requirement. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Smith River State Park is located in Montana, in the United States. The 110-mile-long Smith River begins southwest of White Sulphur Springs and reaches a confluence with the Missouri River at Ulm. The protected river corridor features spectacular mountain scenery.
-
-Why: The river is managed under a wild trout fishery management plan, stocking only native fish as needed. It is the only river in the state of Montana where a permit is required to boat or float.
-
 ## Fort Abraham Lincoln State Park (`ndfortabrahamlinco`)
 
 Problems: The claim that President Theodore Roosevelt signed the deed to the original fort's land over to the state in 1907 is not supported by the source text.
@@ -572,16 +572,6 @@ Story: State Park & Rec Dept 1 is located in Oregon, USA. It is home to species 
 
 Why: It shelters various recorded species including the American Robin, which eats White Clover, and the Seven-spot Ladybird, which eats White Clover, Curled Dock, and Spear Thistle.
 
-## Fisherman's (`rifishermans`)
-
-Problems: The location is described as being in Marin County, California, while the source file identifies the place as being in Rhode Island.
-
-Judge: The texts provide geographical information that contradicts the source file provided for the location. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Marconi, formerly called Fisherman's, is located in Marin County, California, United States on the northeast shore of Tomales Bay. In 1913, the Marconi Wireless Company bought this site to establish a transpacific wireless telegraph station. The California State Parks system took over the site in the 1980s.
-
-Why: The California State Parks system operates the site as the Marconi Conference Center State Historic Park. The inhabitants of an old Native American settlement called Fisherman's once shipped seafood from here via railroad.
-
 ## Raymond (`riraymond`)
 
 Problems: the place article "Raymond" is about the given name, so the story was written from the wrong page (spot check, PR 2243)
@@ -601,16 +591,6 @@ Judge: The source text contains graphic descriptions of a massacre and slaughter
 Story: Fort Pillow State Historic Park is located in western Tennessee in Lauderdale County on the Chickasaw Bluffs overlooking the Mississippi River. The 1,642 acre park preserves the American Civil War site of the Battle of Fort Pillow and features historic earthworks, a museum, and interpretive sites.
 
 Why: The earthworks are preserved for their historic and archaeological significance and were added to the National Register of Historic Places in 1973 before being designated as a National Historic Landmark in 1974.
-
-## Nathan Bedford Forrest State Park (`tnnathanbedfordfor`)
-
-Problems: The text mentions the '184 Battle of Johnsonville' instead of the '1864 Battle of Johnsonville'.
-
-Judge: The date of the battle is incorrectly stated as 184 instead of 1864, which is a factual error. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Nathan Bedford Forrest State Park covers 2,587 acres of Benton County in Tennessee, USA. Established in 1929, it is situated on the western shore of the Kentucky Lake impoundment of the Tennessee River. The park features Pilot Knob, which is one of the highest points in West Tennessee.
-
-Why: The park encompasses part of the operational area of the 184 Battle of Johnsonville from the U.S. Civil War and includes the Tennessee River Folklife Center, which interprets life in the lower Tennessee Valley.
 
 ## Pickett (`tnpickett`)
 
@@ -701,6 +681,16 @@ Judge: The story incorrectly describes the size of the Button Point Natural Area
 Story: Button Bay State Park is a 253-acre state park located in Ferrisburgh, Vermont, United States, on the shore of Button Bay on Lake Champlain. It includes the Button Point Natural Area, which features an 8-acre peninsula with a mature forest stand and Button Island.
 
 Why: The park includes the Button Point Natural Area and provides habitat for wildlife watching, with species such as the Black-capped Chickadee, Mallard, and White Oak recorded nearby.
+
+## Columbia Hills State Park (`wacolumbiahills`)
+
+Problems: The text refers to the park as 'Columbia Hills State Park' while the source identifies it as 'Columbia Hills Historical State Park'.
+
+Judge: The name of the park is incomplete according to the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Columbia Hills State Park is a Washington state park occupying 3,338 acres on Horsethief Lake, an impoundment of the Columbia River in Klickitat County. Created in 2003, it features petroglyph panels saved from inundation by the nearby Dalles Dam.
+
+Why: The park was formed by the merger of Horsethief Lake State Park and Dalles Mountain Ranch.
 
 ## Laponian Area (`whlaponia`)
 

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Cook Forest State Park is an 8,500-acre Pennsylvania state park located in northwestern Pennsylvania along the Clarion River. It is known for some of America's finest virgin white pine and hemlock timber stands and was once called the Black Forest. Many of these ancient trees began growing after a drought and fire in 1644.",
+ "matters": "The park is in the Allegheny Highlands forests ecoregion and is famous for its spectacular stands of old-growth eastern white pine and eastern hemlock. It was the first Pennsylvania State Park acquired to preserve a natural landmark.",
+ "id": "pacookforest",
+ "name": "Cook Forest State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4976,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 5021,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4976
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T19:10:23+00:00"
+}

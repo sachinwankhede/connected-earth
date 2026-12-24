@@ -1,5 +1,11 @@
 # REVIEW-47.md
 
+## Cathedral Gorge State Park (`nvcathedralgorge`)
+
+**Story** (33 words): Cathedral Gorge State Park is located in Lincoln County, Nevada, covering almost 1,800 acres. It features a dramatic landscape of eroded soft bentonite clay and narrow slot canyons formed from an ancient lakebed.
+
+**Why it matters** (26 words): The site includes diverse soil types away from the clay that allow various plant associations to grow, holding fragile sand dunes firm with wildflowers and grasses.
+
 ## Cave Lake State Park (`nvcavelake`)
 
 **Story** (33 words): Cave Lake State Park is a public recreation area occupying more than 4,000 acres in White Pine County, Nevada. It features a 32-acre reservoir created by the Cave Creek Dam constructed in 1932.
@@ -83,10 +89,4 @@
 **Story** (39 words): Captree State Park is a 340-acre state park located in New York, United States. It is situated on the easternmost end of Jones Beach Island and overlooks the Fire Island Inlet. The park is home to the Captree Fleet.
 
 **Why it matters** (25 words): The park provides boating and fishing access to the Atlantic Ocean and Long Island's Great South Bay. Anglers typically target flounder, fluke, and sea bass.
-
-## Clarence Fahnestock Memorial State Park (`nyclarencefahnesto`)
-
-**Story** (44 words): Clarence Fahnestock Memorial State Park is a state park located in Putnam and Dutchess counties, New York. Created in 1929 through a donation by Dr. Ernest Fahnestock, the park covers 15,638 acres. It features hiking trails, a beach on Canopus Lake, and fishing ponds.
-
-**Why it matters** (25 words): The park's forests form part of the Northeastern coastal forests ecoregion. During the winter season, part of the area functions as the Fahnestock Winter Park.
 

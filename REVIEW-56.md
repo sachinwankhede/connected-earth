@@ -1,5 +1,41 @@
 # REVIEW-56.md
 
+## Serengeti (`serengeti`)
+
+**Story** (45 words): The Serengeti spans the Mara and Arusha Regions of Tanzania and extends to southwestern Kenya. Over 1.5 million wildebeest, along with zebras and gazelles, make the largest annual animal migration in the world across the region. Lions, hyenas, leopards and crocodiles live off those herds.
+
+**Why it matters** (24 words): The Serengeti National Park has the largest lion population in Africa, and the wider Serengeti is counted among the Seven Natural Wonders of Africa.
+
+## Great Smoky Mountains (`smokies`)
+
+**Story** (50 words): Great Smoky Mountains National Park is a national park of the United States in the southeast, with parts in North Carolina and Tennessee. The park encompasses 522,419 acres and is internationally recognized for its mountains, waterfalls, biodiversity, and forests. The park was chartered by the United States Congress in 1934.
+
+**Why it matters** (30 words): The park is internationally recognized for its mountains, waterfalls, biodiversity, and forests, and was designated as a UNESCO World Heritage Site in 1983 and an International Biosphere Reserve in 1988.
+
+## Urban St. Louis (`stlurban`)
+
+**Story** (58 words): Urban St. Louis is located in Missouri, USA, with coordinates 38.63, -90.25. It is home to Forest Park, a public park in western St. Louis covering 1,326 acres that opened in 1876. The park features meadows, trees, ponds, lakes, and freshwater streams, and has restored prairie and wetlands areas that attract a greater variety of birds and wildlife.
+
+**Why it matters** (32 words): The park's restored natural habitats reduce flooding and attract an increased variety of birds and wildlife. These habitats provide homes for many species, including urban coyotes, peregrine falcons, Cooper's hawks, and raccoons.
+
+## Big Hill Pond State Park (`tnbighillpond`)
+
+**Story** (30 words): Big Hill Pond State Park is located in the southwestern part of McNairy County in southwestern Tennessee. The park covers an area of 4,138 acres and features Travis McNatt Lake.
+
+**Why it matters** (25 words): The floodplains of the Tuscumbia River and Cypress Creek contain small oxbow lakes and sloughs that provide desirable habitat for waterfowl, other wildlife, and fish.
+
+## Big Ridge State Park (`tnbigridge`)
+
+**Story** (50 words): Big Ridge State Park is a state park in Union County, Tennessee, in the southeastern United States, covering 3,687 acres on the southern shore of the Norris Reservoir. Most of the park is coated in a second-growth southern hardwood forest. Wildlife species include white-tail deer, beaver, heron, and wood duck.
+
+**Why it matters** (20 words): Migrating bald eagles and golden eagles are occasionally spotted in winter. The park is located in the Appalachian Ridge-and-Valley range.
+
+## Chickasaw State Park (`tnchickasaw`)
+
+**Story** (42 words): Chickasaw State Park is a state park located in Chester County, Tennessee, in the Southeastern United States. The park consists of 1,280 acres amidst a 14,384 acres state forest and includes Lake Placid, Lake Lajoie, and some of West Tennessee's highest areas.
+
+**Why it matters** (16 words): The park was named for the Chickasaw Indians who once inhabited West Tennessee and Northern Mississippi.
+
 ## Edgar Evins State Park (`tnedgarevins`)
 
 **Story** (30 words): Edgar Evins State Park is a state park in DeKalb County, Tennessee, in the southeastern United States. The park consists of 6,300 acres along the shores of Center Hill Lake.
@@ -38,9 +74,9 @@
 
 ## Nathan Bedford Forrest State Park (`tnnathanbedfordfor`)
 
-**Story** (48 words): Nathan Bedford Forrest State Park covers 2,587 acres of Benton County in Tennessee, USA. Established in 1929, it is situated on the western shore of the Kentucky Lake impoundment of the Tennessee River. The park features Pilot Knob, which is one of the highest points in West Tennessee.
+**Story** (49 words): Nathan Bedford Forrest State Park is a state park situated on the western shore of the Kentucky Lake impoundment of the Tennessee River in Benton County, Tennessee. Established in 1929, the park consists of 2,587 acres. It encompasses part of the operational area of the 1864 Battle of Johnsonville.
 
-**Why it matters** (34 words): The park encompasses part of the operational area of the 184 Battle of Johnsonville from the U.S. Civil War and includes the Tennessee River Folklife Center, which interprets life in the lower Tennessee Valley.
+**Why it matters** (30 words): The park includes Pilot Knob, which is one of the highest points in West Tennessee. It also features the Tennessee River Folklife Center, interpreting life in the lower Tennessee Valley.
 
 ## Norris Dam State Park (`tnnorrisdam`)
 
@@ -53,40 +89,4 @@
 **Story** (31 words): Panther Creek State Park is a state park in Morristown, Tennessee, United States. It has an area of approximately 1,444 acres and is located prominently on the shore of Cherokee Lake.
 
 **Why it matters** (16 words): The park offers a variety of recreational activities and features over 30 miles of hiking trails.
-
-## Pickett (`tnpickett`)
-
-**Story** (24 words): Pickett is located in Tennessee, USA. Species recorded within about 2.2 km of the park location include black bear, white-tailed deer, and tufted titmouse.
-
-**Why it matters** (16 words): The location supports various species recorded in GBIF, contributing to the local biodiversity of the region.
-
-## Pickwick Landing State Park (`tnpickwicklanding`)
-
-**Story** (41 words): Pickwick Landing State Park is a state park located in Hardin County, Tennessee, in the southeastern United States. It sits around the Pickwick Lake impoundment of the Tennessee River. Created in 1969, the park is named for a nineteenth-century riverboat stop.
-
-**Why it matters** (20 words): The park was formed when the State of Tennessee purchased the town of Pickwick Village from the Tennessee Valley Authority.
-
-## Pinson Mounds (`tnpinsonmounds`)
-
-**Story** (44 words): Pinson Mounds is located in Tennessee, USA, within the region known as the Eastern Woodlands. The prehistoric complex covers approximately 400 acres and includes 17 mounds built during the Middle Woodland period. It features Sauls' Mound, the second-highest surviving mound in the United States.
-
-**Why it matters** (27 words): The Pinson Mounds are part of Pinson Mounds State Archaeological Park and are situated amidst three distinctive biotic zones including oak forests, cypress forests, and beech forests.
-
-## Reelfoot National Wildlife Refuge (`tnreelfoot`)
-
-**Story** (34 words): Reelfoot National Wildlife Refuge covers 10,428 acres in Northwest Tennessee and Western Kentucky, consisting primarily of a buffer zone around Reelfoot Lake. Established in 1941, it formed after the New Madrid earthquakes of 1811-1812.
-
-**Why it matters** (28 words): It is one of the Mississippi River Basin's richest locations for waterfowl, aquatic life, and other wildlife, and uses stricter conservation practices on agricultural land to lessen siltation.
-
-## South Cumberland State Park (`tnsouthcumberland`)
-
-**Story** (34 words): South Cumberland State Park is a state park located in Tennessee, USA, on the Cumberland Plateau. Established in 1978, the park contains 12,166 acres and features over a dozen large waterfalls, including Foster Falls.
-
-**Why it matters** (20 words): The park protects a series of unique ecosystems on the escarpments and in the ravines of the Southern Cumberland Plateau.
-
-## Tims Ford State Park (`tntimsford`)
-
-**Story** (45 words): Tims Ford State Park is a state park in Franklin County, in the U.S. state of Tennessee, covering 3,546 acres on the north shore of Tims Ford Lake. It opened in 1978 with 478 acres and features steep terrain located in the Highland Rim province.
-
-**Why it matters** (31 words): The park takes its name from Tims Ford Lake, which was formed by a hydroelectric dam over the Elk River. It is managed by the Tennessee Department of Environment and Conservation.
 

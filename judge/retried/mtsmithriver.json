@@ -1,28 +1,28 @@
 {
  "verdict": "flag",
  "problems": [
-  "The text states the park consists of the state-owned Smith River, but the source clarifies it is a virtual park and that little of the area is owned by the state."
+  "The text states it is the only river in the state of Montana where a permit is required to boat or float."
  ],
- "reason": "The text incorrectly implies state ownership of the river itself as a park asset, whereas the source clarifies it is a 'virtual park' and that the state owns very little of the actual land or riverbed.",
+ "reason": "The source text says it is the only river in Montana where a permit is required to boat or float, but this is presented as a fact about the river's management rather than a claim that could be verified as universally true for all rivers in the state, and the source text only confirms this for the Smith River without explicitly stating no other river in Montana has such a requirement.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Smith River State Park is located in Montana in the United States. The park consists of the state-owned Smith River, a put-in access point called Camp Baker, boat camps on the shore, and an Eden Bridge take-out point. The Smith River is a 110-mile long river with spectacular mountain scenery.",
- "matters": "The park protects the Smith River corridor through management agreements with government agencies and private landowners. The state implements a wild trout fishery management plan for the river.",
+ "story": "Smith River State Park is located in Montana, in the United States. The 110-mile-long Smith River begins southwest of White Sulphur Springs and reaches a confluence with the Missouri River at Ulm. The protected river corridor features spectacular mountain scenery.",
+ "matters": "The river is managed under a wild trout fishery management plan, stocking only native fish as needed. It is the only river in the state of Montana where a permit is required to boat or float.",
  "id": "mtsmithriver",
  "name": "Smith River State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 4211,
-  "candidatesTokenCount": 92,
-  "totalTokenCount": 4303,
+  "promptTokenCount": 4411,
+  "candidatesTokenCount": 129,
+  "totalTokenCount": 4540,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 4211
+    "tokenCount": 4411
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T11:03:36+00:00",
- "rejected": "The text states the park consists of the state-owned Smith River, but the source clarifies it is a virtual park and that little of the area is owned by the state."
+ "at": "2026-12-24T17:43:13+00:00",
+ "rejected": "The text states it is the only river in the state of Montana where a permit is required to boat or float."
 }

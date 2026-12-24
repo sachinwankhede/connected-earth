@@ -1,5 +1,41 @@
 # REVIEW-53.md
 
+## Ohiopyle State Park (`paohiopyle`)
+
+**Story** (52 words): Ohiopyle State Park is a Pennsylvania state park situated on 20,500 acres between Chestnut Ridge and Laurel Hill in Fayette County, United States. The focal point is the more than 14 miles of the Youghiogheny River gorge that passes through the park. Opened to the public in 1965, it features several waterfalls.
+
+**Why it matters** (23 words): The park lies in the Appalachian mixed mesophytic forests ecoregion. It contains Ferncliff Peninsula, which is a 100-acre peninsula in the Youghiogheny River.
+
+## Oil Creek State Park (`paoilcreek`)
+
+**Story** (41 words): Oil Creek State Park is a Pennsylvania state park on 6,250 acres in Venango County, Pennsylvania in the United States. It follows Oil Creek between Titusville and Oil City, and contains cold water fishery creeks and a diverse second growth forest.
+
+**Why it matters** (35 words): The park is a wild area with a thriving wildlife population and crystal clean streams. It is adjacent to Drake Well Museum, the site of the first successful commercial oil well in the United States.
+
+## Prince Gallitzin State Park (`paprincegallitzin`)
+
+**Story** (41 words): Prince Gallitzin State Park is a 6,467-acre Pennsylvania state park located in Cambria County of West Central Pennsylvania in the United States. The park is home to Glendale Lake, a 1,635-acre man-made lake. Visitors can enjoy camping, hiking, swimming, and boating.
+
+**Why it matters** (29 words): The park provides a home for various wildlife and bird species, including white-tailed deer, wild turkeys, and red squirrels that live in habitats of beech, hemlock, and maple trees.
+
+## Pymatuning State Park (`papymatuning`)
+
+**Story** (41 words): Pymatuning State Park is a Pennsylvania state park covering 21,122 acres in Crawford County, Pennsylvania, in the United States. It contains the 17,088-acre Pymatuning Lake and is home to a wide variety of wildlife including bald eagles, white-tailed deer, and waterfowl.
+
+**Why it matters** (33 words): The park provides a protected gameland area where colonies of 20,000 Canada geese and many more ducks winter each year. It is also home to the University of Pittsburgh's Pymatuning Laboratory of Ecology.
+
+## Raccoon Creek State Park (`paraccooncreek`)
+
+**Story** (47 words): Raccoon Creek State Park is a 7,572-acre Pennsylvania state park on Raccoon Creek in Beaver County, Pennsylvania in the United States. Established in the 1930s, it is one of the largest state parks in Pennsylvania and includes large tracts of undeveloped land alongside a 314-acre Wildflower Reserve.
+
+**Why it matters** (32 words): The park lies within the Appalachian mixed mesophytic forests ecoregion. Its Wildflower Reserve contains one of the most diverse stands of wildflowers in western Pennsylvania, with over 700 species of plants identified.
+
+## Ricketts Glen State Park (`parickettsglenn`)
+
+**Story** (35 words): Ricketts Glen State Park covers 13,193 acres in Pennsylvania, USA, extending across Luzerne, Columbia, and Sullivan counties. It is a National Natural Landmark known for its old-growth forest and 24 named waterfalls along Kitchen Creek.
+
+**Why it matters** (29 words): The park is home to a wide variety of plants and animals, and was named an Important Bird Area by the Pennsylvania Audubon Society and an Important Mammal Area.
+
 ## Ridley Creek State Park (`paridleycreek`)
 
 **Story** (35 words): Ridley Creek State Park is a 2,606-acre Pennsylvania state park in Delaware County, Pennsylvania in the United States. Ridley Creek passes through the park, which offers hiking, biking, fishing, and picnicking within preserved old-growth forest.
@@ -38,55 +74,19 @@
 
 ## East Beach (`rieastbeach`)
 
-**Story** (28 words): East Beach State Beach is a recreation area located in Rhode Island, United States. It features coastal areas with species such as the Rugosa Rose and Virginian Juniper.
+**Story** (39 words): East Beach or East State Beach is a seaside public recreation area on Quonochontaug Neck in the town of Charlestown, Rhode Island, United States. Established as East Beach State Park in 1967, the area encompasses three miles of oceanfront.
 
-**Why it matters** (19 words): The park provides habitat and feeding interactions for species like the Common Eastern Bumble Bee and the Black-capped Chickadee.
+**Why it matters** (25 words): The state beach abuts Ninigret National Wildlife Refuge and the state began setting up this natural reserve in a major way by acquiring additional parcels.
 
 ## Fisherman's (`rifishermans`)
 
-**Story** (47 words): Marconi, formerly called Fisherman's, is located in Marin County, California, United States on the northeast shore of Tomales Bay. In 1913, the Marconi Wireless Company bought this site to establish a transpacific wireless telegraph station. The California State Parks system took over the site in the 1980s.
+**Story** (45 words): Marconi, formerly called Fisherman's, is located in Marin County, California, United States. It sits on the northeast shore of Tomales Bay at an elevation of about 70 feet above sea level. An old Native American settlement called Fisherman's once shipped seafood from here via railroad.
 
-**Why it matters** (33 words): The California State Parks system operates the site as the Marconi Conference Center State Historic Park. The inhabitants of an old Native American settlement called Fisherman's once shipped seafood from here via railroad.
+**Why it matters** (40 words): In 1913, the Marconi Wireless Company bought this site to establish a transpacific wireless telegraph station. The California State Parks system took over the site in the 1980s and now operates it as the Marconi Conference Center State Historic Park.
 
 ## John L. Curran Fishing Area (`rijohnlcurranfishi`)
 
 **Story** (27 words): John L. Curran Fishing Area is located in Rhode Island, USA. Species such as the Monarch butterfly, Song Sparrow, and American Robin are recorded near the location.
 
 **Why it matters** (19 words): The area supports various species occurrences including the Monarch butterfly, which eats plants like Common Milkweed and White Clover.
-
-## Misquamicut State Beach (`rimisquamicutstate`)
-
-**Story** (56 words): Misquamicut State Beach is a seaside public recreation area in the town of Westerly, Rhode Island. The state beach covers 51 acres and is 2 miles long, occupying a portion of a barrier island that separates Winnapaug Pond from the Atlantic Ocean. Following hurricane damage, condemnation proceedings culminated in the creation of the beach in 1959.
-
-**Why it matters** (22 words): It is one of the most popular beaches along the Rhode Island coast and is used extensively by people in the region.
-
-## Queens Forth Historic Site (`riqueensforth`)
-
-**Story** (22 words): Queens Forth Historic Site is located in Rhode Island, USA. Species found here include the Tufted Titmouse, Northern Cardinal, and Black-capped Chickadee.
-
-**Why it matters** (22 words): The site provides habitat where species such as the Tufted Titmouse and Northern Cardinal interact with plants like Asian Bittersweet and Sassafras.
-
-## Raymond (`riraymond`)
-
-**Story** (47 words): Raymond is located in Rhode Island, USA. Species such as the Common Greenbrier, Stag's-horn Sumach, Asian Bittersweet, Red maple, Black-capped Chickadee, Tufted Titmouse, Northern Cardinal, Common Eastern Bumble Bee, Eastern gray squirrel, Blue Jay, American Crow, White-breasted Nuthatch, Raccoon, and Coyote are recorded near the park location.
-
-**Why it matters** (25 words): It supports various species that interact through feeding links, such as the Black-capped Chickadee, Tufted Titmouse, and Northern Cardinal eating Common Greenbrier and Asian Bittersweet.
-
-## Sayles Finishing (`risaylesfinishing`)
-
-**Story** (26 words): Sayles Finishing is located in Rhode Island, USA. Species found in the park include the American Robin, Song Sparrow, Black-capped Chickadee, Canada goose, and Blue Jay.
-
-**Why it matters** (20 words): The park supports various species such as the Black-capped Chickadee eating Asian Bittersweet, and the Canada goose eating White Clover.
-
-## Scarborough Beach (`riscarboroughbeach`)
-
-**Story** (26 words): Scarborough Beach is located in Rhode Island, United States. It is a place that includes species such as the Rugosa Rose, Song Sparrow, and Harp seal.
-
-**Why it matters** (17 words): The location shelters various living species including the Eastern cottontail, Groundhog, White-tailed deer, and American herring gull.
-
-## Snake Den State Park (`risnakeden`)
-
-**Story** (37 words): Snake Den State Park is a public recreation area occupying 1,000 acres in the town of Johnston, Rhode Island. It includes a working farm, Dame Farm, and features walking trails for visitors to view foliage and wildlife.
-
-**Why it matters** (24 words): The state established the park to rescue open space in the greater Providence metropolitan area and to preserve part of the state's farming history.
 

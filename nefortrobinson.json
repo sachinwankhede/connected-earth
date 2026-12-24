@@ -1,6 +1,6 @@
 {
- "story": "Fort Robinson State Park is located in the Pine Ridge region of northwest Nebraska. It covers 22,000 acres and was established in 1956.",
- "matters": "The fort was declared a National Historic Landmark in 1960 and is part of the Fort Robinson and Red Cloud Agency historic district.",
+ "story": "Fort Robinson State Park is located in the Pine Ridge region of northwest Nebraska. It covers 22,000 acres and includes a former U.S. Army fort that now serves as a public recreation and historic preservation area.",
+ "matters": "The park preserves historic sites and buildings from its time as a military fort, a remount depot, and a base that played a major role in the Sioux Wars.",
  "article": "Fort Robinson",
  "id": "nefortrobinson",
  "name": "Fort Robinson State Park",
@@ -8,8 +8,8 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 4348,
-  "candidatesTokenCount": 79,
-  "totalTokenCount": 4427,
+  "candidatesTokenCount": 90,
+  "totalTokenCount": 4438,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -18,5 +18,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T17:37:21+00:00"
+ "at": "2026-12-24T19:01:39+00:00"
 }

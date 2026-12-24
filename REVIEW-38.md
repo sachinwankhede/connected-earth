@@ -80,9 +80,9 @@
 
 ## Smith River State Park (`mtsmithriver`)
 
-**Story** (40 words): Smith River State Park is located in Montana, in the United States. The 110-mile-long Smith River begins southwest of White Sulphur Springs and reaches a confluence with the Missouri River at Ulm. The protected river corridor features spectacular mountain scenery.
+**Story** (48 words): Smith River State Park is a protected river corridor in the United States state of Montana. The Smith River is a 110-mile long river that passes between the Big Belt Mountains and Little Belt Mountains. The park consists of the state-owned Smith River, boat camps, and access points.
 
-**Why it matters** (36 words): The river is managed under a wild trout fishery management plan, stocking only native fish as needed. It is the only river in the state of Montana where a permit is required to boat or float.
+**Why it matters** (24 words): The Smith River is the only river in the state of Montana where a permit is required to boat or float on the river.
 
 ## Bushy Lake State Natural Area (`ncbushylake`)
 

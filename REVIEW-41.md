@@ -26,9 +26,9 @@
 
 ## Fort Robinson State Park (`nefortrobinson`)
 
-**Story** (23 words): Fort Robinson State Park is located in the Pine Ridge region of northwest Nebraska. It covers 22,000 acres and was established in 1956.
+**Story** (36 words): Fort Robinson State Park is located in the Pine Ridge region of northwest Nebraska. It covers 22,000 acres and includes a former U.S. Army fort that now serves as a public recreation and historic preservation area.
 
-**Why it matters** (23 words): The fort was declared a National Historic Landmark in 1960 and is part of the Fort Robinson and Red Cloud Agency historic district.
+**Why it matters** (29 words): The park preserves historic sites and buildings from its time as a military fort, a remount depot, and a base that played a major role in the Sioux Wars.
 
 ## Indian Cave State Park (`neindiancave`)
 

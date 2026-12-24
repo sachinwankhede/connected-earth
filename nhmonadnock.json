@@ -1,0 +1,22 @@
+{
+ "story": "Monadnock State Park in Jaffrey, New Hampshire, United States, is a 1,017-acre state park located on and around 3,165-foot Mount Monadnock. The park is open to hiking, picnicking, camping, backpacking, snowshoeing, and cross country skiing.",
+ "matters": "In 1987, Mount Monadnock was designated a National Natural Landmark. The park is surrounded by thousands of acres of protected highlands.",
+ "article": "Monadnock State Park",
+ "id": "nhmonadnock",
+ "name": "Monadnock State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3587,
+  "candidatesTokenCount": 114,
+  "totalTokenCount": 3701,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3587
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T19:04:27+00:00"
+}

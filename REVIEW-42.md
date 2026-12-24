@@ -36,6 +36,12 @@
 
 **Why it matters** (20 words): The mountain is home to the Pack Monadnock Raptor Observatory, which draws regional birdwatchers who observe the autumn hawk migration.
 
+## Monadnock State Park (`nhmonadnock`)
+
+**Story** (35 words): Monadnock State Park in Jaffrey, New Hampshire, United States, is a 1,017-acre state park located on and around 3,165-foot Mount Monadnock. The park is open to hiking, picnicking, camping, backpacking, snowshoeing, and cross country skiing.
+
+**Why it matters** (21 words): In 1987, Mount Monadnock was designated a National Natural Landmark. The park is surrounded by thousands of acres of protected highlands.
+
 ## Northwood Meadows State Park (`nhnorthwoodmeadows`)
 
 **Story** (33 words): Northwood Meadows State Park covers 674.5 acres in the town of Northwood, New Hampshire. The state purchased the land in 1990. The wooded park features a vast wetlands area containing Burtt Wildlife Pond.
@@ -83,10 +89,4 @@
 **Story** (47 words): Weeks State Park is located in New Hampshire, USA. Built in 1912 for John Wingate Weeks, the 420-acre parcel occupies Prospect Mountain overlooking the Connecticut River. Given to the state in 1941 by Weeks' children, it features a historic estate, a stone observation tower, and hiking trails.
 
 **Why it matters** (35 words): The property connects to the early 20th-century conservation movement and John Wingate Weeks, who was a driving force in the passage of the Weeks Act allowing for the establishment of the White Mountain National Forest.
-
-## Wellington State Park (`nhwellington`)
-
-**Story** (32 words): Wellington State Park is a public recreation area located on the southwest shore of Newfound Lake in New Hampshire, USA. Elizabeth R. Wellington turned over the land to the state in 1931.
-
-**Why it matters** (20 words): The park features the largest freshwater swimming beach in the New Hampshire state park system and offers activities like hiking.
 

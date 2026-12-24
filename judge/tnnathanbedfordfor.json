@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts are accurate, neutral, and appropriate for a children's nature atlas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Nathan Bedford Forrest State Park is a state park situated on the western shore of the Kentucky Lake impoundment of the Tennessee River in Benton County, Tennessee. Established in 1929, the park consists of 2,587 acres. It encompasses part of the operational area of the 1864 Battle of Johnsonville.",
+ "matters": "The park includes Pilot Knob, which is one of the highest points in West Tennessee. It also features the Tennessee River Folklife Center, interpreting life in the lower Tennessee Valley.",
+ "id": "tnnathanbedfordfor",
+ "name": "Nathan Bedford Forrest State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3965,
+  "candidatesTokenCount": 42,
+  "totalTokenCount": 4007,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3965
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T19:14:11+00:00"
+}

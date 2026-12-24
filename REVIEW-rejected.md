@@ -118,7 +118,7 @@ Why: The park is home to the oopu alamo o, an endemic Hawaiian species of goby f
 
 Story: Ha'ena State Park is a state park on the north shore of the Hawaiian island of Kaua'i. Covering 230 acres, it features beaches, trails, and ancient Hawaiian sites including sea caves estimated to be more than 4,000 years old.
 
-Why: The park is a destination management example for state parks that are environmentally, culturally, or historically unique. It provides access to the Kalalau Trail, which is the only land access to Nā Pali Coast State Park.
+Why: The park is a destination management example for state parks that are environmentally, culturally, or historically unique. It provides the trailhead for the Kalalau Trail, which is the only land access to Nā Pali Coast State Park.
 
 ## Makena State Park (`himakena`) - matters has 58 characters (the place check needs 80 to 520)
 
@@ -324,12 +324,6 @@ Story: Zippel Bay State Park is a state park located in Lake of the Woods County
 
 Why: The bay is one of four known breeding areas for the rare piping plover, which is nearing extinction in the Great Lakes region of North America. Additionally, sandhill cranes nest on the northern side of Zippel Bay.
 
-## Edward "ted" and Pat Jones-confluence Point State Park (`moedwardtedandp`) - story has 83 characters (the place check needs 120 to 620)
-
-Story: Edward "ted" and Pat Jones-confluence Point State Park is located in Missouri, USA.
-
-Why: In the U.S. state of Missouri state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
-
 ## Grand Gulf State Park (`mograndgulf`) - matters has 46 characters (the place check needs 80 to 520)
 
 Story: Grand Gulf State Park is located in Missouri, USA. It is administered by the Division of State Parks of the Missouri Department of Natural Resources.
@@ -452,7 +446,7 @@ Why: The park supports various species including the black bear and red fox.
 
 ## Hyde Memorial State Park (`nmhydememorial`) - matters has 72 characters (the place check needs 80 to 520)
 
-Story: Hyde Memorial State Park is located in New Mexico, United States, 8 miles northeast of Santa Fe in the Sangre de Cristo Mountains. Summertime activities include hiking and camping, and the park is popular for tubing on the snow-covered hillsides in the winter.
+Story: Hyde Memorial State Park is a state park of New Mexico, United States, located 8 miles northeast of Santa Fe in the Sangre de Cristo Mountains. Summertime activities include hiking and camping, and the park is popular for tubing on the snow-covered hillsides in the winter.
 
 Why: The park was listed on the National Register of Historic Places in 2021.
 
@@ -498,11 +492,11 @@ Story: Harriman State Park is a state park in the U.S. state of New York, locate
 
 Why: The park lies within the Northeastern coastal forests ecoregion. On its northeastern edge, it borders Bear Mountain State Park and a forest reserve, and it partly borders the Sterling Forest reserve to the southwest.
 
-## Moreau Lake State Park (`nymoreaulake`) - matters has 42 characters (the place check needs 80 to 520)
+## Moreau Lake State Park (`nymoreaulake`) - matters has 48 characters (the place check needs 80 to 520)
 
-Story: Moreau Lake State Park is a 6,250-acre state park located in Saratoga County, New York, United States, in the southwest part of the town of Moreau. It features over 20 miles of hiking trails.
+Story: Moreau Lake State Park is a 6,250-acre state park located in Saratoga County, New York, United States. It is situated in the southwest part of the town of Moreau on US 9 off Interstate 87 and features over 20 mi of hiking trails.
 
-Why: The park is located near the Hudson River.
+Why: The state park is located near the Hudson River.
 
 ## Schunnemunk State Park (`nyschunnemunk`) - story has 51 characters (the place check needs 120 to 620)
 

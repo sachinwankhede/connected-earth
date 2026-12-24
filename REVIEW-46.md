@@ -1,5 +1,11 @@
 # REVIEW-46.md
 
+## Channel Islands National Park (`npchannelislands`)
+
+**Story** (43 words): Channel Islands National Park consists of five of the eight Channel Islands off the coast of California. Five of the islands were made into the national park on March 5, 1980. The park covers 249,561 acres, of which 79,019 acres are federal land.
+
+**Why it matters** (38 words): The purpose of Channel Islands National Park is to protect and connect the public to the nationally significant natural, scenic, wildlife, marine, ecological, historical, archeological, cultural, and scientific values of the Channel Islands in the state of California.
+
 ## Crater Lake National Park (`npcraterlake`)
 
 **Story** (44 words): Crater Lake National Park is located in southern Oregon. Established in 1902, it is the fifth-oldest national park in the United States and the only national park in Oregon. The park protects the caldera of Crater Lake, which was formed around 7,700 years ago.
@@ -83,10 +89,4 @@
 **Story** (40 words): Big Bend of the Colorado State Recreation Area is a 2,100-acre public recreation area on the west bank of the Colorado River in Nevada. It opened to the public in 1996 and has two miles of shoreline and riparian areas.
 
 **Why it matters** (17 words): The majority of its 2,100 acres consists of canyons and washes in the Lower Colorado River Valley.
-
-## Cathedral Gorge State Park (`nvcathedralgorge`)
-
-**Story** (33 words): Cathedral Gorge State Park is located in Lincoln County, Nevada, covering almost 1,800 acres. It features a dramatic landscape of eroded soft bentonite clay and narrow slot canyons formed from an ancient lakebed.
-
-**Why it matters** (26 words): The site includes diverse soil types away from the clay that allow various plant associations to grow, holding fragile sand dunes firm with wildflowers and grasses.
 

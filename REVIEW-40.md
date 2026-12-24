@@ -38,9 +38,9 @@
 
 ## Beaver Lake State Park (`ndbeaverlake`)
 
-**Story** (55 words): Beaver Lake State Park is located in Logan County, North Dakota. The state park occupies 273 acres of land on the western shore of 968-acre Beaver Lake. Local residents promoted the creation of the park to honor early settlers who lived on the shores of Beaver Lake, with dedication ceremonies taking place in July 1932.
+**Story** (49 words): Beaver Lake State Park is located in Logan County, North Dakota, about equidistant from Napoleon and Wishek. The state park occupies 273 acres of land on the western shore of 968-acre Beaver Lake. It began through the encouragement of local residents who met in 1929 to honor early settlers.
 
-**Why it matters** (28 words): The park honors the early settlers who lived on the shores of Beaver Lake. Laborers with the Works Progress Administration worked in the park in 1935 and 1936.
+**Why it matters** (22 words): The park honors the early settlers who lived on the shores of Beaver Lake. Its dedication ceremonies took place in July 1932.
 
 ## Cross Ranch State Park (`ndcrossranch`)
 

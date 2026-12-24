@@ -1,5 +1,29 @@
 # REVIEW-52.md
 
+## Blue Knob State Park (`pablueknob`)
+
+**Story** (44 words): Blue Knob State Park is a 6,128-acre Pennsylvania state park in Bedford County, Pennsylvania. It is named for Blue Knob, the second highest mountain in Pennsylvania. The park features hiking trails, wildlife, and the Mountain View Trail where scrub oak and striped maple grow.
+
+**Why it matters** (32 words): Hunting is permitted on about 5,000 acres of the park, and the park is next to Pennsylvania State Game Land 26. The most common game species are turkey, squirrels and white-tailed deer.
+
+## Bucktail State Park Natural Area (`pabucktail`)
+
+**Story** (45 words): Bucktail State Park Natural Area is a 16,433-acre Pennsylvania state park in Cameron and Clinton Counties in the United States. Officially designated in 1933, the park runs along Sinnemahoning Creek and the West Branch Susquehanna River and is primarily dedicated to wildlife viewing, especially elk.
+
+**Why it matters** (30 words): The river valley serves as a natural passageway for plants and animals, acting as an ideal gathering point because valleys tend to be warmer and wetter than the surrounding mountains.
+
+## Codorus State Park (`pacodorus`)
+
+**Story** (34 words): Codorus State Park covers 3,500 acres in southwestern York County, Pennsylvania. The park was created around Lake Marburg, an artificial lake covering 1,275 acres, and is named for Codorus Creek, which forms the lake.
+
+**Why it matters** (30 words): The park provides a home for wildlife such as white-tailed deer, eastern gray squirrels, and northern cardinals, and offers a public space for fishing, boating, and hiking along the lakeshore.
+
+## Cook Forest State Park (`pacookforest`)
+
+**Story** (54 words): Cook Forest State Park is an 8,500-acre Pennsylvania state park located in northwestern Pennsylvania along the Clarion River. It is known for some of America's finest virgin white pine and hemlock timber stands and was once called the Black Forest. Many of these ancient trees began growing after a drought and fire in 1644.
+
+**Why it matters** (37 words): The park is in the Allegheny Highlands forests ecoregion and is famous for its spectacular stands of old-growth eastern white pine and eastern hemlock. It was the first Pennsylvania State Park acquired to preserve a natural landmark.
+
 ## Elk State Park (`paelk`)
 
 **Story** (36 words): Elk State Park is a Pennsylvania state park in Jones Township, Elk County and Sergeant Township, McKean County, covering 3,192 acres. Inside the park sits East Branch Clarion River Lake, a man-made lake covering 1,160 acres.
@@ -36,6 +60,18 @@
 
 **Why it matters** (34 words): The history of Lehigh Gorge State Park is tied into the development of anthracite coal mining and the Canal Era. Some of the land bordering the river is Pennsylvania State Game Lands Number 141.
 
+## Marsh Creek State Park (`pamarshcreek`)
+
+**Story** (34 words): Marsh Creek State Park is a Pennsylvania state park located in the United States. It features the man-made Marsh Creek Lake, which is stocked with fish and serves as a stop for migrating waterfowl.
+
+**Why it matters** (25 words): The park provides additional drinking water for the Chester County Water Resources Authority and helps limit potential damage caused by seasonal flooding in the area.
+
+## Maurice K. Goddard State Park (`pamauricekgoddard`)
+
+**Story** (48 words): Maurice K. Goddard State Park is a 2,856-acre Pennsylvania state park located in Mercer County, United States. It features wildlife, waterways, and Lake Wilhelm, which was created by a dam built in 1971. Bald eagles, osprey, waterfowl, and many species of fish and amphibians make their home here.
+
+**Why it matters** (26 words): The park provides a vital resource and habitat for people and wildlife, featuring old fields, forests, and a reservoir that supports numerous fish and bird species.
+
 ## Moraine State Park (`pamoraine`)
 
 **Story** (40 words): Moraine State Park is a Pennsylvania state park located in Butler County, Pennsylvania. Covering 16,725 acres, the park is named for the glacial moraines that cover its land. It includes Lake Arthur, a man-made lake formed by impounding Muddy Creek.
@@ -53,40 +89,4 @@
 **Story** (30 words): Nockamixon State Park covers 5,286 acres in northern Bucks County, Pennsylvania. Opened in December 1973, its centerpiece is Lake Nockamixon, an artificial reservoir formed by a dam on Tohickon Creek.
 
 **Why it matters** (20 words): The park's name means place of soft soil in the Lenape language and it contains several historic Native American sites.
-
-## Ohiopyle State Park (`paohiopyle`)
-
-**Story** (52 words): Ohiopyle State Park is a Pennsylvania state park situated on 20,500 acres between Chestnut Ridge and Laurel Hill in Fayette County, United States. The focal point is the more than 14 miles of the Youghiogheny River gorge that passes through the park. Opened to the public in 1965, it features several waterfalls.
-
-**Why it matters** (23 words): The park lies in the Appalachian mixed mesophytic forests ecoregion. It contains Ferncliff Peninsula, which is a 100-acre peninsula in the Youghiogheny River.
-
-## Oil Creek State Park (`paoilcreek`)
-
-**Story** (41 words): Oil Creek State Park is a Pennsylvania state park on 6,250 acres in Venango County, Pennsylvania in the United States. It follows Oil Creek between Titusville and Oil City, and contains cold water fishery creeks and a diverse second growth forest.
-
-**Why it matters** (35 words): The park is a wild area with a thriving wildlife population and crystal clean streams. It is adjacent to Drake Well Museum, the site of the first successful commercial oil well in the United States.
-
-## Prince Gallitzin State Park (`paprincegallitzin`)
-
-**Story** (41 words): Prince Gallitzin State Park is a 6,467-acre Pennsylvania state park located in Cambria County of West Central Pennsylvania in the United States. The park is home to Glendale Lake, a 1,635-acre man-made lake. Visitors can enjoy camping, hiking, swimming, and boating.
-
-**Why it matters** (29 words): The park provides a home for various wildlife and bird species, including white-tailed deer, wild turkeys, and red squirrels that live in habitats of beech, hemlock, and maple trees.
-
-## Pymatuning State Park (`papymatuning`)
-
-**Story** (41 words): Pymatuning State Park is a Pennsylvania state park covering 21,122 acres in Crawford County, Pennsylvania, in the United States. It contains the 17,088-acre Pymatuning Lake and is home to a wide variety of wildlife including bald eagles, white-tailed deer, and waterfowl.
-
-**Why it matters** (33 words): The park provides a protected gameland area where colonies of 20,000 Canada geese and many more ducks winter each year. It is also home to the University of Pittsburgh's Pymatuning Laboratory of Ecology.
-
-## Raccoon Creek State Park (`paraccooncreek`)
-
-**Story** (47 words): Raccoon Creek State Park is a 7,572-acre Pennsylvania state park on Raccoon Creek in Beaver County, Pennsylvania in the United States. Established in the 1930s, it is one of the largest state parks in Pennsylvania and includes large tracts of undeveloped land alongside a 314-acre Wildflower Reserve.
-
-**Why it matters** (32 words): The park lies within the Appalachian mixed mesophytic forests ecoregion. Its Wildflower Reserve contains one of the most diverse stands of wildflowers in western Pennsylvania, with over 700 species of plants identified.
-
-## Ricketts Glen State Park (`parickettsglenn`)
-
-**Story** (35 words): Ricketts Glen State Park covers 13,193 acres in Pennsylvania, USA, extending across Luzerne, Columbia, and Sullivan counties. It is a National Natural Landmark known for its old-growth forest and 24 named waterfalls along Kitchen Creek.
-
-**Why it matters** (29 words): The park is home to a wide variety of plants and animals, and was named an Important Bird Area by the Pennsylvania Audubon Society and an Important Mammal Area.
 

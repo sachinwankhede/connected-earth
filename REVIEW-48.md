@@ -1,5 +1,11 @@
 # REVIEW-48.md
 
+## Clarence Fahnestock Memorial State Park (`nyclarencefahnesto`)
+
+**Story** (44 words): Clarence Fahnestock Memorial State Park is a state park located in Putnam and Dutchess counties, New York. Created in 1929 through a donation by Dr. Ernest Fahnestock, the park covers 15,638 acres. It features hiking trails, a beach on Canopus Lake, and fishing ponds.
+
+**Why it matters** (25 words): The park's forests form part of the Northeastern coastal forests ecoregion. During the winter season, part of the area functions as the Fahnestock Winter Park.
+
 ## Gilgo State Park (`nygilgo`)
 
 **Story** (35 words): Gilgo State Park is a 1,223-acre undeveloped state park located on Jones Beach Island, a barrier island off the southern shore of Long Island, New York. It features waterfront access, tranquility, shore scenery, and surfing.
@@ -20,9 +26,9 @@
 
 ## Harriman State Park (`nyharriman`)
 
-**Story** (43 words): Harriman State Park is a state park located in Rockland and Orange counties in the U.S. state of New York. Covering 48,556 acres, it is the state's second largest state park and features 31 lakes, multiple streams, and over 200 miles of trails.
+**Story** (42 words): Harriman State Park is a state park located in Rockland and Orange counties in the U.S. state of New York, 30 miles north of New York City. Covering 48,556 acres, it features 31 lakes, multiple streams, and over 200 miles of trails.
 
-**Why it matters** (33 words): The park lies within the Northeastern coastal forests ecoregion. On its northeastern edge, it borders Bear Mountain State Park and a forest reserve, and to the southwest it partly borders Sterling Forest reserve.
+**Why it matters** (24 words): The park lies within the Northeastern coastal forests ecoregion and connects with other protected areas like Bear Mountain State Park and Sterling Forest reserve.
 
 ## Heckscher State Park (`nyheckscher`)
 
@@ -83,10 +89,4 @@
 **Story** (36 words): Wellesley Island State Park is a state park located on Wellesley Island in the St. Lawrence River in New York, USA. It covers 2,636 acres and has the largest camping complex in the Thousand Islands region.
 
 **Why it matters** (25 words): The park includes the Minna Anthony Common Nature Center and features hiking trails that overlook Eel Bay, providing a home for diverse plants and animals.
-
-## Alum Creek State Park (`ohalumcreek`)
-
-**Story** (44 words): Alum Creek State Park is an Ohio state park in Delaware County, Ohio, in the United States. Alum Creek Lake was constructed from 1970 to 1974. The park is home to many species of plants and animals that cannot live on the surrounding farmland.
-
-**Why it matters** (22 words): The park provides a habitat for white-tail deer, groundhogs, fox squirrels, and rabbits. It is surrounded by farmlands and new housing developments.
 

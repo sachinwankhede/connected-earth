@@ -1,0 +1,22 @@
+{
+ "story": "Detroit Lake State Park is along the northern shore of Detroit Lake in Oregon, United States. The lake is formed by Detroit Dam, which impounds the North Santiam River in the mountains west of Detroit.",
+ "matters": "Ten cities draw their drinking water from the North Santiam watershed. Blocked by Big Cliff Dam, the lower river supports spring chinook salmon and summer steelhead.",
+ "article": "North Santiam River",
+ "id": "ornorthsantiamrive",
+ "name": "North Santiam River State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3070,
+  "candidatesTokenCount": 83,
+  "totalTokenCount": 3153,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3070
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T19:06:05+00:00"
+}

@@ -72,11 +72,11 @@
 
 **Why it matters** (18 words): Rustic buildings associated with the Alton Club were added to the National Register of Historic Places in 2005.
 
-## Edward "ted" and Pat Jones-confluence Point State Park (`moedwardtedandp`)
+## Edward "Ted" and Pat Jones-Confluence Point State Park (`moedwardtedandp`)
 
-**Story** (51 words): Edward "ted" and Pat Jones-confluence Point State Park is located on the north side of the Missouri River at its confluence with the Mississippi River in St. Charles County, Missouri. The state park encompasses 1,121 acres of shoreline and bottomland. The Lewis and Clark Expedition began at the confluence in 1804.
+**Story** (46 words): Edward "Ted" and Pat Jones-Confluence Point State Park encompasses 1,121 acres of shoreline and bottomland on the north side of the Missouri River at its confluence with the Mississippi River in St. Charles County, Missouri. The public recreation area offers short trails, interpretive kiosks, and birdwatching.
 
-**Why it matters** (39 words): The park is managed by the Missouri Department of Natural Resources, which plans to restore a natural floodplain reminiscent of what Lewis and Clark might have seen along the lower Missouri River. It is part of the Mississippi Greenway.
+**Why it matters** (40 words): The state park is managed by the Missouri Department of Natural Resources, which plans to restore a natural floodplain reminiscent of what Lewis and Clark might have seen along the lower Missouri River. It is part of the Mississippi Greenway.
 
 ## Elephant Rocks State Park (`moelephantrocks`)
 

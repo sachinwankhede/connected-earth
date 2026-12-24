@@ -1,0 +1,22 @@
+{
+ "story": "Maurice K. Goddard State Park is a 2,856-acre Pennsylvania state park located in Mercer County, United States. It features wildlife, waterways, and Lake Wilhelm, which was created by a dam built in 1971. Bald eagles, osprey, waterfowl, and many species of fish and amphibians make their home here.",
+ "matters": "The park provides a vital resource and habitat for people and wildlife, featuring old fields, forests, and a reservoir that supports numerous fish and bird species.",
+ "article": "Maurice K. Goddard State Park",
+ "id": "pamauricekgoddard",
+ "name": "Maurice K. Goddard State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 5310,
+  "candidatesTokenCount": 117,
+  "totalTokenCount": 5427,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5310
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T19:06:55+00:00"
+}

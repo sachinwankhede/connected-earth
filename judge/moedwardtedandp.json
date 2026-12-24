@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Edward \"Ted\" and Pat Jones-Confluence Point State Park encompasses 1,121 acres of shoreline and bottomland on the north side of the Missouri River at its confluence with the Mississippi River in St. Charles County, Missouri. The public recreation area offers short trails, interpretive kiosks, and birdwatching.",
+ "matters": "The state park is managed by the Missouri Department of Natural Resources, which plans to restore a natural floodplain reminiscent of what Lewis and Clark might have seen along the lower Missouri River. It is part of the Mississippi Greenway.",
+ "id": "moedwardtedandp",
+ "name": "Edward \"Ted\" and Pat Jones-Confluence Point State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4076,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 4121,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4076
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T19:07:45+00:00"
+}

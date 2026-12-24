@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Marsh Creek State Park is a Pennsylvania state park located in the United States. It features the man-made Marsh Creek Lake, which is stocked with fish and serves as a stop for migrating waterfowl.",
+ "matters": "The park provides additional drinking water for the Chester County Water Resources Authority and helps limit potential damage caused by seasonal flooding in the area.",
+ "id": "pamarshcreek",
+ "name": "Marsh Creek State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4574,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 4619,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4574
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T19:10:38+00:00"
+}

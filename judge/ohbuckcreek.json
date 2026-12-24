@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Buck Creek State Park is a public recreation area covering 4,016 acres in Clark County, Ohio. Its main feature is the C. J. Brown Reservoir, which was created by the U.S. Army Corps of Engineers on Buck Creek for flood control. More than 4,000 acres of land are protected here.",
+ "matters": "The park's bogs and fens are home to rare and unusual plant species including the round-leaved sundew. It also shelters the spotted turtle, which is endangered in Ohio.",
+ "id": "ohbuckcreek",
+ "name": "Buck Creek State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4225,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 4270,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4225
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T19:09:51+00:00"
+}
