@@ -1,6 +1,6 @@
 # Research file: Staunton River State Park (vastauntonriver)
 
-Retrieved 2026-12-06. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Virginia, USA. Coordinates 36.7054, -78.6971. Kind: Lakes & wetlands.
@@ -19,7 +19,7 @@ Smooth purple-coneflower (Echinacea laevigata), Blue mistflower (Conoclinium coe
 
 ## 4. Wikipedia text
 ### Staunton River State Park
-Source: <https://en.wikipedia.org/wiki/Staunton_River_State_Park> (CC BY-SA), retrieved 2026-12-06.
+Source: <https://en.wikipedia.org/wiki/Staunton_River_State_Park> (CC BY-SA), retrieved 2026-12-24. Revision 1393073390.
 
 Staunton River State Park is a state park in Virginia.  One of the Commonwealth's original state parks, built by the Civilian Conservation Corps and opening in 1936, it is located along the Staunton River near Scottsburg, Virginia. It is an International Dark Sky Park.
 
@@ -41,7 +41,7 @@ In 1936, Staunton River State Park was opened to the public as one of the origin
 The Staunton River State Park Historic District was listed on the National Register of Historic Places in 2007.  The national historic district encompasses 14 contributing buildings, 5 contributing sites, and 5 contributing structures. They include the District Manager's House and garage (1934), restaurant / visitor center (1935–1936), pool area including the bath house and concession building, picnic areas including shelters and latrines (1933–1934, 1934–1935), the cabin area and cabins (1934–1936), campground (1940), and tennis courts (1937).
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-06. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|

@@ -1,6 +1,6 @@
 # Research file: Superior National Forest (ussuperiornationalforest)
 
-Retrieved 2026-12-12. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Minnesota, USA. Coordinates 47.888, -90.995. Kind: Forest.
@@ -14,12 +14,12 @@ Minnesota, USA. Coordinates 47.888, -90.995. Kind: Forest.
 
 **Current sources:** Wikipedia: Superior National Forest <https://en.wikipedia.org/wiki/Superior_National_Forest>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
 
-## 3. Species in the app (20)
-Pitcher Plant (Sarracenia purpurea), Canadian Bunchberry (Cornus canadensis), Bog Labrador Tea (Rhododendron groenlandicum), Brown Beak-sedge (Rhynchospora fusca), Bluebead (Clintonia borealis), Lowbush Blueberry (Vaccinium angustifolium), White-throated Sparrow (Zonotrichia albicollis), Sanderson Bumble Bee (Bombus sandersoni), Rannoch Looper (Macaria brunneata), Rock vole (Microtus chrotorrhinus), Southern red-backed vole (Myodes gapperi), Snowshoe hare (Lepus americanus), Red-breasted Nuthatch (Sitta canadensis), Red-eyed Vireo (Vireo olivaceus), Yellow-rumped Warbler (Setophaga coronata), Bog Goldenrod (Solidago uliginosa), Cowberry (Vaccinium vitis-idaea), Song Sparrow (Melospiza melodia), Vapourer (Orgyia antiqua), Northern short-tailed shrew (Blarina brevicauda)
+## 3. Species in the app (15)
+Pitcher Plant (Sarracenia purpurea), Canadian Bunchberry (Cornus canadensis), Bog Labrador Tea (Rhododendron groenlandicum), Brown Beak-sedge (Rhynchospora fusca), White-throated Sparrow (Zonotrichia albicollis), Southern red-backed vole (Myodes gapperi), Snowshoe hare (Lepus americanus), Red-breasted Nuthatch (Sitta canadensis), Red-eyed Vireo (Vireo olivaceus), Yellow-rumped Warbler (Setophaga coronata), Bog Goldenrod (Solidago uliginosa), Cowberry (Vaccinium vitis-idaea), Song Sparrow (Melospiza melodia), Vapourer (Orgyia antiqua), Northern short-tailed shrew (Blarina brevicauda)
 
 ## 4. Wikipedia text
 ### Superior National Forest
-Source: <https://en.wikipedia.org/wiki/Superior_National_Forest> (CC BY-SA), retrieved 2026-12-12.
+Source: <https://en.wikipedia.org/wiki/Superior_National_Forest> (CC BY-SA), retrieved 2026-12-24. Revision 1362911292.
 
 The Superior National Forest, part of the United States national forest system, is located in the Arrowhead Region of the state of Minnesota between the Canada–United States border and the north shore of Lake Superior. The area is part of the greater Boundary Waters region along the border of Minnesota and the Canadian province of Ontario, a historic and important thoroughfare in the fur trading and exploring days of New France and British North America.
 Under the administration of the United States Forest Service, the Superior National Forest comprises over 3,900,000 acres (6,100 mi2 or 16,000 km2) of woods and waters.  The majority of the forest is multiple-use, including both logging and recreational activities such as camping, boating, and fishing.  Slightly over a quarter of the forest is set aside as a wilderness reserve known as the Boundary Waters Canoe Area (BWCA), where canoers can travel along interconnected fresh waters near land as well as over historic portages once used by Native American tribes and First Nations people, but later also by European explorers and traders.
@@ -62,29 +62,20 @@ In January 2023, the Biden administration set a 20-year moratorium on mining in 
 In April 2026, the United States Senate voted to lift this ban three years into the 20-year moratorium. President Trump signed the lifted ban in April 2026.
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-12. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
 | Canadian Bunchberry -> White-throated Sparrow | g | Zonotrichia albicollis -> Cornus canadensis | 1 record(s): Zonotrichia albicollis eats Cornus canadensis |
-| Canadian Bunchberry -> Rock vole | gg | Microtus chrotorrhinus -> Cornus canadensis | 0 record(s):  |
 | Bog Labrador Tea -> Southern red-backed vole | gf | Myodes gapperi -> Rhododendron groenlandicum | 0 record(s):  |
-| Lowbush Blueberry -> Southern red-backed vole | g | Myodes gapperi -> Vaccinium angustifolium | 1 record(s): Myodes gapperi eats Vaccinium angustifolium |
 | Canadian Bunchberry -> Snowshoe hare | g | Lepus americanus -> Cornus canadensis | 1 record(s): Lepus americanus eats Cornus canadensis |
 | Bog Labrador Tea -> Snowshoe hare | g | Lepus americanus -> Rhododendron groenlandicum | 1 record(s): Lepus americanus eats Rhododendron groenlandicum |
 | Brown Beak-sedge -> Snowshoe hare | gf | Lepus americanus -> Rhynchospora fusca | 0 record(s):  |
-| Lowbush Blueberry -> Snowshoe hare | gg | Lepus americanus -> Vaccinium angustifolium | 0 record(s):  |
-| Bog Labrador Tea -> Sanderson Bumble Bee | gf | Bombus sandersoni -> Rhododendron groenlandicum | 0 record(s):  |
-| Lowbush Blueberry -> Sanderson Bumble Bee | gg | Bombus sandersoni -> Vaccinium angustifolium | 0 record(s):  |
-| Bog Labrador Tea -> Rannoch Looper | gf | Macaria brunneata -> Rhododendron groenlandicum | 0 record(s):  |
-| Lowbush Blueberry -> Rannoch Looper | gg | Macaria brunneata -> Vaccinium angustifolium | 0 record(s):  |
 | Brown Beak-sedge -> Red-breasted Nuthatch | gf | Sitta canadensis -> Rhynchospora fusca | 0 record(s):  |
 | Canadian Bunchberry -> Red-eyed Vireo | g | Vireo olivaceus -> Cornus canadensis | 1 record(s): Vireo olivaceus eats Cornus canadensis |
 | Bog Labrador Tea -> Red-eyed Vireo | gf | Vireo olivaceus -> Rhododendron groenlandicum | 0 record(s):  |
-| Lowbush Blueberry -> Red-eyed Vireo | gg | Vireo olivaceus -> Vaccinium angustifolium | 0 record(s):  |
 | Canadian Bunchberry -> Yellow-rumped Warbler | gg | Setophaga coronata -> Cornus canadensis | 0 record(s):  |
 | Bog Labrador Tea -> Yellow-rumped Warbler | gf | Setophaga coronata -> Rhododendron groenlandicum | 0 record(s):  |
-| Lowbush Blueberry -> Yellow-rumped Warbler | gg | Setophaga coronata -> Vaccinium angustifolium | 0 record(s):  |
 | Bog Goldenrod -> White-throated Sparrow | gg | Zonotrichia albicollis -> Solidago uliginosa | 0 record(s):  |
 | Cowberry -> Song Sparrow | gg | Melospiza melodia -> Vaccinium vitis-idaea | 0 record(s):  |
 | Bog Goldenrod -> Song Sparrow | gf | Melospiza melodia -> Solidago uliginosa | 0 record(s):  |

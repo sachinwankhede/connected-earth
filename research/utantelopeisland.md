@@ -1,6 +1,6 @@
 # Research file: Antelope Island State Park (utantelopeisland)
 
-Retrieved 2026-12-04. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Utah, USA. Coordinates 40.9551, -112.2084. Kind: Lakes & wetlands.
@@ -14,12 +14,12 @@ Utah, USA. Coordinates 40.9551, -112.2084. Kind: Lakes & wetlands.
 
 **Current sources:** Wikipedia: Antelope Island State Park <https://en.wikipedia.org/wiki/Antelope_Island_State_Park>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
 
-## 3. Species in the app (18)
-Big sagebrush (Artemisia tridentata), Twiggy Mullein (Verbascum virgatum), Common Stork's-bill (Erodium cicutarium), Western Mugwort (Artemisia ludoviciana), White Poplar (Populus alba), Dittander (Lepidium latifolium), Western Meadowlark (Sturnella neglecta), Red-winged Blackbird (Agelaius phoeniceus), Boxelder Bug (Boisea trivittata), Western pygmy blue (Brephidium exilis), Pronghorn (Antilocapra americana), Mule deer (Odocoileus hemionus), Mountain cottontail (Sylvilagus nuttallii), Common raven (Corvus corax), Common starling (Sturnus vulgaris), Horned Lark (Eremophila alpestris), Gopher snake (Pituophis catenifer), Coyote (Canis latrans)
+## 3. Species in the app (22)
+Big sagebrush (Artemisia tridentata), Twiggy Mullein (Verbascum virgatum), Common Stork's-bill (Erodium cicutarium), Western Mugwort (Artemisia ludoviciana), White Poplar (Populus alba), Dittander (Lepidium latifolium), Western Meadowlark (Sturnella neglecta), Red-winged Blackbird (Agelaius phoeniceus), Boxelder Bug (Boisea trivittata), Western pygmy blue (Brephidium exilis), Pronghorn (Antilocapra americana), Mule deer (Odocoileus hemionus), Mountain cottontail (Sylvilagus nuttallii), Common raven (Corvus corax), Common starling (Sturnus vulgaris), Horned Lark (Eremophila alpestris), Gopher snake (Pituophis catenifer), Coyote (Canis latrans), Greek milkweed (Asclepias speciosa), Small White (Pieris rapae), Common Checkered Skipper (Burnsius communis), Barn Swallow (Hirundo rustica)
 
 ## 4. Wikipedia text
 ### Antelope Island
-Source: <https://en.wikipedia.org/wiki/Antelope_Island> (CC BY-SA), retrieved 2026-12-04.
+Source: <https://en.wikipedia.org/wiki/Antelope_Island> (CC BY-SA), retrieved 2026-12-24. Revision 1390048074. Asked as "Antelope Island State Park".
 
 Antelope Island, with an area of 42 square miles (109 km2), is the largest of ten islands located within the Great Salt Lake in Utah. The island lies in the southeastern portion of the lake, near Salt Lake City and Davis County, and becomes a peninsula when the lake is at extremely low levels. It is protected as Antelope Island State Park.
 The first known non-natives to visit the island were John C. Frémont and Kit Carson during exploration of the Great Salt Lake in 1845, who "rode on horseback over salt from the thickness of a wafer to twelve inches" and "were informed by the Indians that there was an abundance of fresh water on it and plenty of antelope". It is said they shot a pronghorn antelope on the island, and in gratitude for the meat, they named it Antelope Island.
@@ -49,7 +49,7 @@ In 1971 the directors of the Golden Spike Empire, Inc., a local civic group that
 [...trimmed]
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-04. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
@@ -77,13 +77,13 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-04. 
 | Common Stork's-bill -> Western pygmy blue | gf | Brephidium exilis -> Erodium cicutarium | 0 record(s):  |
 | Big sagebrush -> Common raven | gf | Corvus corax -> Artemisia tridentata | 0 record(s):  |
 | Western Mugwort -> Common raven | gf | Corvus corax -> Artemisia ludoviciana | 0 record(s):  |
-| Twiggy Mullein -> Common raven | gg | Corvus corax -> Verbascum virgatum | 0 record(s):  |
+| Twiggy Mullein -> Common raven | gg | Corvus corax -> Verbascum virgatum | 1 record(s): Corvus corax eats Verbascum blattaria |
 | White Poplar -> Common raven | g | Corvus corax -> Populus alba | 2 record(s): Corvus corax eats Populus nigra; Corvus corax eats Populus alba |
 | Dittander -> Common raven | gg | Corvus corax -> Lepidium latifolium | 0 record(s):  |
 | Common Stork's-bill -> Common raven | g | Corvus corax -> Erodium cicutarium | 1 record(s): Corvus corax eats Erodium cicutarium |
 | Big sagebrush -> Common starling | gg | Sturnus vulgaris -> Artemisia tridentata | 0 record(s):  |
 | Western Mugwort -> Common starling | gg | Sturnus vulgaris -> Artemisia ludoviciana | 0 record(s):  |
-| Twiggy Mullein -> Common starling | gg | Sturnus vulgaris -> Verbascum virgatum | 0 record(s):  |
+| Twiggy Mullein -> Common starling | gg | Sturnus vulgaris -> Verbascum virgatum | 1 record(s): Sturnus vulgaris eats Verbascum blattaria |
 | White Poplar -> Common starling | g | Sturnus vulgaris -> Populus alba | 2 record(s): Sturnus vulgaris eats Populus nigra; Sturnus vulgaris eats Populus alba |
 | Dittander -> Common starling | gg | Sturnus vulgaris -> Lepidium latifolium | 0 record(s):  |
 | Common Stork's-bill -> Common starling | g | Sturnus vulgaris -> Erodium cicutarium | 1 record(s): Sturnus vulgaris eats Erodium cicutarium |
@@ -92,10 +92,23 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-04. 
 | Mountain cottontail -> Gopher snake | g | Pituophis catenifer -> Sylvilagus nuttallii | 1 record(s): Pituophis catenifer preysOn Sylvilagus nuttallii |
 | White Poplar -> Coyote | gf | Canis latrans -> Populus alba | 0 record(s):  |
 | Pronghorn -> Coyote | g | Canis latrans -> Antilocapra americana | 3 record(s): Canis latrans eats Antilocapra americana; Canis latrans preysOn Antilocapra americana |
-| Mule deer -> Coyote | g | Canis latrans -> Odocoileus hemionus | 5+ record(s): Canis latrans eats Odocoileus hemionus columbianus; Canis latrans preysOn Odocoileus hemionus columbianus; Canis latrans eats Odocoileus hemionus |
+| Mule deer -> Coyote | g | Canis latrans -> Odocoileus hemionus | 6+ record(s): Canis latrans eats Odocoileus hemionus columbianus; Canis latrans preysOn Odocoileus hemionus columbianus; Canis latrans eats Odocoileus hemionus |
 | Mountain cottontail -> Coyote | g | Canis latrans -> Sylvilagus nuttallii | 2 record(s): Canis latrans eats Sylvilagus nuttallii |
 | Common raven -> Coyote | g | Canis latrans -> Corvus corax | 1 record(s): Canis latrans eats Corvus corax |
 | Gopher snake -> Coyote | g | Canis latrans -> Pituophis catenifer | 3 record(s): Canis latrans eats Pituophis catenifer; Canis latrans preysOn Pituophis catenifer; Canis latrans preysOn Pituophis catenifer affinis |
+| Greek milkweed -> Western pygmy blue | gg | Brephidium exilis -> Asclepias speciosa | 0 record(s):  |
+| Twiggy Mullein -> Small White | gg | Pieris rapae -> Verbascum virgatum | 0 record(s):  |
+| Dittander -> Small White | g | Pieris rapae -> Lepidium latifolium | 1 record(s): Pieris rapae eats Lepidium latifolium |
+| Common Stork's-bill -> Small White | g | Pieris rapae -> Erodium cicutarium | 1 record(s): Pieris rapae eats Erodium cicutarium |
+| Greek milkweed -> Small White | gg | Pieris rapae -> Asclepias speciosa | 0 record(s):  |
+| Big sagebrush -> Common Checkered Skipper | gg | Burnsius communis -> Artemisia tridentata | 0 record(s):  |
+| Western Mugwort -> Common Checkered Skipper | gg | Burnsius communis -> Artemisia ludoviciana | 0 record(s):  |
+| Twiggy Mullein -> Common Checkered Skipper | gf | Burnsius communis -> Verbascum virgatum | 0 record(s):  |
+| Dittander -> Common Checkered Skipper | gf | Burnsius communis -> Lepidium latifolium | 0 record(s):  |
+| Common Stork's-bill -> Common Checkered Skipper | gg | Burnsius communis -> Erodium cicutarium | 0 record(s):  |
+| Greek milkweed -> Common raven | gg | Corvus corax -> Asclepias speciosa | 0 record(s):  |
+| Greek milkweed -> Common starling | gf | Sturnus vulgaris -> Asclepias speciosa | 0 record(s):  |
+| Small White -> Barn Swallow | g | Hirundo rustica -> Pieris rapae | 1 record(s): Hirundo rustica preysOn Pieris rapae |
 
 ### Links with no GloBI record (be careful with these)
 (none)

@@ -1,6 +1,6 @@
 # Research file: Scofield State Park (utscofield)
 
-Retrieved 2026-12-05. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Utah, USA. Coordinates 39.7803, -111.1478. Kind: Forest.
@@ -14,12 +14,12 @@ Utah, USA. Coordinates 39.7803, -111.1478. Kind: Forest.
 
 **Current sources:** Wikipedia: Scofield State Park <https://en.wikipedia.org/wiki/Scofield_State_Park>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
 
-## 3. Species in the app (13)
-White Clover (Trifolium repens), Round-fruited Rush (Juncus compressus), Mexican elder (Sambucus cerulea), Silky lupine (Lupinus sericeus), Rainbow weed (Lythrum salicaria), Canada goose (Branta canadensis), Mallard (Anas platyrhynchos), Uinta ground squirrel (Urocitellus armatus), Red deer (Cervus elaphus), Mule deer (Odocoileus hemionus), Common raven (Corvus corax), American badger (Taxidea taxus), Coyote (Canis latrans)
+## 3. Species in the app (18)
+White Clover (Trifolium repens), Round-fruited Rush (Juncus compressus), Mexican elder (Sambucus cerulea), Silky lupine (Lupinus sericeus), Rainbow weed (Lythrum salicaria), Canada goose (Branta canadensis), Mallard (Anas platyrhynchos), Uinta ground squirrel (Urocitellus armatus), Red deer (Cervus elaphus), Mule deer (Odocoileus hemionus), Common raven (Corvus corax), American badger (Taxidea taxus), Coyote (Canis latrans), Golden corydalis (Corydalis aurea), Grayleaf willow (Salix glauca), Ovalhead sedge (Carex microptera), Sagebrush buttercup (Ranunculus glaberrimus), American Robin (Turdus migratorius)
 
 ## 4. Wikipedia text
 ### Scofield Reservoir
-Source: <https://en.wikipedia.org/wiki/Scofield_Reservoir> (CC BY-SA), retrieved 2026-12-05.
+Source: <https://en.wikipedia.org/wiki/Scofield_Reservoir> (CC BY-SA), retrieved 2026-12-24. Revision 1370456550. Asked as "Scofield State Park".
 
 Scofield Reservoir is a 2,815-acre (11.39 km2) reservoir impounded by Scofield Dam, in Carbon County, Utah. Located on the Price River, a tributary of the Green River, Scofield Reservoir is adjacent to the northernmost boundary of the Manti–La Sal National Forest. The reservoir sits at an elevation of 7,618 feet (2,322 m), on the northern edge of the Wasatch Plateau. Utah State Route 96 runs along the eastern shoreline.
 After initial attempts to complete a permanent dam on the Price River, the Scofield project was initiated by the US Bureau of Reclamation. The Scofield project eventually irrigated area lands originally to be served by Mammoth Dam, and later by the defunct Gooseberry project. The present-day dam was completed in 1946. Besides providing flood protection due to variable stream flow, the reservoir is an important source of water for municipal and industrial sources. It is also a popular fishing and outdoor recreation spot for nearby communities.
@@ -55,13 +55,13 @@ The reservoir is also home to the Scofield triathlon, held annually since 2006.
 To the direct south of the reservoir is the town of Scofield, Utah. Approximately 45 miles (72 km) northwest, lies the Provo–Orem metropolitan area.
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-05. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
 | White Clover -> Canada goose | g | Branta canadensis -> Trifolium repens | 1 record(s): Branta canadensis eats Trifolium repens |
 | Silky lupine -> Canada goose | gf | Branta canadensis -> Lupinus sericeus | 0 record(s):  |
-| White Clover -> Mallard | g | Anas platyrhynchos -> Trifolium repens | 2 record(s): Anas platyrhynchos eats Trifolium pallescens; Anas platyrhynchos eats Trifolium repens |
+| White Clover -> Mallard | g | Anas platyrhynchos -> Trifolium repens | 2 record(s): Anas platyrhynchos eats Trifolium repens; Anas platyrhynchos eats Trifolium pallescens |
 | Round-fruited Rush -> Mallard | g | Anas platyrhynchos -> Juncus compressus | 1 record(s): Anas platyrhynchos eats Juncus compressus |
 | Mexican elder -> Mallard | gg | Anas platyrhynchos -> Sambucus cerulea | 0 record(s):  |
 | Silky lupine -> Mallard | gg | Anas platyrhynchos -> Lupinus sericeus | 0 record(s):  |
@@ -86,11 +86,23 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-05. 
 | Silky lupine -> Coyote | gf | Canis latrans -> Lupinus sericeus | 0 record(s):  |
 | Canada goose -> Coyote | g | Canis latrans -> Branta canadensis | 2 record(s): Canis latrans eats Branta canadensis; Canis latrans preysOn Branta canadensis |
 | Mallard -> Coyote | g | Canis latrans -> Anas platyrhynchos | 3 record(s): Canis latrans eats Anas platyrhynchos; Canis latrans preysOn Anas platyrhynchos; Coyote eats Anas platyrhynchos |
-| Uinta ground squirrel -> Coyote | g | Canis latrans -> Urocitellus armatus | 2 record(s): Canis latrans preysOn Urocitellus armatus; Canis latrans eats Urocitellus armatus |
-| Red deer -> Coyote | g | Canis latrans -> Cervus elaphus | 5+ record(s): Canis latrans eats Cervus elaphus; Canis latrans eats Cervus canadensis canadensis; Canis latrans preysOn Cervus elaphus |
-| Mule deer -> Coyote | g | Canis latrans -> Odocoileus hemionus | 5+ record(s): Canis latrans eats Odocoileus hemionus columbianus; Canis latrans eats Odocoileus hemionus californicus; Canis latrans eats Odocoileus hemionus |
+| Uinta ground squirrel -> Coyote | g | Canis latrans -> Urocitellus armatus | 2 record(s): Canis latrans eats Urocitellus armatus; Canis latrans preysOn Urocitellus armatus |
+| Red deer -> Coyote | g | Canis latrans -> Cervus elaphus | 5+ record(s): Canis latrans eats Cervus elaphus; Canis latrans preysOn Cervus elaphus; Canis latrans eats Cervus canadensis canadensis |
+| Mule deer -> Coyote | g | Canis latrans -> Odocoileus hemionus | 6+ record(s): Canis latrans eats Odocoileus hemionus columbianus; Canis latrans preysOn Odocoileus hemionus columbianus; Canis latrans eats Odocoileus hemionus |
 | Common raven -> Coyote | g | Canis latrans -> Corvus corax | 1 record(s): Canis latrans eats Corvus corax |
 | American badger -> Coyote | g | Canis latrans -> Taxidea taxus | 1 record(s): Canis latrans eats Taxidea taxus |
+| Ovalhead sedge -> Canada goose | gg | Branta canadensis -> Carex microptera | 0 record(s):  |
+| Sagebrush buttercup -> Canada goose | gg | Branta canadensis -> Ranunculus glaberrimus | 0 record(s):  |
+| Golden corydalis -> Mallard | gg | Anas platyrhynchos -> Corydalis aurea | 0 record(s):  |
+| Grayleaf willow -> Mallard | gg | Anas platyrhynchos -> Salix glauca | 2 record(s): Anas platyrhynchos eats Salix appendiculata; Anas platyrhynchos eats Salix glaucosericea |
+| Ovalhead sedge -> Mallard | gg | Anas platyrhynchos -> Carex microptera | 0 record(s):  |
+| Sagebrush buttercup -> Mallard | gg | Anas platyrhynchos -> Ranunculus glaberrimus | 0 record(s):  |
+| Grayleaf willow -> Mule deer | gg | Odocoileus hemionus -> Salix glauca | 0 record(s):  |
+| Golden corydalis -> Common raven | gg | Corvus corax -> Corydalis aurea | 0 record(s):  |
+| Grayleaf willow -> Common raven | gg | Corvus corax -> Salix glauca | 2 record(s): Corvus corax eats Salix appendiculata; Corvus corax eats Salix glaucosericea |
+| Ovalhead sedge -> Common raven | gg | Corvus corax -> Carex microptera | 0 record(s):  |
+| Sagebrush buttercup -> Common raven | gg | Corvus corax -> Ranunculus glaberrimus | 0 record(s):  |
+| Golden corydalis -> American Robin | gg | Turdus migratorius -> Corydalis aurea | 0 record(s):  |
 
 ### Links with no GloBI record (be careful with these)
 (none)

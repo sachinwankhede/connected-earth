@@ -1,6 +1,6 @@
 # Research file: Lake Carmi State Park (vtlakecarmi)
 
-Retrieved 2026-12-02. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Vermont, USA. Coordinates 44.9541, -72.8762. Kind: Lakes & wetlands.
@@ -14,17 +14,17 @@ Vermont, USA. Coordinates 44.9541, -72.8762. Kind: Lakes & wetlands.
 
 **Current sources:** Wikipedia: Lake Carmi State Park <https://en.wikipedia.org/wiki/Lake_Carmi_State_Park>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
 
-## 3. Species in the app (17)
-White walnut (Juglans cinerea), Black spruce (Picea mariana), Balsam Fir (Abies balsamea), Small Cranberry (Vaccinium oxycoccos), Canadian Bunchberry (Cornus canadensis), Highbush blueberry (Vaccinium corymbosum), Black-capped Chickadee (Poecile atricapillus), Mallard (Anas platyrhynchos), Paramyia nitens (Paramyia nitens), White-tailed deer (Odocoileus virginianus), American red squirrel (Tamiasciurus hudsonicus), North American beaver (Castor canadensis), Snowshoe hare (Lepus americanus), American Crow (Corvus brachyrhynchos), American Robin (Turdus migratorius), Raccoon (Procyon lotor), Striped skunk (Mephitis mephitis)
+## 3. Species in the app (22)
+White walnut (Juglans cinerea), Black spruce (Picea mariana), Balsam Fir (Abies balsamea), Small Cranberry (Vaccinium oxycoccos), Canadian Bunchberry (Cornus canadensis), Highbush blueberry (Vaccinium corymbosum), Black-capped Chickadee (Poecile atricapillus), Mallard (Anas platyrhynchos), Paramyia nitens (Paramyia nitens), White-tailed deer (Odocoileus virginianus), American red squirrel (Tamiasciurus hudsonicus), North American beaver (Castor canadensis), Snowshoe hare (Lepus americanus), American Crow (Corvus brachyrhynchos), American Robin (Turdus migratorius), Raccoon (Procyon lotor), Striped skunk (Mephitis mephitis), Fly honeysuckle (Lonicera canadensis), Red maple (Acer rubrum), Tri-colored Bumble Bee (Bombus ternarius), Eastern cottontail (Sylvilagus floridanus), North American river otter (Lontra canadensis)
 
 ## 4. Wikipedia text
 ### Lake Carmi State Park
-Source: <https://en.wikipedia.org/wiki/Lake_Carmi_State_Park> (CC BY-SA), retrieved 2026-12-02.
+Source: <https://en.wikipedia.org/wiki/Lake_Carmi_State_Park> (CC BY-SA), retrieved 2026-12-24. Revision 1386537428.
 
 Lake Carmi State Park is a day-use state park near Enosburg Falls, Vermont in the United States. Located on Vermont Route 236, the park includes over two miles of frontage on the south and east shore of Lake Carmi. Activities include camping, swimming, fishing, boating, hiking, nature programs, bicycling, picnicking, wildlife watching and winter sports. Camping facilities include 138 tent/RV sites, 35 lean-to sites, 2 cabins, restrooms with running water and hot showers, and a trailer dump station. Other facilities include swimming beaches in each campground, a day use beach, canoe, kayak and rowboat rentals, and a boat launch. The state has designated 140 acres as Lake Carmi Bog Natural Area.
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-02. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
@@ -80,7 +80,24 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-02. 
 | Canadian Bunchberry -> Striped skunk | gg | Mephitis mephitis -> Cornus canadensis | 0 record(s):  |
 | White-tailed deer -> Striped skunk | g | Mephitis mephitis -> Odocoileus virginianus | 1 record(s): Mephitis mephitis eats Odocoileus virginianus |
 | Snowshoe hare -> Striped skunk | g | Mephitis mephitis -> Lepus americanus | 1 record(s): Mephitis mephitis eats Lepus americanus |
+| Red maple -> Mallard | gg | Anas platyrhynchos -> Acer rubrum | 0 record(s):  |
+| Fly honeysuckle -> Mallard | gg | Anas platyrhynchos -> Lonicera canadensis | 0 record(s):  |
+| Fly honeysuckle -> Black-capped Chickadee | gg | Poecile atricapillus -> Lonicera canadensis | 0 record(s):  |
+| Red maple -> Tri-colored Bumble Bee | gg | Bombus ternarius -> Acer rubrum | 0 record(s):  |
+| Fly honeysuckle -> Tri-colored Bumble Bee | g | Bombus ternarius -> Lonicera canadensis | 1 record(s): Bombus ternarius eats Lonicera canadensis |
+| Small Cranberry -> Tri-colored Bumble Bee | gg | Bombus ternarius -> Vaccinium oxycoccos | 0 record(s):  |
+| Black spruce -> Tri-colored Bumble Bee | gf | Bombus ternarius -> Picea mariana | 0 record(s):  |
+| Red maple -> White-tailed deer | g | Odocoileus virginianus -> Acer rubrum | 1 record(s): Odocoileus virginianus eats Acer rubrum |
 
 ### Links with no GloBI record (be careful with these)
-(none)
+- Fly honeysuckle -> White-tailed deer (not queried this run)
+- Red maple -> American red squirrel (not queried this run)
+- Red maple -> Eastern cottontail (not queried this run)
+- Red maple -> North American beaver (not queried this run)
+- Red maple -> American Robin (not queried this run)
+- Fly honeysuckle -> American Robin (not queried this run)
+- Red maple -> Raccoon (not queried this run)
+- Fly honeysuckle -> Raccoon (not queried this run)
+- Eastern cottontail -> Raccoon (not queried this run)
+- Mallard -> North American river otter (not queried this run)
 

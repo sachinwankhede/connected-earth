@@ -52,7 +52,7 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. 
 | Partridgeberry -> American black bear | gf | Ursus americanus -> Mitchella repens | 0 record(s):  |
 | Canada Mayflower -> American black bear | gg | Ursus americanus -> Maianthemum canadense | 0 record(s):  |
 | North American beaver -> American black bear | g | Ursus americanus -> Castor canadensis | 1 record(s): Ursus americanus eats Castor canadensis |
-| American red squirrel -> Bobcat | g | Lynx rufus -> Tamiasciurus hudsonicus | 6+ record(s): Lynx rufus eats Tamiasciurus hudsonicus; Lynx rufus preysOn Tamiasciurus hudsonicus; Lynx rufus rufus preysOn Tamiasciurus hudsonicus |
+| American red squirrel -> Bobcat | g | Lynx rufus -> Tamiasciurus hudsonicus | 5+ record(s): Lynx rufus eats Tamiasciurus hudsonicus; Lynx rufus preysOn Tamiasciurus hudsonicus; Lynx rufus rufus preysOn Tamiasciurus hudsonicus |
 | North American beaver -> Bobcat | g | Lynx rufus -> Castor canadensis | 4 record(s): Lynx rufus eats Castor canadensis; Lynx rufus preysOn Castor canadensis; Lynx rufus rufus preysOn Castor canadensis |
 | Eastern gray squirrel -> Bobcat | g | Lynx rufus -> Sciurus carolinensis | 4 record(s): Lynx rufus eats Sciurus carolinensis; Lynx rufus rufus preysOn Sciurus carolinensis; Lynx rufus preysOn Sciurus carolinensis |
 | Checkerberry -> Black-capped Chickadee | gf | Poecile atricapillus -> Gaultheria procumbens | 0 record(s):  |

@@ -1,6 +1,6 @@
 # Research file: Sonny Bono Salton Sea National Wildlife Refuge (ussonnybonosaltonseanati)
 
-Retrieved 2026-12-12. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 California, USA. Coordinates 33.198, -115.718. Kind: Lakes & wetlands.
@@ -19,7 +19,7 @@ Seaside Heliotrope (Heliotropium curassavicum), Sea Club-rush (Bolboschoenus mar
 
 ## 4. Wikipedia text
 ### Sonny Bono Salton Sea National Wildlife Refuge
-Source: <https://en.wikipedia.org/wiki/Sonny_Bono_Salton_Sea_National_Wildlife_Refuge> (CC BY-SA), retrieved 2026-12-12.
+Source: <https://en.wikipedia.org/wiki/Sonny_Bono_Salton_Sea_National_Wildlife_Refuge> (CC BY-SA), retrieved 2026-12-24. Revision 1370147234.
 
 The Sonny Bono Salton Sea National Wildlife Refuge is located in the Imperial Valley of California, 40 miles (64 km) north of the Mexican border. Situated at the southern end of the Salton Sea, the refuge protects one of the most important nesting sites and stopovers along the Pacific Flyway. Despite its location in the Colorado Desert, a subdivision of the larger Sonoran Desert, the refuge contains marine, freshwater, wetland, and agricultural habitats which provide sanctuary for hundreds of birds and wetland species, including several that have been listed as endangered or sensitive by the U.S. Fish and Wildlife Service.
 
@@ -58,7 +58,7 @@ Mountain plover (Charadrius montanus): Listed by IUCN as
 [...trimmed]
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-12. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|

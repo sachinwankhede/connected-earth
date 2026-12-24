@@ -1,6 +1,6 @@
 # Research file: Starvation State Park (utstarvation)
 
-Retrieved 2026-12-12. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Utah, USA. Coordinates 40.1867, -110.4867. Kind: Forest.
@@ -19,7 +19,7 @@ Draba milk-vetch (Astragalus spatulatus), Cushion buckwheat (Eriogonum ovalifoli
 
 ## 4. Wikipedia text
 ### Fred Hayes State Park at Starvation
-Source: <https://en.wikipedia.org/wiki/Fred_Hayes_State_Park_at_Starvation> (CC BY-SA), retrieved 2026-12-12.
+Source: <https://en.wikipedia.org/wiki/Fred_Hayes_State_Park_at_Starvation> (CC BY-SA), retrieved 2026-12-24. Revision 1371258839. Asked as "Starvation State Park".
 
 Fred Hayes State Park at Starvation (formerly Starvation State Park) is a state park in Duchesne County, Utah, United States, featuring the 3,495-acre (1,414 ha) Starvation Reservoir. The park is 4 miles (6.4 km) northwest of the city of Duchesne.
 
@@ -39,7 +39,7 @@ Encompassing nearly 3,500 surface acres, the reservoir is part of Fred Hayes Sta
 The Starvation Dam (40°11′25″N 110°26′38″W) is a 210-foot-high (64 m), 3,070-foot-long (940 m) earthfill dam. The reservoir is fed by the Strawberry River in the Uinta Basin, and is part of the Central Utah Project – Bonneville Unit. It was constructed in 1970.
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-12. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|

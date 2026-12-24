@@ -1,6 +1,6 @@
 # Research file: Cacapon Resort State Park (wvcacaponresort)
 
-Retrieved 2026-12-04. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 West Virginia, USA. Coordinates 39.5295, -78.3099. Kind: Forest.
@@ -14,12 +14,12 @@ West Virginia, USA. Coordinates 39.5295, -78.3099. Kind: Forest.
 
 **Current sources:** Wikipedia: Cacapon Resort State Park <https://en.wikipedia.org/wiki/Cacapon_Resort_State_Park>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
 
-## 3. Species in the app (21)
-Thunberg's Barberry (Berberis thunbergii), Japanese Wineberry (Rubus phoenicolasius), American Pokeweed (Phytolacca americana), Scrub pine (Pinus virginiana), Flowering Dogwood (Cornus florida), Spear Thistle (Cirsium vulgare), Tufted Titmouse (Baeolophus bicolor), Common Eastern Bumble Bee (Bombus impatiens), Pure Green Augochlora (Augochlora pura), Great Spangled Fritillary (Speyeria cybele), Carpenter bee (Xylocopa virginica), White-tailed deer (Odocoileus virginianus), Eastern gray squirrel (Sciurus carolinensis), Eastern chipmunk (Tamias striatus), Eastern cottontail (Sylvilagus floridanus), North American beaver (Castor canadensis), Blue Jay (Cyanocitta cristata), White-breasted Nuthatch (Sitta carolinensis), Pileated Woodpecker (Dryocopus pileatus), Red-bellied Woodpecker (Melanerpes carolinus), American Crow (Corvus brachyrhynchos)
+## 3. Species in the app (25)
+Thunberg's Barberry (Berberis thunbergii), Japanese Wineberry (Rubus phoenicolasius), American Pokeweed (Phytolacca americana), Scrub pine (Pinus virginiana), Flowering Dogwood (Cornus florida), Spear Thistle (Cirsium vulgare), Tufted Titmouse (Baeolophus bicolor), Common Eastern Bumble Bee (Bombus impatiens), Pure Green Augochlora (Augochlora pura), Great Spangled Fritillary (Speyeria cybele), Carpenter bee (Xylocopa virginica), White-tailed deer (Odocoileus virginianus), Eastern gray squirrel (Sciurus carolinensis), Eastern chipmunk (Tamias striatus), North American beaver (Castor canadensis), Blue Jay (Cyanocitta cristata), White-breasted Nuthatch (Sitta carolinensis), Pileated Woodpecker (Dryocopus pileatus), Red-bellied Woodpecker (Melanerpes carolinus), American Crow (Corvus brachyrhynchos), White Oak (Quercus alba), Chestnut oak (Quercus montana), Eastern Tiger Swallowtail (Papilio glaucus), North American porcupine (Erethizon dorsatus), Carolina Wren (Thryothorus ludovicianus)
 
 ## 4. Wikipedia text
 ### Cacapon Resort State Park
-Source: <https://en.wikipedia.org/wiki/Cacapon_Resort_State_Park> (CC BY-SA), retrieved 2026-12-04.
+Source: <https://en.wikipedia.org/wiki/Cacapon_Resort_State_Park> (CC BY-SA), retrieved 2026-12-24. Revision 1392477204.
 
 Opened in 1933, the 6,115-acre (2,475 ha) Cacapon Resort State Park is located on the eastern slopes of Cacapon Mountain in Morgan County, West Virginia, USA. Panorama Overlook, at the southern end of the park and 2,320 feet (710 m) above sea level, is the highest point in the park and in Morgan County.
 
@@ -49,11 +49,13 @@ Nearby activities
 == Accessibility ==
 Accessibility for the disabled was assessed by West Virginia University. The assessment found the campground, picnic areas, and lake swimming to be accessible.   During the 2005 assessment some issues were identified concerning signage and the width of the sidewalk to the playground. Two of the newest park cabins were specifically designed to be accessible.
 
+== Gallery ==
+
 == History ==
 In 2019 the New Deal Resources were added to the National Register of Historic Places as the New Deal Resources in Cacapon State Park Historic District
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-04. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
@@ -80,7 +82,6 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-04. 
 | Thunberg's Barberry -> Eastern gray squirrel | gg | Sciurus carolinensis -> Berberis thunbergii | 0 record(s):  |
 | Scrub pine -> Eastern gray squirrel | gg | Sciurus carolinensis -> Pinus virginiana | 0 record(s):  |
 | Japanese Wineberry -> Eastern chipmunk | gg | Tamias striatus -> Rubus phoenicolasius | 0 record(s):  |
-| Thunberg's Barberry -> Eastern cottontail | g | Sylvilagus floridanus -> Berberis thunbergii | 1 record(s): Sylvilagus floridanus eats Berberis thunbergii |
 | Flowering Dogwood -> North American beaver | gg | Castor canadensis -> Cornus florida | 0 record(s):  |
 | Japanese Wineberry -> North American beaver | g | Castor canadensis -> Rubus phoenicolasius | 1 record(s): Castor canadensis eats Rubus phoenicolasius |
 | Scrub pine -> North American beaver | gg | Castor canadensis -> Pinus virginiana | 0 record(s):  |
@@ -95,6 +96,27 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-04. 
 | Scrub pine -> Red-bellied Woodpecker | gf | Melanerpes carolinus -> Pinus virginiana | 0 record(s):  |
 | American Pokeweed -> American Crow | gg | Corvus brachyrhynchos -> Phytolacca americana | 0 record(s):  |
 | Spear Thistle -> American Crow | gf | Corvus brachyrhynchos -> Cirsium vulgare | 0 record(s):  |
+| White Oak -> Tufted Titmouse | gg | Baeolophus bicolor -> Quercus alba | 0 record(s):  |
+| Chestnut oak -> Tufted Titmouse | gg | Baeolophus bicolor -> Quercus montana | 0 record(s):  |
+| Japanese Wineberry -> Eastern Tiger Swallowtail | gg | Papilio glaucus -> Rubus phoenicolasius | 0 record(s):  |
+| Thunberg's Barberry -> Eastern Tiger Swallowtail | g | Papilio glaucus -> Berberis thunbergii | 1 record(s): Papilio glaucus eats Berberis thunbergii |
+| White Oak -> White-tailed deer | gg | Odocoileus virginianus -> Quercus alba | 0 record(s):  |
+| Chestnut oak -> White-tailed deer | gg | Odocoileus virginianus -> Quercus montana | 0 record(s):  |
+| White Oak -> Eastern gray squirrel | g | Sciurus carolinensis -> Quercus alba | 0 record(s):  |
+| Chestnut oak -> Eastern gray squirrel | gg | Sciurus carolinensis -> Quercus montana | 0 record(s):  |
+| White Oak -> North American beaver | gg | Castor canadensis -> Quercus alba | 0 record(s):  |
+| Chestnut oak -> North American beaver | gg | Castor canadensis -> Quercus montana | 0 record(s):  |
+| White Oak -> North American porcupine | gg | Erethizon dorsatus -> Quercus alba | 0 record(s):  |
+| Chestnut oak -> North American porcupine | gg | Erethizon dorsatus -> Quercus montana | 0 record(s):  |
+| Japanese Wineberry -> North American porcupine | gg | Erethizon dorsatus -> Rubus phoenicolasius | 0 record(s):  |
+| Scrub pine -> North American porcupine | gg | Erethizon dorsatus -> Pinus virginiana | 0 record(s):  |
+| White Oak -> Blue Jay | gg | Cyanocitta cristata -> Quercus alba | 0 record(s):  |
+| Chestnut oak -> Blue Jay | gg | Cyanocitta cristata -> Quercus montana | 1 record(s): Cyanocitta cristata eats Quercus pumila |
+| White Oak -> American Crow | gg | Corvus brachyrhynchos -> Quercus alba | 0 record(s):  |
+| Chestnut oak -> American Crow | gg | Corvus brachyrhynchos -> Quercus montana | 0 record(s):  |
+| White Oak -> Red-bellied Woodpecker | gg | Melanerpes carolinus -> Quercus alba | 0 record(s):  |
+| Chestnut oak -> Red-bellied Woodpecker | gg | Melanerpes carolinus -> Quercus montana | 0 record(s):  |
+| Chestnut oak -> Carolina Wren | gg | Thryothorus ludovicianus -> Quercus montana | 0 record(s):  |
 
 ### Links with no GloBI record (be careful with these)
 (none)

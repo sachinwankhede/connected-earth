@@ -1,6 +1,6 @@
 # Research file: Lake Baikal (xlakebaikal)
 
-Retrieved 2026-12-12. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Russia. Coordinates 53.5, 108.0. Kind: Lakes & wetlands.
@@ -14,12 +14,12 @@ Russia. Coordinates 53.5, 108.0. Kind: Lakes & wetlands.
 
 **Current sources:** Wikipedia: Lake Baikal <https://en.wikipedia.org/wiki/Lake_Baikal>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
 
-## 3. Species in the app (19)
-Siberian larch (Larix sibirica), Scots pine (Pinus sylvestris), Fringed-sage (Artemisia frigida), Old World swallowtail (Papilio machaon), Red deer (Cervus elaphus), Siberian chipmunk (Tamias sibiricus), Common raven (Corvus corax), Great cormorant (Phalacrocorax carbo), Red fox (Vulpes vulpes), Siberian pine (Pinus sibirica), Green alder (Alnus alnobetula), Cowberry (Vaccinium vitis-idaea), Arctic Blackberry (Rubus arcticus), Prickly rose (Rosa acicularis), Small tortoiseshell (Aglais urticae), Muskrat (Ondatra zibethicus), Carrion crow (Corvus corone), Barn Swallow (Hirundo rustica), Harlequin ladybird (Harmonia axyridis)
+## 3. Species in the app (20)
+Siberian larch (Larix sibirica), Scots pine (Pinus sylvestris), Fringed-sage (Artemisia frigida), Old World swallowtail (Papilio machaon), Red deer (Cervus elaphus), Siberian chipmunk (Tamias sibiricus), Common raven (Corvus corax), Great cormorant (Phalacrocorax carbo), Red fox (Vulpes vulpes), Siberian pine (Pinus sibirica), Green alder (Alnus alnobetula), Cowberry (Vaccinium vitis-idaea), Arctic Blackberry (Rubus arcticus), Prickly rose (Rosa acicularis), Small tortoiseshell (Aglais urticae), Muskrat (Ondatra zibethicus), Carrion crow (Corvus corone), Barn Swallow (Hirundo rustica), Harlequin ladybird (Harmonia axyridis), Colt's-foot (Tussilago farfara)
 
 ## 4. Wikipedia text
 ### Lake Baikal
-Source: <https://en.wikipedia.org/wiki/Lake_Baikal> (CC BY-SA), retrieved 2026-12-12.
+Source: <https://en.wikipedia.org/wiki/Lake_Baikal> (CC BY-SA), retrieved 2026-12-24. Revision 1390521561.
 
 Lake Baikal is a rift lake and the deepest lake in the world. It is situated in southern Siberia, Russia, between the federal subjects of Irkutsk Oblast to the northwest and the Republic of Buryatia to the southeast.
 At 31,722 km2 (12,248 sq mi)—slightly larger than Belgium—Lake Baikal is the world's seventh-largest lake by surface area, as well as the second-largest lake in Eurasia after the Caspian Sea. However, because it is also the deepest lake, with a maximum depth of 1,642 metres (5,387 feet), Lake Baikal is the world's largest freshwater lake by volume, containing 23,615.39 km3 (5,670 cu mi) of water or 22–23% of the world's fresh surface water, more than all of the North American Great Lakes combined. It is also the world's oldest lake at 25–30 million years, and among the clearest. It is estimated that the lake contains around 19% of the unfrozen fresh water on the planet.
@@ -62,7 +62,7 @@ There are 236 species of birds that inhabit Lake Baikal, 29 of which a
 [...trimmed]
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-12. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
@@ -103,6 +103,11 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-12. 
 | Cowberry -> Red fox | g | Vulpes vulpes -> Vaccinium vitis-idaea | 1 record(s): Vulpes vulpes eats Vaccinium vitis-idaea |
 | Prickly rose -> Red fox | gg | Vulpes vulpes -> Rosa acicularis | 0 record(s):  |
 | Muskrat -> Red fox | g | Vulpes vulpes -> Ondatra zibethicus | 4 record(s): Vulpes vulpes eats Ondatra zibethicus; Vulpes vulpes fulva preysOn Ondatra zibethicus; Vulpes vulpes preysOn Ondatra zibethicus |
+| Colt's-foot -> Siberian chipmunk | gf | Tamias sibiricus -> Tussilago farfara | 0 record(s):  |
+| Colt's-foot -> Small tortoiseshell | g | Aglais urticae -> Tussilago farfara | 1 record(s): Aglais urticae eats Tussilago farfara |
+| Colt's-foot -> Red deer | gf | Cervus elaphus -> Tussilago farfara | 0 record(s):  |
+| Colt's-foot -> Carrion crow | g | Corvus corone -> Tussilago farfara | 1 record(s): Corvus corone eats Tussilago farfara |
+| Colt's-foot -> Harlequin ladybird | gf | Harmonia axyridis -> Tussilago farfara | 0 record(s):  |
 
 ### Links with no GloBI record (be careful with these)
 (none)

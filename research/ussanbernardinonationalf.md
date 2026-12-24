@@ -1,9 +1,9 @@
 # Research file: San Bernardino National Forest (ussanbernardinonationalf)
 
-Retrieved 2026-12-12. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
-California, USA. Coordinates 34.091, -117.26. Kind: Forest.
+California, USA. Coordinates 34.1795, -117.1505. Kind: Forest.
 
 ## 2. What the app says today
 **Story:** (none)
@@ -15,11 +15,11 @@ California, USA. Coordinates 34.091, -117.26. Kind: Forest.
 **Current sources:** Wikipedia: San Bernardino National Forest <https://en.wikipedia.org/wiki/San_Bernardino_National_Forest>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
 
 ## 3. Species in the app (31)
-Californian Incense-cedar (Calocedrus decurrens), California black oak (Quercus kelloggii), Sierra iris (Iris hartwegii), Nuttall's dogwood (Cornus nuttallii), Our Lord's-candle (Hesperoyucca whipplei), Spanish broom (Spartium junceum), House Finch (Haemorhous mexicanus), Dark-eyed Junco (Junco hyemalis), Western honey bee (Apis mellifera), Vosnesensky Bumble Bee (Bombus vosnesenskii), Western Gray Squirrel (Sciurus griseus), Eastern deer mouse (Peromyscus maniculatus), California ground squirrel (Otospermophilus beecheyi), Mule deer (Odocoileus hemionus), Steller's Jay (Cyanocitta stelleri), Common raven (Corvus corax), Acorn Woodpecker (Melanerpes formicivorus), Convergent lady beetle (Hippodamia convergens), Seven-spot Ladybird (Coccinella septempunctata), Western Fence Lizard (Sceloporus occidentalis), Coyote (Canis latrans), Common sunflower (Helianthus annuus), Sandbar willow (Salix exigua), Least Mallow (Malva parviflora), Bermuda-buttercup (Oxalis pes-caprae), White-lined sphinx moth (Hyles lineata), Fox squirrel (Sciurus niger), Desert cottontail (Sylvilagus audubonii), American Crow (Corvus brachyrhynchos), Anna's Hummingbird (Calypte anna), Yellow-rumped Warbler (Setophaga coronata)
+Californian Incense-cedar (Calocedrus decurrens), California black oak (Quercus kelloggii), Sierra iris (Iris hartwegii), Nuttall's dogwood (Cornus nuttallii), Our Lord's-candle (Hesperoyucca whipplei), Spanish broom (Spartium junceum), House Finch (Haemorhous mexicanus), Dark-eyed Junco (Junco hyemalis), Western honey bee (Apis mellifera), Vosnesensky Bumble Bee (Bombus vosnesenskii), Western Gray Squirrel (Sciurus griseus), Eastern deer mouse (Peromyscus maniculatus), California ground squirrel (Otospermophilus beecheyi), Mule deer (Odocoileus hemionus), Steller's Jay (Cyanocitta stelleri), Common raven (Corvus corax), Acorn Woodpecker (Melanerpes formicivorus), Convergent lady beetle (Hippodamia convergens), Seven-spot Ladybird (Coccinella septempunctata), Western Fence Lizard (Sceloporus occidentalis), Coyote (Canis latrans), Common sunflower (Helianthus annuus), Sandbar willow (Salix exigua), Least Mallow (Malva parviflora), Bermuda-buttercup (Oxalis pes-caprae), White-lined sphinx (Hyles lineata), Fox squirrel (Sciurus niger), Desert cottontail (Sylvilagus audubonii), American Crow (Corvus brachyrhynchos), Anna's Hummingbird (Calypte anna), Yellow-rumped Warbler (Setophaga coronata)
 
 ## 4. Wikipedia text
 ### San Bernardino National Forest
-Source: <https://en.wikipedia.org/wiki/San_Bernardino_National_Forest> (CC BY-SA), retrieved 2026-12-12.
+Source: <https://en.wikipedia.org/wiki/San_Bernardino_National_Forest> (CC BY-SA), retrieved 2026-12-24. Revision 1392218899.
 
 San Bernardino National Forest, officially designated as John Wayne National Forest, is a United States national forest in Southern California, encompassing 823,816 acres (3,333.87 km2) of which 677,982 acres (2,743.70 km2) are federal.  The forest is made up of two main divisions: the eastern portion of the San Gabriel Mountains and the San Bernardino Mountains on the easternmost of the Transverse Ranges, and the San Jacinto and Santa Rosa Mountains on the northernmost of the Peninsular Ranges. Elevations range from 2,000 to 11,499 feet (600 to 3505 m).  The forest includes seven wilderness areas: San Gorgonio, Cucamonga, San Jacinto, South Fork, Santa Rosa, Cahuilla Mountain and Bighorn Mountain. Forest headquarters are located in the city of San Bernardino. There are district offices in Lytle Creek, Idyllwild, and Fawnskin. The Juan Bautista de Anza National Historic Trail runs through part of the San Bernardino National Forest.
 
@@ -70,7 +70,7 @@ Bald eagle couple Jackie and Shadow, whose nest was live-streamed by Friends of 
 The forest has been the filming location for several notable films, including Daniel Boone in 1936, and part of the 1969 musical film Paint Your Wagon.
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-12. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
@@ -121,7 +121,7 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-12. 
 | Western Gray Squirrel -> Coyote | g | Canis latrans -> Sciurus griseus | 2 record(s): Canis latrans eats Sciurus griseus; Canis latrans preysOn Sciurus griseus |
 | Eastern deer mouse -> Coyote | g | Canis latrans -> Peromyscus maniculatus | 2 record(s): Canis latrans eats Peromyscus maniculatus |
 | California ground squirrel -> Coyote | g | Canis latrans -> Otospermophilus beecheyi | 2 record(s): Canis latrans eats Otospermophilus beecheyi; Canis latrans preysOn Otospermophilus beecheyi |
-| Mule deer -> Coyote | g | Canis latrans -> Odocoileus hemionus | 5+ record(s): Canis latrans eats Odocoileus hemionus columbianus; Canis latrans preysOn Odocoileus hemionus columbianus; Canis latrans eats Odocoileus hemionus |
+| Mule deer -> Coyote | g | Canis latrans -> Odocoileus hemionus | 6+ record(s): Canis latrans eats Odocoileus hemionus columbianus; Canis latrans preysOn Odocoileus hemionus columbianus; Canis latrans eats Odocoileus hemionus |
 | Common raven -> Coyote | g | Canis latrans -> Corvus corax | 1 record(s): Canis latrans eats Corvus corax |
 | Common sunflower -> House Finch | g | Haemorhous mexicanus -> Helianthus annuus | 2 record(s): Haemorhous mexicanus eats Helianthus annuus; Haemorhous mexicanus preysOn Helianthus annuus |
 | Sandbar willow -> House Finch | gg | Haemorhous mexicanus -> Salix exigua | 0 record(s):  |
@@ -133,17 +133,17 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-12. 
 | Bermuda-buttercup -> Western honey bee | gg | Apis mellifera -> Oxalis pes-caprae | 1 record(s): Apis mellifera eats Oxalis pes-caprae |
 | Common sunflower -> Fox squirrel | g | Sciurus niger -> Helianthus annuus | 1 record(s): Sciurus niger eats Helianthus annuus |
 | Least Mallow -> Fox squirrel | g | Sciurus niger -> Malva parviflora | 1 record(s): Sciurus niger eats Malva parviflora |
-| Common sunflower -> White-lined sphinx moth | g | Hyles lineata -> Helianthus annuus | 1 record(s): Hyles lineata eats Helianthus annuus |
+| Common sunflower -> White-lined sphinx | g | Hyles lineata -> Helianthus annuus | 1 record(s): Hyles lineata eats Helianthus annuus |
 
 ### Links with no GloBI record (be careful with these)
-- Sandbar willow -> White-lined sphinx moth (not queried this run)
-- Least Mallow -> White-lined sphinx moth (not queried this run)
+- Sandbar willow -> White-lined sphinx (not queried this run)
+- Least Mallow -> White-lined sphinx (not queried this run)
 - Common sunflower -> Desert cottontail (not queried this run)
 - Common sunflower -> California ground squirrel (not queried this run)
 - Least Mallow -> California ground squirrel (not queried this run)
 - Bermuda-buttercup -> California ground squirrel (not queried this run)
 - Common sunflower -> American Crow (not queried this run)
-- White-lined sphinx moth -> American Crow (not queried this run)
+- White-lined sphinx -> American Crow (not queried this run)
 - Common sunflower -> Anna's Hummingbird (not queried this run)
 - Sandbar willow -> Anna's Hummingbird (not queried this run)
 - Least Mallow -> Anna's Hummingbird (not queried this run)
@@ -154,6 +154,6 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-12. 
 - Sandbar willow -> Common raven (not queried this run)
 - Least Mallow -> Common raven (not queried this run)
 - Bermuda-buttercup -> Common raven (not queried this run)
-- White-lined sphinx moth -> Western Fence Lizard (not queried this run)
+- White-lined sphinx -> Western Fence Lizard (not queried this run)
 - Fox squirrel -> Coyote (not queried this run)
 
