@@ -65,7 +65,7 @@ def build(e, pid):
     out += ['## 4. Wikipedia text']
     for t in wiki_titles(e)[:3]:
         title, txt = wiki_text(t)
-        out += ['### %s' % (title or t), 'Source: <https://en.wikipedia.org/wiki/%s> (CC BY-SA), retrieved %s.%s\n' % (urllib.parse.quote((title or t).replace(' ', '_')), TODAY, (' Revision %s.' % REVS[title]) if REVS.get(title) else ''), txt or '(not retrieved)', '']
+        out += ['### %s' % (title or t), 'Source: <https://en.wikipedia.org/wiki/%s> (CC BY-SA), retrieved %s.%s%s\n' % (urllib.parse.quote((title or t).replace(' ', '_')), TODAY, (' Revision %s.' % REVS[title]) if REVS.get(title) else '', (' Asked as "%s".' % t) if title and title != t else ''), txt or '(not retrieved)', '']
     out += ['## 5. Feeding links and what GloBI records say']
     rows = []; gaps = []; n = 0
     eats = [(r[0], r[1]) for r in e['raw'] if len(r) == 2 or r[2] == 's']

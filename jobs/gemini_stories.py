@@ -77,8 +77,14 @@ def article_read(text):
         lines = block.split('\n'); body = [x for x in lines[1:] if x.strip() and not x.startswith('Source:') and x.strip() != '(not retrieved)']
         if not body or research.is_list_page('\n'.join(body)): continue   # an old file may hold a list page: not read
         rev = re.search(r'Revision (\d+)\.', block)
-        return lines[0].strip(), int(rev.group(1)) if rev else None
+        asked = re.search(r'Asked as "(.+)"\.', block)   # a renamed page: the place's source still carries the old title (Davidsonville, 24 Dec)
+        return (asked.group(1) if asked else lines[0].strip()), int(rev.group(1)) if rev else None
     return None
+
+
+def names_read(text):
+    """Every page title the research file was read under: headings and the titles asked for."""
+    return set(x.strip() for x in re.findall(r'^### (.+)$', text or '', re.M)) | set(re.findall(r'Asked as "(.+)"\.', text or ''))
 
 
 def old_draft(draft_file, place):
