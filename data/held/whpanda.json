@@ -1,0 +1,71 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "redpanda",
+"sp": "bpvv65ck",
+"xh": 0.38
+},
+{
+"desc": "A top predator that takes deer, takin, monkeys and red pandas and may kill sub-adult pandas. One was camera-trapped near 4,080 m at Wolong.",
+"id": "leopard",
+"sp": "bxcf25g3",
+"xh": 0.35
+},
+{
+"desc": "A pack-hunting wild dog that preys on medium and large hoofed animals such as deer.",
+"id": "dhole",
+"sp": "xf4w9rkd",
+"xh": 0.65
+}
+],
+"raw": [
+[
+"bamboo",
+"redpanda"
+],
+[
+"panda",
+"leopard"
+],
+[
+"redpanda",
+"leopard"
+],
+[
+"musk",
+"leopard"
+],
+[
+"monkey",
+"leopard"
+],
+[
+"musk",
+"dhole"
+],
+[
+"redpanda",
+"decomp",
+"d"
+],
+[
+"leopard",
+"decomp",
+"d"
+],
+[
+"dhole",
+"decomp",
+"d"
+],
+[
+"marten",
+"leopard"
+],
+[
+"blackbear",
+"dhole"
+]
+]
+}
