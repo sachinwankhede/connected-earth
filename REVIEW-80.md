@@ -1,5 +1,35 @@
 # REVIEW-80.md
 
+## Boysen State Park (`wyboysen`)
+
+**Story** (35 words): Boysen State Park covers more than 35,000 acres in Wyoming, USA, surrounding the Boysen Reservoir in Fremont County. Established in 1956, the public recreation area sits at the south end of the Owl Creek Mountains.
+
+**Why it matters** (23 words): The park surrounds the Boysen Reservoir, which is an impoundment of the north-flowing Wind River at the mouth of the Wind River Canyon.
+
+## Buffalo Bill State Park (`wybuffalobill`)
+
+**Story** (50 words): Buffalo Bill State Park is a public recreation area in Wyoming, USA, surrounding the reservoir formed by the Buffalo Bill Dam on the Shoshone River. Established in 1957 and rebuilt in 1993, the park occupies the Shoshone Canyon portion of the Shoshone River in the Rocky Mountains of northwestern Wyoming.
+
+**Why it matters** (24 words): The park area is part of the Absaroka Range and supports various animal species including the bald eagle, Canada goose, and great blue heron.
+
+## Curt Gowdy State Park (`wycurtgowdy`)
+
+**Story** (36 words): Curt Gowdy State Park is a public recreation area covering 3,395 acres in Wyoming, United States, established in 1971. The terrain consists of rolling hills and sharp granite outcroppings in the foothills of the Laramie Mountains.
+
+**Why it matters** (18 words): Wildlife that can be found in the park include white-tailed deer, mule deer, moose, and American black bears.
+
+## Fort Bridger (`wyfortbridger`)
+
+**Story** (48 words): Fort Bridger was established in 1842 as a 19th-century fur trading outpost in Wyoming, USA. It later became a vital resupply point for wagon trains on the Oregon, California, and Mormon Trails. The site features old standing buildings including the Pony Express barn and the Mormon protective wall.
+
+**Why it matters** (25 words): The site was established as a Wyoming Historical Landmark and Museum, and it hosts the Annual Fort Bridger Muzzle Loading Rendezvous every Labor Day weekend.
+
+## Fort Fred Steele State Historic Site (`wyfortfredsteele`)
+
+**Story** (53 words): Fort Fred Steele State Historic Site is located in Wyoming, USA, where the railroad crossed the North Platte River in Carbon County, Wyoming. Built in 1868, the fort was established to protect the newly built Union Pacific Railroad from attacks by Native Americans during construction of the transcontinental railroad in the United States.
+
+**Why it matters** (29 words): The fort was one of three forts built on the line, alongside Fort Sanders and Fort D.A. Russell. It provided both military protection and law enforcement for the region.
+
 ## Fort Phil Kearny (`wyfortphilkearny`)
 
 **Story** (37 words): Fort Phil Kearny was an outpost of the United States Army that existed in the late 1860s in present-day northeastern Wyoming along the Bozeman Trail. Construction began in 1866 under the direction of Colonel Henry B. Carrington.
@@ -59,34 +89,4 @@
 **Story** (30 words): South Pass City / Edness K Wilkins is located in Wyoming, USA. It is home to many species such as the pronghorn, mule deer, white-tailed deer, and the black-capped chickadee.
 
 **Why it matters** (23 words): The area supports various animals and plants like fringed-sage and fragrant sumac, which form part of local feeding links recorded in the region.
-
-## Trail End (`wytrailend`)
-
-**Story** (46 words): Trail End is a historic home located in Sheridan, Wyoming. Built from 1908 to 1913, the 13,748 square foot house is one of the few examples of Flemish Revival architecture in Wyoming. It was built and inhabited by Wyoming governor and U.S. Senator John B. Kendrick.
-
-**Why it matters** (25 words): The Sheridan County Historical Society purchased Trail End in 1969, saving it from threatened destruction and opening it to the public as a community museum.
-
-## Band-e Amir National Park (`xafghan`)
-
-**Story** (37 words): Band-e Amir National Park is located in the central Bamyan Province of Afghanistan. Established on 22 May 2009, it protects a chain of six intensely blue lakes created by natural travertine dams high in the Hindu Kush.
-
-**Why it matters** (24 words): The park provides a pristine landscape and habitat for over 170 bird species, including populations of Himalayan snowcocks within its designated Important Bird Area.
-
-## Karavasta Lagoon (Divjaka-Karavasta National Park) (`xalbania`)
-
-**Story** (48 words): Karavasta Lagoon is the largest lagoon in Albania, spanning an area of 42 square kilometres. It is part of Divjaka-Karavasta National Park and is separated from the Adriatic Sea by a large strip of sand. The area hosts many pine trees, small sandy islands, and the Dalmatian pelican.
-
-**Why it matters** (39 words): The lagoon is recognized as a wetland of international importance under the Ramsar Convention. It is home to 6.4% of Europe's population of the Dalmatian pelican, serving as its only coastal breeding site along the Adriatic and Ionian Sea.
-
-## Khosrov Forest State Reserve (`xarmenia`)
-
-**Story** (46 words): Khosrov Forest State Reserve is located in Ararat Province of Armenia. It has a history of about 1,700 years, having been founded in the 4th century by King Khosrov Kotak. The reserve covers around 23,213.5 hectares and protects juniper and oak forests from the Tertiary Period.
-
-**Why it matters** (29 words): The reserve is unique in the Caucasus ecoregion and protects biological diversity, rare and endangered plants and animals, and their habitats, including being a hotspot for the Persian leopard.
-
-## Hohe Tauern National Park (`xaustria`)
-
-**Story** (43 words): Hohe Tauern National Park stretches for 100 kilometres along the Hohe Tauern mountain range in Austria and covers an area of about 1,834 square kilometres. It is the largest nature reserve in the Alps and features glaciers, waterfalls, extended tundra areas, and forests.
-
-**Why it matters** (29 words): The park shelters diverse alpine flora and fauna, including chamois, Alpine ibex, red deer, griffon vultures, golden eagles, and successfully reintroduced populations of the bearded vulture and Alpine marmot.
 

@@ -1,0 +1,22 @@
+{
+ "story": "Kershaw–Ryan State Park is a public recreation area covering 265 acres at the northern end of Rainbow Canyon in Nevada, United States. Established as one of Nevada's first four state parks, it was settled in 1873 and features trails like the Canyon Overlook Trail.",
+ "matters": "The park provides a public recreation area and habitat for various recorded species such as mule deer and multiple bird species within Rainbow Canyon.",
+ "article": "Kershaw–Ryan State Park",
+ "id": "nvkershawryan",
+ "name": "Kershaw–Ryan State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3759,
+  "candidatesTokenCount": 97,
+  "totalTokenCount": 3856,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3759
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T15:08:44+00:00"
+}

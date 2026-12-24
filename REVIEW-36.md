@@ -1,5 +1,11 @@
 # REVIEW-36.md
 
+## Thousand Hills State Park (`mothousandhills`)
+
+**Story** (31 words): Thousand Hills State Park is a public recreation area covering over 3,000 acres in Missouri, USA. The state park features Native American petroglyphs and a lake with fishing, swimming and boating.
+
+**Why it matters** (29 words): The park protects a series of Native American rock carvings that are listed on the National Register of Historic Places and estimated to date back at least 1,500 years.
+
 ## Trail of Tears State Park (`motrailoftears`)
 
 **Story** (35 words): Trail of Tears State Park stands as a memorial in Cape Girardeau County, Missouri. It covers 3,415 acres bordering the Mississippi River. The state park features exhibits about the Trail of Tears and local wildlife.
@@ -83,10 +89,4 @@
 **Story** (54 words): Legion State Park is located in Mississippi, USA, on the north edge of the city of Louisville and adjacent to Tombigbee National Forest. Developed by the Civilian Conservation Corps in the 1930s, it opened to the public in July 1937. It includes Legion Lodge, which is the oldest structure within a Mississippi state park.
 
 **Why it matters** (29 words): The park is managed by the Mississippi Department of Wildlife, Fisheries and Parks and entered the National Register of Historic Places in 1998 as Legion State Park Historic District.
-
-## Leroy Percy State Park (`msleroypercy`)
-
-**Story** (35 words): Leroy Percy State Park is located in Mississippi, USA, west of Hollandale. It is the state's oldest state park, and construction began in 1934. Its natural beauty includes cypress trees, ancient oaks, and artesian springs.
-
-**Why it matters** (17 words): Alligators can be viewed in Alligator Lake. Visitors can enjoy boating, fishing, hunting, and a nature trail.
 

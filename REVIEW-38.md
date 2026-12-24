@@ -1,5 +1,11 @@
 # REVIEW-38.md
 
+## Giant Springs State Park (`mtgiantsprings`)
+
+**Story** (41 words): Giant Springs State Park is located in Montana, USA, near Great Falls. It features Giant Springs, a large first-magnitude spring that serves as the headwaters of the Roe River. The park was established in the mid-1970s as a Montana State Park.
+
+**Why it matters** (36 words): The spring is formed by an opening in a part of the vast Madison aquifer, which underlies five United States states and three Canadian provinces. Some of the spring discharge is used for a trout hatchery.
+
 ## Hell Creek Recreation Area (`mthellcreek`)
 
 **Story** (36 words): Hell Creek Recreation Area has Bortle scale class 1 skies with low light pollution. Occupying 337 acres on the south side of Fort Peck Lake in Montana, USA, it sits twenty miles due north of Jordan.
@@ -60,6 +66,12 @@
 
 **Why it matters** (30 words): The site preserves a turning point in the Great Sioux War of 1876 and is also known by the Northern Cheyenne name The Battle Where the Girl Saved Her Brother.
 
+## Smith River State Park (`mtsmithriver`)
+
+**Story** (48 words): Smith River State Park is a protected river corridor and virtual park owned and operated by the state of Montana in the United States. The park consists of the state-owned Smith River, a put-in access point called Camp Baker, 27 boat camps, and the Eden Bridge take-out point.
+
+**Why it matters** (27 words): The park manages the 58.9-mile Smith River Corridor, which passes between the Big Belt Mountains and Little Belt Mountains before reaching a confluence with the Missouri River.
+
 ## Bushy Lake State Natural Area (`ncbushylake`)
 
 **Story** (22 words): Bushy Lake State Natural Area is located in North Carolina, USA. Animals that live there include the black bear and the cottonmouth.
@@ -77,16 +89,4 @@
 **Story** (42 words): Chimney Rock State Park is a North Carolina state park located in Chimney Rock, Rutherford County, North Carolina in the United States. The park covers 8,014 acres and features a 315-foot gneiss monolith named Chimney Rock, a 404-foot waterfall, and hiking trails.
 
 **Why it matters** (27 words): The area provides habitat for rare flowers, diverse forest communities, endangered bats and salamanders, unique cave-dwelling invertebrates, and birds such as peregrine falcons and migratory neotropical species.
-
-## Crowders Mountain State Park (`nccrowdersmountain`)
-
-**Story** (41 words): Crowders Mountain State Park is a 5,217-acre North Carolina state park in Gaston County. It includes the peaks of Crowder's Mountain and The Pinnacle, which are protected due to significant natural communities, plants and animals, intrinsic beauty, and unique recreational opportunities.
-
-**Why it matters** (24 words): In the year 2000, additional land officially connected the park with Kings Mountain State Park and Kings Mountain National Military Park in South Carolina.
-
-## Dismal Swamp State Park (`ncdismalswamp`)
-
-**Story** (46 words): Dismal Swamp State Park is a North Carolina state park located in Camden County, North Carolina, on the North Carolina/Virginia border. Created in 1974 and opened in 2008, it covers 14,432 acres of protected land. Blackberry and blueberry patches line the trails, attracting American black bears.
-
-**Why it matters** (22 words): The park provides a habitat for several rare species, including white cedars that support nesting black-throated green warblers and Hessel's hairstreak butterflies.
 

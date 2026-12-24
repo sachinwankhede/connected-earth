@@ -12,6 +12,12 @@ Story: Bucks Pocket State Park is a public recreation area occupying 2000 acres 
 
 Why: The park preserves a canyon along South Sauty Creek and provides a natural habitat for wildlife including whitetailed deer.
 
+## Old Davidsonville State Park (`arolddavidsonville`) - matters has 44 words (limit 40)
+
+Story: Old Davidsonville State Park is a 163-acre Arkansas state park located in Randolph County, Arkansas in the United States. Situated on a border between The Ozarks and the Arkansas Delta, the park preserves the remains of the abandoned frontier town of Davidsonville, which was founded in 1815.
+
+Why: The park preserves the ruins of an important river port town and one of Arkansas Territory's first settlements on the Black River. It features a site occupied by French colonists and Native Americans, with a monument listed on the National Register of Historic Places.
+
 ## Queen Wilhelmina State Park (`arqueenwihelmina`) - names not in the research text: Arkansas'
 
 Story: Queen Wilhelmina State Park is a forest located in the Ouachita Mountains of Arkansas, USA. It sits on the 2,681-foot Rich Mountain, which is Arkansas' second highest peak. The park features a historic lodge initially built in 1898.
@@ -110,9 +116,9 @@ Why: The park is home to the oopu alamo o, an endemic Hawaiian species of goby f
 
 ## Ha'ena State Park (`hihaena`) - names not in the research text: Kaua'i
 
-Story: Ha'ena State Park is a state park on the north shore of the Hawaiian island of Kaua'i. The 230-acre park covers 93 ha and provides access to beaches, trails, and ancient Hawaiian sites including sea caves estimated to be more than 4,000 years old.
+Story: Ha'ena State Park is a state park on the north shore of the Hawaiian island of Kaua'i. The 230-acre park covers 93 ha and is often called the end of the road. It provides access to beaches, trails, and ancient Hawaiian sites including sea caves estimated to be more than 4,000 years old.
 
-Why: The park provides the Kalalau Trail trailhead, an 11-mile footpath that is the only land access to Nā Pali Coast State Park. It is an environment that is environmentally, culturally, or historically unique.
+Why: The park provides the Kalalau Trail trailhead, which is the only land access to Nā Pali Coast State Park. The area is a destination management example for state parks that are environmentally, culturally, or historically unique.
 
 ## Makena State Park (`himakena`) - matters has 58 characters (the place check needs 80 to 520)
 
@@ -150,11 +156,11 @@ Story: Edward R. Madigan State Fish and Wildlife Area is a 974-acre conservation
 
 Why: The conservation area contains groves of white oak and hickory typical of central Illinois, and its bottomlands hold one of the state's largest American sycamore trees.
 
-## Fox Ridge State Park (`ilfoxridge`) - matters has 37 characters (the place check needs 80 to 520)
+## Fox Ridge State Park (`ilfoxridge`) - matters has 64 characters (the place check needs 80 to 520)
 
-Story: Fox Ridge State Park is an Illinois state park on 2,064 acres in Coles County, Illinois, United States. The State of Illinois took over ownership of the park sometime in the 1930s.
+Story: Fox Ridge State Park is an Illinois state park on 2,064 acres in Coles County, United States. The State of Illinois took over ownership of the park sometime in the 1930s.
 
-Why: The park is located in Illinois, USA.
+Why: The source text does not state why the place matters for nature.
 
 ## Illini State Park (`ilillini`) - matters has 37 characters (the place check needs 80 to 520)
 
@@ -450,9 +456,9 @@ Story: Hyde Memorial State Park is a state park of New Mexico, United States, lo
 
 Why: The park was listed on the National Register of Historic Places in 2021.
 
-## Pinnacles National Park (`nppinnacles`) - story has 61 words (limit 60)
+## Pinnacles National Park (`nppinnacles`) - story has 63 words (limit 60)
 
-Story: Pinnacles National Park is a national park of the United States protecting a mountainous area located east of the Salinas Valley in Central California. Originally established as a national monument in 1908 by President Theodore Roosevelt, it was redesignated as a national park in 2013 by Congress. The park features unusual talus caves that house at least 13 species of bats.
+Story: Pinnacles National Park is a national park of the United States protecting a mountainous area located east of the Salinas Valley in Central California. It was originally established as a national monument in 1908 by President Theodore Roosevelt, and was redesignated as a national park in 2013 by Congress. The park features unusual talus caves that house at least 13 species of bats.
 
 Why: Park lands are prime habitat for prairie falcons and are a release site for California condors that have been hatched in captivity.
 

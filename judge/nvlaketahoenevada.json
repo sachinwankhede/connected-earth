@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Lake Tahoe–Nevada State Park is a state park covering approximately 14,301 acres on the northeast shores of Lake Tahoe in the U.S. state of Nevada. It comprises multiple management units and public recreation areas, including the Marlette/Hobart backcountry in the Carson Range.",
+ "matters": "The park encompasses Marlette Lake and Hobart Reservoir, which were created to feed the Marlette Lake Water System during the area's early mining and logging years. This water system is listed on the National Register of Historic Places.",
+ "id": "nvlaketahoenevada",
+ "name": "Lake Tahoe–Nevada State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2958,
+  "candidatesTokenCount": 38,
+  "totalTokenCount": 2996,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2958
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T15:14:14+00:00"
+}

@@ -42,11 +42,17 @@
 
 **Why it matters** (25 words): The rare pale green orchid can be found in the natural area, which also features pin oak, swamp white oak, bur oak, and silver maple.
 
+## Lake of The Ozarks State Park (`molakeoftheozarks`)
+
+**Story** (22 words): Lake of The Ozarks State Park is located in Missouri, USA. Species found in the park include the whitetaileddee, easternchipmun, and groundhog.
+
+**Why it matters** (24 words): The park is part of the Missouri state parks system administered by the Division of State Parks of the Missouri Department of Natural Resources.
+
 ## Lake Wappappello State Park (`molakewappappello`)
 
-**Story** (31 words): Lake Wappappello State Park is in Missouri, USA. It is part of the Missouri state parks system managed by the Division of State Parks of the Missouri Department of Natural Resources.
+**Story** (28 words): Lake Wappappello State Park is located in Missouri, USA. The division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
 
-**Why it matters** (12 words): The parks system includes trails, campsites, cabins, and historic sites across Missouri.
+**Why it matters** (28 words): In the U.S. state of Missouri both state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
 ## Lewis and Clark State Park (`molewisandclark`)
 
@@ -83,10 +89,4 @@
 **Story** (40 words): Onondaga Cave State Park is a Missouri state park located on the Meramec River approximately 5 miles southeast of the village of Leasburg. The park was established in 1982. Park activities include cave tours, camping, fishing, hiking, picnicking, and swimming.
 
 **Why it matters** (28 words): The park features a cave system whose name was chosen in 1904 and named for an Iroquois tribe, with the translation of Onondaga meaning People of the Mountain.
-
-## Ozark Cavefish National Wildlife Refuge (`moozarkcavefish`)
-
-**Story** (38 words): The Ozark Cavefish National Wildlife Refuge is a 40-acre National Wildlife Refuge located in Lawrence County, Missouri, west of Springfield. The United States Fish and Wildlife Service acquired the land in 1991 to protect the endangered Ozark cavefish.
-
-**Why it matters** (19 words): The refuge is home to the endangered Ozark cavefish, and Turnback Cave provides habitat for the endangered gray bat.
 

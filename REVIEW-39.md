@@ -1,5 +1,17 @@
 # REVIEW-39.md
 
+## Crowders Mountain State Park (`nccrowdersmountain`)
+
+**Story** (41 words): Crowders Mountain State Park is a 5,217-acre North Carolina state park in Gaston County. It includes the peaks of Crowder's Mountain and The Pinnacle, which are protected due to significant natural communities, plants and animals, intrinsic beauty, and unique recreational opportunities.
+
+**Why it matters** (24 words): In the year 2000, additional land officially connected the park with Kings Mountain State Park and Kings Mountain National Military Park in South Carolina.
+
+## Dismal Swamp State Park (`ncdismalswamp`)
+
+**Story** (46 words): Dismal Swamp State Park is a North Carolina state park located in Camden County, North Carolina, on the North Carolina/Virginia border. Created in 1974 and opened in 2008, it covers 14,432 acres of protected land. Blackberry and blueberry patches line the trails, attracting American black bears.
+
+**Why it matters** (22 words): The park provides a habitat for several rare species, including white cedars that support nesting black-throated green warblers and Hessel's hairstreak butterflies.
+
 ## Elk Knob State Park (`ncelkknob`)
 
 **Story** (46 words): Elk Knob State Park covers 4,423 acres in Watauga County, North Carolina, in the United States. Opened in 2003, it protects Elk Knob, the third highest peak in Watauga County. The park provides a habitat for the American black bear, bobcat, white-tailed deer, and wild turkeys.
@@ -77,16 +89,4 @@
 **Story** (44 words): Pilot Mountain State Park is located in Surry and Yadkin Counties, North Carolina in the United States, covering 3,703 acres and including the distinctive 2,241 foot peak of Pilot Mountain. Known as Jomeokee by the Saura Indians, it became a state park in 1968.
 
 **Why it matters** (30 words): The ecology of Pilot Mountain State Park is similar to the ecology of the Blue Ridge Mountains, featuring forests mainly of chestnut oak, Table Mountain pine, and pitch pine trees.
-
-## Raven Rock State Park (`ncravenrock`)
-
-**Story** (44 words): Raven Rock State Park is a North Carolina state park located in the United States along the banks of the Cape Fear River. It features an immense crystalline structure called Raven Rock that rises to 150 feet and stretches for more than a mile.
-
-**Why it matters** (35 words): The underlying rocks of the area were formed more than 400 million years ago by intense heat and pressure, and the park sits along the fall line where foothills give way to the coastal plain.
-
-## South Mountains State Park (`ncsouthmountains`)
-
-**Story** (35 words): South Mountains State Park covers 20,949 acres in North Carolina, United States, near Connellys Springs. It includes part of the South Mountains, which are the highest peaks in the foothills of the Blue Ridge Mountains.
-
-**Why it matters** (27 words): The steep, rugged mountains encompass 100,000 acres in Burke, Cleveland and Rutherford counties. Water winding through the park to the Catawba River cuts deep into the terrain.
 

@@ -1,5 +1,35 @@
 # REVIEW-86.md
 
+## Korean Demilitarized Zone (`xskorea`)
+
+**Story** (40 words): The Korean Demilitarized Zone is a strip of land running across the Korean Peninsula in South Korea. It is 250 kilometers long and about 4 kilometers wide. It serves as a border barrier that divides the peninsula roughly in half.
+
+**Why it matters** (22 words): A population of the long-tailed goral exists in the Korean Demilitarized Zone. The long-tailed goral is classified as endangered in South Korea.
+
+## Triglav National Park (`xslovenia`)
+
+**Story** (53 words): Triglav National Park is the only national park in Slovenia, located in the northwestern part of the country. Established in its modern form in 1981, it covers an area of 880 km². Mount Triglav stands almost in the middle of the park, and the area is home to over 700 species of animals.
+
+**Why it matters** (26 words): The park spans two major watersheds, the Sava River watershed and the Soča River watershed. It also protects diverse wildlife, including Alpine chamois and Alpine ibex.
+
+## Marovo Lagoon (`xsolomon`)
+
+**Story** (50 words): Marovo Lagoon is the largest double-barrier enclosed lagoon in the world, covering 700 square kilometres in the Western Province of the Solomon Islands between Vangunu and Nggatokae islands. It is protected by a double barrier reef system and includes many islands where some people live and speak the Marovo language.
+
+**Why it matters** (25 words): The Marovo Lagoon World Heritage Area is considered an area of high biodiversity and conservation value, featuring high live coral cover in the Western Province.
+
+## Lag Badana National Park (Bush-Bush) (`xsomalia`)
+
+**Story** (58 words): Lag Badana National Park is a national park of Somalia located on the far southern coast, next to the border with Kenya. It was the first national park to be established in the country. The Lag Badana area contains over 200 vascular plant species and is home to rare small animals in the forests like the lesser kudu.
+
+**Why it matters** (24 words): Since 2005, the protected area is considered a Lion Conservation Unit, and the park has been designated an Important Bird Area by BirdLife International.
+
+## Daallo Forest (`xsomaliland`)
+
+**Story** (44 words): Daallo Forest is a national park located in the eastern Sanaag region of Somaliland, forming part of the Ogo Mountains. The reserve features an unspoiled wilderness with dense evergreen forest on a limestone and gypsum escarpment, where some trees are over 1000 years old.
+
+**Why it matters** (29 words): The site is designated an Important Bird Area by BirdLife International and supports high-elevation species and characteristic fauna of the North Somali mountains such as the endemic Warsangli linnet.
+
 ## The Sudd (Ramsar wetland) (`xssudan`)
 
 **Story** (35 words): The Sudd is a vast swamp in South Sudan, formed by the White Nile's Baḥr al-Jabal section. Designated as a Ramsar Wetland of International Importance in 2006, it covers an area of 57,000 square kilometres.
@@ -59,34 +89,4 @@
 **Story** (31 words): Marawah Marine Biosphere Reserve is located in Abu Dhabi, United Arab Emirates. It is the United Arab Emirates first biosphere reserve. The area features coast and ocean habitats supporting marine life.
 
 **Why it matters** (23 words): The reserve is part of the Zayed Network of Protected Areas and includes Marawah Island, which supports populations of waders and other wildlife.
-
-## Cairngorms National Park (`xuk`)
-
-**Story** (50 words): Cairngorms National Park covers 4,528 square kilometres in northeast Scotland. Established in 2003, it is the largest national park in the United Kingdom. It features an arctic-alpine mountain environment with tundra-like characteristics, ancient woodland known as the Caledonian Forest, and the only herd of semi-domesticated reindeer in the British Isles.
-
-**Why it matters** (33 words): The park provides a unique alpine semi-tundra moorland habitat that is home to rare plants, birds, and animals, including breeding rock ptarmigan, Eurasian dotterel, snow bunting, golden eagle, ring ouzel, and red grouse.
-
-## Mobile-Tensaw River Delta (`xusal`)
-
-**Story** (37 words): The Mobile-Tensaw River Delta is the largest river delta and wetland in Alabama, covering roughly 300 sq mi. It is home to American alligators, alligator gars, great blue herons, and ospreys across swamps, marshes, and bottomland forests.
-
-**Why it matters** (27 words): This delta and the adjacent Mobile estuary make up one of the largest wetland ecosystems in the United States, supporting immense biodiversity that conservators prioritize for protection.
-
-## Connecticut River Estuary (`xusct`)
-
-**Story** (42 words): The Connecticut River Estuary is located in the United States in Connecticut, where the Connecticut River discharges into Long Island Sound between Old Saybrook and Old Lyme. It is home to diverse species such as the American shad, osprey, and smooth cordgrass.
-
-**Why it matters** (25 words): The estuary features smooth cordgrass, which acts as an environmental engineer by accumulating sediment and building up land at the seaward edge of salt marshes.
-
-## Rock Creek Park (`xusdc`)
-
-**Story** (50 words): Rock Creek Park is a large urban park that bisects the Northwest quadrant of Washington, D.C. Created by Act of Congress in 1890, the park comprises 1,754 acres generally along Rock Creek, a tributary of the Potomac River. It is the oldest natural urban park in the National Park System.
-
-**Why it matters** (28 words): The parklands follow the course of Rock Creek across the D.C.-Maryland border to connect with Rock Creek Stream Valley Park and Rock Creek Regional Park in Montgomery County.
-
-## Delaware Bay and Bombay Hook (`xusde`)
-
-**Story** (40 words): The Bombay Hook National Wildlife Refuge is a 15,978-acre National Wildlife Refuge located in Delaware, USA, along Delaware Bay. Established on March 16, 1937, it protects wildlife and serves as a refuge and breeding ground for migratory and wintering waterfowl.
-
-**Why it matters** (33 words): The refuge is a focal point for waterfowl migrating along the Atlantic Flyway and for shorebirds visiting Delaware Bay, which is the second largest staging area for spring migratory shorebirds in North America.
 

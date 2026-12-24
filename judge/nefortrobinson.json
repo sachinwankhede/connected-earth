@@ -1,25 +1,25 @@
 {
  "verdict": "ok",
  "problems": [],
- "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for a general audience, including children.",
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Fort Robinson State Park is located in northwest Nebraska in the Pine Ridge region. Covering 22,000 acres, this public recreation and historic preservation area features historic buildings and sites like the 1904 blacksmith shop and the post cemetery.",
- "matters": "The park preserves a former U.S. Army fort that played a major role in the Sioux Wars and later served as a remount depot and World War II prisoner-of-war camp.",
+ "story": "Fort Robinson State Park is located in the Pine Ridge region of northwest Nebraska. It is a 22,000-acre public recreation and historic preservation area established in 1956. The park features historic buildings and sites like the 1904 blacksmith shop and the 1875 guardhouse.",
+ "matters": "The park is home to a museum focusing on its history and the Trailside Museum of Natural History operated by the University of Nebraska State Museum. It shelters various species including the Little Brown Bat and Pronghorn.",
  "id": "nefortrobinson",
  "name": "Fort Robinson State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 3688,
-  "candidatesTokenCount": 50,
-  "totalTokenCount": 3738,
+  "promptTokenCount": 3705,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3750,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 3688
+    "tokenCount": 3705
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T14:43:10+00:00"
+ "at": "2026-12-24T15:13:41+00:00"
 }

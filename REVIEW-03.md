@@ -84,9 +84,9 @@
 
 **Why it matters** (24 words): Rainwater percolating down through the soil builds up in underlying pockets on the mountain bench, resulting in numerous springs found on the Bench Trail.
 
-## Old Davidsonville State Park (`arolddavidsonville`)
+## Petit Jean State Park (`arpetitjean`)
 
-**Story** (41 words): Old Davidsonville State Park covers 163 acres in Randolph County, Arkansas in the United States. Situated on a border between The Ozarks and the Arkansas Delta, the park preserves the remains of the abandoned frontier town of Davidsonville, founded in 1815.
+**Story** (49 words): Petit Jean State Park is a 3,471-acre park located in Conway County, Arkansas, on top of Petit Jean Mountain next to the Arkansas River. The park features a deep forested canyon with a 95-foot waterfall created by Cedar Creek, alongside historic log and stone structures built during the 1930s.
 
-**Why it matters** (28 words): The park preserves the site of one of Arkansas Territory's first settlements, featuring archeological evidence of Native American use dating back to 4,000 BC and French colonial occupation.
+**Why it matters** (27 words): The park is situated in the area between the Ouachita Mountains and the Ozark Plateaus, featuring geological and archaeological resources and providing habitat for native wildlife species.
 

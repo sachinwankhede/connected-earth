@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text regarding the nature and management of the Smith River State Park and its corridor.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Smith River State Park is a protected river corridor and virtual park owned and operated by the state of Montana in the United States. The park consists of the state-owned Smith River, a put-in access point called Camp Baker, 27 boat camps, and the Eden Bridge take-out point.",
+ "matters": "The park manages the 58.9-mile Smith River Corridor, which passes between the Big Belt Mountains and Little Belt Mountains before reaching a confluence with the Missouri River.",
+ "id": "mtsmithriver",
+ "name": "Smith River State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4210,
+  "candidatesTokenCount": 42,
+  "totalTokenCount": 4252,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4210
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T15:11:33+00:00"
+}

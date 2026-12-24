@@ -1,11 +1,5 @@
 # REVIEW-26.md
 
-## Hopkinton State Park (`mahopkinton`)
-
-**Story** (39 words): Hopkinton State Park is a Massachusetts state park located in the towns of Hopkinton and Ashland. The park was created in 1947 after the Hopkinton Reservoir was removed from service as a water source for the Greater Boston area.
-
-**Why it matters** (19 words): The park features a dam and spillway that were listed on the National Register of Historic Places in 1990.
-
 ## Horseneck Beach State Reservation (`mahorseneckbeachst`)
 
 **Story** (28 words): Horseneck Beach State Reservation covers more than 800 acres on the Atlantic Ocean in Massachusetts. It features a peninsula with barrier beach, marshland, and a protected estuary habitat.
@@ -83,6 +77,12 @@
 **Story** (28 words): Wachusett Mountain State Reservation is a protected area encompassing 3,000 acres around the summit of Mount Wachusett in Massachusetts. Views from the top include Mount Monadnock and Boston.
 
 **Why it matters** (22 words): The section of the Midstate Trail traversing the summit of the mountain is one of the only remaining old-growth forests in Massachusetts.
+
+## Wells State Park (`mawells`)
+
+**Story** (19 words): Wells State Park is located in Massachusetts, USA. Wikipedia notes entries for Wells State Park in Massachusetts and Michigan.
+
+**Why it matters** (13 words): The park area includes recorded species occurrences such as buckthorn, canadagoose, and coyote.
 
 ## Wompatuck State Park (`mawompatuck`)
 

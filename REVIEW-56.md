@@ -1,5 +1,35 @@
 # REVIEW-56.md
 
+## Norris Dam State Park (`tnnorrisdam`)
+
+**Story** (45 words): Norris Dam State Park consists of 4,038 acres in Anderson County and Campbell County, Tennessee, in the southeastern United States. The park is situated along the shores of Norris Lake, an impoundment of the Clinch River created by the completion of Norris Dam in 1936.
+
+**Why it matters** (31 words): Most of the park is coated by an Appalachian oak-pine forest within the Appalachian Ridge-and-Valley Range. Other protected areas nearby include Chuck Swan State Forest and Cove Creek Wildlife Management Area.
+
+## Panther Creek State Park (`tnpanthercreek`)
+
+**Story** (31 words): Panther Creek State Park is a state park in Morristown, Tennessee, United States. It has an area of approximately 1,444 acres and is located prominently on the shore of Cherokee Lake.
+
+**Why it matters** (16 words): The park offers a variety of recreational activities and features over 30 miles of hiking trails.
+
+## Pickett (`tnpickett`)
+
+**Story** (24 words): Pickett is located in Tennessee, USA. Species recorded within about 2.2 km of the park location include black bear, white-tailed deer, and tufted titmouse.
+
+**Why it matters** (16 words): The location supports various species recorded in GBIF, contributing to the local biodiversity of the region.
+
+## Pickwick Landing State Park (`tnpickwicklanding`)
+
+**Story** (41 words): Pickwick Landing State Park is a state park located in Hardin County, Tennessee, in the southeastern United States. It sits around the Pickwick Lake impoundment of the Tennessee River. Created in 1969, the park is named for a nineteenth-century riverboat stop.
+
+**Why it matters** (20 words): The park was formed when the State of Tennessee purchased the town of Pickwick Village from the Tennessee Valley Authority.
+
+## Pinson Mounds (`tnpinsonmounds`)
+
+**Story** (44 words): Pinson Mounds is located in Tennessee, USA, within the region known as the Eastern Woodlands. The prehistoric complex covers approximately 400 acres and includes 17 mounds built during the Middle Woodland period. It features Sauls' Mound, the second-highest surviving mound in the United States.
+
+**Why it matters** (27 words): The Pinson Mounds are part of Pinson Mounds State Archaeological Park and are situated amidst three distinctive biotic zones including oak forests, cypress forests, and beech forests.
+
 ## Reelfoot National Wildlife Refuge (`tnreelfoot`)
 
 **Story** (34 words): Reelfoot National Wildlife Refuge covers 10,428 acres in Northwest Tennessee and Western Kentucky, consisting primarily of a buffer zone around Reelfoot Lake. Established in 1941, it formed after the New Madrid earthquakes of 1811-1812.
@@ -59,34 +89,4 @@
 **Story** (30 words): Cooper Lake State Park - South Sulphur Unit is located in Texas, USA. It is home to animals such as the White-tailed deer, North American beaver, and Eastern gray squirrel.
 
 **Why it matters** (28 words): Wildlife at the park interact in food webs, where species like the White-tailed deer eat Water Oak and animals such as the Eastern gray squirrel eat Poison Ivy.
-
-## Davis Mountains State Park (`txdavismountains`)
-
-**Story** (48 words): Davis Mountains State Park is a 2,709-acre state park located in the Davis Mountains in Jeff Davis County, Texas, United States. It is a sky island with an elevation between 5,000 and 6,000 ft above sea level, getting more rainfall and cooler temperatures than the surrounding Chihuahuan Desert.
-
-**Why it matters** (22 words): The park is next to the Fort Davis National Historic Site and the two are connected by four miles of hiking trails.
-
-## Franklin Mountains State Park (`txfranklinmountain`)
-
-**Story** (46 words): Franklin Mountains State Park is a state park in El Paso, Texas, United States. Covering 24,247.56 acres, it is one of the largest urban parks in the U.S. lying completely within city limits. Mammals in the park include desert bighorn sheep, mule deer, and mountain lion.
-
-**Why it matters** (29 words): Franklin Mountains State Park is part of the Chihuahuan Desert. The plants and wildlife found in the park are typical of those found throughout the rest of the desert.
-
-## Kickapoo Cavern State Park (`txkickapoocavern`)
-
-**Story** (37 words): Kickapoo Cavern State Park covers 6,368 acres along the Kinney and Edwards county line in Texas, United States, and opened in 1991. It features 20 known caves, including Kickapoo Cavern which is approximately .25 mile in length.
-
-**Why it matters** (22 words): Various uncommon species of reptiles and amphibians live in the park, including the Barking frog, Mottled Rock Rattlesnake, and Texas alligator lizard.
-
-## Lake Mineral Wells State Park & Trailway (`txlakemineralwells`)
-
-**Story** (28 words): Lake Mineral Wells State Park & Trailway is a state park located in Mineral Wells, Parker County, Texas, United States. It covers 3,282.5 acres and opened in 1981.
-
-**Why it matters** (20 words): It is the only state park in Texas which protects part of the Western Cross Timbers and Mineral Wells Trailway.
-
-## Lake Somerville Trailway State Park (`txlakesomervilletr`)
-
-**Story** (27 words): Lake Somerville Trailway State Park is located in Texas, USA. It is home to many species such as the American beauty-berry, Yaupon, Purple Passionflower, and White-tailed deer.
-
-**Why it matters** (21 words): The park supports various animals and plants that interact within the region, including the Northern Cardinal, Raccoon, and Black Rat Snake.
 

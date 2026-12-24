@@ -1,5 +1,35 @@
 # REVIEW-77.md
 
+## Vatnajökull National Park (`whvatnajokull`)
+
+**Story** (51 words): Vatnajökull National Park in Iceland covers 14,967 km2, making it Europe's second largest national park. Established on June 7, 2008, and inscribed as a World Heritage Site on July 5, 2019, it encompasses the vast Vatnajökull glacier and features a landscape shaped by rivers, glacial ice, and volcanic and geothermal activity.
+
+**Why it matters** (27 words): Areas near the glacier and around Snæfell provide an important habitat for reindeer and pink-footed geese. The park aims to preserve unimpaired natural beauty for future generations.
+
+## Whale Sanctuary of El Vizcaíno (`whvizcaino`)
+
+**Story** (46 words): The Whale Sanctuary of El Vizcaíno is located in Baja California Sur, Mexico, and covers an area of over 24,930 square kilometers. Created in 1988, it is the largest wildlife refuge in Mexico. The sanctuary serves as an important habitat for reproducing and wintering gray whales.
+
+**Why it matters** (40 words): It is an important habitat for reproducing and wintering gray whales, harbor seals, California sea lions, northern elephant seals, blue whales, and four species of endangered marine turtles. It also serves as an important refuge for waterfowl in the winter.
+
+## Western Caucasus (`whwcaucasus`)
+
+**Story** (51 words): The Western Caucasus is a western region of the North Caucasus in Southern Russia, extending from the Black Sea to Mount Elbrus. It includes a UNESCO World Heritage Site with varied habitats ranging from lowlands to glaciers. The area features large areas of undisturbed mountain forest and tall Nordmann fir trees.
+
+**Why it matters** (38 words): It is a protected natural place that shelters high mountain species of plants, many of which are endemic. It also includes a Persian leopard reintroduction centre and is the place of origin and reintroduction of the Caucasian wisent.
+
+## Wood Buffalo National Park (`whwoodbuffalo`)
+
+**Story** (49 words): Wood Buffalo National Park covers 44,741 square kilometres in northeastern Alberta and the southern Northwest Territories in Canada. Established in 1922, it is the largest national park of Canada. It protects the world's largest herd of free-roaming wood bison and one of two known nesting sites of whooping cranes.
+
+**Why it matters** (35 words): The park preserves the Peace-Athabasca Delta, which is one of the world's largest fresh-water deltas. It is recognized as the most ecologically complete and largest example of the Great Plains-Boreal grassland ecosystem of North America.
+
+## Natural System of Wrangel Island Reserve (`whwrangel`)
+
+**Story** (43 words): Natural System of Wrangel Island Reserve is in Chukotka, Russia, with an area of 7,600 km2. It is roughly the size of Crete and features a central belt of low-relief mountains. The island was home to the last surviving population of woolly mammoths.
+
+**Why it matters** (30 words): It serves as a vital breeding ground for polar bears with the highest density of dens in the world. The reserve also protects diverse Arctic plants and numerous seabird colonies.
+
 ## Yakushima (`whyakushima`)
 
 **Story** (52 words): Yakushima is a forest in Kagoshima, Japan, where 42 percent of the island is within the borders of the Yakushima National Park. Established in 1964, the national park covers 325.53 square kilometres and includes mountains and marine areas. It features ancient cedar trees called Yakusugi and is home to the Yakushima macaque.
@@ -59,34 +89,4 @@
 **Story** (55 words): Mill Bluff State Park is a state park in west-central Wisconsin, United States, located near the village of Camp Douglas. It protects several prominent sandstone bluffs 80 feet to 200 feet high that formed as sea stacks 12,000 years ago in Glacial Lake Wisconsin. Several of the bluffs bear 400-year-old petroglyphs shaped like bird tracks.
 
 **Why it matters** (28 words): The park is a unit of the Ice Age National Scientific Reserve and lies in the Driftless Area, a part of the American Midwest that was never glaciated.
-
-## Mirror Lake State Park (`wimirrorlake`)
-
-**Story** (35 words): Mirror Lake State Park is a Wisconsin state park in the Wisconsin Dells region. It contains Mirror Lake, which is a narrow reservoir with steep sandstone sides. The lakeshore is covered in a pine-oak forest.
-
-**Why it matters** (33 words): The northwest corner of the park was added to the Wisconsin State Natural Areas Program because of its botanical quality and is listed as the Mirror Lake Pine Oak Forest State Natural Area.
-
-## Newport State Park (`winewport`)
-
-**Story** (45 words): Newport State Park is a 2,373-acre Wisconsin state park at the tip of Door Peninsula near Europe Lake. Protecting 11 miles of shoreline on Lake Michigan, Newport is Wisconsin's only wilderness-designated state park. In 2017, the International Dark-Sky Association named Newport a Dark Sky Park.
-
-**Why it matters** (31 words): The climate of the park is modified considerably by its close proximity to Lake Michigan and Green Bay. The park also hosts the only public air pollution monitor in the county.
-
-## Pattison State Park (`wipattison`)
-
-**Story** (35 words): Pattison State Park is a state park in northwestern Douglas County, Wisconsin, United States. Established in 1920, the 1,436-acre park is located on the Black River and contains Big Manitou Falls and Little Manitou Falls.
-
-**Why it matters** (31 words): The park was created after Martin Pattison purchased land along the Black River and donated it to the state to save Big Manitou Falls from being destroyed by a power dam.
-
-## Peninsula State Park (`wipeninsula`)
-
-**Story** (42 words): Peninsula State Park is a 3,776-acre Wisconsin state park with eight miles of Green Bay shoreline in Door County. Established in 1909, it is the third largest state park in Wisconsin and features 150-foot bluffs, a lighthouse, and an 18-hole golf course.
-
-**Why it matters** (27 words): The park provides a natural monument and an outdoor playground that affords a resting place where visitors can share in the pleasure and benefits of outdoor life.
-
-## Pine-Popple Wild Rivers (`wipinepopplewildri`)
-
-**Story** (21 words): Pine-Popple Wild Rivers is located in Wisconsin, USA. Animals such as the black bear, American beaver, and white-tailed deer live there.
-
-**Why it matters** (17 words): The location is recorded in GBIF with species occurrences within about 3.4 km of the park location.
 

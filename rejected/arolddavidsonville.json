@@ -1,0 +1,23 @@
+{
+ "story": "Old Davidsonville State Park is a 163-acre Arkansas state park located in Randolph County, Arkansas in the United States. Situated on a border between The Ozarks and the Arkansas Delta, the park preserves the remains of the abandoned frontier town of Davidsonville, which was founded in 1815.",
+ "matters": "The park preserves the ruins of an important river port town and one of Arkansas Territory's first settlements on the Black River. It features a site occupied by French colonists and Native Americans, with a monument listed on the National Register of Historic Places.",
+ "article": "Davidsonville Historic State Park",
+ "id": "arolddavidsonville",
+ "name": "Old Davidsonville State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2107,
+  "candidatesTokenCount": 129,
+  "totalTokenCount": 2236,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2107
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T14:59:57+00:00",
+ "rejected": "matters has 44 words (limit 40)"
+}

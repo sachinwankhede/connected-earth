@@ -1,5 +1,11 @@
 # REVIEW-37.md
 
+## Leroy Percy State Park (`msleroypercy`)
+
+**Story** (35 words): Leroy Percy State Park is located in Mississippi, USA, west of Hollandale. It is the state's oldest state park, and construction began in 1934. Its natural beauty includes cypress trees, ancient oaks, and artesian springs.
+
+**Why it matters** (17 words): Alligators can be viewed in Alligator Lake. Visitors can enjoy boating, fishing, hunting, and a nature trail.
+
 ## Natchez State Park (`msnatchez`)
 
 **Story** (30 words): Natchez State Park is a public recreation area located in the U.S. state of Mississippi. The park features Natchez Lake, where the state record largemouth bass was caught in 1992.
@@ -83,10 +89,4 @@
 **Story** (25 words): Flathead Lake/Big Arm State Park is located in Montana, USA. It is a place where black bear, American red squirrel, and bullpine can be found.
 
 **Why it matters** (16 words): The park provides a habitat for various species, including the black bear and American red squirrel.
-
-## Giant Springs State Park (`mtgiantsprings`)
-
-**Story** (41 words): Giant Springs State Park is located in Montana, USA, near Great Falls. It features Giant Springs, a large first-magnitude spring that serves as the headwaters of the Roe River. The park was established in the mid-1970s as a Montana State Park.
-
-**Why it matters** (36 words): The spring is formed by an opening in a part of the vast Madison aquifer, which underlies five United States states and three Canadian provinces. Some of the spring discharge is used for a trout hatchery.
 

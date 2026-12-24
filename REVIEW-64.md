@@ -1,5 +1,35 @@
 # REVIEW-64.md
 
+## Loess Bluffs National Wildlife Refuge (`usloessbluffsnationalwil`)
+
+**Story** (57 words): Loess Bluffs National Wildlife Refuge is located in northwestern Missouri, United States, and covers 7,350 acres along the eastern edge of the Missouri River floodplain. Established in 1935 by President Franklin D. Roosevelt, it features impoundments, dikes, and a trail built by the Civilian Conservation Corps. It serves as a vital refuge and breeding ground for wildlife.
+
+**Why it matters** (36 words): During spring and fall migrations, the refuge acts as a chokepoint for hundreds of thousands of ducks and geese on the Central Flyway. It also shelters hundreds of wintering bald eagles and thousands of trumpeter swans.
+
+## Lolo National Forest (`uslolonationalforest`)
+
+**Story** (57 words): Lolo National Forest is a national forest located in western Montana, United States, with the western boundary being the state of Idaho. Created in 1906, the forest spans 2 million acres and includes four wilderness areas. It features a transitional forest with a high number of different plant and tree species influenced by continental and maritime weather.
+
+**Why it matters** (29 words): The forest shelters 1,500 plant species, 60 species of mammals, 20 varieties of fish, and 300 species of birds, including large mammals like the grizzly, black bear, and cougar.
+
+## Los Padres National Forest (`uslospadresnationalfores`)
+
+**Story** (48 words): Los Padres National Forest is a United States national forest in southern and central California. It is approximately 3,050 square miles in area and includes most of the mountainous land along the California coast from Ventura to Monterey. Many rivers have their points of origin within the forest.
+
+**Why it matters** (36 words): Many threatened and endangered species live within the forest, including the California condor, for whom the United States Forest Service manages sanctuaries. The American peregrine falcon is also entirely dependent on the forest for its survival.
+
+## Lost Trail National Wildlife Refuge (`uslosttrailnationalwildl`)
+
+**Story** (45 words): Lost Trail National Wildlife Refuge is an 8,834-acre National Wildlife Refuge located in Montana, established in 1999. The refuge consists of prairie and wetlands, and has a wide diversity of plant and animal species. It is part of the Western Montana National Wildlife Refuge Complex.
+
+**Why it matters** (30 words): Both the threatened grizzly bear and the endangered gray wolf live in the region, while the refuge itself provides a home for over 100 species of birds and many mammals.
+
+## Lower Klamath National Wildlife Refuge (`uslowerklamathnationalwi`)
+
+**Story** (49 words): Lower Klamath National Wildlife Refuge is a National Wildlife Refuge of the United States on the border between California and Oregon. Established by President Theodore Roosevelt in 1908, it was the first waterfowl refuge in the United States. It includes shallow freshwater marshes, open water, grassy uplands, and croplands.
+
+**Why it matters** (30 words): Refuge objectives include the protection of habitat for flora and fauna, including migrating waterfowl, and preserving the biodiversity of the Klamath Basin. It works to integrate wetlands and sustainable agriculture.
+
 ## Lyndon B. Johnson National Grassland (`uslyndonbjohnsonnational`)
 
 **Story** (48 words): Lyndon B. Johnson National Grassland covers 20,309 acres in the Great Plains of the northern part of Texas near Decatur. Named after former U.S. president Lyndon B. Johnson, it is located primarily in the northern part of Wise County, with a small portion extending into southern Montague County.
@@ -59,34 +89,4 @@
 **Story** (53 words): Monomoy National Wildlife Refuge is a federal national wildlife refuge in the United States consisting of 3 offshore barrier islands and a parcel of land on the mainland called the Morris Island unit. Established in 1944, it covers 7,604 acres with varied habitats of oceans, salt and freshwater marshes, dunes, and freshwater ponds.
 
 **Why it matters** (24 words): The refuge's goal is to provide habitat for migratory birds. The offshore islands contain sensitive ecosystems and provide critically important habitat for threatened shorebirds.
-
-## Monte Vista National Wildlife Refuge (`usmontevistanationalwild`)
-
-**Story** (44 words): Monte Vista National Wildlife Refuge is located in southern Colorado in the San Luis Valley. Established in 1953, it features diverse wetland habitats ranging from shallow wet meadows to open water. Up to 20,000 greater sandhill cranes pass through in the spring and fall.
-
-**Why it matters** (31 words): It provides a habitat for wildlife, particularly waterfowl, and serves as a major stopover for migrating greater sandhill cranes moving between New Mexico and the northern United States and southern Canada.
-
-## Montezuma Castle National Monument (`usmontezumacastlenationa`)
-
-**Story** (37 words): Montezuma Castle National Monument protects a well-preserved cliff dwelling located in Camp Verde, Arizona. Constructed as early as 1125 AD by the Southern Sinagua people, the five-story structure sits up a limestone cliff and features stone-and-mortar masonry.
-
-**Why it matters** (32 words): The national monument encloses 860 acres near the geographic center of Arizona. It preserves important archaeological structures and houses a museum about the Native American communities with cultural connections to the site.
-
-## Montezuma National Wildlife Refuge (`usmontezumanationalwildl`)
-
-**Story** (55 words): Montezuma National Wildlife Refuge is located in the United States, operated by the United States Fish and Wildlife Service, and encompasses part of the Montezuma Swamp at the north end of Cayuga Lake. Opened in 1938, the 10,004-acre preserve is composed of swamps, pools, and channels and serves as a stopping point for migratory birds.
-
-**Why it matters** (37 words): It is the largest contiguous wetland complex in the northeastern United States and comprises a portion of the larger Montezuma Wetlands Complex, playing a crucial role in offering essential migration and nesting grounds for various bird species.
-
-## Moosehorn National Wildlife Refuge (`usmoosehornnationalwildl`)
-
-**Story** (47 words): Moosehorn National Wildlife Refuge is located in Maine, USA. The Baring Division covers 20,016 acres and the Edmunds Division covers 8,735 acres. The refuge provides important feeding and nesting habitat for many bird species, including waterfowl, wading birds, shorebirds, upland game birds, songbirds, and birds of prey.
-
-**Why it matters** (30 words): The refuge manages the land to protect trust resources, which include migratory birds, endangered species, and wetlands. It is one of the northernmost National Wildlife Refuges in the Atlantic Flyway.
-
-## Natural Bridges National Monument (`usnaturalbridgesnational`)
-
-**Story** (40 words): Natural Bridges National Monument is located in southeast Utah, at the junction of White Canyon and Armstrong Canyon. It features three natural bridges named Kachina, Owachomo, and Sipapu, which were formed through erosion by water flowing in the stream bed.
-
-**Why it matters** (38 words): The monument protects a landscape featuring unique geological formations and native plant and animal species. Much of the ground is covered in communities of cryptobiotic soil crusts that prevent soil erosion and promote the retention of soil nutrients.
 

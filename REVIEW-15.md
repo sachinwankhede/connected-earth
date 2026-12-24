@@ -1,11 +1,5 @@
 # REVIEW-15.md
 
-## Kaena Point State Park (`hikaenapoint`)
-
-**Story** (21 words): Kaena Point State Park is a forest located in Hawaii, USA. It is home to plants such as yellowilima and bayhops.
-
-**Why it matters** (14 words): It supports a variety of species including birds and insects found within the region.
-
 ## Keaīwa Heiau State Recreation Area (`hikeaiwaheiau`)
 
 **Story** (53 words): Keaīwa Heiau State Recreation Area is located on Oʻahu, Hawaiʻi, at the summit of a hill and neighborhood called ʻAiea Heights. It contains the ruins of a temple erected in the 16th century by Kakuhihewa, the 15th Aliʻi ʻAimoku of Oahu. Visitors can view native ohia lehua and koa trees along the trail.
@@ -89,4 +83,10 @@
 **Story** (27 words): Wahiawa Freshwater State Recreation Area is a forest located in Hawaii, USA. It is home to many species such as the wild boar and the Japanese white-eye.
 
 **Why it matters** (24 words): The park supports various interactions between species, such as the Gulf Fritillary eating wild passion fruit and being preyed on by the green anole.
+
+## Waiʻanapanapa State Park (`hiwaianapanapa`)
+
+**Story** (31 words): Waiʻanapanapa State Park is a 122-acre state park in Hana, on the island of Maui, in Hawaii. Its natural features include coastal mesic forests, seabird colonies, lava tubes, and anchialine pools.
+
+**Why it matters** (26 words): The anchialine tide pools at the park turn red several times a year due to the arrival of shrimp species like Halocaridina rubra and Metabetaeus lohena.
 

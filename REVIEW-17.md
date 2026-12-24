@@ -1,11 +1,5 @@
 # REVIEW-17.md
 
-## Lake of Three Fires State Park (`ialakeofthreefires`)
-
-**Story** (41 words): Lake of Three Fires State Park is a state park in Taylor County, Iowa, United States, covering 1,155 acres. Established in 1935, it is centered on an 85-acre lake and features camping facilities, six cabins, and ten miles of multi-use trails.
-
-**Why it matters** (22 words): The park is named for a Potawatomi group that once lived there. Fish species in the lake include bluegill, bullhead, and crappie.
-
 ## Lake Wapello State Park (`ialakewapello`)
 
 **Story** (34 words): Lake Wapello State Park is a state park located in Davis County in the U.S. state of Iowa, west of the town of Drakesville. It contains Lake Wapello, which is a 289-acre natural lake.
@@ -89,4 +83,10 @@
 **Story** (30 words): Eagle Island State Park is a public recreation area located in Idaho, USA. It covers 545 acres and is bordered by the north and south channels of the Boise River.
 
 **Why it matters** (20 words): The park provides a natural public recreation area featuring lakes and wetlands on the outskirts of the city of Eagle.
+
+## Farragut State Park (`idfarragut`)
+
+**Story** (39 words): Farragut State Park is a public recreation area in northern Idaho at the southern tip of Lake Pend Oreille in the Coeur d'Alene Mountains. The 4,000-acre state park was formerly the Farragut Naval Training Station during World War II.
+
+**Why it matters** (20 words): The residential animals of this state park include bass, trout, white-tailed deer, moose, elk, mountain goat, cougar, and black bear.
 

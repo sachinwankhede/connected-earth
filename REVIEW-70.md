@@ -1,5 +1,35 @@
 # REVIEW-70.md
 
+## Huntington State Park (`uthuntington`)
+
+**Story** (27 words): Huntington State Park is a state park of Utah, United States, featuring a warm-water reservoir completed in 1966. The park is located near the town of Huntington.
+
+**Why it matters** (17 words): The warm-water reservoir supports largemouth bass, bluegill, and many migratory birds, specifically waterfowl sighted in this area.
+
+## Hyrum State Park (`uthyrum`)
+
+**Story** (32 words): Hyrum State Park is a state park and reservoir in the northeastern part of Utah, United States. It consists of 265 acres surrounding a 450-acre reservoir and was named for Hyrum Smith.
+
+**Why it matters** (15 words): Fish in the reservoir include yellow perch, channel catfish, rainbow trout, largemouth bass, and bluegill.
+
+## Jordanelle State Park (`utjordanelle`)
+
+**Story** (37 words): Jordanelle State Park opened in Utah on June 29, 1995. A large area at the foot of the dam was converted into an artificial wetland because conservationists wanted to maintain the natural state of the Provo River.
+
+**Why it matters** (21 words): The park is fed and drained primarily by the Provo River and features an artificial wetland created to preserve natural conditions.
+
+## Jordan River OHV/ Modelport State Park (`utjordanriverohvmo`)
+
+**Story** (27 words): Jordan River OHV/ Modelport State Park is located in Utah, USA. It is home to many species such as the North American beaver, Mallard, and Red fox.
+
+**Why it matters** (26 words): The park shelters various animals and plants that interact within the local ecosystem, including the Red fox which preys on the Mallard and North American beaver.
+
+## Kodachrome Basin State Park (`utkodachromebasin`)
+
+**Story** (53 words): Kodachrome Basin is a state park of Utah, United States, situated 5,800 feet above sea level. Designated a state park in 1962, the area features rare sandstone spires and columns called sand pipes. Native Americans were the first to wander through the area, and cattlemen later used the basin as a winter pasture.
+
+**Why it matters** (27 words): The geologic interests of the park include sandstone spires that are rarely found elsewhere. Visitors can enjoy photography, wildlife watching, camping, and hiking the park's several trails.
+
 ## Sand Hollow State Park (`utsandhollow`)
 
 **Story** (35 words): Sand Hollow State Park is located in Utah, United States, near the town of Hurricane. Dedicated in April 2003, it features a 1,322-acre reservoir and an extensive off highway vehicle recreation area on Sand Mountain.
@@ -14,9 +44,9 @@
 
 ## Starvation State Park (`utstarvation`)
 
-**Story** (37 words): Fred Hayes State Park at Starvation is a state park in Duchesne County, Utah, United States, featuring the Starvation Reservoir. Established in 1972, the park features a scenic high-desert landscape and is popular for fishing and boating.
+**Story** (37 words): Fred Hayes State Park at Starvation is a state park located in Duchesne County, Utah, United States. Established in 1972, it features the 3,495-acre Starvation Reservoir, which is fed by the Strawberry River in the Uinta Basin.
 
-**Why it matters** (23 words): The reservoir is fed by the Strawberry River in the Uinta Basin, and is part of the Central Utah Project – Bonneville Unit.
+**Why it matters** (34 words): The reservoir is part of the Central Utah Project – Bonneville Unit and is known for its scenic high-desert landscape and diverse fishery, drawing anglers for walleye, smallmouth bass, rainbow trout, and brown trout.
 
 ## Willard Bay State Park (`utwillardbay`)
 
@@ -59,34 +89,4 @@
 **Story** (38 words): Fairy Stone State Park is located in Patrick County, Virginia. It is 4,741 acres and is named for the cross-shaped fairy stones commonly found in the vicinity. Some of its features were built by the Civilian Conservation Corps.
 
 **Why it matters** (17 words): It is the largest of the original Virginia six state parks that opened on June 15, 1936.
-
-## False Cape State Park (`vafalsecape`)
-
-**Story** (38 words): False Cape State Park covers 4,321 acres on the Currituck Banks Peninsula in Virginia, USA. Undeveloped portions of the park were dedicated as the False Cape Natural Area Preserve in 2002. The area features low-lying shrubs and sand.
-
-**Why it matters** (16 words): Undeveloped portions of the park were dedicated as the False Cape Natural Area Preserve in 2002.
-
-## First Landing State Park (`vafirstlanding`)
-
-**Story** (46 words): First Landing State Park is located on the Chesapeake Bay in Virginia, USA, covering 2,888 acres. Built by the Civilian Conservation Corps in the 1930s, it is Virginia's most popular state park and marks the site where members of the Virginia Company first landed in 1607.
-
-**Why it matters** (30 words): A portion of the park is listed as a National Natural Landmark as part of the Seashore Natural Area, which recognizes the significance of its forested dunes and semitropical vegetation.
-
-## Grayson Highlands State Park (`vagraysonhighlands`)
-
-**Story** (36 words): Grayson Highlands State Park is located in Grayson County, Virginia, United States. Established in 1965, the state park contains a total of 4,502 acres and is home to a herd of ponies introduced in the 1970s.
-
-**Why it matters** (19 words): The state park is adjacent to the Mount Rogers National Recreation Area and lies within the Jefferson National Forest.
-
-## High Bridge Trail State Park (`vahighbridgetrail`)
-
-**Story** (45 words): High Bridge Trail State Park is a rail trail more than thirty miles long located in Southside Virginia. Converted from a rail line, the park includes a restored crossing at the Appomattox River over the historic High Bridge. Large oak trees grow along the corridor.
-
-**Why it matters** (18 words): The shared-use path preserves and protects trail resources while creating an educational resource for local and national history.
-
-## Hungry Mother State Park (`vahungrymother`)
-
-**Story** (40 words): Hungry Mother State Park is a state park located in southwestern Virginia in Smyth County on Hungry Mother Creek. Opened in June 1936, it features a 108-acre lake with a sandy beach and was built by the Civilian Conservation Corps.
-
-**Why it matters** (28 words): The park was added to the National Register of Historic Places in 2007. It is one of the six original Virginia state parks built in the early-mid 1930s.
 

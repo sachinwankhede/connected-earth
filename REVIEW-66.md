@@ -1,5 +1,35 @@
 # REVIEW-66.md
 
+## Pictured Rocks National Lakeshore (`uspicturedrocksnationall`)
+
+**Story** (36 words): Pictured Rocks National Lakeshore is located in the Upper Peninsula of Michigan, United States, extending along Lake Superior. Designated in 1966, it was America's first national lakeshore and features colorful sandstone cliffs, waterfalls, and sand dunes.
+
+**Why it matters** (27 words): The U.S. Congress authorized the lakeshore to preserve a significant portion of the diminishing United States shoreline and its related geographic and scientific features for the public.
+
+## Piedmont National Wildlife Refuge (`uspiedmontnationalwildli`)
+
+**Story** (43 words): Piedmont National Wildlife Refuge is a 35,000-acre National Wildlife Refuge established in 1939 and located in central Georgia, USA. It consists primarily of metamorphic rocks and is an upland forest dominated by loblolly pine on the ridges with hardwoods along the creek bottoms.
+
+**Why it matters** (39 words): The Refuge currently has 50 active family groups of the red-cockaded woodpecker, an endangered native bird of the southern US. The diversity of habitats also provides a haven for over 200 species of birds and 50 species of mammals.
+
+## Plumas National Forest (`usplumasnationalforest`)
+
+**Story** (48 words): Plumas National Forest is a 1,146,000-acre United States national forest located in northern California at the northern terminus of the Sierra Nevada mountain range. It was named after its primary watershed, the Rio de las Plumas, or Feather River, and parts of it are recognized as old-growth forest.
+
+**Why it matters** (27 words): The natural area is recognized by the Old-Growth Forest Network and includes old-growth mixed conifer forests containing species such as Coast Douglas-fir, Ponderosa pine, and Jeffrey pine.
+
+## Pocosin Lakes National Wildlife Refuge (`uspocosinlakesnationalwi`)
+
+**Story** (48 words): Pocosin Lakes National Wildlife Refuge is located in North Carolina, USA, and covers 110,106 acres. Established in 1990, it is named for the pocosin peat wetlands that make up the majority of the protected habitat. It is home to more than 200 species of birds and indigenous animals.
+
+**Why it matters** (36 words): The refuge is located along the Atlantic Flyway and was the site chosen for the reintroduction of the endangered red wolf in 1987. Research here has also found that restoring water levels helps peatlands store carbon.
+
+## Point Reyes National Seashore (`uspointreyesnationalseas`)
+
+**Story** (46 words): Point Reyes National Seashore is a park preserve located on the Point Reyes Peninsula in Marin County, California. It covers 71,028 acres and is maintained by the US National Park Service as an important nature preserve. The peninsula includes wild coastal beaches, headlands, estuaries, and uplands.
+
+**Why it matters** (32 words): It is part of the Golden Gate Biosphere Network, recognized in the World Network of Biosphere Reserves. No other U.S. national park south of Alaska hosts breeding hoofed megafauna and marine megafauna.
+
 ## Port Louisa National Wildlife Refuge (`usportlouisanationalwild`)
 
 **Story** (45 words): Port Louisa National Wildlife Refuge covers 10,780 acres on the Mississippi River at the border of Illinois and Iowa. It is divided into four divisions: Louisa, Horseshoe Bend, Big Timber, and Keithsburg. It is the northernmost refuge in the Mark Twain National Wildlife Refuge Complex.
@@ -59,34 +89,4 @@
 **Story** (35 words): San Bernardino National Forest is a United States national forest in Southern California. It encompasses 823,816 acres and includes seven wilderness areas. The forest features the two tallest waterfalls in Southern California and Lost Lake.
 
 **Why it matters** (21 words): The reserve was created for the protection of watersheds and water resources. It contains an estimated 87,400 acres of old growth.
-
-## San Juan National Forest (`ussanjuannationalforest`)
-
-**Story** (41 words): The San Juan National Forest covers over 1,878,846 acres in western Colorado. Theodore Roosevelt created the forest by proclamation on June 3, 1905. It contains two alpine wilderness areas, the Weminuche and South San Juan, as well as the Piedra Area.
-
-**Why it matters** (36 words): The forest contains four officially designated wilderness areas that are part of the National Wilderness Preservation System. It also borders the Uncompahgre National Forest to the north and the Rio Grande National Forest to the east.
-
-## San Luis National Wildlife Refuge (`ussanluisnationalwildlif`)
-
-**Story** (53 words): The San Luis National Wildlife Refuge is located in the San Joaquin Valley of Central California. It is one of the remnants of wintering grounds for migratory waterfowl on the Pacific Flyway, featuring tree-lined channels, oxbows, wetlands, and native grasslands. Thousands of mallard, pintail, green-winged teal, and ring-necked ducks flock into the refuge.
-
-**Why it matters** (40 words): The refuge holds a herd of reintroduced endangered tule elk, which is the smallest subspecies of all American elks. It also contains the most extensive network of native grasslands, shrubs, and vernal pools that still remain within the Central Valley.
-
-## Santa Monica Mountains National Recreation Area (`ussantamonicamountainsna`)
-
-**Story** (33 words): The Santa Monica Mountains National Recreation Area is located primarily in Southern California's Santa Monica Mountains in California, USA. It is the largest urban national park in the world and contains 153,075 acres.
-
-**Why it matters** (29 words): It is one of the best examples of a Mediterranean climate ecosystem and protects one of the highest densities of archaeological resources in any mountain range in the world.
-
-## Scotts Bluff National Monument (`usscottsbluffnationalmon`)
-
-**Story** (44 words): Scotts Bluff National Monument is located in western Nebraska, United States. It protects over 3,000 acres of towering bluffs, mixed-grass prairie, rugged badlands, and a riparian area along the North Platte River. The site was designated as a National Monument on December 12, 1919.
-
-**Why it matters** (25 words): The monument preserves historic overland trail remnants that served as an important landmark on the Oregon Trail, California Trail, Pony Express Trail, and Mormon Trail.
-
-## Seedskadee National Wildlife Refuge (`usseedskadeenationalwild`)
-
-**Story** (30 words): Seedskadee National Wildlife Refuge is located in western Sweetwater County in the state of Wyoming. Established in 1965, it covers 26,400 acres and includes 36 miles of the Green River.
-
-**Why it matters** (19 words): The refuge was established to mitigate wildlife habitat loss resulting from dam construction and shelters birds, mammals, and fish.
 

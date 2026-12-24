@@ -1,11 +1,5 @@
 # REVIEW-25.md
 
-## Palmetto Island State Park (`lapalmettoisland`)
-
-**Story** (48 words): Palmetto Island State Park is located in Louisiana, USA, south of Abbeville in Vermilion Parish. The state park covers 1,299 acres and is a recent addition to the Louisiana State Park system. It features an abundance of palmettos forming a dense understory in the coastal bottomland hardwood forest.
-
-**Why it matters** (22 words): The park provides interior lagoons that allow visitors to observe native animal and plant life, including a new population of Iris nelsonii.
-
 ## Saint Bernrd State Park District 1 (`lasaintbernrdstate`)
 
 **Story** (22 words): Saint Bernrd State Park District 1 is located in Louisiana, USA. It features species such as poisonivy, perennialragwe, ashleafmaple, americanpokewe, and wateroak.
@@ -89,4 +83,10 @@
 **Story** (38 words): Cutler Park Reservation is a state-owned nature preserve and public recreation area in Needham, Massachusetts. Covering 772 acres, the state park features the largest remaining freshwater marsh on the middle Charles River and over 100 species of birds.
 
 **Why it matters** (33 words): The park contains the largest remaining freshwater marsh on the middle Charles River and is part of a plan by the Town of Needham to connect 18 public areas by 35 proposed trails.
+
+## Hopkinton State Park (`mahopkinton`)
+
+**Story** (39 words): Hopkinton State Park is a Massachusetts state park located in the towns of Hopkinton and Ashland. The park was created in 1947 after the Hopkinton Reservoir was removed from service as a water source for the Greater Boston area.
+
+**Why it matters** (19 words): The park features a dam and spillway that were listed on the National Register of Historic Places in 1990.
 

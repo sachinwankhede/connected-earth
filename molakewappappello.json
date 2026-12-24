@@ -1,6 +1,6 @@
 {
- "story": "Lake Wappappello State Park is in Missouri, USA. It is part of the Missouri state parks system managed by the Division of State Parks of the Missouri Department of Natural Resources.",
- "matters": "The parks system includes trails, campsites, cabins, and historic sites across Missouri.",
+ "story": "Lake Wappappello State Park is located in Missouri, USA. The division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.",
+ "matters": "In the U.S. state of Missouri both state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.",
  "article": "List of Missouri state parks",
  "id": "molakewappappello",
  "name": "Lake Wappappello State Park",
@@ -8,8 +8,8 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 1507,
-  "candidatesTokenCount": 69,
-  "totalTokenCount": 1576,
+  "candidatesTokenCount": 79,
+  "totalTokenCount": 1586,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -18,5 +18,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T14:31:48+00:00"
+ "at": "2026-12-24T15:01:03+00:00"
 }

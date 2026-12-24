@@ -1,5 +1,35 @@
 # REVIEW-55.md
 
+## Custer State Park (`sdcuster`)
+
+**Story** (51 words): Custer State Park is a South Dakota State Park and wildlife reserve in the Black Hills of the United States. Located in Custer County, the park is South Dakota's first and largest state park, covering an area of over 71,000 acres of varied terrain including rolling prairie grasslands and rugged mountains.
+
+**Why it matters** (34 words): Thirty-six bison were bought in 1914 to begin a herd, creating one of the earliest public efforts to preserve the species. Those animals became the foundation for many modern bison herds across the USA.
+
+## Hartford Beach State Park (`sdhartfordbeach`)
+
+**Story** (45 words): Hartford Beach State Park is a South Dakota state park located on Big Stone Lake in Roberts County, South Dakota in the United States. Established in 1945, the state park was originally purchased in March of 1944 and described as being for a game refuge.
+
+**Why it matters** (25 words): Before the park was created, Big Stone Lake had been a popular recreational area where people could catch boats to other locations on the lake.
+
+## Serengeti (`serengeti`)
+
+**Story** (45 words): The Serengeti spans the Mara and Arusha Regions of Tanzania and extends to southwestern Kenya. Over 1.5 million wildebeest, along with zebras and gazelles, make the largest annual animal migration in the world across the region. Lions, hyenas, leopards and crocodiles live off those herds.
+
+**Why it matters** (24 words): The Serengeti National Park has the largest lion population in Africa, and the wider Serengeti is counted among the Seven Natural Wonders of Africa.
+
+## Great Smoky Mountains (`smokies`)
+
+**Story** (50 words): Great Smoky Mountains National Park is a national park of the United States in the southeast, with parts in North Carolina and Tennessee. The park encompasses 522,419 acres and is internationally recognized for its mountains, waterfalls, biodiversity, and forests. The park was chartered by the United States Congress in 1934.
+
+**Why it matters** (30 words): The park is internationally recognized for its mountains, waterfalls, biodiversity, and forests, and was designated as a UNESCO World Heritage Site in 1983 and an International Biosphere Reserve in 1988.
+
+## Urban St. Louis (`stlurban`)
+
+**Story** (58 words): Urban St. Louis is located in Missouri, USA, with coordinates 38.63, -90.25. It is home to Forest Park, a public park in western St. Louis covering 1,326 acres that opened in 1876. The park features meadows, trees, ponds, lakes, and freshwater streams, and has restored prairie and wetlands areas that attract a greater variety of birds and wildlife.
+
+**Why it matters** (32 words): The park's restored natural habitats reduce flooding and attract an increased variety of birds and wildlife. These habitats provide homes for many species, including urban coyotes, peregrine falcons, Cooper's hawks, and raccoons.
+
 ## Big Hill Pond State Park (`tnbighillpond`)
 
 **Story** (30 words): Big Hill Pond State Park is located in the southwestern part of McNairy County in southwestern Tennessee. The park covers an area of 4,138 acres and features Travis McNatt Lake.
@@ -26,9 +56,9 @@
 
 ## Fort Pillow State Historic Park (`tnfortpillow`)
 
-**Story** (45 words): Fort Pillow State Historic Park is located in western Tennessee in Lauderdale County on the Chickasaw Bluffs overlooking the Mississippi River. The 1,642 acre park preserves the American Civil War site of the Battle of Fort Pillow and features earthworks, a museum, and interpretive sites.
+**Story** (46 words): Fort Pillow State Historic Park is located in western Tennessee in Lauderdale County on the Chickasaw Bluffs overlooking the Mississippi River. The 1,642 acre park preserves the American Civil War site of the Battle of Fort Pillow and features historic earthworks, a museum, and interpretive sites.
 
-**Why it matters** (32 words): The park preserves the site of the Battle of Fort Pillow and its historic earthworks, which were added to the National Register of Historic Places and designated as a National Historic Landmark.
+**Why it matters** (30 words): The site is rich in historic and archaeological significance, preserving earthworks from 1861 that were added to the National Register of Historic Places and designated as a National Historic Landmark.
 
 ## Frozen Head State Park (`tnfrozenhead`)
 
@@ -56,37 +86,7 @@
 
 ## Nathan Bedford Forrest State Park (`tnnathanbedfordfor`)
 
-**Story** (47 words): Nathan Bedford Forrest State Park is situated on the western shore of the Kentucky Lake impoundment of the Tennessee River in Benton County, Tennessee. Established in 1929, the park consists of 2,587 acres. It features Pilot Knob, which is one of the highest points in West Tennessee.
+**Story** (43 words): Nathan Bedford Forrest State Park covers 2,587 acres of Benton County in Tennessee, USA. Situated on the western shore of the Kentucky Lake impoundment of the Tennessee River, the park features Pilot Knob, which is one of the highest points in West Tennessee.
 
-**Why it matters** (33 words): The park encompasses part of Forrest's operational area during the 1864 Battle of Johnsonville. It also contains Pilot Knob and the Tennessee River Folklife Center, which interprets life in the lower Tennessee Valley.
-
-## Norris Dam State Park (`tnnorrisdam`)
-
-**Story** (45 words): Norris Dam State Park consists of 4,038 acres in Anderson County and Campbell County, Tennessee, in the southeastern United States. The park is situated along the shores of Norris Lake, an impoundment of the Clinch River created by the completion of Norris Dam in 1936.
-
-**Why it matters** (31 words): Most of the park is coated by an Appalachian oak-pine forest within the Appalachian Ridge-and-Valley Range. Other protected areas nearby include Chuck Swan State Forest and Cove Creek Wildlife Management Area.
-
-## Panther Creek State Park (`tnpanthercreek`)
-
-**Story** (31 words): Panther Creek State Park is a state park in Morristown, Tennessee, United States. It has an area of approximately 1,444 acres and is located prominently on the shore of Cherokee Lake.
-
-**Why it matters** (16 words): The park offers a variety of recreational activities and features over 30 miles of hiking trails.
-
-## Pickett (`tnpickett`)
-
-**Story** (24 words): Pickett is located in Tennessee, USA. Species recorded within about 2.2 km of the park location include black bear, white-tailed deer, and tufted titmouse.
-
-**Why it matters** (16 words): The location supports various species recorded in GBIF, contributing to the local biodiversity of the region.
-
-## Pickwick Landing State Park (`tnpickwicklanding`)
-
-**Story** (41 words): Pickwick Landing State Park is a state park located in Hardin County, Tennessee, in the southeastern United States. It sits around the Pickwick Lake impoundment of the Tennessee River. Created in 1969, the park is named for a nineteenth-century riverboat stop.
-
-**Why it matters** (20 words): The park was formed when the State of Tennessee purchased the town of Pickwick Village from the Tennessee Valley Authority.
-
-## Pinson Mounds (`tnpinsonmounds`)
-
-**Story** (44 words): Pinson Mounds is located in Tennessee, USA, within the region known as the Eastern Woodlands. The prehistoric complex covers approximately 400 acres and includes 17 mounds built during the Middle Woodland period. It features Sauls' Mound, the second-highest surviving mound in the United States.
-
-**Why it matters** (27 words): The Pinson Mounds are part of Pinson Mounds State Archaeological Park and are situated amidst three distinctive biotic zones including oak forests, cypress forests, and beech forests.
+**Why it matters** (21 words): The park encompasses part of the operational area of the 1864 Battle of Johnsonville and is protected along the Tennessee River.
 

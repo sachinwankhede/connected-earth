@@ -1,5 +1,35 @@
 # REVIEW-79.md
 
+## Bluestone Lake State Park (`wvbluestonelake`)
+
+**Story** (46 words): Bluestone Lake State Park encompasses portions of Bluestone Lake, located on the New River near Hinton in West Virginia. At normal pool level, the lake impounds a 10.7-mile stretch of the New River and the Bluestone River, and it is normally approximately 2,040 acres in size.
+
+**Why it matters** (29 words): The West Virginia Division of Natural Resources operates Bluestone State Park and Bluestone Wildlife Management Area, which encompass portions of the lake where camping and other activities are available.
+
+## Cacapon Resort State Park (`wvcacaponresort`)
+
+**Story** (33 words): Opened in 1933, the 6,115-acre Cacapon Resort State Park is located on the eastern slopes of Cacapon Mountain in Morgan County, West Virginia, USA. Panorama Overlook is the highest point in the park.
+
+**Why it matters** (25 words): The park features New Deal Resources added to the National Register of Historic Places as the New Deal Resources in Cacapon State Park Historic District.
+
+## Camp Creek State Park (`wvcampcreek`)
+
+**Story** (41 words): Camp Creek State Park is located in Mercer County, West Virginia, USA, and was created in 1987 by dividing a 550-acre area from Camp Creek State Forest. It features three campgrounds, picnic areas, and opportunities for fishing, hunting, and horseback riding.
+
+**Why it matters** (21 words): The park shelters various species recorded nearby, including the white-tailed deer, Eastern Tiger Swallowtail, and plants such as coneflower and partridgeberry.
+
+## Cass Scenic Railroad State Park (`wvcassscenicrailro`)
+
+**Story** (44 words): Cass Scenic Railroad State Park is located in Cass, Pocahontas County, West Virginia, USA. It includes the historic company town of Cass and a heritage railway founded in 1901. Visitors ride historic converted log cars pushed by geared logging locomotives up Back Allegheny Mountain.
+
+**Why it matters** (29 words): The park preserves a piece of the history of the timber industry in West Virginia, featuring the former company town and rare locomotives maintained by a dedicated shop crew.
+
+## Cedar Creek State Park (`wvcedarcreek`)
+
+**Story** (30 words): Cedar Creek State Park is sited on 2,588 acres along Cedar Creek in Gilmer County, West Virginia. Two of the buildings at the park are historical restorations of pioneer days.
+
+**Why it matters** (16 words): The park features historical buildings including a log cabin and the Pine Run One Room School.
+
 ## Droop Mountain Battlefield State Park (`wvdroopmountainbat`)
 
 **Story** (46 words): Droop Mountain Battlefield State Park in Pocahontas County, West Virginia, was dedicated on July 4, 1928, as the first state park in West Virginia. It was the site of the Battle of Droop Mountain, the last major battle of the American Civil War in the state.
@@ -59,34 +89,4 @@
 **Story** (43 words): Bear River State Park is a public recreation area straddling the Bear River on the east side of the city of Evanston, Wyoming. Established in 1991, the 324-acre state park offers wildlife viewing that includes a small herd of captive bison and elk.
 
 **Why it matters** (27 words): The state park is at the eastern terminus of the Bear River Greenway, a trail system developed by the city that connects the park with downtown Evanston.
-
-## Boysen State Park (`wyboysen`)
-
-**Story** (35 words): Boysen State Park covers more than 35,000 acres in Wyoming, USA, surrounding the Boysen Reservoir in Fremont County. Established in 1956, the public recreation area sits at the south end of the Owl Creek Mountains.
-
-**Why it matters** (23 words): The park surrounds the Boysen Reservoir, which is an impoundment of the north-flowing Wind River at the mouth of the Wind River Canyon.
-
-## Buffalo Bill State Park (`wybuffalobill`)
-
-**Story** (50 words): Buffalo Bill State Park is a public recreation area in Wyoming, USA, surrounding the reservoir formed by the Buffalo Bill Dam on the Shoshone River. Established in 1957 and rebuilt in 1993, the park occupies the Shoshone Canyon portion of the Shoshone River in the Rocky Mountains of northwestern Wyoming.
-
-**Why it matters** (24 words): The park area is part of the Absaroka Range and supports various animal species including the bald eagle, Canada goose, and great blue heron.
-
-## Curt Gowdy State Park (`wycurtgowdy`)
-
-**Story** (36 words): Curt Gowdy State Park is a public recreation area covering 3,395 acres in Wyoming, United States, established in 1971. The terrain consists of rolling hills and sharp granite outcroppings in the foothills of the Laramie Mountains.
-
-**Why it matters** (18 words): Wildlife that can be found in the park include white-tailed deer, mule deer, moose, and American black bears.
-
-## Fort Bridger (`wyfortbridger`)
-
-**Story** (48 words): Fort Bridger was established in 1842 as a 19th-century fur trading outpost in Wyoming, USA. It later became a vital resupply point for wagon trains on the Oregon, California, and Mormon Trails. The site features old standing buildings including the Pony Express barn and the Mormon protective wall.
-
-**Why it matters** (25 words): The site was established as a Wyoming Historical Landmark and Museum, and it hosts the Annual Fort Bridger Muzzle Loading Rendezvous every Labor Day weekend.
-
-## Fort Fred Steele State Historic Site (`wyfortfredsteele`)
-
-**Story** (53 words): Fort Fred Steele State Historic Site is located in Wyoming, USA, where the railroad crossed the North Platte River in Carbon County, Wyoming. Built in 1868, the fort was established to protect the newly built Union Pacific Railroad from attacks by Native Americans during construction of the transcontinental railroad in the United States.
-
-**Why it matters** (29 words): The fort was one of three forts built on the line, alongside Fort Sanders and Fort D.A. Russell. It provided both military protection and law enforcement for the region.
 

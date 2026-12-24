@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1213 passed, 90 flagged. Read only these; the judge flags or passes and never edits.
+1217 passed, 91 flagged. Read only these; the judge flags or passes and never edits.
 
 ## De Gray State Park (`ardegray`)
 
@@ -54,13 +54,13 @@ Why: The site was an important quartermaster depot during the 1870s, where goods
 
 ## Red Rock Canyon State Park (`caredrockcanyon`)
 
-Problems: The source text lists the location as 35.3895, -108.178, which is in New Mexico, not Kern County, California.
+Problems: The source text identifies the park as a 'Forest' while the story implies it is a canyon.
 
-Judge: The source text contains conflicting geographical data, and the location provided in the source text for the park does not match the county mentioned. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The source text explicitly classifies the location as a 'Forest' based on its coordinates, which contradicts the implication that it is a canyon, and the story's phrasing is potentially confusing regarding the park's identity. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Red Rock Canyon State Park is located in Kern County, California, USA. It is one of the places known as Red Rock Canyon.
+Story: Red Rock Canyon State Park is located in Kern County, California, USA. It is one of the places known as Red Rock Canyon in the Wikipedia text.
 
-Why: The park is associated with California, USA, and features various species recorded in GBIF.
+Why: The park is associated with California, USA, and appears in records alongside various canyons and species occurrences.
 
 ## Mueller State Park (`comueller`)
 
@@ -474,13 +474,13 @@ Why: The park surrounds Sandwick Lake and Coon Lake, and also includes portions 
 
 ## Edward "ted" and Pat Jones-confluence Point State Park (`moedwardtedandp`)
 
-Problems: near-duplicate of the draft for mobabler
+Problems: The STORY claims the park is administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
-Judge: The provided texts accurately reflect the information found in the source document regarding the park's location and the administrative role of the Missouri Department of Natural Resources. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The source text does not contain information confirming that this specific park is administered by that division, only that the division manages state parks in general. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Edward "ted" and Pat Jones-confluence Point State Park is located in Missouri, USA. In the U.S. state of Missouri both state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
+Story: Edward "ted" and Pat Jones-confluence Point State Park is located in Missouri, USA. It is part of the state parks and state historic sites in Missouri administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
-Why: The division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
+Why: In the U.S. state of Missouri both state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
 ## Grand Gulf State Park (`mograndgulf`)
 
@@ -491,6 +491,16 @@ Judge: The provided texts accurately reflect the information found in the source
 Story: Grand Gulf State Park is located in Missouri, USA. In the U.S. state of Missouri both state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
 Why: The division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
+
+## Lake Wappappello State Park (`molakewappappello`)
+
+Problems: near-duplicate of the draft for mobabler
+
+Judge: The provided texts accurately reflect the information found in the source text regarding the location and administrative management of the park. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Lake Wappappello State Park is located in Missouri, USA. The division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
+
+Why: In the U.S. state of Missouri both state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
 ## Legion Lake State Park (`mslegionlake`)
 
@@ -562,16 +572,6 @@ Story: State Park & Rec Dept 1 is located in Oregon, USA. It is home to species 
 
 Why: It shelters various recorded species including the American Robin, which eats White Clover, and the Seven-spot Ladybird, which eats White Clover, Curled Dock, and Spear Thistle.
 
-## Fisherman's (`rifishermans`)
-
-Problems: Fisherman's, formerly called Marconi; Rhode Island, USA
-
-Judge: The text incorrectly states the name history and location of the place, which the source identifies as being in Rhode Island, not California. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Fisherman's, formerly called Marconi, is located in Marin County, California, United States on the northeast shore of Tomales Bay. Inhabited by an old Native American settlement, the site was later a transpacific wireless telegraph station before the California State Parks system took it over in the 1980s.
-
-Why: The site is operated by the California State Parks system as the Marconi Conference Center State Historic Park.
-
 ## Raymond (`riraymond`)
 
 Problems: the place article "Raymond" is about the given name, so the story was written from the wrong page (spot check, PR 2243)
@@ -581,6 +581,16 @@ Judge: The texts accurately reflect the species and feeding interactions recorde
 Story: Raymond is located in Rhode Island, USA. Species such as the Common Greenbrier, Stag's-horn Sumach, Asian Bittersweet, Red maple, Black-capped Chickadee, Tufted Titmouse, Northern Cardinal, Common Eastern Bumble Bee, Eastern gray squirrel, Blue Jay, American Crow, White-breasted Nuthatch, Raccoon, and Coyote are recorded near the park location.
 
 Why: It supports various species that interact through feeding links, such as the Black-capped Chickadee, Tufted Titmouse, and Northern Cardinal eating Common Greenbrier and Asian Bittersweet.
+
+## Fort Pillow State Historic Park (`tnfortpillow`)
+
+Problems: The text claims the earthworks were from 1861, but the source states they were built in 1861 and added to the National Register of Historic Places in 1973.
+
+Judge: The text incorrectly implies the earthworks themselves date to 1861 as a designation, confusing the construction date with the historical registration date. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Fort Pillow State Historic Park is located in western Tennessee in Lauderdale County on the Chickasaw Bluffs overlooking the Mississippi River. The 1,642 acre park preserves the American Civil War site of the Battle of Fort Pillow and features historic earthworks, a museum, and interpretive sites.
+
+Why: The site is rich in historic and archaeological significance, preserving earthworks from 1861 that were added to the National Register of Historic Places and designated as a National Historic Landmark.
 
 ## Pickett (`tnpickett`)
 
@@ -664,13 +674,13 @@ Why: The park shelters various animals and plants that interact within the local
 
 ## Starvation State Park (`utstarvation`)
 
-Problems: The STORY text refers to the park as 'Starvation State Park' while the source text states it was renamed to 'Fred Hayes State Park at Starvation' in 2019.
+Problems: The text refers to the park as 'Starvation State Park' while the source states it was renamed 'Fred Hayes State Park at Starvation' in 2019.
 
-Judge: The name used in the STORY is outdated according to the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The name of the park is outdated and does not reflect the current official name provided in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Fred Hayes State Park at Starvation is a state park in Duchesne County, Utah, United States, featuring the Starvation Reservoir. Established in 1972, the park features a scenic high-desert landscape and is popular for fishing and boating.
+Story: Fred Hayes State Park at Starvation is a state park located in Duchesne County, Utah, United States. Established in 1972, it features the 3,495-acre Starvation Reservoir, which is fed by the Strawberry River in the Uinta Basin.
 
-Why: The reservoir is fed by the Strawberry River in the Uinta Basin, and is part of the Central Utah Project – Bonneville Unit.
+Why: The reservoir is part of the Central Utah Project – Bonneville Unit and is known for its scenic high-desert landscape and diverse fishery, drawing anglers for walleye, smallmouth bass, rainbow trout, and brown trout.
 
 ## Button Bay State Park (`vtbuttonbay`)
 
@@ -684,13 +694,13 @@ Why: The park includes the Button Point Natural Area and provides habitat for wi
 
 ## Columbia Hills State Park (`wacolumbiahills`)
 
-Problems: The text refers to the park as 'Columbia Hills State Park' while the source identifies it as 'Columbia Hills Historical State Park'.
+Problems: The text states the park features petroglyph panels 'installed in the park' without mentioning they were moved there to save them from flooding, which is misleading.
 
-Judge: The name of the park is incomplete according to the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The description of the petroglyphs is incomplete and potentially confusing as it omits the historical context provided in the source text regarding their relocation. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Columbia Hills State Park is a Washington state park occupying 3,338 acres on Horsethief Lake, an impoundment of the Columbia River in Klickitat County. Created in 2003, it features petroglyph panels saved from inundation by the nearby Dalles Dam.
+Story: Columbia Hills State Park occupies 3,338 acres on Horsethief Lake in Klickitat County, Washington. Created in 2003, it features petroglyph panels installed in the park.
 
-Why: The park was formed by the merger of Horsethief Lake State Park and Dalles Mountain Ranch.
+Why: The state park sits on Horsethief Lake, which is an impoundment of the Columbia River.
 
 ## Laponian Area (`whlaponia`)
 

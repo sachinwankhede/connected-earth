@@ -1,0 +1,22 @@
+{
+ "story": "Wells State Park is located in Massachusetts, USA. Wikipedia notes entries for Wells State Park in Massachusetts and Michigan.",
+ "matters": "The park area includes recorded species occurrences such as buckthorn, canadagoose, and coyote.",
+ "article": "Wells State Park",
+ "id": "mawells",
+ "name": "Wells State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1591,
+  "candidatesTokenCount": 57,
+  "totalTokenCount": 1648,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1591
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T15:06:39+00:00"
+}
