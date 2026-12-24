@@ -2,12 +2,20 @@
  "pos": 22,
  "id": "greenturtlea",
  "type": "species",
- "title": "Green sea turtle (Florida Keys)",
- "text": "Green turtles graze the seagrass of Biscayne Bay and nest and feed around the Dry Tortugas. They travel along the Florida reef tract between the two.",
+ "title": "Green sea turtle (Florida)",
+ "text": "Green turtles graze the seagrass of Biscayne Bay and nest around the Dry Tortugas. Satellite tags show turtles from the Dry Tortugas using Biscayne National Park.",
  "imgwiki": "Green sea turtle",
  "when": "Adults nest in summer and travel between feeding and nesting sites; hatchlings go to sea.",
  "matters": "Turtles graze seagrass, which keeps it healthy. They need both safe nesting beaches and seagrass beds.",
  "sources": [
+  {
+   "t": "Satellite tracking reveals use of Biscayne National Park by sea turtles tagged in multiple locations (2023)",
+   "u": "https://npshistory.com/publications/bisc/rsms-v65-2023.pdf"
+  },
+  {
+   "t": "National Park Service: Green sea turtles, Dry Tortugas",
+   "u": "https://www.nps.gov/drto/learn/nature/greenturtle.htm"
+  },
   {
    "t": "Wikipedia: Green sea turtle",
    "u": "https://en.wikipedia.org/wiki/Green_sea_turtle"
