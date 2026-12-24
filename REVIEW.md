@@ -1,6 +1,6 @@
 # Story drafts (Gemini, to read and approve)
 
-1290 accepted by the checks, 134 rejected. Nothing here is in a place file yet. Read one page at a time:
+1291 accepted by the checks, 134 rejected. Nothing here is in a place file yet. Read one page at a time:
 
 - [REVIEW-01.md](REVIEW-01.md): Chilkat State Park to DeSoto State Park
 - [REVIEW-02.md](REVIEW-02.md): Frank Jackson State Park to Cane Creek State Park
@@ -74,18 +74,19 @@
 - [REVIEW-70.md](REVIEW-70.md): Hungry Mother State Park to Ascutney State Park
 - [REVIEW-71.md](REVIEW-71.md): Bomoseen State Park to Perry Holbrook Memorial State Park
 - [REVIEW-72.md](REVIEW-72.md): Sentinel Rock State Park to Olallie State Park
-- [REVIEW-73.md](REVIEW-73.md): Squak Mountain to Swiss Alps Jungfrau-Aletsch
-- [REVIEW-74.md](REVIEW-74.md): Volcanoes of Kamchatka to Pyrénées - Mont Perdu
-- [REVIEW-75.md](REVIEW-75.md): Shiretoko to Natural System of Wrangel Island Reserve
-- [REVIEW-76.md](REVIEW-76.md): Yakushima to Peninsula State Park
-- [REVIEW-77.md](REVIEW-77.md): Pine-Popple Wild Rivers to Cass Scenic Railroad State Park
-- [REVIEW-78.md](REVIEW-78.md): Cedar Creek State Park to Fort Bridger
-- [REVIEW-79.md](REVIEW-79.md): Fort Fred Steele State Historic Site to Khosrov Forest State Reserve
-- [REVIEW-80.md](REVIEW-80.md): Hohe Tauern National Park to Lake Abbe
-- [REVIEW-81.md](REVIEW-81.md): Los Haitises National Park to Mount Nimba Strict Nature Reserve
-- [REVIEW-82.md](REVIEW-82.md): Bijagós Archipelago Biosphere Reserve to Bubiyan Island and Kuwait Bay
-- [REVIEW-83.md](REVIEW-83.md): Issyk-Kul Biosphere Reserve to Ras al Jinz Turtle Reserve and Arabian Sea coast
-- [REVIEW-84.md](REVIEW-84.md): Deosai National Park to Lag Badana National Park (Bush-Bush)
-- [REVIEW-85.md](REVIEW-85.md): Daallo Forest to Connecticut River Estuary
-- [REVIEW-86.md](REVIEW-86.md): Rock Creek Park to South Luangwa National Park
+- [REVIEW-73.md](REVIEW-73.md): Riverside to Iguazú National Park
+- [REVIEW-74.md](REVIEW-74.md): Swiss Alps Jungfrau-Aletsch to Putorana Plateau
+- [REVIEW-75.md](REVIEW-75.md): Pyrénées - Mont Perdu to Wood Buffalo National Park
+- [REVIEW-76.md](REVIEW-76.md): Natural System of Wrangel Island Reserve to Pattison State Park
+- [REVIEW-77.md](REVIEW-77.md): Peninsula State Park to Camp Creek State Park
+- [REVIEW-78.md](REVIEW-78.md): Cass Scenic Railroad State Park to Curt Gowdy State Park
+- [REVIEW-79.md](REVIEW-79.md): Fort Bridger to Karavasta Lagoon (Divjaka-Karavasta National Park)
+- [REVIEW-80.md](REVIEW-80.md): Khosrov Forest State Reserve to Sumava National Park
+- [REVIEW-81.md](REVIEW-81.md): Lake Abbe to Northeast Greenland National Park
+- [REVIEW-82.md](REVIEW-82.md): Mount Nimba Strict Nature Reserve to Sharr Mountains National Park
+- [REVIEW-83.md](REVIEW-83.md): Bubiyan Island and Kuwait Bay to Cross River National Park
+- [REVIEW-84.md](REVIEW-84.md): Ras al Jinz Turtle Reserve and Arabian Sea coast to Marovo Lagoon
+- [REVIEW-85.md](REVIEW-85.md): Lag Badana National Park (Bush-Bush) to Mobile-Tensaw River Delta
+- [REVIEW-86.md](REVIEW-86.md): Connecticut River Estuary to Espiritu Santo Highland Forest
+- [REVIEW-87.md](REVIEW-87.md): South Luangwa National Park to South Luangwa National Park
 - [REVIEW-rejected.md](REVIEW-rejected.md): 134 drafts the checks refused

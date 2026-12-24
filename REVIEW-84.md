@@ -1,5 +1,11 @@
 # REVIEW-84.md
 
+## Ras al Jinz Turtle Reserve and Arabian Sea coast (`xoman`)
+
+**Story** (52 words): Ras Al Jinz Turtle Reserve is located in Oman on the easternmost peninsula. Designated as a nature reserve on 23 April 1996, it hosts one of the most important populations of green turtles in the Indian Ocean. Throughout the year, these turtles haul their weight from the sea to lay their eggs.
+
+**Why it matters** (22 words): It provides a vital breeding ground for green sea turtles, which are part of the biologically productive Arabian Sea large marine ecosystem.
+
 ## Deosai National Park (`xpakistan`)
 
 **Story** (50 words): Deosai National Park protects 843 square kilometres of high-elevation alpine plain in Pakistan. Situated at an average elevation of 4,114 metres above sea level, it is the second highest plateau in the world. The park is home to rich flora and fauna of the Karakoram-West Tibetan Plateau alpine steppe eco-region.
@@ -83,10 +89,4 @@
 **Story** (50 words): Marovo Lagoon is the largest double-barrier enclosed lagoon in the world, covering 700 square kilometres in the Western Province of the Solomon Islands between Vangunu and Nggatokae islands. It is protected by a double barrier reef system and includes many islands where some people live and speak the Marovo language.
 
 **Why it matters** (25 words): The Marovo Lagoon World Heritage Area is considered an area of high biodiversity and conservation value, featuring high live coral cover in the Western Province.
-
-## Lag Badana National Park (Bush-Bush) (`xsomalia`)
-
-**Story** (58 words): Lag Badana National Park is a national park of Somalia located on the far southern coast, next to the border with Kenya. It was the first national park to be established in the country. The Lag Badana area contains over 200 vascular plant species and is home to rare small animals in the forests like the lesser kudu.
-
-**Why it matters** (24 words): Since 2005, the protected area is considered a Lion Conservation Unit, and the park has been designated an Important Bird Area by BirdLife International.
 

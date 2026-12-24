@@ -1,5 +1,11 @@
 # REVIEW-74.md
 
+## Swiss Alps Jungfrau-Aletsch (`whjungfrau`)
+
+**Story** (51 words): Swiss Alps Jungfrau-Aletsch is located in south-western Switzerland between the cantons of Bern and Valais. The protected site covers an area of 82,388 ha and contains the largest glaciated area in western Eurasia, including the Aletsch Glacier. It is home to animals such as the chamois, alpine ibex, and red deer.
+
+**Why it matters** (37 words): The area is the first World Natural Heritage site in the Alps and comprises the largest continuous area of ice in the Alps. It shelters numerous plant and vertebrate species adapted to high altitudes and extreme weather.
+
 ## Volcanoes of Kamchatka (`whkamchatka`)
 
 **Story** (54 words): The Volcanoes of Kamchatka are a large group of volcanoes situated on the Kamchatka Peninsula in eastern Russia. Around 160 volcanoes flank the Kamchatka River and central side valley, with 29 of them still active. Twenty-nine active volcanoes are included in the six UNESCO World Heritage List sites in the Volcanoes of Kamchatka group.
@@ -83,10 +89,4 @@
 **Story** (40 words): The Putorana Plateau is a mountainous area in Russia located in Krasnoyarsk Krai. It is a high-lying plateau crossed by mountain ranges featuring deep lakes and waterfalls. Established in 1988, the Putorana Nature Reserve covers an area of 1,887,251 ha.
 
 **Why it matters** (31 words): The reserve was set up to protect the world's largest herd of wild reindeer as well as snow sheep. It contains complete subarctic and arctic ecosystems in an isolated mountain range.
-
-## Pyrénées - Mont Perdu (`whpyrenees`)
-
-**Story** (43 words): Pyrénées - Mont Perdu is situated in France and Spain. It is a polar and mountain area featuring high mountain topography, limestone formations, and deep canyons carved by repeated glaciations. Animals such as the Pyrenean chamois and alpine marmot live in this region.
-
-**Why it matters** (33 words): The park was included in the cross-border Pyrénées - Mont Perdu World Heritage Site because of its spectacular geologic landforms. It protects high mountain topography and shelters various species of raptors and mammals.
 

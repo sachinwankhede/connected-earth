@@ -32,9 +32,9 @@
 
 ## Columbia Hills State Park (`wacolumbiahills`)
 
-**Story** (30 words): Columbia Hills State Park is a Washington state park located in Klickitat County. Created in 2003, the park occupies 3,338 acres on Horsethief Lake, an impoundment of the Columbia River.
+**Story** (37 words): Columbia Hills State Park is a Washington state park occupying 3,338 acres on Horsethief Lake, an impoundment of the Columbia River. Created in 2003, it features several petroglyph panels saved from inundation by the nearby Dalles Dam.
 
-**Why it matters** (16 words): The park features several petroglyph panels that were saved from inundation by the nearby Dalles Dam.
+**Why it matters** (22 words): The park provides a public recreation area featuring 12 miles of trails and activities such as camping, boating, hiking, and rock climbing.
 
 ## Deception Pass State Park (`wadeceptionpass`)
 

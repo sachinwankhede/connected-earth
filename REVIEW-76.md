@@ -1,5 +1,11 @@
 # REVIEW-76.md
 
+## Natural System of Wrangel Island Reserve (`whwrangel`)
+
+**Story** (43 words): Natural System of Wrangel Island Reserve is in Chukotka, Russia, with an area of 7,600 km2. It is roughly the size of Crete and features a central belt of low-relief mountains. The island was home to the last surviving population of woolly mammoths.
+
+**Why it matters** (30 words): It serves as a vital breeding ground for polar bears with the highest density of dens in the world. The reserve also protects diverse Arctic plants and numerous seabird colonies.
+
 ## Yakushima (`whyakushima`)
 
 **Story** (52 words): Yakushima is a forest in Kagoshima, Japan, where 42 percent of the island is within the borders of the Yakushima National Park. Established in 1964, the national park covers 325.53 square kilometres and includes mountains and marine areas. It features ancient cedar trees called Yakusugi and is home to the Yakushima macaque.
@@ -38,9 +44,9 @@
 
 ## Devil's Lake State Park (`widevilslakestatep`)
 
-**Story** (42 words): Devil's Lake State Park is a state park located in the Baraboo Range in eastern Sauk County, Wisconsin, United States. Encompassing 9,217 acres, it is the largest state park in Wisconsin. The area is known for its quartzite bluffs along Devil's Lake.
+**Story** (39 words): Devil's Lake State Park is located in the Baraboo Range in eastern Sauk County, Wisconsin, United States. Encompassing 9,217 acres, it is the largest state park in Wisconsin. It is known for its 500-foot-high quartzite bluffs along Devil's Lake.
 
-**Why it matters** (25 words): The Southern portion of the Baraboo Hills is a National Natural Landmark, and The Nature Conservancy designated it as one of the Last Great Places.
+**Why it matters** (38 words): The Southern portion of the Baraboo Hills is a National Natural Landmark and is designated by The Nature Conservancy as one of the Last Great Places. Parfrey's Glen, Wisconsin's first state natural area, is managed by the park.
 
 ## Governor Dodge State Park (`wigovernordodge`)
 
@@ -83,10 +89,4 @@
 **Story** (35 words): Pattison State Park is a state park in northwestern Douglas County, Wisconsin, United States. Established in 1920, the 1,436-acre park is located on the Black River and contains Big Manitou Falls and Little Manitou Falls.
 
 **Why it matters** (31 words): The park was created after Martin Pattison purchased land along the Black River and donated it to the state to save Big Manitou Falls from being destroyed by a power dam.
-
-## Peninsula State Park (`wipeninsula`)
-
-**Story** (42 words): Peninsula State Park is a 3,776-acre Wisconsin state park with eight miles of Green Bay shoreline in Door County. Established in 1909, it is the third largest state park in Wisconsin and features 150-foot bluffs, a lighthouse, and an 18-hole golf course.
-
-**Why it matters** (27 words): The park provides a natural monument and an outdoor playground that affords a resting place where visitors can share in the pleasure and benefits of outdoor life.
 

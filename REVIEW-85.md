@@ -1,5 +1,11 @@
 # REVIEW-85.md
 
+## Lag Badana National Park (Bush-Bush) (`xsomalia`)
+
+**Story** (58 words): Lag Badana National Park is a national park of Somalia located on the far southern coast, next to the border with Kenya. It was the first national park to be established in the country. The Lag Badana area contains over 200 vascular plant species and is home to rare small animals in the forests like the lesser kudu.
+
+**Why it matters** (24 words): Since 2005, the protected area is considered a Lion Conservation Unit, and the park has been designated an Important Bird Area by BirdLife International.
+
 ## Daallo Forest (`xsomaliland`)
 
 **Story** (44 words): Daallo Forest is a national park located in the eastern Sanaag region of Somaliland, forming part of the Ogo Mountains. The reserve features an unspoiled wilderness with dense evergreen forest on a limestone and gypsum escarpment, where some trees are over 1000 years old.
@@ -20,9 +26,9 @@
 
 ## Syrian Steppe and Palmyra (`xsyria`)
 
-**Story** (50 words): The Syrian Steppe and Palmyra is a region in Syria. Parts of it are known as the Palmyrene Desert for the area around Palmyra, an ancient city in central Syria located in an oasis surrounded by palms. The desert is open, rocky or gravelly desert pavement cut with occasional wadis.
+**Story** (41 words): The Syrian Steppe and Palmyra is a region in Syria. Parts of the region have been referred to as Palmyrene Desert for the part around Palmyra. The city of Palmyra is an ancient city in central Syria located in an oasis.
 
-**Why it matters** (29 words): This desert ecosystem is under threat from drought, over-grazing, hunting, and other human activities. Some native animals no longer inhabit this area, and many plant species have died out.
+**Why it matters** (30 words): The Syrian Desert ecosystem is under threat from drought, over-grazing, hunting and other human activities. Some native animals no longer inhabit this area, and many plant species have died out.
 
 ## Yushan National Park (`xtaiwan`)
 
@@ -83,10 +89,4 @@
 **Story** (37 words): The Mobile-Tensaw River Delta is the largest river delta and wetland in Alabama, covering roughly 300 sq mi. It is home to American alligators, alligator gars, great blue herons, and ospreys across swamps, marshes, and bottomland forests.
 
 **Why it matters** (27 words): This delta and the adjacent Mobile estuary make up one of the largest wetland ecosystems in the United States, supporting immense biodiversity that conservators prioritize for protection.
-
-## Connecticut River Estuary (`xusct`)
-
-**Story** (42 words): The Connecticut River Estuary is located in the United States in Connecticut, where the Connecticut River discharges into Long Island Sound between Old Saybrook and Old Lyme. It is home to diverse species such as the American shad, osprey, and smooth cordgrass.
-
-**Why it matters** (25 words): The estuary features smooth cordgrass, which acts as an environmental engineer by accumulating sediment and building up land at the seaward edge of salt marshes.
 

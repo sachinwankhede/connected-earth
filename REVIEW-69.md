@@ -20,9 +20,9 @@
 
 ## Starvation State Park (`utstarvation`)
 
-**Story** (39 words): Fred Hayes State Park at Starvation is a state park in Duchesne County, Utah, United States, featuring the 3,495-acre Starvation Reservoir. Established in 1972, the park is known for its scenic high-desert landscape and diverse fishery, including trophy walleye.
+**Story** (37 words): Fred Hayes State Park at Starvation is a state park in Duchesne County, Utah, United States, featuring the Starvation Reservoir. Established in 1972, the park features a scenic high-desert landscape and is popular for fishing and boating.
 
-**Why it matters** (23 words): The reservoir is fed by the Strawberry River in the Uinta Basin and is part of the Central Utah Project - Bonneville Unit.
+**Why it matters** (23 words): The reservoir is fed by the Strawberry River in the Uinta Basin, and is part of the Central Utah Project – Bonneville Unit.
 
 ## Willard Bay State Park (`utwillardbay`)
 

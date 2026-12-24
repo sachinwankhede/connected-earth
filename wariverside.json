@@ -1,0 +1,22 @@
+{
+ "story": "Riverside State Park is a Washington state park located in Washington, USA. The park protects 9,194 acres of Okanagan dry forest along the Spokane and Little Spokane rivers. It came into being with various gifts of land in 1933 and 1934.",
+ "matters": "The park protects Okanagan dry forest along the Spokane and Little Spokane rivers and serves as a popular recreation area.",
+ "article": "Riverside State Park",
+ "id": "wariverside",
+ "name": "Riverside",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4518,
+  "candidatesTokenCount": 97,
+  "totalTokenCount": 4615,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4518
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T03:50:02+00:00"
+}

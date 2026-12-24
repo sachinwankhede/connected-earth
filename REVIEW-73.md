@@ -1,5 +1,11 @@
 # REVIEW-73.md
 
+## Riverside (`wariverside`)
+
+**Story** (41 words): Riverside State Park is a Washington state park located in Washington, USA. The park protects 9,194 acres of Okanagan dry forest along the Spokane and Little Spokane rivers. It came into being with various gifts of land in 1933 and 1934.
+
+**Why it matters** (20 words): The park protects Okanagan dry forest along the Spokane and Little Spokane rivers and serves as a popular recreation area.
+
 ## Squak Mountain (`wasquakmountain`)
 
 **Story** (48 words): Squak Mountain is the second most westerly mountain of the Issaquah Alps mountain chain in Washington state. Squak Mountain State Park was formed in 1972 from an initial land grant of 590 acres, and has since expanded to 1,545 acres. Much of the watershed drains into Lake Sammamish.
@@ -83,10 +89,4 @@
 **Story** (44 words): Iguazú National Park is located in Misiones, Argentina, and covers an area of 677 square kilometers. Created in 1934, it protects the Iguazu Falls and the surrounding subtropical jungle. Rare species such as the jaguar, South American tapir, and great dusky swift live here.
 
 **Why it matters** (30 words): The park lies within the Alto Paraná Atlantic forests ecoregion, which spans parts of Brazil, Argentina, and Paraguay. Together with its Brazilian counterpart, it forms a UNESCO World Heritage Site.
-
-## Swiss Alps Jungfrau-Aletsch (`whjungfrau`)
-
-**Story** (51 words): Swiss Alps Jungfrau-Aletsch is located in south-western Switzerland between the cantons of Bern and Valais. The protected site covers an area of 82,388 ha and contains the largest glaciated area in western Eurasia, including the Aletsch Glacier. It is home to animals such as the chamois, alpine ibex, and red deer.
-
-**Why it matters** (37 words): The area is the first World Natural Heritage site in the Alps and comprises the largest continuous area of ice in the Alps. It shelters numerous plant and vertebrate species adapted to high altitudes and extreme weather.
 

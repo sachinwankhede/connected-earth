@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1180 passed, 82 flagged. Read only these; the judge flags or passes and never edits.
+1183 passed, 84 flagged. Read only these; the judge flags or passes and never edits.
 
 ## De Gray State Park (`ardegray`)
 
@@ -532,6 +532,16 @@ Story: State Park & Rec Dept 1 is located in Oregon, USA. It is home to species 
 
 Why: It shelters various recorded species including the American Robin, which eats White Clover, and the Seven-spot Ladybird, which eats White Clover, Curled Dock, and Spear Thistle.
 
+## Fisherman's (`rifishermans`)
+
+Problems: The location is described as being in Marin County, California, while the source file identifies the place as being in Rhode Island, USA.
+
+Judge: The texts provide geographical information that contradicts the provided source file. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Marconi, formerly called Fisherman's, is located in Marin County, California, United States, on the northeast shore of Tomales Bay. Inhabitants of an old Native American settlement called Fisherman's shipped seafood from here via railroad before the Marconi Wireless Company established a transpacific wireless telegraph station in 1913.
+
+Why: The California State Parks system took over the site in the 1980s and now operates it as the Marconi Conference Center State Historic Park.
+
 ## Raymond (`riraymond`)
 
 Problems: the place article "Raymond" is about the given name, so the story was written from the wrong page (spot check, PR 2243)
@@ -541,6 +551,16 @@ Judge: The texts accurately reflect the species and feeding interactions recorde
 Story: Raymond is located in Rhode Island, USA. Species such as the Common Greenbrier, Stag's-horn Sumach, Asian Bittersweet, Red maple, Black-capped Chickadee, Tufted Titmouse, Northern Cardinal, Common Eastern Bumble Bee, Eastern gray squirrel, Blue Jay, American Crow, White-breasted Nuthatch, Raccoon, and Coyote are recorded near the park location.
 
 Why: It supports various species that interact through feeding links, such as the Black-capped Chickadee, Tufted Titmouse, and Northern Cardinal eating Common Greenbrier and Asian Bittersweet.
+
+## Natchez Trace State Park (`tnnatcheztrace`)
+
+Problems: The text claims the park covers more than 48,000 acres, while the source text states the park was 10,154 acres.
+
+Judge: The acreage figure provided in the story contradicts the specific historical data provided in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Natchez Trace State Park is a state park located in western Tennessee, in the United States, covering more than 48,000 acres. It was named for the historic Natchez Trace woodland path, an important wilderness trail during the late 18th and early 19th centuries. A western spur of the trace ran through part of the modern-day park.
+
+Why: The park was built during the New Deal on land bought from residents who could no longer farm the land due to erosion, and today it includes woodlands, four lakes, and several wilderness trails.
 
 ## Pickett (`tnpickett`)
 

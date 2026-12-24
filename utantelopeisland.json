@@ -1,6 +1,6 @@
 {
- "story": "Antelope Island State Park is located in Utah, USA, and protects the largest of ten islands within the Great Salt Lake. Covering an area of 42 square miles, the place features dry native grassland, alluvial plains, and a mountainous central area. It is home to millions of waterfowl, pronghorn, mule deer, and American bison.",
- "matters": "The park holds the Antelope Island bison herd, which has proven to be a valuable genetic pool for bison breeding and conservation purposes.",
+ "story": "Antelope Island State Park is located in Utah, USA, and covers an area of 42 square miles. It is the largest of ten islands located within the Great Salt Lake and holds populations of pronghorn, bighorn sheep, and American bison.",
+ "matters": "The Antelope Island bison herd has proven to be a valuable genetic pool for bison breeding and conservation purposes.",
  "article": "Antelope Island",
  "id": "utantelopeisland",
  "name": "Antelope Island State Park",
@@ -8,8 +8,8 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 4495,
-  "candidatesTokenCount": 111,
-  "totalTokenCount": 4606,
+  "candidatesTokenCount": 83,
+  "totalTokenCount": 4578,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -18,5 +18,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T23:47:04+00:00"
+ "at": "2026-12-24T03:48:36+00:00"
 }
