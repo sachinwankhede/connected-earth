@@ -10,6 +10,10 @@ sys.path.insert(0, here); import research
 def have():
     r = subprocess.run(['git', 'ls-tree', '--name-only', 'origin/research', 'research/'], capture_output=True, text=True, cwd=ROOT)
     return {os.path.basename(l)[:-3] for l in r.stdout.split() if l.endswith('.md')}
+def read_at(pid):
+    """When the research file was last written on the `research` branch (seconds), 0 when unknown."""
+    r = subprocess.run(['git', 'log', '-1', '--format=%ct', 'origin/research', '--', 'research/%s.md' % pid], capture_output=True, text=True, cwd=ROOT)
+    return int(r.stdout.strip() or 0)
 def stale():
     """Ids whose research file has no article text, or text with no revision, although the place now names one with its revision: read again, first (23 Dec)."""
     import gemini_stories as g
@@ -23,7 +27,7 @@ def stale():
         a = g.article_read(r.stdout)
         named = [str(s.get('title')).split(': ', 1)[-1] for s in p.get('sources') or [] if 'wikipedia.org/wiki/' in str(s.get('url')) and s.get('rev')]
         if not a or a[1] is None or not g.names_read(r.stdout) & set(named): out.append(pid)   # no revision: a file from before #1795, read again (Yellowstone, Davidsonville, 24 Dec)
-    return out
+    return sorted(out, key=read_at)   # the longest unread first: a file that stays stale must not keep a later one waiting (Yellowstone, 24 Dec)
 def pick(spec):
     if not spec.startswith('next:'): return [s.strip() for s in spec.split(',') if s.strip()]
     a = spec.split(':'); n = int(a[1]); pre = a[2] if len(a) > 2 else ''
