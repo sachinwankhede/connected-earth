@@ -10,5 +10,8 @@ class Empty(unittest.TestCase):
         d = tempfile.mkdtemp(); self.assertEqual(RL.main('next:25', root=d, do=[]), [])
         self.assertTrue(os.path.isdir(os.path.join(d, 'research'))); self.assertEqual(open(os.path.join(d, 'research.ids')).read(), '')
 
+    def test_read_at_is_zero_for_a_file_that_is_not_there(self):
+        self.assertEqual(RL.read_at('no-such-place'), 0)
+
 
 if __name__ == '__main__': unittest.main()
