@@ -1,5 +1,11 @@
 # REVIEW-29.md
 
+## Mount Blue State Park (`memountblue`)
+
+**Story** (48 words): Mount Blue State Park covers 7,489 acres in Maine, USA. The public recreation area includes acreage on the west shore of Webb Lake as well as Mount Blue and other peaks. The park is home to mammalian species including moose, squirrels, white-tailed deer, foxes, black bears and coyotes.
+
+**Why it matters** (25 words): The park is connected by road with the 10,555-acre Tumbledown Public Lands, and both are managed by the Maine Department of Agriculture, Conservation and Forestry.
+
 ## Mount Kineo State Park (`memountkineo`)
 
 **Story** (47 words): Mount Kineo State Park is a protected area of 800 acres located in Maine, USA. It features 700-foot cliffs rising straight up from the water on a peninsula that extends from Moosehead Lake. Native Americans once traveled great distances to the mountain to acquire its rhyolite rock.
@@ -83,10 +89,4 @@
 **Story** (34 words): P. J. Hoffmaster State Park is a public recreation area located in Michigan, USA. Established in 1963, the 1,200 acres of land include three miles of sand beach on the shores of Lake Michigan.
 
 **Why it matters** (17 words): The park features a sand dune ecosystem and provides a habitat for migrating songbirds and migrating raptors.
-
-## Kal-Haven Trail Sesq. State Park (`mikalhaventrailses`)
-
-**Story** (27 words): Kal-Haven Trail Sesq. State Park is located in Michigan, USA. It features species such as swamp milkweed, poison sumac, American hemp, spotted cranesbill, buttonwillow, and pale bridewort.
-
-**Why it matters** (14 words): The park provides habitat recorded in GBIF for various species including birds and plants.
 

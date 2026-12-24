@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1202 passed, 91 flagged. Read only these; the judge flags or passes and never edits.
+1204 passed, 96 flagged. Read only these; the judge flags or passes and never edits.
 
 ## De Gray State Park (`ardegray`)
 
@@ -312,6 +312,16 @@ Story: Old Lake D'arbonne State Park is located in Louisiana, USA. Species found
 
 Why: The park supports a variety of recorded species and interacts with the surrounding environment through soil, sunlight, rainfall, and decomposer communities.
 
+## Wells State Park (`mawells`)
+
+Problems: Wells State Park in Michigan
+
+Judge: The source text identifies the location as Massachusetts, USA, and the coordinates provided do not correspond to a park in Michigan, making the claim about a Michigan park unsupported by the provided source. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Wells State Park is located in Massachusetts, USA, and refers to Wells State Park in Massachusetts and Wells State Park in Michigan.
+
+Why: It is associated with species occurrence records from GBIF within about 1.5 km of the park location.
+
 ## Gunpowder Falls State Park (`mdgunpowderfalls`)
 
 Problems: near-duplicate of the draft for mdgunpowderfallssp
@@ -472,25 +482,15 @@ Story: Grand Gulf State Park is located in Missouri, USA. In the U.S. state of M
 
 Why: The division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
 
-## Lake of The Ozarks State Park (`molakeoftheozarks`)
+## Lake Wappappello State Park (`molakewappappello`)
 
 Problems: near-duplicate of the draft for mobabler
 
-Judge: The texts accurately reflect the information provided in the source text regarding the location and administrative management of the park. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The provided texts accurately reflect the information found in the source document regarding the location and administrative management of the park. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Lake of The Ozarks State Park is located in Missouri, USA. In the U.S. state of Missouri both state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
+Story: Lake Wappappello State Park is located in Missouri, USA. The division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
 
-Why: The division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
-
-## Saint Francois State Park (`mosaintfrancois`)
-
-Problems: near-duplicate of the draft for mobabler
-
-Judge: The provided texts accurately reflect the information found in the source document regarding the location and administration of the park system. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Saint Francois State Park is located in Missouri, USA. In the state of Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
-
-Why: The parks system in Missouri includes a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
+Why: In the U.S. state of Missouri both state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
 ## Legion Lake State Park (`mslegionlake`)
 
@@ -501,6 +501,16 @@ Judge: The name of the park is incorrectly stated in the provided text compared 
 Story: Legion State Park is located in Mississippi, USA, on the north edge of the city of Louisville and adjacent to Tombigbee National Forest. Developed by the Civilian Conservation Corps in the 1930s, it opened to the public in July 1937. It includes Legion Lodge, which is the oldest structure within a Mississippi state park.
 
 Why: The park is managed by the Mississippi Department of Wildlife, Fisheries and Parks and entered the National Register of Historic Places in 1998 as Legion State Park Historic District.
+
+## Smith River State Park (`mtsmithriver`)
+
+Problems: The text states the park consists of the state-owned Smith River, but the source clarifies it is a virtual park and that little of the area is owned by the state.
+
+Judge: The text incorrectly implies state ownership of the river itself as a park asset, whereas the source clarifies it is a 'virtual park' and that the state owns very little of the actual land or riverbed. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Smith River State Park is located in Montana in the United States. The park consists of the state-owned Smith River, a put-in access point called Camp Baker, boat camps on the shore, and an Eden Bridge take-out point. The Smith River is a 110-mile long river with spectacular mountain scenery.
+
+Why: The park protects the Smith River corridor through management agreements with government agencies and private landowners. The state implements a wild trout fishery management plan for the river.
 
 ## Manchester-Portsmouth RR Bed (`nhmanchesterportsm`)
 
@@ -564,11 +574,11 @@ Why: It shelters various recorded species including the American Robin, which ea
 
 ## Fisherman's (`rifishermans`)
 
-Problems: The location of Fisherman's is described as Marin County, California, while the source file identifies it as Rhode Island, USA.
+Problems: The location of Fisherman's is identified as Rhode Island in the source text, but the story places it in California.
 
-Judge: The texts provide geographical information that contradicts the provided source file. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The provided texts contain a major factual contradiction regarding the geographical location of the place compared to the source data. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Marconi, formerly called Fisherman's, is located in Marin County, California, United States on the northeast shore of Tomales Bay. Inhabitants of an old Native American settlement shipped seafood from here via railroad before the Marconi Wireless Company established a transpacific wireless telegraph station in 1913.
+Story: Marconi, formerly called Fisherman's, is an unincorporated community in Marin County, California, United States, located on the northeast shore of Tomales Bay. Inhabitants of an old Native American settlement shipped seafood from here via railroad before the Marconi Wireless Company bought the site in 1913.
 
 Why: The California State Parks system took over the site in the 1980s and now operates it as the Marconi Conference Center State Historic Park.
 
@@ -582,15 +592,35 @@ Story: Raymond is located in Rhode Island, USA. Species such as the Common Green
 
 Why: It supports various species that interact through feeding links, such as the Black-capped Chickadee, Tufted Titmouse, and Northern Cardinal eating Common Greenbrier and Asian Bittersweet.
 
+## Fort Pillow State Historic Park (`tnfortpillow`)
+
+Problems: The texts describe a massacre of soldiers in a way that is not suitable for a children's nature atlas.
+
+Judge: The source text contains graphic descriptions of a massacre that are inappropriate for the target audience of a children's nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Fort Pillow State Historic Park is located in western Tennessee in Lauderdale County on the Chickasaw Bluffs overlooking the Mississippi River. The 1,642 acre park covers 6.6 km² and preserves the American Civil War site of the Battle of Fort Pillow.
+
+Why: The park preserves historic earthworks and is rich in both historic and archaeological significance.
+
 ## Natchez Trace State Park (`tnnatcheztrace`)
 
-Problems: The text states the park 'covers more than 48,000 acres' while the source text specifies the park is 10,154 acres.
+Problems: The text states the park covers more than 48,000 acres, while the source text specifies the park was 10,154 acres.
 
-Judge: The acreage figure provided in the story contradicts the specific size mentioned in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The acreage figure provided in the story contradicts the specific historical size mentioned in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Natchez Trace State Park is located in western Tennessee, in the United States, in Carroll, Henderson, and Benton counties. Built during the New Deal, it covers more than 48,000 acres and was named for the historic Natchez Trace woodland path. The park features wilderness trails, camping, horseback riding, and lakes.
+Story: Natchez Trace State Park is located in western Tennessee, in the United States, in Carroll, Henderson, and Benton counties. It covers more than 48,000 acres and was built during the New Deal on land bought from residents who could no longer farm due to erosion. The park features wilderness trails, camping, horseback riding, and waterfront activities.
 
-Why: The park was built on land bought from residents who could no longer farm due to erosion. It gets its name from the historic Natchez Trace woodland path, an important wilderness trail during the late 18th and early 19th centuries.
+Why: The park was named for the historic Natchez Trace woodland path, an important wilderness trail during the late 18th and early 19th centuries. A western spur of the trace ran through part of the modern-day park.
+
+## Nathan Bedford Forrest State Park (`tnnathanbedfordfor`)
+
+Problems: The text mentions the park was established in 1929, but the source text states it was established as a memorial park in 1929.
+
+Judge: The text omits the context that the park was originally established as a memorial park, which is a significant historical detail provided in the source. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Nathan Bedford Forrest State Park is situated on the western shore of the Kentucky Lake impoundment of the Tennessee River in Benton County, Tennessee. Established in 1929, the park consists of 2,587 acres. It features Pilot Knob, which is one of the highest points in West Tennessee.
+
+Why: The park encompasses part of the operational area of the 1864 Battle of Johnsonville and features Pilot Knob, which offers a direct line of fire into the historical Federal fortifications across the river.
 
 ## Pickett (`tnpickett`)
 
@@ -672,6 +702,16 @@ Story: Jordan River OHV/ Modelport State Park is located in Utah, USA. It is hom
 
 Why: The park shelters various animals and plants that interact within the local ecosystem, including the Red fox which preys on the Mallard and North American beaver.
 
+## Starvation State Park (`utstarvation`)
+
+Problems: The STORY text refers to the park as 'Starvation State Park' while the source text states it was renamed to 'Fred Hayes State Park at Starvation' in 2019.
+
+Judge: The name used in the STORY is outdated according to the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Fred Hayes State Park at Starvation is a state park in Duchesne County, Utah, United States, featuring the Starvation Reservoir. Established in 1972, it features a scenic high-desert landscape and is popular for fishing and boating.
+
+Why: The reservoir is fed by the Strawberry River in the Uinta Basin, and is part of the Central Utah Project – Bonneville Unit.
+
 ## Button Bay State Park (`vtbuttonbay`)
 
 Problems: The text states the Button Point Natural Area is a 14-acre site, but the story claims it is an 8-acre peninsula.
@@ -684,13 +724,13 @@ Why: The park includes the Button Point Natural Area and provides habitat for wi
 
 ## Columbia Hills State Park (`wacolumbiahills`)
 
-Problems: The text refers to the park as 'Columbia Hills State Park' while the source states the name is 'Columbia Hills Historical State Park'.
+Problems: The text refers to the park as 'Columbia Hills State Park' while the source identifies it as 'Columbia Hills Historical State Park'.
 
-Judge: The name of the park is incomplete according to the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The name of the park is incomplete according to the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Columbia Hills State Park occupies 3,338 acres on Horsethief Lake in Klickitat County, Washington. Created in 2003, it features petroglyph panels saved from inundation by the Dalles Dam.
+Story: Columbia Hills State Park is a Washington state park occupying 3,338 acres on Horsethief Lake, an impoundment of the Columbia River. Created in 2003, it features petroglyph panels saved from inundation by the nearby Dalles Dam.
 
-Why: It was formed through the merger of Horsethief Lake State Park and Dalles Mountain Ranch.
+Why: The public recreation area includes Horsethief Lake and offers habitat for species such as mule deer and the western meadowlark.
 
 ## Laponian Area (`whlaponia`)
 
@@ -724,13 +764,13 @@ Why: It is an important habitat for reproducing and wintering gray whales, harbo
 
 ## Devil's Lake State Park (`widevilslakestatep`)
 
-Problems: The text states the park contains 'approximately eleven miles' of the Ice Age Trail, while the source text specifies '13.7 miles' for the Ice Age National Scenic Trail.
+Problems: The text mentions a 2020 murder case in the source text which is inappropriate for a children's nature atlas.
 
-Judge: The information provided in the text regarding the length of the Ice Age Trail within the park is inaccurate based on the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The inclusion of a violent crime (stabbing death) is unsuitable for a children's audience. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Devil's Lake State Park is a state park located in the Baraboo Range in eastern Sauk County, Wisconsin, United States. It encompasses 9,217 acres and is the largest state park in Wisconsin. The park is known for its quartzite bluffs along Devil's Lake.
+Story: Devil's Lake State Park is a state park located in the Baraboo Range in eastern Sauk County, Wisconsin, United States. Encompassing 9,217 acres, it is the largest state park in Wisconsin and is known for its quartzite bluffs along Devil's Lake.
 
-Why: The Southern portion of the Baraboo Hills is a National Natural Landmark and one of the Last Great Places. The park contains approximately eleven miles of the Ice Age Trail.
+Why: The Southern portion of the Baraboo Hills is a National Natural Landmark and one of the Last Great Places. The park is managed alongside Parfrey's Glen, which is Wisconsin's first state natural area.
 
 ## Sauk Prairie State Recreation Area (`wisaukprairie`)
 
@@ -911,4 +951,14 @@ Judge: The term 'wild chickens' is not supported by the source text, which lists
 Story: Kaçkar Mountains National Park is located in Turkey. The area was declared a national park in 1994 and features steep rocky peaks, mountain plateaus, and numerous mountain lakes.
 
 Why: The park boasts a wide variety of plants and wildlife such as wolves, bears, boars, feral goats, deer, jackals, and wild chickens.
+
+## Joseph H. Williams Tallgrass Prairie Preserve (`xusok`)
+
+Problems: The text claims the greater prairie-chicken is 'threatened', but the source text does not classify it as such.
+
+Judge: The source text describes the greater prairie-chicken as 'rare' or 'extirpated' in many areas and mentions its population decline, but it does not explicitly label the species as 'threatened' in the context of the preserve's conservation status. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: The Joseph H. Williams Tallgrass Prairie Preserve is located in Osage County, Oklahoma near Pawhuska, Oklahoma. It is the largest protected tract of tallgrass prairie in the world, covering 39,650 acres owned by The Nature Conservancy and 6,000 acres leased. The preserve is home to prominent bison herds and grasses that can grow 10 feet tall.
+
+Why: The preserve protects part of the original tallgrass region of the Great Plains that stretched from Texas to Manitoba. It provides vital habitat for threatened greater prairie-chickens and endangered American burying beetles.
 

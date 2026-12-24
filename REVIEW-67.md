@@ -1,5 +1,17 @@
 # REVIEW-67.md
 
+## Sherburne National Wildlife Refuge (`ussherburnenationalwildl`)
+
+**Story** (53 words): Sherburne National Wildlife Refuge is a National Wildlife Refuge of the United States in Sherburne County, Minnesota. The 30,700-acre refuge protects mixed habitat types including oak savanna, Big Woods, and wetlands. Over 230 species of birds, 58 species of mammals, and 25 species of reptiles and amphibians have been recorded in the refuge.
+
+**Why it matters** (29 words): The mixture of habitats and abundance of water bodies produced a large and diverse wildlife population. The area protects mixed habitat types including oak savanna, Big Woods, and wetlands.
+
+## Sheyenne National Grassland (`ussheyennenationalgrassl`)
+
+**Story** (42 words): Sheyenne National Grassland is located in southeastern North Dakota in the United States. It comprises 70,446 acres of public land and provides grazing land for approximately 83 cattle ranchers. A 31-mile segment of the North Country National Scenic Trail crosses the grassland.
+
+**Why it matters** (28 words): It is the only National Grassland in the tallgrass prairie region of the U.S. and provides habitat for the largest population of greater prairie chickens in North Dakota.
+
 ## Shiawassee National Wildlife Refuge (`usshiawasseenationalwild`)
 
 **Story** (55 words): The Shiawassee National Wildlife Refuge is a National Wildlife Refuge in Saginaw County in the central portion of the lower peninsula of Michigan, established in 1953 to provide habitat for migratory waterfowl. It covers 9,870.35 acres and is known locally as the Shiawassee Flats. Over 265 species of birds have been documented on the refuge.
@@ -77,16 +89,4 @@
 **Story** (55 words): The Upper Mississippi River National Wildlife and Fish Refuge is a 240,000-acre, 261-mile-long National Wildlife Refuge located in and along the Upper Mississippi River, running from Wabasha, Minnesota, to Rock Island, Illinois. It features many wooded islands, sloughs, and hardwood forests where wildlife such as the canvasback duck, tundra swan, white-tailed deer, and muskrat live.
 
 **Why it matters** (36 words): The refuge is an important element of the Mississippi Flyway. In its northern portion, it is located in the Driftless Area, a region of North America that remained free from ice during the last ice age.
-
-## Upper Souris National Wildlife Refuge (`usuppersourisnationalwil`)
-
-**Story** (28 words): Upper Souris National Wildlife Refuge is located in North Dakota, USA. Established in 1935, the refuge covers 32,092 acres and straddles 35 miles of the Souris River valley.
-
-**Why it matters** (27 words): The American Bird Conservancy has designated the refuge as a Globally Important Bird Area, and Lake Darling is designated as critical habitat for the endangered piping plover.
-
-## Uwharrie National Forest (`usuwharrienationalforest`)
-
-**Story** (40 words): Uwharrie National Forest sits atop the ancient Uwharrie Mountains in south central North Carolina. Covering an area of 50,645 acres, it is the smallest of the four National Forests in North Carolina. The area includes the 5,025-acre Birkhead Mountains Wilderness.
-
-**Why it matters** (27 words): The forest lies within the Southeastern mixed forests ecoregion and supports mixed forests of pine and oak. Land was first purchased by the Federal government in 1931.
 

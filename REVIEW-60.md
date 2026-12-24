@@ -1,5 +1,17 @@
 # REVIEW-60.md
 
+## C. J. Strike Wildlife Management Area (`uscjstrikewildlifemanage`)
+
+**Story** (25 words): C. J. Strike Wildlife Management Area is located in Idaho, USA. It provides a home for various animals including the pronghorn, mule deer, and coyote.
+
+**Why it matters** (21 words): The area supports diverse wildlife species such as the brown-belted bumble bee and mountain cottontail, which interact within the local ecosystem.
+
+## Coconino National Forest (`uscoconinonationalforest`)
+
+**Story** (54 words): The Coconino National Forest is a 1.856-million acre United States National Forest located in northern Arizona in the vicinity of Flagstaff. Originally established in 1898, the area was designated a U.S. National Forest on July 2, 1908. It contains diverse landscapes, including deserts, ponderosa pine forests, flatlands, mesas, alpine tundra, and ancient volcanic peaks.
+
+**Why it matters** (32 words): The forest contains all or parts of nine designated wilderness areas, including the Kachina Peaks Wilderness, and is located in the midst of the largest contiguous ponderosa pine forest in North America.
+
 ## Colorado National Monument (`uscoloradonationalmonume`)
 
 **Story** (31 words): Colorado National Monument is a National Park Service unit near Grand Junction, Colorado, covering 20,500 acres. Sheer-walled canyons cut deep into sandstone and granite-gneiss-schist rock formations in this high desert area.
@@ -77,16 +89,4 @@
 **Story** (43 words): Devils Tower National Monument is located in northeastern Wyoming, USA, and covers an area of 1,347 acres. Established in 1906, it was the first United States national monument. The massive igneous rock formation rises above the Belle Fourche River in the Black Hills.
 
 **Why it matters** (28 words): The monument protects a unique geological feature surrounded by sedimentary rocks and forests that serve as a habitat for various plants and animals like mule deer and pronghorn.
-
-## Dinosaur National Monument (`usdinosaurnationalmonume`)
-
-**Story** (42 words): Dinosaur National Monument covers 210,844 acres in Colorado and Utah, encompassing the river canyons of the Green and Yampa. It was proclaimed a national monument in 1915 to protect its famous Dinosaur Quarry and contains over 800 paleontological sites with dinosaur fossils.
-
-**Why it matters** (27 words): The park preserves a wealth of natural history, including rock layers from the Jurassic Period containing ancient animal remains and sites used by the prehistoric Fremont culture.
-
-## Dixie National Forest (`usdixienationalforest`)
-
-**Story** (39 words): Dixie National Forest covers almost two million acres and stretches for about 170 miles across southern Utah. Established on September 25, 1905, it is the largest national forest in Utah and features high altitude forests, plateaus, and colorful canyons.
-
-**Why it matters** (30 words): It straddles the divide between the Great Basin and the Colorado River, providing habitats that range from sparse desert plants at lower elevations to aspen and conifers at higher elevations.
 

@@ -1,5 +1,17 @@
 # REVIEW-37.md
 
+## Paul B. Johnson State Park (`mspaulbjohnson`)
+
+**Story** (30 words): Paul B. Johnson State Park is a public recreation area located in Mississippi, USA. Situated on rolling hills with southern yellow pines, oaks, and flowering dogwoods, it features Geiger Lake.
+
+**Why it matters** (24 words): The park provides a 225-acre lake stocked with largemouth bass, bluegill, shellcracker, crappie, and channel catfish, and offers various recreational activities and camping facilities.
+
+## Percy Quin State Park (`mspercyquinn`)
+
+**Story** (38 words): Percy Quin State Park is located in Mississippi, USA. Work on the state park began in 1935 as one of the nine original state parks built in Mississippi by the Civilian Conservation Corps, and it surrounds Lake Tangipahoa.
+
+**Why it matters** (14 words): The park surrounds 490-acre Lake Tangipahoa, which is an impoundment of the Tangipahoa River.
+
 ## Roosevelt State Park (`msroosevelt`)
 
 **Story** (30 words): Roosevelt State Park is located in Mississippi, USA. Built by the Civilian Conservation Corps in the 1930s, the park surrounds Shadow Lake at the western edge of Bienville National Forest.
@@ -77,16 +89,4 @@
 **Story** (36 words): Hell Creek Recreation Area has Bortle scale class 1 skies with low light pollution. Occupying 337 acres on the south side of Fort Peck Lake in Montana, USA, it sits twenty miles due north of Jordan.
 
 **Why it matters** (21 words): The public recreation area provides a habitat where species such as the mule deer, Canada goose, and American Robin are recorded.
-
-## Lewis and Clark Caverns State Park (`mtlewisandclarkcav`)
-
-**Story** (41 words): Lewis and Clark Caverns State Park covers 3,000 acres in Jefferson County, Montana. The public recreation and nature preservation area features limestone caverns that were dissolved by slightly acidic groundwater. These caves are home to roosting females of western big-eared bats.
-
-**Why it matters** (26 words): About 50 to 150 female western big-eared bats roost inside the caverns each year to have their pups. These bats eat thousands of insects every day.
-
-## Lone Pine State Park (`mtlonepine`)
-
-**Story** (48 words): Lone Pine State Park is a day-use state park covering 270 acres on the southwest side of Kalispell, Montana, United States. The original 162 acres were donated in 1941 by Ernest and Hazel White. It includes 7.5 miles of trails for hiking, mountain biking, snowshoeing, and horseback riding.
-
-**Why it matters** (21 words): The Whites stipulated that the land be developed for public use and to teach an appreciation for the benefits of conservation.
 

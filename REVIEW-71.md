@@ -1,5 +1,17 @@
 # REVIEW-71.md
 
+## Occoneechee State Park (`vaocconeechee`)
+
+**Story** (41 words): Occoneechee State Park is a 2,698-acre state park located in Mecklenburg County near Clarksville, Virginia, along Buggs Island Lake. Its name reflects the Occaneechi Indians, who lived on an island in the Roanoke River near its confluence with the Dan River.
+
+**Why it matters** (22 words): The island where the Occaneechi Indians lived and traded from was flooded by the creation of the Kerr Lake reservoir in 1952.
+
+## Pocahontas State Park (`vapocahontas`)
+
+**Story** (41 words): Pocahontas State Park is located in Chesterfield County, Virginia, United States, not far from the state capital of Richmond. At 7,919 acres, it is Virginia's largest state park and was laid out by the Civilian Conservation Corps along the Swift Creek.
+
+**Why it matters** (36 words): The park is the site of the Civilian Conservation Corps Museum with exhibits about the work of the Civilian Conservation Corps in Virginia. Visitors can also enjoy mountain biking and fishing in the streams and lakes.
+
 ## Powhatan State Park (`vapowhatan`)
 
 **Story** (32 words): Powhatan State Park is a state park located along the James River in Virginia, in Powhatan County. The park is 1,565 acres total with two miles of riverfront and opened in 2013.
@@ -77,16 +89,4 @@
 **Story** (24 words): Darling State Park is located in Vermont, USA. It is home to wildlife species including the American black bear and the American red squirrel.
 
 **Why it matters** (19 words): The park supports various living species such as the American black bear, which eats Canadian Bunchberry and Wild Sarsaparilla.
-
-## Elmore State Park (`vtelmore`)
-
-**Story** (43 words): Elmore State Park is a state park located in Elmore, Vermont, United States. The park covers 755 acres, set between Lake Elmore and the summit of 2,608-foot Elmore Mountain. Some of its facilities were developed in the 1930s by the Civilian Conservation Corps.
-
-**Why it matters** (26 words): The park includes Lake Elmore and Elmore Mountain, and features an observation tower at its summit. It has hiking trails, a sandy beach, and a campground.
-
-## Emerald Lake State Park (`vtemeraldlake`)
-
-**Story** (38 words): Emerald Lake State Park is a state park in the town of Dorset, Vermont, United States. It is the home of Emerald Lake, which is named for its emerald color. The state park is 430 acres in size.
-
-**Why it matters** (35 words): The state has designated 4 acres as the Emerald Lake Natural Area on a steep bank at the south end of the park. The old-growth forest here features hemlock, sugar maples and other hardwood species.
 

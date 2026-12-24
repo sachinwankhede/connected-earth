@@ -1,5 +1,11 @@
 # REVIEW-27.md
 
+## Deep Creek Lake Nrma (`mddeepcreeklakenrm`)
+
+**Story** (21 words): Deep Creek Lake Nrma is located in Maryland, USA. Animals such as the black bear, timber rattlesnake, and mallard live here.
+
+**Why it matters** (14 words): The park supports a local species community including the black bear and whitetailed deer.
+
 ## Elk Neck Sp (`mdelknecksp`)
 
 **Story** (26 words): Elk Neck Sp is located in Maryland, USA. It is a place where species such as the bald eagle, white-tailed deer, and American beaver are found.
@@ -83,10 +89,4 @@
 **Story** (37 words): St. Mary's River State Park is a Maryland state park located in St. Mary's County, Maryland. The park consists of two sites, including a 250-acre St. Mary's Lake and a second 2,200-acre site that is largely undeveloped.
 
 **Why it matters** (26 words): Managed by the Maryland Department of Natural Resources, the park features a trail around St. Mary's Lake and provides a protected habitat for various wildlife species.
-
-## Tuckahoe Sp (`mdtuckahoesp`)
-
-**Story** (27 words): Tuckahoe Sp is located in Maryland, USA. Species found in the park include poisonivy, americanholly, asianbitterswe, americanbeech, sweetgum, pacificmistlet, northerncardin, carolinachicka, redwingedblack, americanbeaver, carolinawren, redbelliedwood, and easternratsnak.
-
-**Why it matters** (17 words): The species are the most often recorded in GBIF within about 2.0 km of the park location.
 

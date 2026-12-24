@@ -1,5 +1,17 @@
 # REVIEW-46.md
 
+## Yosemite National Park (`npyosemite`)
+
+**Story** (42 words): Yosemite National Park is a national park of the United States in California. It covers 1,187 mi2 across four counties and is internationally recognized for its granite cliffs, waterfalls, clear streams, groves of giant sequoia, lakes, mountains, meadows, glaciers, and biological diversity.
+
+**Why it matters** (27 words): Almost 95 percent of the park is designated wilderness, and Yosemite is one of the largest and least fragmented habitat blocks in the Sierra Nevada mountain range.
+
+## Zion National Park (`npzion`)
+
+**Story** (59 words): Zion National Park is a national park of the United States located in southwestern Utah near the town of Springdale. A prominent feature of the 229-square-mile park is Zion Canyon, which is 15 miles long and up to 2,640 ft deep. The canyon walls are reddish and tan-colored Navajo Sandstone eroded by the North Fork of the Virgin River.
+
+**Why it matters** (39 words): The purpose of Zion National Park is to preserve the dramatic geology including Zion Canyon and a labyrinth of deep and brilliantly colored Navajo sandstone canyons formed by extraordinary processes of erosion at the margin of the Colorado Plateau.
+
 ## Big Bend of the Colorado State Recreation Area (`nvbigbendofthecolo`)
 
 **Story** (40 words): Big Bend of the Colorado State Recreation Area is a 2,100-acre public recreation area on the west bank of the Colorado River in Nevada. It opened to the public in 1996 and has two miles of shoreline and riparian areas.
@@ -77,16 +89,4 @@
 **Story** (35 words): Gilgo State Park is a 1,223-acre undeveloped state park located on Jones Beach Island, a barrier island off the southern shore of Long Island, New York. It features waterfront access, tranquility, shore scenery, and surfing.
 
 **Why it matters** (20 words): The park serves as a wildlife reserve, aiming to preserve habitat for the piping plover and the sea beach amaranth.
-
-## Goosepond Mountain State Park (`nygoosepondmountai`)
-
-**Story** (44 words): Goosepond Mountain State Park is an undeveloped state park covering 1,706-acre in Orange County, New York, within the Town of Chester. It is administered by the Palisades Interstate Park Commission and is available for passive recreation such as hiking, horseback riding, and bird watching.
-
-**Why it matters** (34 words): Part of the area is a wetland used as a bird sanctuary. A small section is accessible to casual hikers via a boardwalk, and there are additional extensive trails for hikers and horseback riders.
-
-## Green Lakes State Park (`nygreenlakes`)
-
-**Story** (52 words): Green Lakes State Park is a New York State Park located east of Syracuse in the town of Manlius. The park is centered on two small meromictic lakes, Green Lake and Round Lake, which have an unusual blue-green color. It preserves the largest stand of old growth forest in Central New York.
-
-**Why it matters** (24 words): The park preserves the largest stand of old growth forest in Central New York and includes an old-growth area within a National Natural Landmark.
 

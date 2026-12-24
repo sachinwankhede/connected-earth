@@ -1,5 +1,17 @@
 # REVIEW-65.md
 
+## Oregon Caves National Monument and Preserve (`usoregoncavesnationalmon`)
+
+**Story** (44 words): Oregon Caves National Monument and Preserve is located in southwestern Oregon in the United States. Established in 1909 and expanded in 2014, the park features a solutional marble cave with passages totaling about 15,000 feet in length. Elijah Davidson discovered the cave in 1874.
+
+**Why it matters** (38 words): The cavern has scientific value, containing sections with fossils of national importance that are not on tour routes. It also includes the River Styx, which is the only subterranean river in the National Wild and Scenic Rivers System.
+
+## Organ Pipe Cactus National Monument (`usorganpipecactusnationa`)
+
+**Story** (45 words): Organ Pipe Cactus National Monument covers 1,340 km2 in southern Arizona, sharing a border with Mexico. It is one of the few places in the United States where the senita and organ pipe cactus grow wild, alongside many other plants native to the Sonoran Desert.
+
+**Why it matters** (33 words): In 1976 the monument was declared a Biosphere Reserve by UNESCO. It is bordered to the northwest by Cabeza Prieta National Wildlife Refuge and to the east by the Tohono Oʼodham Indian Reservation.
+
 ## Ottawa National Forest (`usottawanationalforest`)
 
 **Story** (42 words): The Ottawa National Forest covers 993,010 acres in the Upper Peninsula of the U.S. state of Michigan, reaching its maximum size in 1935. Established in 1931, the national forest is home to several clans of the Ojibwa people and numerous rocky wetlands.
@@ -77,16 +89,4 @@
 **Story** (52 words): Rice Lake National Wildlife Refuge is located in Aitkin County in east central Minnesota, five miles south of the community of McGregor. Established in 1935, it includes a shallow, 3,600-acre wild rice-producing lake. The refuge is also known for a population of native bigmouth buffalo that migrate to Rice Lake each spring.
 
 **Why it matters** (30 words): It has been designated as a Globally Important Bird Area by the American Bird Conservancy because the lake and its wild rice serve as a food source for migrating waterfowl.
-
-## Rocky Mountain Arsenal National Wildlife Refuge (`usrockymountainarsenalna`)
-
-**Story** (36 words): The Rocky Mountain Arsenal National Wildlife Refuge is located in Colorado, United States. More than 330 species of wildlife inhabit the refuge, including raptors, deer, raccoons, coyotes, white pelicans, black-footed ferrets, black-tailed prairie dogs, and bison.
-
-**Why it matters** (24 words): The refuge is home to more than 330 species of wildlife, and supports conservation efforts for bison and endangered species like the bald eagle.
-
-## Routt National Forest (`usrouttnationalforest`)
-
-**Story** (39 words): Routt National Forest is located in northwestern Colorado and was established in 1905 by President Theodore Roosevelt. The forest is named after John Routt, the first Governor of Colorado, and contains seven wilderness areas entirely or partially within it.
-
-**Why it matters** (26 words): The Continental Divide divides the forest in half, with the eastern part drained by the North Platte River and the west drained by the Yampa River.
 

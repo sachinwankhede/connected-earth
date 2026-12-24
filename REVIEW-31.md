@@ -1,5 +1,11 @@
 # REVIEW-31.md
 
+## Van Riper State Park (`mivanriper`)
+
+**Story** (43 words): Van Riper State Park is a public recreation area located in the Upper Peninsula of the U.S. state of Michigan, covering 1,100 acres. The state park features frontage along Lake Michigamme and the Peshekee River, and is named after Dr. Paul Van Riper.
+
+**Why it matters** (25 words): The state park provides habitat for numerous species such as the Moose, American black bear, and North American beaver, supporting a local network of wildlife.
+
 ## Warren Dunes State Park (`miwarrendunes`)
 
 **Story** (40 words): Warren Dunes State Park is a public recreation area located along the eastern shore of Lake Michigan in Berrien County, Michigan. It covers 1,500 acres and features large sand dunes including Tower Hill, which stands 240 feet above Lake Michigan.
@@ -83,10 +89,4 @@
 **Story** (46 words): Itasca State Park is located in Minnesota, United States, and contains the headwaters of the Mississippi River. Established on April 20, 1891, it is Minnesota's first state park and spans 32,690 acres. Some of the red pine trees in the park are over 200 years old.
 
 **Why it matters** (34 words): Three terrestrial biomes intersect in the region to provide a habitat for numerous animals and vegetation. The area includes some of the finest remaining stands of virgin red pine, spruce-balsam fir, and maple-basswood-aspen forest.
-
-## Jay Cooke State Park (`mnjaycooke`)
-
-**Story** (45 words): Jay Cooke State Park is a state park of Minnesota, United States, protecting the lower reaches of the Saint Louis River. The park reaches a size of 8,818 acres and celebrates its 100-year anniversary. It features a rocky gorge and historic Civilian Conservation Corps structures.
-
-**Why it matters** (30 words): The park protects the lower reaches of the Saint Louis River, which was a vital link connecting the Mississippi waterways to the west with the Great Lakes to the east.
 

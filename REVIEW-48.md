@@ -1,5 +1,17 @@
 # REVIEW-48.md
 
+## East Fork State Park (`oheastfork`)
+
+**Story** (43 words): East Fork State Park is a public recreation area located in Clermont County, Ohio, in the United States. It covers 4,870 acres around the East Fork of the Little Miami River and features William H. Harsha Lake, a 2,107-acre reservoir created in 1978.
+
+**Why it matters** (30 words): The park maintains the 33-mile Steve Newman World-Walker perimeter trail and offers camping, hiking, swimming, and boating opportunities. Its lake contains fish such as largemouth bass, smallmouth bass, and bluegill.
+
+## East Harbor State Park (`oheastharbor`)
+
+**Story** (28 words): East Harbor State Park is located in Ohio, USA, on the shores of Lake Erie. The public recreation area includes beach, campground, marina, and wetland wildlife preserve areas.
+
+**Why it matters** (23 words): The state park features a thin stretch of sand beach separating Middle Harbor from the lake and offers ten miles of multi-use trails.
+
 ## Great Seal State Park (`ohgreatseal`)
 
 **Story** (42 words): Great Seal State Park is a state park located north of Chillicothe in Ross County, Ohio, covering 1,682 acres of hilly, forested terrain in the Scioto River valley. Its landscape inspired the design of the Great Seal of the State of Ohio.
@@ -77,16 +89,4 @@
 **Story** (32 words): West Branch State Park is located in Ohio, USA, east of Ravenna on the west branch of the Mahoning River. The public recreation area opened in 1966 and encompasses land and water.
 
 **Why it matters** (18 words): The Michael J. Kirwan Reservoir was developed for recreation, water supply, flood control, and fish and wildlife management.
-
-## Wolf Run State Park (`ohwolfrun`)
-
-**Story** (31 words): Wolf Run State Park is a public recreation area located in Ohio, in the United States. It is a 1,338-acre public recreation area featuring hiking on trails and Wolf Run Lake.
-
-**Why it matters** (24 words): The state park features hiking on trails that include a section of the Buckeye Trail, plus swimming, boating, and fishing on Wolf Run Lake.
-
-## Arrowhead State Park (`okarrowhead`)
-
-**Story** (43 words): Arrowhead State Park is a 2,200-acre Oklahoma state park area located in northern Pittsburg County on a peninsula of Eufaula Lake. Eufaula is one of the largest man-made lakes in the southwest. The park features tent and RV sites, trails, and a marina.
-
-**Why it matters** (21 words): The park is adjacent to Eufaula Lake and shares its region with animal species like the white-tailed deer and Northern cardinal.
 

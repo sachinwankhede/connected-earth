@@ -1,5 +1,17 @@
 # REVIEW-78.md
 
+## Wildcat Mountain State Park (`wiwildcatmountain`)
+
+**Story** (35 words): Wildcat Mountain State Park covers 3,643 acres of Vernon County in Wisconsin, United States. It sits on the Kickapoo River in the Driftless Area. Sandstone bluffs topped with limestone provide views over the river valley.
+
+**Why it matters** (25 words): The park forms a continuous protected area with the immediately adjacent Kickapoo Valley Reserve. Mount Pisgah is preserved with old-growth white pine and hemlock trees.
+
+## Willow River State Park (`wiwillowriver`)
+
+**Story** (48 words): Willow River State Park is a 2,891-acre Wisconsin state park located five miles north of Hudson. Its centerpiece is Willow Falls, a powerful cascade in a 200-foot deep gorge. Trilobite fossils found in the lower layers of the gorge indicate the rock is around 600 million years old.
+
+**Why it matters** (24 words): The land is still being restored from damming and farming, and some of the dams were removed to improve the scenery and trout fishery.
+
 ## Wyalusing State Park (`wiwyalusing`)
 
 **Story** (45 words): Wyalusing State Park is a 2,628-acre Wisconsin state park established in 1917 at the confluence of the Mississippi and Wisconsin rivers in the village Bagley. High bluffs dotted with prehistoric Native American mounds look out over the river valleys in the Driftless Area of Wisconsin.
@@ -77,16 +89,4 @@
 **Story** (47 words): Little Beaver State Park is a state park in Raleigh County, West Virginia, located near Beckley and sitting on the shores of 18-acre Little Beaver Lake. The park includes a historic dam built between 1938 and 1942 that is listed on the National Register of Historic Places.
 
 **Why it matters** (23 words): The park features a historic dam that was built as a federally supported project of the Works Progress Administration and Civilian Conservation Corps.
-
-## Lost River State Park (`wvlostriver`)
-
-**Story** (39 words): Lost River State Park is a state park located in Hardy County, West Virginia near the community of Mathias. The park encompasses 3,712 acres and features a selection of twenty-six vacation cabins, hiking trails, horses, and a swimming pool.
-
-**Why it matters** (22 words): The park includes the historic Lighthorse Harry Lee Cabin built around 1800, which is listed on the National Register of Historic Places.
-
-## North Bend State Park (`wvnorthbend`)
-
-**Story** (58 words): North Bend State Park sits on 2,459 acres along the North Fork of the Hughes River in Ritchie County near Harrisville, West Virginia. The park is named after the sharp bend in the river that formed three sides of the original park boundary, and it includes a 72-mile hiking and biking corridor called the North Bend Rail Trail.
-
-**Why it matters** (26 words): A new 305 acre lake was recently added to the park, which also features a handicapped fishing pier and an Extra Mile Trail suitable for wheelchairs.
 

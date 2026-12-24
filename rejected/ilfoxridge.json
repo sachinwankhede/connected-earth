@@ -1,6 +1,6 @@
 {
- "story": "Fox Ridge State Park is an Illinois state park on 2,064 acres in Coles County, United States. The State of Illinois took over ownership of the park sometime in the 1930s.",
- "matters": "The park is located in Illinois, USA.",
+ "story": "Fox Ridge State Park is an Illinois state park on 2,064 acres in Coles County, Illinois, United States. The State of Illinois took over ownership of the park sometime in the 1930s.",
+ "matters": "Fox Ridge State Park is located in Illinois, USA.",
  "article": "Fox Ridge State Park",
  "id": "ilfoxridge",
  "name": "Fox Ridge State Park",
@@ -8,8 +8,8 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 1322,
-  "candidatesTokenCount": 63,
-  "totalTokenCount": 1385,
+  "candidatesTokenCount": 67,
+  "totalTokenCount": 1389,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -18,6 +18,6 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T09:51:15+00:00",
- "rejected": "matters has 37 characters (the place check needs 80 to 520)"
+ "at": "2026-12-24T10:55:10+00:00",
+ "rejected": "matters has 49 characters (the place check needs 80 to 520)"
 }

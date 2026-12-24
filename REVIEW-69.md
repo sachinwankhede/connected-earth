@@ -1,5 +1,17 @@
 # REVIEW-69.md
 
+## Deer Creek State Park (`utdeercreek`)
+
+**Story** (44 words): Deer Creek State Park features the large Deer Creek Dam and Reservoir in western Wasatch County, Utah, United States. Established as a state park in 1971, the 3,260-acre park is located near the town of Charleston in the southwest corner of the Heber Valley.
+
+**Why it matters** (27 words): Deer Creek Reservoir became a significant part of the Provo River Project after being approved by the United States Congress in 1935 to help alleviate water shortages.
+
+## East Canyon State Park (`uteastcanyon`)
+
+**Story** (39 words): East Canyon State Park is a state park of Utah, United States, featuring a 680-acre reservoir. The park is located northeast of Salt Lake City in Morgan County, Utah, in a narrow-walled canyon at an elevation of 5,700 feet.
+
+**Why it matters** (23 words): The reservoir is fed by East Canyon Creek and is part of the Weber Basin Project. It was constructed between 1964 and 1966.
+
 ## Escalante State Park (`utescalante`)
 
 **Story** (46 words): Escalante State Park is a state park in Utah, United States, located 0.8 km north of Escalante. Officially opened to the public as a state park in 1976, it features a high mesa with petrified logs preserved as fossils from 135 to 155 million years ago.
@@ -68,7 +80,7 @@
 
 ## Starvation State Park (`utstarvation`)
 
-**Story** (34 words): Fred Hayes State Park at Starvation is a state park in Duchesne County, Utah, United States, featuring the Starvation Reservoir. Established in 1972, it is known for its scenic high-desert landscape and diverse fishery.
+**Story** (36 words): Fred Hayes State Park at Starvation is a state park in Duchesne County, Utah, United States, featuring the Starvation Reservoir. Established in 1972, it features a scenic high-desert landscape and is popular for fishing and boating.
 
 **Why it matters** (23 words): The reservoir is fed by the Strawberry River in the Uinta Basin, and is part of the Central Utah Project – Bonneville Unit.
 
@@ -77,16 +89,4 @@
 **Story** (37 words): Willard Bay State Park is located on the eastern shore of Willard Bay in Utah, USA. The man-made freshwater reservoir was completed in 1964 and covers 9,900 acres. The area features cottonwood and other high desert trees.
 
 **Why it matters** (30 words): In winter, the area serves as a wildlife area for watching nesting eagles. Fish in Willard Bay include black crappie, walleye, wiper, smallmouth bass, channel catfish, bluegill, and gizzard shad.
-
-## Andy Guest/Shenandoah River State Park (`vaandyguestshenand`)
-
-**Story** (40 words): Shenandoah River State Park covers 1,619 acres along the South Fork Shenandoah River near the town of Bentonville, Virginia, United States. Established in 1994, it was named for Virginia Delegate Andy Guest, who was long a resident of the area.
-
-**Why it matters** (23 words): The park provides a natural habitat where animals such as the American black bear, white-tailed deer, and milk snake interact within the region.
-
-## Breaks Interstate Park (`vabreaksinterstate`)
-
-**Story** (37 words): Breaks Interstate Park is called the Grand Canyon of the South and is located partly in southeastern Kentucky and southwestern Virginia. Covering 4,500 acres, it features a five mile long canyon formed by the Russell Fork river.
-
-**Why it matters** (24 words): The park provides seasonal guided bus tours of areas where the Rocky Mountain elk was introduced as a replacement for the extinct Eastern elk.
 

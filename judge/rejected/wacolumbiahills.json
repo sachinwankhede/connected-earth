@@ -1,28 +1,28 @@
 {
  "verdict": "flag",
  "problems": [
-  "The text refers to the park as 'Columbia Hills State Park' while the source states the name is 'Columbia Hills Historical State Park'."
+  "The text refers to the park as 'Columbia Hills State Park' while the source identifies it as 'Columbia Hills Historical State Park'."
  ],
- "reason": "The name of the park is incomplete according to the source text.",
+ "reason": "The name of the park is incomplete according to the provided source text.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Columbia Hills State Park occupies 3,338 acres on Horsethief Lake in Klickitat County, Washington. Created in 2003, it features petroglyph panels saved from inundation by the Dalles Dam.",
- "matters": "It was formed through the merger of Horsethief Lake State Park and Dalles Mountain Ranch.",
+ "story": "Columbia Hills State Park is a Washington state park occupying 3,338 acres on Horsethief Lake, an impoundment of the Columbia River. Created in 2003, it features petroglyph panels saved from inundation by the nearby Dalles Dam.",
+ "matters": "The public recreation area includes Horsethief Lake and offers habitat for species such as mule deer and the western meadowlark.",
  "id": "wacolumbiahills",
  "name": "Columbia Hills State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 2012,
+  "promptTokenCount": 2026,
   "candidatesTokenCount": 70,
-  "totalTokenCount": 2082,
+  "totalTokenCount": 2096,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 2012
+    "tokenCount": 2026
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T10:03:40+00:00",
- "rejected": "The text refers to the park as 'Columbia Hills State Park' while the source states the name is 'Columbia Hills Historical State Park'."
+ "at": "2026-12-24T11:06:30+00:00",
+ "rejected": "The text refers to the park as 'Columbia Hills State Park' while the source identifies it as 'Columbia Hills Historical State Park'."
 }

@@ -1,5 +1,17 @@
 # REVIEW-73.md
 
+## Columbia Hills State Park (`wacolumbiahills`)
+
+**Story** (36 words): Columbia Hills State Park is a Washington state park occupying 3,338 acres on Horsethief Lake, an impoundment of the Columbia River. Created in 2003, it features petroglyph panels saved from inundation by the nearby Dalles Dam.
+
+**Why it matters** (20 words): The public recreation area includes Horsethief Lake and offers habitat for species such as mule deer and the western meadowlark.
+
+## Deception Pass State Park (`wadeceptionpass`)
+
+**Story** (42 words): Deception Pass State Park is a 3,854-acre state park located in Washington state on nine islands. Established on April 17, 1922, it is one of Washington's oldest state parks. The park includes diverse landscapes such as rocky beaches, wetlands, and old-growth forests.
+
+**Why it matters** (32 words): The park provides a home for a variety of marine life and coastal Pacific Northwest flora. Its undersea natural resources are protected as part of the National System of Marine Protected Areas.
+
 ## Fields Spring State Park (`wafieldsspring`)
 
 **Story** (36 words): Fields Spring State Park is a public recreation area in southeastern Washington. It covers 828 acres and offers routes to the top of Puffer Butte with scenic views of the Wallowa Mountains and surrounding river basins.
@@ -77,16 +89,4 @@
 **Story** (31 words): Wallace Falls State Park is located in Washington, USA, along the Wallace River in Snohomish County. It encompasses 1,380 acres and features three waterfalls, three backcountry lakes, and old-growth coniferous forests.
 
 **Why it matters** (19 words): The public recreation area protects old-growth coniferous forests and river habitats on the west side of the Cascade Mountains.
-
-## Cocos Island National Park (`whcocos`)
-
-**Story** (51 words): Cocos Island is a volcanic island in the Pacific Ocean administered by Costa Rica. It has an area of approximately 23.85 square kilometers and has been designated a Costa Rican National Park since 1978. Surrounded by deep waters, the island is known for its populations of hammerhead sharks, rays, and dolphins.
-
-**Why it matters** (34 words): Cocos Island National Park became a UNESCO World Heritage Site due to the unique ecology of the island and its surrounding waters. Scuba divers admire the area for its populations of large marine species.
-
-## Jim Corbett National Park (`whcorbett`)
-
-**Story** (53 words): Jim Corbett National Park is a national park located in the Nainital district of the state of Uttarakhand, India. Established in 1936, it is the country's first national park and encompasses hills, riverine belts, marshy depressions, and grasslands. It is home to many wildlife species, including the Indian elephant, Bengal tiger, and gharial.
-
-**Why it matters** (26 words): The reserve is one of the thirteen protected areas covered under the Terai Arc Landscape Program, which aims to protect flagship species by restoring wildlife corridors.
 

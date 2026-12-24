@@ -1,5 +1,17 @@
 # REVIEW-72.md
 
+## Elmore State Park (`vtelmore`)
+
+**Story** (43 words): Elmore State Park is a state park located in Elmore, Vermont, United States. The park covers 755 acres, set between Lake Elmore and the summit of 2,608-foot Elmore Mountain. Some of its facilities were developed in the 1930s by the Civilian Conservation Corps.
+
+**Why it matters** (26 words): The park includes Lake Elmore and Elmore Mountain, and features an observation tower at its summit. It has hiking trails, a sandy beach, and a campground.
+
+## Emerald Lake State Park (`vtemeraldlake`)
+
+**Story** (38 words): Emerald Lake State Park is a state park in the town of Dorset, Vermont, United States. It is the home of Emerald Lake, which is named for its emerald color. The state park is 430 acres in size.
+
+**Why it matters** (35 words): The state has designated 4 acres as the Emerald Lake Natural Area on a steep bank at the south end of the park. The old-growth forest here features hemlock, sugar maples and other hardwood species.
+
 ## Green River Reservoir State Park (`vtgreenriverreserv`)
 
 **Story** (36 words): Green River Reservoir State Park is an undeveloped 5,500-acre state park located in the towns of Hyde Park and Eden, Vermont. It features 27 remote campsites around the reservoir that can be reached only by boat.
@@ -77,16 +89,4 @@
 **Story** (37 words): Brooks Memorial State Park is located in Washington, USA in the southern Cascade Mountains. Established after the state acquired land between 1944 and 1957, the 682-acre state park features hiking and equestrian trails through ponderosa pine forest.
 
 **Why it matters** (21 words): The park features a ponderosa pine forest along a prong of the Little Klickitat River and provides habitat for wildlife viewing.
-
-## Columbia Hills State Park (`wacolumbiahills`)
-
-**Story** (28 words): Columbia Hills State Park occupies 3,338 acres on Horsethief Lake in Klickitat County, Washington. Created in 2003, it features petroglyph panels saved from inundation by the Dalles Dam.
-
-**Why it matters** (15 words): It was formed through the merger of Horsethief Lake State Park and Dalles Mountain Ranch.
-
-## Deception Pass State Park (`wadeceptionpass`)
-
-**Story** (42 words): Deception Pass State Park is a 3,854-acre state park located in Washington state on nine islands. Established on April 17, 1922, it is one of Washington's oldest state parks. The park includes diverse landscapes such as rocky beaches, wetlands, and old-growth forests.
-
-**Why it matters** (32 words): The park provides a home for a variety of marine life and coastal Pacific Northwest flora. Its undersea natural resources are protected as part of the National System of Marine Protected Areas.
 

@@ -1,28 +1,28 @@
 {
  "verdict": "flag",
  "problems": [
-  "The text mentions a murder in the park: 'In 2020, a man was stabbed to death along the Grottos Trail.'"
+  "The text states the park contains 'approximately eleven miles' of the Ice Age Trail, while the source text specifies '13.7 miles' for the Ice Age National Scenic Trail."
  ],
- "reason": "The inclusion of a violent murder case is inappropriate for a children-friendly nature atlas.",
+ "reason": "The information provided in the text regarding the length of the Ice Age Trail within the park is inaccurate based on the provided source text.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Devil's Lake State Park is a state park located in the Baraboo Range in eastern Sauk County, Wisconsin, United States. Encompassing 9,217 acres, it is the largest state park in Wisconsin and is known for its quartzite bluffs along Devil's Lake.",
- "matters": "The Southern portion of the Baraboo Hills is a National Natural Landmark and one of the Last Great Places. The Baraboo Hills are also home to one of the largest contiguous hardwood forests in the Midwest.",
+ "story": "Devil's Lake State Park is a state park located in the Baraboo Range in eastern Sauk County, Wisconsin, United States. It encompasses 9,217 acres and is the largest state park in Wisconsin. The park is known for its quartzite bluffs along Devil's Lake.",
+ "matters": "The Southern portion of the Baraboo Hills is a National Natural Landmark and one of the Last Great Places. The park contains approximately eleven miles of the Ice Age Trail.",
  "id": "widevilslakestatep",
  "name": "Devil's Lake State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 3623,
-  "candidatesTokenCount": 77,
-  "totalTokenCount": 3700,
+  "promptTokenCount": 3617,
+  "candidatesTokenCount": 93,
+  "totalTokenCount": 3710,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 3623
+    "tokenCount": 3617
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T08:11:33+00:00",
- "rejected": "The text mentions a murder in the park: 'In 2020, a man was stabbed to death along the Grottos Trail.'"
+ "at": "2026-12-24T10:03:56+00:00",
+ "rejected": "The text states the park contains 'approximately eleven miles' of the Ice Age Trail, while the source text specifies '13.7 miles' for the Ice Age National Scenic Trail."
 }

@@ -1,5 +1,17 @@
 # REVIEW-53.md
 
+## Baker Creek State Park (`scbakercreek`)
+
+**Story** (34 words): Baker Creek State Park is located in South Carolina, USA, adjacent to Lake Thurmond near the town of McCormick. The park sits on land leased in 1967 from the US Army Corps of Engineers.
+
+**Why it matters** (20 words): The park is home to a nature trail where wildlife such as deer, waterfowl and wild turkeys can be observed.
+
+## Caesars Head State Park (`sccaesarshead`)
+
+**Story** (39 words): Caesars Head State Park is a park in northern Greenville County, South Carolina, that borders Transylvania County, North Carolina. The park features a high granitic gneiss outcrop on the Blue Ridge Escarpment, offering panoramic views of the mountain country.
+
+**Why it matters** (33 words): The park is part of the Mountain Bridge Wilderness Area and serves as a seasonal home for thousands of migrating hawks each autumn. It also shelters wildlife including the federally endangered green salamander.
+
 ## Cheraw State Park (`sccheraw`)
 
 **Story** (52 words): Cheraw State Park is located in the northeast corner of the U.S. state of South Carolina. It is the oldest State Park in the South Carolina Park System and the largest originating from the Civilian Conservation Corps. This large park is best known for its championship 18-hole golf course and Lake Juniper.
@@ -77,16 +89,4 @@
 **Story** (40 words): Oconee State Park is located in the Blue Ridge Mountain region of South Carolina. This 1165-acre park was created by the Civilian Conservation Corps in the 1930s. It features cabins, camping, two small lakes, and eight nature and hiking trails.
 
 **Why it matters** (25 words): The southern end of the Foothills Trail and the western end of the Oconee Passage of the Palmetto Trail are located in Oconee State Park.
-
-## Paris Mountain State Park (`scparismountain`)
-
-**Story** (48 words): Paris Mountain State Park is located in the U.S. state of South Carolina, five miles north of Greenville. The mountain is a monadnock that rises over 2,000 feet in the Piedmont region of the United States. Animal life on the mountain consists mostly of possums, foxes, and snakes.
-
-**Why it matters** (25 words): The Piedmont region, which means foot of the mountain, covers a third of South Carolina and contains several other monadnocks in addition to Paris Mountain.
-
-## Poinsett State Park (`scpoinsett`)
-
-**Story** (50 words): Poinsett State Park is located in Sumter County, South Carolina. Sumter County bought 1,000 acres of this land in the early 1930s and donated it to the South Carolina Forestry Commission to create the second state park established in South Carolina. The park contains mountain laurels draped with Spanish moss.
-
-**Why it matters** (34 words): The park is best known for its botanical oddities, combining flora from the foothills of the Blue Ridge Mountains, the Piedmont region of Upstate South Carolina, the xeric Sandhills, and the Atlantic coastal plain.
 

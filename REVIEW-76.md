@@ -1,5 +1,17 @@
 # REVIEW-76.md
 
+## Tasmanian Wilderness World Heritage Area (`whtasmania`)
+
+**Story** (36 words): The Tasmanian Wilderness World Heritage Area is located in Tasmania, Australia. Covering 15,800 km2, it is one of the largest conservation areas in Australia and one of the last expanses of temperate wilderness in the world.
+
+**Why it matters** (22 words): It is home to unique fauna like the Tasmanian devil and includes extensive temperate rainforests, supporting high plant diversity and ancient species.
+
+## Tikal National Park (`whtikal`)
+
+**Story** (48 words): Tikal National Park covers 570 square kilometers of tropical forests, savannas, and wetlands in northern Guatemala. Established in 1955 as Guatemala's first protected area, it features ancient Mayan ruins alongside trees like the gigantic kapok tree. Animals such as Geoffroy's spider monkeys, toucans, and ocellated turkeys live there.
+
+**Why it matters** (32 words): The park is part of the Maya Biosphere Reserve, which protects the largest area of American tropical forest remaining north of the Amazon. It shelters wildlife populations including jaguars, ocelots, and pumas.
+
 ## Torres del Paine National Park (`whtorres`)
 
 **Story** (45 words): Torres del Paine National Park is a national park encompassing mountains, glaciers, lakes, and rivers in southern Chilean Patagonia. Established as a national park in 1959, it features the Cordillera del Paine group of mountains and granite peaks that rise 2,500 metres above sea level.
@@ -77,16 +89,4 @@
 **Story** (32 words): Buckhorn State Park is a 6,990-acre Wisconsin state park southeast of Necedah. It occupies a peninsula on Castle Rock Lake, a reservoir formed at the confluence of the Wisconsin and Yellow rivers.
 
 **Why it matters** (36 words): A portion of the park is preserved as Buckhorn Barrens, part of the Wisconsin State Natural Areas Program. Land purchases made between 1974 and 2009 aim to allow the land to return to a natural state.
-
-## Chippewa Moraine State Recreation Area (`wichippewamoraine`)
-
-**Story** (23 words): Chippewa Moraine State Recreation Area is located in northwestern Chippewa County, Wisconsin, United States. It preserves numerous glacial landforms and is largely undeveloped.
-
-**Why it matters** (29 words): The abundance and quality of its geological features led to its inclusion in the Ice Age National Scientific Reserve. The Ice Age National Scenic Trail passes through the park.
-
-## Copper Falls State Park (`wicopperfalls`)
-
-**Story** (41 words): Copper Falls State Park is a state park in Ashland County, Wisconsin, United States. Created in 1929, it contains a section of the Bad River and its tributary the Tylers Forks, which flow through a gorge and drop over several waterfalls.
-
-**Why it matters** (23 words): The park includes a portion of the North Country National Scenic Trail and offers trout fishing on the Bad River and Tylers Forks.
 

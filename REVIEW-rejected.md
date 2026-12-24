@@ -30,11 +30,11 @@ Story: Chino Hills State Park spans 14,102 acres in California, in the United St
 
 Why: The park is a critical link in the Chino-Puente Hills wildlife corridor. It serves as a major botanical habitat reserve and a vital refuge for resident and migrating wildlife.
 
-## Red Rock Canyon State Park (`caredrockcanyon`) - matters has 77 characters (the place check needs 80 to 520)
+## Red Rock Canyon State Park (`caredrockcanyon`) - names not in the research text: States, United
 
-Story: Red Rock Canyon State Park is located in Kern County, California, USA. It is one of the places known as Red Rock Canyon.
+Story: Red Rock Canyon State Park is located in Kern County, California, in the United States. It is a state park that shares its name with Red Rock Canyon.
 
-Why: The region includes records of species such as elk and the mountain bluebird.
+Why: The park is mentioned alongside various other canyons and protected locations across the United States.
 
 ## Sleeping Giant State Park (`ctsleepinggiant`) - names not in the research text: States, United
 
@@ -80,9 +80,9 @@ Why: Honeymoon Island supports a healthy gopher tortoise population, one of Flor
 
 ## Little Ocmulgee State Park (`galittleocmulgee`) - names not in the research text: States, United
 
-Story: Little Ocmulgee State Park is a 1,360-acre Georgia state park located in the United States, north of McRae-Helena on the Little Ocmulgee River. It features a 256-acre lake with beach and the Oak Ridge Trail.
+Story: Little Ocmulgee State Park is a 1,360-acre Georgia state park located in the United States. Part of the park was initially built by the Civilian Conservation Corps during the Great Depression. It includes a 256-acre lake with a beach and the Oak Ridge Trail.
 
-Why: The park includes a nature trail allowing visitors to see native wildlife and plants.
+Why: The park includes the Oak Ridge Trail, allowing visitors to see native wildlife and plants.
 
 ## Panola Mountain State Park (`gapanolamountain`) - names not in the research text: States, United
 
@@ -110,9 +110,9 @@ Why: The park is home to the oopu alamo o, an endemic Hawaiian species of goby f
 
 ## Ha'ena State Park (`hihaena`) - names not in the research text: Kaua'i
 
-Story: Ha'ena State Park is a state park on the north shore of the Hawaiian island of Kaua'i. The 230-acre park provides access to beaches, trails, and ancient Hawaiian sites including sea caves estimated to be more than 4,000 years old. It is often called the end of the road and marks the endpoint of the Kuhio Highway.
+Story: Ha'ena State Park is a state park on the north shore of the Hawaiian island of Kaua'i. Covering 230 acres, the park provides access to beaches, trails, and ancient Hawaiian sites including sea caves estimated to be more than 4,000 years old.
 
-Why: The park provides the Kalalau Trail trailhead, which is the only land access to Nā Pali Coast State Park. It is also an example of a destination management state park that is environmentally, culturally, or historically unique.
+Why: The park provides access to the Kalalau Trail trailhead, which is an 11-mile footpath that serves as the only land access to Na Pali Coast State Park.
 
 ## Makena State Park (`himakena`) - matters has 58 characters (the place check needs 80 to 520)
 
@@ -150,11 +150,11 @@ Story: Edward R. Madigan State Fish and Wildlife Area is a 974-acre conservation
 
 Why: The conservation area contains groves of white oak and hickory typical of central Illinois, and its bottomlands hold one of the state's largest American sycamore trees.
 
-## Fox Ridge State Park (`ilfoxridge`) - matters has 37 characters (the place check needs 80 to 520)
+## Fox Ridge State Park (`ilfoxridge`) - matters has 49 characters (the place check needs 80 to 520)
 
-Story: Fox Ridge State Park is an Illinois state park on 2,064 acres in Coles County, United States. The State of Illinois took over ownership of the park sometime in the 1930s.
+Story: Fox Ridge State Park is an Illinois state park on 2,064 acres in Coles County, Illinois, United States. The State of Illinois took over ownership of the park sometime in the 1930s.
 
-Why: The park is located in Illinois, USA.
+Why: Fox Ridge State Park is located in Illinois, USA.
 
 ## Illini State Park (`ilillini`) - matters has 37 characters (the place check needs 80 to 520)
 
@@ -402,17 +402,17 @@ Story: Beaver Lake State Park is a public recreation area in Logan County, North
 
 Why: The park honors the early settlers who lived on the shores of Beaver Lake and features a stone monument memorializing work done by laborers in the 1930s.
 
-## Fort Abraham Lincoln State Park (`ndfortabrahamlinco`) - matters has 41 words (limit 40)
+## Fort Abraham Lincoln State Park (`ndfortabrahamlinco`) - matters has 42 words (limit 40)
 
-Story: Fort Abraham Lincoln State Park is a North Dakota state park located 7 miles south of Mandan. The park is home to the replica Mandan On-A-Slant Indian Village and reconstructed military buildings including the Custer House. President Theodore Roosevelt signed the deed to the original fort's land over to the state in 1907.
+Story: Fort Abraham Lincoln State Park is a North Dakota state park located 7 miles south of Mandan, North Dakota, United States. President Theodore Roosevelt signed the deed to the original fort's land over to the state in 1907. The park is home to the replica Mandan On-A-Slant Indian Village and reconstructed military buildings including the Custer House.
 
-Why: The Mandan tribe established a village at the confluence of the Missouri and Heart Rivers in about 1575. The park also hosts the Five Nations Art Gallery, showcasing regional Native American art from the five federally recognized tribes in North Dakota.
+Why: The Mandan Indian tribe established a village at the confluence of the Missouri and Heart Rivers in about 1575. The park's historical museum and interpretive tours preserve the culture and history of On-A-Slant Village, Fort Abraham Lincoln, and Fort Lincoln State Park.
 
 ## Fort Robinson State Park (`nefortrobinson`) - numbers not in the research text: 19
 
-Story: Fort Robinson State Park is located in the Pine Ridge region of northwest Nebraska and covers 22,000 acres. It is a public recreation and historic preservation area that includes the former U.S. Army fort established in the 19th century.
+Story: Fort Robinson State Park is a 22,000-acre public recreation and historic preservation area located in the Pine Ridge region of northwest Nebraska. It includes a former U.S. Army fort established in the 19th century. Animals such as the Pronghorn and the Little Brown Bat live in the region.
 
-Why: The park preserves historic military sites and buildings while serving as a home to various local plant and animal species such as the pronghorn, little brown bat, and bull pine.
+Why: The park shelters various native species such as the Brown-belted Bumble Bee, which feeds on Hoary vervain, and preserves important historic structures.
 
 ## Monadnock State Park (`nhmonadnock`) - matters has 68 characters (the place check needs 80 to 520)
 
@@ -779,6 +779,12 @@ Why: The mountain range is a known habitat for Siberian tigers, Asian black bear
 Story: Defensores del Chaco National Park is the largest protected area in Paraguay. Created on 6 August 1975, it covers an area of 720,000 ha over a vast plain. The park is home to white quebracho, palo santo, samuù, low forests, thorn bushes, and various species of cactus.
 
 Why: The park covers a unique geological formation in the Chaco called Cerro León, which is about 40 km in diameter and made of a succession of hills. It provides an excellent area for large mammals such as the jaguar, puma, and Chacoan peccary.
+
+## Syrian Steppe and Palmyra (`xsyria`) - story has 63 words (limit 60)
+
+Story: The Syrian steppe and Palmyra lies in Syria, featuring an ancient city and an expanded hinterland of settlements, farms, and forts known as Palmyrena or Palmyrene. The city is located in an oasis surrounded by palms, with two mountain ranges overlooking it. The desert region is a 700 to 900 meter high flat, stony semi-desert consisting of limestone bedrock covered with chert gravel.
+
+Why: The Syrian steppe and Palmyra is part of a desert region covering about 500,000 square kilometers of West Asia, including parts of northern Saudi Arabia, eastern Jordan, southern Syria, and western Iraq.
 
 ## Cabo Polonio National Park (`xuruguay`) - matters has 42 words (limit 40)
 

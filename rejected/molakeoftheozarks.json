@@ -8,8 +8,8 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 1901,
-  "candidatesTokenCount": 62,
-  "totalTokenCount": 1963,
+  "candidatesTokenCount": 56,
+  "totalTokenCount": 1957,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -18,6 +18,6 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T21:28:37+00:00",
+ "at": "2026-12-24T10:50:24+00:00",
  "rejected": "story has 58 characters (the place check needs 120 to 620)"
 }

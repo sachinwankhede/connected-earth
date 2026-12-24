@@ -1,5 +1,17 @@
 # REVIEW-50.md
 
+## Robbers Cave State Park (`okrobberscavestate`)
+
+**Story** (49 words): Robbers Cave State Park is a state park located in the scenic, hilly woodlands of the Sans Bois Mountains of southeast Oklahoma. The park and adjoining wildlife management area covers more than 8,000 acres and includes three lakes. It is historically notable as a former hideout for infamous outlaws.
+
+**Why it matters** (35 words): The park encompasses three lakes created by dams built on Fourche Maline Creek, a tributary of Poteau River. It offers visitors acres of discovery and enjoyment including trout fishing in season, boating, and hiking trails.
+
+## Western Hills Guest Ranch/sequoya Sp State Resort (`okwesternhillsgues`)
+
+**Story** (27 words): Western Hills Guest Ranch/sequoya Sp State Resort is located in Oklahoma, USA. This place is home to animals such as the white-tailed deer, raccoon, and Virginia opossum.
+
+**Why it matters** (17 words): It shelters various recorded species including the Carolina chickadee and red-bellied woodpecker, contributing to local biotic interactions.
+
 ## Wister State Park (`okwister`)
 
 **Story** (23 words): Wister State Park is located in Oklahoma, USA. It is home to species such as the Canada goose, Northern Cardinal, and Eastern cottontail.
@@ -77,16 +89,4 @@
 **Story** (31 words): Evansburg State Park covers 3,349 acres in Montgomery County, Pennsylvania in the United States. Established in 1979, the park features a variety of habitats including forests, meadows, old fields, and farmlands.
 
 **Why it matters** (25 words): Evansburg State Park was established to protect the rural qualities of the area and to provide outdoor recreational opportunities for the people of southeastern Pennsylvania.
-
-## French Creek State Park (`pafrenchcreek`)
-
-**Story** (48 words): French Creek State Park is a 7,730-acre Pennsylvania state park located in northern Chester County and southern Berks County along French Creek. It is located in the Hopewell Big Woods and features extensive forests, hiking and equestrian trails, and two lakes named Hopewell Lake and Scotts Run Lake.
-
-**Why it matters** (29 words): The park is located in the Hopewell Big Woods and is home to second growth forests made up of a mixture of oak, maple and other mostly hardwood trees.
-
-## Hickory Run State Park (`pahickoryrun`)
-
-**Story** (47 words): Hickory Run State Park is a 15,990-acre Pennsylvania state park spread across the Pocono Mountains. Its most notable feature is the huge boulder field located in the northeast corner of the park. The park also contains 44 miles of trails that offer a variety of hiking experiences.
-
-**Why it matters** (32 words): The Hickory Run boulder field is the largest of its kind in the Appalachian region. Some boulders have been exposed at the near surface for about 600,000 years, surviving multiple glacial-interglacial cycles.
 

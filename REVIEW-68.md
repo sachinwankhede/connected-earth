@@ -1,5 +1,17 @@
 # REVIEW-68.md
 
+## Upper Souris National Wildlife Refuge (`usuppersourisnationalwil`)
+
+**Story** (28 words): Upper Souris National Wildlife Refuge is located in North Dakota, USA. Established in 1935, the refuge covers 32,092 acres and straddles 35 miles of the Souris River valley.
+
+**Why it matters** (27 words): The American Bird Conservancy has designated the refuge as a Globally Important Bird Area, and Lake Darling is designated as critical habitat for the endangered piping plover.
+
+## Uwharrie National Forest (`usuwharrienationalforest`)
+
+**Story** (40 words): Uwharrie National Forest sits atop the ancient Uwharrie Mountains in south central North Carolina. Covering an area of 50,645 acres, it is the smallest of the four National Forests in North Carolina. The area includes the 5,025-acre Birkhead Mountains Wilderness.
+
+**Why it matters** (27 words): The forest lies within the Southeastern mixed forests ecoregion and supports mixed forests of pine and oak. Land was first purchased by the Federal government in 1931.
+
 ## Valentine National Wildlife Refuge (`usvalentinenationalwildl`)
 
 **Story** (48 words): Valentine National Wildlife Refuge is located in the U.S. state of Nebraska and includes 19,131 acres. Numerous lakes and ponds are located on the refuge, fed by underground seeps and springs. Coyote, blanding's turtle, prairie grouse, white-tailed and Mule deer are commonly found by visitors in this refuge.
@@ -62,9 +74,9 @@
 
 ## Antelope Island State Park (`utantelopeisland`)
 
-**Story** (42 words): Antelope Island State Park is located in Utah, USA, and is protected as the largest of ten islands within the Great Salt Lake. Covering an area of 42 square miles, it is home to populations of pronghorn, bighorn sheep, and American bison.
+**Story** (38 words): Antelope Island State Park is the largest of ten islands located within the Great Salt Lake in Utah, covering an area of 42 square miles. It holds populations of pronghorn, bighorn sheep, American bison, and millions of waterfowl.
 
-**Why it matters** (35 words): The Antelope Island bison herd has proven to be a valuable genetic pool for bison breeding and conservation purposes, remaining one of the largest and oldest publicly owned American bison herds in the United States.
+**Why it matters** (19 words): The Antelope Island bison herd has proven to be a valuable genetic pool for bison breeding and conservation purposes.
 
 ## Coral Pink Sand Dunes State Park (`utcoralpinksanddun`)
 
@@ -77,16 +89,4 @@
 **Story** (42 words): Dead Horse Point State Park is located in San Juan County, Utah in the United States, featuring a dramatic overlook of the Colorado River and Canyonlands National Park. Opening to the public in 1959, the park covers 5,362 acres of high desert.
 
 **Why it matters** (30 words): The plants and animals of the park have adapted to a land of scarce water and extreme temperatures, growing slowly and featuring small leaves with waxy coatings to reduce evaporation.
-
-## Deer Creek State Park (`utdeercreek`)
-
-**Story** (44 words): Deer Creek State Park features the large Deer Creek Dam and Reservoir in western Wasatch County, Utah, United States. Established as a state park in 1971, the 3,260-acre park is located near the town of Charleston in the southwest corner of the Heber Valley.
-
-**Why it matters** (27 words): Deer Creek Reservoir became a significant part of the Provo River Project after being approved by the United States Congress in 1935 to help alleviate water shortages.
-
-## East Canyon State Park (`uteastcanyon`)
-
-**Story** (39 words): East Canyon State Park is a state park of Utah, United States, featuring a 680-acre reservoir. The park is located northeast of Salt Lake City in Morgan County, Utah, in a narrow-walled canyon at an elevation of 5,700 feet.
-
-**Why it matters** (23 words): The reservoir is fed by East Canyon Creek and is part of the Weber Basin Project. It was constructed between 1964 and 1966.
 

@@ -72,6 +72,12 @@
 
 **Why it matters** (22 words): The section of the Midstate Trail traversing the summit of the mountain is one of the only remaining old-growth forests in Massachusetts.
 
+## Wells State Park (`mawells`)
+
+**Story** (22 words): Wells State Park is located in Massachusetts, USA, and refers to Wells State Park in Massachusetts and Wells State Park in Michigan.
+
+**Why it matters** (17 words): It is associated with species occurrence records from GBIF within about 1.5 km of the park location.
+
 ## Wompatuck State Park (`mawompatuck`)
 
 **Story** (34 words): Wompatuck State Park is located in Massachusetts, in the United States. It is a public recreation area of about 3,500 acres in size and is noted for free spring water at Mt. Blue Spring.
@@ -83,10 +89,4 @@
 **Story** (48 words): Calvert Cliffs State Park is a Maryland state park in Lusby, Calvert County, Maryland, known for the abundance of mainly Middle Miocene fossils found on the shoreline. It protects a portion of cliffs extending along the Chesapeake Bay. The park features marked hiking trails and a sandy beach.
 
 **Why it matters** (33 words): The park provides accessible strata that document a minor mass extinction event known as the Middle Miocene disruption. It is rich in biodiversity and is home to numerous species of plants and animals.
-
-## Deep Creek Lake Nrma (`mddeepcreeklakenrm`)
-
-**Story** (21 words): Deep Creek Lake Nrma is located in Maryland, USA. Animals such as the black bear, timber rattlesnake, and mallard live here.
-
-**Why it matters** (14 words): The park supports a local species community including the black bear and whitetailed deer.
 

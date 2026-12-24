@@ -1,5 +1,17 @@
 # REVIEW-62.md
 
+## Gifford Pinchot National Forest (`usgiffordpinchotnational`)
+
+**Story** (41 words): Gifford Pinchot National Forest is located in southern Washington, extending 116 km along the western slopes of the Cascade Range. It includes broad old-growth forests, high mountain meadows, several glaciers, and numerous volcanic peaks, with an area of 1.32 million acres.
+
+**Why it matters** (36 words): The forest is the native habitat for several threatened species, including the spotted owl, bull trout, chinook salmon, coho salmon, and steelhead. It is also home to large predators such as black bears and mountain lions.
+
+## Gila National Forest (`usgilanationalforest`)
+
+**Story** (46 words): The Gila National Forest is a United States national forest in New Mexico established in 1905. It covers approximately 2,710,659 acres, making it the sixth largest national forest in the continental United States. The terrain ranges from rugged mountains and deep canyons to mesas and semi-desert.
+
+**Why it matters** (35 words): The forest is home to namesake wildlife including the Gila monster, Gila trout, Gila topminnow, and Gila woodpecker. Within its borders, the Gila Wilderness was established in 1924 as the United States first designated wilderness.
+
 ## Gila River Waterfowl Management Area (`usgilariverwaterfowlmana`)
 
 **Story** (26 words): The Gila River Waterfowl Management Area is located in Arizona, USA. It is home to many recorded species including the Mourning Dove, Coyote, and Great Egret.
@@ -77,16 +89,4 @@
 **Story** (41 words): Klamath Marsh National Wildlife Refuge is located in Oregon, USA, and was established in 1958. Originally designated as Klamath Forest National Wildlife Refuge, it primarily consists of 40,000 acres. During summer months, visitors can canoe in Wocus Bay for wildlife observation.
 
 **Why it matters** (32 words): This large natural marsh provides important nesting, feeding, and resting habitat for waterfowl, while surrounding meadowlands and pine forests support diverse wildlife including sandhill cranes, great gray owls, and Rocky Mountain elk.
-
-## Kofa National Wildlife Refuge (`uskofanationalwildlifere`)
-
-**Story** (46 words): The Kofa National Wildlife Refuge is located in Arizona in the southwestern United States. Established in 1939, it encompasses over 665,400 acres of the Yuma Desert region of the Sonoran Desert. The rugged area features the Kofa Mountains and provides a home for desert bighorn sheep.
-
-**Why it matters** (33 words): The refuge was created to protect desert bighorn sheep, which were in danger of extinction. Today, the bighorn sheep herd has increased substantially and provides animals for transplanting throughout Arizona and neighboring states.
-
-## Lake Chelan National Recreation Area (`uslakechelannationalrecr`)
-
-**Story** (56 words): Lake Chelan National Recreation Area is located in Washington, USA. It encompasses an area of 61,958 acres including the northern end of Lake Chelan and the surrounding area of the Stehekin Valley and the Stehekin River. The area is managed by the U.S. National Park Service as part of the North Cascades National Park Service Complex.
-
-**Why it matters** (30 words): The recreation area acts like a passageway for both humans and animals alike to the northern Cascade Mountains region. Lake Chelan reaches a 1,500-foot depth, and spans over 50 miles.
 

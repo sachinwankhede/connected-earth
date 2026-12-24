@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text states the park consists of the state-owned Smith River, but the source clarifies it is a virtual park and that little of the area is owned by the state."
+ ],
+ "reason": "The text incorrectly implies state ownership of the river itself as a park asset, whereas the source clarifies it is a 'virtual park' and that the state owns very little of the actual land or riverbed.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Smith River State Park is located in Montana in the United States. The park consists of the state-owned Smith River, a put-in access point called Camp Baker, boat camps on the shore, and an Eden Bridge take-out point. The Smith River is a 110-mile long river with spectacular mountain scenery.",
+ "matters": "The park protects the Smith River corridor through management agreements with government agencies and private landowners. The state implements a wild trout fishery management plan for the river.",
+ "id": "mtsmithriver",
+ "name": "Smith River State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4211,
+  "candidatesTokenCount": 92,
+  "totalTokenCount": 4303,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4211
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T11:03:36+00:00",
+ "rejected": "The text states the park consists of the state-owned Smith River, but the source clarifies it is a virtual park and that little of the area is owned by the state."
+}

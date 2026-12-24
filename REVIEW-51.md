@@ -1,5 +1,17 @@
 # REVIEW-51.md
 
+## French Creek State Park (`pafrenchcreek`)
+
+**Story** (48 words): French Creek State Park is a 7,730-acre Pennsylvania state park located in northern Chester County and southern Berks County along French Creek. It is located in the Hopewell Big Woods and features extensive forests, hiking and equestrian trails, and two lakes named Hopewell Lake and Scotts Run Lake.
+
+**Why it matters** (29 words): The park is located in the Hopewell Big Woods and is home to second growth forests made up of a mixture of oak, maple and other mostly hardwood trees.
+
+## Hickory Run State Park (`pahickoryrun`)
+
+**Story** (47 words): Hickory Run State Park is a 15,990-acre Pennsylvania state park spread across the Pocono Mountains. Its most notable feature is the huge boulder field located in the northeast corner of the park. The park also contains 44 miles of trails that offer a variety of hiking experiences.
+
+**Why it matters** (32 words): The Hickory Run boulder field is the largest of its kind in the Appalachian region. Some boulders have been exposed at the near surface for about 600,000 years, surviving multiple glacial-interglacial cycles.
+
 ## Laurel Ridge State Park (`palaurelridge`)
 
 **Story** (39 words): Laurel Ridge State Park is a 13,625-acre Pennsylvania state park with parcels in Cambria, Fayette, Somerset, and Westmoreland counties in the United States. Approved on July 10, 1967, the park lies on top of the Laurel Hill geologic formation.
@@ -77,16 +89,4 @@
 **Story** (42 words): Tobyhanna State Park is a Pennsylvania state park on 5,440 acres mostly in Coolbaugh Township, Monroe County, with a small portion in Dreher and Lehigh townships in Wayne County. The park includes the 170-acre Tobyhanna Lake and a portion of Tobyhanna Creek.
 
 **Why it matters** (19 words): The park lies immediately adjacent to Gouldsboro State Park, Pennsylvania State Game Lands 312, and State Game Land 127.
-
-## Missouri Tallgrass Prairie (`prairie`)
-
-**Story** (25 words): Missouri Tallgrass Prairie is located in Missouri, USA, at coordinates 37.5, -94.6. This grassland supports species such as bluestem, bison, deer, and the greater prairie-chicken.
-
-**Why it matters** (25 words): The tallgrass prairie ecosystem is home to diverse species like milkweed, voles, and badgers. Very little of the original tallgrass prairie remains across North America.
-
-## Beavertail State Park (`ribeavertail`)
-
-**Story** (39 words): Beavertail State Park is a public recreation area encompassing 153 acres at the southern end of Conanicut Island in Narragansett Bay, Rhode Island. The state created the state park in 1980 after the site was declared federal surplus land.
-
-**Why it matters** (20 words): The state park features a scenic shoreline that offers hiking, picnicking, and saltwater fishing, and seasonal nature programs are offered.
 

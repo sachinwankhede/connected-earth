@@ -1,5 +1,17 @@
 # REVIEW-61.md
 
+## Dinosaur National Monument (`usdinosaurnationalmonume`)
+
+**Story** (42 words): Dinosaur National Monument covers 210,844 acres in Colorado and Utah, encompassing the river canyons of the Green and Yampa. It was proclaimed a national monument in 1915 to protect its famous Dinosaur Quarry and contains over 800 paleontological sites with dinosaur fossils.
+
+**Why it matters** (27 words): The park preserves a wealth of natural history, including rock layers from the Jurassic Period containing ancient animal remains and sites used by the prehistoric Fremont culture.
+
+## Dixie National Forest (`usdixienationalforest`)
+
+**Story** (39 words): Dixie National Forest covers almost two million acres and stretches for about 170 miles across southern Utah. Established on September 25, 1905, it is the largest national forest in Utah and features high altitude forests, plateaus, and colorful canyons.
+
+**Why it matters** (30 words): It straddles the divide between the Great Basin and the Colorado River, providing habitats that range from sparse desert plants at lower elevations to aspen and conifers at higher elevations.
+
 ## Ebey's Landing National Historical Reserve (`usebeyslandingnationalhi`)
 
 **Story** (47 words): Ebey's Landing National Historical Reserve is a rural historic district on Whidbey Island in the Puget Sound, Washington, United States. Authorized on November 10, 1978, it spans 209.06 acres of federally owned property. The reserve preserves historic farms still under cultivation in the prairies of Whidbey Island.
@@ -77,16 +89,4 @@
 **Story** (49 words): George Washington National Forest was established on May 16, 1918, as the Shenandoah National Forest and was renamed on June 28, 1932. It is located in Virginia, West Virginia, USA, in the Appalachian Mountains. The black bear, white-tailed deer, bobcat, bald eagles, weasel, otter, and marten inhabit the forests.
 
 **Why it matters** (39 words): The mountainous terrain supports a variety of plant life, including over 50 species of trees and over 2,000 species of shrubs and herbaceous plants. The forests contain old-growth forests representing all of the major forest communities found within them.
-
-## Gifford Pinchot National Forest (`usgiffordpinchotnational`)
-
-**Story** (41 words): Gifford Pinchot National Forest is located in southern Washington, extending 116 km along the western slopes of the Cascade Range. It includes broad old-growth forests, high mountain meadows, several glaciers, and numerous volcanic peaks, with an area of 1.32 million acres.
-
-**Why it matters** (36 words): The forest is the native habitat for several threatened species, including the spotted owl, bull trout, chinook salmon, coho salmon, and steelhead. It is also home to large predators such as black bears and mountain lions.
-
-## Gila National Forest (`usgilanationalforest`)
-
-**Story** (46 words): The Gila National Forest is a United States national forest in New Mexico established in 1905. It covers approximately 2,710,659 acres, making it the sixth largest national forest in the continental United States. The terrain ranges from rugged mountains and deep canyons to mesas and semi-desert.
-
-**Why it matters** (35 words): The forest is home to namesake wildlife including the Gila monster, Gila trout, Gila topminnow, and Gila woodpecker. Within its borders, the Gila Wilderness was established in 1924 as the United States first designated wilderness.
 

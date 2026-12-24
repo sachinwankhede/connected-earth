@@ -1,5 +1,17 @@
 # REVIEW-57.md
 
+## Pedernales Falls State Park (`txpedernalesfalls`)
+
+**Story** (55 words): Pedernales Falls State Park is a 5,211.7 acres state park situated along the banks of the Pedernales River in Blanco County, Texas, United States. Opened in 1971, the park occupies an area that was previously a working ranch known as the Circle Bar Ranch. The river limestone at Pedernales Falls is 300 million years old.
+
+**Why it matters** (26 words): Wildlife in the park is typical of the Texas Hill Country. Many types of birds, including the endangered golden-cheeked warbler, can be found in the summer.
+
+## Powderhorn State Park (`txpowderhorn`)
+
+**Story** (24 words): Powderhorn State Park is located in Texas, USA. It is home to species such as the American beauty-berry, Live oak, Northern Cardinal, and Coyote.
+
+**Why it matters** (22 words): The area supports various animals and plants including the Eastern cottontail, which is eaten by predators like the Coyote and Turkey vulture.
+
 ## Ray Roberts Lake State Park (`txrayrobertslake`)
 
 **Story** (41 words): Ray Roberts Lake State Park covers 3,777 acres in Denton County, Texas, United States near Pilot Point. Humans have inhabited the Isle du Bois region for over 11,000 years. Mammals in the park include white-tailed deer, common raccoon, and eastern cottontail.
@@ -77,16 +89,4 @@
 **Story** (48 words): Assateague Island National Seashore is located on the East Coast along the Atlantic Ocean in Maryland and Virginia. It encompasses a 37-mile-long barrier island and 41,346 acres of land and water. The island is shaped by stormy seas and gentle winds along the coast of the Delmarva Peninsula.
 
 **Why it matters** (37 words): Assateague Island is the largest natural barrier island ecosystem in the Middle Atlantic states region that remains predominantly unaffected by human development. The park aims to preserve and protect unique coastal resources and the natural ecosystem conditions.
-
-## Baca National Wildlife Refuge (`usbacanationalwildlifere`)
-
-**Story** (46 words): The Baca National Wildlife Refuge is a 78,697-acre United States National Wildlife Refuge located in southern Colorado in the San Luis Valley. Authorized in 2000 and established in 2003, it consists of rangeland and riparian wetlands with streams like Crestone Creek inhabited by native fish species.
-
-**Why it matters** (35 words): The refuge forms part of a complex of wetlands in the San Luis Valley and is within the Sangre de Cristo National Heritage Area. It provides habitat for native fish, waterfowl, and many bird species.
-
-## Bald Knob National Wildlife Refuge (`usbaldknobnationalwildli`)
-
-**Story** (44 words): The Bald Knob National Wildlife Refuge is located in White County, Arkansas about two miles south of the town of Bald Knob, covering 15,022 acres. Established in 1993, the wildlife refuge features large numbers of migratory waterfowl and bald eagles during the winter months.
-
-**Why it matters** (30 words): The wildlife refuge provides a protected habitat for migratory waterfowl, other birds, and endangered species, and it is part of the most important wintering area for ducks in North America.
 

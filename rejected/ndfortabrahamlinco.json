@@ -1,6 +1,6 @@
 {
- "story": "Fort Abraham Lincoln State Park is a North Dakota state park located 7 miles south of Mandan. The park is home to the replica Mandan On-A-Slant Indian Village and reconstructed military buildings including the Custer House. President Theodore Roosevelt signed the deed to the original fort's land over to the state in 1907.",
- "matters": "The Mandan tribe established a village at the confluence of the Missouri and Heart Rivers in about 1575. The park also hosts the Five Nations Art Gallery, showcasing regional Native American art from the five federally recognized tribes in North Dakota.",
+ "story": "Fort Abraham Lincoln State Park is a North Dakota state park located 7 miles south of Mandan, North Dakota, United States. President Theodore Roosevelt signed the deed to the original fort's land over to the state in 1907. The park is home to the replica Mandan On-A-Slant Indian Village and reconstructed military buildings including the Custer House.",
+ "matters": "The Mandan Indian tribe established a village at the confluence of the Missouri and Heart Rivers in about 1575. The park's historical museum and interpretive tours preserve the culture and history of On-A-Slant Village, Fort Abraham Lincoln, and Fort Lincoln State Park.",
  "article": "Fort Abraham Lincoln",
  "id": "ndfortabrahamlinco",
  "name": "Fort Abraham Lincoln State Park",
@@ -8,16 +8,23 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 4207,
-  "candidatesTokenCount": 136,
-  "totalTokenCount": 4343,
+  "candidatesTokenCount": 145,
+  "totalTokenCount": 4352,
+  "cachedContentTokenCount": 2249,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
     "tokenCount": 4207
    }
   ],
+  "cacheTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2249
+   }
+  ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T21:30:22+00:00",
- "rejected": "matters has 41 words (limit 40)"
+ "at": "2026-12-24T10:56:37+00:00",
+ "rejected": "matters has 42 words (limit 40)"
 }

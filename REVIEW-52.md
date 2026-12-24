@@ -1,5 +1,17 @@
 # REVIEW-52.md
 
+## Missouri Tallgrass Prairie (`prairie`)
+
+**Story** (25 words): Missouri Tallgrass Prairie is located in Missouri, USA, at coordinates 37.5, -94.6. This grassland supports species such as bluestem, bison, deer, and the greater prairie-chicken.
+
+**Why it matters** (25 words): The tallgrass prairie ecosystem is home to diverse species like milkweed, voles, and badgers. Very little of the original tallgrass prairie remains across North America.
+
+## Beavertail State Park (`ribeavertail`)
+
+**Story** (39 words): Beavertail State Park is a public recreation area encompassing 153 acres at the southern end of Conanicut Island in Narragansett Bay, Rhode Island. The state created the state park in 1980 after the site was declared federal surplus land.
+
+**Why it matters** (20 words): The state park features a scenic shoreline that offers hiking, picnicking, and saltwater fishing, and seasonal nature programs are offered.
+
 ## Brenton Point State Park (`ribrentonpoint`)
 
 **Story** (53 words): Brenton Point State Park offers wide vistas of the Atlantic Ocean where it meets Narragansett Bay in Newport, Rhode Island. Occupying 89 acres at the southwestern tip of Aquidneck Island, the public recreation area was dedicated as a state park in 1974. Visitors can enjoy hiking paths and the annual Newport Kite Festival.
@@ -20,7 +32,7 @@
 
 ## Fisherman's (`rifishermans`)
 
-**Story** (45 words): Marconi, formerly called Fisherman's, is located in Marin County, California, United States on the northeast shore of Tomales Bay. Inhabitants of an old Native American settlement shipped seafood from here via railroad before the Marconi Wireless Company established a transpacific wireless telegraph station in 1913.
+**Story** (45 words): Marconi, formerly called Fisherman's, is an unincorporated community in Marin County, California, United States, located on the northeast shore of Tomales Bay. Inhabitants of an old Native American settlement shipped seafood from here via railroad before the Marconi Wireless Company bought the site in 1913.
 
 **Why it matters** (24 words): The California State Parks system took over the site in the 1980s and now operates it as the Marconi Conference Center State Historic Park.
 
@@ -77,16 +89,4 @@
 **Story** (41 words): Aiken State Park is a state park located near the town of Windsor in Aiken County, South Carolina. Built in 1934, it is one of the 16 original parks in South Carolina and features a boat ramp on the Edisto River.
 
 **Why it matters** (19 words): The park provides amenities like a boat ramp on the Edisto River and includes a 1.7 mile canoe trail.
-
-## Baker Creek State Park (`scbakercreek`)
-
-**Story** (34 words): Baker Creek State Park is located in South Carolina, USA, adjacent to Lake Thurmond near the town of McCormick. The park sits on land leased in 1967 from the US Army Corps of Engineers.
-
-**Why it matters** (20 words): The park is home to a nature trail where wildlife such as deer, waterfowl and wild turkeys can be observed.
-
-## Caesars Head State Park (`sccaesarshead`)
-
-**Story** (39 words): Caesars Head State Park is a park in northern Greenville County, South Carolina, that borders Transylvania County, North Carolina. The park features a high granitic gneiss outcrop on the Blue Ridge Escarpment, offering panoramic views of the mountain country.
-
-**Why it matters** (33 words): The park is part of the Mountain Bridge Wilderness Area and serves as a seasonal home for thousands of migrating hawks each autumn. It also shelters wildlife including the federally endangered green salamander.
 

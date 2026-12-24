@@ -1,5 +1,17 @@
 # REVIEW-55.md
 
+## Frozen Head State Park (`tnfrozenhead`)
+
+**Story** (36 words): Frozen Head State Park and Natural Area is located in Morgan County, Tennessee, in the southeastern United States. The park consists of approximately 24,000 acres, and its namesake mountain is the highest peak at 3,324 feet.
+
+**Why it matters** (28 words): The park allows a mature forest habitat to develop, featuring a mixed mesophytic forest in the lower elevations that gives way to an oak forest along mountain slopes.
+
+## Henry Horton State Park (`tnhenryhorton`)
+
+**Story** (49 words): Henry Horton State Park is a state park located near Chapel Hill, Tennessee, on the Duck River. Covering approximately 1000 acres, it was constructed in the 1960s on the estate of the former Governor of Tennessee Henry Horton. The park offers outdoor recreational activities and features four hiking trails.
+
+**Why it matters** (28 words): The park includes hiking trails that traverse habitats ranging from oak-hickory forest to cedar glades. It also features trails that follow the Duck River among second growth woods.
+
 ## Long Hunter State Park (`tnlonghunter`)
 
 **Story** (45 words): Long Hunter State Park is a state park located in Davidson County and Rutherford County, Tennessee, in the southeastern United States. It consists of approximately 2,600 acres and is mostly situated along the eastern shores of Percy Priest Lake. The park officially opened in 1978.
@@ -14,15 +26,15 @@
 
 ## Natchez Trace State Park (`tnnatcheztrace`)
 
-**Story** (50 words): Natchez Trace State Park is located in western Tennessee, in the United States, in Carroll, Henderson, and Benton counties. Built during the New Deal, it covers more than 48,000 acres and was named for the historic Natchez Trace woodland path. The park features wilderness trails, camping, horseback riding, and lakes.
+**Story** (56 words): Natchez Trace State Park is located in western Tennessee, in the United States, in Carroll, Henderson, and Benton counties. It covers more than 48,000 acres and was built during the New Deal on land bought from residents who could no longer farm due to erosion. The park features wilderness trails, camping, horseback riding, and waterfront activities.
 
-**Why it matters** (40 words): The park was built on land bought from residents who could no longer farm due to erosion. It gets its name from the historic Natchez Trace woodland path, an important wilderness trail during the late 18th and early 19th centuries.
+**Why it matters** (36 words): The park was named for the historic Natchez Trace woodland path, an important wilderness trail during the late 18th and early 19th centuries. A western spur of the trace ran through part of the modern-day park.
 
 ## Nathan Bedford Forrest State Park (`tnnathanbedfordfor`)
 
 **Story** (47 words): Nathan Bedford Forrest State Park is situated on the western shore of the Kentucky Lake impoundment of the Tennessee River in Benton County, Tennessee. Established in 1929, the park consists of 2,587 acres. It features Pilot Knob, which is one of the highest points in West Tennessee.
 
-**Why it matters** (33 words): The park encompasses part of Forrest's operational area during the 1864 Battle of Johnsonville. It also contains Pilot Knob and the Tennessee River Folklife Center, which interprets life in the lower Tennessee Valley.
+**Why it matters** (33 words): The park encompasses part of the operational area of the 1864 Battle of Johnsonville and features Pilot Knob, which offers a direct line of fire into the historical Federal fortifications across the river.
 
 ## Norris Dam State Park (`tnnorrisdam`)
 
@@ -77,16 +89,4 @@
 **Story** (33 words): Bastrop State Park is a state park located in Bastrop County, Texas, United States. Established in 1933, it covers 2,054 acres and is notable for its stands of loblolly pines and historic buildings.
 
 **Why it matters** (23 words): The park preserves stands of loblolly pines and is a certified site of the El Camino Real de los Tejas National Historic Trail.
-
-## Big Bend Ranch State Park (`txbigbendranch`)
-
-**Story** (58 words): Big Bend Ranch State Park is located on the Rio Grande in Brewster and Presidio counties, Texas, United States. It is a 311,000-acre state park and the largest state park in Texas, offering a rugged, remote, and scenic wilderness. The area contains Native American rock art sites with a history of indigenous presence dating back thousands of years.
-
-**Why it matters** (26 words): The park shares the Chihuahuan Desert ecosystem with adjacent Big Bend National Park and contains most of the existing populations of the federally threatened Hinckley oak.
-
-## Brazos Bend State Park (`txbrazosbend`)
-
-**Story** (42 words): Brazos Bend State Park is a 4,897-acre state park located along the Brazos River in Texas, United States. Opened in 1984, the park contains coastal prairie, bottomland forest, and wetlands. It is home to wildlife including a large population of American alligator.
-
-**Why it matters** (27 words): The park's recreational opportunities revolve around enjoyment of its diverse ecosystems and species. It is located along the northern vanguard areas of the Central Flyway migratory route.
 

@@ -1,11 +1,11 @@
 {
  "verdict": "flag",
  "problems": [
-  "The location of Fisherman's is described as Marin County, California, while the source file identifies it as Rhode Island, USA."
+  "The location of Fisherman's is identified as Rhode Island in the source text, but the story places it in California."
  ],
- "reason": "The texts provide geographical information that contradicts the provided source file.",
+ "reason": "The provided texts contain a major factual contradiction regarding the geographical location of the place compared to the source data.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Marconi, formerly called Fisherman's, is located in Marin County, California, United States on the northeast shore of Tomales Bay. Inhabitants of an old Native American settlement shipped seafood from here via railroad before the Marconi Wireless Company established a transpacific wireless telegraph station in 1913.",
+ "story": "Marconi, formerly called Fisherman's, is an unincorporated community in Marin County, California, United States, located on the northeast shore of Tomales Bay. Inhabitants of an old Native American settlement shipped seafood from here via railroad before the Marconi Wireless Company bought the site in 1913.",
  "matters": "The California State Parks system took over the site in the 1980s and now operates it as the Marconi Conference Center State Historic Park.",
  "id": "rifishermans",
  "name": "Fisherman's",
@@ -13,8 +13,8 @@
  "prompt": "judge-1",
  "tokens": {
   "promptTokenCount": 2099,
-  "candidatesTokenCount": 68,
-  "totalTokenCount": 2167,
+  "candidatesTokenCount": 75,
+  "totalTokenCount": 2174,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -23,6 +23,6 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T10:02:02+00:00",
- "rejected": "The location of Fisherman's is described as Marin County, California, while the source file identifies it as Rhode Island, USA."
+ "at": "2026-12-24T11:04:08+00:00",
+ "rejected": "The location of Fisherman's is identified as Rhode Island in the source text, but the story places it in California."
 }

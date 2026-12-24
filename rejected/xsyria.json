@@ -1,0 +1,23 @@
+{
+ "story": "The Syrian steppe and Palmyra lies in Syria, featuring an ancient city and an expanded hinterland of settlements, farms, and forts known as Palmyrena or Palmyrene. The city is located in an oasis surrounded by palms, with two mountain ranges overlooking it. The desert region is a 700 to 900 meter high flat, stony semi-desert consisting of limestone bedrock covered with chert gravel.",
+ "matters": "The Syrian steppe and Palmyra is part of a desert region covering about 500,000 square kilometers of West Asia, including parts of northern Saudi Arabia, eastern Jordan, southern Syria, and western Iraq.",
+ "article": "Palmyra",
+ "id": "xsyria",
+ "name": "Syrian Steppe and Palmyra",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 7140,
+  "candidatesTokenCount": 143,
+  "totalTokenCount": 7283,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7140
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T10:54:06+00:00",
+ "rejected": "story has 63 words (limit 60)"
+}

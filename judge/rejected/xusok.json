@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the greater prairie-chicken is 'threatened', but the source text does not classify it as such."
+ ],
+ "reason": "The source text describes the greater prairie-chicken as 'rare' or 'extirpated' in many areas and mentions its population decline, but it does not explicitly label the species as 'threatened' in the context of the preserve's conservation status.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The Joseph H. Williams Tallgrass Prairie Preserve is located in Osage County, Oklahoma near Pawhuska, Oklahoma. It is the largest protected tract of tallgrass prairie in the world, covering 39,650 acres owned by The Nature Conservancy and 6,000 acres leased. The preserve is home to prominent bison herds and grasses that can grow 10 feet tall.",
+ "matters": "The preserve protects part of the original tallgrass region of the Great Plains that stretched from Texas to Manitoba. It provides vital habitat for threatened greater prairie-chickens and endangered American burying beetles.",
+ "id": "xusok",
+ "name": "Joseph H. Williams Tallgrass Prairie Preserve",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6052,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 6158,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6052
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T11:07:04+00:00",
+ "rejected": "The text claims the greater prairie-chicken is 'threatened', but the source text does not classify it as such."
+}

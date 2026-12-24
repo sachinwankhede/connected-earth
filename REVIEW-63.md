@@ -1,5 +1,17 @@
 # REVIEW-63.md
 
+## Kofa National Wildlife Refuge (`uskofanationalwildlifere`)
+
+**Story** (46 words): The Kofa National Wildlife Refuge is located in Arizona in the southwestern United States. Established in 1939, it encompasses over 665,400 acres of the Yuma Desert region of the Sonoran Desert. The rugged area features the Kofa Mountains and provides a home for desert bighorn sheep.
+
+**Why it matters** (33 words): The refuge was created to protect desert bighorn sheep, which were in danger of extinction. Today, the bighorn sheep herd has increased substantially and provides animals for transplanting throughout Arizona and neighboring states.
+
+## Lake Chelan National Recreation Area (`uslakechelannationalrecr`)
+
+**Story** (56 words): Lake Chelan National Recreation Area is located in Washington, USA. It encompasses an area of 61,958 acres including the northern end of Lake Chelan and the surrounding area of the Stehekin Valley and the Stehekin River. The area is managed by the U.S. National Park Service as part of the North Cascades National Park Service Complex.
+
+**Why it matters** (30 words): The recreation area acts like a passageway for both humans and animals alike to the northern Cascade Mountains region. Lake Chelan reaches a 1,500-foot depth, and spans over 50 miles.
+
 ## Lake Meredith National Recreation Area (`uslakemeredithnationalre`)
 
 **Story** (37 words): Lake Meredith National Recreation Area is located in Texas, USA, about 30 miles north of Amarillo in the Texas Panhandle. Its main attraction is 10,000-acre Lake Meredith, a reservoir created by Sanford Dam on the Canadian River.
@@ -77,16 +89,4 @@
 **Story** (46 words): Mark Twain National Forest spans 29 counties in the southern half of Missouri and was established on September 11, 1939. President Franklin D. Roosevelt signed it into existence after extensive logging disappeared by the 1920s. It features Greer Spring, the largest spring on National Forest land.
 
 **Why it matters** (31 words): The forest represents 11% of all forested land in Missouri and is mostly within the Ozarks, an ancient landscape featuring large permanent springs, caves, rocky barren glades, and old volcanic mountains.
-
-## Maxwell National Wildlife Refuge (`usmaxwellnationalwildlif`)
-
-**Story** (35 words): The Maxwell National Wildlife Refuge is located in the high central plains of northeastern New Mexico and was established in 1965. Over 350 acres of the refuge are planted with wheat, corn, barley, and alfalfa.
-
-**Why it matters** (21 words): The refuge was established as a feeding and resting area for migratory birds. It provides food for resident and migratory wildlife.
-
-## Mendocino National Forest (`usmendocinonationalfores`)
-
-**Story** (36 words): The Mendocino National Forest is located in the Coastal Mountain Range in northwestern California and comprises 913,306 acres. It is the only national forest in the state of California without a major paved road entering it.
-
-**Why it matters** (32 words): Mendocino National Forest and Los Padres National Forest are the only two national forests in California to have tule elk, which were reintroduced to the Lake Pillsbury Basin in the late 1970s.
 

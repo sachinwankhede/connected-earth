@@ -1,0 +1,22 @@
+{
+ "story": "Natchez State Park is a public recreation area located in the U.S. state of Mississippi. The park features Natchez Lake, where the state record largemouth bass was caught in 1992.",
+ "matters": "The park provides a habitat for various animals and plants, including white-tailed deer, tufted titmouse, sweetgum, and water oak.",
+ "article": "Natchez State Park",
+ "id": "msnatchez",
+ "name": "Natchez State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1850,
+  "candidatesTokenCount": 83,
+  "totalTokenCount": 1933,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1850
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T10:56:21+00:00"
+}

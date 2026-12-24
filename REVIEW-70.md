@@ -1,5 +1,17 @@
 # REVIEW-70.md
 
+## Andy Guest/Shenandoah River State Park (`vaandyguestshenand`)
+
+**Story** (40 words): Shenandoah River State Park covers 1,619 acres along the South Fork Shenandoah River near the town of Bentonville, Virginia, United States. Established in 1994, it was named for Virginia Delegate Andy Guest, who was long a resident of the area.
+
+**Why it matters** (23 words): The park provides a natural habitat where animals such as the American black bear, white-tailed deer, and milk snake interact within the region.
+
+## Breaks Interstate Park (`vabreaksinterstate`)
+
+**Story** (37 words): Breaks Interstate Park is called the Grand Canyon of the South and is located partly in southeastern Kentucky and southwestern Virginia. Covering 4,500 acres, it features a five mile long canyon formed by the Russell Fork river.
+
+**Why it matters** (24 words): The park provides seasonal guided bus tours of areas where the Rocky Mountain elk was introduced as a replacement for the extinct Eastern elk.
+
 ## Caledon State Park (`vacaledon`)
 
 **Story** (31 words): Caledon State Park is a 2,587-acre state park located in King George, Virginia, established in 1659 as Caledon Plantation. A portion of the park is known as the Caledon Natural Area.
@@ -77,16 +89,4 @@
 **Story** (30 words): New River Trail State Park is located in southwest Virginia and spans 1,217 acres alongside a rail trail. Designated a National Recreation Trail, the linear park follows the New River.
 
 **Why it matters** (24 words): The park adjoins Mount Rogers National Recreation Area and features wildlife such as the North American river otter, white-tailed deer, and American black bear.
-
-## Occoneechee State Park (`vaocconeechee`)
-
-**Story** (41 words): Occoneechee State Park is a 2,698-acre state park located in Mecklenburg County near Clarksville, Virginia, along Buggs Island Lake. Its name reflects the Occaneechi Indians, who lived on an island in the Roanoke River near its confluence with the Dan River.
-
-**Why it matters** (22 words): The island where the Occaneechi Indians lived and traded from was flooded by the creation of the Kerr Lake reservoir in 1952.
-
-## Pocahontas State Park (`vapocahontas`)
-
-**Story** (41 words): Pocahontas State Park is located in Chesterfield County, Virginia, United States, not far from the state capital of Richmond. At 7,919 acres, it is Virginia's largest state park and was laid out by the Civilian Conservation Corps along the Swift Creek.
-
-**Why it matters** (36 words): The park is the site of the Civilian Conservation Corps Museum with exhibits about the work of the Civilian Conservation Corps in Virginia. Visitors can also enjoy mountain biking and fishing in the streams and lakes.
 

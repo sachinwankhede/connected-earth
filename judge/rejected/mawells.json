@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "Wells State Park in Michigan"
+ ],
+ "reason": "The source text identifies the location as Massachusetts, USA, and the coordinates provided do not correspond to a park in Michigan, making the claim about a Michigan park unsupported by the provided source.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Wells State Park is located in Massachusetts, USA, and refers to Wells State Park in Massachusetts and Wells State Park in Michigan.",
+ "matters": "It is associated with species occurrence records from GBIF within about 1.5 km of the park location.",
+ "id": "mawells",
+ "name": "Wells State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1507,
+  "candidatesTokenCount": 73,
+  "totalTokenCount": 1580,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1507
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T11:02:06+00:00",
+ "rejected": "Wells State Park in Michigan"
+}

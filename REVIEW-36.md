@@ -1,5 +1,11 @@
 # REVIEW-36.md
 
+## Wakonda State Park (`mowakonda`)
+
+**Story** (34 words): Wakonda State Park is a public recreation area covering 1,054 acres near La Grange in Lewis County, Missouri. Established in 1960, the park features water recreation on six small lakes created by open-pit mining.
+
+**Why it matters** (19 words): The park occupies one of the few remaining sand prairie areas found along the central and northern Mississippi River.
+
 ## Washington State Park (`mowashington`)
 
 **Story** (39 words): Washington State Park covers 2,157 acres in Washington County in the central eastern part of Missouri, on the eastern edge of the Ozarks. It is noted for its Native American rock carvings and finely crafted stonework from the 1930s.
@@ -78,15 +84,9 @@
 
 **Why it matters** (17 words): Alligators can be viewed in Alligator Lake. Visitors can enjoy boating, fishing, hunting, and a nature trail.
 
-## Paul B. Johnson State Park (`mspaulbjohnson`)
+## Natchez State Park (`msnatchez`)
 
-**Story** (30 words): Paul B. Johnson State Park is a public recreation area located in Mississippi, USA. Situated on rolling hills with southern yellow pines, oaks, and flowering dogwoods, it features Geiger Lake.
+**Story** (30 words): Natchez State Park is a public recreation area located in the U.S. state of Mississippi. The park features Natchez Lake, where the state record largemouth bass was caught in 1992.
 
-**Why it matters** (24 words): The park provides a 225-acre lake stocked with largemouth bass, bluegill, shellcracker, crappie, and channel catfish, and offers various recreational activities and camping facilities.
-
-## Percy Quin State Park (`mspercyquinn`)
-
-**Story** (38 words): Percy Quin State Park is located in Mississippi, USA. Work on the state park began in 1935 as one of the nine original state parks built in Mississippi by the Civilian Conservation Corps, and it surrounds Lake Tangipahoa.
-
-**Why it matters** (14 words): The park surrounds 490-acre Lake Tangipahoa, which is an impoundment of the Tangipahoa River.
+**Why it matters** (19 words): The park provides a habitat for various animals and plants, including white-tailed deer, tufted titmouse, sweetgum, and water oak.
 

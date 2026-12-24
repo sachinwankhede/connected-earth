@@ -1,5 +1,17 @@
 # REVIEW-59.md
 
+## Cape May National Wildlife Refuge (`uscapemaynationalwildlif`)
+
+**Story** (53 words): The Cape May National Wildlife Refuge is a protected area on the Cape May Peninsula in Cape May County, New Jersey. Established in January 1989, it has grown to more than 11,000 acres in size. Located in the Middle Atlantic coastal forests ecoregion, the cape provides habitat for large numbers of migratory birds.
+
+**Why it matters** (37 words): Cape May National Wildlife Refuge provides critical habitat to a wide variety of migratory birds and other wildlife. It is part of the National Wildlife Refuge System and managed by the United States Fish and Wildlife Service.
+
+## Cape Romain National Wildlife Refuge (`uscaperomainnationalwild`)
+
+**Story** (35 words): Cape Romain National Wildlife Refuge is a National Wildlife Refuge in southeastern South Carolina near Awendaw, covering 66,287 acres. Its lands and waters include water impoundments, creeks and bays, emergent salt marsh, and barrier islands.
+
+**Why it matters** (29 words): Established in 1932 as a haven for migratory birds, the refuge is managed for threatened and endangered species such as the loggerhead sea turtle, wood stork, and piping plover.
+
 ## Carlsbad Wildife Refuge (`uscarlsbadwildiferefuge`)
 
 **Story** (26 words): Carlsbad Wildife Refuge is located in New Mexico, USA. It is home to many species including the creosote bush, black-tailed jackrabbit, coyote, and western diamondback rattlesnake.
@@ -77,16 +89,4 @@
 **Story** (44 words): Chiricahua National Park is located in the Chiricahua Mountains of southeastern Arizona. Originally established as Chiricahua National Monument on April 18, 1924, it preserves extensive hoodoos, balancing rocks, and the Faraway Ranch. Just over 85% of the park is protected as the Chiricahua Wilderness.
 
 **Why it matters** (36 words): The park preserves the remains of an immense volcanic eruption that shook the region about 27 million years ago. It protects towering rock spires and balanced rocks while featuring ecosystems of meadows, forests, and rock formations.
-
-## C. J. Strike Wildlife Management Area (`uscjstrikewildlifemanage`)
-
-**Story** (25 words): C. J. Strike Wildlife Management Area is located in Idaho, USA. It provides a home for various animals including the pronghorn, mule deer, and coyote.
-
-**Why it matters** (21 words): The area supports diverse wildlife species such as the brown-belted bumble bee and mountain cottontail, which interact within the local ecosystem.
-
-## Coconino National Forest (`uscoconinonationalforest`)
-
-**Story** (54 words): The Coconino National Forest is a 1.856-million acre United States National Forest located in northern Arizona in the vicinity of Flagstaff. Originally established in 1898, the area was designated a U.S. National Forest on July 2, 1908. It contains diverse landscapes, including deserts, ponderosa pine forests, flatlands, mesas, alpine tundra, and ancient volcanic peaks.
-
-**Why it matters** (32 words): The forest contains all or parts of nine designated wilderness areas, including the Kachina Peaks Wilderness, and is located in the midst of the largest contiguous ponderosa pine forest in North America.
 

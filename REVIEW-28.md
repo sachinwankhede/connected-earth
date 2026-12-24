@@ -1,5 +1,11 @@
 # REVIEW-28.md
 
+## Tuckahoe Sp (`mdtuckahoesp`)
+
+**Story** (27 words): Tuckahoe Sp is located in Maryland, USA. Species found in the park include poisonivy, americanholly, asianbitterswe, americanbeech, sweetgum, pacificmistlet, northerncardin, carolinachicka, redwingedblack, americanbeaver, carolinawren, redbelliedwood, and easternratsnak.
+
+**Why it matters** (17 words): The species are the most often recorded in GBIF within about 2.0 km of the park location.
+
 ## Wolf Den Run Sp (`mdwolfdenrunsp`)
 
 **Story** (21 words): Wolf Den Run Sp is located in Maryland, USA. It is home to species such as the blackraspberry, whitetaileddee, and scarlettanager.
@@ -83,10 +89,4 @@
 **Story** (31 words): Lily Bay State Park occupies 924 acres in Maine, USA, on the shores of Moosehead Lake. Established in 1961, the state park was named for the wild lilies near its shores.
 
 **Why it matters** (15 words): The park is located on Moosehead Lake, which is the largest lake in New England.
-
-## Mount Blue State Park (`memountblue`)
-
-**Story** (48 words): Mount Blue State Park covers 7,489 acres in Maine, USA. The public recreation area includes acreage on the west shore of Webb Lake as well as Mount Blue and other peaks. The park is home to mammalian species including moose, squirrels, white-tailed deer, foxes, black bears and coyotes.
-
-**Why it matters** (25 words): The park is connected by road with the 10,555-acre Tumbledown Public Lands, and both are managed by the Maine Department of Agriculture, Conservation and Forestry.
 

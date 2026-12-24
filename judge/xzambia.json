@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, supported by the source material, and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "South Luangwa National Park covers 9,050 square kilometres in eastern Zambia in the valley of the Luangwa River. It was founded as a game reserve in 1938 and became a national park in 1972. The meandering Luangwa River and its lagoons support over 400 bird species and more than 60 mammal species.",
+ "matters": "The park spans two woodland savannah eco-regions and shares a lion conservation unit status with North Luangwa National Park. Its river and lagoons support abundant wildlife, including hippopotamuses whose dung fertilises the waters to sustain fish populations.",
+ "id": "xzambia",
+ "name": "South Luangwa National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5667,
+  "candidatesTokenCount": 36,
+  "totalTokenCount": 5703,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5667
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T11:08:23+00:00"
+}

@@ -1,5 +1,11 @@
 # REVIEW-30.md
 
+## Kal-Haven Trail Sesq. State Park (`mikalhaventrailses`)
+
+**Story** (27 words): Kal-Haven Trail Sesq. State Park is located in Michigan, USA. It features species such as swamp milkweed, poison sumac, American hemp, spotted cranesbill, buttonwillow, and pale bridewort.
+
+**Why it matters** (14 words): The park provides habitat recorded in GBIF for various species including birds and plants.
+
 ## Leelanau State Park (`mileelanau`)
 
 **Story** (37 words): Leelanau State Park is a public recreation area covering 1,550 acres on the Leelanau Peninsula in Leelanau County, Michigan. The state park encompasses the tip of the peninsula and is the home of the Grand Traverse Lighthouse.
@@ -83,10 +89,4 @@
 **Story** (55 words): Thompson's Harbor State Park is a remote and largely undeveloped public recreation area covering 5,109 acres in Presque Isle County, Michigan. It features seven point five miles of pristine shoreline, limestone cobble beaches, deep sand dunes, and a varying terrain of second growth forest. The park was designated a Michigan dark sky preserve in 2016.
 
 **Why it matters** (27 words): The park's flora and fauna include a large population of dwarf lake iris as well as more than one hundred bird species, coyotes, deer, and black bear.
-
-## Van Riper State Park (`mivanriper`)
-
-**Story** (43 words): Van Riper State Park is a public recreation area located in the Upper Peninsula of the U.S. state of Michigan, covering 1,100 acres. The state park features frontage along Lake Michigamme and the Peshekee River, and is named after Dr. Paul Van Riper.
-
-**Why it matters** (25 words): The state park provides habitat for numerous species such as the Moose, American black bear, and North American beaver, supporting a local network of wildlife.
 

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text regarding the location, purpose, and key species of the Nuratau-Kyzylkum Biosphere Reserve, and the language is appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The Nuratau-Kyzylkum Biosphere Reserve is located in Uzbekistan. It was established to conserve the biodiversity, landscapes, and cultural assets of the Nuratau Mountain Range and the adjacent Kyzylkum Desert. It is said to be the only place in the world where the endangered Severtsov wild sheep still roam in the wild.",
+ "matters": "The reserve protects the globally important biodiversity of the Nuratau Mountain Range and the adjacent Kyzylkum Desert. It shelters the endangered Severtsov wild sheep and a diverse spread of nut and fruit trees, including rare walnut.",
+ "id": "xuzb",
+ "name": "Nuratau-Kyzylkum Biosphere Reserve",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6143,
+  "candidatesTokenCount": 65,
+  "totalTokenCount": 6208,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6143
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T11:07:52+00:00"
+}

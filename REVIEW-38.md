@@ -1,5 +1,17 @@
 # REVIEW-38.md
 
+## Lewis and Clark Caverns State Park (`mtlewisandclarkcav`)
+
+**Story** (41 words): Lewis and Clark Caverns State Park covers 3,000 acres in Jefferson County, Montana. The public recreation and nature preservation area features limestone caverns that were dissolved by slightly acidic groundwater. These caves are home to roosting females of western big-eared bats.
+
+**Why it matters** (26 words): About 50 to 150 female western big-eared bats roost inside the caverns each year to have their pups. These bats eat thousands of insects every day.
+
+## Lone Pine State Park (`mtlonepine`)
+
+**Story** (48 words): Lone Pine State Park is a day-use state park covering 270 acres on the southwest side of Kalispell, Montana, United States. The original 162 acres were donated in 1941 by Ernest and Hazel White. It includes 7.5 miles of trails for hiking, mountain biking, snowshoeing, and horseback riding.
+
+**Why it matters** (21 words): The Whites stipulated that the land be developed for public use and to teach an appreciation for the benefits of conservation.
+
 ## Madison Buffalo Jump State Park (`mtmadisonbuffaloju`)
 
 **Story** (48 words): Madison Buffalo Jump State Park is a Montana state park located in the United States, spanning 638 acres. The park preserves a canyon cliff used by Native Americans as a buffalo jump for approximately 2000 years. Main geographic features remain largely unchanged since the days of the jumps.
@@ -44,9 +56,9 @@
 
 ## Smith River State Park (`mtsmithriver`)
 
-**Story** (56 words): Smith River State Park is located in Montana, in the United States. The park consists of the state-owned Smith River, a put-in access point called Camp Baker, boat camps on the shore, and the Eden Bridge take-out point. The Smith River is a 110-mile long river passing between the Big Belt Mountains and Little Belt Mountains.
+**Story** (50 words): Smith River State Park is located in Montana in the United States. The park consists of the state-owned Smith River, a put-in access point called Camp Baker, boat camps on the shore, and an Eden Bridge take-out point. The Smith River is a 110-mile long river with spectacular mountain scenery.
 
-**Why it matters** (27 words): The park protects the Smith River Corridor and features a wild trout fishery management plan. The river reaches a confluence with the Missouri River at Ulm, Montana.
+**Why it matters** (28 words): The park protects the Smith River corridor through management agreements with government agencies and private landowners. The state implements a wild trout fishery management plan for the river.
 
 ## Bushy Lake State Natural Area (`ncbushylake`)
 
@@ -77,16 +89,4 @@
 **Story** (46 words): Dismal Swamp State Park is a North Carolina state park located in Camden County, North Carolina, on the North Carolina/Virginia border. Created in 1974 and opened in 2008, it covers 14,432 acres of protected land. Blackberry and blueberry patches line the trails, attracting American black bears.
 
 **Why it matters** (22 words): The park provides a habitat for several rare species, including white cedars that support nesting black-throated green warblers and Hessel's hairstreak butterflies.
-
-## Elk Knob State Park (`ncelkknob`)
-
-**Story** (46 words): Elk Knob State Park covers 4,423 acres in Watauga County, North Carolina, in the United States. Opened in 2003, it protects Elk Knob, the third highest peak in Watauga County. The park provides a habitat for the American black bear, bobcat, white-tailed deer, and wild turkeys.
-
-**Why it matters** (38 words): It is home to the headwaters of the North Fork New River, a tributary of the New River, one of the oldest rivers in the world. The location atop an amphibolite peak supports rare plants and diverse species.
-
-## Eno River State Park (`ncenoriver`)
-
-**Story** (40 words): Eno River State Park covers 4,319 acres of Durham and Orange Counties in North Carolina, USA. Together with an adjoining city park, it preserves over 14 miles of the Eno River. It features hiking trails, canoe launches, and historic structures.
-
-**Why it matters** (29 words): Efforts to protect the area started after a reservoir was proposed in the river valley. The state approved the park in 1973 to preserve the river and surrounding lands.
 
