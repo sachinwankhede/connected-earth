@@ -1,6 +1,6 @@
 # Research file: Pine Mountain State Resort Park (kypinemountainstat)
 
-Retrieved 2026-11-13. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Kentucky, USA. Coordinates 36.7418, -83.718. Kind: Forest.
@@ -14,12 +14,12 @@ Kentucky, USA. Coordinates 36.7418, -83.718. Kind: Forest.
 
 **Current sources:** Wikipedia: Pine Mountain State Resort Park <https://en.wikipedia.org/wiki/Pine_Mountain_State_Resort_Park>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
 
-## 3. Species in the app (19)
-japanesewinebe (rubus phoenicolasius), indiancucumber (medeola virginiana), downyrattlesna (goodyera pubescens), stripedprinces (chimaphila maculata), lyreleafsage (salvia lyrata), tuliptree (liriodendron tulipifera), tuftedtitmouse (baeolophus bicolor), northerncardin (cardinalis cardinalis), bandedtussockm (halysidota tessellaris), halfblackbumbl (bombus vagans), whitefootedmou (peromyscus leucopus), americancrow (corvus brachyrhynchos), whitebreastedn (sitta carolinensis), easternyellowj (vespula maculifrons), timberrattlesn (crotalus horridus), sun (sunlight), rain (rainfall), soil (soil and nutrients), decomp (decomposer community)
+## 3. Species in the app (20)
+Japanese Wineberry (Rubus phoenicolasius), Downy Rattlesnake-plantain (Goodyera pubescens), Striped Prince's Pine (Chimaphila maculata), Lyre-leaf sage (Salvia lyrata), Tulip-tree (Liriodendron tulipifera), Tufted Titmouse (Baeolophus bicolor), Northern Cardinal (Cardinalis cardinalis), Banded Tussock Moth (Halysidota tessellaris), Half-black Bumble Bee (Bombus vagans), White-footed mouse (Peromyscus leucopus), American Crow (Corvus brachyrhynchos), White-breasted Nuthatch (Sitta carolinensis), Eastern Yellowjacket (Vespula maculifrons), Timber rattlesnake (Crotalus horridus), Partridgeberry (Mitchella repens), Sassafras (Sassafras albidum), American Holly (Ilex opaca), American angelica-tree (Aralia spinosa), White-tailed deer (Odocoileus virginianus), American black bear (Ursus americanus)
 
 ## 4. Wikipedia text
 ### Pine Mountain State Resort Park
-Source: <https://en.wikipedia.org/wiki/Pine_Mountain_State_Resort_Park> (CC BY-SA), retrieved 2026-11-13.
+Source: <https://en.wikipedia.org/wiki/Pine_Mountain_State_Resort_Park> (CC BY-SA), retrieved 2026-12-24. Revision 1362619102.
 
 Pine Mountain State Resort Park is a public recreation area located in Bell County, southeastern Kentucky, United States. Located on part of the Pine Mountain ridge in the Appalachians, the state park opened in 1924 as Kentucky's first state park. The park has hosted the annual Kentucky Mountain Laurel Festival since 1933. A portion of the park is legally dedicated as a nature preserve by the Office of Kentucky Nature Preserves.
 
@@ -33,32 +33,47 @@ During the 1930s, the people of Pineville, Kentucky decided to create a new tour
 Park offerings include a lodge, restaurant, 18-hole golf course, cottages built by the CCC in the 1930s and cabins built in the 1970s.
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-11-13. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
+| Japanese Wineberry -> Tufted Titmouse | gf | Baeolophus bicolor -> Rubus phoenicolasius | 0 record(s):  |
+| Tulip-tree -> Tufted Titmouse | g | Baeolophus bicolor -> Liriodendron tulipifera | 1 record(s): Baeolophus bicolor eats Liriodendron tulipifera |
+| Japanese Wineberry -> Northern Cardinal | gg | Cardinalis cardinalis -> Rubus phoenicolasius | 0 record(s):  |
+| Lyre-leaf sage -> Northern Cardinal | gf | Cardinalis cardinalis -> Salvia lyrata | 0 record(s):  |
+| Tulip-tree -> Northern Cardinal | g | Cardinalis cardinalis -> Liriodendron tulipifera | 1 record(s): Cardinalis cardinalis eats Liriodendron tulipifera |
+| Striped Prince's Pine -> Northern Cardinal | gf | Cardinalis cardinalis -> Chimaphila maculata | 0 record(s):  |
+| Japanese Wineberry -> Banded Tussock Moth | gg | Halysidota tessellaris -> Rubus phoenicolasius | 0 record(s):  |
+| Striped Prince's Pine -> Banded Tussock Moth | gf | Halysidota tessellaris -> Chimaphila maculata | 0 record(s):  |
+| Japanese Wineberry -> White-footed mouse | gf | Peromyscus leucopus -> Rubus phoenicolasius | 0 record(s):  |
+| Striped Prince's Pine -> White-footed mouse | gf | Peromyscus leucopus -> Chimaphila maculata | 0 record(s):  |
+| Japanese Wineberry -> Half-black Bumble Bee | gg | Bombus vagans -> Rubus phoenicolasius | 0 record(s):  |
+| Lyre-leaf sage -> Half-black Bumble Bee | gg | Bombus vagans -> Salvia lyrata | 0 record(s):  |
+| Downy Rattlesnake-plantain -> Half-black Bumble Bee | gg | Bombus vagans -> Goodyera pubescens | 0 record(s):  |
+| Striped Prince's Pine -> Half-black Bumble Bee | gg | Bombus vagans -> Chimaphila maculata | 0 record(s):  |
+| Japanese Wineberry -> American Crow | gf | Corvus brachyrhynchos -> Rubus phoenicolasius | 0 record(s):  |
+| Japanese Wineberry -> White-breasted Nuthatch | gf | Sitta carolinensis -> Rubus phoenicolasius | 0 record(s):  |
+| Tufted Titmouse -> Timber rattlesnake | g | Crotalus horridus -> Baeolophus bicolor | 1 record(s): Crotalus horridus preysOn Baeolophus bicolor |
+| White-footed mouse -> Timber rattlesnake | g | Crotalus horridus -> Peromyscus leucopus | 1 record(s): Crotalus horridus preysOn Peromyscus leucopus |
+| Japanese Wineberry -> Eastern Yellowjacket | gf | Vespula maculifrons -> Rubus phoenicolasius | 0 record(s):  |
+| Lyre-leaf sage -> Eastern Yellowjacket | gg | Vespula maculifrons -> Salvia lyrata | 0 record(s):  |
+| American angelica-tree -> Tufted Titmouse | g | Baeolophus bicolor -> Aralia spinosa | 1 record(s): Baeolophus bicolor eats Aralia spinosa |
+| Sassafras -> Tufted Titmouse | g | Baeolophus bicolor -> Sassafras albidum | 1 record(s): Baeolophus bicolor eats Sassafras albidum |
+| American angelica-tree -> Northern Cardinal | gf | Cardinalis cardinalis -> Aralia spinosa | 0 record(s):  |
+| Partridgeberry -> Northern Cardinal | gf | Cardinalis cardinalis -> Mitchella repens | 0 record(s):  |
+| Sassafras -> Northern Cardinal | gf | Cardinalis cardinalis -> Sassafras albidum | 0 record(s):  |
+| American Holly -> Northern Cardinal | gg | Cardinalis cardinalis -> Ilex opaca | 0 record(s):  |
+| Partridgeberry -> White-footed mouse | g | Peromyscus leucopus -> Mitchella repens | 1 record(s): Peromyscus leucopus eats Mitchella repens |
+| Japanese Wineberry -> White-tailed deer | gg | Odocoileus virginianus -> Rubus phoenicolasius | 0 record(s):  |
+| American angelica-tree -> White-tailed deer | g | Odocoileus virginianus -> Aralia spinosa | 1 record(s): Odocoileus virginianus eats Aralia spinosa |
+| Partridgeberry -> White-tailed deer | g | Odocoileus virginianus -> Mitchella repens | 1 record(s): Odocoileus virginianus eats Mitchella repens |
+| Japanese Wineberry -> American black bear | gg | Ursus americanus -> Rubus phoenicolasius | 0 record(s):  |
+| American angelica-tree -> American black bear | gg | Ursus americanus -> Aralia spinosa | 0 record(s):  |
+| Partridgeberry -> American black bear | gf | Ursus americanus -> Mitchella repens | 0 record(s):  |
+| Sassafras -> American black bear | g | Ursus americanus -> Sassafras albidum | 1 record(s): Ursus americanus eats Sassafras albidum |
+| American Holly -> American black bear | gg | Ursus americanus -> Ilex opaca | 0 record(s):  |
+| White-tailed deer -> American black bear | g | Ursus americanus -> Odocoileus virginianus | 2 record(s): Ursus americanus eats Odocoileus virginianus; Ursus americanus preysOn Odocoileus virginianus |
 
 ### Links with no GloBI record (be careful with these)
-- japanesewinebe -> tuftedtitmouse (no evidence entry)
-- tuliptree -> tuftedtitmouse (no evidence entry)
-- japanesewinebe -> northerncardin (no evidence entry)
-- lyreleafsage -> northerncardin (no evidence entry)
-- tuliptree -> northerncardin (no evidence entry)
-- stripedprinces -> northerncardin (no evidence entry)
-- japanesewinebe -> bandedtussockm (no evidence entry)
-- stripedprinces -> bandedtussockm (no evidence entry)
-- japanesewinebe -> whitefootedmou (no evidence entry)
-- indiancucumber -> whitefootedmou (no evidence entry)
-- stripedprinces -> whitefootedmou (no evidence entry)
-- japanesewinebe -> halfblackbumbl (no evidence entry)
-- lyreleafsage -> halfblackbumbl (no evidence entry)
-- indiancucumber -> halfblackbumbl (no evidence entry)
-- downyrattlesna -> halfblackbumbl (no evidence entry)
-- stripedprinces -> halfblackbumbl (no evidence entry)
-- japanesewinebe -> americancrow (no evidence entry)
-- japanesewinebe -> whitebreastedn (no evidence entry)
-- tuftedtitmouse -> timberrattlesn (no evidence entry)
-- whitefootedmou -> timberrattlesn (no evidence entry)
-- japanesewinebe -> easternyellowj (no evidence entry)
-- lyreleafsage -> easternyellowj (no evidence entry)
+(none)
 

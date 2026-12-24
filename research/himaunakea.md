@@ -1,6 +1,6 @@
 # Research file: Mauna Kea State Recreation Area (himaunakea)
 
-Retrieved 2026-11-14. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Hawaii, USA. Coordinates 19.7529, -155.5244. Kind: Forest.
@@ -14,17 +14,17 @@ Hawaii, USA. Coordinates 19.7529, -155.5244. Kind: Forest.
 
 **Current sources:** Wikipedia: Mauna Kea State Recreation Area <https://en.wikipedia.org/wiki/Mauna_Kea_State_Recreation_Area>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
 
-## 3. Species in the app (14)
-Alaweo (Chenopodium oahuense), Rescuegrass (Bromus catharticus), Koa (Acacia koa), Least Mallow (Malva parviflora), Broncho grass (Bromus diandrus), Argentine Pepperwort (Lepidium bonariense), House Sparrow (Passer domesticus), House Finch (Haemorhous mexicanus), California Quail (Callipepla californica), Argentine ant (Linepithema humile), House mouse (Mus musculus), Feral goat (Capra hircus), Common Myna (Acridotheres tristis), Eurasian Skylark (Alauda arvensis)
+## 3. Species in the app (13)
+Alaweo (Chenopodium oahuense), Rescuegrass (Bromus catharticus), Koa (Acacia koa), Least Mallow (Malva parviflora), Broncho grass (Bromus diandrus), House Sparrow (Passer domesticus), House Finch (Haemorhous mexicanus), California Quail (Callipepla californica), Argentine ant (Linepithema humile), House mouse (Mus musculus), Feral goat (Capra hircus), Common Myna (Acridotheres tristis), Eurasian Skylark (Alauda arvensis)
 
 ## 4. Wikipedia text
 ### Mauna Kea State Park
-Source: <https://en.wikipedia.org/wiki/Mauna_Kea_State_Park> (CC BY-SA), retrieved 2026-11-14.
+Source: <https://en.wikipedia.org/wiki/Mauna_Kea_State_Park> (CC BY-SA), retrieved 2026-12-24.
 
 (not retrieved)
 
 ### Mauna Kea State Recreation Area
-Source: <https://en.wikipedia.org/wiki/Mauna_Kea_State_Recreation_Area> (CC BY-SA), retrieved 2026-11-14.
+Source: <https://en.wikipedia.org/wiki/Mauna_Kea_State_Recreation_Area> (CC BY-SA), retrieved 2026-12-24. Revision 1382947618.
 
 Mauna Kea State Recreation Area, also known as Mauna Kea State Park, is a state of  Hawaii protected area at the southern base of Mauna Kea.
 The  20.5-acre (8.3 ha) park is administered by the Hawai'i Department of Land and Natural Resources.
@@ -37,7 +37,7 @@ The fire burned for over a week, with traffic diverted to the older saddle road 
 In 2014, Hawaiʻi County took over management from the state in 2014 to improve the facilities.
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-11-14. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
@@ -46,25 +46,21 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-11-14. 
 | Least Mallow -> House Sparrow | gg | Passer domesticus -> Malva parviflora | 0 record(s):  |
 | Rescuegrass -> House Sparrow | g | Passer domesticus -> Bromus catharticus | 1 record(s): Passer domesticus eats Bromus catharticus |
 | Broncho grass -> House Sparrow | gg | Passer domesticus -> Bromus diandrus | 0 record(s):  |
-| Argentine Pepperwort -> House Sparrow | gg | Passer domesticus -> Lepidium bonariense | 0 record(s):  |
 | Alaweo -> House Finch | gg | Haemorhous mexicanus -> Chenopodium oahuense | 0 record(s):  |
 | Koa -> House Finch | gg | Haemorhous mexicanus -> Acacia koa | 0 record(s):  |
 | Least Mallow -> House Finch | gf | Haemorhous mexicanus -> Malva parviflora | 0 record(s):  |
 | Rescuegrass -> House Finch | gf | Haemorhous mexicanus -> Bromus catharticus | 0 record(s):  |
 | Broncho grass -> House Finch | gf | Haemorhous mexicanus -> Bromus diandrus | 0 record(s):  |
-| Argentine Pepperwort -> House Finch | gf | Haemorhous mexicanus -> Lepidium bonariense | 0 record(s):  |
 | Alaweo -> California Quail | gg | Callipepla californica -> Chenopodium oahuense | 0 record(s):  |
 | Koa -> California Quail | gg | Callipepla californica -> Acacia koa | 0 record(s):  |
 | Least Mallow -> California Quail | gg | Callipepla californica -> Malva parviflora | 0 record(s):  |
 | Rescuegrass -> California Quail | gg | Callipepla californica -> Bromus catharticus | 0 record(s):  |
 | Broncho grass -> California Quail | gg | Callipepla californica -> Bromus diandrus | 0 record(s):  |
-| Argentine Pepperwort -> California Quail | gg | Callipepla californica -> Lepidium bonariense | 0 record(s):  |
 | Alaweo -> House mouse | gg | Mus musculus -> Chenopodium oahuense | 0 record(s):  |
 | Koa -> House mouse | gf | Mus musculus -> Acacia koa | 0 record(s):  |
 | Least Mallow -> House mouse | gg | Mus musculus -> Malva parviflora | 0 record(s):  |
 | Rescuegrass -> House mouse | gg | Mus musculus -> Bromus catharticus | 0 record(s):  |
 | Broncho grass -> House mouse | gg | Mus musculus -> Bromus diandrus | 0 record(s):  |
-| Argentine Pepperwort -> House mouse | gg | Mus musculus -> Lepidium bonariense | 0 record(s):  |
 | Least Mallow -> Argentine ant | gg | Linepithema humile -> Malva parviflora | 0 record(s):  |
 | Rescuegrass -> Argentine ant | gf | Linepithema humile -> Bromus catharticus | 0 record(s):  |
 | Broncho grass -> Argentine ant | gf | Linepithema humile -> Bromus diandrus | 0 record(s):  |
@@ -78,7 +74,6 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-11-14. 
 | Least Mallow -> Eurasian Skylark | gg | Alauda arvensis -> Malva parviflora | 0 record(s):  |
 | Rescuegrass -> Eurasian Skylark | g | Alauda arvensis -> Bromus catharticus | 1 record(s): Alauda arvensis eats Bromus catharticus |
 | Broncho grass -> Eurasian Skylark | gg | Alauda arvensis -> Bromus diandrus | 0 record(s):  |
-| Argentine Pepperwort -> Eurasian Skylark | gg | Alauda arvensis -> Lepidium bonariense | 0 record(s):  |
 
 ### Links with no GloBI record (be careful with these)
 (none)

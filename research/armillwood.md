@@ -1,6 +1,6 @@
 # Research file: Millwood State Park (armillwood)
 
-Retrieved 2026-11-13. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Arkansas, USA. Coordinates 33.6923, -93.9857. Kind: Forest.
@@ -14,12 +14,12 @@ Arkansas, USA. Coordinates 33.6923, -93.9857. Kind: Forest.
 
 **Current sources:** Wikipedia: Millwood State Park <https://en.wikipedia.org/wiki/Millwood_State_Park>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
 
-## 3. Species in the app (18)
-dwarfpalmetto (sabal minor), muscadinegrape (vitis rotundifolia), postoak (quercus stellata), sweetgum (liquidambar styraciflua), whiteoak (quercus alba), squarestemspik (eleocharis quadrangulata), canadagoose (branta canadensis), tuftedtitmouse (baeolophus bicolor), redwingedblack (agelaius phoeniceus), whitetaileddee (odocoileus virginianus), coypu (myocastor coypus), americancrow (corvus brachyrhynchos), bluejay (cyanocitta cristata), raccoon (procyon lotor), sun (sunlight), rain (rainfall), soil (soil and nutrients), decomp (decomposer community)
+## 3. Species in the app (22)
+Dwarf Palmetto (Sabal minor), Muscadine Grape (Vitis rotundifolia), Post Oak (Quercus stellata), Sweetgum (Liquidambar styraciflua), White Oak (Quercus alba), Square-stem spike-rush (Eleocharis quadrangulata), Canada goose (Branta canadensis), Tufted Titmouse (Baeolophus bicolor), Red-winged Blackbird (Agelaius phoeniceus), White-tailed deer (Odocoileus virginianus), Nutria (Myocastor coypus), American Crow (Corvus brachyrhynchos), Blue Jay (Cyanocitta cristata), Raccoon (Procyon lotor), Bastard oak (Quercus sinuata), Possom-haw holly (Ilex decidua), Mexican juniper (Juniperus ashei), False gaura (Oenothera glaucifolia), Virginian Juniper (Juniperus virginiana), Northern Cardinal (Cardinalis cardinalis), Wild boar (Sus scrofa), Eastern cottontail (Sylvilagus floridanus)
 
 ## 4. Wikipedia text
 ### Millwood State Park
-Source: <https://en.wikipedia.org/wiki/Millwood_State_Park> (CC BY-SA), retrieved 2026-11-13.
+Source: <https://en.wikipedia.org/wiki/Millwood_State_Park> (CC BY-SA), retrieved 2026-12-24. Revision 1362588926.
 
 Millwood State Park is a public recreation area known for its fishing and wildlife habitats located along the southern side of 29,500-acre (11,900 ha) Millwood Lake, nine miles (14 km) east of Ashdown in Little River County, Arkansas.
 
@@ -34,39 +34,53 @@ Due to the Corps of Engineers’ involvement, a combination of state and federal
 The park offers camping and picnicking sites, hiking and bike trails, marina with boat rentals, and interpretive activities.
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-11-13. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
+| Square-stem spike-rush -> Canada goose | gg | Branta canadensis -> Eleocharis quadrangulata | 0 record(s):  |
+| Post Oak -> Tufted Titmouse | gg | Baeolophus bicolor -> Quercus stellata | 0 record(s):  |
+| White Oak -> Tufted Titmouse | gg | Baeolophus bicolor -> Quercus alba | 0 record(s):  |
+| Muscadine Grape -> Tufted Titmouse | gg | Baeolophus bicolor -> Vitis rotundifolia | 0 record(s):  |
+| Post Oak -> Red-winged Blackbird | gg | Agelaius phoeniceus -> Quercus stellata | 0 record(s):  |
+| White Oak -> Red-winged Blackbird | gg | Agelaius phoeniceus -> Quercus alba | 0 record(s):  |
+| Muscadine Grape -> Red-winged Blackbird | gg | Agelaius phoeniceus -> Vitis rotundifolia | 0 record(s):  |
+| Square-stem spike-rush -> Red-winged Blackbird | gg | Agelaius phoeniceus -> Eleocharis quadrangulata | 0 record(s):  |
+| Sweetgum -> Red-winged Blackbird | g | Agelaius phoeniceus -> Liquidambar styraciflua | 1 record(s): Agelaius phoeniceus eats Liquidambar styraciflua |
+| Post Oak -> White-tailed deer | gg | Odocoileus virginianus -> Quercus stellata | 0 record(s):  |
+| White Oak -> White-tailed deer | gg | Odocoileus virginianus -> Quercus alba | 0 record(s):  |
+| Muscadine Grape -> White-tailed deer | gf | Odocoileus virginianus -> Vitis rotundifolia | 0 record(s):  |
+| Square-stem spike-rush -> White-tailed deer | gf | Odocoileus virginianus -> Eleocharis quadrangulata | 0 record(s):  |
+| Dwarf Palmetto -> White-tailed deer | gg | Odocoileus virginianus -> Sabal minor | 0 record(s):  |
+| Square-stem spike-rush -> Nutria | gg | Myocastor coypus -> Eleocharis quadrangulata | 0 record(s):  |
+| Post Oak -> American Crow | gg | Corvus brachyrhynchos -> Quercus stellata | 0 record(s):  |
+| White Oak -> American Crow | gg | Corvus brachyrhynchos -> Quercus alba | 0 record(s):  |
+| Muscadine Grape -> American Crow | gg | Corvus brachyrhynchos -> Vitis rotundifolia | 0 record(s):  |
+| Dwarf Palmetto -> American Crow | gf | Corvus brachyrhynchos -> Sabal minor | 0 record(s):  |
+| Sweetgum -> American Crow | g | Corvus brachyrhynchos -> Liquidambar styraciflua | 1 record(s): Corvus brachyrhynchos eats Liquidambar styraciflua |
+| Post Oak -> Blue Jay | gg | Cyanocitta cristata -> Quercus stellata | 0 record(s):  |
+| White Oak -> Blue Jay | gg | Cyanocitta cristata -> Quercus alba | 0 record(s):  |
+| Muscadine Grape -> Blue Jay | gg | Cyanocitta cristata -> Vitis rotundifolia | 0 record(s):  |
+| Post Oak -> Raccoon | gg | Procyon lotor -> Quercus stellata | 0 record(s):  |
+| White Oak -> Raccoon | gg | Procyon lotor -> Quercus alba | 0 record(s):  |
+| Muscadine Grape -> Raccoon | gg | Procyon lotor -> Vitis rotundifolia | 0 record(s):  |
+| Dwarf Palmetto -> Raccoon | gg | Procyon lotor -> Sabal minor | 0 record(s):  |
+| Red-winged Blackbird -> Raccoon | g | Procyon lotor -> Agelaius phoeniceus | 1 record(s): Procyon lotor eats Agelaius phoeniceus |
+| White-tailed deer -> Raccoon | g | Procyon lotor -> Odocoileus virginianus | 3 record(s): Procyon lotor eats Odocoileus virginianus; Procyon lotor lotor eats Odocoileus virginianus |
+| Possom-haw holly -> Northern Cardinal | gg | Cardinalis cardinalis -> Ilex decidua | 0 record(s):  |
+| Mexican juniper -> Northern Cardinal | gg | Cardinalis cardinalis -> Juniperus ashei | 0 record(s):  |
+| Virginian Juniper -> Northern Cardinal | g | Cardinalis cardinalis -> Juniperus virginiana | 1 record(s): Cardinalis cardinalis eats Juniperus virginiana |
+| Bastard oak -> White-tailed deer | gg | Odocoileus virginianus -> Quercus sinuata | 0 record(s):  |
+| Mexican juniper -> White-tailed deer | gf | Odocoileus virginianus -> Juniperus ashei | 0 record(s):  |
+| False gaura -> White-tailed deer | gg | Odocoileus virginianus -> Oenothera glaucifolia | 0 record(s):  |
+| Virginian Juniper -> White-tailed deer | gf | Odocoileus virginianus -> Juniperus virginiana | 1 record(s): Odocoileus virginianus borealis eats Juniperus virginiana |
+| Bastard oak -> Wild boar | gg | Sus scrofa -> Quercus sinuata | 0 record(s):  |
+| Possom-haw holly -> Wild boar | gg | Sus scrofa -> Ilex decidua | 0 record(s):  |
+| False gaura -> Eastern cottontail | gg | Sylvilagus floridanus -> Oenothera glaucifolia | 0 record(s):  |
+| Bastard oak -> American Crow | gg | Corvus brachyrhynchos -> Quercus sinuata | 0 record(s):  |
+| Wild boar -> Raccoon | cd | Procyon lotor -> Sus scrofa | 2 record(s): Procyon lotor eats Sus scrofa; Procyon lotor preysOn Sus scrofa |
+| Eastern cottontail -> Raccoon | cd | Procyon lotor -> Sylvilagus floridanus | 3 record(s): Procyon lotor eats Sylvilagus floridanus; Procyon lotor preysOn Sylvilagus floridanus |
 
 ### Links with no GloBI record (be careful with these)
-- squarestemspik -> canadagoose (no evidence entry)
-- postoak -> tuftedtitmouse (no evidence entry)
-- whiteoak -> tuftedtitmouse (no evidence entry)
-- muscadinegrape -> tuftedtitmouse (no evidence entry)
-- postoak -> redwingedblack (no evidence entry)
-- whiteoak -> redwingedblack (no evidence entry)
-- muscadinegrape -> redwingedblack (no evidence entry)
-- squarestemspik -> redwingedblack (no evidence entry)
-- sweetgum -> redwingedblack (no evidence entry)
-- postoak -> whitetaileddee (no evidence entry)
-- whiteoak -> whitetaileddee (no evidence entry)
-- muscadinegrape -> whitetaileddee (no evidence entry)
-- squarestemspik -> whitetaileddee (no evidence entry)
-- dwarfpalmetto -> whitetaileddee (no evidence entry)
-- squarestemspik -> coypu (no evidence entry)
-- postoak -> americancrow (no evidence entry)
-- whiteoak -> americancrow (no evidence entry)
-- muscadinegrape -> americancrow (no evidence entry)
-- dwarfpalmetto -> americancrow (no evidence entry)
-- sweetgum -> americancrow (no evidence entry)
-- postoak -> bluejay (no evidence entry)
-- whiteoak -> bluejay (no evidence entry)
-- muscadinegrape -> bluejay (no evidence entry)
-- postoak -> raccoon (no evidence entry)
-- whiteoak -> raccoon (no evidence entry)
-- muscadinegrape -> raccoon (no evidence entry)
-- dwarfpalmetto -> raccoon (no evidence entry)
-- redwingedblack -> raccoon (no evidence entry)
-- whitetaileddee -> raccoon (no evidence entry)
+(none)
 

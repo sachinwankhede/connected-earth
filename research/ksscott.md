@@ -1,6 +1,6 @@
 # Research file: Scott State Park (ksscott)
 
-Retrieved 2026-11-13. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Kansas, USA. Coordinates 38.6762, -100.9226. Kind: Forest.
@@ -15,11 +15,11 @@ Kansas, USA. Coordinates 38.6762, -100.9226. Kind: Forest.
 **Current sources:** Wikipedia: Scott State Park <https://en.wikipedia.org/wiki/Scott_State_Park>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
 
 ## 3. Species in the app (19)
-hackberry (celtis occidentalis), swampmilkweed (asclepias incarnata), Bitter-berry (prunus virginiana), fragrantsumac (rhus aromatica), bushgrape (vitis acerifolia), poisonivy (toxicodendron rydbergii), northerncardin (cardinalis cardinalis), canadagoose (branta canadensis), redwingedblack (agelaius phoeniceus), deermouse (peromyscus maniculatus), easterncottont (sylvilagus floridanus), americanrobin (turdus migratorius), Turkey Vulture (cathartes aura), northernflicke (colaptes auratus), virginiaopossu (didelphis virginiana), sun (sunlight), rain (rainfall), soil (soil and nutrients), decomp (decomposer community)
+Hackberry (Celtis occidentalis), Swamp Milkweed (Asclepias incarnata), Chokecherry (Prunus virginiana), Fragrant sumac (Rhus aromatica), Bush Grape (Vitis acerifolia), Western poison ivy (Toxicodendron rydbergii), Northern Cardinal (Cardinalis cardinalis), Canada goose (Branta canadensis), Red-winged Blackbird (Agelaius phoeniceus), Eastern deer mouse (Peromyscus maniculatus), Eastern cottontail (Sylvilagus floridanus), American Robin (Turdus migratorius), Turkey vulture (Cathartes aura), Northern Flicker (Colaptes auratus), Virginia opossum (Didelphis virginiana), Snow-On-The-Mountain (Euphorbia marginata), Plains yellow primrose (Oenothera serrulata), Golden Currant (Ribes aureum), Eurasian Collared-Dove (Streptopelia decaocto)
 
 ## 4. Wikipedia text
 ### Lake Scott State Park
-Source: <https://en.wikipedia.org/wiki/Lake_Scott_State_Park> (CC BY-SA), retrieved 2026-11-13.
+Source: <https://en.wikipedia.org/wiki/Lake_Scott_State_Park> (CC BY-SA), retrieved 2026-12-24. Revision 1364381784.
 
 Lake Scott State Park is a 1,020-acre (410 ha) Kansas state park in Scott County, Kansas in the United States. The park was established in 1928 following a donation of the land by the Herbert Steele family. The park, also known as Scott State Park, surrounds Lake Scott, a spring-fed freshwater lake. Lake Scott State Park is between Oakley and Scott City, about one mile west of U.S. Route 83 on Route K-95. The park is open for year-round recreation including camping, hunting, fishing, hiking, boating and picnicking. Lake Scott State Park is home to the only known Indian pueblo in Kansas, El Cuartelejo.
 
@@ -35,42 +35,52 @@ Lake Scott State Park is open for year-round recreation. There are 55 modern and
 There are several miles of trails in the park that are open to hiking and horseback riding. The trails venture into wild areas were wildlife can be observed. Commonly seen wild animals include wild turkey, deer, beaver, and bobcat. Hunting is permitted in the wildlife area that is just west of the park. Lake Scott is open to fishing. Common game fish include Redear Sunfish, Green Sunfish, Crappie, Channel Catfish, Largemouth Bass, Trout, Walleye, Bluegill and Black Bullhead.
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-11-13. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
+| Bush Grape -> Northern Cardinal | gg | Cardinalis cardinalis -> Vitis acerifolia | 0 record(s):  |
+| Chokecherry -> Northern Cardinal | gg | Cardinalis cardinalis -> Prunus virginiana | 0 record(s):  |
+| Fragrant sumac -> Northern Cardinal | g | Cardinalis cardinalis -> Rhus aromatica | 0 record(s):  |
+| Hackberry -> Northern Cardinal | gg | Cardinalis cardinalis -> Celtis occidentalis | 0 record(s):  |
+| Western poison ivy -> Northern Cardinal | gg | Cardinalis cardinalis -> Toxicodendron rydbergii | 0 record(s):  |
+| Chokecherry -> Canada goose | gf | Branta canadensis -> Prunus virginiana | 0 record(s):  |
+| Bush Grape -> Red-winged Blackbird | gg | Agelaius phoeniceus -> Vitis acerifolia | 0 record(s):  |
+| Chokecherry -> Red-winged Blackbird | gf | Agelaius phoeniceus -> Prunus virginiana | 0 record(s):  |
+| Fragrant sumac -> Red-winged Blackbird | gg | Agelaius phoeniceus -> Rhus aromatica | 0 record(s):  |
+| Western poison ivy -> Red-winged Blackbird | gf | Agelaius phoeniceus -> Toxicodendron rydbergii | 0 record(s):  |
+| Chokecherry -> Eastern deer mouse | gf | Peromyscus maniculatus -> Prunus virginiana | 0 record(s):  |
+| Bush Grape -> Eastern cottontail | gf | Sylvilagus floridanus -> Vitis acerifolia | 0 record(s):  |
+| Chokecherry -> Eastern cottontail | gf | Sylvilagus floridanus -> Prunus virginiana | 0 record(s):  |
+| Swamp Milkweed -> Eastern cottontail | gg | Sylvilagus floridanus -> Asclepias incarnata | 0 record(s):  |
+| Bush Grape -> American Robin | gg | Turdus migratorius -> Vitis acerifolia | 0 record(s):  |
+| Chokecherry -> American Robin | g | Turdus migratorius -> Prunus virginiana | 2 record(s): Turdus migratorius eats Prunus serotina; Turdus migratorius eats Prunus virginiana |
+| Fragrant sumac -> American Robin | gg | Turdus migratorius -> Rhus aromatica | 2 record(s): Turdus migratorius eats Rhus typhina; Turdus migratorius preysOn Rhus typhina |
+| Hackberry -> American Robin | g | Turdus migratorius -> Celtis occidentalis | 1 record(s): Turdus migratorius eats Celtis occidentalis |
+| Western poison ivy -> American Robin | gg | Turdus migratorius -> Toxicodendron rydbergii | 0 record(s):  |
+| Bush Grape -> Turkey vulture | gg | Cathartes aura -> Vitis acerifolia | 0 record(s):  |
+| Canada goose -> Turkey vulture | g | Cathartes aura -> Branta canadensis | 1 record(s): Cathartes aura eats Branta canadensis |
+| Eastern deer mouse -> Turkey vulture | g | Cathartes aura -> Peromyscus maniculatus | 1 record(s): Cathartes aura eats Peromyscus maniculatus |
+| Eastern cottontail -> Turkey vulture | g | Cathartes aura -> Sylvilagus floridanus | 2 record(s): Cathartes aura eats Sylvilagus floridanus; Cathartes aura preysOn Sylvilagus floridanus |
+| Bush Grape -> Northern Flicker | gg | Colaptes auratus -> Vitis acerifolia | 0 record(s):  |
+| Chokecherry -> Northern Flicker | gg | Colaptes auratus -> Prunus virginiana | 1 record(s): Colaptes auratus eats Prunus serotina |
+| Fragrant sumac -> Northern Flicker | gg | Colaptes auratus -> Rhus aromatica | 0 record(s):  |
+| Hackberry -> Northern Flicker | gg | Colaptes auratus -> Celtis occidentalis | 0 record(s):  |
+| Western poison ivy -> Northern Flicker | gg | Colaptes auratus -> Toxicodendron rydbergii | 0 record(s):  |
+| Bush Grape -> Virginia opossum | gg | Didelphis virginiana -> Vitis acerifolia | 0 record(s):  |
+| Chokecherry -> Virginia opossum | g | Didelphis virginiana -> Prunus virginiana | 2 record(s): Didelphis virginiana eats Prunus serotina; Didelphis virginiana eats Prunus virginiana |
+| Northern Cardinal -> Virginia opossum | g | Didelphis virginiana -> Cardinalis cardinalis | 1 record(s): Didelphis virginiana eats Cardinalis cardinalis |
+| Eastern cottontail -> Virginia opossum | g | Didelphis virginiana -> Sylvilagus floridanus | 2 record(s): Didelphis virginiana eats Sylvilagus floridanus; Didelphis virginiana preysOn Sylvilagus floridanus |
+| Snow-On-The-Mountain -> Northern Cardinal | gg | Cardinalis cardinalis -> Euphorbia marginata | 0 record(s):  |
+| Hackberry -> Eurasian Collared-Dove | gg | Streptopelia decaocto -> Celtis occidentalis | 1 record(s): Streptopelia decaocto eats Celtis occidentalis |
+| Chokecherry -> Eurasian Collared-Dove | gg | Streptopelia decaocto -> Prunus virginiana | 1 record(s): Streptopelia decaocto eats Prunus serotina |
+| Fragrant sumac -> Eurasian Collared-Dove | gf | Streptopelia decaocto -> Rhus aromatica | 1 record(s): Streptopelia decaocto eats Rhus typhina |
+| Snow-On-The-Mountain -> Eurasian Collared-Dove | gg | Streptopelia decaocto -> Euphorbia marginata | 0 record(s):  |
+| Plains yellow primrose -> Eurasian Collared-Dove | gg | Streptopelia decaocto -> Oenothera serrulata | 0 record(s):  |
+| Golden Currant -> Eurasian Collared-Dove | gg | Streptopelia decaocto -> Ribes aureum | 0 record(s):  |
+| Plains yellow primrose -> Eastern cottontail | gg | Sylvilagus floridanus -> Oenothera serrulata | 0 record(s):  |
+| Golden Currant -> American Robin | gg | Turdus migratorius -> Ribes aureum | 0 record(s):  |
 
 ### Links with no GloBI record (be careful with these)
-- bushgrape -> northerncardin (no evidence entry)
-- Bitter-berry -> northerncardin (no evidence entry)
-- fragrantsumac -> northerncardin (no evidence entry)
-- hackberry -> northerncardin (no evidence entry)
-- poisonivy -> northerncardin (no evidence entry)
-- Bitter-berry -> canadagoose (no evidence entry)
-- bushgrape -> redwingedblack (no evidence entry)
-- Bitter-berry -> redwingedblack (no evidence entry)
-- fragrantsumac -> redwingedblack (no evidence entry)
-- poisonivy -> redwingedblack (no evidence entry)
-- Bitter-berry -> deermouse (no evidence entry)
-- bushgrape -> easterncottont (no evidence entry)
-- Bitter-berry -> easterncottont (no evidence entry)
-- swampmilkweed -> easterncottont (no evidence entry)
-- bushgrape -> americanrobin (no evidence entry)
-- Bitter-berry -> americanrobin (no evidence entry)
-- fragrantsumac -> americanrobin (no evidence entry)
-- hackberry -> americanrobin (no evidence entry)
-- poisonivy -> americanrobin (no evidence entry)
-- bushgrape -> Turkey Vulture (no evidence entry)
-- canadagoose -> Turkey Vulture (no evidence entry)
-- deermouse -> Turkey Vulture (no evidence entry)
-- easterncottont -> Turkey Vulture (no evidence entry)
-- bushgrape -> northernflicke (no evidence entry)
-- Bitter-berry -> northernflicke (no evidence entry)
-- fragrantsumac -> northernflicke (no evidence entry)
-- hackberry -> northernflicke (no evidence entry)
-- poisonivy -> northernflicke (no evidence entry)
-- bushgrape -> virginiaopossu (no evidence entry)
-- Bitter-berry -> virginiaopossu (no evidence entry)
-- northerncardin -> virginiaopossu (no evidence entry)
-- easterncottont -> virginiaopossu (no evidence entry)
+(none)
 

@@ -1,6 +1,6 @@
 # Research file: Harriman State Park (idharriman)
 
-Retrieved 2026-12-10. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Idaho, USA. Coordinates 44.361, -111.4837. Kind: Forest.
@@ -12,14 +12,14 @@ Idaho, USA. Coordinates 44.361, -111.4837. Kind: Forest.
 
 **Current notes on sources:** Built automatically, not checked by a person. The species are the most often recorded in GBIF within about 3.4 km of the park location (location from PAD-US boundary). Feeding links are only those with a GloBI record: for the species itself, its genus or, for plants and insects, its family. Library: automatic.
 
-**Current sources:** Wikipedia: Harriman State Park <https://en.wikipedia.org/wiki/Harriman_State_Park>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
+**Current sources:** Wikipedia: Harriman State Park <https://en.wikipedia.org/wiki/Harriman_State_Park_(Idaho)>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
 
-## 3. Species in the app (26)
-Western Brome (Bromus marginatus), Northwest Territory sedge (Carex utriculata), Needle Spike-rush (Eleocharis acicularis), Thread-leaved Water-crowfoot (Ranunculus trichophyllus), Few-flowered oatgrass (Danthonia unispicata), White mariposa lily (Calochortus eurycarpus), Canada goose (Branta canadensis), Camnula (Camnula), Mountain goat (Oreamnos americanus), Ring-billed Gull (Larus delawarensis), Lodgepole Pine (Pinus contorta), Sticky geranium (Geranium viscosissimum), Oregon grape (Mahonia repens), White Clover (Trifolium repens), Big sagebrush (Artemisia tridentata), Silvery lupine (Lupinus argenteus), Trumpeter swan (Cygnus buccinator), Mallard (Anas platyrhynchos), Nevada Bumble Bee (Bombus nevadensis), Red-belted Bumble Bee (Bombus rufocinctus), Mule deer (Odocoileus hemionus), American red squirrel (Tamiasciurus hudsonicus), Moose (Alces alces), American Robin (Turdus migratorius), Common raven (Corvus corax), Coyote (Canis latrans)
+## 3. Species in the app (23)
+Northwest Territory sedge (Carex utriculata), Needle Spike-rush (Eleocharis acicularis), White mariposa lily (Calochortus eurycarpus), Canada goose (Branta canadensis), Ring-billed Gull (Larus delawarensis), Lodgepole Pine (Pinus contorta), Sticky geranium (Geranium viscosissimum), Oregon grape (Mahonia repens), White Clover (Trifolium repens), Big sagebrush (Artemisia tridentata), Silvery lupine (Lupinus argenteus), Trumpeter swan (Cygnus buccinator), Mallard (Anas platyrhynchos), Nevada Bumble Bee (Bombus nevadensis), Red-belted Bumble Bee (Bombus rufocinctus), Mule deer (Odocoileus hemionus), American red squirrel (Tamiasciurus hudsonicus), Moose (Alces alces), American Robin (Turdus migratorius), Common raven (Corvus corax), Coyote (Canis latrans), Hoary Alison (Berteroa incana), Old-man's-whiskers (Geum triflorum)
 
 ## 4. Wikipedia text
 ### Harriman State Park (Idaho)
-Source: <https://en.wikipedia.org/wiki/Harriman_State_Park_%28Idaho%29> (CC BY-SA), retrieved 2026-12-10.
+Source: <https://en.wikipedia.org/wiki/Harriman_State_Park_%28Idaho%29> (CC BY-SA), retrieved 2026-12-24. Revision 1362602238.
 
 Harriman State Park is a public recreation area situated on the 11,000-acre (4,500 ha) Harriman Wildlife Refuge in Fremont County, located three miles (4.8 km) south of Island Park in eastern Idaho, United States. The state park is located within the Henry's Fork Caldera, which is part of the Greater Yellowstone Ecosystem. It serves as a habitat for various wildlife, including elk, moose, sandhill cranes, trumpeter swans, and the occasional black or grizzly bear. Two-thirds of the trumpeter swans that winter in the contiguous United States spend the season in Harriman State Park.
 
@@ -32,35 +32,16 @@ Friends of Harriman State Park, Inc., a 501(c)(3) organization, was established 
 == Activities and amenities ==
 Henrys Fork, a fly-fishing stream of note, winds through park meadows for eight miles. The park offers trails for hiking, biking, and horseback riding. In winter, roads and trails are groomed for cross-country skiing.
 
-### Harriman State Park
-Source: <https://en.wikipedia.org/wiki/Harriman_State_Park> (CC BY-SA), retrieved 2026-12-10.
-
-Harriman State Park may refer to:
-
-Harriman State Park (Idaho)
-Harriman State Park (New York)
-
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-10. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
-| Western Brome -> Canada goose | gg | Branta canadensis -> Bromus marginatus | 0 record(s):  |
 | Northwest Territory sedge -> Canada goose | gg | Branta canadensis -> Carex utriculata | 0 record(s):  |
 | Needle Spike-rush -> Canada goose | gg | Branta canadensis -> Eleocharis acicularis | 0 record(s):  |
-| Thread-leaved Water-crowfoot -> Canada goose | gg | Branta canadensis -> Ranunculus trichophyllus | 0 record(s):  |
-| Few-flowered oatgrass -> Canada goose | gf | Branta canadensis -> Danthonia unispicata | 0 record(s):  |
-| Western Brome -> Mountain goat | gf | Oreamnos americanus -> Bromus marginatus | 0 record(s):  |
-| Few-flowered oatgrass -> Mountain goat | gf | Oreamnos americanus -> Danthonia unispicata | 0 record(s):  |
-| Western Brome -> Camnula | gg | Camnula pellucida -> Bromus marginatus | 0 record(s):  |
-| Northwest Territory sedge -> Camnula | gg | Camnula pellucida -> Carex utriculata | 0 record(s):  |
-| Needle Spike-rush -> Camnula | gf | Camnula pellucida -> Eleocharis acicularis | 0 record(s):  |
-| Few-flowered oatgrass -> Camnula | gf | Camnula pellucida -> Danthonia unispicata | 0 record(s):  |
-| Western Brome -> Ring-billed Gull | gf | Larus delawarensis -> Bromus marginatus | 0 record(s):  |
-| Few-flowered oatgrass -> Ring-billed Gull | gf | Larus delawarensis -> Danthonia unispicata | 0 record(s):  |
 | Big sagebrush -> Trumpeter swan | gf | Cygnus buccinator -> Artemisia tridentata | 0 record(s):  |
 | Lodgepole Pine -> Mallard | gg | Anas platyrhynchos -> Pinus contorta | 0 record(s):  |
-| White Clover -> Mallard | g | Anas platyrhynchos -> Trifolium repens | 2 record(s): Anas platyrhynchos eats Trifolium pallescens; Anas platyrhynchos eats Trifolium repens |
+| White Clover -> Mallard | g | Anas platyrhynchos -> Trifolium repens | 2 record(s): Anas platyrhynchos eats Trifolium repens; Anas platyrhynchos eats Trifolium pallescens |
 | Silvery lupine -> Mallard | gg | Anas platyrhynchos -> Lupinus argenteus | 0 record(s):  |
 | Sticky geranium -> Mallard | gg | Anas platyrhynchos -> Geranium viscosissimum | 0 record(s):  |
 | Big sagebrush -> Mallard | gg | Anas platyrhynchos -> Artemisia tridentata | 0 record(s):  |
@@ -86,7 +67,7 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-10. 
 | Silvery lupine -> American Robin | gf | Turdus migratorius -> Lupinus argenteus | 0 record(s):  |
 | Oregon grape -> American Robin | gf | Turdus migratorius -> Mahonia repens | 0 record(s):  |
 | Lodgepole Pine -> Common raven | gg | Corvus corax -> Pinus contorta | 0 record(s):  |
-| White Clover -> Common raven | g | Corvus corax -> Trifolium repens | 2 record(s): Corvus corax eats Trifolium pallescens; Corvus corax eats Trifolium repens |
+| White Clover -> Common raven | g | Corvus corax -> Trifolium repens | 2 record(s): Corvus corax eats Trifolium repens; Corvus corax eats Trifolium pallescens |
 | Silvery lupine -> Common raven | gg | Corvus corax -> Lupinus argenteus | 0 record(s):  |
 | Sticky geranium -> Common raven | gg | Corvus corax -> Geranium viscosissimum | 0 record(s):  |
 | Big sagebrush -> Common raven | gg | Corvus corax -> Artemisia tridentata | 0 record(s):  |
@@ -96,10 +77,23 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-10. 
 | Silvery lupine -> Coyote | gf | Canis latrans -> Lupinus argenteus | 0 record(s):  |
 | Trumpeter swan -> Coyote | g | Canis latrans -> Cygnus buccinator | 2 record(s): Canis latrans eats Cygnus buccinator; Canis latrans preysOn Cygnus buccinator |
 | Mallard -> Coyote | g | Canis latrans -> Anas platyrhynchos | 3 record(s): Canis latrans eats Anas platyrhynchos; Canis latrans preysOn Anas platyrhynchos; Coyote eats Anas platyrhynchos |
-| Mule deer -> Coyote | g | Canis latrans -> Odocoileus hemionus | 5+ record(s): Canis latrans eats Odocoileus hemionus columbianus; Canis latrans eats Odocoileus hemionus californicus; Canis latrans eats Odocoileus hemionus |
+| Mule deer -> Coyote | g | Canis latrans -> Odocoileus hemionus | 6+ record(s): Canis latrans eats Odocoileus hemionus columbianus; Canis latrans preysOn Odocoileus hemionus columbianus; Canis latrans eats Odocoileus hemionus |
 | American red squirrel -> Coyote | g | Canis latrans -> Tamiasciurus hudsonicus | 3 record(s): Canis latrans eats Tamiasciurus hudsonicus; Coyote eats Tamiasciurus hudsonicus |
 | Moose -> Coyote | g | Canis latrans -> Alces alces | 2 record(s): Canis latrans eats Alces alces |
 | Common raven -> Coyote | g | Canis latrans -> Corvus corax | 1 record(s): Canis latrans eats Corvus corax |
+| Hoary Alison -> Trumpeter swan | gf | Cygnus buccinator -> Berteroa incana | 0 record(s):  |
+| Hoary Alison -> Mallard | g | Anas platyrhynchos -> Berteroa incana | 1 record(s): Anas platyrhynchos eats Berteroa incana |
+| Hoary Alison -> Moose | gf | Alces alces -> Berteroa incana | 0 record(s):  |
+| Hoary Alison -> Red-belted Bumble Bee | gf | Bombus rufocinctus -> Berteroa incana | 0 record(s):  |
+| Hoary Alison -> American Robin | gf | Turdus migratorius -> Berteroa incana | 0 record(s):  |
+| Hoary Alison -> Common raven | g | Corvus corax -> Berteroa incana | 1 record(s): Corvus corax eats Berteroa incana |
+| Old-man's-whiskers -> Mallard | gg | Anas platyrhynchos -> Geum triflorum | 0 record(s):  |
+| Old-man's-whiskers -> American red squirrel | gf | Tamiasciurus hudsonicus -> Geum triflorum | 0 record(s):  |
+| Old-man's-whiskers -> Mule deer | gf | Odocoileus hemionus -> Geum triflorum | 0 record(s):  |
+| Old-man's-whiskers -> Moose | gf | Alces alces -> Geum triflorum | 0 record(s):  |
+| Old-man's-whiskers -> Red-belted Bumble Bee | gf | Bombus rufocinctus -> Geum triflorum | 0 record(s):  |
+| Old-man's-whiskers -> Common raven | gg | Corvus corax -> Geum triflorum | 0 record(s):  |
+| Old-man's-whiskers -> Coyote | gf | Canis latrans -> Geum triflorum | 0 record(s):  |
 
 ### Links with no GloBI record (be careful with these)
 (none)

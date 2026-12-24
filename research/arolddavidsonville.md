@@ -1,6 +1,6 @@
 # Research file: Old Davidsonville State Park (arolddavidsonville)
 
-Retrieved 2026-11-13. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Arkansas, USA. Coordinates 36.1544, -91.0567. Kind: Forest.
@@ -14,12 +14,12 @@ Arkansas, USA. Coordinates 36.1544, -91.0567. Kind: Forest.
 
 **Current sources:** Wikipedia: Old Davidsonville State Park <https://en.wikipedia.org/wiki/Old_Davidsonville_State_Park>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
 
-## 3. Species in the app (18)
-whiteoak (quercus alba), elliottsbent (agrostis elliottiana), dragonarum (arisaema dracontium), Lyreleaf sage (salvia lyrata), mayapple (podophyllum peltatum), virginiacreepe (parthenocissus quinquefolia), tuftedtitmouse (baeolophus bicolor), northerncardin (cardinalis cardinalis), redadmiral (vanessa atalanta), easterncottont (sylvilagus floridanus), redbelliedwood (melanerpes carolinus), bluejay (cyanocitta cristata), turkeyvulture (cathartes aura), blackratsnake (pantherophis obsoletus), sun (sunlight), rain (rainfall), soil (soil and nutrients), decomp (decomposer community)
+## 3. Species in the app (21)
+White Oak (Quercus alba), Elliott's bent (Agrostis elliottiana), Dragon-arum (Arisaema dracontium), Lyre-leaf sage (Salvia lyrata), Mayapple (Podophyllum peltatum), Virginia-creeper (Parthenocissus quinquefolia), Tufted Titmouse (Baeolophus bicolor), Northern Cardinal (Cardinalis cardinalis), Red Admiral (Vanessa atalanta), Eastern cottontail (Sylvilagus floridanus), Red-bellied Woodpecker (Melanerpes carolinus), Blue Jay (Cyanocitta cristata), Turkey vulture (Cathartes aura), Black Rat Snake (Pantherophis obsoletus), Muscadine Grape (Vitis rotundifolia), Poison Ivy (Toxicodendron radicans), Common Greenbrier (Smilax rotundifolia), Possom-haw holly (Ilex decidua), Chinkapin oak (Quercus muehlenbergii), Carolina Chickadee (Poecile carolinensis), Two-spotted Bumble Bee (Bombus bimaculatus)
 
 ## 4. Wikipedia text
 ### Davidsonville Historic State Park
-Source: <https://en.wikipedia.org/wiki/Davidsonville_Historic_State_Park> (CC BY-SA), retrieved 2026-11-13.
+Source: <https://en.wikipedia.org/wiki/Davidsonville_Historic_State_Park> (CC BY-SA), retrieved 2026-12-24. Revision 1362542906.
 
 Davidsonville Historic State Park (formerly Old Davidsonville State Park) is a 163-acre (66 ha) Arkansas state park in Randolph County, Arkansas in the United States. Situated on a border between The Ozarks and the Arkansas Delta, the park preserves the remains of the abandoned frontier town of Davidsonville. The town was one of Arkansas Territory's first settlements when founded in 1815, serving as an important river port town on the Black River. The former townsite was made into a state park in 1957 and a monument was added to the National Register of Historic Places in 1974.
 
@@ -39,31 +39,55 @@ After the creation of Arkansas Post National Memorial in 1929, the Arkansas Stat
 Although one of Arkansas's historic state parks, there are opportunities for recreation at Davidsonville Historic State Park also. Fishing is available on the Black River, Eleven Point River, Spring River, and a small fishing pond within the park. An interpretive guide is available for tours of the original platted site year round. Amenities include trails, picnic tables, a visitor center and 25 campsites.
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-11-13. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
+| White Oak -> Tufted Titmouse | gg | Baeolophus bicolor -> Quercus alba | 0 record(s):  |
+| Virginia-creeper -> Tufted Titmouse | gf | Baeolophus bicolor -> Parthenocissus quinquefolia | 0 record(s):  |
+| Elliott's bent -> Northern Cardinal | gf | Cardinalis cardinalis -> Agrostis elliottiana | 0 record(s):  |
+| Lyre-leaf sage -> Northern Cardinal | gf | Cardinalis cardinalis -> Salvia lyrata | 0 record(s):  |
+| Virginia-creeper -> Northern Cardinal | gf | Cardinalis cardinalis -> Parthenocissus quinquefolia | 0 record(s):  |
+| Lyre-leaf sage -> Red Admiral | gg | Vanessa atalanta -> Salvia lyrata | 0 record(s):  |
+| Virginia-creeper -> Red Admiral | gf | Vanessa atalanta -> Parthenocissus quinquefolia | 0 record(s):  |
+| Elliott's bent -> Eastern cottontail | gf | Sylvilagus floridanus -> Agrostis elliottiana | 0 record(s):  |
+| Mayapple -> Eastern cottontail | gf | Sylvilagus floridanus -> Podophyllum peltatum | 0 record(s):  |
+| Virginia-creeper -> Eastern cottontail | g | Sylvilagus floridanus -> Parthenocissus quinquefolia | 1 record(s): Sylvilagus floridanus eats Parthenocissus quinquefolia |
+| White Oak -> Red-bellied Woodpecker | gg | Melanerpes carolinus -> Quercus alba | 0 record(s):  |
+| Elliott's bent -> Red-bellied Woodpecker | gf | Melanerpes carolinus -> Agrostis elliottiana | 0 record(s):  |
+| Lyre-leaf sage -> Red-bellied Woodpecker | gf | Melanerpes carolinus -> Salvia lyrata | 0 record(s):  |
+| Virginia-creeper -> Red-bellied Woodpecker | g | Melanerpes carolinus -> Parthenocissus quinquefolia | 1 record(s): Melanerpes carolinus eats Parthenocissus quinquefolia |
+| White Oak -> Blue Jay | gg | Cyanocitta cristata -> Quercus alba | 0 record(s):  |
+| Elliott's bent -> Blue Jay | gf | Cyanocitta cristata -> Agrostis elliottiana | 0 record(s):  |
+| Virginia-creeper -> Blue Jay | gf | Cyanocitta cristata -> Parthenocissus quinquefolia | 0 record(s):  |
+| Virginia-creeper -> Turkey vulture | gf | Cathartes aura -> Parthenocissus quinquefolia | 0 record(s):  |
+| Eastern cottontail -> Turkey vulture | g | Cathartes aura -> Sylvilagus floridanus | 2 record(s): Cathartes aura eats Sylvilagus floridanus; Cathartes aura preysOn Sylvilagus floridanus |
+| Northern Cardinal -> Black Rat Snake | g | Pantherophis obsoletus -> Cardinalis cardinalis | 3 record(s): Pantherophis alleghaniensis eats Cardinalis cardinalis; Pantherophis alleghaniensis preysOn Cardinalis cardinalis; Pantherophis obsoletus preysOn Cardinalis cardinalis |
+| Eastern cottontail -> Black Rat Snake | g | Pantherophis obsoletus -> Sylvilagus floridanus | 6+ record(s): Pantherophis alleghaniensis eats Sylvilagus floridanus; Pantherophis alleghaniensis preysOn Sylvilagus floridanus; Pantherophis obsoletus eats Sylvilagus floridanus |
+| Muscadine Grape -> Tufted Titmouse | gg | Baeolophus bicolor -> Vitis rotundifolia | 0 record(s):  |
+| Poison Ivy -> Tufted Titmouse | g | Baeolophus bicolor -> Toxicodendron radicans | 1 record(s): Baeolophus bicolor eats Toxicodendron radicans |
+| Common Greenbrier -> Tufted Titmouse | g | Baeolophus bicolor -> Smilax rotundifolia | 1 record(s): Baeolophus bicolor eats Smilax rotundifolia |
+| Chinkapin oak -> Tufted Titmouse | gg | Baeolophus bicolor -> Quercus muehlenbergii | 0 record(s):  |
+| Muscadine Grape -> Northern Cardinal | gg | Cardinalis cardinalis -> Vitis rotundifolia | 0 record(s):  |
+| Poison Ivy -> Northern Cardinal | g | Cardinalis cardinalis -> Toxicodendron radicans | 1 record(s): Cardinalis cardinalis eats Toxicodendron radicans |
+| Common Greenbrier -> Northern Cardinal | g | Cardinalis cardinalis -> Smilax rotundifolia | 1 record(s): Cardinalis cardinalis eats Smilax rotundifolia |
+| Possom-haw holly -> Northern Cardinal | gg | Cardinalis cardinalis -> Ilex decidua | 0 record(s):  |
+| Poison Ivy -> Carolina Chickadee | g | Poecile carolinensis -> Toxicodendron radicans | 1 record(s): Poecile carolinensis eats Toxicodendron radicans |
+| Poison Ivy -> Two-spotted Bumble Bee | g | Bombus bimaculatus -> Toxicodendron radicans | 1 record(s): Bombus bimaculatus eats Toxicodendron radicans |
+| White Oak -> Two-spotted Bumble Bee | gf | Bombus bimaculatus -> Quercus alba | 0 record(s):  |
+| Chinkapin oak -> Two-spotted Bumble Bee | gf | Bombus bimaculatus -> Quercus muehlenbergii | 0 record(s):  |
+| Muscadine Grape -> Red Admiral | gg | Vanessa atalanta -> Vitis rotundifolia | 0 record(s):  |
+| Possom-haw holly -> Red Admiral | gg | Vanessa atalanta -> Ilex decidua | 0 record(s):  |
+| Muscadine Grape -> Eastern cottontail | gf | Sylvilagus floridanus -> Vitis rotundifolia | 0 record(s):  |
+| Muscadine Grape -> Red-bellied Woodpecker | gg | Melanerpes carolinus -> Vitis rotundifolia | 0 record(s):  |
+| Poison Ivy -> Red-bellied Woodpecker | g | Melanerpes carolinus -> Toxicodendron radicans | 1 record(s): Melanerpes carolinus eats Toxicodendron radicans |
+| Common Greenbrier -> Red-bellied Woodpecker | g | Melanerpes carolinus -> Smilax rotundifolia | 1 record(s): Melanerpes carolinus eats Smilax rotundifolia |
+| Possom-haw holly -> Red-bellied Woodpecker | g | Melanerpes carolinus -> Ilex decidua | 1 record(s): Melanerpes carolinus eats Ilex decidua |
+| Chinkapin oak -> Red-bellied Woodpecker | gg | Melanerpes carolinus -> Quercus muehlenbergii | 0 record(s):  |
+| Muscadine Grape -> Blue Jay | gg | Cyanocitta cristata -> Vitis rotundifolia | 0 record(s):  |
+| Chinkapin oak -> Blue Jay | gg | Cyanocitta cristata -> Quercus muehlenbergii | 0 record(s):  |
+| Carolina Chickadee -> Black Rat Snake | g | Pantherophis obsoletus -> Poecile carolinensis | 1 record(s): Pantherophis obsoletus preysOn Poecile carolinensis |
 
 ### Links with no GloBI record (be careful with these)
-- whiteoak -> tuftedtitmouse (no evidence entry)
-- virginiacreepe -> tuftedtitmouse (no evidence entry)
-- elliottsbent -> northerncardin (no evidence entry)
-- Lyreleaf sage -> northerncardin (no evidence entry)
-- virginiacreepe -> northerncardin (no evidence entry)
-- Lyreleaf sage -> redadmiral (no evidence entry)
-- virginiacreepe -> redadmiral (no evidence entry)
-- elliottsbent -> easterncottont (no evidence entry)
-- mayapple -> easterncottont (no evidence entry)
-- virginiacreepe -> easterncottont (no evidence entry)
-- whiteoak -> redbelliedwood (no evidence entry)
-- elliottsbent -> redbelliedwood (no evidence entry)
-- Lyreleaf sage -> redbelliedwood (no evidence entry)
-- virginiacreepe -> redbelliedwood (no evidence entry)
-- whiteoak -> bluejay (no evidence entry)
-- elliottsbent -> bluejay (no evidence entry)
-- virginiacreepe -> bluejay (no evidence entry)
-- virginiacreepe -> turkeyvulture (no evidence entry)
-- easterncottont -> turkeyvulture (no evidence entry)
-- northerncardin -> blackratsnake (no evidence entry)
-- easterncottont -> blackratsnake (no evidence entry)
+(none)
 

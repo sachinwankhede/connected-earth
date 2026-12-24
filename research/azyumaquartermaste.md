@@ -1,6 +1,6 @@
 # Research file: Yuma Quartermaster Depot State Historic Park (azyumaquartermaste)
 
-Retrieved 2026-11-13. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Arizona, USA. Coordinates 32.7277, -114.6227. Kind: Forest.
@@ -14,12 +14,12 @@ Arizona, USA. Coordinates 32.7277, -114.6227. Kind: Forest.
 
 **Current sources:** Wikipedia: Yuma Quartermaster Depot State Historic Park <https://en.wikipedia.org/wiki/Yuma_Quartermaster_Depot_State_Historic_Park>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
 
-## 3. Species in the app (20)
-Fremont's cottonwood (populus fremontii), screwbean (prosopis pubescens), sunflower (helianthus annuus), seasideheliotr (heliotropium curassavicum), goodingsblackw (salix gooddingii), Lesser Sunflower (helianthus petiolaris), mourningdove (zenaida macroura), eurasiancollar (streptopelia decaocto), greattailedgra (quiscalus mexicanus), xyphontrigutta (xyphon triguttatum), desertcottonta (sylvilagus audubonii), roundtailedgro (xerospermophilus tereticaudus), whitethroatedw (neotoma albigula), verdin (auriparus flaviceps), northernmockin (mimus polyglottos), yellowrumpedwa (setophaga coronata), sun (sunlight), rain (rainfall), soil (soil and nutrients), decomp (decomposer community)
+## 3. Species in the app (19)
+Fremont cottonwood (Populus fremontii), Screw-bean (Prosopis pubescens), Common sunflower (Helianthus annuus), Seaside Heliotrope (Heliotropium curassavicum), Gooding's black willow (Salix gooddingii), Lesser sunflower (Helianthus petiolaris), Mourning Dove (Zenaida macroura), Eurasian Collared-Dove (Streptopelia decaocto), Great-tailed Grackle (Quiscalus mexicanus), Desert cottontail (Sylvilagus audubonii), Round-tailed Ground Squirrel (Xerospermophilus tereticaudus), White-throated woodrat (Neotoma albigula), Verdin (Auriparus flaviceps), Northern Mockingbird (Mimus polyglottos), Yellow-rumped Warbler (Setophaga coronata), Jerusalem thorn (Parkinsonia aculeata), Abert's Towhee (Melozone aberti), Gila woodpecker (Melanerpes uropygialis), Raccoon (Procyon lotor)
 
 ## 4. Wikipedia text
 ### Colorado River State Historic Park
-Source: <https://en.wikipedia.org/wiki/Colorado_River_State_Historic_Park> (CC BY-SA), retrieved 2026-11-13.
+Source: <https://en.wikipedia.org/wiki/Colorado_River_State_Historic_Park> (CC BY-SA), retrieved 2026-12-24. Revision 1362540498.
 
 Colorado River State Historic Park, formerly Yuma Crossing State Historic Park and Yuma Quartermaster Depot State Historic Park, and now one of the Yuma Crossing and Associated Sites on the National Register of Historic Places in the Yuma Crossing National Heritage Area. It is an Arizona state park in the city of Yuma, Arizona, US.
 The Yuma Quartermaster Depot was an important quartermaster depot during the 1870s. Goods were shipped up the Colorado River from the Gulf of California and stored at Yuma for distribution to the desert frontier forts in the Southwestern United States territories.
@@ -44,41 +44,54 @@ Four of the five original buildings house historic exhibits. The storehouse deta
 The park is open to picnicking. A day use facility under a shade ramada is available for group use with reservations. Picnic tables are available throughout the park as is one pavilion.
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-11-13. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
+| Common sunflower -> Mourning Dove | g | Zenaida macroura -> Helianthus annuus | 2 record(s): Zenaida macroura eats Helianthus annuus |
+| Lesser sunflower -> Mourning Dove | gg | Zenaida macroura -> Helianthus petiolaris | 0 record(s):  |
+| Screw-bean -> Mourning Dove | gf | Zenaida macroura -> Prosopis pubescens | 0 record(s):  |
+| Common sunflower -> Eurasian Collared-Dove | gg | Streptopelia decaocto -> Helianthus annuus | 0 record(s):  |
+| Lesser sunflower -> Eurasian Collared-Dove | gg | Streptopelia decaocto -> Helianthus petiolaris | 0 record(s):  |
+| Gooding's black willow -> Eurasian Collared-Dove | gg | Streptopelia decaocto -> Salix gooddingii | 0 record(s):  |
+| Fremont cottonwood -> Eurasian Collared-Dove | gg | Streptopelia decaocto -> Populus fremontii | 0 record(s):  |
+| Screw-bean -> Eurasian Collared-Dove | gf | Streptopelia decaocto -> Prosopis pubescens | 0 record(s):  |
+| Seaside Heliotrope -> Eurasian Collared-Dove | gg | Streptopelia decaocto -> Heliotropium curassavicum | 0 record(s):  |
+| Gooding's black willow -> Great-tailed Grackle | gf | Quiscalus mexicanus -> Salix gooddingii | 0 record(s):  |
+| Fremont cottonwood -> Great-tailed Grackle | gf | Quiscalus mexicanus -> Populus fremontii | 0 record(s):  |
+| Screw-bean -> Great-tailed Grackle | gf | Quiscalus mexicanus -> Prosopis pubescens | 0 record(s):  |
+| Common sunflower -> Desert cottontail | gf | Sylvilagus audubonii -> Helianthus annuus | 0 record(s):  |
+| Lesser sunflower -> Desert cottontail | gf | Sylvilagus audubonii -> Helianthus petiolaris | 0 record(s):  |
+| Common sunflower -> Round-tailed Ground Squirrel | gf | Xerospermophilus tereticaudus -> Helianthus annuus | 0 record(s):  |
+| Lesser sunflower -> Round-tailed Ground Squirrel | gf | Xerospermophilus tereticaudus -> Helianthus petiolaris | 0 record(s):  |
+| Common sunflower -> White-throated woodrat | gf | Neotoma albigula -> Helianthus annuus | 0 record(s):  |
+| Lesser sunflower -> White-throated woodrat | gf | Neotoma albigula -> Helianthus petiolaris | 0 record(s):  |
+| Screw-bean -> White-throated woodrat | gg | Neotoma albigula -> Prosopis pubescens | 0 record(s):  |
+| Screw-bean -> Verdin | gf | Auriparus flaviceps -> Prosopis pubescens | 0 record(s):  |
+| Common sunflower -> Northern Mockingbird | g | Mimus polyglottos -> Helianthus annuus | 1 record(s): Mimus polyglottos eats Helianthus annuus |
+| Lesser sunflower -> Northern Mockingbird | gg | Mimus polyglottos -> Helianthus petiolaris | 0 record(s):  |
+| Gooding's black willow -> Northern Mockingbird | gf | Mimus polyglottos -> Salix gooddingii | 0 record(s):  |
+| Fremont cottonwood -> Northern Mockingbird | gf | Mimus polyglottos -> Populus fremontii | 0 record(s):  |
+| Screw-bean -> Northern Mockingbird | gf | Mimus polyglottos -> Prosopis pubescens | 0 record(s):  |
+| Common sunflower -> Yellow-rumped Warbler | g | Setophaga coronata -> Helianthus annuus | 1 record(s): Setophaga coronata eats Helianthus annuus |
+| Lesser sunflower -> Yellow-rumped Warbler | gg | Setophaga coronata -> Helianthus petiolaris | 0 record(s):  |
+| Gooding's black willow -> Yellow-rumped Warbler | gg | Setophaga coronata -> Salix gooddingii | 0 record(s):  |
+| Fremont cottonwood -> Yellow-rumped Warbler | gf | Setophaga coronata -> Populus fremontii | 0 record(s):  |
+| Screw-bean -> Yellow-rumped Warbler | gf | Setophaga coronata -> Prosopis pubescens | 0 record(s):  |
+| Jerusalem thorn -> Eurasian Collared-Dove | gf | Streptopelia decaocto -> Parkinsonia aculeata | 0 record(s):  |
+| Screw-bean -> Abert's Towhee | gg | Melozone aberti -> Prosopis pubescens | 0 record(s):  |
+| Jerusalem thorn -> Abert's Towhee | gf | Melozone aberti -> Parkinsonia aculeata | 0 record(s):  |
+| Jerusalem thorn -> White-throated woodrat | gf | Neotoma albigula -> Parkinsonia aculeata | 0 record(s):  |
+| Jerusalem thorn -> Verdin | gg | Auriparus flaviceps -> Parkinsonia aculeata | 0 record(s):  |
+| Jerusalem thorn -> Northern Mockingbird | gf | Mimus polyglottos -> Parkinsonia aculeata | 0 record(s):  |
+| Screw-bean -> Gila woodpecker | gf | Melanerpes uropygialis -> Prosopis pubescens | 0 record(s):  |
+| Jerusalem thorn -> Gila woodpecker | gf | Melanerpes uropygialis -> Parkinsonia aculeata | 0 record(s):  |
+| Screw-bean -> Raccoon | gf | Procyon lotor -> Prosopis pubescens | 0 record(s):  |
+| Fremont cottonwood -> Raccoon | gf | Procyon lotor -> Populus fremontii | 0 record(s):  |
+| Jerusalem thorn -> Raccoon | gf | Procyon lotor -> Parkinsonia aculeata | 0 record(s):  |
+| Gooding's black willow -> Raccoon | gf | Procyon lotor -> Salix gooddingii | 0 record(s):  |
+| Mourning Dove -> Raccoon | g | Procyon lotor -> Zenaida macroura | 1 record(s): Procyon lotor eats Zenaida macroura |
 
 ### Links with no GloBI record (be careful with these)
-- sunflower -> mourningdove (no evidence entry)
-- Lesser Sunflower -> mourningdove (no evidence entry)
-- screwbean -> mourningdove (no evidence entry)
-- sunflower -> eurasiancollar (no evidence entry)
-- Lesser Sunflower -> eurasiancollar (no evidence entry)
-- goodingsblackw -> eurasiancollar (no evidence entry)
-- Fremont's cottonwood -> eurasiancollar (no evidence entry)
-- screwbean -> eurasiancollar (no evidence entry)
-- seasideheliotr -> eurasiancollar (no evidence entry)
-- goodingsblackw -> greattailedgra (no evidence entry)
-- Fremont's cottonwood -> greattailedgra (no evidence entry)
-- screwbean -> greattailedgra (no evidence entry)
-- screwbean -> xyphontrigutta (no evidence entry)
-- sunflower -> desertcottonta (no evidence entry)
-- Lesser Sunflower -> desertcottonta (no evidence entry)
-- sunflower -> roundtailedgro (no evidence entry)
-- Lesser Sunflower -> roundtailedgro (no evidence entry)
-- sunflower -> whitethroatedw (no evidence entry)
-- Lesser Sunflower -> whitethroatedw (no evidence entry)
-- screwbean -> whitethroatedw (no evidence entry)
-- screwbean -> verdin (no evidence entry)
-- sunflower -> northernmockin (no evidence entry)
-- Lesser Sunflower -> northernmockin (no evidence entry)
-- goodingsblackw -> northernmockin (no evidence entry)
-- Fremont's cottonwood -> northernmockin (no evidence entry)
-- screwbean -> northernmockin (no evidence entry)
-- sunflower -> yellowrumpedwa (no evidence entry)
-- Lesser Sunflower -> yellowrumpedwa (no evidence entry)
-- goodingsblackw -> yellowrumpedwa (no evidence entry)
-- Fremont's cottonwood -> yellowrumpedwa (no evidence entry)
-- screwbean -> yellowrumpedwa (no evidence entry)
+(none)
 

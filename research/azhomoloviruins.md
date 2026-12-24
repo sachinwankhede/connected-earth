@@ -1,6 +1,6 @@
 # Research file: Homolovi Ruins State Park (azhomoloviruins)
 
-Retrieved 2026-11-13. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Arizona, USA. Coordinates 35.0542, -110.6534. Kind: Forest.
@@ -14,12 +14,12 @@ Arizona, USA. Coordinates 35.0542, -110.6534. Kind: Forest.
 
 **Current sources:** Wikipedia: Homolovi Ruins State Park <https://en.wikipedia.org/wiki/Homolovi_Ruins_State_Park>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
 
-## 3. Species in the app (18)
-White Nightshade (solanum elaeagnifolium), gambeloak (quercus gambelii), shadscale (atriplex confertifolia), Nut Pine (pinus edulis), newmexicosaltb (atriplex obovata), foxtailbrome (bromus rubens), whitecrownedsp (zonotrichia leucophrys), roughharvester (pogonomyrmex rugosus), tomatohornworm (manduca quinquemaculatus), donkey (equus asinus), westernharvest (reithrodontomys megalotis), ordskangaroora (dipodomys ordii), Common Raven (corvus corax), hornedlark (eremophila alpestris), sun (sunlight), rain (rainfall), soil (soil and nutrients), decomp (decomposer community)
+## 3. Species in the app (16)
+Silverleaf nightshade (Solanum elaeagnifolium), Gambel oak (Quercus gambelii), Shadscale (Atriplex confertifolia), Pinyon pine (Pinus edulis), Foxtail Brome (Bromus rubens), White-crowned Sparrow (Zonotrichia leucophrys), Rough Harvester Ant (Pogonomyrmex rugosus), Tomato Hornworm (Manduca quinquemaculatus), Donkey (Equus asinus), Western harvest mouse (Reithrodontomys megalotis), Ord's kangaroo rat (Dipodomys ordii), Common raven (Corvus corax), Horned Lark (Eremophila alpestris), Four-wing saltbush (Atriplex canescens), Sand sagebrush (Artemisia filifolia), Eastern deer mouse (Peromyscus maniculatus)
 
 ## 4. Wikipedia text
 ### Homolovi State Park
-Source: <https://en.wikipedia.org/wiki/Homolovi_State_Park> (CC BY-SA), retrieved 2026-11-13.
+Source: <https://en.wikipedia.org/wiki/Homolovi_State_Park> (CC BY-SA), retrieved 2026-12-24. Revision 1387801823.
 
 Homolovi State Park is a state park of Arizona, United States, preserving over 300 Ancestral Puebloan archaeological sites. Homolovi or Homol'ovi (the Hopi spelling of the word) is a Hopi word meaning "place of the little hills". The park is located just over a mile north of Winslow, Arizona, and features historical exhibits, interpretive programs, birdwatching, and hiking. There is a year-round campground, restrooms with showers  and an RV dump station. The park was closed to visitors from February 22, 2010 to March 18, 2011 due to state budget cuts.
 From 1986 to its 2011 reopening, the name of the park was Homolovi Ruins State Park. The Hopi tribe lobbied the Arizona parks board to remove "Ruins" from the name, as the Hopi tribe considers them spiritually alive. During a meeting in Winslow on March 17, 2011, the board unanimously voted to change the name and to add the tagline "ancestral Hopi villages" to the park.
@@ -42,33 +42,39 @@ A bird checklist, available at the visitor center, lists over 100 species that c
 The entrance to the park is located on Arizona State Route 87, 1.3 miles (2.1 km) north of Exit 257 off of Interstate 40.
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-11-13. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
+| Silverleaf nightshade -> White-crowned Sparrow | gg | Zonotrichia leucophrys -> Solanum elaeagnifolium | 0 record(s):  |
+| Gambel oak -> White-crowned Sparrow | gg | Zonotrichia leucophrys -> Quercus gambelii | 0 record(s):  |
+| Shadscale -> White-crowned Sparrow | gf | Zonotrichia leucophrys -> Atriplex confertifolia | 0 record(s):  |
+| Foxtail Brome -> White-crowned Sparrow | gf | Zonotrichia leucophrys -> Bromus rubens | 0 record(s):  |
+| Gambel oak -> Donkey | gg | Equus asinus -> Quercus gambelii | 0 record(s):  |
+| Foxtail Brome -> Donkey | gf | Equus asinus -> Bromus rubens | 0 record(s):  |
+| Silverleaf nightshade -> Western harvest mouse | gg | Reithrodontomys megalotis -> Solanum elaeagnifolium | 0 record(s):  |
+| Shadscale -> Western harvest mouse | gg | Reithrodontomys megalotis -> Atriplex confertifolia | 0 record(s):  |
+| Foxtail Brome -> Western harvest mouse | gf | Reithrodontomys megalotis -> Bromus rubens | 0 record(s):  |
+| Foxtail Brome -> Ord's kangaroo rat | gf | Dipodomys ordii -> Bromus rubens | 0 record(s):  |
+| Foxtail Brome -> Rough Harvester Ant | gf | Pogonomyrmex rugosus -> Bromus rubens | 0 record(s):  |
+| Silverleaf nightshade -> Tomato Hornworm | gg | Manduca quinquemaculatus -> Solanum elaeagnifolium | 0 record(s):  |
+| Silverleaf nightshade -> Common raven | gg | Corvus corax -> Solanum elaeagnifolium | 0 record(s):  |
+| Gambel oak -> Common raven | gg | Corvus corax -> Quercus gambelii | 0 record(s):  |
+| Shadscale -> Common raven | gf | Corvus corax -> Atriplex confertifolia | 0 record(s):  |
+| Pinyon pine -> Common raven | gg | Corvus corax -> Pinus edulis | 0 record(s):  |
+| Foxtail Brome -> Common raven | gg | Corvus corax -> Bromus rubens | 0 record(s):  |
+| Shadscale -> Horned Lark | gf | Eremophila alpestris -> Atriplex confertifolia | 0 record(s):  |
+| Foxtail Brome -> Horned Lark | gf | Eremophila alpestris -> Bromus rubens | 0 record(s):  |
+| Four-wing saltbush -> White-crowned Sparrow | gf | Zonotrichia leucophrys -> Atriplex canescens | 0 record(s):  |
+| Sand sagebrush -> White-crowned Sparrow | gf | Zonotrichia leucophrys -> Artemisia filifolia | 0 record(s):  |
+| Gambel oak -> Eastern deer mouse | gf | Peromyscus maniculatus -> Quercus gambelii | 0 record(s):  |
+| Four-wing saltbush -> Western harvest mouse | gg | Reithrodontomys megalotis -> Atriplex canescens | 0 record(s):  |
+| Sand sagebrush -> Western harvest mouse | gf | Reithrodontomys megalotis -> Artemisia filifolia | 0 record(s):  |
+| Four-wing saltbush -> Common raven | gg | Corvus corax -> Atriplex canescens | 0 record(s):  |
+| Sand sagebrush -> Common raven | gg | Corvus corax -> Artemisia filifolia | 0 record(s):  |
+| Four-wing saltbush -> Horned Lark | gf | Eremophila alpestris -> Atriplex canescens | 0 record(s):  |
+| Sand sagebrush -> Horned Lark | gf | Eremophila alpestris -> Artemisia filifolia | 0 record(s):  |
 
 ### Links with no GloBI record (be careful with these)
-- White Nightshade -> whitecrownedsp (no evidence entry)
-- gambeloak -> whitecrownedsp (no evidence entry)
-- shadscale -> whitecrownedsp (no evidence entry)
-- newmexicosaltb -> whitecrownedsp (no evidence entry)
-- foxtailbrome -> whitecrownedsp (no evidence entry)
-- gambeloak -> donkey (no evidence entry)
-- foxtailbrome -> donkey (no evidence entry)
-- White Nightshade -> westernharvest (no evidence entry)
-- shadscale -> westernharvest (no evidence entry)
-- newmexicosaltb -> westernharvest (no evidence entry)
-- foxtailbrome -> westernharvest (no evidence entry)
-- foxtailbrome -> ordskangaroora (no evidence entry)
-- foxtailbrome -> roughharvester (no evidence entry)
-- White Nightshade -> tomatohornworm (no evidence entry)
-- White Nightshade -> Common Raven (no evidence entry)
-- gambeloak -> Common Raven (no evidence entry)
-- shadscale -> Common Raven (no evidence entry)
-- Nut Pine -> Common Raven (no evidence entry)
-- newmexicosaltb -> Common Raven (no evidence entry)
-- foxtailbrome -> Common Raven (no evidence entry)
-- shadscale -> hornedlark (no evidence entry)
-- newmexicosaltb -> hornedlark (no evidence entry)
-- foxtailbrome -> hornedlark (no evidence entry)
+(none)
 

@@ -1,6 +1,6 @@
 # Research file: Natural Bridge State Resort Park (kynaturalbridgesta)
 
-Retrieved 2026-12-10. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Kentucky, USA. Coordinates 37.7705, -83.6878. Kind: Forest.
@@ -19,7 +19,7 @@ Calico-bush (Kalmia latifolia), Great laurel (Rhododendron maximum), Large white
 
 ## 4. Wikipedia text
 ### Natural Bridge State Resort Park
-Source: <https://en.wikipedia.org/wiki/Natural_Bridge_State_Resort_Park> (CC BY-SA), retrieved 2026-12-10.
+Source: <https://en.wikipedia.org/wiki/Natural_Bridge_State_Resort_Park> (CC BY-SA), retrieved 2026-12-24. Revision 1362616502.
 
 Natural Bridge State Resort Park is a public recreation area located along the Middle Fork of the Red River, two miles south of the unincorporated community of Slade, in Powell and Wolfe counties, Kentucky, United States. The state park lies adjacent to the Red River Gorge geologic area and is surrounded by the Daniel Boone National Forest. Its namesake natural bridge is the centerpiece of the park. The natural sandstone arch spans 78 feet (24 m) and is 65 feet (20 m) high. The natural process of weathering formed the arch over millions of years. Some of the most famous sites in the park are the arch itself, "Lover's Leap", and "Fat Man's Squeeze".
 The park is approximately 2,300 acres (930 ha), of which around 1,200 acres (490 ha) is dedicated by the Office of Kentucky Nature Preserves as a nature preserve. In 1981, this land was dedicated into the nature preserves system to protect the ecological communities and rare species habitat. The first federally endangered Virginia big-eared bats, Corynorhinus townsendii virginianus, recorded in Kentucky were found at Natural Bridge State Resort Park in the 1950s.
@@ -36,7 +36,7 @@ Natural Bridge has several unique sandstone rock formations, including the Balan
 == Gallery ==
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-10. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
