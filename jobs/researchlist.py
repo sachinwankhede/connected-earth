@@ -21,7 +21,8 @@ def stale():
         if p.get('story') or not any('wikipedia.org/wiki/' in str(s.get('url')) and s.get('rev') for s in p.get('sources') or []): continue
         r = subprocess.run(['git', 'show', 'origin/research:research/%s.md' % pid], capture_output=True, text=True, cwd=ROOT)
         a = g.article_read(r.stdout)
-        if not a or a[1] is None: out.append(pid)   # no revision: a file from before #1795, read again (Yellowstone, Davidsonville, 24 Dec)
+        named = [str(s.get('title')).split(': ', 1)[-1] for s in p.get('sources') or [] if 'wikipedia.org/wiki/' in str(s.get('url')) and s.get('rev')]
+        if not a or a[1] is None or not g.names_read(r.stdout) & set(named): out.append(pid)   # no revision: a file from before #1795, read again (Yellowstone, Davidsonville, 24 Dec)
     return out
 def pick(spec):
     if not spec.startswith('next:'): return [s.strip() for s in spec.split(',') if s.strip()]

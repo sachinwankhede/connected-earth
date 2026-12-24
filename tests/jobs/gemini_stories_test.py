@@ -452,4 +452,12 @@ class ListPageTests(unittest.TestCase):   # mawells, 24 Dec
         self.assertTrue(r.is_list_page(self.LIST))
         self.assertFalse(r.is_list_page('Wells State Park is in Sturbridge.'))
 
+class RenamedPageTests(unittest.TestCase):   # arolddavidsonville, 24 Dec
+    TEXT = '## 4. Wikipedia text\n### New Name\nSource: <x> (CC BY-SA), retrieved 2026-12-24. Revision 7. Asked as "Old Name".\n\nIt is a park.\n'
+    def test_the_article_is_known_by_the_title_the_place_names(self):
+        self.assertEqual(g.article_read(self.TEXT), ('Old Name', 7))
+    def test_both_titles_count_as_read(self):
+        self.assertEqual(g.names_read(self.TEXT), {'New Name', 'Old Name'})
+
+
 if __name__ == '__main__': unittest.main()
