@@ -1,28 +1,28 @@
 {
  "verdict": "flag",
  "problems": [
-  "The text refers to the park as 'Columbia Hills State Park' while the source identifies it as 'Columbia Hills Historical State Park'."
+  "The text states the park features petroglyph panels 'installed in the park' without mentioning they were moved there to save them from flooding, which is misleading."
  ],
- "reason": "The name of the park is incomplete according to the provided source text.",
+ "reason": "The description of the petroglyphs is incomplete and potentially confusing as it omits the historical context provided in the source text regarding their relocation.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Columbia Hills State Park is a Washington state park occupying 3,338 acres on Horsethief Lake, an impoundment of the Columbia River in Klickitat County. Created in 2003, it features petroglyph panels saved from inundation by the nearby Dalles Dam.",
- "matters": "The park was formed by the merger of Horsethief Lake State Park and Dalles Mountain Ranch.",
+ "story": "Columbia Hills State Park occupies 3,338 acres on Horsethief Lake in Klickitat County, Washington. Created in 2003, it features petroglyph panels installed in the park.",
+ "matters": "The state park sits on Horsethief Lake, which is an impoundment of the Columbia River.",
  "id": "wacolumbiahills",
  "name": "Columbia Hills State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 2026,
-  "candidatesTokenCount": 70,
-  "totalTokenCount": 2096,
+  "promptTokenCount": 2009,
+  "candidatesTokenCount": 92,
+  "totalTokenCount": 2101,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 2026
+    "tokenCount": 2009
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T14:45:54+00:00",
- "rejected": "The text refers to the park as 'Columbia Hills State Park' while the source identifies it as 'Columbia Hills Historical State Park'."
+ "at": "2026-12-24T15:15:54+00:00",
+ "rejected": "The text states the park features petroglyph panels 'installed in the park' without mentioning they were moved there to save them from flooding, which is misleading."
 }

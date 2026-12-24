@@ -1,5 +1,17 @@
 # REVIEW-43.md
 
+## White Lake State Park (`nhwhitelake`)
+
+**Story** (36 words): White Lake State Park is a public recreation area in Tamworth, New Hampshire, in the United States. It covers 902.7 acres and surrounds White Lake, which is a typical glacial lake. The park is open year-round.
+
+**Why it matters** (31 words): The park's 72-acre stand of pitch pine trees was designated a National Natural Landmark in 1980. It is accessible by a walking trail that also passes a series of kettle bogs.
+
+## Allaire State Park (`njallaire`)
+
+**Story** (54 words): Allaire State Park is located in Monmouth County, New Jersey, United States, and is part of the New Jersey Coastal Heritage Trail Route. The park is known for its restored 19th century ironworks, Allaire Village, on the park premises, and also hosts the Pine Creek Railroad. The Manasquan River flows eastward through the park.
+
+**Why it matters** (31 words): The park is located in the coastal plain geographic region of New Jersey and is an example of podzolic soils, which are high in iron particle content and are fairly acidic.
+
 ## Allamuchy Mountain State Park (`njallamuchymountai`)
 
 **Story** (48 words): Allamuchy Mountain State Park is located in Allamuchy Township and Byram Township in the Allamuchy Mountain region of New Jersey. The 2,440 acres of mixed oak and hardwood forests and maintained fields of this natural area display various stages of succession and are situated on the Musconetcong River.
@@ -77,16 +89,4 @@
 **Story** (53 words): Parvin State Park is a state park located in the southwestern part of New Jersey, situated around Parvin Lake on the edge of the Pine Barrens. In 1796, Lemuel Parvin settled in the area and dammed the Muddy Run stream to create Parvin Lake. The park includes pine forests, hardwood forests, and swamps.
 
 **Why it matters** (28 words): The park is in an area of transition between the Pine Barrens and hardwood forest, making its ecology unusually diverse. The endangered swamp pink grows in the park.
-
-## Pigeon Swamp State Park (`njpigeonswamp`)
-
-**Story** (46 words): Pigeon Swamp State Park is a 1,078-acre New Jersey state park in South Brunswick. It is an undeveloped park featuring open ponds, uplands hardwood forests, and an inner coastal plain lowland deciduous hardwood forest. At one time, it was a major nesting site for passenger pigeons.
-
-**Why it matters** (19 words): The park was declared a National Natural Landmark in December 1976. It is located in the Lawrence Brook watershed.
-
-## Rancocas State Park (`njrancocas`)
-
-**Story** (38 words): Rancocas State Park covers 1,252 acres in Burlington County, New Jersey, United States. Established in 1965, it is located near the confluence of the South and North branches of the Rancocas Creek and an extensive freshwater tidal marsh.
-
-**Why it matters** (16 words): The protected area is overseen and operated by the New Jersey Division of Parks and Forestry.
 

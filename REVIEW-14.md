@@ -1,5 +1,11 @@
 # REVIEW-14.md
 
+## Little Ocmulgee State Park (`galittleocmulgee`)
+
+**Story** (44 words): Little Ocmulgee State Park is a 1,360-acre Georgia state park located in the USA, north of McRae-Helena. Part of the park was initially built by the Civilian Conservation Corps during the Great Depression around a natural diversion of the Little Ocmulgee into a lake.
+
+**Why it matters** (27 words): The park includes the Oak Ridge Trail, allowing visitors to see native wildlife and plants, and features a lake with a beach surrounded by fine white sand.
+
 ## Mistletoe State Park (`gamistletoe`)
 
 **Story** (31 words): Mistletoe State Park is a 1,972 acre Georgia state park located northwest of Augusta, Georgia on the southern shore of Lake Strom Thurmond. The park gets its name from Mistletoe Corners.
@@ -78,15 +84,9 @@
 
 **Why it matters** (30 words): The park is home to the ʻoʻopu ʻalamoʻo, which is an endemic Hawaiian species of goby fish that spawns in the stream above the waterfall, but matures in the sea.
 
-## Heeia Kea Valley Nature Park (undevel) (`hiheeiakeavalleyna`)
+## Ha'ena State Park (`hihaena`)
 
-**Story** (12 words): Heeia Kea Valley Nature Park is a forest located in Hawaii, USA.
+**Story** (42 words): Hāʻena State Park is a state park on the north shore of the Hawaiian island of Kauaʻi, covering 230 acres. It provides access to beaches, trails, and several ancient Hawaiian sites, including sea caves estimated to be more than 4,000 years old.
 
-**Why it matters** (8 words): The park provides a home for various species.
-
-## Kaena Point State Park (`hikaenapoint`)
-
-**Story** (21 words): Kaena Point State Park is a forest located in Hawaii, USA. It is home to plants such as yellowilima and bayhops.
-
-**Why it matters** (14 words): It supports a variety of species including birds and insects found within the region.
+**Why it matters** (17 words): The park is a destination management example for state parks that are environmentally, culturally, or historically unique.
 

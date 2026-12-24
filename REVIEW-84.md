@@ -1,5 +1,35 @@
 # REVIEW-84.md
 
+## The Burren (`xireland`)
+
+**Story** (47 words): The Burren is a rocky landscape centered in County Clare on the west coast of Ireland, covering around 530 square kilometres. It features exposed limestone pavement and supports diverse plant growth due to a long growing season. Traditional strongholds for the European pine marten include the Burren.
+
+**Why it matters** (35 words): The region supports rich plant growth such as the mountain avens. It serves as a traditional stronghold for the European pine marten, whose recovering population helps native red squirrels by preying on invasive grey squirrels.
+
+## Hula Valley (Hula Nature Reserve and Agamon Hula) (`xisrael`)
+
+**Story** (58 words): The Hula Valley is a topographic depression forming a valley and fertile agricultural region in northern Israel with abundant fresh water that used to be part covered by marshland and Lake Hula. It covers an area of 177 square kilometers. A small section of the valley was later reflooded in an attempt to revive a nearly extinct ecosystem.
+
+**Why it matters** (33 words): It is a major stopover for birds migrating along the Great Rift Valley between Africa, Europe, and Asia, with an estimated 500 million migrating birds now pass through the Hula Valley every year.
+
+## Gran Paradiso National Park (`xitaly`)
+
+**Story** (43 words): Gran Paradiso National Park is an Italian national park in the Graian Alps, between the Aosta Valley and Piedmont regions. Encompassing 703 square kilometres of alpine terrain, it protects animals like the Alpine ibex, which once survived here with only about 60 individuals.
+
+**Why it matters** (25 words): It is connected to France's Vanoise National Park, and together they co-operate in managing the Alpine ibex population, which moves across their shared boundary seasonally.
+
+## Blue and John Crow Mountains National Park (`xjamaica`)
+
+**Story** (53 words): Blue and John Crow Mountains National Park covers 495.2 square kilometers of Jamaica. It accounts for 4.5% of Jamaica's land surface and was inscribed as a UNESCO World Heritage Site on 3 July 2015. The park is recognized for its biodiversity and derives its name from the Blue Mountains and the turkey vulture.
+
+**Why it matters** (39 words): The park is the last of two known habitats of the giant swallowtail butterfly, the largest butterfly in the Western Hemisphere. It also serves as a refuge for the endangered Jamaican blackbird, the Jamaican boa, and the Jamaican hutia.
+
+## Dana Biosphere Reserve (`xjordan`)
+
+**Story** (36 words): Dana Biosphere Reserve is Jordan's largest nature reserve, located in south-central Jordan. Founded in 1989, it covers 308 square kilometres. The reserve crosses four bio-geographical zones and is home to hundreds of plant and animal species.
+
+**Why it matters** (25 words): It shelters threatened species like the Nubian ibex and caracal. The diverse environment is the southernmost area in the world to host the Mediterranean cypress.
+
 ## Korgalzhyn State Nature Reserve (Tengiz-Korgalzhyn Lakes) (`xkaz`)
 
 **Story** (56 words): Korgalzhyn State Nature Reserve covers an area of 543,171 hectares in the Aqmola and Karaganda regions of Kazakhstan, located west of the city of Astana. It includes numerous salt and fresh water bodies, such as Lake Tengiz. The protected reserve territory is home to wolves, saiga antelopes, bobak marmots, and the northernmost population of greater flamingos.
@@ -59,34 +89,4 @@
 **Story** (53 words): Sapo National Park is located in Sinoe County, Liberia, and covers an area of 1,804 square kilometers. It is the country's largest protected area of rainforest and contains the second-largest area of primary tropical rainforest in West Africa. The park is home to wildlife including the African forest elephant and the pygmy hippopotamus.
 
 **Why it matters** (29 words): The park is located in the Upper Guinean forest ecosystem, which is a biodiversity hotspot. This ecosystem contains the highest mammal species diversity of any region in the world.
-
-## Curonian Spit (`xlithuania`)
-
-**Story** (43 words): The Curonian Spit is a 98-kilometre-long, thin, curved sand-dune spit that separates the Curonian Lagoon from the Baltic Sea, shared by Lithuania and Russia. It is home to the highest moving sand dunes in Europe, with some attaining a height of 60 metres.
-
-**Why it matters** (31 words): The location on the East Atlantic Flyway means it is frequently visited by migratory waterfowl, with between 10 and 20 million birds flying over the feature during spring and autumn migrations.
-
-## Müllerthal and Upper Sûre forests (`xluxembourg`)
-
-**Story** (42 words): The Mullerthal region is located in the east of Luxembourg and is dominated by craggy terrain, thick forests, caves, and small streams. The Upper Sûre Lake is a large reservoir in north-western Luxembourg created by the Esch-sur-Sûre Dam built in the 1950s.
-
-**Why it matters** (34 words): The region around the reservoir forms the Upper Sûre Natural Park, and the surrounding valley has been designated as a Ramsar site since 2004. The lake has a very high level of water quality.
-
-## Lake Ohrid Region (`xmacedonia`)
-
-**Story** (29 words): Lake Ohrid straddles the mountainous border between North Macedonia and Albania. It is one of Europe's deepest and oldest lakes, containing clear water and more than 200 endemic species.
-
-**Why it matters** (23 words): It has a unique aquatic ecosystem of worldwide importance. The lake shelters numerous endemic species, including the Ohrid trout and the Dalmatian pelican.
-
-## Codru Nature Reserve (Codrii) (`xmoldova`)
-
-**Story** (40 words): Codru Nature Reserve is a scientific reserve located in Străşeni District, Moldova. Established in 1971, it encompasses 5,177 hectares of protected forest ecosystem. The reserve is situated in the central part of Moldova and includes the Condriȓa forest reserve area.
-
-**Why it matters** (26 words): The Codru Reserve is the single known Moldovan location for the gastropod species Bulgarica cana and protects part of the forest ecosystem of the Codri area.
-
-## Hukaung Valley Tiger Reserve (`xmyanmar`)
-
-**Story** (33 words): Hukaung Valley Tiger Reserve is a protected area in northern Myanmar, covering 17,373.57 square kilometers in the Hukawng Valley. Established in 2004 and extended in 2010, it harbours evergreen and mixed deciduous forests.
-
-**Why it matters** (24 words): The valley is known as a habitat of tigers and the extremely rare leaf muntjac, also called the phet-gyi, dwarf deer or leaf deer.
 

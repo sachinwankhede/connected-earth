@@ -1,5 +1,35 @@
 # REVIEW-67.md
 
+## Routt National Forest (`usrouttnationalforest`)
+
+**Story** (39 words): Routt National Forest is located in northwestern Colorado and was established in 1905 by President Theodore Roosevelt. The forest is named after John Routt, the first Governor of Colorado, and contains seven wilderness areas entirely or partially within it.
+
+**Why it matters** (26 words): The Continental Divide divides the forest in half, with the eastern part drained by the North Platte River and the west drained by the Yampa River.
+
+## Saint Croix National Scenic Riverway (`ussaintcroixnationalscen`)
+
+**Story** (45 words): Saint Croix National Scenic Riverway is a federally protected system of riverways located in eastern Minnesota and northwestern Wisconsin. It protects 252 miles of river, including the St. Croix River and the Namekagon River, and is the largest scenic riverway east of the Mississippi River.
+
+**Why it matters** (21 words): It is one of the original eight National Wild and Scenic Rivers and is managed overall by the National Park Service.
+
+## Salt Plains National Wildlife Refuge (`ussaltplainsnationalwild`)
+
+**Story** (41 words): Salt Plains National Wildlife Refuge is located in northern Oklahoma along Great Salt Plains Lake. Established in March 1930, it contains 32,080 acres of protected land. The area is home to about 312 species of birds and 30 species of mammals.
+
+**Why it matters** (21 words): The refuge serves as a resting and breeding ground for migratory waterfowl and provides critical habitat for the endangered whooping crane.
+
+## Sam D. Hamilton Noxubee National Wildlife Refuge (`ussamdhamiltonnoxubeenat`)
+
+**Story** (43 words): Sam D. Hamilton Noxubee National Wildlife Refuge is a National Wildlife Refuge located in the U.S. state of Mississippi, in Noxubee, Oktibbeha, and Winston Counties. Established in 1940, the refuge covers 48,000 acres, with approximately 44,500 acres consisting of bottomland and upland forest.
+
+**Why it matters** (31 words): The refuge serves as a resting and feeding area for migratory birds and as an example of proper land stewardship, providing a safe haven for migratory bird species and other animals.
+
+## San Bernardino National Forest (`ussanbernardinonationalf`)
+
+**Story** (35 words): San Bernardino National Forest is a United States national forest in Southern California. It encompasses 823,816 acres and includes seven wilderness areas. The forest features the two tallest waterfalls in Southern California and Lost Lake.
+
+**Why it matters** (21 words): The reserve was created for the protection of watersheds and water resources. It contains an estimated 87,400 acres of old growth.
+
 ## San Juan National Forest (`ussanjuannationalforest`)
 
 **Story** (41 words): The San Juan National Forest covers over 1,878,846 acres in western Colorado. Theodore Roosevelt created the forest by proclamation on June 3, 1905. It contains two alpine wilderness areas, the Weminuche and South San Juan, as well as the Piedra Area.
@@ -59,34 +89,4 @@
 **Story** (53 words): Sherburne National Wildlife Refuge is a National Wildlife Refuge of the United States in Sherburne County, Minnesota. The 30,700-acre refuge protects mixed habitat types including oak savanna, Big Woods, and wetlands. Over 230 species of birds, 58 species of mammals, and 25 species of reptiles and amphibians have been recorded in the refuge.
 
 **Why it matters** (29 words): The mixture of habitats and abundance of water bodies produced a large and diverse wildlife population. The area protects mixed habitat types including oak savanna, Big Woods, and wetlands.
-
-## Sheyenne National Grassland (`ussheyennenationalgrassl`)
-
-**Story** (42 words): Sheyenne National Grassland is located in southeastern North Dakota in the United States. It comprises 70,446 acres of public land and provides grazing land for approximately 83 cattle ranchers. A 31-mile segment of the North Country National Scenic Trail crosses the grassland.
-
-**Why it matters** (28 words): It is the only National Grassland in the tallgrass prairie region of the U.S. and provides habitat for the largest population of greater prairie chickens in North Dakota.
-
-## Shiawassee National Wildlife Refuge (`usshiawasseenationalwild`)
-
-**Story** (55 words): The Shiawassee National Wildlife Refuge is a National Wildlife Refuge in Saginaw County in the central portion of the lower peninsula of Michigan, established in 1953 to provide habitat for migratory waterfowl. It covers 9,870.35 acres and is known locally as the Shiawassee Flats. Over 265 species of birds have been documented on the refuge.
-
-**Why it matters** (34 words): It lies in the Saginaw Bay watershed, historically one of the largest and most productive wetland ecosystems in Michigan, and is designated as an Important Bird Area for its global significance to migratory waterfowl.
-
-## Silvio O. Conte National Fish And Wildlife Refuge (`ussilvioocontenationalfi`)
-
-**Story** (43 words): Silvio O. Conte National Fish and Wildlife Refuge was established in 1997. The watershed covers large areas of Vermont, New Hampshire, Massachusetts and Connecticut. It contains a great diversity of habitats, including a northern forest and rivers and streams used by migratory fishes.
-
-**Why it matters** (33 words): The refuge was established to conserve, protect and enhance the abundance and diversity of native plant, fish and wildlife species and the ecosystems on which they depend throughout the 7,200,000-acre Connecticut River watershed.
-
-## Sleeping Bear Dunes National Lakeshore (`ussleepingbeardunesnatio`)
-
-**Story** (46 words): Sleeping Bear Dunes National Lakeshore is located in the northwestern Lower Peninsula of Michigan, within Benzie and Leelanau counties. The park preserves 71,199 acres along a 35-mile stretch of Lake Michigan's eastern coastline. It is known for its dune formations, forests, beaches, and ancient glacial phenomena.
-
-**Why it matters** (31 words): The landscape was formed approximately 10,000 to 14,000 years ago during the Wisconsin glaciation. A section of the park was named the Sleeping Bear Dunes Wilderness by the United States Congress.
-
-## Stillwater National Wildlife Refuge (`usstillwaternationalwild`)
-
-**Story** (37 words): Stillwater National Wildlife Refuge is a National Wildlife Refuge of the United States in Nevada. Established in 1949, it encompasses 79,570 acres in the Lahontan Valley. The area is well known for its rich and diverse wetlands.
-
-**Why it matters** (30 words): The Stillwater wetlands are designated a site of international importance because hundreds of thousands of shorebirds pass through during migration. More than 280 species have been sighted in the area.
 

@@ -1,5 +1,17 @@
 # REVIEW-45.md
 
+## Conchas Lake State Park (`nmconchaslake`)
+
+**Story** (32 words): Conchas Lake State Park is located in northeastern New Mexico. Adjacent to a 25-mile long reservoir on the Canadian River, the state park is divided into two separate areas, north and south.
+
+**Why it matters** (17 words): The area provides a habitat for various animals such as mule deer, Canada geese, and red-tailed hawks.
+
+## Eagle Nest Lake State Park (`nmeaglenestlake`)
+
+**Story** (37 words): Eagle Nest Lake State Park is a state park in New Mexico, United States, established on July 3, 2004. Its main attraction is a 2,400-acre lake situated in a glacial valley on the slopes of Wheeler Peak.
+
+**Why it matters** (31 words): The surrounding mountains are rich in wildlife such as elk, deer, turkeys and bears. The lake is home to several species of fish including rainbow trout, brown trout, and kokanee salmon.
+
 ## Elephant Butte Lake State Park (`nmelephantbuttelak`)
 
 **Story** (52 words): Elephant Butte Lake State Park is a state park of New Mexico, United States, located along the shore of Elephant Butte Reservoir in Sierra County. The park is the largest state park in New Mexico and surrounds the state's largest reservoir. A stegomastodon fossil was discovered at the park in June 2014.
@@ -77,16 +89,4 @@
 **Story** (43 words): Channel Islands National Park consists of five of the eight Channel Islands off the coast of California. Five of the islands were made into the national park on March 5, 1980. The park covers 249,561 acres, of which 79,019 acres are federal land.
 
 **Why it matters** (38 words): The purpose of Channel Islands National Park is to protect and connect the public to the nationally significant natural, scenic, wildlife, marine, ecological, historical, archeological, cultural, and scientific values of the Channel Islands in the state of California.
-
-## Crater Lake National Park (`npcraterlake`)
-
-**Story** (44 words): Crater Lake National Park is located in southern Oregon. Established in 1902, it is the fifth-oldest national park in the United States and the only national park in Oregon. The park protects the caldera of Crater Lake, which was formed around 7,700 years ago.
-
-**Why it matters** (29 words): The park forever preserves Crater Lake, scenic landscapes, volcanic features, and a unique ecological and cultural heritage. It shelters native species and habitats characteristic of the high-elevation Cascade Range.
-
-## Denali National Park and Preserve (`npdenali`)
-
-**Story** (44 words): Denali National Park and Preserve is a United States national park and preserve located in Interior Alaska, centered on Denali, the highest mountain in North America. The park and contiguous preserve encompass 6,045,153 acres. Its landscape features forest, tundra, glaciers, snow, and bare rock.
-
-**Why it matters** (24 words): The park provides a natural home and habitat for diverse wildlife including caribou, moose, Dall sheep, Arctic ground squirrels, snowshoe hares, and Canada lynx.
 

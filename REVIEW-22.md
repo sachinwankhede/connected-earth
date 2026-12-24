@@ -1,5 +1,23 @@
 # REVIEW-22.md
 
+## Cheney State Park (`kscheney`)
+
+**Story** (32 words): Cheney State Park is a state park of Kansas in the United States, completed in 1964. Located in Kingman and Reno counties, it comprises 1,913 acres and straddles the 6,800-acre Cheney Reservoir.
+
+**Why it matters** (23 words): The adjacent 5,200-acre Cheney Wildlife Area provides opportunities for wildlife watching, nature photography, and hunting, featuring a refuge set aside for migratory waterfowl.
+
+## Crawford State Park (`kscrawfordstatepar`)
+
+**Story** (39 words): Crawford State Park is located in Kansas, United States. The 500-acre park resides on a 150-acre lake built by the Civilian Conservation Corps in the 1930s. Located on the edge of the Ozarks, the park features numerous redbud trees.
+
+**Why it matters** (27 words): Crawford State Park is known as a fishing destination for channel catfish, crappie, and striped bass. An interpretive trail connects the park with the Farlington Fish Hatchery.
+
+## El Dorado State Park (`kseldorado`)
+
+**Story** (39 words): El Dorado State Park is located in Butler County, Kansas, United States, just north of El Dorado. The park sits in the scenic Flint Hills along the eastern and western shores of El Dorado Reservoir and contains 1,100 campsites.
+
+**Why it matters** (20 words): Crappie, largemouth bass, walleye, channel catfish, and flathead fishing are good in the area, offering visitors a range of choices.
+
 ## Elk City State Park (`kselkcity`)
 
 **Story** (48 words): Elk City State Park is located in Montgomery County, Kansas, United States, west of Independence. The 857-acre park is adjacent to the Elk City Reservoir and the Elk City Wildlife Area. Visitors can hike trails such as the Green Thumb Nature Trail and the Table Mound Hiking Trail.
@@ -71,22 +89,4 @@
 **Story** (46 words): Barren River Lake State Resort Park covers 1,053 acres in Barren County, Kentucky, and extends into parts of Allen County and Monroe County. Dedicated in 1965, the park features Barren River Lake, an artificial lake created with the building of a 146-foot-high dam begun in 1960.
 
 **Why it matters** (26 words): Fishing is a major attraction at this park, and the lake contains several species of fish including crappie, smallmouth bass, white bass, and big channel catfish.
-
-## Big Bone Lick State Park (`kybigbonelick`)
-
-**Story** (37 words): Big Bone Lick State Park is located at Big Bone in Boone County, Kentucky. The name of the park comes from the Pleistocene megafauna fossils found there, including mammoths drawn to the location by a salt lick.
-
-**Why it matters** (26 words): The site holds historical significance with fossil deposits of giant creatures like mammoths and mastodons, and it preserves evidence of ancient animal activity and human habitation.
-
-## Blue Licks Battlefield State Resort Park (`kybluelicksbattlef`)
-
-**Story** (41 words): Blue Licks Battlefield State Resort Park is located near Mount Olivet, Kentucky in Robertson and Nicholas counties. The park encompasses 148 acres and features a nature preserve containing a cedar glade. Animals formerly gathered here to lick salt deposits from springs.
-
-**Why it matters** (34 words): The park features a nature preserve that is home to the federally endangered Short's goldenrod and the state threatened Great Plains Ladies'-tresses. The area once welcomed large numbers of herbivores like bison and elk.
-
-## Carter Caves State Resort Park (`kycartercavesstate`)
-
-**Story** (39 words): Carter Caves State Resort Park is located in Carter County, Kentucky, United States, along Tygarts Creek. It is formed by Carter Caves and nearby Cascade Caves, and features a 45-acre lake along with numerous natural bridges and hiking trails.
-
-**Why it matters** (26 words): Bat Cave and Cascade Caverns State Nature Preserves were dedicated within the park for the protection of the endangered Indiana bat, mountain maple, and Canada yew.
 

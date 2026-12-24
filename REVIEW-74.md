@@ -1,5 +1,35 @@
 # REVIEW-74.md
 
+## Deception Pass State Park (`wadeceptionpass`)
+
+**Story** (42 words): Deception Pass State Park is a 3,854-acre state park located in Washington state on nine islands. Established on April 17, 1922, it is one of Washington's oldest state parks. The park includes diverse landscapes such as rocky beaches, wetlands, and old-growth forests.
+
+**Why it matters** (32 words): The park provides a home for a variety of marine life and coastal Pacific Northwest flora. Its undersea natural resources are protected as part of the National System of Marine Protected Areas.
+
+## Fields Spring State Park (`wafieldsspring`)
+
+**Story** (36 words): Fields Spring State Park is a public recreation area in southeastern Washington. It covers 828 acres and offers routes to the top of Puffer Butte with scenic views of the Wallowa Mountains and surrounding river basins.
+
+**Why it matters** (28 words): The park provides routes to the top of Puffer Butte, offering scenic views of the Wallowa Mountains as well as the Grande Ronde River and Snake River basins.
+
+## Fort Flagler State Park (`wafortflagler`)
+
+**Story** (49 words): Fort Flagler State Park occupies 1,451 acres at the northern end of Marrowstone Island in Washington. Established in 1897 as a Coast Artillery fort, it once guarded Admiralty Inlet alongside Fort Worden and Fort Casey. Today, the public recreation area features hiking and biking trails, campsites, and historical buildings.
+
+**Why it matters** (29 words): The fort was part of a military strategy where three fortresses created a triangle of fire with huge guns to guard Admiralty Inlet, the nautical entrance to Puget Sound.
+
+## Lake Easton State Park (`walakeeaston`)
+
+**Story** (32 words): Lake Easton State Park is a 697-acre Washington public recreation area in Kittitas County. The state park sits in the eastern foothills of the Cascade Range and has shoreline on Lake Easton.
+
+**Why it matters** (22 words): The park provides habitat for wildlife viewing, featuring species such as the American black bear, Snowshoe hare, and various birds and plants.
+
+## Leadbetter Point State Park (`waleadbetterpoint`)
+
+**Story** (36 words): Leadbetter Point State Park is a nature preserve and public recreation area located sixteen miles north of Long Beach, Washington. It is bounded by the Pacific Ocean to the west and Willapa Bay to the east.
+
+**Why it matters** (20 words): The state park shares a border with the Willapa National Wildlife Refuge. Hines Marsh holds wintering grounds for trumpeter swans.
+
 ## Miller Peninsula (`wamillerpeninsula`)
 
 **Story** (44 words): Miller Peninsula State Park is located on the north side of the Miller Peninsula in Washington, USA. It features 2,884 acres of public land that is mostly undeveloped. The peninsula is surrounded by Discovery Bay, the Strait of Juan de Fuca, and Sequim Bay.
@@ -59,34 +89,4 @@
 **Story** (51 words): Cocos Island is a volcanic island in the Pacific Ocean administered by Costa Rica. It has an area of approximately 23.85 square kilometers and has been designated a Costa Rican National Park since 1978. Surrounded by deep waters, the island is known for its populations of hammerhead sharks, rays, and dolphins.
 
 **Why it matters** (34 words): Cocos Island National Park became a UNESCO World Heritage Site due to the unique ecology of the island and its surrounding waters. Scuba divers admire the area for its populations of large marine species.
-
-## Jim Corbett National Park (`whcorbett`)
-
-**Story** (53 words): Jim Corbett National Park is a national park located in the Nainital district of the state of Uttarakhand, India. Established in 1936, it is the country's first national park and encompasses hills, riverine belts, marshy depressions, and grasslands. It is home to many wildlife species, including the Indian elephant, Bengal tiger, and gharial.
-
-**Why it matters** (26 words): The reserve is one of the thirteen protected areas covered under the Terai Arc Landscape Program, which aims to protect flagship species by restoring wildlife corridors.
-
-## Corcovado National Park (`whcorcovado`)
-
-**Story** (55 words): Corcovado National Park is located on the Osa Peninsula in southwestern Costa Rica. Established on October 24, 1975, it covers an area of 424 square kilometres and is the largest park in the country. It features the largest primary forest on the American Pacific coastline and is home to Baird's tapir, jaguars, and scarlet macaws.
-
-**Why it matters** (34 words): The park is part of the Osa Conservation Area and houses 2.5% of the world's biodiversity. It preserves a vital lowland tropical forest and supports endangered species such as the Central American squirrel monkey.
-
-## Darién National Park (`whdarien`)
-
-**Story** (41 words): Darién National Park is a World Heritage Site in Panama covering 5,790 square kilometers. It acts as a natural bridge spanning North and South America and features rocky coastlines, mangroves, swamps, and tropical forests. Two native tribes dwell inside the park.
-
-**Why it matters** (30 words): The park is rich in biodiversity and contains numerous threatened species. It is a protected area inhabited by humans and is adjacent to the Los Katíos National Park in Colombia.
-
-## Durmitor National Park (`whdurmitor`)
-
-**Story** (33 words): Durmitor National Park is located in northwestern Montenegro and covers an area of 390 square kilometers. Founded in 1952, it includes the massif of Durmitor and features 18 glacial lakes nicknamed mountain eyes.
-
-**Why it matters** (23 words): Durmitor National Park is the largest protected area in Montenegro and was inscribed on the list of UNESCO World Heritage Sites in 1980.
-
-## Etosha National Park (`whetosha`)
-
-**Story** (38 words): Etosha National Park is a national park in northwestern Namibia. It spans an area of 22,270 km2 and was named after the large Etosha pan. The area is home to hundreds of species of mammals, birds and reptiles.
-
-**Why it matters** (13 words): The park shelters several threatened and endangered species such as the black rhinoceros.
 

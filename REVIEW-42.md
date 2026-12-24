@@ -1,5 +1,17 @@
 # REVIEW-42.md
 
+## Franconia Notch State Park (`nhfranconianotch`)
+
+**Story** (53 words): Franconia Notch State Park is a public recreation area and nature preserve in New Hampshire, United States. It straddles eight miles of Interstate 93 as it passes through a mountain pass between the Kinsman Range and Franconia Range in the White Mountains. Eagle Cliffs are named for the eagles that sometimes roost there.
+
+**Why it matters** (25 words): The park features Eagle Cliffs where eagles sometimes roost, and it connects to nearby mountain trails including the Franconia Ridge Trail and the Appalachian Trail.
+
+## Greenfield State Park (`nhgreenfield`)
+
+**Story** (33 words): Greenfield State Park is a public recreation area covering 400 acres in Greenfield, New Hampshire, USA. The park features ponds, bogs, and a forest that extends to the shore of undeveloped Otter Lake.
+
+**Why it matters** (19 words): The park provides a natural habitat supporting various species such as the Black-capped Chickadee, Mallard, and American red squirrel.
+
 ## Hampton Beach State Park (`nhhamptonbeach`)
 
 **Story** (40 words): Hampton Beach State Park is a 50-acre state park in the community of Hampton Beach, New Hampshire, United States. It is located on the southeastern edge of New Hampshire on a peninsula where the Hampton River meets the Atlantic Ocean.
@@ -77,16 +89,4 @@
 **Story** (32 words): Wellington State Park is a public recreation area located on the southwest shore of Newfound Lake in New Hampshire, USA. Elizabeth R. Wellington turned over the land to the state in 1931.
 
 **Why it matters** (20 words): The park features the largest freshwater swimming beach in the New Hampshire state park system and offers activities like hiking.
-
-## White Lake State Park (`nhwhitelake`)
-
-**Story** (36 words): White Lake State Park is a public recreation area in Tamworth, New Hampshire, in the United States. It covers 902.7 acres and surrounds White Lake, which is a typical glacial lake. The park is open year-round.
-
-**Why it matters** (31 words): The park's 72-acre stand of pitch pine trees was designated a National Natural Landmark in 1980. It is accessible by a walking trail that also passes a series of kettle bogs.
-
-## Allaire State Park (`njallaire`)
-
-**Story** (54 words): Allaire State Park is located in Monmouth County, New Jersey, United States, and is part of the New Jersey Coastal Heritage Trail Route. The park is known for its restored 19th century ironworks, Allaire Village, on the park premises, and also hosts the Pine Creek Railroad. The Manasquan River flows eastward through the park.
-
-**Why it matters** (31 words): The park is located in the coastal plain geographic region of New Jersey and is an example of podzolic soils, which are high in iron particle content and are fairly acidic.
 

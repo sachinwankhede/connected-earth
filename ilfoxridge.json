@@ -1,0 +1,22 @@
+{
+ "story": "Fox Ridge State Park is an Illinois state park covering 2,064 acres in Coles County, Illinois, United States. The State of Illinois took over ownership of the park sometime in the 1930s.",
+ "matters": "Wildlife recorded near the park includes animals such as the white-tailed deer, raccoon, and eastern gray squirrel.",
+ "article": "Fox Ridge State Park",
+ "id": "ilfoxridge",
+ "name": "Fox Ridge State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3391,
+  "candidatesTokenCount": 84,
+  "totalTokenCount": 3475,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3391
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T16:23:10+00:00"
+}

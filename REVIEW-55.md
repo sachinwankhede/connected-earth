@@ -1,5 +1,35 @@
 # REVIEW-55.md
 
+## Paris Mountain State Park (`scparismountain`)
+
+**Story** (48 words): Paris Mountain State Park is located in the U.S. state of South Carolina, five miles north of Greenville. The mountain is a monadnock that rises over 2,000 feet in the Piedmont region of the United States. Animal life on the mountain consists mostly of possums, foxes, and snakes.
+
+**Why it matters** (25 words): The Piedmont region, which means foot of the mountain, covers a third of South Carolina and contains several other monadnocks in addition to Paris Mountain.
+
+## Poinsett State Park (`scpoinsett`)
+
+**Story** (50 words): Poinsett State Park is located in Sumter County, South Carolina. Sumter County bought 1,000 acres of this land in the early 1930s and donated it to the South Carolina Forestry Commission to create the second state park established in South Carolina. The park contains mountain laurels draped with Spanish moss.
+
+**Why it matters** (34 words): The park is best known for its botanical oddities, combining flora from the foothills of the Blue Ridge Mountains, the Piedmont region of Upstate South Carolina, the xeric Sandhills, and the Atlantic coastal plain.
+
+## Sesquicentennial State Park (`scsesquicentennial`)
+
+**Story** (43 words): Sesquicentennial State Park is located in the Sandhills region of South Carolina. The state park covers 1,419 acres and was established due to Columbia's Sesquicentennial Celebration in 1936. It includes a 30-acre lake and 12 miles of trails for hiking and mountain biking.
+
+**Why it matters** (26 words): The park provides a natural habitat for various wildlife species including white-tailed deer, eastern gray squirrels, and North American beavers. It also features a 30-acre lake.
+
+## Waccamaw National Wildlife Refuge (`scwaccamawnational`)
+
+**Story** (38 words): Waccamaw National Wildlife Refuge is located in South Carolina, USA, and contains lands adjacent to the Pee Dee River, the Little Pee Dee River, and the Waccamaw River near their confluence. Established in 1997, it covers 22,931 acres.
+
+**Why it matters** (24 words): It preserves valuable undeveloped coastal wetland and adjacent uplands that provide habitats for wildlife. Among the species protected there is the endangered red-cockaded woodpecker.
+
+## Woods Bay State Park (`scwoodsbay`)
+
+**Story** (40 words): Woods Bay State Park is located near the town of Olanta in Florence County, South Carolina. The state park contains some of the last remaining large Carolina Bays, which are relict thermokarst lakes that formed several thousands of years ago.
+
+**Why it matters** (23 words): The park contains a boardwalk through a cypress-tupelo swamp. Activities available at the park include picnicking, fishing, hiking, bird watching, geocaching, and canoeing.
+
 ## Custer State Park (`sdcuster`)
 
 **Story** (51 words): Custer State Park is a South Dakota State Park and wildlife reserve in the Black Hills of the United States. Located in Custer County, the park is South Dakota's first and largest state park, covering an area of over 71,000 acres of varied terrain including rolling prairie grasslands and rugged mountains.
@@ -58,35 +88,5 @@
 
 **Story** (46 words): Fort Pillow State Historic Park is located in western Tennessee in Lauderdale County on the Chickasaw Bluffs overlooking the Mississippi River. The 1,642 acre park preserves the American Civil War site of the Battle of Fort Pillow and features historic earthworks, a museum, and interpretive sites.
 
-**Why it matters** (30 words): The site is rich in historic and archaeological significance, preserving earthworks from 1861 that were added to the National Register of Historic Places and designated as a National Historic Landmark.
-
-## Frozen Head State Park (`tnfrozenhead`)
-
-**Story** (36 words): Frozen Head State Park and Natural Area is located in Morgan County, Tennessee, in the southeastern United States. The park consists of approximately 24,000 acres, and its namesake mountain is the highest peak at 3,324 feet.
-
-**Why it matters** (28 words): The park allows a mature forest habitat to develop, featuring a mixed mesophytic forest in the lower elevations that gives way to an oak forest along mountain slopes.
-
-## Henry Horton State Park (`tnhenryhorton`)
-
-**Story** (49 words): Henry Horton State Park is a state park located near Chapel Hill, Tennessee, on the Duck River. Covering approximately 1000 acres, it was constructed in the 1960s on the estate of the former Governor of Tennessee Henry Horton. The park offers outdoor recreational activities and features four hiking trails.
-
-**Why it matters** (28 words): The park includes hiking trails that traverse habitats ranging from oak-hickory forest to cedar glades. It also features trails that follow the Duck River among second growth woods.
-
-## Long Hunter State Park (`tnlonghunter`)
-
-**Story** (45 words): Long Hunter State Park is a state park located in Davidson County and Rutherford County, Tennessee, in the southeastern United States. It consists of approximately 2,600 acres and is mostly situated along the eastern shores of Percy Priest Lake. The park officially opened in 1978.
-
-**Why it matters** (39 words): Native Americans were hunting in the Stones River Basin as early as 12,000 years ago, as evidenced by flint tools found on the grounds of Long Hunter State Park. The park also manages Sellars Farm, a state archaeological area.
-
-## Montgomery Bell State Park (`tnmontgomerybell`)
-
-**Story** (30 words): Montgomery Bell State Park is a Tennessee state park in Burns, Tennessee, United States. The park covers 3,782 acres and is known as the birthplace of the Cumberland Presbyterian Church.
-
-**Why it matters** (25 words): The entire course is heavily wooded and features an abundance of wildlife. Common game fish in the lakes include crappie, channel catfish, bluegill and shellcracker.
-
-## Nathan Bedford Forrest State Park (`tnnathanbedfordfor`)
-
-**Story** (43 words): Nathan Bedford Forrest State Park covers 2,587 acres of Benton County in Tennessee, USA. Situated on the western shore of the Kentucky Lake impoundment of the Tennessee River, the park features Pilot Knob, which is one of the highest points in West Tennessee.
-
-**Why it matters** (21 words): The park encompasses part of the operational area of the 1864 Battle of Johnsonville and is protected along the Tennessee River.
+**Why it matters** (32 words): The earthworks are preserved for their historic and archaeological significance and were added to the National Register of Historic Places in 1973 before being designated as a National Historic Landmark in 1974.
 

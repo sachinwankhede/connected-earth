@@ -1,5 +1,23 @@
 # REVIEW-32.md
 
+## George H. Crosby Manitou State Park (`mngeorgehcrosbyman`)
+
+**Story** (38 words): George H. Crosby Manitou State Park is located in Minnesota, US. It covers 3,320 acres of land donated by George H. Crosby in 1955. The park is situated on the Manitou River and was intentionally left largely undeveloped.
+
+**Why it matters** (24 words): The park contains many undisturbed miles of fir, cedar, spruce, and northern hardwoods. It was the first backpacking campground in the state of Minnesota.
+
+## Glacial Lakes State Park (`mnglaciallakes`)
+
+**Story** (38 words): Glacial Lakes State Park is located in Minnesota, USA, and was founded in 1963. It features many glacial landforms and covers rolling prairie in the Leaf Mountains. Signalness Lake is the largest body of water in the park.
+
+**Why it matters** (30 words): The park preserves some of the remaining rolling prairie that previously covered much of the state. It also sits in a transition zone between western prairie and eastern hardwood forest.
+
+## Great River Bluffs State Park (`mngreatriverbluffs`)
+
+**Story** (47 words): Great River Bluffs State Park is located in Minnesota, United States, on the Mississippi River southeast of Winona. The 1,350-acre park preserves steep-sided bluffs rising 500 feet above the river and narrow valleys. It supports rare and fragile plant communities including goat prairies and northern white cedar.
+
+**Why it matters** (30 words): The park preserves steep-sided bluffs and narrow valleys that support rare and fragile plant communities. Two of the bluffs receive further protection under the Minnesota Scientific and Natural Areas program.
+
 ## Itasca State Park (`mnitasca`)
 
 **Story** (46 words): Itasca State Park is located in Minnesota, United States, and contains the headwaters of the Mississippi River. Established on April 20, 1891, it is Minnesota's first state park and spans 32,690 acres. Some of the red pine trees in the park are over 200 years old.
@@ -71,22 +89,4 @@
 **Story** (41 words): Tettegouche State Park is a Minnesota state park on the north shore of Lake Superior in the USA. It is 9,346 acres and contains six inland lakes, four waterfalls, and a beach. Peregrine falcons nest in the cliffs along Lake Superior.
 
 **Why it matters** (34 words): The park is bordered to the north by the Finland State Forest and shares the Red Dot motorized trail with it. It provides habitat for wildlife such as white-tail deer, moose, and black bear.
-
-## Whitewater State Park (`mnwhitewater`)
-
-**Story** (41 words): Whitewater State Park is located in Minnesota, United States, in Winona County in the southeastern blufflands area of the state. The 2,700-acre park preserves a stretch of the Whitewater River surrounded by rocky bluffs. It features scenic overlooks and trout fishing.
-
-**Why it matters** (30 words): The park is located where the Rochester Plateau Subsection and the Blufflands Subsection meet, both of which are part of the Paleozoic Plateau section of the Eastern Broadleaf Forest Province.
-
-## Wild River State Park (`mnwildriver`)
-
-**Story** (50 words): Wild River State Park is a state park of Minnesota, United States, curving along 18 miles of the St. Croix River. Authorized in 1973, it is a mix of second-growth forest and meadow with scattered wetlands. Prevalent mammals include beaver, raccoon, river otter, fox, coyote, squirrel, mink, and white-tailed deer.
-
-**Why it matters** (34 words): The park serves as a north-south continuous corridor along the St. Croix River, which is used as a migration route for many birds. It also contains habitats such as oak savanna and prairie areas.
-
-## Zippel Bay State Park (`mnzippelbay`)
-
-**Story** (43 words): Zippel Bay State Park is a state park located in Lake of the Woods County, Minnesota in the United States. Established in 1959, the park is home to a diverse population of jack pine, birch, and quaking aspen trees, along with various wildlife.
-
-**Why it matters** (29 words): The bay in the park is one of four known breeding areas for the rare piping plover, which is nearing extinction in the Great Lakes region of North America.
 

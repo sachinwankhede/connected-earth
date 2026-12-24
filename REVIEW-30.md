@@ -1,5 +1,23 @@
 # REVIEW-30.md
 
+## Fisherman's Island State Park (`mifishermansisland`)
+
+**Story** (37 words): Fisherman's Island State Park is a public recreation area of 2,678 acres sitting on six miles of Lake Michigan shoreline southwest of Charlevoix, Michigan. It is named for Fisherman Island, located some 900 feet from the mainland.
+
+**Why it matters** (24 words): The park's interior terrain consists largely of rolling dunes covered with maple, birch and aspen broken up by bogs of cedar and black spruce.
+
+## Grand Mere State Park (`migrandmere`)
+
+**Story** (38 words): Grand Mere State Park is located in the U.S. state of Michigan. Designated a National Natural Landmark in 1968, the 1,100-acre park has three geologically ancient inland lakes left behind by receding glaciers during the last ice age.
+
+**Why it matters** (29 words): The dunes protecting the park create a relatively cool environment that supports plants not normally seen in southern Michigan, some of which are classified as rare, threatened or endangered.
+
+## Hartwick Pines State Park (`mihartwickpines`)
+
+**Story** (42 words): Hartwick Pines State Park is located in Crawford County near Grayling on the Lower Peninsula of Michigan, USA, and covers 9,335 acres. It protects an old-growth forest of white pines and red pines estimated to be between 350 and 375 years old.
+
+**Why it matters** (34 words): The old growth area resembles the appearance of all Northern Michigan prior to the logging era. The state park also includes the Hartwick Pines Logging Museum, which contains artifacts of the lumber boom years.
+
 ## Hoffmaster State Park (`mihoffmasterstatep`)
 
 **Story** (34 words): P. J. Hoffmaster State Park is a public recreation area located in Michigan, USA. Established in 1963, the 1,200 acres of land include three miles of sand beach on the shores of Lake Michigan.
@@ -71,22 +89,4 @@
 **Story** (32 words): Sleepy Hollow State Park is a public recreation area covering 2,678 acres in Clinton County, Michigan. Created in the late 1960s and opened in 1976, the park centers on man-made Lake Ovid.
 
 **Why it matters** (21 words): More than 228 bird species have been recorded in the park. Migrating waterfowl, shorebirds and passerines are drawn to Lake Ovid.
-
-## South Higgins Lake State Park (`misouthhigginslake`)
-
-**Story** (37 words): South Higgins Lake State Park is a public recreation area covering 1,364 acres in Michigan, USA. Opened in 1927, it features a mixed pine, oak and maple forest surrounding Marl Lake and portions of the Cut River.
-
-**Why it matters** (30 words): The park occupies one mile of shoreline on Higgins Lake and entirely surrounds Marl Lake, offering habitat for bird species that include nesting bald eagles, migratory loons, kingfisher and turkey.
-
-## Mississippi River Floodplain (`mississippi`)
-
-**Story** (35 words): The Mississippi River Floodplain is located in the St. Louis region, across Missouri and Illinois. It features lakes and wetlands along the river corridor. Wildlife found here include the canvasback duck, white-tailed deer, and muskrat.
-
-**Why it matters** (28 words): The area is an important element of the Mississippi Flyway, which is a bird migration route used by about 40% of all North American migrating waterfowl and shorebirds.
-
-## Tahquamenon Falls State Park (`mitahquamenonfalls`)
-
-**Story** (45 words): Tahquamenon Falls State Park is a 46,179-acre public recreation area in Michigan, USA. It follows the Tahquamenon River as it passes over the Tahquamenon Falls and drains into Whitefish Bay, Lake Superior. The upper falls are also called Rootbeer Falls because of their golden-brown color.
-
-**Why it matters** (35 words): The park's upper falls are the second most voluminous vertical waterfall east of the Mississippi River, after only Niagara Falls. Cedar swamps drain into the river, and the North Country Trail passes through the park.
 

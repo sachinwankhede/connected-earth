@@ -378,11 +378,11 @@ Story: Flathead Lake/Wild Horse Island State Park is located in Montana, USA. It
 
 Why: It shelters various species including the bald eagle and the black bear.
 
-## Smith River State Park (`mtsmithriver`) - story has 69 words (limit 60)
+## Smith River State Park (`mtsmithriver`) - story has 63 words (limit 60)
 
-Story: Smith River State Park is a protected river corridor and virtual park owned and operated by the state of Montana in the United States. The park consists of the state-owned Smith River, a put-in access point, boat camps on the shore, and a take-out point. The Smith River is the only river in the state of Montana where a permit is required to boat or float on the river.
+Story: Smith River State Park is a protected river corridor and virtual park owned and operated by the state of Montana in the United States. The park consists of the state-owned Smith River, a put-in access point, boat camps on the shore, and a take-out point. The Smith River is a 110-mile long river passing between the Big Belt Mountains and Little Belt Mountains.
 
-Why: The Smith River is a 110-mile long river which begins about 2.5 miles southwest of White Sulphur Springs, Montana, and continues on a north-westerly and northerly course, passing between the Big Belt Mountains and Little Belt Mountains, before reaching a confluence with the Missouri River at Ulm, Montana.
+Why: The park manages the 58.9-mile Smith River Corridor, which passes through the Smith River Canyon Valley and features spectacular mountain scenery and a wild trout fishery management plan.
 
 ## Bald Head Island State Natural Area (`ncbaldheadisland`) - matters has 76 characters (the place check needs 80 to 520)
 
@@ -426,11 +426,11 @@ Story: Fort Robinson State Park is a 22,000-acre public recreation and historic 
 
 Why: The park shelters various native species such as the Brown-belted Bumble Bee, which feeds on Hoary vervain, and preserves important historic structures.
 
-## Monadnock State Park (`nhmonadnock`) - matters has 68 characters (the place check needs 80 to 520)
+## Monadnock State Park (`nhmonadnock`) - matters has 74 characters (the place check needs 80 to 520)
 
-Story: Monadnock State Park in Jaffrey, New Hampshire, United States, is a 1,017-acre state park located on and around 3,165-foot Mount Monadnock. In 1987, Mount Monadnock was designated a National Natural Landmark.
+Story: Monadnock State Park in Jaffrey, New Hampshire, United States, covers 1,017 acres on and around 3,165-foot Mount Monadnock. In 1987, Mount Monadnock was designated a National Natural Landmark.
 
-Why: The park is surrounded by thousands of acres of protected highlands.
+Why: The state park is surrounded by thousands of acres of protected highlands.
 
 ## Umbagog National Wildlife Refuge (`nhumbagog`) - story has 70 words (limit 60)
 

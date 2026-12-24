@@ -1,5 +1,17 @@
 # REVIEW-19.md
 
+## Priest Lake State Park (`idpriestlake`)
+
+**Story** (48 words): Priest Lake State Park is a public recreation area in Bonner County, Idaho, United States. It covers 755 acres in the Selkirk Mountains about 30 miles from the Canada–United States border. The state park consists of three units near the southern, eastern and northern shores of Priest Lake.
+
+**Why it matters** (21 words): The park provides a public recreation area consisting of three units near the southern, eastern and northern shores of Priest Lake.
+
+## Round Lake State Park (`idroundlake`)
+
+**Story** (37 words): Round Lake State Park covers 142 acres in Idaho, USA, surrounding a 55-acre lake formed from glacial activity in the Pleistocene. The park is home to black bear, moose, grizzly bear, waterfowl, beaver, various songbirds, and deer.
+
+**Why it matters** (20 words): This state park provides a home for wildlife such as black bear, moose, grizzly bear, waterfowl, beaver, songbirds, and deer.
+
 ## Thousand Springs State Park (`idthousandsprings`)
 
 **Story** (47 words): Thousand Springs State Park is in Idaho, USA, and consists of multiple units created in 2005. It features lakes and wetlands, including Billingsley Creek, Malad Gorge, Niagara Springs, and Ritter Island. The Earl M. Hardy Box Canyon Springs Nature Preserve contains the eleventh-largest spring in North America.
@@ -66,27 +78,15 @@
 
 **Why it matters** (30 words): The conservation area is a principal pheasant hatchery for the Illinois Department of Natural Resources, producing 80,000 to 100,000 hatchlings annually, and contains one of Illinois's largest American sycamore trees.
 
+## Fox Ridge State Park (`ilfoxridge`)
+
+**Story** (32 words): Fox Ridge State Park is an Illinois state park covering 2,064 acres in Coles County, Illinois, United States. The State of Illinois took over ownership of the park sometime in the 1930s.
+
+**Why it matters** (17 words): Wildlife recorded near the park includes animals such as the white-tailed deer, raccoon, and eastern gray squirrel.
+
 ## Frank Holten State Recreation Area (`ilfrankholten`)
 
 **Story** (43 words): Frank Holten State Recreation Area is an urban Illinois state park covering 1,080 acres in unincorporated Centreville Township, United States. It contains two lakes, Whispering Willow Lake and Grand Marais Lake, totaling more than 200 acres of water and 5 miles of shoreline.
 
 **Why it matters** (18 words): The park preserves the historic name Grand Marais, which translates from French as large swamp or great marsh.
-
-## Horseshoe Lake State Park (`ilhorshoelake`)
-
-**Story** (35 words): Horseshoe Lake State Park is located in Madison County, Illinois, United States. It covers approximately 2,960 acres and surrounds a large horseshoe-shaped lake called Horseshoe Lake, which is the second largest natural lake in Illinois.
-
-**Why it matters** (30 words): The park has connections to Madison County Transit's Schoolhouse Trail, which connects to over 85 miles of bike trail in Madison County and a trail leading to downtown St. Louis.
-
-## Illini State Park (`ilillini`)
-
-**Story** (29 words): Illini State Park covers 510 acres in LaSalle County, Illinois, United States. It entered into the state park system in 1934 and was dedicated a year later in 1935.
-
-**Why it matters** (22 words): The Department of Natural Resources closed the park from November 2008 to February 2009 due to budget cuts before it was reopened.
-
-## Lake Murphysboro State Park (`illakemurphysboro`)
-
-**Story** (39 words): Lake Murphysboro State Park is an Illinois state park in Jackson County, Illinois, United States. It covers 1,022 acres and features a lake where a famous video was filmed right before the dam drop to the Big Muddy River.
-
-**Why it matters** (20 words): The park contains various recorded species such as the tuliptree, eastern redbud, black sumac, sweetgum, prairie trillium, and Davis sedge.
 

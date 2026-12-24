@@ -1,5 +1,35 @@
 # REVIEW-66.md
 
+## Organ Pipe Cactus National Monument (`usorganpipecactusnationa`)
+
+**Story** (45 words): Organ Pipe Cactus National Monument covers 1,340 km2 in southern Arizona, sharing a border with Mexico. It is one of the few places in the United States where the senita and organ pipe cactus grow wild, alongside many other plants native to the Sonoran Desert.
+
+**Why it matters** (33 words): In 1976 the monument was declared a Biosphere Reserve by UNESCO. It is bordered to the northwest by Cabeza Prieta National Wildlife Refuge and to the east by the Tohono Oʼodham Indian Reservation.
+
+## Ottawa National Forest (`usottawanationalforest`)
+
+**Story** (42 words): The Ottawa National Forest covers 993,010 acres in the Upper Peninsula of the U.S. state of Michigan, reaching its maximum size in 1935. Established in 1931, the national forest is home to several clans of the Ojibwa people and numerous rocky wetlands.
+
+**Why it matters** (22 words): The forested area features a highly characteristic boreal forest ecosystem. It contains three designated U.S. wilderness areas managed by the Forest Service.
+
+## Ottawa National Wildlife Refuge (`usottawanationalwildlife`)
+
+**Story** (33 words): Ottawa National Wildlife Refuge is located in Ohio, USA. Established in 1961 and covering about 7,000 acres, this refuge provides an ideal habitat for migratory birds, waterfowl, native wildlife, and several bald eagles.
+
+**Why it matters** (18 words): The refuge helps protect remnants of the Lake Erie coastal wetlands and parts of the Great Black Swamp.
+
+## Padre Island National Seashore (`uspadreislandnationalsea`)
+
+**Story** (47 words): Padre Island National Seashore is the world's longest barrier island, located on Padre Island off the coast of South Texas, USA. Developed 4,500 to 5,000 years ago, it is part of the world's longest natural barrier bar system and hosts pristine beach, dune, and tidal flat environments.
+
+**Why it matters** (28 words): The park provides a nesting beach for endangered Kemp's ridley sea turtles and serves as an important habitat along the Central Flyway, a major migratory route for birds.
+
+## Pee Dee National Wildlife Refuge (`uspeedeenationalwildlife`)
+
+**Story** (41 words): Situated along the Pee Dee River, Pee Dee National Wildlife Refuge contains 8,443 acres in Anson and Richmond Counties, North Carolina. Established in October 1963, it provides wintering habitat for geese and other migratory waterfowl, including mallard, ring-necked and wood ducks.
+
+**Why it matters** (23 words): The refuge supports a small population of wintering Southern James Bay Canada geese and remains an important wintering area for thousands of ducks.
+
 ## Pictured Rocks National Lakeshore (`uspicturedrocksnationall`)
 
 **Story** (36 words): Pictured Rocks National Lakeshore is located in the Upper Peninsula of Michigan, United States, extending along Lake Superior. Designated in 1966, it was America's first national lakeshore and features colorful sandstone cliffs, waterfalls, and sand dunes.
@@ -59,34 +89,4 @@
 **Story** (36 words): The Rocky Mountain Arsenal National Wildlife Refuge is located in Colorado, United States. More than 330 species of wildlife inhabit the refuge, including raptors, deer, raccoons, coyotes, white pelicans, black-footed ferrets, black-tailed prairie dogs, and bison.
 
 **Why it matters** (24 words): The refuge is home to more than 330 species of wildlife, and supports conservation efforts for bison and endangered species like the bald eagle.
-
-## Routt National Forest (`usrouttnationalforest`)
-
-**Story** (39 words): Routt National Forest is located in northwestern Colorado and was established in 1905 by President Theodore Roosevelt. The forest is named after John Routt, the first Governor of Colorado, and contains seven wilderness areas entirely or partially within it.
-
-**Why it matters** (26 words): The Continental Divide divides the forest in half, with the eastern part drained by the North Platte River and the west drained by the Yampa River.
-
-## Saint Croix National Scenic Riverway (`ussaintcroixnationalscen`)
-
-**Story** (45 words): Saint Croix National Scenic Riverway is a federally protected system of riverways located in eastern Minnesota and northwestern Wisconsin. It protects 252 miles of river, including the St. Croix River and the Namekagon River, and is the largest scenic riverway east of the Mississippi River.
-
-**Why it matters** (21 words): It is one of the original eight National Wild and Scenic Rivers and is managed overall by the National Park Service.
-
-## Salt Plains National Wildlife Refuge (`ussaltplainsnationalwild`)
-
-**Story** (41 words): Salt Plains National Wildlife Refuge is located in northern Oklahoma along Great Salt Plains Lake. Established in March 1930, it contains 32,080 acres of protected land. The area is home to about 312 species of birds and 30 species of mammals.
-
-**Why it matters** (21 words): The refuge serves as a resting and breeding ground for migratory waterfowl and provides critical habitat for the endangered whooping crane.
-
-## Sam D. Hamilton Noxubee National Wildlife Refuge (`ussamdhamiltonnoxubeenat`)
-
-**Story** (43 words): Sam D. Hamilton Noxubee National Wildlife Refuge is a National Wildlife Refuge located in the U.S. state of Mississippi, in Noxubee, Oktibbeha, and Winston Counties. Established in 1940, the refuge covers 48,000 acres, with approximately 44,500 acres consisting of bottomland and upland forest.
-
-**Why it matters** (31 words): The refuge serves as a resting and feeding area for migratory birds and as an example of proper land stewardship, providing a safe haven for migratory bird species and other animals.
-
-## San Bernardino National Forest (`ussanbernardinonationalf`)
-
-**Story** (35 words): San Bernardino National Forest is a United States national forest in Southern California. It encompasses 823,816 acres and includes seven wilderness areas. The forest features the two tallest waterfalls in Southern California and Lost Lake.
-
-**Why it matters** (21 words): The reserve was created for the protection of watersheds and water resources. It contains an estimated 87,400 acres of old growth.
 

@@ -1,5 +1,23 @@
 # REVIEW-23.md
 
+## Big Bone Lick State Park (`kybigbonelick`)
+
+**Story** (37 words): Big Bone Lick State Park is located at Big Bone in Boone County, Kentucky. The name of the park comes from the Pleistocene megafauna fossils found there, including mammoths drawn to the location by a salt lick.
+
+**Why it matters** (26 words): The site holds historical significance with fossil deposits of giant creatures like mammoths and mastodons, and it preserves evidence of ancient animal activity and human habitation.
+
+## Blue Licks Battlefield State Resort Park (`kybluelicksbattlef`)
+
+**Story** (41 words): Blue Licks Battlefield State Resort Park is located near Mount Olivet, Kentucky in Robertson and Nicholas counties. The park encompasses 148 acres and features a nature preserve containing a cedar glade. Animals formerly gathered here to lick salt deposits from springs.
+
+**Why it matters** (34 words): The park features a nature preserve that is home to the federally endangered Short's goldenrod and the state threatened Great Plains Ladies'-tresses. The area once welcomed large numbers of herbivores like bison and elk.
+
+## Carter Caves State Resort Park (`kycartercavesstate`)
+
+**Story** (39 words): Carter Caves State Resort Park is located in Carter County, Kentucky, United States, along Tygarts Creek. It is formed by Carter Caves and nearby Cascade Caves, and features a 45-acre lake along with numerous natural bridges and hiking trails.
+
+**Why it matters** (26 words): Bat Cave and Cascade Caverns State Nature Preserves were dedicated within the park for the protection of the endangered Indiana bat, mountain maple, and Canada yew.
+
 ## Cumberland Falls State Resort Park (`kycumberlandfallss`)
 
 **Story** (48 words): Cumberland Falls State Resort Park is located in Kentucky, USA, just southwest of Corbin, and is contained entirely within the Daniel Boone National Forest. The park encompasses 1,657 acres and features the 68-foot-tall Cumberland Falls, where a moonbow can frequently be seen on nights with a full moon.
@@ -71,22 +89,4 @@
 **Story** (31 words): Pine Mountain State Resort Park is located in Bell County, southeastern Kentucky, United States, on the Pine Mountain ridge in the Appalachians. Opened in 1924, it is Kentucky's first state park.
 
 **Why it matters** (19 words): A portion of the park is legally dedicated as a nature preserve by the Office of Kentucky Nature Preserves.
-
-## Taylorsville Lake State Park (`kytaylorsvillelake`)
-
-**Story** (34 words): Taylorsville Lake State Park is a public recreation area encompassing more than 1,650 acres in Spencer County, Kentucky. Its major feature is Taylorsville Lake, which extends into parts of Anderson County and Nelson County.
-
-**Why it matters** (26 words): Fishing is the main attraction because Taylorsville Lake is the most heavily stocked lake in the Commonwealth of Kentucky, known for its bluegill, bass, and crappie.
-
-## Yatesville Lake State Park (`kyyatesvillelake`)
-
-**Story** (39 words): Yatesville Lake State Park in Kentucky occupies a peninsula on Yatesville Lake, an impoundment of Blaine Creek in the eastern part of the commonwealth. The park features an 18-hole golf course, boating, fishing and swimming, campsites, and hiking trails.
-
-**Why it matters** (22 words): Yatesville Lake covers 2,300 acres and has three islands. Animals like the Northern Cardinal and Eastern black kingsnake live in the area.
-
-## Bayou Segnette State Park (`labayousegnette`)
-
-**Story** (45 words): Bayou Segnette State Park is located in Louisiana, USA, in Westwego, Jefferson Parish, southwest of New Orleans, on the west bank of the Mississippi River. Not far from the urban center of New Orleans, it features access to two types of wetlands, swamp and marsh.
-
-**Why it matters** (22 words): Saltwater intrusion coming into the canals from the Gulf of Mexico created the marsh, forming a remarkable habitat for plant and wildlife.
 

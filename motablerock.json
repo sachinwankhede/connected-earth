@@ -1,14 +1,15 @@
 {
- "story": "Table Rock State Park is located in Missouri, USA. In the U.S. state of Missouri, state parks are administered by the Division of State Parks ofلاع the Missouri Department of Natural Resources.",
- "matters": "The parks system in Missouri includes approximately 3,500 campsites, 194 cabins, and 1,000 miles of trails.",
+ "story": "Table Rock State Park is located in Missouri, USA. In the U.S. state of Missouri, state parks are administered by the Division of State Parks of the Missouri Department of Natural Resources.",
+ "matters": "The division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry, which together total more than 160,000 acres.",
+ "article": "List of Missouri state parks",
  "id": "motablerock",
  "name": "Table Rock State Park",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 3512,
-  "candidatesTokenCount": 88,
-  "totalTokenCount": 3600,
+  "candidatesTokenCount": 93,
+  "totalTokenCount": 3605,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -17,5 +18,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-06T13:00:00+00:00"
+ "at": "2026-12-24T16:16:41+00:00"
 }

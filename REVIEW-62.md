@@ -1,5 +1,35 @@
 # REVIEW-62.md
 
+## Dixie National Forest (`usdixienationalforest`)
+
+**Story** (39 words): Dixie National Forest covers almost two million acres and stretches for about 170 miles across southern Utah. Established on September 25, 1905, it is the largest national forest in Utah and features high altitude forests, plateaus, and colorful canyons.
+
+**Why it matters** (30 words): It straddles the divide between the Great Basin and the Colorado River, providing habitats that range from sparse desert plants at lower elevations to aspen and conifers at higher elevations.
+
+## Ebey's Landing National Historical Reserve (`usebeyslandingnationalhi`)
+
+**Story** (47 words): Ebey's Landing National Historical Reserve is a rural historic district on Whidbey Island in the Puget Sound, Washington, United States. Authorized on November 10, 1978, it spans 209.06 acres of federally owned property. The reserve preserves historic farms still under cultivation in the prairies of Whidbey Island.
+
+**Why it matters** (35 words): The reserve is part of the National Park Service and includes the Admiralty Inlet Natural Area Preserve, Fort Casey State Park, Fort Ebey State Park, and a section of the Pacific Northwest National Scenic Trail.
+
+## Effigy Mounds National Monument (`useffigymoundsnationalmo`)
+
+**Story** (32 words): Effigy Mounds National Monument covers 2,526 acres in northeastern Iowa. It preserves more than 200 prehistoric mounds built by pre-Columbian Mound Builder cultures. Some of these effigy mounds are shaped like animals.
+
+**Why it matters** (28 words): The monument is located in the Driftless Area, a region that escaped glaciation during the last ice age. It is adjacent to several wildlife refuges and state forests.
+
+## El Malpais National Monument (`uselmalpaisnationalmonum`)
+
+**Story** (42 words): El Malpais National Monument is located in western New Mexico, in the Southwestern United States. It became a National Monument in 1987. The park features an extremely barren and dramatic volcanic field with lava flows, cinder cones, lava tubes, and ice caves.
+
+**Why it matters** (36 words): The lava flows and associated lava-tubes provide a unique and critical roosting habitat for bats. These underground structures offer stable temperatures, protection, and proximity to limited water resources, making them essential hibernacula for diverse bat species.
+
+## Finger Lakes National Forest (`usfingerlakesnationalfor`)
+
+**Story** (37 words): The Finger Lakes National Forest is the only National Forest in New York and encompasses 16,259 acres of Seneca and Schuyler counties. It has over 30 miles of interconnecting trails that traverse gorges, ravines, pastures, and woodlands.
+
+**Why it matters** (20 words): It is an administrative unit of the Green Mountain National Forest and includes the preservation of historic and archaeological sites.
+
 ## Florissant Fossil Beds National Monument (`usflorissantfossilbedsna`)
 
 **Story** (42 words): Florissant Fossil Beds National Monument is located in Colorado, USA. Established in 1969, the monument preserves a 34 million year old Eocene lake environment. It features an estimated 30 preserved redwood stumps that are among the largest petrified stumps in the world.
@@ -59,34 +89,4 @@
 **Story** (41 words): Gifford Pinchot National Forest is located in southern Washington, extending 116 km along the western slopes of the Cascade Range. It includes broad old-growth forests, high mountain meadows, several glaciers, and numerous volcanic peaks, with an area of 1.32 million acres.
 
 **Why it matters** (36 words): The forest is the native habitat for several threatened species, including the spotted owl, bull trout, chinook salmon, coho salmon, and steelhead. It is also home to large predators such as black bears and mountain lions.
-
-## Gila National Forest (`usgilanationalforest`)
-
-**Story** (46 words): The Gila National Forest is a United States national forest in New Mexico established in 1905. It covers approximately 2,710,659 acres, making it the sixth largest national forest in the continental United States. The terrain ranges from rugged mountains and deep canyons to mesas and semi-desert.
-
-**Why it matters** (35 words): The forest is home to namesake wildlife including the Gila monster, Gila trout, Gila topminnow, and Gila woodpecker. Within its borders, the Gila Wilderness was established in 1924 as the United States first designated wilderness.
-
-## Gila River Waterfowl Management Area (`usgilariverwaterfowlmana`)
-
-**Story** (26 words): The Gila River Waterfowl Management Area is located in Arizona, USA. It is home to many recorded species including the Mourning Dove, Coyote, and Great Egret.
-
-**Why it matters** (19 words): This area supports diverse wildlife species such as birds, mammals, reptiles, and insects that interact within the local ecosystem.
-
-## Gulf Islands National Seashore (`usgulfislandsnationalsea`)
-
-**Story** (41 words): Gulf Islands National Seashore preserves natural and historic resources along the Gulf of Mexico barrier islands of Florida, Alabama, and Mississippi. Authorized on January 8, 1971, the seashore features sparkling white quartz sand beaches, nature trails, wildlife sanctuaries, and historic fortifications.
-
-**Why it matters** (28 words): The protected regions include mainland areas and parts of seven islands, offering special protection to parts of Petit Bois Island and Horn Island within the Gulf Islands Wilderness.
-
-## Hagerman Fossil Beds National Monument (`ushagermanfossilbedsnati`)
-
-**Story** (47 words): Hagerman Fossil Beds National Monument is a 4,351-acre Pliocene-age site located in Idaho, USA, near Hagerman. It is internationally significant for protecting one of the richest known fossil deposits from the Blancan North American Land Mammal Age, including the largest known concentration of the fossil Hagerman horse.
-
-**Why it matters** (27 words): The monument protects fossils dating from 3.07 million to at least 4 million years ago that represent at least 200 species, such as Camelops and Lontra weiri.
-
-## Hart Mountain National Antelope Refuge (`ushartmountainnationalan`)
-
-**Story** (37 words): Hart Mountain National Antelope Refuge is a National Wildlife Refuge on Hart Mountain in southeastern Oregon. Created in 1936, it protects more than 422 square miles and spans habitats ranging from high desert to shallow playa lakes.
-
-**Why it matters** (33 words): The refuge protects more than 300 species of wildlife, including pronghorn, bighorn sheep, mule deer, sage grouse, and Great Basin redband trout. It is among the largest wildlife habitats containing no domestic livestock.
 

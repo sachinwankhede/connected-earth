@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The species names 'whitetaileddee', 'easternchipmun', and 'groundhog' are truncated or informal versions of the scientific data provided."
+ ],
+ "reason": "The species names used in the story are poorly formatted and appear to be truncated, which is unsuited for a nature atlas intended for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Lake of The Ozarks State Park is located in Missouri, USA. The species recorded in the park include the whitetaileddee, easternchipmun, and groundhog.",
+ "matters": "The park is part of the Missouri state parks system in the U.S. state of Missouri, administered by the Division of State Parks.",
+ "id": "molakeoftheozarks",
+ "name": "Lake of The Ozarks State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1832,
+  "candidatesTokenCount": 87,
+  "totalTokenCount": 1919,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1832
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T16:32:29+00:00",
+ "rejected": "The species names 'whitetaileddee', 'easternchipmun', and 'groundhog' are truncated or informal versions of the scientific data provided."
+}

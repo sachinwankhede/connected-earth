@@ -1,5 +1,17 @@
 # REVIEW-44.md
 
+## Pigeon Swamp State Park (`njpigeonswamp`)
+
+**Story** (46 words): Pigeon Swamp State Park is a 1,078-acre New Jersey state park in South Brunswick. It is an undeveloped park featuring open ponds, uplands hardwood forests, and an inner coastal plain lowland deciduous hardwood forest. At one time, it was a major nesting site for passenger pigeons.
+
+**Why it matters** (19 words): The park was declared a National Natural Landmark in December 1976. It is located in the Lawrence Brook watershed.
+
+## Rancocas State Park (`njrancocas`)
+
+**Story** (38 words): Rancocas State Park covers 1,252 acres in Burlington County, New Jersey, United States. Established in 1965, it is located near the confluence of the South and North branches of the Rancocas Creek and an extensive freshwater tidal marsh.
+
+**Why it matters** (16 words): The protected area is overseen and operated by the New Jersey Division of Parks and Forestry.
+
 ## Ringwood State Park (`njringwood`)
 
 **Story** (46 words): Ringwood State Park is a 4,444 acres state park in Passaic County in northeastern New Jersey, USA. Located in the heart of the Ramapo Mountains in Ringwood, it contains the historic Ringwood Manor, the Shepherd Lake Recreation Area, and the New Jersey Botanical Garden at Skylands.
@@ -77,16 +89,4 @@
 **Story** (46 words): City of Rocks State Park is a state park in New Mexico, consisting of large sculptured rock formations in the shape of pinnacles or boulders rising as high as 40 feet. The bedrock forming the park was created 34.9 million years ago by a volcanic eruption.
 
 **Why it matters** (30 words): The park itself is situated within the Chihuahuan Desert, whose land boasts diverse vegetation including over 10 species of cacti, and it is home to a wide range of wildlife.
-
-## Conchas Lake State Park (`nmconchaslake`)
-
-**Story** (32 words): Conchas Lake State Park is located in northeastern New Mexico. Adjacent to a 25-mile long reservoir on the Canadian River, the state park is divided into two separate areas, north and south.
-
-**Why it matters** (17 words): The area provides a habitat for various animals such as mule deer, Canada geese, and red-tailed hawks.
-
-## Eagle Nest Lake State Park (`nmeaglenestlake`)
-
-**Story** (37 words): Eagle Nest Lake State Park is a state park in New Mexico, United States, established on July 3, 2004. Its main attraction is a 2,400-acre lake situated in a glacial valley on the slopes of Wheeler Peak.
-
-**Why it matters** (31 words): The surrounding mountains are rich in wildlife such as elk, deer, turkeys and bears. The lake is home to several species of fish including rainbow trout, brown trout, and kokanee salmon.
 

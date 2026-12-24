@@ -1,5 +1,23 @@
 # REVIEW-25.md
 
+## North Toledo Bend State Park (`lanorthtoledobend`)
+
+**Story** (38 words): North Toledo Bend State Park is over 900 acres in size and located in Louisiana, USA, west of the town of Zwolle. It is one of two Louisiana State Parks located on the shores of Toledo Bend Reservoir.
+
+**Why it matters** (21 words): Boating is especially popular on Toledo Bend, and guests often use a boat launch to fish in the nationally acclaimed reservoir.
+
+## Old Lake D'arbonne State Park (`laoldlakedarbonne`)
+
+**Story** (31 words): Old Lake D'arbonne State Park is located in Louisiana, USA. Species found in the park include catbrier, easternpersimm, bayberry, trumpethoneysu, japanesehoneys, chittamwood, carolinachicka, gulffritillary, carpenterbee, whitetaileddee, americancrow, easternbluebir, carolinawren, and greenanole.
+
+**Why it matters** (21 words): The park supports a variety of recorded species and interacts with the surrounding environment through soil, sunlight, rainfall, and decomposer communities.
+
+## Palmetto Island State Park (`lapalmettoisland`)
+
+**Story** (48 words): Palmetto Island State Park is located in Louisiana, USA, south of Abbeville in Vermilion Parish. The state park covers 1,299 acres and is a recent addition to the Louisiana State Park system. It features an abundance of palmettos forming a dense understory in the coastal bottomland hardwood forest.
+
+**Why it matters** (22 words): The park provides interior lagoons that allow visitors to observe native animal and plant life, including a new population of Iris nelsonii.
+
 ## Saint Bernrd State Park District 1 (`lasaintbernrdstate`)
 
 **Story** (22 words): Saint Bernrd State Park District 1 is located in Louisiana, USA. It features species such as poisonivy, perennialragwe, ashleafmaple, americanpokewe, and wateroak.
@@ -71,22 +89,4 @@
 **Story** (33 words): Cochituate State Park is a Massachusetts day-use state park located on Lake Cochituate in the town of Natick. The park encompasses three sections of Lake Cochituate called the North, Middle and South lakes.
 
 **Why it matters** (18 words): The park offers activities and amenities such as motor boating, sailing, canoeing, kayaking, windsurfing, fishing, picnicking, and swimming.
-
-## Connecticut River Greenway State Park (`maconnecticutriver`)
-
-**Story** (46 words): Connecticut River Greenway State Park consists of separate state land holdings along the Connecticut River in the Pioneer Valley of western Massachusetts. Most of the parcels were acquired over a period of 20 years beginning around 1986. The state park includes 12 miles of protected shoreline.
-
-**Why it matters** (35 words): The state park includes critical wildlife and plant habitat and is intertwined with other protected land including farmland under state-held agricultural preservation restrictions, municipal and conservation land trust holdings, and state and national wildlife refuges.
-
-## Cutler Park Reservation (`macutlerparkreserv`)
-
-**Story** (38 words): Cutler Park Reservation is a state-owned nature preserve and public recreation area in Needham, Massachusetts. Covering 772 acres, the state park features the largest remaining freshwater marsh on the middle Charles River and over 100 species of birds.
-
-**Why it matters** (33 words): The park contains the largest remaining freshwater marsh on the middle Charles River and is part of a plan by the Town of Needham to connect 18 public areas by 35 proposed trails.
-
-## Hopkinton State Park (`mahopkinton`)
-
-**Story** (39 words): Hopkinton State Park is a Massachusetts state park located in the towns of Hopkinton and Ashland. The park was created in 1947 after the Hopkinton Reservoir was removed from service as a water source for the Greater Boston area.
-
-**Why it matters** (19 words): The park features a dam and spillway that were listed on the National Register of Historic Places in 1990.
 

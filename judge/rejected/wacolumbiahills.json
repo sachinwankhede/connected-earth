@@ -1,28 +1,28 @@
 {
  "verdict": "flag",
  "problems": [
-  "The text states the park features petroglyph panels 'installed in the park' without mentioning they were moved there to save them from flooding, which is misleading."
+  "The text refers to the park as 'Columbia Hills State Park' while the source identifies it as 'Columbia Hills Historical State Park'."
  ],
- "reason": "The description of the petroglyphs is incomplete and potentially confusing as it omits the historical context provided in the source text regarding their relocation.",
+ "reason": "The name of the park is incomplete compared to the official name provided in the source text.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Columbia Hills State Park occupies 3,338 acres on Horsethief Lake in Klickitat County, Washington. Created in 2003, it features petroglyph panels installed in the park.",
- "matters": "The state park sits on Horsethief Lake, which is an impoundment of the Columbia River.",
+ "story": "Columbia Hills State Park is a Washington public recreation area occupying 3,338 acres on Horsethief Lake, an impoundment of the Columbia River. Created in 2003 with the merger of Horsethief Lake State Park and Dalles Mountain Ranch, it features installed petroglyph panels saved from the nearby Dalles Dam.",
+ "matters": "The park provides a public space in Klickitat County for camping, boating, hiking, and viewing saved petroglyph panels.",
  "id": "wacolumbiahills",
  "name": "Columbia Hills State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 2009,
-  "candidatesTokenCount": 92,
-  "totalTokenCount": 2101,
+  "promptTokenCount": 2042,
+  "candidatesTokenCount": 74,
+  "totalTokenCount": 2116,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 2009
+    "tokenCount": 2042
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T15:15:54+00:00",
- "rejected": "The text states the park features petroglyph panels 'installed in the park' without mentioning they were moved there to save them from flooding, which is misleading."
+ "at": "2026-12-24T16:37:18+00:00",
+ "rejected": "The text refers to the park as 'Columbia Hills State Park' while the source identifies it as 'Columbia Hills Historical State Park'."
 }

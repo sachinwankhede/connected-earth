@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1217 passed, 91 flagged. Read only these; the judge flags or passes and never edits.
+1218 passed, 95 flagged. Read only these; the judge flags or passes and never edits.
 
 ## De Gray State Park (`ardegray`)
 
@@ -51,16 +51,6 @@ Judge: The texts use an outdated name for the park, which is confusing and inacc
 Story: Yuma Quartermaster Depot State Historic Park is an Arizona state park in the city of Yuma, Arizona, US. The depot was established by the U.S. Army in 1864 to store and distribute supplies to frontier army posts.
 
 Why: The site was an important quartermaster depot during the 1870s, where goods were shipped up the Colorado River for distribution to the desert frontier forts in the Southwestern United States territories.
-
-## Red Rock Canyon State Park (`caredrockcanyon`)
-
-Problems: The source text identifies the park as a 'Forest' while the story implies it is a canyon.
-
-Judge: The source text explicitly classifies the location as a 'Forest' based on its coordinates, which contradicts the implication that it is a canyon, and the story's phrasing is potentially confusing regarding the park's identity. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Red Rock Canyon State Park is located in Kern County, California, USA. It is one of the places known as Red Rock Canyon in the Wikipedia text.
-
-Why: The park is associated with California, USA, and appears in records alongside various canyons and species occurrences.
 
 ## Mueller State Park (`comueller`)
 
@@ -322,6 +312,16 @@ Story: Old Lake D'arbonne State Park is located in Louisiana, USA. Species found
 
 Why: The park supports a variety of recorded species and interacts with the surrounding environment through soil, sunlight, rainfall, and decomposer communities.
 
+## Wells State Park (`mawells`)
+
+Problems: True
+
+Judge: written from a "may refer to" list page, not the park article; story says nothing about the park (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Wells State Park is located in Massachusetts, USA. Wikipedia notes entries for Wells State Park in Massachusetts and Michigan.
+
+Why: The park area includes recorded species occurrences such as buckthorn, canadagoose, and coyote.
+
 ## Gunpowder Falls State Park (`mdgunpowderfalls`)
 
 Problems: near-duplicate of the draft for mdgunpowderfallssp
@@ -474,13 +474,13 @@ Why: The park surrounds Sandwick Lake and Coon Lake, and also includes portions 
 
 ## Edward "ted" and Pat Jones-confluence Point State Park (`moedwardtedandp`)
 
-Problems: The STORY claims the park is administered by the Division of State Parks of the Missouri Department of Natural Resources.
+Problems: near-duplicate of the draft for motablerock
 
-Judge: The source text does not contain information confirming that this specific park is administered by that division, only that the division manages state parks in general. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The texts accurately reflect the information provided in the source text regarding the park's administration and the scope of the Missouri state park system. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
 Story: Edward "ted" and Pat Jones-confluence Point State Park is located in Missouri, USA. It is part of the state parks and state historic sites in Missouri administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
-Why: In the U.S. state of Missouri both state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
+Why: The division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry, which together total more than 160,000 acres.
 
 ## Grand Gulf State Park (`mograndgulf`)
 
@@ -492,6 +492,16 @@ Story: Grand Gulf State Park is located in Missouri, USA. In the U.S. state of M
 
 Why: The division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
 
+## Lake of The Ozarks State Park (`molakeoftheozarks`)
+
+Problems: The species names 'whitetaileddee', 'easternchipmun', and 'groundhog' are truncated or informal versions of the scientific data provided.
+
+Judge: The species names used in the story are poorly formatted and appear to be truncated, which is unsuited for a nature atlas intended for children. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Lake of The Ozarks State Park is located in Missouri, USA. The species recorded in the park include the whitetaileddee, easternchipmun, and groundhog.
+
+Why: The park is part of the Missouri state parks system in the U.S. state of Missouri, administered by the Division of State Parks.
+
 ## Lake Wappappello State Park (`molakewappappello`)
 
 Problems: near-duplicate of the draft for mobabler
@@ -502,6 +512,16 @@ Story: Lake Wappappello State Park is located in Missouri, USA. The division man
 
 Why: In the U.S. state of Missouri both state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
+## Table Rock State Park (`motablerock`)
+
+Problems: near-duplicate of the draft for mobabler
+
+Judge: The texts accurately reflect the information provided in the source text and are written in a neutral, age-appropriate tone. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Table Rock State Park is located in Missouri, USA. In the U.S. state of Missouri, state parks are administered by the Division of State Parks of the Missouri Department of Natural Resources.
+
+Why: The division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry, which together total more than 160,000 acres.
+
 ## Legion Lake State Park (`mslegionlake`)
 
 Problems: The text refers to the place as 'Legion Lake State Park' while the source text and the Wikipedia entry refer to it as 'Legion State Park'.
@@ -511,6 +531,16 @@ Judge: The name of the park is incorrectly stated in the provided text compared 
 Story: Legion State Park is located in Mississippi, USA, on the north edge of the city of Louisville and adjacent to Tombigbee National Forest. Developed by the Civilian Conservation Corps in the 1930s, it opened to the public in July 1937. It includes Legion Lodge, which is the oldest structure within a Mississippi state park.
 
 Why: The park is managed by the Mississippi Department of Wildlife, Fisheries and Parks and entered the National Register of Historic Places in 1998 as Legion State Park Historic District.
+
+## Fort Abraham Lincoln State Park (`ndfortabrahamlinco`)
+
+Problems: President Theodore Roosevelt signed the deed to the original fort's land over to the state as Fort Abraham Lincoln State Park in 1907.
+
+Judge: The source text states that the fort was abandoned in 1891 and disassembled by 1892, and that the park was established in 1907, but it does not support the claim that Theodore Roosevelt signed the deed to the original fort's land over to the state. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Fort Abraham Lincoln State Park is located in North Dakota, United States. The state park is home to the replica Mandan On-A-Slant Indian Village and reconstructed military buildings including the Custer House.
+
+Why: President Theodore Roosevelt signed the deed to the original fort's land over to the state as Fort Abraham Lincoln State Park in 1907.
 
 ## Manchester-Portsmouth RR Bed (`nhmanchesterportsm`)
 
@@ -572,6 +602,16 @@ Story: State Park & Rec Dept 1 is located in Oregon, USA. It is home to species 
 
 Why: It shelters various recorded species including the American Robin, which eats White Clover, and the Seven-spot Ladybird, which eats White Clover, Curled Dock, and Spear Thistle.
 
+## Fisherman's (`rifishermans`)
+
+Problems: The location of Fisherman's is identified as Marin County, California, while the source file states it is in Rhode Island.
+
+Judge: The texts provide geographical information that contradicts the primary location data provided in the source file. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Marconi, formerly called Fisherman's, is located in Marin County, California, United States, on the northeast shore of Tomales Bay. Inhabitants of an old Native American settlement shipped seafood from here via railroad before the Marconi Wireless Company bought the site in 1913.
+
+Why: The California State Parks system took over the site in the 1980s and now operates it as the Marconi Conference Center State Historic Park.
+
 ## Raymond (`riraymond`)
 
 Problems: the place article "Raymond" is about the given name, so the story was written from the wrong page (spot check, PR 2243)
@@ -584,13 +624,13 @@ Why: It supports various species that interact through feeding links, such as th
 
 ## Fort Pillow State Historic Park (`tnfortpillow`)
 
-Problems: The text claims the earthworks were from 1861, but the source states they were built in 1861 and added to the National Register of Historic Places in 1973.
+Problems: The texts describe a massacre of soldiers.
 
-Judge: The text incorrectly implies the earthworks themselves date to 1861 as a designation, confusing the construction date with the historical registration date. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The source text contains graphic descriptions of a massacre and slaughter that are not suitable for a children-friendly nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
 Story: Fort Pillow State Historic Park is located in western Tennessee in Lauderdale County on the Chickasaw Bluffs overlooking the Mississippi River. The 1,642 acre park preserves the American Civil War site of the Battle of Fort Pillow and features historic earthworks, a museum, and interpretive sites.
 
-Why: The site is rich in historic and archaeological significance, preserving earthworks from 1861 that were added to the National Register of Historic Places and designated as a National Historic Landmark.
+Why: The earthworks are preserved for their historic and archaeological significance and were added to the National Register of Historic Places in 1973 before being designated as a National Historic Landmark in 1974.
 
 ## Pickett (`tnpickett`)
 
@@ -674,13 +714,13 @@ Why: The park shelters various animals and plants that interact within the local
 
 ## Starvation State Park (`utstarvation`)
 
-Problems: The text refers to the park as 'Starvation State Park' while the source states it was renamed 'Fred Hayes State Park at Starvation' in 2019.
+Problems: The STORY text refers to the park as 'Starvation State Park' while the SOURCE TEXT states it was renamed 'Fred Hayes State Park at Starvation' in 2019.
 
-Judge: The name of the park is outdated and does not reflect the current official name provided in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The name of the park is outdated in the provided text, which contradicts the official name change documented in the source. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Fred Hayes State Park at Starvation is a state park located in Duchesne County, Utah, United States. Established in 1972, it features the 3,495-acre Starvation Reservoir, which is fed by the Strawberry River in the Uinta Basin.
+Story: Fred Hayes State Park at Starvation is a state park in Duchesne County, Utah, United States, featuring the Starvation Reservoir. Established in 1972, the park features a marina and a scenic high-desert landscape. Animals such as the North American beaver and Gray fox live in the region.
 
-Why: The reservoir is part of the Central Utah Project – Bonneville Unit and is known for its scenic high-desert landscape and diverse fishery, drawing anglers for walleye, smallmouth bass, rainbow trout, and brown trout.
+Why: The reservoir is fed by the Strawberry River in the Uinta Basin, and is part of the Central Utah Project – Bonneville Unit.
 
 ## Button Bay State Park (`vtbuttonbay`)
 
@@ -694,13 +734,13 @@ Why: The park includes the Button Point Natural Area and provides habitat for wi
 
 ## Columbia Hills State Park (`wacolumbiahills`)
 
-Problems: The text states the park features petroglyph panels 'installed in the park' without mentioning they were moved there to save them from flooding, which is misleading.
+Problems: The text refers to the park as 'Columbia Hills State Park' while the source identifies it as 'Columbia Hills Historical State Park'.
 
-Judge: The description of the petroglyphs is incomplete and potentially confusing as it omits the historical context provided in the source text regarding their relocation. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The name of the park is incomplete compared to the official name provided in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Columbia Hills State Park occupies 3,338 acres on Horsethief Lake in Klickitat County, Washington. Created in 2003, it features petroglyph panels installed in the park.
+Story: Columbia Hills State Park is a Washington public recreation area occupying 3,338 acres on Horsethief Lake, an impoundment of the Columbia River. Created in 2003 with the merger of Horsethief Lake State Park and Dalles Mountain Ranch, it features installed petroglyph panels saved from the nearby Dalles Dam.
 
-Why: The state park sits on Horsethief Lake, which is an impoundment of the Columbia River.
+Why: The park provides a public space in Klickitat County for camping, boating, hiking, and viewing saved petroglyph panels.
 
 ## Laponian Area (`whlaponia`)
 

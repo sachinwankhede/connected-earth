@@ -1,5 +1,17 @@
 # REVIEW-46.md
 
+## Crater Lake National Park (`npcraterlake`)
+
+**Story** (44 words): Crater Lake National Park is located in southern Oregon. Established in 1902, it is the fifth-oldest national park in the United States and the only national park in Oregon. The park protects the caldera of Crater Lake, which was formed around 7,700 years ago.
+
+**Why it matters** (29 words): The park forever preserves Crater Lake, scenic landscapes, volcanic features, and a unique ecological and cultural heritage. It shelters native species and habitats characteristic of the high-elevation Cascade Range.
+
+## Denali National Park and Preserve (`npdenali`)
+
+**Story** (44 words): Denali National Park and Preserve is a United States national park and preserve located in Interior Alaska, centered on Denali, the highest mountain in North America. The park and contiguous preserve encompass 6,045,153 acres. Its landscape features forest, tundra, glaciers, snow, and bare rock.
+
+**Why it matters** (24 words): The park provides a natural home and habitat for diverse wildlife including caribou, moose, Dall sheep, Arctic ground squirrels, snowshoe hares, and Canada lynx.
+
 ## Grand Canyon National Park (`npgrandcanyon`)
 
 **Story** (43 words): Grand Canyon National Park is located in northwestern Arizona, USA, and covers 4,926.08 square kilometers. The park's central feature is the Grand Canyon, a gorge of the Colorado River, and it is home to animals like the Kaibab squirrel and the California condor.
@@ -23,6 +35,12 @@
 **Story** (37 words): North Cascades National Park is a national park of the United States in Washington. At more than 500,000 acres, it features rugged mountain peaks, the most expansive glacial system in the contiguous United States, and vast forests.
 
 **Why it matters** (30 words): The park features the highest degree of flora biodiversity of any American national park and has one of the earliest and longest lasting research programs dedicated to studying climate change.
+
+## Pinnacles National Park (`nppinnacles`)
+
+**Story** (60 words): Pinnacles National Park is a national park of the United States protecting a mountainous area located east of the Salinas Valley in Central California, about five miles east of Soledad and 80 miles southeast of San Jose. Originally established as a national monument in 1908 by President Theodore Roosevelt, it was redesignated as a national park in 2013 by Congress.
+
+**Why it matters** (22 words): Park lands are prime habitat for prairie falcons and are a release site for California condors that have been hatched in captivity.
 
 ## Rocky Mountain National Park (`nprockymountain`)
 
@@ -71,22 +89,4 @@
 **Story** (33 words): Cathedral Gorge State Park is located in Lincoln County, Nevada, covering almost 1,800 acres. It features a dramatic landscape of eroded soft bentonite clay and narrow slot canyons formed from an ancient lakebed.
 
 **Why it matters** (26 words): The site includes diverse soil types away from the clay that allow various plant associations to grow, holding fragile sand dunes firm with wildflowers and grasses.
-
-## Cave Lake State Park (`nvcavelake`)
-
-**Story** (33 words): Cave Lake State Park is a public recreation area occupying more than 4,000 acres in White Pine County, Nevada. It features a 32-acre reservoir created by the Cave Creek Dam constructed in 1932.
-
-**Why it matters** (17 words): The state park is located in the Schell Creek Range and is adjacent to Humboldt National Forest.
-
-## Echo Canyon State Park (`nvechocanyon`)
-
-**Story** (31 words): Echo Canyon State Park is located in Nevada, United States, and surrounds the seventy-acre Echo Canyon Reservoir. The park was established after the building in 1969-1970 of the Echo Canyon Dam.
-
-**Why it matters** (20 words): It is a historical site along the Mormon trail and surrounds the Echo Canyon Reservoir in the Meadow Valley Wash.
-
-## Kershaw–Ryan State Park (`nvkershawryan`)
-
-**Story** (44 words): Kershaw–Ryan State Park is a public recreation area covering 265 acres at the northern end of Rainbow Canyon in Nevada, United States. Established as one of Nevada's first four state parks, it was settled in 1873 and features trails like the Canyon Overlook Trail.
-
-**Why it matters** (24 words): The park provides a public recreation area and habitat for various recorded species such as mule deer and multiple bird species within Rainbow Canyon.
 

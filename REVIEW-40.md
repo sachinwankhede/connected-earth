@@ -1,5 +1,17 @@
 # REVIEW-40.md
 
+## Pettigrew State Park (`ncpettigrew`)
+
+**Story** (44 words): Pettigrew State Park is a North Carolina State Park in Tyrrell and Washington counties, United States. Covering 5,951 acres around Lake Phelps and the Scuppernong River, it surrounds one of the oldest lakes in the eastern United States and features an abundance of wildlife.
+
+**Why it matters** (34 words): Lake Phelps is a primary wintering location for several types of waterfowl, including Canada geese and Tundra swans. The park also shelters woodland creatures commonly found along the east coast of the United States.
+
+## Pilot Mountain State Park (`ncpilotmountain`)
+
+**Story** (44 words): Pilot Mountain State Park is located in Surry and Yadkin Counties, North Carolina in the United States, covering 3,703 acres and including the distinctive 2,241 foot peak of Pilot Mountain. Known as Jomeokee by the Saura Indians, it became a state park in 1968.
+
+**Why it matters** (30 words): The ecology of Pilot Mountain State Park is similar to the ecology of the Blue Ridge Mountains, featuring forests mainly of chestnut oak, Table Mountain pine, and pitch pine trees.
+
 ## Raven Rock State Park (`ncravenrock`)
 
 **Story** (44 words): Raven Rock State Park is a North Carolina state park located in the United States along the banks of the Cape Fear River. It features an immense crystalline structure called Raven Rock that rises to 150 feet and stretches for more than a mile.
@@ -26,9 +38,9 @@
 
 ## Beaver Lake State Park (`ndbeaverlake`)
 
-**Story** (50 words): Beaver Lake State Park is a public recreation area located in Logan County, North Dakota, on the western shore of Beaver Lake. Occupying 273 acres of land, it began through the encouragement of local residents who met in 1929 to honor early settlers. Dedication ceremonies took place in July 1932.
+**Story** (42 words): Beaver Lake State Park is located in Logan County, North Dakota, occupying 273 acres of land on the western shore of Beaver Lake. Local residents promoted its creation in 1929 to honor early settlers, and dedication ceremonies took place in July 1932.
 
-**Why it matters** (32 words): The park was created to honor the early settlers who lived on the shores of Beaver Lake. Laborers with the Works Progress Administration later worked in the park in 1935 and 1936.
+**Why it matters** (24 words): The state park honors the early settlers who lived on the shores of Beaver Lake and was created through the encouragement of local residents.
 
 ## Cross Ranch State Park (`ndcrossranch`)
 
@@ -38,9 +50,9 @@
 
 ## Fort Abraham Lincoln State Park (`ndfortabrahamlinco`)
 
-**Story** (36 words): Fort Abraham Lincoln State Park is a North Dakota state park located 7 miles south of Mandan. The park is home to the replica Mandan On-A-Slant Indian Village and reconstructed military buildings including the Custer House.
+**Story** (32 words): Fort Abraham Lincoln State Park is located in North Dakota, United States. The state park is home to the replica Mandan On-A-Slant Indian Village and reconstructed military buildings including the Custer House.
 
-**Why it matters** (40 words): President Theodore Roosevelt signed the deed to the original fort's land over to the state as Fort Abraham Lincoln State Park in 1907. The site preserves historic structures and the heritage of the Mandan Indian tribe and the military post.
+**Why it matters** (23 words): President Theodore Roosevelt signed the deed to the original fort's land over to the state as Fort Abraham Lincoln State Park in 1907.
 
 ## Fort Ransom State Park (`ndfortransom`)
 
@@ -77,16 +89,4 @@
 **Story** (25 words): Myron Atkinson Park is located in North Dakota, USA. It is home to living species such as the House Sparrow, Black-capped Chickadee, and Fox squirrel.
 
 **Why it matters** (15 words): The park shelters various wildlife species and plants, including the Common sunflower and Ashly goldenrod.
-
-## Pioneer State Library Park (`ndpioneerstatelibr`)
-
-**Story** (25 words): Pioneer State Library Park is located in North Dakota, USA. It is home to various species including the American Robin, House Sparrow, and Fox squirrel.
-
-**Why it matters** (22 words): The park supports local wildlife interactions, such as the Black-capped Chickadee eating Common sunflower and the Hunt Bumble Bee eating Spear Thistle.
-
-## Turtle River State Park (`ndturtleriver`)
-
-**Story** (43 words): Turtle River State Park is a public recreation area occupying 775 acres on the Turtle River, two miles north of the community of Arvilla in Grand Forks County, North Dakota. Established in 1934, the state park saw development by the Civilian Conservation Corps.
-
-**Why it matters** (18 words): The park provides a public recreation area where activities include camping, cross-country skiing, fishing, hiking, and mountain biking.
 

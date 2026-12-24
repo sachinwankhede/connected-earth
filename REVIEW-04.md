@@ -1,5 +1,11 @@
 # REVIEW-04.md
 
+## Petit Jean State Park (`arpetitjean`)
+
+**Story** (49 words): Petit Jean State Park is a 3,471-acre park located in Conway County, Arkansas, on top of Petit Jean Mountain next to the Arkansas River. The park features a deep forested canyon with a 95-foot waterfall created by Cedar Creek, alongside historic log and stone structures built during the 1930s.
+
+**Why it matters** (27 words): The park is situated in the area between the Ouachita Mountains and the Ozark Plateaus, featuring geological and archaeological resources and providing habitat for native wildlife species.
+
 ## Pinnacle Mountain State Park (`arpinnaclemountain`)
 
 **Story** (40 words): Pinnacle Mountain State Park is a 2,356-acre state park located in Pulaski County, Arkansas just outside of Little Rock. The main attraction is Pinnacle Mountain, an iconic landmark surrounded by the bottomlands of the Big Maumelle and Little Maumelle rivers.
@@ -74,19 +80,13 @@
 
 ## Lyman Lake State Park (`azlymanlake`)
 
-**Story** (37 words): Lyman Lake State Park is located in Arizona, USA. Dedicated on July 1, 1961, it became Arizona's first recreational State Park. The park contains Lyman Reservoir, which consists of 1,400 acres situated on the Little Colorado River.
+**Story** (35 words): Lyman Lake State Park is located in Arizona, USA. Dedicated on July 1, 1961, it is Arizona's first recreational State Park. The park features a reservoir on the Little Colorado River consisting of 1,400 acres.
 
-**Why it matters** (29 words): The park is fed by run-offs from nearby Mount Baldy and Escudilla Mountain, and the warm water reservoir contains largemouth bass, channel catfish, crappie, carp and a few walleye.
+**Why it matters** (29 words): Run-offs from nearby Mount Baldy and Escudilla Mountain feed into the Lyman Lake Reservoir. The warm water reservoir contains largemouth bass, channel catfish, crappie, carp, and a few walleye.
 
 ## McFarland State Historic Park (`azmcfarlandstatehi`)
 
 **Story** (33 words): McFarland State Historic Park is located in downtown Florence, Arizona. The park consists of a preserved courthouse and other buildings dating to the Arizona Territory period, with the original structure built in 1878.
 
 **Why it matters** (21 words): It commemorates Ernest McFarland, who was successively a US Senator, Governor of Arizona, and Chief Justice of the Arizona Supreme Court.
-
-## Oracle State Park (`azoracle`)
-
-**Story** (45 words): Oracle State Park preserves 3,948 acres in Arizona, United States, in the northeastern foothills of the Santa Catalina Mountains. It serves as a wildlife refuge and features more than 15 miles of hiking trails. Animals such as ringtails, cougars, and mule deer inhabit the park.
-
-**Why it matters** (34 words): The park protects a designated wildlife refuge and acts as an environmental learning center offering natural history and environmental education programs. In 2014, the International Dark-Sky Association designated it as a Dark Sky Park.
 

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text regarding the park's size, features, and the history of the marsh habitat restoration.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Sunken Meadow State Park covers 1,287 acres on the north shore of Long Island in New York, USA. The park contains beaches, hiking trails, a boardwalk, and a nature center.",
+ "matters": "Following the restoration of tidal flow, native species were reintroduced to the marsh habitat, which now serves as an educational hub for teaching students about native wildlife.",
+ "id": "nyalfredesmithsunk",
+ "name": "Alfred E. Smith/Sunken Meadow State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4180,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 4225,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4180
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T16:35:43+00:00"
+}

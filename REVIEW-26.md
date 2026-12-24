@@ -1,5 +1,23 @@
 # REVIEW-26.md
 
+## Connecticut River Greenway State Park (`maconnecticutriver`)
+
+**Story** (46 words): Connecticut River Greenway State Park consists of separate state land holdings along the Connecticut River in the Pioneer Valley of western Massachusetts. Most of the parcels were acquired over a period of 20 years beginning around 1986. The state park includes 12 miles of protected shoreline.
+
+**Why it matters** (35 words): The state park includes critical wildlife and plant habitat and is intertwined with other protected land including farmland under state-held agricultural preservation restrictions, municipal and conservation land trust holdings, and state and national wildlife refuges.
+
+## Cutler Park Reservation (`macutlerparkreserv`)
+
+**Story** (38 words): Cutler Park Reservation is a state-owned nature preserve and public recreation area in Needham, Massachusetts. Covering 772 acres, the state park features the largest remaining freshwater marsh on the middle Charles River and over 100 species of birds.
+
+**Why it matters** (33 words): The park contains the largest remaining freshwater marsh on the middle Charles River and is part of a plan by the Town of Needham to connect 18 public areas by 35 proposed trails.
+
+## Hopkinton State Park (`mahopkinton`)
+
+**Story** (39 words): Hopkinton State Park is a Massachusetts state park located in the towns of Hopkinton and Ashland. The park was created in 1947 after the Hopkinton Reservoir was removed from service as a water source for the Greater Boston area.
+
+**Why it matters** (19 words): The park features a dam and spillway that were listed on the National Register of Historic Places in 1990.
+
 ## Horseneck Beach State Reservation (`mahorseneckbeachst`)
 
 **Story** (28 words): Horseneck Beach State Reservation covers more than 800 acres on the Atlantic Ocean in Massachusetts. It features a peninsula with barrier beach, marshland, and a protected estuary habitat.
@@ -71,22 +89,4 @@
 **Story** (26 words): Taconic Trail State Park is located in Massachusetts, USA. It is home to many species such as the American black bear, Red Spruce, and Eastern hemlock.
 
 **Why it matters** (22 words): The park provides a natural habitat recorded in the region for wildlife like the white-footed mouse, Eastern chipmunk, and various bird species.
-
-## Wachusett Mountain State Reservation (`mawachusettmountai`)
-
-**Story** (28 words): Wachusett Mountain State Reservation is a protected area encompassing 3,000 acres around the summit of Mount Wachusett in Massachusetts. Views from the top include Mount Monadnock and Boston.
-
-**Why it matters** (22 words): The section of the Midstate Trail traversing the summit of the mountain is one of the only remaining old-growth forests in Massachusetts.
-
-## Wells State Park (`mawells`)
-
-**Story** (19 words): Wells State Park is located in Massachusetts, USA. Wikipedia notes entries for Wells State Park in Massachusetts and Michigan.
-
-**Why it matters** (13 words): The park area includes recorded species occurrences such as buckthorn, canadagoose, and coyote.
-
-## Wompatuck State Park (`mawompatuck`)
-
-**Story** (34 words): Wompatuck State Park is located in Massachusetts, in the United States. It is a public recreation area of about 3,500 acres in size and is noted for free spring water at Mt. Blue Spring.
-
-**Why it matters** (21 words): The park is managed by the Massachusetts Department of Conservation and Recreation which protects forests of the northeastern coastal forests ecoregion.
 

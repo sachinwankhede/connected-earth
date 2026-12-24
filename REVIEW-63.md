@@ -1,5 +1,35 @@
 # REVIEW-63.md
 
+## Gila National Forest (`usgilanationalforest`)
+
+**Story** (46 words): The Gila National Forest is a United States national forest in New Mexico established in 1905. It covers approximately 2,710,659 acres, making it the sixth largest national forest in the continental United States. The terrain ranges from rugged mountains and deep canyons to mesas and semi-desert.
+
+**Why it matters** (35 words): The forest is home to namesake wildlife including the Gila monster, Gila trout, Gila topminnow, and Gila woodpecker. Within its borders, the Gila Wilderness was established in 1924 as the United States first designated wilderness.
+
+## Gila River Waterfowl Management Area (`usgilariverwaterfowlmana`)
+
+**Story** (26 words): The Gila River Waterfowl Management Area is located in Arizona, USA. It is home to many recorded species including the Mourning Dove, Coyote, and Great Egret.
+
+**Why it matters** (19 words): This area supports diverse wildlife species such as birds, mammals, reptiles, and insects that interact within the local ecosystem.
+
+## Gulf Islands National Seashore (`usgulfislandsnationalsea`)
+
+**Story** (41 words): Gulf Islands National Seashore preserves natural and historic resources along the Gulf of Mexico barrier islands of Florida, Alabama, and Mississippi. Authorized on January 8, 1971, the seashore features sparkling white quartz sand beaches, nature trails, wildlife sanctuaries, and historic fortifications.
+
+**Why it matters** (28 words): The protected regions include mainland areas and parts of seven islands, offering special protection to parts of Petit Bois Island and Horn Island within the Gulf Islands Wilderness.
+
+## Hagerman Fossil Beds National Monument (`ushagermanfossilbedsnati`)
+
+**Story** (47 words): Hagerman Fossil Beds National Monument is a 4,351-acre Pliocene-age site located in Idaho, USA, near Hagerman. It is internationally significant for protecting one of the richest known fossil deposits from the Blancan North American Land Mammal Age, including the largest known concentration of the fossil Hagerman horse.
+
+**Why it matters** (27 words): The monument protects fossils dating from 3.07 million to at least 4 million years ago that represent at least 200 species, such as Camelops and Lontra weiri.
+
+## Hart Mountain National Antelope Refuge (`ushartmountainnationalan`)
+
+**Story** (37 words): Hart Mountain National Antelope Refuge is a National Wildlife Refuge on Hart Mountain in southeastern Oregon. Created in 1936, it protects more than 422 square miles and spans habitats ranging from high desert to shallow playa lakes.
+
+**Why it matters** (33 words): The refuge protects more than 300 species of wildlife, including pronghorn, bighorn sheep, mule deer, sage grouse, and Great Basin redband trout. It is among the largest wildlife habitats containing no domestic livestock.
+
 ## Hiawatha National Forest (`ushiawathanationalforest`)
 
 **Story** (60 words): Hiawatha National Forest is a 894,836-acre National Forest in the Upper Peninsula of the state of Michigan in the United States. Many wildlife species roam in this forest including Great Lakes wolves, white-tailed deer, golden eagles, black bears, moose, coyotes, bobcats, bald eagles, beavers, red foxes, river otters, Canadian lynxes, hawks, muskrats, weasels, sandhill cranes, minks, cougars, and wild turkeys.
@@ -59,34 +89,4 @@
 **Story** (46 words): The Kofa National Wildlife Refuge is located in Arizona in the southwestern United States. Established in 1939, it encompasses over 665,400 acres of the Yuma Desert region of the Sonoran Desert. The rugged area features the Kofa Mountains and provides a home for desert bighorn sheep.
 
 **Why it matters** (33 words): The refuge was created to protect desert bighorn sheep, which were in danger of extinction. Today, the bighorn sheep herd has increased substantially and provides animals for transplanting throughout Arizona and neighboring states.
-
-## Lake Chelan National Recreation Area (`uslakechelannationalrecr`)
-
-**Story** (56 words): Lake Chelan National Recreation Area is located in Washington, USA. It encompasses an area of 61,958 acres including the northern end of Lake Chelan and the surrounding area of the Stehekin Valley and the Stehekin River. The area is managed by the U.S. National Park Service as part of the North Cascades National Park Service Complex.
-
-**Why it matters** (30 words): The recreation area acts like a passageway for both humans and animals alike to the northern Cascade Mountains region. Lake Chelan reaches a 1,500-foot depth, and spans over 50 miles.
-
-## Lake Meredith National Recreation Area (`uslakemeredithnationalre`)
-
-**Story** (37 words): Lake Meredith National Recreation Area is located in Texas, USA, about 30 miles north of Amarillo in the Texas Panhandle. Its main attraction is 10,000-acre Lake Meredith, a reservoir created by Sanford Dam on the Canadian River.
-
-**Why it matters** (14 words): Alibates Flint Quarries National Monument is located adjacent to Lake Meredith National Recreation Area.
-
-## Lake Roosevelt National Recreation Area (`uslakerooseveltnationalr`)
-
-**Story** (50 words): Lake Roosevelt National Recreation Area is located in eastern Washington state. Established in 1946, it encompasses the 130-mile long Franklin D. Roosevelt Lake between Grand Coulee Dam and Northport. The recreation area provides opportunities for fishing, swimming, canoeing, boating, hunting, camping, and visiting historic Fort Spokane and St. Paul's Mission.
-
-**Why it matters** (32 words): The recreation area is a unit of the National Park Service and was created by a memorandum of agreement with the Spokane Tribe, Colville Indian Reservation, and United States Bureau of Reclamation.
-
-## Lava Beds National Monument (`uslavabedsnationalmonume`)
-
-**Story** (26 words): Lava Beds National Monument is located in northeastern California. It includes more than 46,000 acres and has the largest concentration of lava tubes in North America.
-
-**Why it matters** (21 words): The monument has lava tubes and a semi-arid desert environment that support a wide diversity of plant life and native wildlife.
-
-## Little Pend Oreille National Wildlife Refuge (`uslittlependoreillenatio`)
-
-**Story** (38 words): The Little Pend Oreille National Wildlife Refuge is located east of Colville, Washington, along the west slope of the Selkirk Mountain Range. It is the only mountainous, mixed-conifer forest refuge outside Alaska and the largest in Washington state.
-
-**Why it matters** (21 words): Wildlife found in the refuge include numerous songbirds, bald eagles, elk, black bears, timber wolves, cougars, moose, beavers, and white-tailed deer.
 

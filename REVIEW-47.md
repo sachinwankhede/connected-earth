@@ -1,5 +1,23 @@
 # REVIEW-47.md
 
+## Cave Lake State Park (`nvcavelake`)
+
+**Story** (33 words): Cave Lake State Park is a public recreation area occupying more than 4,000 acres in White Pine County, Nevada. It features a 32-acre reservoir created by the Cave Creek Dam constructed in 1932.
+
+**Why it matters** (17 words): The state park is located in the Schell Creek Range and is adjacent to Humboldt National Forest.
+
+## Echo Canyon State Park (`nvechocanyon`)
+
+**Story** (31 words): Echo Canyon State Park is located in Nevada, United States, and surrounds the seventy-acre Echo Canyon Reservoir. The park was established after the building in 1969-1970 of the Echo Canyon Dam.
+
+**Why it matters** (20 words): It is a historical site along the Mormon trail and surrounds the Echo Canyon Reservoir in the Meadow Valley Wash.
+
+## Kershaw–Ryan State Park (`nvkershawryan`)
+
+**Story** (44 words): Kershaw–Ryan State Park is a public recreation area covering 265 acres at the northern end of Rainbow Canyon in Nevada, United States. Established as one of Nevada's first four state parks, it was settled in 1873 and features trails like the Canyon Overlook Trail.
+
+**Why it matters** (24 words): The park provides a public recreation area and habitat for various recorded species such as mule deer and multiple bird species within Rainbow Canyon.
+
 ## Lake Tahoe–Nevada State Park (`nvlaketahoenevada`)
 
 **Story** (42 words): Lake Tahoe–Nevada State Park is a state park covering approximately 14,301 acres on the northeast shores of Lake Tahoe in the U.S. state of Nevada. It comprises multiple management units and public recreation areas, including the Marlette/Hobart backcountry in the Carson Range.
@@ -18,6 +36,12 @@
 
 **Why it matters** (22 words): The Eagle Valley Reservoir was created for agricultural usage after the Eagle Valley Dam was built on Meadow Valley Wash in 1965.
 
+## Valley of Fire State Park (`nvvalleyoffire`)
+
+**Story** (51 words): Valley of Fire State Park features red sandstone formations called the Aztec Sandstone that formed from shifting dunes 150 million years ago. Located in Nevada, USA, within the Mojave Desert, it is Nevada's oldest state park. Prehistoric inhabitants including the Ancestral Puebloans left fine examples of rock art within the park.
+
+**Why it matters** (27 words): The park preserves ancient rock art and unique geological formations, and it abuts the Lake Mead National Recreation Area on the east at the Virgin River confluence.
+
 ## Walker Lake State Recreation Area (`nvwalkerlake`)
 
 **Story** (58 words): Walker Lake State Recreation Area was a recreation area of Nevada, United States, located on the south west shore of Walker Lake. The area was previously protected as a Nevada State Park featuring a boat launch and picnic tables. Currently, the Bureau of Land Management manages three campgrounds along the western shore as the Walker Lake Recreation Area.
@@ -35,6 +59,12 @@
 **Story** (26 words): Whitewater Park At Rock is located in Nevada, USA. Animals such as the bobcat and coyote live there, alongside mule deer, Canada geese, and house sparrows.
 
 **Why it matters** (21 words): The park provides a habitat for various species, including the mule deer, which is preyed upon by both bobcats and coyotes.
+
+## Alfred E. Smith/Sunken Meadow State Park (`nyalfredesmithsunk`)
+
+**Story** (30 words): Sunken Meadow State Park covers 1,287 acres on the north shore of Long Island in New York, USA. The park contains beaches, hiking trails, a boardwalk, and a nature center.
+
+**Why it matters** (27 words): Following the restoration of tidal flow, native species were reintroduced to the marsh habitat, which now serves as an educational hub for teaching students about native wildlife.
 
 ## Allegany State Park (`nyallegany`)
 
@@ -59,34 +89,4 @@
 **Story** (35 words): Gilgo State Park is a 1,223-acre undeveloped state park located on Jones Beach Island, a barrier island off the southern shore of Long Island, New York. It features waterfront access, tranquility, shore scenery, and surfing.
 
 **Why it matters** (20 words): The park serves as a wildlife reserve, aiming to preserve habitat for the piping plover and the sea beach amaranth.
-
-## Goosepond Mountain State Park (`nygoosepondmountai`)
-
-**Story** (44 words): Goosepond Mountain State Park is an undeveloped state park covering 1,706-acre in Orange County, New York, within the Town of Chester. It is administered by the Palisades Interstate Park Commission and is available for passive recreation such as hiking, horseback riding, and bird watching.
-
-**Why it matters** (34 words): Part of the area is a wetland used as a bird sanctuary. A small section is accessible to casual hikers via a boardwalk, and there are additional extensive trails for hikers and horseback riders.
-
-## Green Lakes State Park (`nygreenlakes`)
-
-**Story** (52 words): Green Lakes State Park is a New York State Park located east of Syracuse in the town of Manlius. The park is centered on two small meromictic lakes, Green Lake and Round Lake, which have an unusual blue-green color. It preserves the largest stand of old growth forest in Central New York.
-
-**Why it matters** (24 words): The park preserves the largest stand of old growth forest in Central New York and includes an old-growth area within a National Natural Landmark.
-
-## Heckscher State Park (`nyheckscher`)
-
-**Story** (37 words): Heckscher State Park is a state park on the shore of the Great South Bay at East Islip in New York, USA. The park covers 1,600 acres and is known as the Home of the White-tailed Deer.
-
-**Why it matters** (31 words): About 280 bird species can be observed in the park. Additionally, the Long Island Greenbelt Trail starts its 31-mile route in Heckscher State Park and ends in Sunken Meadow State Park.
-
-## Highland Lakes State Park (`nyhighlandlakes`)
-
-**Story** (38 words): Highland Lakes State Park is an undeveloped state park covering 3,115 acres in Orange County, New York, United States. It is the largest undeveloped park managed by the Palisades Interstate Park Commission and offers opportunities for passive recreation.
-
-**Why it matters** (24 words): The park provides a natural area in the towns of Wallkill and Crawford where visitors can hike, fish, ride horses, and fly model airplanes.
-
-## Hither Hills State Park (`nyhitherhills`)
-
-**Story** (51 words): Hither Hills State Park is a 7.1-square-kilometre state park located on the eastern end of the South Fork of Long Island near Montauk, New York, opened in August 1924. It includes Walking Dunes Trail, featuring a view of the parabolic, migrating sand dunes, which are rare in the Eastern United States.
-
-**Why it matters** (31 words): The park provides a habitat for various recorded species including the Common Eastern Bumble Bee and the Eastern meadow vole. Three additional state parks are located a few miles farther east.
 

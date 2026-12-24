@@ -1,5 +1,35 @@
 # REVIEW-50.md
 
+## Wolf Run State Park (`ohwolfrun`)
+
+**Story** (31 words): Wolf Run State Park is a public recreation area located in Ohio, in the United States. It is a 1,338-acre public recreation area featuring hiking on trails and Wolf Run Lake.
+
+**Why it matters** (24 words): The state park features hiking on trails that include a section of the Buckeye Trail, plus swimming, boating, and fishing on Wolf Run Lake.
+
+## Arrowhead State Park (`okarrowhead`)
+
+**Story** (43 words): Arrowhead State Park is a 2,200-acre Oklahoma state park area located in northern Pittsburg County on a peninsula of Eufaula Lake. Eufaula is one of the largest man-made lakes in the southwest. The park features tent and RV sites, trails, and a marina.
+
+**Why it matters** (21 words): The park is adjacent to Eufaula Lake and shares its region with animal species like the white-tailed deer and Northern cardinal.
+
+## Boiling Springs State Park (`okboilingstatepark`)
+
+**Story** (38 words): Boiling Springs State Park covers 820 acres northeast of Woodward, Oklahoma, USA. Built in the 1930s by the Civilian Conservation Corps, the park was named for its sandy-bottom springs where subsurface water creates the appearance of boiling water.
+
+**Why it matters** (30 words): The park includes a forest that attracts white-tailed deer, wild turkey, raccoon, coyote, bobcat, beaver, badger, skunk, and opossum in a region known for a semi-arid climate and sparse vegetation.
+
+## Foss State Park (`okfoss`)
+
+**Story** (35 words): Foss State Park is a 1,749-acre Oklahoma state park located on Foss Lake, in southwestern Custer County, Oklahoma, near the city of Foss. Recreational activities include hiking, biking, horseback riding, fishing, boating, swimming and camping.
+
+**Why it matters** (26 words): The park offers recreational activities and is one of 22 state parks implementing entrance fees to help fund a backlog of deferred maintenance and park improvements.
+
+## Great Salt Plains State Park (`okgreatsaltplains`)
+
+**Story** (41 words): Great Salt Plains State Park is an 840-acre Oklahoma state park located in Alfalfa County, Oklahoma. The Great Salt Plains cover an area of 11,000 acres and are covered with a layer of salt deposited long ago by an inland sea.
+
+**Why it matters** (28 words): The park sits adjacent to the Great Salt Plains National Wildlife Refuge, which is the only spot in the world where crystal enthusiasts can dig for hourglass selenite.
+
 ## Hochatown State Park (`okhochatown`)
 
 **Story** (55 words): Hochatown State Park is located in far-southeastern Oklahoma, north of the city of Broken Bow. It was originally part of Beavers Bend State Park, became its own park in 1966, and was combined back into Beavers Bend State Park in 2017. The area is a popular destination for camping and boating on Broken Bow Lake.
@@ -59,34 +89,4 @@
 **Story** (44 words): Quartz Mountain State Resort Park is located in southwest Oklahoma at the western end of the Wichita Mountains. Designated in 1935 as one of the original seven Oklahoma State Parks, it now encompasses 4,540 acres of land and more than 6,000 acres of water.
 
 **Why it matters** (19 words): The park includes the Baldy Point area, which has been preserved as a popular climbing destination since the 1970s.
-
-## Robbers Cave State Park (`okrobberscavestate`)
-
-**Story** (49 words): Robbers Cave State Park is a state park located in the scenic, hilly woodlands of the Sans Bois Mountains of southeast Oklahoma. The park and adjoining wildlife management area covers more than 8,000 acres and includes three lakes. It is historically notable as a former hideout for infamous outlaws.
-
-**Why it matters** (35 words): The park encompasses three lakes created by dams built on Fourche Maline Creek, a tributary of Poteau River. It offers visitors acres of discovery and enjoyment including trout fishing in season, boating, and hiking trails.
-
-## Western Hills Guest Ranch/sequoya Sp State Resort (`okwesternhillsgues`)
-
-**Story** (27 words): Western Hills Guest Ranch/sequoya Sp State Resort is located in Oklahoma, USA. This place is home to animals such as the white-tailed deer, raccoon, and Virginia opossum.
-
-**Why it matters** (17 words): It shelters various recorded species including the Carolina chickadee and red-bellied woodpecker, contributing to local biotic interactions.
-
-## Wister State Park (`okwister`)
-
-**Story** (23 words): Wister State Park is located in Oklahoma, USA. It is home to species such as the Canada goose, Northern Cardinal, and Eastern cottontail.
-
-**Why it matters** (17 words): The area supports various recorded species occurrences within its location, including the Eastern cottontail and Virginia buttonweed.
-
-## Finn Rock Park (`orfinnrock`)
-
-**Story** (22 words): Finn Rock Park is located in Oregon, USA. Species such as the North American beaver and mule deer have been recorded here.
-
-**Why it matters** (17 words): Recorded species at this location include the Vosnesensky Bumble Bee, which eats Red Clover and Common Snowberry.
-
-## Gearheart Ocean State Park (`orgearheartocean`)
-
-**Story** (24 words): Gearheart Ocean State Park is located in Oregon, USA. Species found within the park include the Sitka spruce, Lodgepole Pine, Mallard, and Harbour porpoise.
-
-**Why it matters** (21 words): The park provides a habitat for various recorded species, including plants and animals such as the Douglas squirrel and Red deer.
 

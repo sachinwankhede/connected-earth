@@ -1,0 +1,22 @@
+{
+ "story": "Pinnacles National Park is a national park of the United States protecting a mountainous area located east of the Salinas Valley in Central California, about five miles east of Soledad and 80 miles southeast of San Jose. Originally established as a national monument in 1908 by President Theodore Roosevelt, it was redesignated as a national park in 2013 by Congress.",
+ "matters": "Park lands are prime habitat for prairie falcons and are a release site for California condors that have been hatched in captivity.",
+ "article": "Pinnacles National Park",
+ "id": "nppinnacles",
+ "name": "Pinnacles National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 7100,
+  "candidatesTokenCount": 118,
+  "totalTokenCount": 7218,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7100
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T16:24:10+00:00"
+}

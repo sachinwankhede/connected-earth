@@ -1,5 +1,17 @@
 # REVIEW-16.md
 
+## Wahiawa Freshwater State Recreation Area (`hiwahiawafreshwate`)
+
+**Story** (27 words): Wahiawa Freshwater State Recreation Area is a forest located in Hawaii, USA. It is home to many species such as the wild boar and the Japanese white-eye.
+
+**Why it matters** (24 words): The park supports various interactions between species, such as the Gulf Fritillary eating wild passion fruit and being preyed on by the green anole.
+
+## Waiʻanapanapa State Park (`hiwaianapanapa`)
+
+**Story** (31 words): Waiʻanapanapa State Park is a 122-acre state park in Hana, on the island of Maui, in Hawaii. Its natural features include coastal mesic forests, seabird colonies, lava tubes, and anchialine pools.
+
+**Why it matters** (26 words): The anchialine tide pools at the park turn red several times a year due to the arrival of shrimp species like Halocaridina rubra and Metabetaeus lohena.
+
 ## Wailoa River State Recreation Area (`hiwailoariver`)
 
 **Story** (43 words): Wailoa River State Recreation Area is a 131.9-acre park in Hilo on Hawaiȩi Island in Hawaii. It was developed as a buffer zone following the devastating 1960 tsunami. The park features the Wailoa River, which flows from Waiākea Pond to the Pacific Ocean.
@@ -77,16 +89,4 @@
 **Story** (37 words): Lake Macbride State Park is a 2,180-acre state park located in Johnson County, Iowa, United States, near the city of Solon. Both the park and the 900-acre Lake Macbride are named for Iowa conservationist Thomas Huston Macbride.
 
 **Why it matters** (26 words): Lake Macbride is a popular fishing site where the rare spotted bass can be found, and it is also home to muskellunge, walleye, and channel catfish.
-
-## Lake Manawa State Park (`ialakemanawa`)
-
-**Story** (31 words): Lake Manawa State Park is located in Council Bluffs, Iowa. It is based around Lake Manawa, which was created by Missouri River flooding during the late 1800s in southwest Council Bluffs.
-
-**Why it matters** (22 words): The park features a paved trail that connects to the Western Trails Center, Council Bluffs trail system, and the Wabash Trace trail.
-
-## Lake of Three Fires State Park (`ialakeofthreefires`)
-
-**Story** (41 words): Lake of Three Fires State Park is a state park in Taylor County, Iowa, United States, covering 1,155 acres. Established in 1935, it is centered on an 85-acre lake and features camping facilities, six cabins, and ten miles of multi-use trails.
-
-**Why it matters** (22 words): The park is named for a Potawatomi group that once lived there. Fish species in the lake include bluegill, bullhead, and crappie.
 

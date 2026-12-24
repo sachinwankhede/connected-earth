@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate to the source and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Hāʻena State Park is a state park on the north shore of the Hawaiian island of Kauaʻi, covering 230 acres. It provides access to beaches, trails, and several ancient Hawaiian sites, including sea caves estimated to be more than 4,000 years old.",
+ "matters": "The park is a destination management example for state parks that are environmentally, culturally, or historically unique.",
+ "id": "hihaena",
+ "name": "Ha'ena State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3631,
+  "candidatesTokenCount": 32,
+  "totalTokenCount": 3663,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3631
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T16:31:42+00:00"
+}

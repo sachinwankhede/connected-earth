@@ -1,5 +1,23 @@
 # REVIEW-20.md
 
+## Horseshoe Lake State Park (`ilhorshoelake`)
+
+**Story** (35 words): Horseshoe Lake State Park is located in Madison County, Illinois, United States. It covers approximately 2,960 acres and surrounds a large horseshoe-shaped lake called Horseshoe Lake, which is the second largest natural lake in Illinois.
+
+**Why it matters** (30 words): The park has connections to Madison County Transit's Schoolhouse Trail, which connects to over 85 miles of bike trail in Madison County and a trail leading to downtown St. Louis.
+
+## Illini State Park (`ilillini`)
+
+**Story** (29 words): Illini State Park covers 510 acres in LaSalle County, Illinois, United States. It entered into the state park system in 1934 and was dedicated a year later in 1935.
+
+**Why it matters** (22 words): The Department of Natural Resources closed the park from November 2008 to February 2009 due to budget cuts before it was reopened.
+
+## Lake Murphysboro State Park (`illakemurphysboro`)
+
+**Story** (39 words): Lake Murphysboro State Park is an Illinois state park in Jackson County, Illinois, United States. It covers 1,022 acres and features a lake where a famous video was filmed right before the dam drop to the Big Muddy River.
+
+**Why it matters** (20 words): The park contains various recorded species such as the tuliptree, eastern redbud, black sumac, sweetgum, prairie trillium, and Davis sedge.
+
 ## Lincoln's New Salem State Historic Site (`illincolnsnewsalem`)
 
 **Story** (34 words): Lincoln's New Salem State Historic Site covers 700 acres in Illinois and includes extensive woodlands. It is a reconstruction of the former village of New Salem, where Abraham Lincoln lived from 1831 to 1837.
@@ -71,22 +89,4 @@
 **Story** (34 words): Clifty Falls State Park is named for the waterfalls on Clifty Creek in Indiana, United States. It covers 1,416 acres in Jefferson County and features a canyon where the sun only shines during midday.
 
 **Why it matters** (21 words): The park features Clifty Creek, Little Clifty Creek, and a canyon with waterfalls including Big Clifty Falls and Little Clifty Falls.
-
-## Fort Benjamin Harrison State Park (`infortbenjaminharr`)
-
-**Story** (39 words): Fort Benjamin Harrison State Park is located in Lawrence, Indiana, United States, and features one of the largest hardwood forests in central Indiana. Fall Creek runs inside the park. Wildlife such as deer and turtles can be seen there.
-
-**Why it matters** (19 words): The park provides a natural forest habitat in central Indiana and includes a connection to the Fall Creek Greenway.
-
-## Lincoln State Park (`inlincoln`)
-
-**Story** (44 words): Lincoln State Park is a state park of Indiana, United States located in southern Indiana in Spencer County. Established in 1932, it encompasses 1,747 acres and has 10 miles of trails. It provides access to many sites important to Abraham Lincoln during his childhood.
-
-**Why it matters** (16 words): The state park contains the Sarah Lincoln Woods Nature Preserve and receives about 235,000 visitors annually.
-
-## McCormick's Creek State Park (`inmccormickscreek`)
-
-**Story** (34 words): McCormick's Creek State Park is located in Indiana, USA, and is the oldest state park in the U.S. state of Indiana. It features McCormick's Creek Falls, a canyon, a small cave, and sinkhole formations.
-
-**Why it matters** (16 words): The park includes the Wolf Cave Nature Preserve and features towering stands of second-growth Midwestern hardwoods.
 
