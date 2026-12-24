@@ -32,15 +32,9 @@
 
 ## Lake of The Ozarks State Park (`molakeoftheozarks`)
 
-**Story** (44 words): Lake of The Ozarks State Park is located in Missouri, USA. Species found in the park include the tufted titmouse, bumblebee, great spangled fritillary, white-tailed deer, eastern chipmunk, groundhog, eastern cottontail, blue jay, red-bellied woodpecker, American crow, white-breasted nuthatch, turkey vulture, raccoon, and coyote.
+**Story** (39 words): Lake of The Ozarks State Park is located in Missouri, USA. In the U.S. state of Missouri both state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
-**Why it matters** (28 words): The park is one of the state parks and state historic sites in Missouri administered by the Division of State Parks of the Missouri Department of Natural Resources.
-
-## Lake Wappappello State Park (`molakewappappello`)
-
-**Story** (21 words): Lake Wappappello State Park is located in Missouri, USA. Species found near the park include the whitetaileddee and the Turkey Vulture.
-
-**Why it matters** (24 words): The park is part of the Missouri state parks system administered by the Division of State Parks of the Missouri Department of Natural Resources.
+**Why it matters** (19 words): The division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
 
 ## Lewis and Clark State Park (`molewisandclark`)
 
@@ -89,4 +83,10 @@
 **Story** (48 words): Pershing State Park is a public recreation area covering more than 5,000 acres in Linn County, Missouri, USA. The state park features meandering Locust Creek with its wet prairie, marshes, and bottomland forests, and it includes two burial mounds estimated to be between 1,000 and 2,000 years old.
 
 **Why it matters** (30 words): The trail area has been designated an Important Bird Area by the National Audubon Society, and the Locust Creek Riparian Trail links the park to the Fountain Grove Conservation Area.
+
+## Pilot Knob National Wildlife Refuge (`mopilotknob`)
+
+**Story** (42 words): Pilot Knob National Wildlife Refuge covers the 90-acre summit of Pilot Knob in Missouri, USA. The mountain features a large deposit of iron ore in its upper regions. The summit is home for nearly one-third of the world population of Indiana bats.
+
+**Why it matters** (32 words): The refuge matters because the bats hibernate in the abandoned mine workings left from 19th-century mining. The land is closed to the public to protect the habitat for the endangered Indiana bat.
 

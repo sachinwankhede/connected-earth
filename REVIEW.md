@@ -1,6 +1,6 @@
 # Story drafts (Gemini, to read and approve)
 
-1297 accepted by the checks, 134 rejected. Nothing here is in a place file yet. Read one page at a time:
+1299 accepted by the checks, 134 rejected. Nothing here is in a place file yet. Read one page at a time:
 
 - [REVIEW-01.md](REVIEW-01.md): Chilkat State Park to DeSoto State Park
 - [REVIEW-02.md](REVIEW-02.md): Frank Jackson State Park to Cane Creek State Park
@@ -35,58 +35,58 @@
 - [REVIEW-31.md](REVIEW-31.md): Warren Dunes State Park to Jay Cooke State Park
 - [REVIEW-32.md](REVIEW-32.md): Judge C. R. Magney State Park to Bennett Spring State Park
 - [REVIEW-33.md](REVIEW-33.md): Big Lake State Park to Great River National Wildlife Refuge
-- [REVIEW-34.md](REVIEW-34.md): Ha Ha Tonka State Park to Pershing State Park
-- [REVIEW-35.md](REVIEW-35.md): Pilot Knob National Wildlife Refuge to Trail of Tears State Park
-- [REVIEW-36.md](REVIEW-36.md): Wakonda State Park to Paul B. Johnson State Park
-- [REVIEW-37.md](REVIEW-37.md): Percy Quin State Park to Lewis and Clark Caverns State Park
-- [REVIEW-38.md](REVIEW-38.md): Lone Pine State Park to Eno River State Park
-- [REVIEW-39.md](REVIEW-39.md): Gorges State Park to Cross Ranch State Park
-- [REVIEW-40.md](REVIEW-40.md): Fort Ransom State Park to Smith Falls State Park
-- [REVIEW-41.md](REVIEW-41.md): Cathedral Ledge State Park to Pisgah State Park
-- [REVIEW-42.md](REVIEW-42.md): Rhododendron State Park to Kittatinny Valley State Park
-- [REVIEW-43.md](REVIEW-43.md): Liberty State Park to Caballo Lake State Park
-- [REVIEW-44.md](REVIEW-44.md): Cimarron Canyon State Park to Villanueva State Park
-- [REVIEW-45.md](REVIEW-45.md): Biscayne National Park to Cathedral Gorge State Park
-- [REVIEW-46.md](REVIEW-46.md): Cave Lake State Park to Highland Lakes State Park
-- [REVIEW-47.md](REVIEW-47.md): Hither Hills State Park to Hocking Hills State Park
-- [REVIEW-48.md](REVIEW-48.md): Hueston Woods State Park to Foss State Park
-- [REVIEW-49.md](REVIEW-49.md): Great Salt Plains State Park to Finn Rock Park
-- [REVIEW-50.md](REVIEW-50.md): Gearheart Ocean State Park to Lehigh Gorge State Park
-- [REVIEW-51.md](REVIEW-51.md): Moraine State Park to Burlingame State Park
-- [REVIEW-52.md](REVIEW-52.md): East Beach to Croft State Park
-- [REVIEW-53.md](REVIEW-53.md): Edisto Beach State Park to Waccamaw National Wildlife Refuge
-- [REVIEW-54.md](REVIEW-54.md): Woods Bay State Park to Montgomery Bell State Park
-- [REVIEW-55.md](REVIEW-55.md): Natchez Trace State Park to Choke Canyon State Park
-- [REVIEW-56.md](REVIEW-56.md): Colorado Bend State Park to Sea Rim State Park
-- [REVIEW-57.md](REVIEW-57.md): Sheldon Lake State Park and Environmental Learning Center to Bear River Migratory Bird Refuge
-- [REVIEW-58.md](REVIEW-58.md): Beltrami Wildlife Management Area to Carolina Sandhills National Wildlife Refuge
-- [REVIEW-59.md](REVIEW-59.md): Cedar Breaks National Monument to Comanche National Grassland
-- [REVIEW-60.md](REVIEW-60.md): Crab Orchard National Wildlife Refuge to Effigy Mounds National Monument
-- [REVIEW-61.md](REVIEW-61.md): El Malpais National Monument to Gulf Islands National Seashore
-- [REVIEW-62.md](REVIEW-62.md): Hagerman Fossil Beds National Monument to Lake Roosevelt National Recreation Area
-- [REVIEW-63.md](REVIEW-63.md): Lava Beds National Monument to Modoc National Forest
-- [REVIEW-64.md](REVIEW-64.md): Mojave National Preserve to Ottawa National Wildlife Refuge
-- [REVIEW-65.md](REVIEW-65.md): Padre Island National Seashore to Salt Plains National Wildlife Refuge
-- [REVIEW-66.md](REVIEW-66.md): Sam D. Hamilton Noxubee National Wildlife Refuge to Silvio O. Conte National Fish And Wildlife Refuge
-- [REVIEW-67.md](REVIEW-67.md): Sleeping Bear Dunes National Lakeshore to Wenatchee National Forest
-- [REVIEW-68.md](REVIEW-68.md): Wheeler National Wildlife Refuge to Fremont Indian State Park and Museum
-- [REVIEW-69.md](REVIEW-69.md): Goblin Valley State Park to Chippokes Plantation State Park
-- [REVIEW-70.md](REVIEW-70.md): Douthat State Park to Seven Bends State Park
-- [REVIEW-71.md](REVIEW-71.md): Sky Meadows State Park to Hazen's Notch State Park
-- [REVIEW-72.md](REVIEW-72.md): Jamaica State Park to Fort Flagler State Park
-- [REVIEW-73.md](REVIEW-73.md): Lake Easton State Park to Darién National Park
-- [REVIEW-74.md](REVIEW-74.md): Durmitor National Park to Monarch Butterfly Biosphere Reserve
-- [REVIEW-75.md](REVIEW-75.md): Nahanni National Park Reserve to Ujung Kulon National Park
-- [REVIEW-76.md](REVIEW-76.md): Eduardo Avaroa Andean Fauna National Reserve to Governor Dodge State Park
-- [REVIEW-77.md](REVIEW-77.md): Kinnickinnic State Park to Audra State Park
-- [REVIEW-78.md](REVIEW-78.md): Babcock State Park to Stonewall Resort State Park
-- [REVIEW-79.md](REVIEW-79.md): Tygart Lake State Park to Keyhole Reservoir State Park
-- [REVIEW-80.md](REVIEW-80.md): Names Hill to Pirin National Park
-- [REVIEW-81.md](REVIEW-81.md): W National Park and Arly (Burkina Faso) to Colo-i-Suva Forest Reserve
-- [REVIEW-82.md](REVIEW-82.md): Oulanka National Park to Hula Valley (Hula Nature Reserve and Agamon Hula)
-- [REVIEW-83.md](REVIEW-83.md): Gran Paradiso National Park to Müllerthal and Upper Sûre forests
-- [REVIEW-84.md](REVIEW-84.md): Lake Ohrid Region to Farasan Islands Marine Reserve
-- [REVIEW-85.md](REVIEW-85.md): Djoudj National Bird Sanctuary to Fazao-Malfakassa National Park
-- [REVIEW-86.md](REVIEW-86.md): Caroni Swamp to Adirondack Park
-- [REVIEW-87.md](REVIEW-87.md): Joseph H. Williams Tallgrass Prairie Preserve to South Luangwa National Park
+- [REVIEW-34.md](REVIEW-34.md): Ha Ha Tonka State Park to Pilot Knob National Wildlife Refuge
+- [REVIEW-35.md](REVIEW-35.md): Pomme de Terre State Park to Wakonda State Park
+- [REVIEW-36.md](REVIEW-36.md): Washington State Park to Percy Quin State Park
+- [REVIEW-37.md](REVIEW-37.md): Roosevelt State Park to Lone Pine State Park
+- [REVIEW-38.md](REVIEW-38.md): Madison Buffalo Jump State Park to Eno River State Park
+- [REVIEW-39.md](REVIEW-39.md): Gorges State Park to William B. Umstead State Park
+- [REVIEW-40.md](REVIEW-40.md): Beaver Lake State Park to Platte River State Park
+- [REVIEW-41.md](REVIEW-41.md): Ponca State Park to Pawtuckaway State Park
+- [REVIEW-42.md](REVIEW-42.md): Pillsbury State Park to High Point State Park
+- [REVIEW-43.md](REVIEW-43.md): Island Beach State Park to Bottomless Lakes State Park
+- [REVIEW-44.md](REVIEW-44.md): Brantley Lake State Park to Sugarite Canyon State Park
+- [REVIEW-45.md](REVIEW-45.md): Sumner Lake State Park to Zion National Park
+- [REVIEW-46.md](REVIEW-46.md): Big Bend of the Colorado State Recreation Area to Green Lakes State Park
+- [REVIEW-47.md](REVIEW-47.md): Heckscher State Park to East Harbor State Park
+- [REVIEW-48.md](REVIEW-48.md): Great Seal State Park to Arrowhead State Park
+- [REVIEW-49.md](REVIEW-49.md): Boiling Springs State Park to Western Hills Guest Ranch/sequoya Sp State Resort
+- [REVIEW-50.md](REVIEW-50.md): Wister State Park to Hickory Run State Park
+- [REVIEW-51.md](REVIEW-51.md): Laurel Ridge State Park to Beavertail State Park
+- [REVIEW-52.md](REVIEW-52.md): Brenton Point State Park to Caesars Head State Park
+- [REVIEW-53.md](REVIEW-53.md): Cheraw State Park to Poinsett State Park
+- [REVIEW-54.md](REVIEW-54.md): Sesquicentennial State Park to Henry Horton State Park
+- [REVIEW-55.md](REVIEW-55.md): Long Hunter State Park to Brazos Bend State Park
+- [REVIEW-56.md](REVIEW-56.md): Caprock Canyons State Park and Trailway to Powderhorn State Park
+- [REVIEW-57.md](REVIEW-57.md): Ray Roberts Lake State Park to Bald Knob National Wildlife Refuge
+- [REVIEW-58.md](REVIEW-58.md): Bandelier National Monument to Cape Romain National Wildlife Refuge
+- [REVIEW-59.md](REVIEW-59.md): Carlsbad Wildife Refuge to Coconino National Forest
+- [REVIEW-60.md](REVIEW-60.md): Colorado National Monument to Dixie National Forest
+- [REVIEW-61.md](REVIEW-61.md): Ebey's Landing National Historical Reserve to Gila National Forest
+- [REVIEW-62.md](REVIEW-62.md): Gila River Waterfowl Management Area to Lake Chelan National Recreation Area
+- [REVIEW-63.md](REVIEW-63.md): Lake Meredith National Recreation Area to Mendocino National Forest
+- [REVIEW-64.md](REVIEW-64.md): Mingo National Wildlife Refuge to Organ Pipe Cactus National Monument
+- [REVIEW-65.md](REVIEW-65.md): Ottawa National Forest to Routt National Forest
+- [REVIEW-66.md](REVIEW-66.md): Saint Croix National Scenic Riverway to Sheyenne National Grassland
+- [REVIEW-67.md](REVIEW-67.md): Shiawassee National Wildlife Refuge to Uwharrie National Forest
+- [REVIEW-68.md](REVIEW-68.md): Valentine National Wildlife Refuge to East Canyon State Park
+- [REVIEW-69.md](REVIEW-69.md): Escalante State Park to Breaks Interstate Park
+- [REVIEW-70.md](REVIEW-70.md): Caledon State Park to Pocahontas State Park
+- [REVIEW-71.md](REVIEW-71.md): Powhatan State Park to Emerald Lake State Park
+- [REVIEW-72.md](REVIEW-72.md): Green River Reservoir State Park to Deception Pass State Park
+- [REVIEW-73.md](REVIEW-73.md): Fields Spring State Park to Jim Corbett National Park
+- [REVIEW-74.md](REVIEW-74.md): Corcovado National Park to Mana Pools National Park
+- [REVIEW-75.md](REVIEW-75.md): Manú National Park to Tikal National Park
+- [REVIEW-76.md](REVIEW-76.md): Torres del Paine National Park to Copper Falls State Park
+- [REVIEW-77.md](REVIEW-77.md): Devil's Lake State Park to Willow River State Park
+- [REVIEW-78.md](REVIEW-78.md): Wyalusing State Park to North Bend State Park
+- [REVIEW-79.md](REVIEW-79.md): Pipestem Resort State Park to Hot Springs State Park
+- [REVIEW-80.md](REVIEW-80.md): Independence Rock to Sutjeska National Park
+- [REVIEW-81.md](REVIEW-81.md): Ulu Temburong National Park to Hlane Royal National Park
+- [REVIEW-82.md](REVIEW-82.md): Falkland Islands: Saunders Island and surrounding sea to Ahwar of Southern Iraq (Mesopotamian Marshes)
+- [REVIEW-83.md](REVIEW-83.md): The Burren to Sapo National Park
+- [REVIEW-84.md](REVIEW-84.md): Curonian Spit to Al Reem Biosphere Reserve
+- [REVIEW-85.md](REVIEW-85.md): Nyungwe Forest National Park to Tajik National Park (Mountains of the Pamirs)
+- [REVIEW-86.md](REVIEW-86.md): Nino Konis Santana National Park to Platte River sandhill crane migration (central Platte valley)
+- [REVIEW-87.md](REVIEW-87.md): White Mountain National Forest to South Luangwa National Park
 - [REVIEW-rejected.md](REVIEW-rejected.md): 134 drafts the checks refused

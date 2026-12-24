@@ -1,5 +1,17 @@
 # REVIEW-68.md
 
+## Valentine National Wildlife Refuge (`usvalentinenationalwildl`)
+
+**Story** (48 words): Valentine National Wildlife Refuge is located in the U.S. state of Nebraska and includes 19,131 acres. Numerous lakes and ponds are located on the refuge, fed by underground seeps and springs. Coyote, blanding's turtle, prairie grouse, white-tailed and Mule deer are commonly found by visitors in this refuge.
+
+**Why it matters** (20 words): The refuge protects a portion of the largest remaining area of tall and mid grass prairie in the United States.
+
+## Wenatchee National Forest (`uswenatcheenationalfores`)
+
+**Story** (36 words): Wenatchee National Forest extends about 137 miles along the eastern slopes of the Cascade Range of Washington, USA. It has an area of 1,735,394 acres. The national forest is located in Chelan, Kittitas and Yakima counties.
+
+**Why it matters** (33 words): The national forest includes six officially designated wilderness areas that are part of the National Wilderness Preservation System. It also contains Waptus Lake, which is the largest Alpine lake in the national forest.
+
 ## Wheeler National Wildlife Refuge (`uswheelernationalwildlif`)
 
 **Story** (43 words): Wheeler National Wildlife Refuge is a 35,000-acre national wildlife refuge located along the Tennessee River near Decatur, Alabama. Established in 1938 by executive order of President Franklin D. Roosevelt, it was the first national wildlife refuge to be overlain on a multipurpose reservoir.
@@ -50,9 +62,9 @@
 
 ## Antelope Island State Park (`utantelopeisland`)
 
-**Story** (43 words): Antelope Island State Park is located in Utah, USA, and protects Antelope Island, the largest of ten islands within the Great Salt Lake. Covering an area of 42 square miles, it holds populations of pronghorn, bighorn sheep, American bison, and millions of waterfowl.
+**Story** (42 words): Antelope Island State Park is located in Utah, USA, and is protected as the largest of ten islands within the Great Salt Lake. Covering an area of 42 square miles, it is home to populations of pronghorn, bighorn sheep, and American bison.
 
-**Why it matters** (33 words): The park's American bison herd has proven to be a valuable genetic pool for bison breeding and conservation purposes, representing one of the largest and oldest publicly owned herds in the United States.
+**Why it matters** (35 words): The Antelope Island bison herd has proven to be a valuable genetic pool for bison breeding and conservation purposes, remaining one of the largest and oldest publicly owned American bison herds in the United States.
 
 ## Coral Pink Sand Dunes State Park (`utcoralpinksanddun`)
 
@@ -77,16 +89,4 @@
 **Story** (39 words): East Canyon State Park is a state park of Utah, United States, featuring a 680-acre reservoir. The park is located northeast of Salt Lake City in Morgan County, Utah, in a narrow-walled canyon at an elevation of 5,700 feet.
 
 **Why it matters** (23 words): The reservoir is fed by East Canyon Creek and is part of the Weber Basin Project. It was constructed between 1964 and 1966.
-
-## Escalante State Park (`utescalante`)
-
-**Story** (46 words): Escalante State Park is a state park in Utah, United States, located 0.8 km north of Escalante. Officially opened to the public as a state park in 1976, it features a high mesa with petrified logs preserved as fossils from 135 to 155 million years ago.
-
-**Why it matters** (38 words): The park environment is dominated by pinyon pine and Utah juniper, hosting wildlife such as pronghorn antelope, coyote, and mule deer. Wide Hollow Reservoir provides a wetland habitat supporting over 100 bird species, including bald eagles and osprey.
-
-## Fremont Indian State Park and Museum (`utfremontindian`)
-
-**Story** (41 words): Fremont Indian State Park and Museum is a state park located in Sevier County, Utah in the Clear Creek Canyon. The site was discovered during the construction of Interstate 70, and thousands of artifacts have been excavated from the ancient village.
-
-**Why it matters** (21 words): The park interprets archaeological remains of the Fremont culture. The Fremont Indians were agriculturalists who lived from about 400 to 1300.
 

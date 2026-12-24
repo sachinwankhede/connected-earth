@@ -1,16 +1,28 @@
 # REVIEW-55.md
 
+## Long Hunter State Park (`tnlonghunter`)
+
+**Story** (45 words): Long Hunter State Park is a state park located in Davidson County and Rutherford County, Tennessee, in the southeastern United States. It consists of approximately 2,600 acres and is mostly situated along the eastern shores of Percy Priest Lake. The park officially opened in 1978.
+
+**Why it matters** (39 words): Native Americans were hunting in the Stones River Basin as early as 12,000 years ago, as evidenced by flint tools found on the grounds of Long Hunter State Park. The park also manages Sellars Farm, a state archaeological area.
+
+## Montgomery Bell State Park (`tnmontgomerybell`)
+
+**Story** (30 words): Montgomery Bell State Park is a Tennessee state park in Burns, Tennessee, United States. The park covers 3,782 acres and is known as the birthplace of the Cumberland Presbyterian Church.
+
+**Why it matters** (25 words): The entire course is heavily wooded and features an abundance of wildlife. Common game fish in the lakes include crappie, channel catfish, bluegill and shellcracker.
+
 ## Natchez Trace State Park (`tnnatcheztrace`)
 
-**Story** (53 words): Natchez Trace State Park is a state park located in western Tennessee, in the United States. Built during the New Deal on land bought from residents who could no longer farm the land due to erosion, the park covers more than 48,000 acres. It was named for the historic Natchez Trace woodland path.
+**Story** (50 words): Natchez Trace State Park is located in western Tennessee, in the United States, in Carroll, Henderson, and Benton counties. Built during the New Deal, it covers more than 48,000 acres and was named for the historic Natchez Trace woodland path. The park features wilderness trails, camping, horseback riding, and lakes.
 
-**Why it matters** (23 words): The park was named for the historic Natchez Trace woodland path, an important wilderness trail during the late 18th and early 19th centuries.
+**Why it matters** (40 words): The park was built on land bought from residents who could no longer farm due to erosion. It gets its name from the historic Natchez Trace woodland path, an important wilderness trail during the late 18th and early 19th centuries.
 
 ## Nathan Bedford Forrest State Park (`tnnathanbedfordfor`)
 
-**Story** (56 words): Nathan Bedford Forrest State Park is situated on the western shore of the Kentucky Lake impoundment of the Tennessee River in Benton County, Tennessee. Established in 1929, the park consists of 2,587 acres managed by the Tennessee Department of Environment and Conservation. It encompasses Pilot Knob, which is one of the highest points in West Tennessee.
+**Story** (47 words): Nathan Bedford Forrest State Park is situated on the western shore of the Kentucky Lake impoundment of the Tennessee River in Benton County, Tennessee. Established in 1929, the park consists of 2,587 acres. It features Pilot Knob, which is one of the highest points in West Tennessee.
 
-**Why it matters** (35 words): The park includes the Tennessee River Folklife Center, which interprets life in the lower Tennessee Valley in the 19th and 20th centuries, and protects part of the area associated with the 1864 Battle of Johnsonville.
+**Why it matters** (33 words): The park encompasses part of Forrest's operational area during the 1864 Battle of Johnsonville. It also contains Pilot Knob and the Tennessee River Folklife Center, which interprets life in the lower Tennessee Valley.
 
 ## Norris Dam State Park (`tnnorrisdam`)
 
@@ -77,16 +89,4 @@
 **Story** (42 words): Brazos Bend State Park is a 4,897-acre state park located along the Brazos River in Texas, United States. Opened in 1984, the park contains coastal prairie, bottomland forest, and wetlands. It is home to wildlife including a large population of American alligator.
 
 **Why it matters** (27 words): The park's recreational opportunities revolve around enjoyment of its diverse ecosystems and species. It is located along the northern vanguard areas of the Central Flyway migratory route.
-
-## Caprock Canyons State Park and Trailway (`txcaprockcanyons`)
-
-**Story** (49 words): Caprock Canyons State Park and Trailway covers 17,500 acres along the eastern edge of the Llano Estacado in Briscoe County, Texas, United States. Opened in 1982, the state park features badlands, a rail trail, and the Clarity Railroad Tunnel, which is occupied by a colony of Mexican free-tailed bats.
-
-**Why it matters** (31 words): The park shelters the official State Bison Herd of Texas, which was designated by the Texas Legislature and has minimal cattle introgression. Black-tailed prairie dogs were also reintroduced to the area.
-
-## Choke Canyon State Park (`txchokecanyon`)
-
-**Story** (43 words): Choke Canyon State Park is a state park near Three Rivers, Texas, United States. It is composed of the 1,100-acre Calliham Unit in McMullen County and the 385-acre South Shore Unit in Live Oak County. Both units are located on Choke Canyon Reservoir.
-
-**Why it matters** (26 words): The park has an array of wildlife, with a significant population of American alligator, white-tailed deer, and collared peccary. It is also a premier birding destination.
 

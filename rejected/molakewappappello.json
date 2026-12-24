@@ -1,6 +1,6 @@
 {
- "story": "Lake Wappappello State Park is located in Missouri, USA. It is part of the state parks system of Missouri.",
- "matters": "The parks system in Missouri is administered by the Division of State Parks of the Missouri Department of Natural Resources.",
+ "story": "Lake Wappappello State Park is located in Missouri, USA. It is part of the Missouri state parks system.",
+ "matters": "The park is managed by the Division of State Parks of the Missouri Department of Natural Resources.",
  "article": "List of Missouri state parks",
  "id": "molakewappappello",
  "name": "Lake Wappappello State Park",
@@ -8,8 +8,8 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 1507,
-  "candidatesTokenCount": 56,
-  "totalTokenCount": 1563,
+  "candidatesTokenCount": 52,
+  "totalTokenCount": 1559,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -18,6 +18,6 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T22:27:16+00:00",
- "rejected": "story has 106 characters (the place check needs 120 to 620)"
+ "at": "2026-12-24T09:44:37+00:00",
+ "rejected": "story has 103 characters (the place check needs 120 to 620)"
 }

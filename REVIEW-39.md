@@ -60,6 +60,12 @@
 
 **Why it matters** (34 words): Lake Phelps is a primary wintering location for several types of waterfowl, including Canada geese and Tundra swans. The park also shelters woodland creatures commonly found along the east coast of the United States.
 
+## Pilot Mountain State Park (`ncpilotmountain`)
+
+**Story** (44 words): Pilot Mountain State Park is located in Surry and Yadkin Counties, North Carolina in the United States, covering 3,703 acres and including the distinctive 2,241 foot peak of Pilot Mountain. Known as Jomeokee by the Saura Indians, it became a state park in 1968.
+
+**Why it matters** (30 words): The ecology of Pilot Mountain State Park is similar to the ecology of the Blue Ridge Mountains, featuring forests mainly of chestnut oak, Table Mountain pine, and pitch pine trees.
+
 ## Raven Rock State Park (`ncravenrock`)
 
 **Story** (44 words): Raven Rock State Park is a North Carolina state park located in the United States along the banks of the Cape Fear River. It features an immense crystalline structure called Raven Rock that rises to 150 feet and stretches for more than a mile.
@@ -83,10 +89,4 @@
 **Story** (39 words): William B. Umstead State Park is a North Carolina state park in the United States. It covers 5,442 acres nestled between the expanding cities of Raleigh, Cary, and Durham. Part of the East Coast Greenway runs through the park.
 
 **Why it matters** (35 words): The park is part of the Southeastern mixed forests ecoregion. It contains the Piedmont Beech Natural Area, which is a National Natural Landmark that protects a mixed mesophytic forest and maturing stands of beech trees.
-
-## Cross Ranch State Park (`ndcrossranch`)
-
-**Story** (49 words): Cross Ranch State Park is a public recreation area covering 569 acres on the west bank of the Missouri River in Oliver County, North Dakota. The state park and nature preserve provide 16 miles of trails for hiking and cross-country skiing, and offer kayaking, canoeing, cabins, yurts, and campsites.
-
-**Why it matters** (40 words): The Nature Conservancy's Cross Ranch Nature Preserve lies adjacent to the state park and features a roaming herd of more than 200 adult bison. The land was part of an 11,000-acre ranch owned in the late 1800s by A.G. Gaines.
 

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text regarding the location, the migration of sandhill cranes, the historical significance of the stopover, and the presence of whooping cranes.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The Platte River sandhill crane migration takes place in the central Platte valley in Nebraska, USA. Fossil evidence in the river valley indicates this crane stopover has been active for over 10 million years. Up to 450,000 lesser sandhill cranes migrate through the area annually.",
+ "matters": "The central Platte River valley is an important stopover for migratory water birds, such as the whooping crane and sandhill crane, in their yearly traversal of the Central Flyway.",
+ "id": "xusne",
+ "name": "Platte River sandhill crane migration (central Platte valley)",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7521,
+  "candidatesTokenCount": 62,
+  "totalTokenCount": 7583,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7521
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T10:05:51+00:00"
+}

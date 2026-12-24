@@ -1,5 +1,17 @@
 # REVIEW-59.md
 
+## Carlsbad Wildife Refuge (`uscarlsbadwildiferefuge`)
+
+**Story** (26 words): Carlsbad Wildife Refuge is located in New Mexico, USA. It is home to many species including the creosote bush, black-tailed jackrabbit, coyote, and western diamondback rattlesnake.
+
+**Why it matters** (27 words): The refuge supports a variety of interacting wildlife species, with recorded feeding links showing predators like coyotes and bobcats preying on animals such as jackrabbits and cottontails.
+
+## Carolina Sandhills National Wildlife Refuge (`uscarolinasandhillsnatio`)
+
+**Story** (32 words): The Carolina Sandhills National Wildlife Refuge is a 45,348-acre national wildlife refuge located in Chesterfield County, South Carolina. Established in 1939, it consists of wind-blown Quaternary sands that are stabilized by vegetation.
+
+**Why it matters** (30 words): The refuge is dedicated to the preservation of a portion of the Carolina Sandhills, a distinct ecosystem characterized by inland sand dunes, thin or absent topsoil, and frequent brush fires.
+
 ## Cedar Breaks National Monument (`uscedarbreaksnationalmon`)
 
 **Story** (48 words): Cedar Breaks National Monument is a natural amphitheater located in Utah, USA, near Cedar City. Established in 1933, the monument stretches across 3 miles with a depth of over 2,000 feet. It features high-altitude forests, subalpine meadows, and bristlecone pines that can be more than 1600 years old.
@@ -77,16 +89,4 @@
 **Story** (54 words): The Coconino National Forest is a 1.856-million acre United States National Forest located in northern Arizona in the vicinity of Flagstaff. Originally established in 1898, the area was designated a U.S. National Forest on July 2, 1908. It contains diverse landscapes, including deserts, ponderosa pine forests, flatlands, mesas, alpine tundra, and ancient volcanic peaks.
 
 **Why it matters** (32 words): The forest contains all or parts of nine designated wilderness areas, including the Kachina Peaks Wilderness, and is located in the midst of the largest contiguous ponderosa pine forest in North America.
-
-## Colorado National Monument (`uscoloradonationalmonume`)
-
-**Story** (31 words): Colorado National Monument is a National Park Service unit near Grand Junction, Colorado, covering 20,500 acres. Sheer-walled canyons cut deep into sandstone and granite-gneiss-schist rock formations in this high desert area.
-
-**Why it matters** (24 words): The park sits on a large area of high desert in Western Colorado and hosts a wide range of wildlife, including desert bighorn sheep.
-
-## Comanche National Grassland (`uscomanchenationalgrassl`)
-
-**Story** (25 words): Comanche National Grassland is located in southeastern Colorado, United States, and covers 463,373 acres. Established in 1960, it contains prairie grasslands, canyons, and ancient petroglyphs.
-
-**Why it matters** (15 words): The area provides a habitat for wildlife such as pronghorn and the lesser prairie chicken.
 

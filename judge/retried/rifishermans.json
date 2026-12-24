@@ -1,28 +1,29 @@
 {
  "verdict": "flag",
  "problems": [
-  "The location is described as being in Marin County, California, while the source file identifies the place as being in Rhode Island, USA."
+  "Fisherman's, formerly called Marconi",
+  "Rhode Island, USA"
  ],
- "reason": "The texts provide geographical information that contradicts the provided source file.",
+ "reason": "The text incorrectly identifies the location as Fisherman's in California (the source states it is in Rhode Island) and reverses the historical naming convention provided in the source text.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Marconi, formerly called Fisherman's, is located in Marin County, California, United States, on the northeast shore of Tomales Bay. Inhabitants of an old Native American settlement called Fisherman's shipped seafood from here via railroad before the Marconi Wireless Company established a transpacific wireless telegraph station in 1913.",
- "matters": "The California State Parks system took over the site in the 1980s and now operates it as the Marconi Conference Center State Historic Park.",
+ "story": "Fisherman's, formerly called Marconi, is located in Marin County, California, United States on the northeast shore of Tomales Bay. In 1913, the Marconi Wireless Company bought this site to establish a transpacific wireless telegraph station. The California State Parks system took over the site in the 1980s.",
+ "matters": "The site is operated by the California State Parks system as the Marconi Conference Center State Historic Park. It was previously an old Native American settlement where inhabitants shipped seafood via railroad.",
  "id": "rifishermans",
  "name": "Fisherman's",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 2104,
-  "candidatesTokenCount": 69,
-  "totalTokenCount": 2173,
+  "promptTokenCount": 2111,
+  "candidatesTokenCount": 82,
+  "totalTokenCount": 2193,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 2104
+    "tokenCount": 2111
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T03:52:38+00:00",
- "rejected": "The location is described as being in Marin County, California, while the source file identifies the place as being in Rhode Island, USA."
+ "at": "2026-12-24T08:09:00+00:00",
+ "rejected": "Fisherman's, formerly called Marconi; Rhode Island, USA"
 }

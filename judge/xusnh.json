@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The White Mountain National Forest covers 750,852 acres in the northeastern United States, mostly in New Hampshire with a small part in Maine. Established in 1918, it features over 1,200 miles of hiking trails and is home to wildlife species such as the moose, black bear, and beaver.",
+ "matters": "It is protected from logging and commercial industries within six designated Federal Wilderness Areas and provides crucial habitats for numerous forest animals.",
+ "id": "xusnh",
+ "name": "White Mountain National Forest",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7402,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 7447,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7402
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T10:06:24+00:00"
+}

@@ -1,11 +1,5 @@
 # REVIEW-35.md
 
-## Pilot Knob National Wildlife Refuge (`mopilotknob`)
-
-**Story** (42 words): Pilot Knob National Wildlife Refuge covers the 90-acre summit of Pilot Knob in Missouri, USA. The mountain features a large deposit of iron ore in its upper regions. The summit is home for nearly one-third of the world population of Indiana bats.
-
-**Why it matters** (32 words): The refuge matters because the bats hibernate in the abandoned mine workings left from 19th-century mining. The land is closed to the public to protect the habitat for the endangered Indiana bat.
-
 ## Pomme de Terre State Park (`mopommedeterre`)
 
 **Story** (37 words): Pomme de Terre State Park is a public recreation area located on Pomme de Terre Lake in Hickory County in Missouri, USA. It consists of 734.44 acres and features a marina, campgrounds, swimming beaches, and hiking trails.
@@ -44,9 +38,9 @@
 
 ## Saint Francois State Park (`mosaintfrancois`)
 
-**Story** (43 words): Saint Francois State Park is located in Missouri, USA. It is part of the system managed by the Division of State Parks of the Missouri Department of Natural Resources. Species recorded near the park include the white-tailed deer, groundhog, and wild blue phlox.
+**Story** (35 words): Saint Francois State Park is located in Missouri, USA. In the state of Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
-**Why it matters** (31 words): The park is part of a state system that includes parks, historic sites, and trails across Missouri. It shelters various local species such as the spicebush swallowtail and eastern gray squirrel.
+**Why it matters** (22 words): The parks system in Missouri includes a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
 
 ## Saint Joe State Park (`mosaintjoe`)
 
@@ -89,4 +83,10 @@
 **Story** (35 words): Trail of Tears State Park stands as a memorial in Cape Girardeau County, Missouri. It covers 3,415 acres bordering the Mississippi River. The state park features exhibits about the Trail of Tears and local wildlife.
 
 **Why it matters** (24 words): The state park serves as a public recreation area and memorial to those Cherokee Native Americans who died on the Cherokee Trail of Tears.
+
+## Wakonda State Park (`mowakonda`)
+
+**Story** (34 words): Wakonda State Park is a public recreation area covering 1,054 acres near La Grange in Lewis County, Missouri. Established in 1960, the park features water recreation on six small lakes created by open-pit mining.
+
+**Why it matters** (19 words): The park occupies one of the few remaining sand prairie areas found along the central and northern Mississippi River.
 

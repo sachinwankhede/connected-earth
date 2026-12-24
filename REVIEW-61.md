@@ -1,5 +1,17 @@
 # REVIEW-61.md
 
+## Ebey's Landing National Historical Reserve (`usebeyslandingnationalhi`)
+
+**Story** (47 words): Ebey's Landing National Historical Reserve is a rural historic district on Whidbey Island in the Puget Sound, Washington, United States. Authorized on November 10, 1978, it spans 209.06 acres of federally owned property. The reserve preserves historic farms still under cultivation in the prairies of Whidbey Island.
+
+**Why it matters** (35 words): The reserve is part of the National Park Service and includes the Admiralty Inlet Natural Area Preserve, Fort Casey State Park, Fort Ebey State Park, and a section of the Pacific Northwest National Scenic Trail.
+
+## Effigy Mounds National Monument (`useffigymoundsnationalmo`)
+
+**Story** (32 words): Effigy Mounds National Monument covers 2,526 acres in northeastern Iowa. It preserves more than 200 prehistoric mounds built by pre-Columbian Mound Builder cultures. Some of these effigy mounds are shaped like animals.
+
+**Why it matters** (28 words): The monument is located in the Driftless Area, a region that escaped glaciation during the last ice age. It is adjacent to several wildlife refuges and state forests.
+
 ## El Malpais National Monument (`uselmalpaisnationalmonum`)
 
 **Story** (42 words): El Malpais National Monument is located in western New Mexico, in the Southwestern United States. It became a National Monument in 1987. The park features an extremely barren and dramatic volcanic field with lava flows, cinder cones, lava tubes, and ice caves.
@@ -77,16 +89,4 @@
 **Story** (46 words): The Gila National Forest is a United States national forest in New Mexico established in 1905. It covers approximately 2,710,659 acres, making it the sixth largest national forest in the continental United States. The terrain ranges from rugged mountains and deep canyons to mesas and semi-desert.
 
 **Why it matters** (35 words): The forest is home to namesake wildlife including the Gila monster, Gila trout, Gila topminnow, and Gila woodpecker. Within its borders, the Gila Wilderness was established in 1924 as the United States first designated wilderness.
-
-## Gila River Waterfowl Management Area (`usgilariverwaterfowlmana`)
-
-**Story** (26 words): The Gila River Waterfowl Management Area is located in Arizona, USA. It is home to many recorded species including the Mourning Dove, Coyote, and Great Egret.
-
-**Why it matters** (19 words): This area supports diverse wildlife species such as birds, mammals, reptiles, and insects that interact within the local ecosystem.
-
-## Gulf Islands National Seashore (`usgulfislandsnationalsea`)
-
-**Story** (41 words): Gulf Islands National Seashore preserves natural and historic resources along the Gulf of Mexico barrier islands of Florida, Alabama, and Mississippi. Authorized on January 8, 1971, the seashore features sparkling white quartz sand beaches, nature trails, wildlife sanctuaries, and historic fortifications.
-
-**Why it matters** (28 words): The protected regions include mainland areas and parts of seven islands, offering special protection to parts of Petit Bois Island and Horn Island within the Gulf Islands Wilderness.
 

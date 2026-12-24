@@ -1,5 +1,17 @@
 # REVIEW-42.md
 
+## Pillsbury State Park (`nhpillsbury`)
+
+**Story** (44 words): Pillsbury State Park is a state park located mainly in Washington and partially in Goshen, New Hampshire, in the United States. It is home to the headwaters of the Ashuelot River and contains one of the more rustic campgrounds in the state park system.
+
+**Why it matters** (11 words): Hiking trails connect the park to the 51-mile-long Monadnock-Sunapee Greenway trail.
+
+## Pisgah State Park (`nhpisgah`)
+
+**Story** (49 words): Pisgah State Park is a public recreation area located in New Hampshire, USA. It is the largest state park in New Hampshire, covering 13,300 acres with seven ponds, four highland ridges, and numerous wetlands. The park contains a complete watershed north of the Ashuelot River and an old-growth forest.
+
+**Why it matters** (17 words): The park contains a complete watershed north of the Ashuelot River and a parcel of old-growth forest.
+
 ## Rhododendron State Park (`nhrhododendron`)
 
 **Story** (49 words): Rhododendron State Park is a public recreation area and nature preserve occupying 2,723 acres on and around Little Monadnock Mountain in Fitzwilliam, New Hampshire, United States. Mary Lee Ware bought the property in 1902 to protect the woodland. The state park contains a 16-acre stand of native Rhododendron maximum.
@@ -77,16 +89,4 @@
 **Story** (57 words): High Point State Park sits in the Skylands Region of northwestern New Jersey, United States, covering 15,413 acres. The highest point in the state of New Jersey sits in the northern reaches of the park at elevation 1,803 feet. Dedicated as a park in 1923, the land was donated by Colonel Anthony R. and Susie Dryden Kuser.
 
 **Why it matters** (39 words): The Appalachian Trail follows a rocky ridge through the park to the south and drops off the ridge through hemlock gorges to the north. Visitors can use trails for hiking and cross-country skiing and areas for camping and fishing.
-
-## Island Beach State Park (`njislandbeach`)
-
-**Story** (49 words): Island Beach State Park is a New Jersey state park located on the Barnegat Peninsula in Ocean County, United States. It is the largest reserve of undeveloped barrier island in New Jersey. The park features a primary dune, a narrow maritime forest, tidal marshes, creeks, ponds, and open water.
-
-**Why it matters** (31 words): The park includes the Sedge Island Marine Conservation Zone, which is home to blue crabs, herons, and other marine birds. It also provides osprey nests and bird blinds for bird watching.
-
-## Kittatinny Valley State Park (`njkittatinnyvalley`)
-
-**Story** (53 words): Kittatinny Valley State Park is located in New Jersey, USA, and features glacial lakes, limestone outcroppings, former railroads, and a small airport. Lake Aeroflex and Gardner's Pond form part of the headwaters of the Pequest River. The park is home to wildlife such as whitetail deer, wild turkeys, songbirds, beavers, muskrats, and squirrels.
-
-**Why it matters** (29 words): The park includes Lake Aeroflex and Gardner's Pond, which form part of the headwaters of the Pequest River. The Sussex Branch Trail also crosses through Allamuchy Mountain State Park.
 

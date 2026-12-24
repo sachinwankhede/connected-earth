@@ -1,5 +1,17 @@
 # REVIEW-58.md
 
+## Bandelier National Monument (`usbandeliernationalmonum`)
+
+**Story** (34 words): Bandelier National Monument covers 33,677 acres in New Mexico, USA, near Los Alamos. The monument preserves the homes and territory of the Ancestral Puebloans and features deep canyons, mesas, and over 70% wilderness area.
+
+**Why it matters** (22 words): The monument protects a diverse and scenic landscape with a wide range of life zones and wildlife habitats, including the Jemez Mountains.
+
+## Bear River Migratory Bird Refuge (`usbearrivermigratorybird`)
+
+**Story** (42 words): Bear River Migratory Bird Refuge is a National Wildlife Refuge in Utah established in 1928, covering nearly 100,000 acres on the northeastern portion of the Great Salt Lake. It protects critical wetland and upland areas where the Bear River enters the lake.
+
+**Why it matters** (33 words): The refuge preserves a suitable refuge and feeding and breeding grounds for migratory wild fowl, serving as a place to rest and refuel for birds migrating along both the Central and Pacific Flyways.
+
 ## Beltrami Wildlife Management Area (`usbeltramiwildlifemanage`)
 
 **Story** (23 words): Beltrami Wildlife Management Area is located in Minnesota, USA. Recorded species within the park include the American black bear, Groundhog, and Pitcher Plant.
@@ -77,16 +89,4 @@
 **Story** (35 words): Cape Romain National Wildlife Refuge is a National Wildlife Refuge in southeastern South Carolina near Awendaw, covering 66,287 acres. Its lands and waters include water impoundments, creeks and bays, emergent salt marsh, and barrier islands.
 
 **Why it matters** (29 words): Established in 1932 as a haven for migratory birds, the refuge is managed for threatened and endangered species such as the loggerhead sea turtle, wood stork, and piping plover.
-
-## Carlsbad Wildife Refuge (`uscarlsbadwildiferefuge`)
-
-**Story** (26 words): Carlsbad Wildife Refuge is located in New Mexico, USA. It is home to many species including the creosote bush, black-tailed jackrabbit, coyote, and western diamondback rattlesnake.
-
-**Why it matters** (27 words): The refuge supports a variety of interacting wildlife species, with recorded feeding links showing predators like coyotes and bobcats preying on animals such as jackrabbits and cottontails.
-
-## Carolina Sandhills National Wildlife Refuge (`uscarolinasandhillsnatio`)
-
-**Story** (32 words): The Carolina Sandhills National Wildlife Refuge is a 45,348-acre national wildlife refuge located in Chesterfield County, South Carolina. Established in 1939, it consists of wind-blown Quaternary sands that are stabilized by vegetation.
-
-**Why it matters** (30 words): The refuge is dedicated to the preservation of a portion of the Carolina Sandhills, a distinct ecosystem characterized by inland sand dunes, thin or absent topsoil, and frequent brush fires.
 

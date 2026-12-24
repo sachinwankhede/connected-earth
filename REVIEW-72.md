@@ -1,5 +1,17 @@
 # REVIEW-72.md
 
+## Green River Reservoir State Park (`vtgreenriverreserv`)
+
+**Story** (36 words): Green River Reservoir State Park is an undeveloped 5,500-acre state park located in the towns of Hyde Park and Eden, Vermont. It features 27 remote campsites around the reservoir that can be reached only by boat.
+
+**Why it matters** (22 words): The park allows only low-impact recreational use on and around the reservoir. Activities include wildlife watching, camping, swimming, boating, fishing, and picnicking.
+
+## Hazen's Notch State Park (`vthazensnotch`)
+
+**Story** (37 words): Hazen's Notch State Park is a 307-acre state park located in the town of Westfield, Vermont, United States. It features the height of land of Hazen's Notch, a mountain pass in the northern Green Mountains of Vermont.
+
+**Why it matters** (30 words): The park includes the 273-acre Hazen's Notch Natural Area, which features cliffs of serpentine rock that support rare alpine and serpentine-adapted plant species, and where peregrine falcons have nested historically.
+
 ## Jamaica State Park (`vtjamaica`)
 
 **Story** (45 words): Jamaica State Park is a 772-acre state park located on the shore of the West River in Vermont, United States. It features a nature center, the 211-acre Hamilton Falls Natural Area, and a section of the West River Trail leading up to Ball Mountain Dam.
@@ -68,25 +80,13 @@
 
 ## Columbia Hills State Park (`wacolumbiahills`)
 
-**Story** (36 words): Columbia Hills State Park is a Washington state park occupying 3,338 acres on Horsethief Lake, an impoundment of the Columbia River. Created in 2003, it features petroglyph panels saved from inundation by the nearby Dalles Dam.
+**Story** (28 words): Columbia Hills State Park occupies 3,338 acres on Horsethief Lake in Klickitat County, Washington. Created in 2003, it features petroglyph panels saved from inundation by the Dalles Dam.
 
-**Why it matters** (20 words): The park provides a public recreation area with 12 miles of trails and is located in Klickitat County, Washington, USA.
+**Why it matters** (15 words): It was formed through the merger of Horsethief Lake State Park and Dalles Mountain Ranch.
 
 ## Deception Pass State Park (`wadeceptionpass`)
 
 **Story** (42 words): Deception Pass State Park is a 3,854-acre state park located in Washington state on nine islands. Established on April 17, 1922, it is one of Washington's oldest state parks. The park includes diverse landscapes such as rocky beaches, wetlands, and old-growth forests.
 
 **Why it matters** (32 words): The park provides a home for a variety of marine life and coastal Pacific Northwest flora. Its undersea natural resources are protected as part of the National System of Marine Protected Areas.
-
-## Fields Spring State Park (`wafieldsspring`)
-
-**Story** (36 words): Fields Spring State Park is a public recreation area in southeastern Washington. It covers 828 acres and offers routes to the top of Puffer Butte with scenic views of the Wallowa Mountains and surrounding river basins.
-
-**Why it matters** (28 words): The park provides routes to the top of Puffer Butte, offering scenic views of the Wallowa Mountains as well as the Grande Ronde River and Snake River basins.
-
-## Fort Flagler State Park (`wafortflagler`)
-
-**Story** (49 words): Fort Flagler State Park occupies 1,451 acres at the northern end of Marrowstone Island in Washington. Established in 1897 as a Coast Artillery fort, it once guarded Admiralty Inlet alongside Fort Worden and Fort Casey. Today, the public recreation area features hiking and biking trails, campsites, and historical buildings.
-
-**Why it matters** (29 words): The fort was part of a military strategy where three fortresses created a triangle of fire with huge guns to guard Admiralty Inlet, the nautical entrance to Puget Sound.
 

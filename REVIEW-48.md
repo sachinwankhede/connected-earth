@@ -1,5 +1,17 @@
 # REVIEW-48.md
 
+## Great Seal State Park (`ohgreatseal`)
+
+**Story** (42 words): Great Seal State Park is a state park located north of Chillicothe in Ross County, Ohio, covering 1,682 acres of hilly, forested terrain in the Scioto River valley. Its landscape inspired the design of the Great Seal of the State of Ohio.
+
+**Why it matters** (30 words): The park includes the COVID-19 Pandemic Memorial Grove, which opened in 2021 as a memorial to both the victims and survivors of the COVID-19 pandemic and features 15 native trees.
+
+## Hocking Hills State Park (`ohhockinghills`)
+
+**Story** (37 words): Hocking Hills State Park is located in Hocking County, Ohio, United States, and adjoins the Hocking State Forest. The park features over 25 miles of hiking trails, rock formations, waterfalls, and recess caves across six main areas.
+
+**Why it matters** (36 words): The park includes areas like Ash Cave, Cantwell Cliffs, Cedar Falls, Old Man's Cave, Rock House, and Whispering Cave. It provides protected habitats for native plants and animals while preserving significant geological formations eroded from sandstone.
+
 ## Hueston Woods State Park (`ohhuestonwoods`)
 
 **Story** (41 words): Hueston Woods State Park is a state park located in Ohio, USA, covering nearly 3,000 acres. It features a beech-maple climax forest and a man-made lake called Acton Lake. Mammals such as beaver, white-tail deer, and bobcats call the park home.
@@ -77,16 +89,4 @@
 **Story** (43 words): Arrowhead State Park is a 2,200-acre Oklahoma state park area located in northern Pittsburg County on a peninsula of Eufaula Lake. Eufaula is one of the largest man-made lakes in the southwest. The park features tent and RV sites, trails, and a marina.
 
 **Why it matters** (21 words): The park is adjacent to Eufaula Lake and shares its region with animal species like the white-tailed deer and Northern cardinal.
-
-## Boiling Springs State Park (`okboilingstatepark`)
-
-**Story** (38 words): Boiling Springs State Park covers 820 acres northeast of Woodward, Oklahoma, USA. Built in the 1930s by the Civilian Conservation Corps, the park was named for its sandy-bottom springs where subsurface water creates the appearance of boiling water.
-
-**Why it matters** (30 words): The park includes a forest that attracts white-tailed deer, wild turkey, raccoon, coyote, bobcat, beaver, badger, skunk, and opossum in a region known for a semi-arid climate and sparse vegetation.
-
-## Foss State Park (`okfoss`)
-
-**Story** (35 words): Foss State Park is a 1,749-acre Oklahoma state park located on Foss Lake, in southwestern Custer County, Oklahoma, near the city of Foss. Recreational activities include hiking, biking, horseback riding, fishing, boating, swimming and camping.
-
-**Why it matters** (26 words): The park offers recreational activities and is one of 22 state parks implementing entrance fees to help fund a backlog of deferred maintenance and park improvements.
 

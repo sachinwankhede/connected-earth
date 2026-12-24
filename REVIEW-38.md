@@ -1,11 +1,5 @@
 # REVIEW-38.md
 
-## Lone Pine State Park (`mtlonepine`)
-
-**Story** (48 words): Lone Pine State Park is a day-use state park covering 270 acres on the southwest side of Kalispell, Montana, United States. The original 162 acres were donated in 1941 by Ernest and Hazel White. It includes 7.5 miles of trails for hiking, mountain biking, snowshoeing, and horseback riding.
-
-**Why it matters** (21 words): The Whites stipulated that the land be developed for public use and to teach an appreciation for the benefits of conservation.
-
 ## Madison Buffalo Jump State Park (`mtmadisonbuffaloju`)
 
 **Story** (48 words): Madison Buffalo Jump State Park is a Montana state park located in the United States, spanning 638 acres. The park preserves a canyon cliff used by Native Americans as a buffalo jump for approximately 2000 years. Main geographic features remain largely unchanged since the days of the jumps.
@@ -47,6 +41,12 @@
 **Story** (47 words): Rosebud Battlefield State Park is located in Big Horn County, Montana, preserving a large portion of the battlefield of the Battle of the Rosebud fought on June 17, 1876. The National Historic Landmark sits in a rural setting of rolling prairie and ridges where Rosebud Creek meanders.
 
 **Why it matters** (30 words): The site preserves a turning point in the Great Sioux War of 1876 and is also known by the Northern Cheyenne name The Battle Where the Girl Saved Her Brother.
+
+## Smith River State Park (`mtsmithriver`)
+
+**Story** (56 words): Smith River State Park is located in Montana, in the United States. The park consists of the state-owned Smith River, a put-in access point called Camp Baker, boat camps on the shore, and the Eden Bridge take-out point. The Smith River is a 110-mile long river passing between the Big Belt Mountains and Little Belt Mountains.
+
+**Why it matters** (27 words): The park protects the Smith River Corridor and features a wild trout fishery management plan. The river reaches a confluence with the Missouri River at Ulm, Montana.
 
 ## Bushy Lake State Natural Area (`ncbushylake`)
 

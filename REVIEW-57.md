@@ -1,5 +1,17 @@
 # REVIEW-57.md
 
+## Ray Roberts Lake State Park (`txrayrobertslake`)
+
+**Story** (41 words): Ray Roberts Lake State Park covers 3,777 acres in Denton County, Texas, United States near Pilot Point. Humans have inhabited the Isle du Bois region for over 11,000 years. Mammals in the park include white-tailed deer, common raccoon, and eastern cottontail.
+
+**Why it matters** (29 words): The park is at the intersection of three ecoregions: Cross Timbers, Texas Blackland Prairies, and Central Great Plains. Each region is unique with its own flora, fauna and soil.
+
+## Sea Rim State Park (`txsearim`)
+
+**Story** (42 words): Sea Rim State Park is a 4,141-acre state park located in southeast Texas on the Gulf of Mexico. Many species of migratory birds stop in or pass through the park, and many species such as alligators can be found in the marshes.
+
+**Why it matters** (30 words): The park is bordered by McFaddin National Wildlife Refuge. Nearby national wildlife refuges on the Texas coast form a vital complex of coastal wetlands harboring more than 300 bird species.
+
 ## Sheldon Lake State Park and Environmental Learning Center (`txsheldonlakestate`)
 
 **Story** (47 words): Sheldon Lake State Park and Environmental Learning Center covers 2,789 acres in northeast Harris County, Texas, United States. It is a state park and outdoor education facility located along Sheldon Lake reservoir. Animals here include white-tailed deer, American alligator, common raccoon, Virginia opossum, coyote and swamp rabbit.
@@ -77,16 +89,4 @@
 **Story** (44 words): The Bald Knob National Wildlife Refuge is located in White County, Arkansas about two miles south of the town of Bald Knob, covering 15,022 acres. Established in 1993, the wildlife refuge features large numbers of migratory waterfowl and bald eagles during the winter months.
 
 **Why it matters** (30 words): The wildlife refuge provides a protected habitat for migratory waterfowl, other birds, and endangered species, and it is part of the most important wintering area for ducks in North America.
-
-## Bandelier National Monument (`usbandeliernationalmonum`)
-
-**Story** (34 words): Bandelier National Monument covers 33,677 acres in New Mexico, USA, near Los Alamos. The monument preserves the homes and territory of the Ancestral Puebloans and features deep canyons, mesas, and over 70% wilderness area.
-
-**Why it matters** (22 words): The monument protects a diverse and scenic landscape with a wide range of life zones and wildlife habitats, including the Jemez Mountains.
-
-## Bear River Migratory Bird Refuge (`usbearrivermigratorybird`)
-
-**Story** (42 words): Bear River Migratory Bird Refuge is a National Wildlife Refuge in Utah established in 1928, covering nearly 100,000 acres on the northeastern portion of the Great Salt Lake. It protects critical wetland and upland areas where the Bear River enters the lake.
-
-**Why it matters** (33 words): The refuge preserves a suitable refuge and feeding and breeding grounds for migratory wild fowl, serving as a place to rest and refuel for birds migrating along both the Central and Pacific Flyways.
 

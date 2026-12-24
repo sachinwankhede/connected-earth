@@ -1,5 +1,17 @@
 # REVIEW-67.md
 
+## Shiawassee National Wildlife Refuge (`usshiawasseenationalwild`)
+
+**Story** (55 words): The Shiawassee National Wildlife Refuge is a National Wildlife Refuge in Saginaw County in the central portion of the lower peninsula of Michigan, established in 1953 to provide habitat for migratory waterfowl. It covers 9,870.35 acres and is known locally as the Shiawassee Flats. Over 265 species of birds have been documented on the refuge.
+
+**Why it matters** (34 words): It lies in the Saginaw Bay watershed, historically one of the largest and most productive wetland ecosystems in Michigan, and is designated as an Important Bird Area for its global significance to migratory waterfowl.
+
+## Silvio O. Conte National Fish And Wildlife Refuge (`ussilvioocontenationalfi`)
+
+**Story** (43 words): Silvio O. Conte National Fish and Wildlife Refuge was established in 1997. The watershed covers large areas of Vermont, New Hampshire, Massachusetts and Connecticut. It contains a great diversity of habitats, including a northern forest and rivers and streams used by migratory fishes.
+
+**Why it matters** (33 words): The refuge was established to conserve, protect and enhance the abundance and diversity of native plant, fish and wildlife species and the ecosystems on which they depend throughout the 7,200,000-acre Connecticut River watershed.
+
 ## Sleeping Bear Dunes National Lakeshore (`ussleepingbeardunesnatio`)
 
 **Story** (46 words): Sleeping Bear Dunes National Lakeshore is located in the northwestern Lower Peninsula of Michigan, within Benzie and Leelanau counties. The park preserves 71,199 acres along a 35-mile stretch of Lake Michigan's eastern coastline. It is known for its dune formations, forests, beaches, and ancient glacial phenomena.
@@ -77,16 +89,4 @@
 **Story** (40 words): Uwharrie National Forest sits atop the ancient Uwharrie Mountains in south central North Carolina. Covering an area of 50,645 acres, it is the smallest of the four National Forests in North Carolina. The area includes the 5,025-acre Birkhead Mountains Wilderness.
 
 **Why it matters** (27 words): The forest lies within the Southeastern mixed forests ecoregion and supports mixed forests of pine and oak. Land was first purchased by the Federal government in 1931.
-
-## Valentine National Wildlife Refuge (`usvalentinenationalwildl`)
-
-**Story** (48 words): Valentine National Wildlife Refuge is located in the U.S. state of Nebraska and includes 19,131 acres. Numerous lakes and ponds are located on the refuge, fed by underground seeps and springs. Coyote, blanding's turtle, prairie grouse, white-tailed and Mule deer are commonly found by visitors in this refuge.
-
-**Why it matters** (20 words): The refuge protects a portion of the largest remaining area of tall and mid grass prairie in the United States.
-
-## Wenatchee National Forest (`uswenatcheenationalfores`)
-
-**Story** (36 words): Wenatchee National Forest extends about 137 miles along the eastern slopes of the Cascade Range of Washington, USA. It has an area of 1,735,394 acres. The national forest is located in Chelan, Kittitas and Yakima counties.
-
-**Why it matters** (33 words): The national forest includes six officially designated wilderness areas that are part of the National Wilderness Preservation System. It also contains Waptus Lake, which is the largest Alpine lake in the national forest.
 

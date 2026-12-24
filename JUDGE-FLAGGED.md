@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1194 passed, 90 flagged. Read only these; the judge flags or passes and never edits.
+1202 passed, 91 flagged. Read only these; the judge flags or passes and never edits.
 
 ## De Gray State Park (`ardegray`)
 
@@ -211,6 +211,16 @@ Judge: The source text identifies the site as a historical site, not a forest, a
 Story: Cahokia Mounds State Historical Site is a forest located in Illinois, USA. It is home to animals such as the whitetaileddee and the groundhog.
 
 Why: The site records species in the area and forms part of the region's environment.
+
+## Lake Murphysboro State Park (`illakemurphysboro`)
+
+Problems: spot check: the story leans on a viral video, which says nothing about the place and is unclear to a child
+
+Judge: spot check: the story leans on a viral video, which says nothing about the place and is unclear to a child (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Lake Murphysboro State Park is an Illinois state park in Jackson County, Illinois, United States. It covers 1,022 acres and features a lake where a famous video was filmed right before the dam drop to the Big Muddy River.
+
+Why: The park contains various recorded species such as the tuliptree, eastern redbud, black sumac, sweetgum, prairie trillium, and Davis sedge.
 
 ## Brown County State Park (`inbrowncounty`)
 
@@ -454,23 +464,33 @@ Why: The park surrounds Sandwick Lake and Coon Lake, and also includes portions 
 
 ## Grand Gulf State Park (`mograndgulf`)
 
-Problems: near-duplicate of the draft for molewisandclark
+Problems: near-duplicate of the draft for mobabler
 
-Judge: The provided texts accurately reflect the information found in the source text regarding the location and administration of Grand Gulf State Park. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The provided texts accurately reflect the information found in the source document regarding the administration and management of Missouri state parks. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Grand Gulf State Park is located in Missouri, USA. It is listed among the state parks and state historic sites in Missouri.
+Story: Grand Gulf State Park is located in Missouri, USA. In the U.S. state of Missouri both state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
-Why: It is administered by the Division of State Parks of the Missouri Department of Natural Resources.
+Why: The division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
 
-## Lake Wappappello State Park (`molakewappappello`)
+## Lake of The Ozarks State Park (`molakeoftheozarks`)
 
-Problems: The species name 'whitetaileddee' is a typo and not the correct common name for the species.
+Problems: near-duplicate of the draft for mobabler
 
-Judge: The text contains a typographical error in the species name 'whitetaileddee' which is not suitable for a children's atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The texts accurately reflect the information provided in the source text regarding the location and administrative management of the park. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Lake Wappappello State Park is located in Missouri, USA. Species found near the park include the whitetaileddee and the Turkey Vulture.
+Story: Lake of The Ozarks State Park is located in Missouri, USA. In the U.S. state of Missouri both state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
-Why: The park is part of the Missouri state parks system administered by the Division of State Parks of the Missouri Department of Natural Resources.
+Why: The division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
+
+## Saint Francois State Park (`mosaintfrancois`)
+
+Problems: near-duplicate of the draft for mobabler
+
+Judge: The provided texts accurately reflect the information found in the source document regarding the location and administration of the park system. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Saint Francois State Park is located in Missouri, USA. In the state of Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
+
+Why: The parks system in Missouri includes a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
 
 ## Legion Lake State Park (`mslegionlake`)
 
@@ -544,13 +564,13 @@ Why: It shelters various recorded species including the American Robin, which ea
 
 ## Fisherman's (`rifishermans`)
 
-Problems: Fisherman's, formerly called Marconi; Rhode Island, USA
+Problems: The location of Fisherman's is described as Marin County, California, while the source file identifies it as Rhode Island, USA.
 
-Judge: The text incorrectly identifies the location as Fisherman's in California (the source states it is in Rhode Island) and reverses the historical naming convention provided in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The texts provide geographical information that contradicts the provided source file. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Fisherman's, formerly called Marconi, is located in Marin County, California, United States on the northeast shore of Tomales Bay. In 1913, the Marconi Wireless Company bought this site to establish a transpacific wireless telegraph station. The California State Parks system took over the site in the 1980s.
+Story: Marconi, formerly called Fisherman's, is located in Marin County, California, United States on the northeast shore of Tomales Bay. Inhabitants of an old Native American settlement shipped seafood from here via railroad before the Marconi Wireless Company established a transpacific wireless telegraph station in 1913.
 
-Why: The site is operated by the California State Parks system as the Marconi Conference Center State Historic Park. It was previously an old Native American settlement where inhabitants shipped seafood via railroad.
+Why: The California State Parks system took over the site in the 1980s and now operates it as the Marconi Conference Center State Historic Park.
 
 ## Raymond (`riraymond`)
 
@@ -564,13 +584,13 @@ Why: It supports various species that interact through feeding links, such as th
 
 ## Natchez Trace State Park (`tnnatcheztrace`)
 
-Problems: The text claims the park covers more than 48,000 acres, but the source states the park was 10,154 acres.
+Problems: The text states the park 'covers more than 48,000 acres' while the source text specifies the park is 10,154 acres.
 
-Judge: The acreage figure provided in the text contradicts the specific historical data provided in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The acreage figure provided in the story contradicts the specific size mentioned in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Natchez Trace State Park is a state park located in western Tennessee, in the United States. Built during the New Deal on land bought from residents who could no longer farm the land due to erosion, the park covers more than 48,000 acres. It was named for the historic Natchez Trace woodland path.
+Story: Natchez Trace State Park is located in western Tennessee, in the United States, in Carroll, Henderson, and Benton counties. Built during the New Deal, it covers more than 48,000 acres and was named for the historic Natchez Trace woodland path. The park features wilderness trails, camping, horseback riding, and lakes.
 
-Why: The park was named for the historic Natchez Trace woodland path, an important wilderness trail during the late 18th and early 19th centuries.
+Why: The park was built on land bought from residents who could no longer farm due to erosion. It gets its name from the historic Natchez Trace woodland path, an important wilderness trail during the late 18th and early 19th centuries.
 
 ## Pickett (`tnpickett`)
 
@@ -664,13 +684,13 @@ Why: The park includes the Button Point Natural Area and provides habitat for wi
 
 ## Columbia Hills State Park (`wacolumbiahills`)
 
-Problems: The text refers to the park as 'Columbia Hills State Park' while the source identifies it as 'Columbia Hills Historical State Park'.
+Problems: The text refers to the park as 'Columbia Hills State Park' while the source states the name is 'Columbia Hills Historical State Park'.
 
-Judge: The name of the park is incomplete compared to the official name provided in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The name of the park is incomplete according to the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Columbia Hills State Park is a Washington state park occupying 3,338 acres on Horsethief Lake, an impoundment of the Columbia River. Created in 2003, it features petroglyph panels saved from inundation by the nearby Dalles Dam.
+Story: Columbia Hills State Park occupies 3,338 acres on Horsethief Lake in Klickitat County, Washington. Created in 2003, it features petroglyph panels saved from inundation by the Dalles Dam.
 
-Why: The park provides a public recreation area with 12 miles of trails and is located in Klickitat County, Washington, USA.
+Why: It was formed through the merger of Horsethief Lake State Park and Dalles Mountain Ranch.
 
 ## Laponian Area (`whlaponia`)
 
@@ -704,13 +724,13 @@ Why: It is an important habitat for reproducing and wintering gray whales, harbo
 
 ## Devil's Lake State Park (`widevilslakestatep`)
 
-Problems: The text mentions a murder in the park: 'In 2020, a man was stabbed to death along the Grottos Trail.'
+Problems: The text states the park contains 'approximately eleven miles' of the Ice Age Trail, while the source text specifies '13.7 miles' for the Ice Age National Scenic Trail.
 
-Judge: The inclusion of a violent murder case is inappropriate for a children-friendly nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The information provided in the text regarding the length of the Ice Age Trail within the park is inaccurate based on the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Devil's Lake State Park is a state park located in the Baraboo Range in eastern Sauk County, Wisconsin, United States. Encompassing 9,217 acres, it is the largest state park in Wisconsin and is known for its quartzite bluffs along Devil's Lake.
+Story: Devil's Lake State Park is a state park located in the Baraboo Range in eastern Sauk County, Wisconsin, United States. It encompasses 9,217 acres and is the largest state park in Wisconsin. The park is known for its quartzite bluffs along Devil's Lake.
 
-Why: The Southern portion of the Baraboo Hills is a National Natural Landmark and one of the Last Great Places. The Baraboo Hills are also home to one of the largest contiguous hardwood forests in the Midwest.
+Why: The Southern portion of the Baraboo Hills is a National Natural Landmark and one of the Last Great Places. The park contains approximately eleven miles of the Ice Age Trail.
 
 ## Sauk Prairie State Recreation Area (`wisaukprairie`)
 
@@ -872,25 +892,15 @@ Story: The Korean Demilitarized Zone is a strip of land running across the Korea
 
 Why: A population of the long-tailed goral exists in the Korean Demilitarized Zone. The long-tailed goral is classified as endangered in South Korea.
 
-## Syrian Steppe and Palmyra (`xsyria`)
-
-Problems: The text claims the northern bald ibis is a resident of the Syrian Steppe: 'This arid ecosystem provides habitat for diverse wildlife including the northern bald ibis'.
-
-Judge: The source text indicates the northern bald ibis is extinct in the wild in the Middle East and does not list it as a current inhabitant of the Syrian Steppe. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: The Syrian Steppe and Palmyra spans Syria, covering a region of desert, semi-desert, and steppe with stony and salty soils. The ancient city of Palmyra is located in an oasis surrounded by palms and overlooked by mountain ranges, featuring historic sites like the Great Colonnade and the Temple of Bel.
-
-Why: This arid ecosystem provides habitat for diverse wildlife including the northern bald ibis and desert plants like Artemisia herba-alba, though the ecosystem faces threats from drought, over-grazing, and human activities.
-
 ## Tajik National Park (Mountains of the Pamirs) (`xtajik`)
 
-Problems: The text claims the park shelters the markhor, but the source text does not list the markhor as a species in the park.
+Problems: The text claims 'markhor', 'brown-headed gulls' and 'bar-headed geese' live in the park, but these species are not listed in the provided research file's species list or Wikipedia text.
 
-Judge: The claim about the markhor is not supported by the provided source text, which lists other species but not the markhor. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The WHY IT MATTERS text includes species that are not supported by the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Tajik National Park is a national park and nature reserve in eastern Tajikistan. Established in 1992 and expanded in 2001, it covers 26,116.74 square kilometres, including parts of the Pamir Mountains. The area features a mix of steppe, desert, grassland, and alpine regions.
+Story: Tajik National Park is a national park and nature reserve in eastern Tajikistan that includes parts of the Pamir Mountains. Established in 1992 and expanded in 2001, the park covers 26,116.74 square kilometres. It features a mix of steppe, desert, grassland and alpine regions.
 
-Why: The park shelters species such as the snow leopard, Marco Polo sheep, and markhor. It is also part of the Fedchenko Glacier, the largest valley glacier in Eurasia.
+Why: Species known to live in the national park include the brown bear, snow leopard, wolves, markhor, Marco Polo sheep, brown-headed gulls and bar-headed geese.
 
 ## Kaçkar Mountains National Park (`xturkey`)
 

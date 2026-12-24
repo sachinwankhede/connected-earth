@@ -1,0 +1,22 @@
+{
+ "story": "Beaver Lake State Park is a public recreation area located in Logan County, North Dakota. Dedicated in July 1932, the state park occupies 273 acres of land on the western shore of Beaver Lake. It honors the early settlers who lived on the shores of the lake.",
+ "matters": "The park was created to honor early settlers and offers a protected space along the western shore of Beaver Lake for visitors to enjoy outdoor activities.",
+ "article": "Beaver Lake State Park (North Dakota)",
+ "id": "ndbeaverlake",
+ "name": "Beaver Lake State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3078,
+  "candidatesTokenCount": 97,
+  "totalTokenCount": 3175,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3078
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T09:53:38+00:00"
+}

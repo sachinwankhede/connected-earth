@@ -1,5 +1,17 @@
 # REVIEW-62.md
 
+## Gila River Waterfowl Management Area (`usgilariverwaterfowlmana`)
+
+**Story** (26 words): The Gila River Waterfowl Management Area is located in Arizona, USA. It is home to many recorded species including the Mourning Dove, Coyote, and Great Egret.
+
+**Why it matters** (19 words): This area supports diverse wildlife species such as birds, mammals, reptiles, and insects that interact within the local ecosystem.
+
+## Gulf Islands National Seashore (`usgulfislandsnationalsea`)
+
+**Story** (41 words): Gulf Islands National Seashore preserves natural and historic resources along the Gulf of Mexico barrier islands of Florida, Alabama, and Mississippi. Authorized on January 8, 1971, the seashore features sparkling white quartz sand beaches, nature trails, wildlife sanctuaries, and historic fortifications.
+
+**Why it matters** (28 words): The protected regions include mainland areas and parts of seven islands, offering special protection to parts of Petit Bois Island and Horn Island within the Gulf Islands Wilderness.
+
 ## Hagerman Fossil Beds National Monument (`ushagermanfossilbedsnati`)
 
 **Story** (47 words): Hagerman Fossil Beds National Monument is a 4,351-acre Pliocene-age site located in Idaho, USA, near Hagerman. It is internationally significant for protecting one of the richest known fossil deposits from the Blancan North American Land Mammal Age, including the largest known concentration of the fossil Hagerman horse.
@@ -77,16 +89,4 @@
 **Story** (56 words): Lake Chelan National Recreation Area is located in Washington, USA. It encompasses an area of 61,958 acres including the northern end of Lake Chelan and the surrounding area of the Stehekin Valley and the Stehekin River. The area is managed by the U.S. National Park Service as part of the North Cascades National Park Service Complex.
 
 **Why it matters** (30 words): The recreation area acts like a passageway for both humans and animals alike to the northern Cascade Mountains region. Lake Chelan reaches a 1,500-foot depth, and spans over 50 miles.
-
-## Lake Meredith National Recreation Area (`uslakemeredithnationalre`)
-
-**Story** (37 words): Lake Meredith National Recreation Area is located in Texas, USA, about 30 miles north of Amarillo in the Texas Panhandle. Its main attraction is 10,000-acre Lake Meredith, a reservoir created by Sanford Dam on the Canadian River.
-
-**Why it matters** (14 words): Alibates Flint Quarries National Monument is located adjacent to Lake Meredith National Recreation Area.
-
-## Lake Roosevelt National Recreation Area (`uslakerooseveltnationalr`)
-
-**Story** (50 words): Lake Roosevelt National Recreation Area is located in eastern Washington state. Established in 1946, it encompasses the 130-mile long Franklin D. Roosevelt Lake between Grand Coulee Dam and Northport. The recreation area provides opportunities for fishing, swimming, canoeing, boating, hunting, camping, and visiting historic Fort Spokane and St. Paul's Mission.
-
-**Why it matters** (32 words): The recreation area is a unit of the National Park Service and was created by a memorandum of agreement with the Spokane Tribe, Colville Indian Reservation, and United States Bureau of Reclamation.
 

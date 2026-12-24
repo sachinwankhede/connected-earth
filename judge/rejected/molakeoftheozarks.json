@@ -1,0 +1,26 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text regarding the location and administrative management of the park.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Lake of The Ozarks State Park is located in Missouri, USA. In the U.S. state of Missouri both state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.",
+ "matters": "The division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.",
+ "id": "molakeoftheozarks",
+ "name": "Lake of The Ozarks State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1839,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1884,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1839
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T09:54:34+00:00",
+ "rejected": "near-duplicate of the draft for mobabler"
+}

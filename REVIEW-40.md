@@ -1,5 +1,17 @@
 # REVIEW-40.md
 
+## Beaver Lake State Park (`ndbeaverlake`)
+
+**Story** (47 words): Beaver Lake State Park is a public recreation area located in Logan County, North Dakota. Dedicated in July 1932, the state park occupies 273 acres of land on the western shore of Beaver Lake. It honors the early settlers who lived on the shores of the lake.
+
+**Why it matters** (26 words): The park was created to honor early settlers and offers a protected space along the western shore of Beaver Lake for visitors to enjoy outdoor activities.
+
+## Cross Ranch State Park (`ndcrossranch`)
+
+**Story** (49 words): Cross Ranch State Park is a public recreation area covering 569 acres on the west bank of the Missouri River in Oliver County, North Dakota. The state park and nature preserve provide 16 miles of trails for hiking and cross-country skiing, and offer kayaking, canoeing, cabins, yurts, and campsites.
+
+**Why it matters** (40 words): The Nature Conservancy's Cross Ranch Nature Preserve lies adjacent to the state park and features a roaming herd of more than 200 adult bison. The land was part of an 11,000-acre ranch owned in the late 1800s by A.G. Gaines.
+
 ## Fort Ransom State Park (`ndfortransom`)
 
 **Story** (35 words): Fort Ransom State Park is a public recreation area located in North Dakota, USA, within the Sheyenne River Valley. The state park preserves two homesteader farms called the Bjone House and the Andrew Sunne farm.
@@ -77,16 +89,4 @@
 **Story** (45 words): Platte River State Park is a public recreation area encompassing 453 acres on the southern bluffs of the Platte River two miles west of Louisville, Nebraska. Created on August 13, 1982, the state park has a relatively steep, rolling topography with much of it forested.
 
 **Why it matters** (24 words): The state park is part of the Platte River Valley, where improvements have been announced to upgrade visitor experiences at four public recreation areas.
-
-## Ponca State Park (`neponca`)
-
-**Story** (43 words): Ponca State Park is a public recreation area located on the banks of the Missouri River in northeastern Nebraska, USA. Created in 1934, its approximately 2,100 acres are situated among high bluffs and steep, forested hills adjacent to the Missouri National Recreational River.
-
-**Why it matters** (35 words): The park is noted for its biodiversity, where eastern woodland flowers grow among prairie plants. It is also known for concentrations of waterfowl that congregate during spring and fall migrations, along with wintering bald eagles.
-
-## Smith Falls State Park (`nesmithfalls`)
-
-**Story** (40 words): Smith Falls State Park covers 250 acres in Nebraska, USA, and features the highest waterfall in the state at 63 feet. The narrow canyon provides a cool, sheltered microclimate that is home to paper birch and a grove of aspens.
-
-**Why it matters** (32 words): The cool canyons along the Niobrara River shelter boreal forest trees that survived from the ice age climate when the glaciers retreated. Warming temperatures now threaten the continued survival of these trees.
 

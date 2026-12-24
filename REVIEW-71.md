@@ -1,5 +1,17 @@
 # REVIEW-71.md
 
+## Powhatan State Park (`vapowhatan`)
+
+**Story** (32 words): Powhatan State Park is a state park located along the James River in Virginia, in Powhatan County. The park is 1,565 acres total with two miles of riverfront and opened in 2013.
+
+**Why it matters** (27 words): The park has five trails open that go through a number of diverse habitats including field edge, upland pine and mature hardwoods, providing opportunities for viewing wildlife.
+
+## Seven Bends State Park (`vasevenbends`)
+
+**Story** (43 words): Seven Bends State Park is located in the U.S. state of Virginia, near the historic Seven Bends region of the North Fork Shenandoah River. Opening to the public in late 2019, it is Virginia's 41st state park and covers 1,066 acres of land.
+
+**Why it matters** (34 words): The park protects the natural resources of the river and surrounding landscape, while its eastern boundary is bounded by Powell Mountain in the Massanutten Mountain range and the George Washington and Jefferson National Forests.
+
 ## Sky Meadows State Park (`vaskymeadows`)
 
 **Story** (39 words): Sky Meadows State Park is a 1,862-acre park in the Virginia state park system. Located in extreme northwest Fauquier County, Virginia in the Blue Ridge Mountains, it features preserved woodland, meadow, and swamp, as well as the Appalachian Trail.
@@ -77,16 +89,4 @@
 **Story** (38 words): Emerald Lake State Park is a state park in the town of Dorset, Vermont, United States. It is the home of Emerald Lake, which is named for its emerald color. The state park is 430 acres in size.
 
 **Why it matters** (35 words): The state has designated 4 acres as the Emerald Lake Natural Area on a steep bank at the south end of the park. The old-growth forest here features hemlock, sugar maples and other hardwood species.
-
-## Green River Reservoir State Park (`vtgreenriverreserv`)
-
-**Story** (36 words): Green River Reservoir State Park is an undeveloped 5,500-acre state park located in the towns of Hyde Park and Eden, Vermont. It features 27 remote campsites around the reservoir that can be reached only by boat.
-
-**Why it matters** (22 words): The park allows only low-impact recreational use on and around the reservoir. Activities include wildlife watching, camping, swimming, boating, fishing, and picnicking.
-
-## Hazen's Notch State Park (`vthazensnotch`)
-
-**Story** (37 words): Hazen's Notch State Park is a 307-acre state park located in the town of Westfield, Vermont, United States. It features the height of land of Hazen's Notch, a mountain pass in the northern Green Mountains of Vermont.
-
-**Why it matters** (30 words): The park includes the 273-acre Hazen's Notch Natural Area, which features cliffs of serpentine rock that support rare alpine and serpentine-adapted plant species, and where peregrine falcons have nested historically.
 

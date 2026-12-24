@@ -50,9 +50,9 @@
 
 ## Edward "ted" and Pat Jones-confluence Point State Park (`moedwardtedandp`)
 
-**Story** (22 words): Edward "ted" and Pat Jones-confluence Point State Park is located in Missouri, USA. It is part of the Missouri state parks system.
+**Story** (39 words): Edward "ted" and Pat Jones-confluence Point State Park is located in Missouri, USA. It is part of the state parks system in Missouri, which is administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
-**Why it matters** (23 words): In the U.S. state of Missouri, state parks are administered by the Division of State Parks of the Missouri Department of Natural Resources.
+**Why it matters** (21 words): It belongs to the parks and historic sites managed by the state, contributing to the total of more than 160,000 acres.
 
 ## Elephant Rocks State Park (`moelephantrocks`)
 
@@ -80,9 +80,9 @@
 
 ## Grand Gulf State Park (`mograndgulf`)
 
-**Story** (22 words): Grand Gulf State Park is located in Missouri, USA. It is listed among the state parks and state historic sites in Missouri.
+**Story** (37 words): Grand Gulf State Park is located in Missouri, USA. In the U.S. state of Missouri both state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
-**Why it matters** (16 words): It is administered by the Division of State Parks of the Missouri Department of Natural Resources.
+**Why it matters** (19 words): The division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
 
 ## Great River National Wildlife Refuge (`mogreatriver`)
 

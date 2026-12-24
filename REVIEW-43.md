@@ -1,5 +1,17 @@
 # REVIEW-43.md
 
+## Island Beach State Park (`njislandbeach`)
+
+**Story** (49 words): Island Beach State Park is a New Jersey state park located on the Barnegat Peninsula in Ocean County, United States. It is the largest reserve of undeveloped barrier island in New Jersey. The park features a primary dune, a narrow maritime forest, tidal marshes, creeks, ponds, and open water.
+
+**Why it matters** (31 words): The park includes the Sedge Island Marine Conservation Zone, which is home to blue crabs, herons, and other marine birds. It also provides osprey nests and bird blinds for bird watching.
+
+## Kittatinny Valley State Park (`njkittatinnyvalley`)
+
+**Story** (53 words): Kittatinny Valley State Park is located in New Jersey, USA, and features glacial lakes, limestone outcroppings, former railroads, and a small airport. Lake Aeroflex and Gardner's Pond form part of the headwaters of the Pequest River. The park is home to wildlife such as whitetail deer, wild turkeys, songbirds, beavers, muskrats, and squirrels.
+
+**Why it matters** (29 words): The park includes Lake Aeroflex and Gardner's Pond, which form part of the headwaters of the Pequest River. The Sussex Branch Trail also crosses through Allamuchy Mountain State Park.
+
 ## Liberty State Park (`njliberty`)
 
 **Story** (45 words): Liberty State Park is a 1,212 acres state park in the U.S. state of New Jersey, located on Upper New York Bay in Jersey City opposite Liberty Island and Ellis Island. The park opened in 1976 and is the largest urban park in the state.
@@ -77,16 +89,4 @@
 **Story** (41 words): Bottomless Lakes State Park is a state park in New Mexico, established in 1933 as the first state park in New Mexico. It takes its name from nine small, deep lakes located along the eastern escarpment of the Pecos River valley.
 
 **Why it matters** (24 words): Four endangered species can be found in the park, including the Pecos pupfish, the Rainwater killifish, the cricket frog, and the Eastern Barking Frog.
-
-## Brantley Lake State Park (`nmbrantleylake`)
-
-**Story** (41 words): Brantley Lake State Park is a state park of New Mexico, United States, located north of Carlsbad. The park takes its name from Brantley Lake, a man-made reservoir created when Brantley Dam was built across the Pecos River in the 1980s.
-
-**Why it matters** (29 words): The lake is the southernmost lake in New Mexico and has a surface area that varies due to the inconsistent flow of the Pecos River and the arid climate.
-
-## Caballo Lake State Park (`nmcaballolake`)
-
-**Story** (35 words): Caballo Lake State Park is a state park of New Mexico, United States, located on the Rio Grande. Caballo Lake was created in the 1930s when the Caballo Dam was built across the Rio Grande.
-
-**Why it matters** (15 words): The primary attraction of the lake is fishing, with bass and walleye fishing most popular.
 

@@ -1,5 +1,17 @@
 # REVIEW-54.md
 
+## Sesquicentennial State Park (`scsesquicentennial`)
+
+**Story** (43 words): Sesquicentennial State Park is located in the Sandhills region of South Carolina. The state park covers 1,419 acres and was established due to Columbia's Sesquicentennial Celebration in 1936. It includes a 30-acre lake and 12 miles of trails for hiking and mountain biking.
+
+**Why it matters** (26 words): The park provides a natural habitat for various wildlife species including white-tailed deer, eastern gray squirrels, and North American beavers. It also features a 30-acre lake.
+
+## Waccamaw National Wildlife Refuge (`scwaccamawnational`)
+
+**Story** (38 words): Waccamaw National Wildlife Refuge is located in South Carolina, USA, and contains lands adjacent to the Pee Dee River, the Little Pee Dee River, and the Waccamaw River near their confluence. Established in 1997, it covers 22,931 acres.
+
+**Why it matters** (24 words): It preserves valuable undeveloped coastal wetland and adjacent uplands that provide habitats for wildlife. Among the species protected there is the endangered red-cockaded woodpecker.
+
 ## Woods Bay State Park (`scwoodsbay`)
 
 **Story** (40 words): Woods Bay State Park is located near the town of Olanta in Florence County, South Carolina. The state park contains some of the last remaining large Carolina Bays, which are relict thermokarst lakes that formed several thousands of years ago.
@@ -62,9 +74,9 @@
 
 ## Fort Pillow State Historic Park (`tnfortpillow`)
 
-**Story** (45 words): Fort Pillow State Historic Park is located in western Tennessee in Lauderdale County on the Chickasaw Bluffs overlooking the Mississippi River. The 1,642 acre park preserves the American Civil War site of the Battle of Fort Pillow and is rich in historic and archaeological significance.
+**Story** (45 words): Fort Pillow State Historic Park is located in western Tennessee in Lauderdale County on the Chickasaw Bluffs overlooking the Mississippi River. The 1,642 acre park preserves the American Civil War site of the Battle of Fort Pillow and features earthworks, a museum, and interpretive sites.
 
-**Why it matters** (36 words): The park preserves historic earthworks where the Confederate army built extensive fortifications in 1861. In 1973, the earthworks were added to the National Register of Historic Places and designated as a National Historic Landmark in 1974.
+**Why it matters** (29 words): The park preserves the historic and archaeological significance of Fort Pillow, where earthworks were added to the National Register of Historic Places and designated as a National Historic Landmark.
 
 ## Frozen Head State Park (`tnfrozenhead`)
 
@@ -77,16 +89,4 @@
 **Story** (49 words): Henry Horton State Park is a state park located near Chapel Hill, Tennessee, on the Duck River. Covering approximately 1000 acres, it was constructed in the 1960s on the estate of the former Governor of Tennessee Henry Horton. The park offers outdoor recreational activities and features four hiking trails.
 
 **Why it matters** (28 words): The park includes hiking trails that traverse habitats ranging from oak-hickory forest to cedar glades. It also features trails that follow the Duck River among second growth woods.
-
-## Long Hunter State Park (`tnlonghunter`)
-
-**Story** (45 words): Long Hunter State Park is a state park located in Davidson County and Rutherford County, Tennessee, in the southeastern United States. It consists of approximately 2,600 acres and is mostly situated along the eastern shores of Percy Priest Lake. The park officially opened in 1978.
-
-**Why it matters** (39 words): Native Americans were hunting in the Stones River Basin as early as 12,000 years ago, as evidenced by flint tools found on the grounds of Long Hunter State Park. The park also manages Sellars Farm, a state archaeological area.
-
-## Montgomery Bell State Park (`tnmontgomerybell`)
-
-**Story** (30 words): Montgomery Bell State Park is a Tennessee state park in Burns, Tennessee, United States. The park covers 3,782 acres and is known as the birthplace of the Cumberland Presbyterian Church.
-
-**Why it matters** (25 words): The entire course is heavily wooded and features an abundance of wildlife. Common game fish in the lakes include crappie, channel catfish, bluegill and shellcracker.
 

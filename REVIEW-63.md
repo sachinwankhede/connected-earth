@@ -1,5 +1,17 @@
 # REVIEW-63.md
 
+## Lake Meredith National Recreation Area (`uslakemeredithnationalre`)
+
+**Story** (37 words): Lake Meredith National Recreation Area is located in Texas, USA, about 30 miles north of Amarillo in the Texas Panhandle. Its main attraction is 10,000-acre Lake Meredith, a reservoir created by Sanford Dam on the Canadian River.
+
+**Why it matters** (14 words): Alibates Flint Quarries National Monument is located adjacent to Lake Meredith National Recreation Area.
+
+## Lake Roosevelt National Recreation Area (`uslakerooseveltnationalr`)
+
+**Story** (50 words): Lake Roosevelt National Recreation Area is located in eastern Washington state. Established in 1946, it encompasses the 130-mile long Franklin D. Roosevelt Lake between Grand Coulee Dam and Northport. The recreation area provides opportunities for fishing, swimming, canoeing, boating, hunting, camping, and visiting historic Fort Spokane and St. Paul's Mission.
+
+**Why it matters** (32 words): The recreation area is a unit of the National Park Service and was created by a memorandum of agreement with the Spokane Tribe, Colville Indian Reservation, and United States Bureau of Reclamation.
+
 ## Lava Beds National Monument (`uslavabedsnationalmonume`)
 
 **Story** (26 words): Lava Beds National Monument is located in northeastern California. It includes more than 46,000 acres and has the largest concentration of lava tubes in North America.
@@ -77,16 +89,4 @@
 **Story** (36 words): The Mendocino National Forest is located in the Coastal Mountain Range in northwestern California and comprises 913,306 acres. It is the only national forest in the state of California without a major paved road entering it.
 
 **Why it matters** (32 words): Mendocino National Forest and Los Padres National Forest are the only two national forests in California to have tule elk, which were reintroduced to the Lake Pillsbury Basin in the late 1970s.
-
-## Mingo National Wildlife Refuge (`usmingonationalwildlifer`)
-
-**Story** (44 words): The Mingo National Wildlife Refuge is a National Wildlife Refuge located in northwestern Stoddard and southeastern Wayne counties in Missouri. Established in 1945, it covers 21,676 acres. It is home to a wide variety of lowland swamp species and upland forest and field species.
-
-**Why it matters** (32 words): The refuge provides critical habitat for migratory waterfowl in the Mississippi Flyway and protects the only remaining large tract of bottomland forest from the original native forest of the bootheel of Missouri.
-
-## Modoc National Forest (`usmodocnationalforest`)
-
-**Story** (50 words): Modoc National Forest is a 1,654,392-acre U.S. national forest located in Northeastern California. Established on November 29, 1904, it protects parts of Modoc, Lassen, and Siskiyou counties, and was named for the Modoc people. Most of the forest was covered by immense lava flows occurring over the last 500,000 years.
-
-**Why it matters** (37 words): The eastern part of the forest contains the Warner Mountains, and the South Warner Wilderness lies within the forest. Due to elevation and precipitation differences, the forest hosts a large number of plant species, including old-growth areas.
 

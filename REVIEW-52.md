@@ -1,5 +1,17 @@
 # REVIEW-52.md
 
+## Brenton Point State Park (`ribrentonpoint`)
+
+**Story** (53 words): Brenton Point State Park offers wide vistas of the Atlantic Ocean where it meets Narragansett Bay in Newport, Rhode Island. Occupying 89 acres at the southwestern tip of Aquidneck Island, the public recreation area was dedicated as a state park in 1974. Visitors can enjoy hiking paths and the annual Newport Kite Festival.
+
+**Why it matters** (32 words): The park provides a home for various plants and animals, including the Monarch butterfly which eats Seaside goldenrod. It also features a stone observation tower used to view the forest and ocean.
+
+## Burlingame State Park (`riburlingame`)
+
+**Story** (44 words): Burlingame State Park is a public recreation area located in the town of Charlestown, Rhode Island. Covering 3,100 acres, it features Watchaug Pond and opened as a campground in 1934. Mammals observed at the park include deer, rabbits, muskrat, mink, foxes, otters, and weasels.
+
+**Why it matters** (29 words): Up to 80 bird species nest in the park, and many more pass through during migration season. The campground's area abuts the Burlingame Management Area and Kimball Wildlife Sanctuary.
+
 ## East Beach (`rieastbeach`)
 
 **Story** (28 words): East Beach State Beach is a recreation area located in Rhode Island, United States. It features coastal areas with species such as the Rugosa Rose and Virginian Juniper.
@@ -8,9 +20,9 @@
 
 ## Fisherman's (`rifishermans`)
 
-**Story** (47 words): Fisherman's, formerly called Marconi, is located in Marin County, California, United States on the northeast shore of Tomales Bay. In 1913, the Marconi Wireless Company bought this site to establish a transpacific wireless telegraph station. The California State Parks system took over the site in the 1980s.
+**Story** (45 words): Marconi, formerly called Fisherman's, is located in Marin County, California, United States on the northeast shore of Tomales Bay. Inhabitants of an old Native American settlement shipped seafood from here via railroad before the Marconi Wireless Company established a transpacific wireless telegraph station in 1913.
 
-**Why it matters** (32 words): The site is operated by the California State Parks system as the Marconi Conference Center State Historic Park. It was previously an old Native American settlement where inhabitants shipped seafood via railroad.
+**Why it matters** (24 words): The California State Parks system took over the site in the 1980s and now operates it as the Marconi Conference Center State Historic Park.
 
 ## John L. Curran Fishing Area (`rijohnlcurranfishi`)
 
@@ -77,16 +89,4 @@
 **Story** (39 words): Caesars Head State Park is a park in northern Greenville County, South Carolina, that borders Transylvania County, North Carolina. The park features a high granitic gneiss outcrop on the Blue Ridge Escarpment, offering panoramic views of the mountain country.
 
 **Why it matters** (33 words): The park is part of the Mountain Bridge Wilderness Area and serves as a seasonal home for thousands of migrating hawks each autumn. It also shelters wildlife including the federally endangered green salamander.
-
-## Cheraw State Park (`sccheraw`)
-
-**Story** (52 words): Cheraw State Park is located in the northeast corner of the U.S. state of South Carolina. It is the oldest State Park in the South Carolina Park System and the largest originating from the Civilian Conservation Corps. This large park is best known for its championship 18-hole golf course and Lake Juniper.
-
-**Why it matters** (27 words): The park provides a home for wildlife such as white-tailed deer, fox squirrels, and multiple bird species. Visitors can find catfish, bass, and bream in the lake.
-
-## Croft State Park (`sccroft`)
-
-**Story** (53 words): Croft State Park is a state park in Spartanburg County, South Carolina, located on land used during World War II as Camp Croft. The land was farmed from the late 18th century before the government sold 7,000 of its 19,000 acres to the state for use as a park that opened in 1949.
-
-**Why it matters** (30 words): The park provides a home for various wildlife species including the white-tailed deer, Northern cardinal, and Eastern gray squirrel. Visitors can fish on two lakes, including the 165-acre Lake Craig.
 

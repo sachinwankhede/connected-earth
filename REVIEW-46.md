@@ -1,5 +1,17 @@
 # REVIEW-46.md
 
+## Big Bend of the Colorado State Recreation Area (`nvbigbendofthecolo`)
+
+**Story** (40 words): Big Bend of the Colorado State Recreation Area is a 2,100-acre public recreation area on the west bank of the Colorado River in Nevada. It opened to the public in 1996 and has two miles of shoreline and riparian areas.
+
+**Why it matters** (17 words): The majority of its 2,100 acres consists of canyons and washes in the Lower Colorado River Valley.
+
+## Cathedral Gorge State Park (`nvcathedralgorge`)
+
+**Story** (33 words): Cathedral Gorge State Park is located in Lincoln County, Nevada, covering almost 1,800 acres. It features a dramatic landscape of eroded soft bentonite clay and narrow slot canyons formed from an ancient lakebed.
+
+**Why it matters** (26 words): The site includes diverse soil types away from the clay that allow various plant associations to grow, holding fragile sand dunes firm with wildflowers and grasses.
+
 ## Cave Lake State Park (`nvcavelake`)
 
 **Story** (33 words): Cave Lake State Park is a public recreation area occupying more than 4,000 acres in White Pine County, Nevada. It features a 32-acre reservoir created by the Cave Creek Dam constructed in 1932.
@@ -77,16 +89,4 @@
 **Story** (52 words): Green Lakes State Park is a New York State Park located east of Syracuse in the town of Manlius. The park is centered on two small meromictic lakes, Green Lake and Round Lake, which have an unusual blue-green color. It preserves the largest stand of old growth forest in Central New York.
 
 **Why it matters** (24 words): The park preserves the largest stand of old growth forest in Central New York and includes an old-growth area within a National Natural Landmark.
-
-## Heckscher State Park (`nyheckscher`)
-
-**Story** (37 words): Heckscher State Park is a state park on the shore of the Great South Bay at East Islip in New York, USA. The park covers 1,600 acres and is known as the Home of the White-tailed Deer.
-
-**Why it matters** (31 words): About 280 bird species can be observed in the park. Additionally, the Long Island Greenbelt Trail starts its 31-mile route in Heckscher State Park and ends in Sunken Meadow State Park.
-
-## Highland Lakes State Park (`nyhighlandlakes`)
-
-**Story** (38 words): Highland Lakes State Park is an undeveloped state park covering 3,115 acres in Orange County, New York, United States. It is the largest undeveloped park managed by the Palisades Interstate Park Commission and offers opportunities for passive recreation.
-
-**Why it matters** (24 words): The park provides a natural area in the towns of Wallkill and Crawford where visitors can hike, fish, ride horses, and fly model airplanes.
 

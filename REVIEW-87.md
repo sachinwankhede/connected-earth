@@ -1,5 +1,17 @@
 # REVIEW-87.md
 
+## White Mountain National Forest (`xusnh`)
+
+**Story** (48 words): The White Mountain National Forest covers 750,852 acres in the northeastern United States, mostly in New Hampshire with a small part in Maine. Established in 1918, it features over 1,200 miles of hiking trails and is home to wildlife species such as the moose, black bear, and beaver.
+
+**Why it matters** (22 words): It is protected from logging and commercial industries within six designated Federal Wilderness Areas and provides crucial habitats for numerous forest animals.
+
+## Adirondack Park (`xusny`)
+
+**Story** (47 words): The Adirondack Park is a large area of northeastern New York centered on the Adirondack Mountains. Established in 1892, it is the largest park in the contiguous United States at 6.1 million acres and contains the 46 High Peaks, thousands of lakes and ponds, and old-growth forests.
+
+**Why it matters** (34 words): The park's legal protections and decades of defense laid the foundation for the U.S. National Wilderness Act of 1964, and its inclusion of human communities is considered a successful experiment in conserving developed lands.
+
 ## Joseph H. Williams Tallgrass Prairie Preserve (`xusok`)
 
 **Story** (56 words): The Joseph H. Williams Tallgrass Prairie Preserve is located in Osage County, Oklahoma near Pawhuska, Oklahoma. It is the largest protected tract of tallgrass prairie in the world, covering 39,650 acres owned by The Nature Conservancy and 6,000 acres leased. The preserve is home to prominent bison herds and grasses that can grow 10 feet tall.

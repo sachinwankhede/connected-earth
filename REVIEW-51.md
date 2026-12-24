@@ -1,5 +1,17 @@
 # REVIEW-51.md
 
+## Laurel Ridge State Park (`palaurelridge`)
+
+**Story** (39 words): Laurel Ridge State Park is a 13,625-acre Pennsylvania state park with parcels in Cambria, Fayette, Somerset, and Westmoreland counties in the United States. Approved on July 10, 1967, the park lies on top of the Laurel Hill geologic formation.
+
+**Why it matters** (21 words): The park lies within the Appalachian mixed mesophytic forests ecoregion. Much of the 70-mile Laurel Highlands Hiking Trail travels through it.
+
+## Lehigh Gorge State Park (`palehighgorge`)
+
+**Story** (36 words): Lehigh Gorge State Park covers 4,548 acres of Pennsylvania in Luzerne and Carbon Counties. The park encompasses a gorge that stretches along the Lehigh River. The primary recreational activity at the park is white water rafting.
+
+**Why it matters** (34 words): The history of Lehigh Gorge State Park is tied into the development of anthracite coal mining and the Canal Era. Some of the land bordering the river is Pennsylvania State Game Lands Number 141.
+
 ## Moraine State Park (`pamoraine`)
 
 **Story** (40 words): Moraine State Park is a Pennsylvania state park located in Butler County, Pennsylvania. Covering 16,725 acres, the park is named for the glacial moraines that cover its land. It includes Lake Arthur, a man-made lake formed by impounding Muddy Creek.
@@ -77,16 +89,4 @@
 **Story** (39 words): Beavertail State Park is a public recreation area encompassing 153 acres at the southern end of Conanicut Island in Narragansett Bay, Rhode Island. The state created the state park in 1980 after the site was declared federal surplus land.
 
 **Why it matters** (20 words): The state park features a scenic shoreline that offers hiking, picnicking, and saltwater fishing, and seasonal nature programs are offered.
-
-## Brenton Point State Park (`ribrentonpoint`)
-
-**Story** (53 words): Brenton Point State Park offers wide vistas of the Atlantic Ocean where it meets Narragansett Bay in Newport, Rhode Island. Occupying 89 acres at the southwestern tip of Aquidneck Island, the public recreation area was dedicated as a state park in 1974. Visitors can enjoy hiking paths and the annual Newport Kite Festival.
-
-**Why it matters** (32 words): The park provides a home for various plants and animals, including the Monarch butterfly which eats Seaside goldenrod. It also features a stone observation tower used to view the forest and ocean.
-
-## Burlingame State Park (`riburlingame`)
-
-**Story** (44 words): Burlingame State Park is a public recreation area located in the town of Charlestown, Rhode Island. Covering 3,100 acres, it features Watchaug Pond and opened as a campground in 1934. Mammals observed at the park include deer, rabbits, muskrat, mink, foxes, otters, and weasels.
-
-**Why it matters** (29 words): Up to 80 bird species nest in the park, and many more pass through during migration season. The campground's area abuts the Burlingame Management Area and Kimball Wildlife Sanctuary.
 

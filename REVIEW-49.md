@@ -1,5 +1,17 @@
 # REVIEW-49.md
 
+## Boiling Springs State Park (`okboilingstatepark`)
+
+**Story** (38 words): Boiling Springs State Park covers 820 acres northeast of Woodward, Oklahoma, USA. Built in the 1930s by the Civilian Conservation Corps, the park was named for its sandy-bottom springs where subsurface water creates the appearance of boiling water.
+
+**Why it matters** (30 words): The park includes a forest that attracts white-tailed deer, wild turkey, raccoon, coyote, bobcat, beaver, badger, skunk, and opossum in a region known for a semi-arid climate and sparse vegetation.
+
+## Foss State Park (`okfoss`)
+
+**Story** (35 words): Foss State Park is a 1,749-acre Oklahoma state park located on Foss Lake, in southwestern Custer County, Oklahoma, near the city of Foss. Recreational activities include hiking, biking, horseback riding, fishing, boating, swimming and camping.
+
+**Why it matters** (26 words): The park offers recreational activities and is one of 22 state parks implementing entrance fees to help fund a backlog of deferred maintenance and park improvements.
+
 ## Great Salt Plains State Park (`okgreatsaltplains`)
 
 **Story** (41 words): Great Salt Plains State Park is an 840-acre Oklahoma state park located in Alfalfa County, Oklahoma. The Great Salt Plains cover an area of 11,000 acres and are covered with a layer of salt deposited long ago by an inland sea.
@@ -77,16 +89,4 @@
 **Story** (27 words): Western Hills Guest Ranch/sequoya Sp State Resort is located in Oklahoma, USA. This place is home to animals such as the white-tailed deer, raccoon, and Virginia opossum.
 
 **Why it matters** (17 words): It shelters various recorded species including the Carolina chickadee and red-bellied woodpecker, contributing to local biotic interactions.
-
-## Wister State Park (`okwister`)
-
-**Story** (23 words): Wister State Park is located in Oklahoma, USA. It is home to species such as the Canada goose, Northern Cardinal, and Eastern cottontail.
-
-**Why it matters** (17 words): The area supports various recorded species occurrences within its location, including the Eastern cottontail and Virginia buttonweed.
-
-## Finn Rock Park (`orfinnrock`)
-
-**Story** (22 words): Finn Rock Park is located in Oregon, USA. Species such as the North American beaver and mule deer have been recorded here.
-
-**Why it matters** (17 words): Recorded species at this location include the Vosnesensky Bumble Bee, which eats Red Clover and Common Snowberry.
 

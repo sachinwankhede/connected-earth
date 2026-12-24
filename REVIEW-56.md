@@ -1,5 +1,17 @@
 # REVIEW-56.md
 
+## Caprock Canyons State Park and Trailway (`txcaprockcanyons`)
+
+**Story** (49 words): Caprock Canyons State Park and Trailway covers 17,500 acres along the eastern edge of the Llano Estacado in Briscoe County, Texas, United States. Opened in 1982, the state park features badlands, a rail trail, and the Clarity Railroad Tunnel, which is occupied by a colony of Mexican free-tailed bats.
+
+**Why it matters** (31 words): The park shelters the official State Bison Herd of Texas, which was designated by the Texas Legislature and has minimal cattle introgression. Black-tailed prairie dogs were also reintroduced to the area.
+
+## Choke Canyon State Park (`txchokecanyon`)
+
+**Story** (43 words): Choke Canyon State Park is a state park near Three Rivers, Texas, United States. It is composed of the 1,100-acre Calliham Unit in McMullen County and the 385-acre South Shore Unit in Live Oak County. Both units are located on Choke Canyon Reservoir.
+
+**Why it matters** (26 words): The park has an array of wildlife, with a significant population of American alligator, white-tailed deer, and collared peccary. It is also a premier birding destination.
+
 ## Colorado Bend State Park (`txcoloradobend`)
 
 **Story** (52 words): Colorado Bend State Park is a state park on the Colorado River mostly in San Saba County, Texas, United States. The land was purchased in 1984 and opened in 1987. It features a travertine creek, a large waterfall with caves, spring-fed swimming holes, and karst features typical of the Texas Hill Country.
@@ -77,16 +89,4 @@
 **Story** (24 words): Powderhorn State Park is located in Texas, USA. It is home to species such as the American beauty-berry, Live oak, Northern Cardinal, and Coyote.
 
 **Why it matters** (22 words): The area supports various animals and plants including the Eastern cottontail, which is eaten by predators like the Coyote and Turkey vulture.
-
-## Ray Roberts Lake State Park (`txrayrobertslake`)
-
-**Story** (41 words): Ray Roberts Lake State Park covers 3,777 acres in Denton County, Texas, United States near Pilot Point. Humans have inhabited the Isle du Bois region for over 11,000 years. Mammals in the park include white-tailed deer, common raccoon, and eastern cottontail.
-
-**Why it matters** (29 words): The park is at the intersection of three ecoregions: Cross Timbers, Texas Blackland Prairies, and Central Great Plains. Each region is unique with its own flora, fauna and soil.
-
-## Sea Rim State Park (`txsearim`)
-
-**Story** (42 words): Sea Rim State Park is a 4,141-acre state park located in southeast Texas on the Gulf of Mexico. Many species of migratory birds stop in or pass through the park, and many species such as alligators can be found in the marshes.
-
-**Why it matters** (30 words): The park is bordered by McFaddin National Wildlife Refuge. Nearby national wildlife refuges on the Texas coast form a vital complex of coastal wetlands harboring more than 300 bird species.
 

@@ -1,5 +1,17 @@
 # REVIEW-45.md
 
+## Sumner Lake State Park (`nmsumnerlake`)
+
+**Story** (47 words): Sumner Lake State Park is located in De Baca County, New Mexico, United States, on the eastern plains near Fort Sumner. It features a large reservoir on the Pecos River created in 1939 by the Sumner Dam. One-seed juniper, honey mesquite, and spiny cholla dominate the landscape.
+
+**Why it matters** (35 words): The park is home to the Sandia hairstreak, which is New Mexico's state butterfly. About 50 other species of butterflies have been identified in the park, and the reservoir is home to various fish species.
+
+## Villanueva State Park (`nmvillanueva`)
+
+**Story** (51 words): Villanueva State Park is a state park of New Mexico, United States, located on the banks of the Pecos River. Established in 1967, the park features red and yellow sandstone cliffs, cottonwood trees, and other native plants. The park sits in the shift from The Rocky Mountains and The Great Plains.
+
+**Why it matters** (27 words): The park offers hiking trails with historical markers and camping and picnicking sites. Visitors on the lookout trails of Villanueva State Park can view the Pecos River.
+
 ## Biscayne National Park (`npbiscayne`)
 
 **Story** (37 words): Biscayne National Park is located south of Miami, Florida, in Miami-Dade County. The national park covers 172,971 acres, of which 9,075 acres are on land. It preserves Biscayne Bay and its offshore barrier reefs, including Elliott Key.
@@ -77,16 +89,4 @@
 **Story** (59 words): Zion National Park is a national park of the United States located in southwestern Utah near the town of Springdale. A prominent feature of the 229-square-mile park is Zion Canyon, which is 15 miles long and up to 2,640 ft deep. The canyon walls are reddish and tan-colored Navajo Sandstone eroded by the North Fork of the Virgin River.
 
 **Why it matters** (39 words): The purpose of Zion National Park is to preserve the dramatic geology including Zion Canyon and a labyrinth of deep and brilliantly colored Navajo sandstone canyons formed by extraordinary processes of erosion at the margin of the Colorado Plateau.
-
-## Big Bend of the Colorado State Recreation Area (`nvbigbendofthecolo`)
-
-**Story** (40 words): Big Bend of the Colorado State Recreation Area is a 2,100-acre public recreation area on the west bank of the Colorado River in Nevada. It opened to the public in 1996 and has two miles of shoreline and riparian areas.
-
-**Why it matters** (17 words): The majority of its 2,100 acres consists of canyons and washes in the Lower Colorado River Valley.
-
-## Cathedral Gorge State Park (`nvcathedralgorge`)
-
-**Story** (33 words): Cathedral Gorge State Park is located in Lincoln County, Nevada, covering almost 1,800 acres. It features a dramatic landscape of eroded soft bentonite clay and narrow slot canyons formed from an ancient lakebed.
-
-**Why it matters** (26 words): The site includes diverse soil types away from the clay that allow various plant associations to grow, holding fragile sand dunes firm with wildflowers and grasses.
 

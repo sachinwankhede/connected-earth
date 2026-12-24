@@ -1,5 +1,17 @@
 # REVIEW-78.md
 
+## Wyalusing State Park (`wiwyalusing`)
+
+**Story** (45 words): Wyalusing State Park is a 2,628-acre Wisconsin state park established in 1917 at the confluence of the Mississippi and Wisconsin rivers in the village Bagley. High bluffs dotted with prehistoric Native American mounds look out over the river valleys in the Driftless Area of Wisconsin.
+
+**Why it matters** (31 words): The park includes the Wyalusing Hardwood Forest, which is a National Natural Landmark. Over 100 bird species have been observed here, and the area is listed as an Important Bird Area.
+
+## Audra State Park (`wvaudra`)
+
+**Story** (45 words): Audra State Park is a West Virginia state park located on 355 acres in southwestern Barbour County. It is a hilly, secondary forest area bisected by the Middle Fork River and established around the remnants of an early 19th-century gristmill and the community of Audra.
+
+**Why it matters** (38 words): The park serves as the put-in point for a 6.6 mile kayak run along the Middle Fork River and the Tygart Valley River to its confluence with the Buckhannon River, and it is the site of Alum Cave.
+
 ## Babcock State Park (`wvbabcock`)
 
 **Story** (48 words): Babcock State Park is a state park located along the New River Gorge on 4,127 acres wooded in Fayette County, West Virginia. It is located approximately 20 miles away from the New River Gorge Bridge. Located near the park headquarters, the Glade Creek Grist Mill is commonly photographed.
@@ -77,16 +89,4 @@
 **Story** (58 words): North Bend State Park sits on 2,459 acres along the North Fork of the Hughes River in Ritchie County near Harrisville, West Virginia. The park is named after the sharp bend in the river that formed three sides of the original park boundary, and it includes a 72-mile hiking and biking corridor called the North Bend Rail Trail.
 
 **Why it matters** (26 words): A new 305 acre lake was recently added to the park, which also features a handicapped fishing pier and an Extra Mile Trail suitable for wheelchairs.
-
-## Pipestem Resort State Park (`wvpipestemresort`)
-
-**Story** (38 words): Pipestem Resort State Park is a 4,050-acre state park located in southern West Virginia, on the border between Mercer and Summers counties. It sits in the gorge of the Bluestone River and officially opened on Memorial Day 1970.
-
-**Why it matters** (17 words): The park features a nature center with displays of native plants and animals that offers nature programs.
-
-## Stonewall Resort State Park (`wvstonewallresort`)
-
-**Story** (57 words): Stonewall Jackson Lake State Park is a state park along the shores of Stonewall Jackson Lake in the U.S. state of West Virginia. The original park was completed in 1990 and consisted of a campground, marina, multi-purpose building, and park offices. For marketing purposes, the resort is referred to as Stonewall Resort and Stonewall Resort State Park.
-
-**Why it matters** (19 words): The park provides fishing and boating in Stonewall Jackson Lake, which is an impoundment on the West Fork River.
 

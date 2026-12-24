@@ -1,5 +1,17 @@
 # REVIEW-79.md
 
+## Pipestem Resort State Park (`wvpipestemresort`)
+
+**Story** (38 words): Pipestem Resort State Park is a 4,050-acre state park located in southern West Virginia, on the border between Mercer and Summers counties. It sits in the gorge of the Bluestone River and officially opened on Memorial Day 1970.
+
+**Why it matters** (17 words): The park features a nature center with displays of native plants and animals that offers nature programs.
+
+## Stonewall Resort State Park (`wvstonewallresort`)
+
+**Story** (57 words): Stonewall Jackson Lake State Park is a state park along the shores of Stonewall Jackson Lake in the U.S. state of West Virginia. The original park was completed in 1990 and consisted of a campground, marina, multi-purpose building, and park offices. For marketing purposes, the resort is referred to as Stonewall Resort and Stonewall Resort State Park.
+
+**Why it matters** (19 words): The park provides fishing and boating in Stonewall Jackson Lake, which is an impoundment on the West Fork River.
+
 ## Tygart Lake State Park (`wvtygartlake`)
 
 **Story** (33 words): Tygart Lake State Park sits on 391 acres along the shores of Tygart Lake in Taylor County near Grafton, West Virginia, United States. Visitors can enjoy hiking trails, boating, fishing, swimming, and camping.
@@ -77,16 +89,4 @@
 **Story** (50 words): Hot Springs State Park is a public recreation area in Thermopolis, Wyoming, known for its hot springs. A small herd of bison was established in 1916 and maintained at 15 animals. The park features a suspension foot bridge across the Big Horn River and terraces made of naturally forming travertine.
 
 **Why it matters** (30 words): Designated as the State Bison Herd, the bison are maintained according to the carrying capacity of the pasture. The petroglyph site at Legend Rock is also part of the park.
-
-## Independence Rock (`wyindependencerock`)
-
-**Story** (52 words): Independence Rock is a large granite rock approximately 130 feet high, 1,900 feet long, and 850 feet wide, located in southwestern Natrona County, Wyoming, United States. It is an isolated peak at the southeast end of the Granite Mountains in the high plateau region of central Wyoming, adjacent to the Sweetwater River.
-
-**Why it matters** (27 words): During the middle of the 19th century, it formed a prominent and well-known landmark on the Oregon, Mormon, and California emigrant trails where travelers carved their names.
-
-## Keyhole Reservoir State Park (`wykeyholereservoir`)
-
-**Story** (40 words): Keyhole State Park is a public recreation area surrounding Keyhole Reservoir, located ten miles northeast of Moorcroft in Crook County, Wyoming. Completed in 1952, the reservoir was formed by the Keyhole Dam project of the United States Bureau of Reclamation.
-
-**Why it matters** (32 words): The reservoir provides storage for fish and wildlife conservation, irrigation, flood control, and recreation. Its waters are allocated by compact to go ninety percent to South Dakota and ten percent to Wyoming.
 

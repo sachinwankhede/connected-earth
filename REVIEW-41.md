@@ -1,5 +1,17 @@
 # REVIEW-41.md
 
+## Ponca State Park (`neponca`)
+
+**Story** (43 words): Ponca State Park is a public recreation area located on the banks of the Missouri River in northeastern Nebraska, USA. Created in 1934, its approximately 2,100 acres are situated among high bluffs and steep, forested hills adjacent to the Missouri National Recreational River.
+
+**Why it matters** (35 words): The park is noted for its biodiversity, where eastern woodland flowers grow among prairie plants. It is also known for concentrations of waterfowl that congregate during spring and fall migrations, along with wintering bald eagles.
+
+## Smith Falls State Park (`nesmithfalls`)
+
+**Story** (40 words): Smith Falls State Park covers 250 acres in Nebraska, USA, and features the highest waterfall in the state at 63 feet. The narrow canyon provides a cool, sheltered microclimate that is home to paper birch and a grove of aspens.
+
+**Why it matters** (32 words): The cool canyons along the Niobrara River shelter boreal forest trees that survived from the ice age climate when the glaciers retreated. Warming temperatures now threaten the continued survival of these trees.
+
 ## Cathedral Ledge State Park (`nhcathedralledge`)
 
 **Story** (24 words): Cathedral Ledge State Park is located in New Hampshire, USA. Species found in the park include the striped maple, pitch pine, and black-capped chickadee.
@@ -77,16 +89,4 @@
 **Story** (50 words): Pawtuckaway State Park is a 5,500-acre preserve in New Hampshire, United States, named for Pawtuckaway Lake and the Pawtuckaway Mountains. It features ancient volcanic ring dikes dating from 130 to 110 million years ago and extends from the west shore of the lake to the west side of the mountains.
 
 **Why it matters** (18 words): The park lies within the Northeastern coastal forests ecoregion. Its level is managed for recreational and environmental uses.
-
-## Pillsbury State Park (`nhpillsbury`)
-
-**Story** (44 words): Pillsbury State Park is a state park located mainly in Washington and partially in Goshen, New Hampshire, in the United States. It is home to the headwaters of the Ashuelot River and contains one of the more rustic campgrounds in the state park system.
-
-**Why it matters** (11 words): Hiking trails connect the park to the 51-mile-long Monadnock-Sunapee Greenway trail.
-
-## Pisgah State Park (`nhpisgah`)
-
-**Story** (49 words): Pisgah State Park is a public recreation area located in New Hampshire, USA. It is the largest state park in New Hampshire, covering 13,300 acres with seven ponds, four highland ridges, and numerous wetlands. The park contains a complete watershed north of the Ashuelot River and an old-growth forest.
-
-**Why it matters** (17 words): The park contains a complete watershed north of the Ashuelot River and a parcel of old-growth forest.
 

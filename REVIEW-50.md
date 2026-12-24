@@ -1,5 +1,17 @@
 # REVIEW-50.md
 
+## Wister State Park (`okwister`)
+
+**Story** (23 words): Wister State Park is located in Oklahoma, USA. It is home to species such as the Canada goose, Northern Cardinal, and Eastern cottontail.
+
+**Why it matters** (17 words): The area supports various recorded species occurrences within its location, including the Eastern cottontail and Virginia buttonweed.
+
+## Finn Rock Park (`orfinnrock`)
+
+**Story** (22 words): Finn Rock Park is located in Oregon, USA. Species such as the North American beaver and mule deer have been recorded here.
+
+**Why it matters** (17 words): Recorded species at this location include the Vosnesensky Bumble Bee, which eats Red Clover and Common Snowberry.
+
 ## Gearheart Ocean State Park (`orgearheartocean`)
 
 **Story** (24 words): Gearheart Ocean State Park is located in Oregon, USA. Species found within the park include the Sitka spruce, Lodgepole Pine, Mallard, and Harbour porpoise.
@@ -77,16 +89,4 @@
 **Story** (47 words): Hickory Run State Park is a 15,990-acre Pennsylvania state park spread across the Pocono Mountains. Its most notable feature is the huge boulder field located in the northeast corner of the park. The park also contains 44 miles of trails that offer a variety of hiking experiences.
 
 **Why it matters** (32 words): The Hickory Run boulder field is the largest of its kind in the Appalachian region. Some boulders have been exposed at the near surface for about 600,000 years, surviving multiple glacial-interglacial cycles.
-
-## Laurel Ridge State Park (`palaurelridge`)
-
-**Story** (39 words): Laurel Ridge State Park is a 13,625-acre Pennsylvania state park with parcels in Cambria, Fayette, Somerset, and Westmoreland counties in the United States. Approved on July 10, 1967, the park lies on top of the Laurel Hill geologic formation.
-
-**Why it matters** (21 words): The park lies within the Appalachian mixed mesophytic forests ecoregion. Much of the 70-mile Laurel Highlands Hiking Trail travels through it.
-
-## Lehigh Gorge State Park (`palehighgorge`)
-
-**Story** (36 words): Lehigh Gorge State Park covers 4,548 acres of Pennsylvania in Luzerne and Carbon Counties. The park encompasses a gorge that stretches along the Lehigh River. The primary recreational activity at the park is white water rafting.
-
-**Why it matters** (34 words): The history of Lehigh Gorge State Park is tied into the development of anthracite coal mining and the Canal Era. Some of the land bordering the river is Pennsylvania State Game Lands Number 141.
 

@@ -1,6 +1,6 @@
 {
- "story": "The Syrian Steppe and Palmyra spans Syria, covering a region of desert, semi-desert, and steppe with stony and salty soils. The ancient city of Palmyra is located in an oasis surrounded by palms and overlooked by mountain ranges, featuring historic sites like the Great Colonnade and the Temple of Bel.",
- "matters": "This arid ecosystem provides habitat for diverse wildlife including the northern bald ibis and desert plants like Artemisia herba-alba, though the ecosystem faces threats from drought, over-grazing, and human activities.",
+ "story": "The Syrian Steppe and Palmyra is a region in Syria. Parts of the region have been referred to as Palmyrene Desert for the part around Palmyra. The city of Palmyra lies 215 km northeast of the Syrian capital, Damascus, in an oasis surrounded by palms.",
+ "matters": "The desert ecosystem is under threat from drought, over-grazing, hunting and other human activities. Some native animals no longer inhabit this area, and many plant species have died out.",
  "article": "Palmyra",
  "id": "xsyria",
  "name": "Syrian Steppe and Palmyra",
@@ -8,8 +8,8 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 7140,
-  "candidatesTokenCount": 112,
-  "totalTokenCount": 7252,
+  "candidatesTokenCount": 108,
+  "totalTokenCount": 7248,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -18,5 +18,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T08:00:27+00:00"
+ "at": "2026-12-24T09:49:54+00:00"
 }

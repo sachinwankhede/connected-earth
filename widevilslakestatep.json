@@ -1,6 +1,6 @@
 {
- "story": "Devil's Lake State Park is a state park located in the Baraboo Range in eastern Sauk County, Wisconsin, United States. Encompassing 9,217 acres, it is the largest state park in Wisconsin and is known for its quartzite bluffs along Devil's Lake.",
- "matters": "The Southern portion of the Baraboo Hills is a National Natural Landmark and one of the Last Great Places. The Baraboo Hills are also home to one of the largest contiguous hardwood forests in the Midwest.",
+ "story": "Devil's Lake State Park is a state park located in the Baraboo Range in eastern Sauk County, Wisconsin, United States. It encompasses 9,217 acres and is the largest state park in Wisconsin. The park is known for its quartzite bluffs along Devil's Lake.",
+ "matters": "The Southern portion of the Baraboo Hills is a National Natural Landmark and one of the Last Great Places. The park contains approximately eleven miles of the Ice Age Trail.",
  "article": "Devil's Lake State Park (Wisconsin)",
  "id": "widevilslakestatep",
  "name": "Devil's Lake State Park",
@@ -8,8 +8,8 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 3653,
-  "candidatesTokenCount": 115,
-  "totalTokenCount": 3768,
+  "candidatesTokenCount": 109,
+  "totalTokenCount": 3762,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -18,5 +18,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T08:00:11+00:00"
+ "at": "2026-12-24T09:49:38+00:00"
 }

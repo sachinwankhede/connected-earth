@@ -1,5 +1,17 @@
 # REVIEW-85.md
 
+## Nyungwe Forest National Park (`xrwanda`)
+
+**Story** (46 words): Nyungwe Forest National Park is located in southwestern Rwanda, covering approximately 1,019 square kilometres of rainforest, bamboo, grassland, swamps, and bogs. Established in 2004, it reaches a maximum altitude of 3,000 metres at Mount Bigugu. It is widely considered the best preserved montane rainforest in Africa.
+
+**Why it matters** (37 words): The park is a priority for conservation in Africa, containing 13 primate species and a high number of restricted-range species found only in the Albertine Rift montane forests ecoregion. It shelters colonies of chimpanzees and Angola colobus.
+
+## Farasan Islands Marine Reserve (`xsaudi`)
+
+**Story** (51 words): The Farasan Islands Marine Reserve spans 1050 km² in the southeastern Red Sea within Saudi Arabia, featuring nearly 200 coral islands and islets. It is home to the Arabian gazelle and hosts migratory birds in winter. Oceanic animals such as dugongs and sea turtles also live in the warm shallow sea.
+
+**Why it matters** (24 words): The reserve shelters vulnerable and endangered species like dugongs and green and hawksbill sea turtles, and protects the Arabian gazelle in its natural habitat.
+
 ## Djoudj National Bird Sanctuary (`xsenegal`)
 
 **Story** (42 words): Djoudj National Bird Sanctuary lies on the southeast bank of the Senegal River in Senegal. Covering an area of 16,000 hectares, it is the world's 3rd largest ornithological reserve. It provides wetland habitats for large populations of pelicans, flamingos, crocodiles, and manatees.
@@ -62,9 +74,9 @@
 
 ## Syrian Steppe and Palmyra (`xsyria`)
 
-**Story** (50 words): The Syrian Steppe and Palmyra spans Syria, covering a region of desert, semi-desert, and steppe with stony and salty soils. The ancient city of Palmyra is located in an oasis surrounded by palms and overlooked by mountain ranges, featuring historic sites like the Great Colonnade and the Temple of Bel.
+**Story** (45 words): The Syrian Steppe and Palmyra is a region in Syria. Parts of the region have been referred to as Palmyrene Desert for the part around Palmyra. The city of Palmyra lies 215 km northeast of the Syrian capital, Damascus, in an oasis surrounded by palms.
 
-**Why it matters** (30 words): This arid ecosystem provides habitat for diverse wildlife including the northern bald ibis and desert plants like Artemisia herba-alba, though the ecosystem faces threats from drought, over-grazing, and human activities.
+**Why it matters** (29 words): The desert ecosystem is under threat from drought, over-grazing, hunting and other human activities. Some native animals no longer inhabit this area, and many plant species have died out.
 
 ## Yushan National Park (`xtaiwan`)
 
@@ -74,19 +86,7 @@
 
 ## Tajik National Park (Mountains of the Pamirs) (`xtajik`)
 
-**Story** (43 words): Tajik National Park is a national park and nature reserve in eastern Tajikistan. Established in 1992 and expanded in 2001, it covers 26,116.74 square kilometres, including parts of the Pamir Mountains. The area features a mix of steppe, desert, grassland, and alpine regions.
+**Story** (44 words): Tajik National Park is a national park and nature reserve in eastern Tajikistan that includes parts of the Pamir Mountains. Established in 1992 and expanded in 2001, the park covers 26,116.74 square kilometres. It features a mix of steppe, desert, grassland and alpine regions.
 
-**Why it matters** (28 words): The park shelters species such as the snow leopard, Marco Polo sheep, and markhor. It is also part of the Fedchenko Glacier, the largest valley glacier in Eurasia.
-
-## Nino Konis Santana National Park (`xtimor`)
-
-**Story** (48 words): Nino Konis Santana National Park covers 1,236 square kilometres in Timor-Leste. Established on 15 August 2007, it is Timor-Leste's first national park and includes lowland, tropical, and monsoon forest as well as marine areas. The park is home to rare birds such as the critically endangered yellow-crested cockatoo.
-
-**Why it matters** (37 words): It links important bird areas and includes part of the Coral Triangle, an underwater area containing great diversity of coral and coral reef fish. The park protects both nature and culture as a single unit for conservation.
-
-## Fazao-Malfakassa National Park (`xtogo`)
-
-**Story** (51 words): Fazao-Malfakassa National Park is the largest of three national parks in Togo, situated between the Kara Region and Centrale Region. Established in 1975, the park was formed by the merger of two reserve forests created in 1951, namely Fazao and Malfakassa. The park features rocky hills, savanna woodland, and gallery forest.
-
-**Why it matters** (38 words): The park forms part of the border with Ghana and supports significant bird populations, earning designation as an Important Bird Area. It also serves as one of two sites in Togo for monitoring the illegal killing of elephants.
+**Why it matters** (24 words): Species known to live in the national park include the brown bear, snow leopard, wolves, markhor, Marco Polo sheep, brown-headed gulls and bar-headed geese.
 
