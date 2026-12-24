@@ -1,5 +1,17 @@
 # REVIEW-26.md
 
+## Hopkinton State Park (`mahopkinton`)
+
+**Story** (39 words): Hopkinton State Park is a Massachusetts state park located in the towns of Hopkinton and Ashland. The park was created in 1947 after the Hopkinton Reservoir was removed from service as a water source for the Greater Boston area.
+
+**Why it matters** (19 words): The park features a dam and spillway that were listed on the National Register of Historic Places in 1990.
+
+## Horseneck Beach State Reservation (`mahorseneckbeachst`)
+
+**Story** (28 words): Horseneck Beach State Reservation covers more than 800 acres on the Atlantic Ocean in Massachusetts. It features a peninsula with barrier beach, marshland, and a protected estuary habitat.
+
+**Why it matters** (14 words): The reservation includes Gooseberry Neck, which is a barrier island connected by a causeway.
+
 ## J. A. Skinner State Park (`majaskinner`)
 
 **Story** (46 words): Joseph Allen Skinner State Park is a public recreation area located in the Connecticut River Valley of western Massachusetts. The state park surrounds Mount Holyoke, the westernmost peak of the Mount Holyoke Range. At the summit stands the historic Prospect House hotel, which opened in 1851.
@@ -72,21 +84,9 @@
 
 **Why it matters** (22 words): The section of the Midstate Trail traversing the summit of the mountain is one of the only remaining old-growth forests in Massachusetts.
 
-## Wells State Park (`mawells`)
-
-**Story** (22 words): Wells State Park is located in Massachusetts, USA, and refers to Wells State Park in Massachusetts and Wells State Park in Michigan.
-
-**Why it matters** (17 words): It is associated with species occurrence records from GBIF within about 1.5 km of the park location.
-
 ## Wompatuck State Park (`mawompatuck`)
 
 **Story** (34 words): Wompatuck State Park is located in Massachusetts, in the United States. It is a public recreation area of about 3,500 acres in size and is noted for free spring water at Mt. Blue Spring.
 
 **Why it matters** (21 words): The park is managed by the Massachusetts Department of Conservation and Recreation which protects forests of the northeastern coastal forests ecoregion.
-
-## Calvert Cliffs State Park (`mdcalvertcliffssp`)
-
-**Story** (48 words): Calvert Cliffs State Park is a Maryland state park in Lusby, Calvert County, Maryland, known for the abundance of mainly Middle Miocene fossils found on the shoreline. It protects a portion of cliffs extending along the Chesapeake Bay. The park features marked hiking trails and a sandy beach.
-
-**Why it matters** (33 words): The park provides accessible strata that document a minor mass extinction event known as the Middle Miocene disruption. It is rich in biodiversity and is home to numerous species of plants and animals.
 

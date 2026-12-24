@@ -84,9 +84,9 @@
 
 **Why it matters** (38 words): The park is an important archaeological site preserving ancient Native American burial mounds, a ceremonial plaza, and Georgia's oldest great temple mound. Designated as a National Historic Landmark in 1964, it protects significant pieces of North American history.
 
-## Mistletoe State Park (`gamistletoe`)
+## Little Ocmulgee State Park (`galittleocmulgee`)
 
-**Story** (31 words): Mistletoe State Park is a 1,972 acre Georgia state park located northwest of Augusta, Georgia on the southern shore of Lake Strom Thurmond. The park gets its name from Mistletoe Corners.
+**Story** (44 words): Little Ocmulgee State Park is a 1,360-acre Georgia state park located in the USA, north of McRae-Helena. Part of the park was initially built by the Civilian Conservation Corps during the Great Depression around a natural diversion of the Little Ocmulgee into a lake.
 
-**Why it matters** (18 words): Its strategic location on the lake makes it one of the finest bass fishing spots in the nation.
+**Why it matters** (27 words): The park includes the Oak Ridge Trail, allowing visitors to see native wildlife and plants, and features a lake with a beach surrounded by fine white sand.
 

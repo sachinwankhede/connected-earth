@@ -1,5 +1,11 @@
 # REVIEW-66.md
 
+## Rice Lake National Wildlife Refuge (`usricelakenationalwildli`)
+
+**Story** (52 words): Rice Lake National Wildlife Refuge is located in Aitkin County in east central Minnesota, five miles south of the community of McGregor. Established in 1935, it includes a shallow, 3,600-acre wild rice-producing lake. The refuge is also known for a population of native bigmouth buffalo that migrate to Rice Lake each spring.
+
+**Why it matters** (30 words): It has been designated as a Globally Important Bird Area by the American Bird Conservancy because the lake and its wild rice serve as a food source for migrating waterfowl.
+
 ## Rocky Mountain Arsenal National Wildlife Refuge (`usrockymountainarsenalna`)
 
 **Story** (36 words): The Rocky Mountain Arsenal National Wildlife Refuge is located in Colorado, United States. More than 330 species of wildlife inhabit the refuge, including raptors, deer, raccoons, coyotes, white pelicans, black-footed ferrets, black-tailed prairie dogs, and bison.
@@ -83,10 +89,4 @@
 **Story** (58 words): Shawnee National Forest is a United States National Forest located in the Shawnee Hills of Southern Illinois, United States. It consists of approximately 498,615 acres of federally managed lands and is the single largest publicly owned body of land in Illinois. President Franklin D. Roosevelt declared these purchase units to be the Shawnee National Forest in September 1939.
 
 **Why it matters** (32 words): The forest is home to many hardwood trees and other plant and animal species characteristic of the region. Its 2006 Forest Plan is designed to maintain and enhance the forest's unique biodiversity.
-
-## Sheldon National Wildlife Refuge (`ussheldonnationalwildlif`)
-
-**Story** (44 words): The Sheldon National Wildlife Refuge is a 573,504-acre national wildlife refuge on the northern border of the U.S. state of Nevada, with a very small part extending northward into Oregon. Established in 1931, it features volcanic terrain and hosts free-range fauna including the pronghorn.
-
-**Why it matters** (34 words): The refuge protects a rare intact sagebrush steppe ecosystem in the Great Basin. It was originally set aside to provide a habitat for the pronghorn and to serve as an inviolate migratory bird sanctuary.
 

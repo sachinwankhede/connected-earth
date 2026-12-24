@@ -1,5 +1,17 @@
 # REVIEW-21.md
 
+## McCormick's Creek State Park (`inmccormickscreek`)
+
+**Story** (34 words): McCormick's Creek State Park is located in Indiana, USA, and is the oldest state park in the U.S. state of Indiana. It features McCormick's Creek Falls, a canyon, a small cave, and sinkhole formations.
+
+**Why it matters** (16 words): The park includes the Wolf Cave Nature Preserve and features towering stands of second-growth Midwestern hardwoods.
+
+## Mitchell Sinkhole Plain Nature Preserve (`inmitchellsinkhole`)
+
+**Story** (22 words): Mitchell Sinkhole Plain Nature Preserve is located in Indiana, USA. It is home to species such as chinkapinoak, tuliptree, jewelweed, and groundhog.
+
+**Why it matters** (12 words): The park's recorded species include chinkapinoak, tuliptree, jewelweed, Arrow-wood, americanhazeln, and virginianjunip.
+
 ## Mounds State Park (`inmounds`)
 
 **Story** (38 words): Mounds State Park is a state park near Anderson, Indiana featuring Native American heritage, and ten ceremonial mounds built by the prehistoric Adena culture. Archaeological surveys have shown that people have used the land for about 10,000 years.
@@ -77,16 +89,4 @@
 **Story** (39 words): Crawford State Park is located in Kansas, United States. The 500-acre park resides on a 150-acre lake built by the Civilian Conservation Corps in the 1930s. Located on the edge of the Ozarks, the park features numerous redbud trees.
 
 **Why it matters** (27 words): Crawford State Park is known as a fishing destination for channel catfish, crappie, and striped bass. An interpretive trail connects the park with the Farlington Fish Hatchery.
-
-## El Dorado State Park (`kseldorado`)
-
-**Story** (39 words): El Dorado State Park is located in Butler County, Kansas, United States, just north of El Dorado. The park sits in the scenic Flint Hills along the eastern and western shores of El Dorado Reservoir and contains 1,100 campsites.
-
-**Why it matters** (20 words): Crappie, largemouth bass, walleye, channel catfish, and flathead fishing are good in the area, offering visitors a range of choices.
-
-## Elk City State Park (`kselkcity`)
-
-**Story** (48 words): Elk City State Park is located in Montgomery County, Kansas, United States, west of Independence. The 857-acre park is adjacent to the Elk City Reservoir and the Elk City Wildlife Area. Visitors can hike trails such as the Green Thumb Nature Trail and the Table Mound Hiking Trail.
-
-**Why it matters** (30 words): The park is adjacent to the 4,500-acre Elk City Reservoir and the 12,000-acre Elk City Wildlife Area. The wildlife area offers a chance to view white-tailed deer and other animals.
 

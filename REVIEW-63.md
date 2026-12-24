@@ -1,5 +1,11 @@
 # REVIEW-63.md
 
+## Klamath Marsh National Wildlife Refuge (`usklamathmarshnationalwi`)
+
+**Story** (41 words): Klamath Marsh National Wildlife Refuge is located in Oregon, USA, and was established in 1958. Originally designated as Klamath Forest National Wildlife Refuge, it primarily consists of 40,000 acres. During summer months, visitors can canoe in Wocus Bay for wildlife observation.
+
+**Why it matters** (32 words): This large natural marsh provides important nesting, feeding, and resting habitat for waterfowl, while surrounding meadowlands and pine forests support diverse wildlife including sandhill cranes, great gray owls, and Rocky Mountain elk.
+
 ## Kofa National Wildlife Refuge (`uskofanationalwildlifere`)
 
 **Story** (46 words): The Kofa National Wildlife Refuge is located in Arizona in the southwestern United States. Established in 1939, it encompasses over 665,400 acres of the Yuma Desert region of the Sonoran Desert. The rugged area features the Kofa Mountains and provides a home for desert bighorn sheep.
@@ -83,10 +89,4 @@
 **Story** (28 words): The Manistee National Forest is located in northwest lower Michigan and covers 540,187 acres. It features sandy terrain covered with trees, numerous lakes, and frontage on Lake Michigan.
 
 **Why it matters** (20 words): It provides habitat for fish and wildlife while offering resources for local industry such as timber, minerals, and energy production.
-
-## Mark Twain National Forest (`usmarktwainnationalfores`)
-
-**Story** (46 words): Mark Twain National Forest spans 29 counties in the southern half of Missouri and was established on September 11, 1939. President Franklin D. Roosevelt signed it into existence after extensive logging disappeared by the 1920s. It features Greer Spring, the largest spring on National Forest land.
-
-**Why it matters** (31 words): The forest represents 11% of all forested land in Missouri and is mostly within the Ozarks, an ancient landscape featuring large permanent springs, caves, rocky barren glades, and old volcanic mountains.
 

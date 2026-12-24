@@ -1,5 +1,17 @@
 # REVIEW-55.md
 
+## Edgar Evins State Park (`tnedgarevins`)
+
+**Story** (30 words): Edgar Evins State Park is a state park in DeKalb County, Tennessee, in the southeastern United States. The park consists of 6,300 acres along the shores of Center Hill Lake.
+
+**Why it matters** (17 words): Most of the park is coated in a second-growth hardwood forest typical of the Eastern Highland Rim.
+
+## Fort Pillow State Historic Park (`tnfortpillow`)
+
+**Story** (46 words): Fort Pillow State Historic Park is located in western Tennessee in Lauderdale County on the Chickasaw Bluffs overlooking the Mississippi River. The 1,642 acre park preserves the American Civil War site of the Battle of Fort Pillow and features historic earthworks, a museum, and interpretive sites.
+
+**Why it matters** (31 words): The earthworks are rich in historic and archaeological significance and were added to the National Register of Historic Places in 1973, later being designated as a National Historic Landmark in 1974.
+
 ## Frozen Head State Park (`tnfrozenhead`)
 
 **Story** (36 words): Frozen Head State Park and Natural Area is located in Morgan County, Tennessee, in the southeastern United States. The park consists of approximately 24,000 acres, and its namesake mountain is the highest peak at 3,324 feet.
@@ -24,17 +36,11 @@
 
 **Why it matters** (25 words): The entire course is heavily wooded and features an abundance of wildlife. Common game fish in the lakes include crappie, channel catfish, bluegill and shellcracker.
 
-## Natchez Trace State Park (`tnnatcheztrace`)
-
-**Story** (56 words): Natchez Trace State Park is located in western Tennessee, in the United States, in Carroll, Henderson, and Benton counties. It covers more than 48,000 acres and was built during the New Deal on land bought from residents who could no longer farm due to erosion. The park features wilderness trails, camping, horseback riding, and waterfront activities.
-
-**Why it matters** (36 words): The park was named for the historic Natchez Trace woodland path, an important wilderness trail during the late 18th and early 19th centuries. A western spur of the trace ran through part of the modern-day park.
-
 ## Nathan Bedford Forrest State Park (`tnnathanbedfordfor`)
 
-**Story** (47 words): Nathan Bedford Forrest State Park is situated on the western shore of the Kentucky Lake impoundment of the Tennessee River in Benton County, Tennessee. Established in 1929, the park consists of 2,587 acres. It features Pilot Knob, which is one of the highest points in West Tennessee.
+**Story** (52 words): Nathan Bedford Forrest State Park is situated on the western shore of the Kentucky Lake impoundment of the Tennessee River in Benton County, Tennessee, in the southeastern United States. Established in 1929, the park consists of 2,587 acres. It features Pilot Knob, which is one of the highest points in West Tennessee.
 
-**Why it matters** (33 words): The park encompasses part of the operational area of the 1864 Battle of Johnsonville and features Pilot Knob, which offers a direct line of fire into the historical Federal fortifications across the river.
+**Why it matters** (30 words): The park encompasses part of the operational area of the 1864 Battle of Johnsonville. It also contains the Tennessee River Folklife Center, which interprets life in the lower Tennessee Valley.
 
 ## Norris Dam State Park (`tnnorrisdam`)
 
@@ -83,10 +89,4 @@
 **Story** (45 words): Tims Ford State Park is a state park in Franklin County, in the U.S. state of Tennessee, covering 3,546 acres on the north shore of Tims Ford Lake. It opened in 1978 with 478 acres and features steep terrain located in the Highland Rim province.
 
 **Why it matters** (31 words): The park takes its name from Tims Ford Lake, which was formed by a hydroelectric dam over the Elk River. It is managed by the Tennessee Department of Environment and Conservation.
-
-## Bastrop State Park (`txbastrop`)
-
-**Story** (33 words): Bastrop State Park is a state park located in Bastrop County, Texas, United States. Established in 1933, it covers 2,054 acres and is notable for its stands of loblolly pines and historic buildings.
-
-**Why it matters** (23 words): The park preserves stands of loblolly pines and is a certified site of the El Camino Real de los Tejas National Historic Trail.
 

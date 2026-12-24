@@ -14,15 +14,21 @@
 
 ## Beaver Lake State Park (`ndbeaverlake`)
 
-**Story** (50 words): Beaver Lake State Park is a public recreation area occupying 273 acres of land on the western shore of Beaver Lake in Logan County, North Dakota. The park was created to honor early settlers who lived on the shores of the lake, with dedication ceremonies taking place in July 1932.
+**Story** (50 words): Beaver Lake State Park is a public recreation area located in Logan County, North Dakota. Dedicated in July 1932, the state park occupies 273 acres of land on the western shore of Beaver Lake. Local residents promoted its creation to honor the early settlers who lived on the lake's shores.
 
-**Why it matters** (26 words): The park honors the early settlers who lived on the shores of Beaver Lake and preserves land for public recreation including hiking, boating, swimming, and fishing.
+**Why it matters** (36 words): The park was established to honor early settlers who lived on the shores of Beaver Lake. Its history is tied to local residents and laborers who created roads, paths, an earthen dock, and a picnic area.
 
 ## Cross Ranch State Park (`ndcrossranch`)
 
 **Story** (49 words): Cross Ranch State Park is a public recreation area covering 569 acres on the west bank of the Missouri River in Oliver County, North Dakota. The state park and nature preserve provide 16 miles of trails for hiking and cross-country skiing, and offer kayaking, canoeing, cabins, yurts, and campsites.
 
 **Why it matters** (40 words): The Nature Conservancy's Cross Ranch Nature Preserve lies adjacent to the state park and features a roaming herd of more than 200 adult bison. The land was part of an 11,000-acre ranch owned in the late 1800s by A.G. Gaines.
+
+## Fort Abraham Lincoln State Park (`ndfortabrahamlinco`)
+
+**Story** (58 words): Fort Abraham Lincoln State Park is a North Dakota state park located 7 miles south of Mandan, United States. The park is home to the replica Mandan On-A-Slant Indian Village and reconstructed military buildings including the Custer House. In 1907, President Theodore Roosevelt signed the deed to the original fort's land over to the state as a park.
+
+**Why it matters** (30 words): The Mandan Indian tribe established a village at the confluence of the Missouri and Heart Rivers in about 1575, building earth lodges and thriving by hunting bison and growing crops.
 
 ## Fort Ransom State Park (`ndfortransom`)
 
@@ -83,10 +89,4 @@
 **Story** (35 words): Eugene T. Mahoney State Park is a public recreation area located on the Platte River in Nebraska, USA, near Ashland. Opened in 1991, the park features a 70-foot observation tower overlooking the Platte River Valley.
 
 **Why it matters** (19 words): The park provides habitat and feeding interactions for species such as the Northern Cardinal, American Robin, and Eastern cottontail.
-
-## Indian Cave State Park (`neindiancave`)
-
-**Story** (45 words): Indian Cave State Park is a public recreation and historic preservation area covering nearly 3,400 acres along the Missouri River in southeast Nebraska. The state park preserves a cave with prehistoric petroglyphs as well as the partially reconstructed village of St. Deroin established in 1853.
-
-**Why it matters** (28 words): The state park preserves a cave with prehistoric petroglyphs that are believed to be several thousand years old. It also includes part of the former Nemaha Half-Breed Reservation.
 

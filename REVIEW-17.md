@@ -1,5 +1,11 @@
 # REVIEW-17.md
 
+## Lake Wapello State Park (`ialakewapello`)
+
+**Story** (34 words): Lake Wapello State Park is a state park located in Davis County in the U.S. state of Iowa, west of the town of Drakesville. It contains Lake Wapello, which is a 289-acre natural lake.
+
+**Why it matters** (17 words): The park focuses on recreational use of Lake Wapello and supports swimming, boating, fishing, camping, and hiking.
+
 ## Ledges State Park (`ialedges`)
 
 **Story** (44 words): Ledges State Park is located in Boone County, Iowa, United States, designated in 1924 as one of the first state parks. It features a sandstone gorge carved by Pea's Creek, a tributary of the Des Moines River, with bluffs up to 100 feet high.
@@ -83,10 +89,4 @@
 **Story** (39 words): Farragut State Park is a public recreation area in northern Idaho at the southern tip of Lake Pend Oreille in the Coeur d'Alene Mountains. The 4,000-acre state park was formerly the Farragut Naval Training Station during World War II.
 
 **Why it matters** (20 words): The residential animals of this state park include bass, trout, white-tailed deer, moose, elk, mountain goat, cougar, and black bear.
-
-## Glade Creek State Park (`idgladecreek`)
-
-**Story** (29 words): Glade Creek State Park is located in Idaho, USA. The species recorded here include dwarf red whortleberry, bearberry honeysuckle, bog bilberry, scrub pine, Engelmann spruce, and Cascade mountain ash.
-
-**Why it matters** (28 words): The park provides a habitat for various animals such as the pinesiskin, American red squirrel, Common Raven, American robin, red-breasted nuthatch, ruby-crowned kinglet, yellow-rumped warbler, and red fox.
 

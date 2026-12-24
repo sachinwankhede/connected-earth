@@ -1,5 +1,11 @@
 # REVIEW-56.md
 
+## Bastrop State Park (`txbastrop`)
+
+**Story** (33 words): Bastrop State Park is a state park located in Bastrop County, Texas, United States. Established in 1933, it covers 2,054 acres and is notable for its stands of loblolly pines and historic buildings.
+
+**Why it matters** (23 words): The park preserves stands of loblolly pines and is a certified site of the El Camino Real de los Tejas National Historic Trail.
+
 ## Big Bend Ranch State Park (`txbigbendranch`)
 
 **Story** (58 words): Big Bend Ranch State Park is located on the Rio Grande in Brewster and Presidio counties, Texas, United States. It is a 311,000-acre state park and the largest state park in Texas, offering a rugged, remote, and scenic wilderness. The area contains Native American rock art sites with a history of indigenous presence dating back thousands of years.
@@ -83,10 +89,4 @@
 **Story** (36 words): Palo Duro Canyon State Park is a state park located in Texas, United States. Opened in 1934, the park covers 28,000 acres. Two threatened species live here: the Palo Duro mouse and the Texas horned lizard.
 
 **Why it matters** (19 words): Two threatened species, the Palo Duro mouse and the Texas horned lizard, live in Palo Duro Canyon State Park.
-
-## Palo Pinto Mountains State Park (`txpalopintomountai`)
-
-**Story** (35 words): Palo Pinto Mountains State Park is a 4,871-acre state park in Palo Pinto and Stephens County, Texas, near the City of Strawn. It surrounds Tucker Lake and is located in the Western Cross Timbers Ecoregion.
-
-**Why it matters** (28 words): The park is home to a variety of animals, including the endangered golden-cheeked warbler, and it surrounds Tucker Lake, which provides drinking water for the town of Strawn.
 

@@ -1,5 +1,11 @@
 # REVIEW-38.md
 
+## Hell Creek Recreation Area (`mthellcreek`)
+
+**Story** (36 words): Hell Creek Recreation Area has Bortle scale class 1 skies with low light pollution. Occupying 337 acres on the south side of Fort Peck Lake in Montana, USA, it sits twenty miles due north of Jordan.
+
+**Why it matters** (21 words): The public recreation area provides a habitat where species such as the mule deer, Canada goose, and American Robin are recorded.
+
 ## Lewis and Clark Caverns State Park (`mtlewisandclarkcav`)
 
 **Story** (41 words): Lewis and Clark Caverns State Park covers 3,000 acres in Jefferson County, Montana. The public recreation and nature preservation area features limestone caverns that were dissolved by slightly acidic groundwater. These caves are home to roosting females of western big-eared bats.
@@ -53,12 +59,6 @@
 **Story** (47 words): Rosebud Battlefield State Park is located in Big Horn County, Montana, preserving a large portion of the battlefield of the Battle of the Rosebud fought on June 17, 1876. The National Historic Landmark sits in a rural setting of rolling prairie and ridges where Rosebud Creek meanders.
 
 **Why it matters** (30 words): The site preserves a turning point in the Great Sioux War of 1876 and is also known by the Northern Cheyenne name The Battle Where the Girl Saved Her Brother.
-
-## Smith River State Park (`mtsmithriver`)
-
-**Story** (50 words): Smith River State Park is located in Montana in the United States. The park consists of the state-owned Smith River, a put-in access point called Camp Baker, boat camps on the shore, and an Eden Bridge take-out point. The Smith River is a 110-mile long river with spectacular mountain scenery.
-
-**Why it matters** (28 words): The park protects the Smith River corridor through management agreements with government agencies and private landowners. The state implements a wild trout fishery management plan for the river.
 
 ## Bushy Lake State Natural Area (`ncbushylake`)
 

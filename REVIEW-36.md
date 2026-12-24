@@ -1,5 +1,11 @@
 # REVIEW-36.md
 
+## Trail of Tears State Park (`motrailoftears`)
+
+**Story** (35 words): Trail of Tears State Park stands as a memorial in Cape Girardeau County, Missouri. It covers 3,415 acres bordering the Mississippi River. The state park features exhibits about the Trail of Tears and local wildlife.
+
+**Why it matters** (24 words): The state park serves as a public recreation area and memorial to those Cherokee Native Americans who died on the Cherokee Trail of Tears.
+
 ## Wakonda State Park (`mowakonda`)
 
 **Story** (34 words): Wakonda State Park is a public recreation area covering 1,054 acres near La Grange in Lewis County, Missouri. Established in 1960, the park features water recreation on six small lakes created by open-pit mining.
@@ -83,10 +89,4 @@
 **Story** (35 words): Leroy Percy State Park is located in Mississippi, USA, west of Hollandale. It is the state's oldest state park, and construction began in 1934. Its natural beauty includes cypress trees, ancient oaks, and artesian springs.
 
 **Why it matters** (17 words): Alligators can be viewed in Alligator Lake. Visitors can enjoy boating, fishing, hunting, and a nature trail.
-
-## Natchez State Park (`msnatchez`)
-
-**Story** (30 words): Natchez State Park is a public recreation area located in the U.S. state of Mississippi. The park features Natchez Lake, where the state record largemouth bass was caught in 1992.
-
-**Why it matters** (19 words): The park provides a habitat for various animals and plants, including white-tailed deer, tufted titmouse, sweetgum, and water oak.
 

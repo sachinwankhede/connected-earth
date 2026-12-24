@@ -1,5 +1,17 @@
 # REVIEW-23.md
 
+## Carter Caves State Resort Park (`kycartercavesstate`)
+
+**Story** (39 words): Carter Caves State Resort Park is located in Carter County, Kentucky, United States, along Tygarts Creek. It is formed by Carter Caves and nearby Cascade Caves, and features a 45-acre lake along with numerous natural bridges and hiking trails.
+
+**Why it matters** (26 words): Bat Cave and Cascade Caverns State Nature Preserves were dedicated within the park for the protection of the endangered Indiana bat, mountain maple, and Canada yew.
+
+## Cumberland Falls State Resort Park (`kycumberlandfallss`)
+
+**Story** (48 words): Cumberland Falls State Resort Park is located in Kentucky, USA, just southwest of Corbin, and is contained entirely within the Daniel Boone National Forest. The park encompasses 1,657 acres and features the 68-foot-tall Cumberland Falls, where a moonbow can frequently be seen on nights with a full moon.
+
+**Why it matters** (39 words): The park is contained entirely within the Daniel Boone National Forest, and the forest in the park is a dedicated State Nature Preserve. The section of the Cumberland River that includes the falls was designated a Kentucky Wild River.
+
 ## Dale Hollow Lake State Park (`kydalehollowlakest`)
 
 **Story** (38 words): Dale Hollow Lake State Park is located in Kentucky, USA, on the Frogue Peninsula on the northern shore of Dale Hollow Reservoir in Clinton and Cumberland counties. The park comprises 3,400 acres, and the lake comprises 27,600 acres.
@@ -77,16 +89,4 @@
 **Story** (39 words): Yatesville Lake State Park in Kentucky occupies a peninsula on Yatesville Lake, an impoundment of Blaine Creek in the eastern part of the commonwealth. The park features an 18-hole golf course, boating, fishing and swimming, campsites, and hiking trails.
 
 **Why it matters** (22 words): Yatesville Lake covers 2,300 acres and has three islands. Animals like the Northern Cardinal and Eastern black kingsnake live in the area.
-
-## Bayou Segnette State Park (`labayousegnette`)
-
-**Story** (45 words): Bayou Segnette State Park is located in Louisiana, USA, in Westwego, Jefferson Parish, southwest of New Orleans, on the west bank of the Mississippi River. Not far from the urban center of New Orleans, it features access to two types of wetlands, swamp and marsh.
-
-**Why it matters** (22 words): Saltwater intrusion coming into the canals from the Gulf of Mexico created the marsh, forming a remarkable habitat for plant and wildlife.
-
-## Big Cypress State Park (`labigcypress`)
-
-**Story** (22 words): Big Cypress State Park is located in Louisiana, USA. It features species such as the northern cardinal, Carolina chickadee, and American crow.
-
-**Why it matters** (14 words): It shelters a variety of local plant and animal species recorded within its area.
 

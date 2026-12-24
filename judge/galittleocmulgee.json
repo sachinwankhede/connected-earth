@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source document and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Little Ocmulgee State Park is a 1,360-acre Georgia state park located in the USA, north of McRae-Helena. Part of the park was initially built by the Civilian Conservation Corps during the Great Depression around a natural diversion of the Little Ocmulgee into a lake.",
+ "matters": "The park includes the Oak Ridge Trail, allowing visitors to see native wildlife and plants, and features a lake with a beach surrounded by fine white sand.",
+ "id": "galittleocmulgee",
+ "name": "Little Ocmulgee State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1680,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 1726,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1680
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T12:36:24+00:00"
+}

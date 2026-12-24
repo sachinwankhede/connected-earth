@@ -1,5 +1,11 @@
 # REVIEW-74.md
 
+## Wallace Falls State Park (`wawallacefalls`)
+
+**Story** (31 words): Wallace Falls State Park is located in Washington, USA, along the Wallace River in Snohomish County. It encompasses 1,380 acres and features three waterfalls, three backcountry lakes, and old-growth coniferous forests.
+
+**Why it matters** (19 words): The public recreation area protects old-growth coniferous forests and river habitats on the west side of the Cascade Mountains.
+
 ## Cocos Island National Park (`whcocos`)
 
 **Story** (51 words): Cocos Island is a volcanic island in the Pacific Ocean administered by Costa Rica. It has an area of approximately 23.85 square kilometers and has been designated a Costa Rican National Park since 1978. Surrounded by deep waters, the island is known for its populations of hammerhead sharks, rays, and dolphins.
@@ -83,10 +89,4 @@
 **Story** (54 words): Sarek National Park is located in the Jokkmokk Municipality, Lapland in northern Sweden, and was established in 1909. The park covers an area of 1,977 square kilometres and is among the oldest national parks in Europe. It is the most mountainous region in Sweden, featuring about 100 glaciers and six peaks over 2,000 metres.
 
 **Why it matters** (39 words): The park is adjacent to Padjelanta and Stora Sjöfallet national parks, forming a combined protected area of approximately 5,500 square kilometres. It also provides a remote alpine habitat for various arctic and mountain species such as reindeer and wolverines.
-
-## Lord Howe Island Group (`whlordhowe`)
-
-**Story** (57 words): Lord Howe Island is an irregularly crescent-shaped volcanic remnant in the Tasman Sea, part of New South Wales, Australia. The island is about 10 km long with an area of 14.55 square kilometers and is home to forested hills rising to Mount Gower. The Lord Howe Island Group comprises 28 islands, islets, and rocks, including Ball's Pyramid.
-
-**Why it matters** (40 words): The Lord Howe Island Group is a World Heritage Site with untouched forest and the world's southernmost barrier coral reef. It shelters unique plants and animals found nowhere else in the world, including the endangered and flightless Lord Howe woodhen.
 

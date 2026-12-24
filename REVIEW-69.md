@@ -1,5 +1,11 @@
 # REVIEW-69.md
 
+## Dead Horse Point State Park (`utdeadhorsepoint`)
+
+**Story** (42 words): Dead Horse Point State Park is located in San Juan County, Utah in the United States, featuring a dramatic overlook of the Colorado River and Canyonlands National Park. Opening to the public in 1959, the park covers 5,362 acres of high desert.
+
+**Why it matters** (30 words): The plants and animals of the park have adapted to a land of scarce water and extreme temperatures, growing slowly and featuring small leaves with waxy coatings to reduce evaporation.
+
 ## Deer Creek State Park (`utdeercreek`)
 
 **Story** (44 words): Deer Creek State Park features the large Deer Creek Dam and Reservoir in western Wasatch County, Utah, United States. Established as a state park in 1971, the 3,260-acre park is located near the town of Charleston in the southwest corner of the Heber Valley.
@@ -80,13 +86,7 @@
 
 ## Starvation State Park (`utstarvation`)
 
-**Story** (36 words): Fred Hayes State Park at Starvation is a state park in Duchesne County, Utah, United States, featuring the Starvation Reservoir. Established in 1972, it features a scenic high-desert landscape and is popular for fishing and boating.
+**Story** (48 words): Fred Hayes State Park at Starvation is a state park in Duchesne County, Utah, United States, featuring the Starvation Reservoir. Established in 1972, it is known for its scenic high-desert landscape and diverse fishery. Animals found in the area include the North American beaver and the gray fox.
 
-**Why it matters** (23 words): The reservoir is fed by the Strawberry River in the Uinta Basin, and is part of the Central Utah Project – Bonneville Unit.
-
-## Willard Bay State Park (`utwillardbay`)
-
-**Story** (37 words): Willard Bay State Park is located on the eastern shore of Willard Bay in Utah, USA. The man-made freshwater reservoir was completed in 1964 and covers 9,900 acres. The area features cottonwood and other high desert trees.
-
-**Why it matters** (30 words): In winter, the area serves as a wildlife area for watching nesting eagles. Fish in Willard Bay include black crappie, walleye, wiper, smallmouth bass, channel catfish, bluegill, and gizzard shad.
+**Why it matters** (23 words): The reservoir is fed by the Strawberry River in the Uinta Basin and is part of the Central Utah Project – Bonneville Unit.
 

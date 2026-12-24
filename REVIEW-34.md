@@ -36,11 +36,17 @@
 
 **Why it matters** (25 words): The rare pale green orchid can be found in the natural area, which also features pin oak, swamp white oak, bur oak, and silver maple.
 
-## Lake Wappappello State Park (`molakewappappello`)
+## Lake of The Ozarks State Park (`molakeoftheozarks`)
 
-**Story** (28 words): Lake Wappappello State Park is located in Missouri, USA. The division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
+**Story** (38 words): Lake of The Ozarks State Park is located in Missouri, USA. It is part of the state parks and state historic sites in Missouri administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
 **Why it matters** (28 words): In the U.S. state of Missouri both state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
+
+## Lake Wappappello State Park (`molakewappappello`)
+
+**Story** (21 words): Lake Wappappello State Park is located in Missouri, USA. Species found near the park include the whitetaileddee and the Turkey Vulture.
+
+**Why it matters** (28 words): The park is one of the state parks and state historic sites in Missouri administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
 ## Lewis and Clark State Park (`molewisandclark`)
 
@@ -83,10 +89,4 @@
 **Story** (38 words): The Ozark Cavefish National Wildlife Refuge is a 40-acre National Wildlife Refuge located in Lawrence County, Missouri, west of Springfield. The United States Fish and Wildlife Service acquired the land in 1991 to protect the endangered Ozark cavefish.
 
 **Why it matters** (19 words): The refuge is home to the endangered Ozark cavefish, and Turnback Cave provides habitat for the endangered gray bat.
-
-## Pershing State Park (`mopershing`)
-
-**Story** (48 words): Pershing State Park is a public recreation area covering more than 5,000 acres in Linn County, Missouri, USA. The state park features meandering Locust Creek with its wet prairie, marshes, and bottomland forests, and it includes two burial mounds estimated to be between 1,000 and 2,000 years old.
-
-**Why it matters** (30 words): The trail area has been designated an Important Bird Area by the National Audubon Society, and the Locust Creek Riparian Trail links the park to the Fountain Grove Conservation Area.
 

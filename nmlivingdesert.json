@@ -1,21 +1,22 @@
 {
- "story": "Living Desert State Park is located in New Mexico, USA. It is home to various species such as the vine-cactus, cowtongue cactus, and white-tailed deer.",
- "matters": "The park shelters diverse species including the turkey vulture and bobcat, forming a local ecosystem within New Mexico.",
+ "story": "The Living Desert Zoo and Gardens State Park is located in New Mexico, USA, overlooking the north edge of Carlsbad and the Pecos River. It originated in 1967 with land donations and displays plants and animals of the Chihuahuan Desert in their native habitats.",
+ "matters": "The zoo and botanical garden displays native animal species and hundreds of cacti and succulents from around the world in their native habitats.",
+ "article": "Living Desert Zoo and Gardens State Park",
  "id": "nmlivingdesert",
  "name": "Living Desert State Park",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 2720,
-  "candidatesTokenCount": 67,
-  "totalTokenCount": 2787,
+  "promptTokenCount": 3597,
+  "candidatesTokenCount": 95,
+  "totalTokenCount": 3692,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 2720
+    "tokenCount": 3597
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-11T21:33:03+00:00"
+ "at": "2026-12-24T12:28:50+00:00"
 }

@@ -1,5 +1,17 @@
 # REVIEW-47.md
 
+## Clarence Fahnestock Memorial State Park (`nyclarencefahnesto`)
+
+**Story** (44 words): Clarence Fahnestock Memorial State Park is a state park located in Putnam and Dutchess counties, New York. Created in 1929 through a donation by Dr. Ernest Fahnestock, the park covers 15,638 acres. It features hiking trails, a beach on Canopus Lake, and fishing ponds.
+
+**Why it matters** (25 words): The park's forests form part of the Northeastern coastal forests ecoregion. During the winter season, part of the area functions as the Fahnestock Winter Park.
+
+## Gilgo State Park (`nygilgo`)
+
+**Story** (35 words): Gilgo State Park is a 1,223-acre undeveloped state park located on Jones Beach Island, a barrier island off the southern shore of Long Island, New York. It features waterfront access, tranquility, shore scenery, and surfing.
+
+**Why it matters** (20 words): The park serves as a wildlife reserve, aiming to preserve habitat for the piping plover and the sea beach amaranth.
+
 ## Goosepond Mountain State Park (`nygoosepondmountai`)
 
 **Story** (44 words): Goosepond Mountain State Park is an undeveloped state park covering 1,706-acre in Orange County, New York, within the Town of Chester. It is administered by the Palisades Interstate Park Commission and is available for passive recreation such as hiking, horseback riding, and bird watching.
@@ -77,16 +89,4 @@
 **Story** (44 words): Alum Creek State Park is an Ohio state park in Delaware County, Ohio, in the United States. Alum Creek Lake was constructed from 1970 to 1974. The park is home to many species of plants and animals that cannot live on the surrounding farmland.
 
 **Why it matters** (22 words): The park provides a habitat for white-tail deer, groundhogs, fox squirrels, and rabbits. It is surrounded by farmlands and new housing developments.
-
-## Burr Oak State Park (`ohburroak`)
-
-**Story** (42 words): Burr Oak State Park is a public recreation area in Ohio, USA, dedicated in 1952. The park covers 2,593 acres and is centered at Burr Oak Lake, which has an area of 664 acres. It is named for the burr oak tree.
-
-**Why it matters** (14 words): The park borders the Wayne National Forest and the Sunday Creek State Wildlife Area.
-
-## Cowan Lake State Park (`ohcowanlake`)
-
-**Story** (36 words): Cowan Lake State Park is a public recreation area in southwestern Ohio. Established in 1968, the park has a surface area of 695 acres. It is known for a variety of birds that attract birdwatching enthusiasts.
-
-**Why it matters** (23 words): The park lies atop limestone that is laden with fossils. Cowan Lake is surrounded by a deciduous forest of beech and maple trees.
 

@@ -30,11 +30,11 @@ Story: Chino Hills State Park spans 14,102 acres in California, in the United St
 
 Why: The park is a critical link in the Chino-Puente Hills wildlife corridor. It serves as a major botanical habitat reserve and a vital refuge for resident and migrating wildlife.
 
-## Red Rock Canyon State Park (`caredrockcanyon`) - names not in the research text: States, United
+## Red Rock Canyon State Park (`caredrockcanyon`) - story has 117 characters (the place check needs 120 to 620)
 
-Story: Red Rock Canyon State Park is located in Kern County, California, in the United States. It is a state park that shares its name with Red Rock Canyon.
+Story: Red Rock Canyon State Park is located in Kern County, California, USA. It is one of the places named Red Rock Canyon.
 
-Why: The park is mentioned alongside various other canyons and protected locations across the United States.
+Why: The park is listed among various Red Rock Canyon locations in the USA.
 
 ## Sleeping Giant State Park (`ctsleepinggiant`) - names not in the research text: States, United
 
@@ -110,9 +110,9 @@ Why: The park is home to the oopu alamo o, an endemic Hawaiian species of goby f
 
 ## Ha'ena State Park (`hihaena`) - names not in the research text: Kaua'i
 
-Story: Ha'ena State Park is a state park on the north shore of the Hawaiian island of Kaua'i. Covering 230 acres, the park provides access to beaches, trails, and ancient Hawaiian sites including sea caves estimated to be more than 4,000 years old.
+Story: Ha'ena State Park is a state park on the north shore of the Hawaiian island of Kaua'i. The 230-acre park covers an area where the Kuhio Highway ends. It provides access to beaches, trails, and ancient Hawaiian sites including sea caves estimated to be more than 4,000 years old.
 
-Why: The park provides access to the Kalalau Trail trailhead, which is an 11-mile footpath that serves as the only land access to Na Pali Coast State Park.
+Why: The park provides the Kalalau Trail trailhead, which is an 11-mile footpath that is the only land access to Nā Pali Coast State Park.
 
 ## Makena State Park (`himakena`) - matters has 58 characters (the place check needs 80 to 520)
 
@@ -222,11 +222,11 @@ Story: Fontainebleau State Park is located in St. Tammany Parish, Louisiana, on 
 
 Why: The park has a multitude of habitats for birds.
 
-## Wells State Park (`mawells`) - story has 105 characters (the place check needs 120 to 620)
+## Wells State Park (`mawells`) - matters has 39 characters (the place check needs 80 to 520)
 
-Story: Wells State Park is located in Massachusetts, USA, and refers to locations in Massachusetts and Michigan.
+Story: Wells State Park is located in Massachusetts, USA, and refers to Wells State Park in Massachusetts and Michigan. Recorded species include the canadagoose, coyote, and whitetaileddee.
 
-Why: The park is associated with species occurrence records from GBIF and global biotic interactions.
+Why: It is a named state park in the region.
 
 ## Greenbrier Sp (`mdgreenbriersp`) - story has 108 characters (the place check needs 120 to 620)
 
@@ -318,6 +318,12 @@ Story: Zippel Bay State Park is a state park located in Lake of the Woods County
 
 Why: The bay is one of four known breeding areas for the rare piping plover, which is nearing extinction in the Great Lakes region of North America. Additionally, sandhill cranes nest on the northern side of Zippel Bay.
 
+## Edward "ted" and Pat Jones-confluence Point State Park (`moedwardtedandp`) - story has 83 characters (the place check needs 120 to 620)
+
+Story: Edward "ted" and Pat Jones-confluence Point State Park is located in Missouri, USA.
+
+Why: In the U.S. state of Missouri state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
+
 ## Grand Gulf State Park (`mograndgulf`) - matters has 46 characters (the place check needs 80 to 520)
 
 Story: Grand Gulf State Park is located in Missouri, USA. It is administered by the Division of State Parks of the Missouri Department of Natural Resources.
@@ -366,11 +372,11 @@ Story: Flathead Lake/Wild Horse Island State Park is located in Montana, USA. It
 
 Why: It shelters various species including the bald eagle and the black bear.
 
-## Smith River State Park (`mtsmithriver`) - story has 68 words (limit 60)
+## Smith River State Park (`mtsmithriver`) - story has 67 words (limit 60)
 
-Story: Smith River State Park is a protected river corridor and virtual park owned and operated by the state of Montana in the United States. The 110-mile long Smith River begins southwest of White Sulphur Springs, Montana, and passes between the Big Belt Mountains and Little Belt Mountains before reaching the Missouri River. The park includes the state-owned river, a put-in access point, boat camps, and a take-out point.
+Story: Smith River State Park is a protected river corridor and virtual park owned and operated by the state of Montana in the United States. The park consists of the state-owned Smith River, a put-in access point, boat camps on the shore, and a take-out point. The 110-mile long Smith River begins southwest of White Sulphur Springs, Montana, passing between the Big Belt Mountains and Little Belt Mountains.
 
-Why: The Smith River Corridor is managed through agreements with other government agencies and private landowners as a virtual state park. The river is the only river in the state of Montana where a permit is required to boat or float.
+Why: The Smith River is the only river in the state of Montana where a permit is required to boat or float on the river. The water and riverbed are state property, and the state regulates access and use of its property.
 
 ## Bald Head Island State Natural Area (`ncbaldheadisland`) - matters has 76 characters (the place check needs 80 to 520)
 
@@ -564,6 +570,12 @@ Story: Cumberland Trail went through Cumberland Gap and is located in Tennessee,
 
 Why: It is part of the Justin P. Wilson Cumberland Trail State Park in Tennessee.
 
+## Natchez Trace State Park (`tnnatcheztrace`) - story has 68 words (limit 60)
+
+Story: Natchez Trace State Park is located in western Tennessee, in the United States, and covers more than 48,000 acres. It was named for the historic Natchez Trace woodland path, an important wilderness trail during the late 18th and early 19th centuries. The park was built during the New Deal on land bought from residents who could no longer farm due to erosion, and includes woodlands and four lakes.
+
+Why: The park was named for the historic Natchez Trace woodland path, which was an important wilderness trail used by Native Americans as a trade path for hundreds of years before European and American explorers, traders, and immigrants traveled it.
+
 ## Radnor Lake State Natural Area (`tnradnorlake`) - story has 63 words (limit 60)
 
 Story: Radnor Lake State Natural Area is a state natural area and state park in Oak Hill, Tennessee within Nashville. Created in 1914 by the Louisville and Nashville Railroad Company, the 1,368 acres nature preserve features unpaved trails surrounding the lake. Visitors enjoy wildlife native to Middle Tennessee, including river otters, beavers, mink, muskrat, wild turkey, bald eagle, bobcat, coyote, and the white-tailed deer.
@@ -725,6 +737,12 @@ Why: Several threatened species such as the huge Titicaca water frog and the fli
 Story: Yasuní National Park is a protected rainforest in Amazonian Ecuador covering roughly 10,000 km2 between the Napo and Curaray Rivers. Designated a UNESCO Biosphere Reserve in 1989, it is an exceptionally biodiverse habitat harboring numerous species of trees, amphibians, reptiles, birds, and mammals.
 
 Why: The park lies within the Napo moist forests ecoregion and holds approximately one-third of the total native bird and amphibian species of the Amazon. It serves as an important ecological convergence point for the Equator, Andes Mountains, and the Amazon rainforest.
+
+## Devil's Lake State Park (`widevilslakestatep`) - matters has 43 words (limit 40)
+
+Story: Devil's Lake State Park is located in the Baraboo Range in eastern Sauk County, Wisconsin, United States, around 35 mi northwest of Madison. Encompassing 9,217 acres, it is the largest state park in Wisconsin and is known for its 500-foot-high quartzite bluffs along the 360-acre Devil's Lake. The area features many quartzite rock formations and effigy mounds.
+
+Why: The National Park Service declared the southern portion of the Baraboo Hills a National Natural Landmark, and The Nature Conservancy designated it as one of the Last Great Places. Parfrey's Glen, Wisconsin's first state natural area, is managed by Devil's Lake State Park.
 
 ## Governor Thompson State Park (`wigovernorthompson`) - matters has 59 characters (the place check needs 80 to 520)
 

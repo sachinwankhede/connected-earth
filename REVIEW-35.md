@@ -1,5 +1,11 @@
 # REVIEW-35.md
 
+## Pershing State Park (`mopershing`)
+
+**Story** (48 words): Pershing State Park is a public recreation area covering more than 5,000 acres in Linn County, Missouri, USA. The state park features meandering Locust Creek with its wet prairie, marshes, and bottomland forests, and it includes two burial mounds estimated to be between 1,000 and 2,000 years old.
+
+**Why it matters** (30 words): The trail area has been designated an Important Bird Area by the National Audubon Society, and the Locust Creek Riparian Trail links the park to the Fountain Grove Conservation Area.
+
 ## Pilot Knob National Wildlife Refuge (`mopilotknob`)
 
 **Story** (42 words): Pilot Knob National Wildlife Refuge covers the 90-acre summit of Pilot Knob in Missouri, USA. The mountain features a large deposit of iron ore in its upper regions. The summit is home for nearly one-third of the world population of Indiana bats.
@@ -44,9 +50,9 @@
 
 ## Saint Francois State Park (`mosaintfrancois`)
 
-**Story** (54 words): Saint Francois State Park is located in Missouri, USA. In Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources. As of 2026 the division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
+**Story** (36 words): Saint Francois State Park is located in Missouri, USA. In the U.S. state of Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
-**Why it matters** (23 words): The parks system includes approximately 3,500 campsites, 194 cabins, and 1,000 miles of trails, including the longest developed rails-to-trail project in the nation.
+**Why it matters** (19 words): The state parks system includes thousands of campsites, cabins, and trails, managed along with state historic sites in Missouri.
 
 ## Saint Joe State Park (`mosaintjoe`)
 
@@ -83,10 +89,4 @@
 **Story** (31 words): Thousand Hills State Park is a public recreation area covering over 3,000 acres in Missouri, USA. The state park features Native American petroglyphs and a lake with fishing, swimming and boating.
 
 **Why it matters** (29 words): The park protects a series of Native American rock carvings that are listed on the National Register of Historic Places and estimated to date back at least 1,500 years.
-
-## Trail of Tears State Park (`motrailoftears`)
-
-**Story** (35 words): Trail of Tears State Park stands as a memorial in Cape Girardeau County, Missouri. It covers 3,415 acres bordering the Mississippi River. The state park features exhibits about the Trail of Tears and local wildlife.
-
-**Why it matters** (24 words): The state park serves as a public recreation area and memorial to those Cherokee Native Americans who died on the Cherokee Trail of Tears.
 

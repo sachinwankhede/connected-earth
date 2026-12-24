@@ -1,5 +1,11 @@
 # REVIEW-68.md
 
+## Upper Mississippi River National Wildlife And Fish Refuge (`usuppermississippirivern`)
+
+**Story** (55 words): The Upper Mississippi River National Wildlife and Fish Refuge is a 240,000-acre, 261-mile-long National Wildlife Refuge located in and along the Upper Mississippi River, running from Wabasha, Minnesota, to Rock Island, Illinois. It features many wooded islands, sloughs, and hardwood forests where wildlife such as the canvasback duck, tundra swan, white-tailed deer, and muskrat live.
+
+**Why it matters** (36 words): The refuge is an important element of the Mississippi Flyway. In its northern portion, it is located in the Driftless Area, a region of North America that remained free from ice during the last ice age.
+
 ## Upper Souris National Wildlife Refuge (`usuppersourisnationalwil`)
 
 **Story** (28 words): Upper Souris National Wildlife Refuge is located in North Dakota, USA. Established in 1935, the refuge covers 32,092 acres and straddles 35 miles of the Souris River valley.
@@ -74,19 +80,13 @@
 
 ## Antelope Island State Park (`utantelopeisland`)
 
-**Story** (38 words): Antelope Island State Park is the largest of ten islands located within the Great Salt Lake in Utah, covering an area of 42 square miles. It holds populations of pronghorn, bighorn sheep, American bison, and millions of waterfowl.
+**Story** (37 words): Antelope Island State Park is located in Utah, USA, and is protected as Antelope Island State Park. Covering an area of 42 square miles, it is the largest of ten islands located within the Great Salt Lake.
 
-**Why it matters** (19 words): The Antelope Island bison herd has proven to be a valuable genetic pool for bison breeding and conservation purposes.
+**Why it matters** (30 words): The island holds populations of pronghorn, bighorn sheep, American bison, and millions of waterfowl, with the bison herd serving as a valuable genetic pool for bison breeding and conservation purposes.
 
 ## Coral Pink Sand Dunes State Park (`utcoralpinksanddun`)
 
 **Story** (47 words): Coral Pink Sand Dunes State Park is a state park in southwestern Utah, United States. Established as a Utah state park in 1963, the dunes are estimated to be between 10,000 and 15,000 years old. The park features uniquely pink-hued sand dunes located beside red sandstone cliffs.
 
 **Why it matters** (36 words): The Coral Pink Sand Dunes tiger beetle is endemic to the dunes, being found nowhere else in the world. The park also contains most of the remaining individuals of the rare plant known as Welsh's milkweed.
-
-## Dead Horse Point State Park (`utdeadhorsepoint`)
-
-**Story** (42 words): Dead Horse Point State Park is located in San Juan County, Utah in the United States, featuring a dramatic overlook of the Colorado River and Canyonlands National Park. Opening to the public in 1959, the park covers 5,362 acres of high desert.
-
-**Why it matters** (30 words): The plants and animals of the park have adapted to a land of scarce water and extreme temperatures, growing slowly and featuring small leaves with waxy coatings to reduce evaporation.
 

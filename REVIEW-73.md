@@ -1,10 +1,16 @@
 # REVIEW-73.md
 
+## Brooks Memorial State Park (`wabrooksmemorial`)
+
+**Story** (37 words): Brooks Memorial State Park is located in Washington, USA in the southern Cascade Mountains. Established after the state acquired land between 1944 and 1957, the 682-acre state park features hiking and equestrian trails through ponderosa pine forest.
+
+**Why it matters** (21 words): The park features a ponderosa pine forest along a prong of the Little Klickitat River and provides habitat for wildlife viewing.
+
 ## Columbia Hills State Park (`wacolumbiahills`)
 
-**Story** (36 words): Columbia Hills State Park is a Washington state park occupying 3,338 acres on Horsethief Lake, an impoundment of the Columbia River. Created in 2003, it features petroglyph panels saved from inundation by the nearby Dalles Dam.
+**Story** (40 words): Columbia Hills State Park is a Washington state park located in Klickitat County. Created in 2003, it occupies 3,338 acres on Horsethief Lake, an impoundment of the Columbia River. The park features saved petroglyph panels from the nearby Dalles Dam.
 
-**Why it matters** (20 words): The public recreation area includes Horsethief Lake and offers habitat for species such as mule deer and the western meadowlark.
+**Why it matters** (24 words): The park provides a public recreation area with 12 miles of trails and houses petroglyph panels saved from inundation by the nearby Dalles Dam.
 
 ## Deception Pass State Park (`wadeceptionpass`)
 
@@ -83,10 +89,4 @@
 **Story** (47 words): Sucia Island is located in the San Juan Islands, San Juan County, Washington, United States, and is the largest of an archipelago of ten islands. The main island measures 2.259 square kilometers. In 2012, paleontologists discovered a fossilized femur bone from a theropod dinosaur on the shore.
 
 **Why it matters** (29 words): The island is part of Washington State Parks as Sucia Island Marine State Park and contains marine fossils brought to the surface by geologic folding of the Earth's crust.
-
-## Wallace Falls State Park (`wawallacefalls`)
-
-**Story** (31 words): Wallace Falls State Park is located in Washington, USA, along the Wallace River in Snohomish County. It encompasses 1,380 acres and features three waterfalls, three backcountry lakes, and old-growth coniferous forests.
-
-**Why it matters** (19 words): The public recreation area protects old-growth coniferous forests and river habitats on the west side of the Cascade Mountains.
 

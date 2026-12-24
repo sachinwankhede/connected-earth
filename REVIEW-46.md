@@ -1,5 +1,17 @@
 # REVIEW-46.md
 
+## Shenandoah National Park (`npshenandoah`)
+
+**Story** (43 words): Shenandoah National Park encompasses part of the Blue Ridge Mountains in Virginia. Nearly 40 percent of the park's land is protected as part of the National Wilderness Preservation System. It is home to nationally significant natural and cultural resources, scenic beauty, and wildlife.
+
+**Why it matters** (30 words): The park preserves and protects natural resources, scenic beauty, and congressionally designated wilderness within Virginia's northern Blue Ridge Mountains. It also provides opportunities for public enjoyment, recreation, inspiration, and stewardship.
+
+## White Sands National Park (`npwhitesands`)
+
+**Story** (40 words): White Sands National Park is located in New Mexico, USA, within the Tularosa Basin. It covers 145,762 acres and contains the largest gypsum dunefield on Earth. Thousands of species of animals inhabit the park, including at least 45 endemic species.
+
+**Why it matters** (26 words): The park preserves a vast and unique gypsum dunefield ecosystem in the Tularosa Basin that supports numerous endemic species, including 40 moth species found nowhere else.
+
 ## Yosemite National Park (`npyosemite`)
 
 **Story** (42 words): Yosemite National Park is a national park of the United States in California. It covers 1,187 mi2 across four counties and is internationally recognized for its granite cliffs, waterfalls, clear streams, groves of giant sequoia, lakes, mountains, meadows, glaciers, and biological diversity.
@@ -77,16 +89,4 @@
 **Story** (41 words): Bear Mountain State Park is a state park located on the west bank of the Hudson River in Rockland and Orange counties, New York. It lies within the Northeastern coastal forests ecoregion and includes Bear Mountain, Dunderberg Mountain, and West Mountain.
 
 **Why it matters** (29 words): The park lies within the Northeastern coastal forests ecoregion and features the Trailside Museums and Zoo, which is home to a wide variety of local injured or rehabilitating animals.
-
-## Clarence Fahnestock Memorial State Park (`nyclarencefahnesto`)
-
-**Story** (44 words): Clarence Fahnestock Memorial State Park is a state park located in Putnam and Dutchess counties, New York. Created in 1929 through a donation by Dr. Ernest Fahnestock, the park covers 15,638 acres. It features hiking trails, a beach on Canopus Lake, and fishing ponds.
-
-**Why it matters** (25 words): The park's forests form part of the Northeastern coastal forests ecoregion. During the winter season, part of the area functions as the Fahnestock Winter Park.
-
-## Gilgo State Park (`nygilgo`)
-
-**Story** (35 words): Gilgo State Park is a 1,223-acre undeveloped state park located on Jones Beach Island, a barrier island off the southern shore of Long Island, New York. It features waterfront access, tranquility, shore scenery, and surfing.
-
-**Why it matters** (20 words): The park serves as a wildlife reserve, aiming to preserve habitat for the piping plover and the sea beach amaranth.
 

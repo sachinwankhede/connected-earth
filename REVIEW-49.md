@@ -1,5 +1,17 @@
 # REVIEW-49.md
 
+## Sycamore State Park (`ohsycamore`)
+
+**Story** (46 words): Sycamore State Park is a 2,384-acre protected woodlands and public recreation park located in Ohio, United States. Dedicated as a state park in November 1979, it holds a ceremonial mound built by the Adena Native Americans who resided in Ohio around 800 B.C. to 700 A.D.
+
+**Why it matters** (28 words): The park is situated along Wolf Creek, which is a tributary of the Miami River in Montgomery County, Ohio, and it features fertile soil that attracted early settlers.
+
+## West Branch State Park (`ohwestbranch`)
+
+**Story** (32 words): West Branch State Park is located in Ohio, USA, east of Ravenna on the west branch of the Mahoning River. The public recreation area opened in 1966 and encompasses land and water.
+
+**Why it matters** (18 words): The Michael J. Kirwan Reservoir was developed for recreation, water supply, flood control, and fish and wildlife management.
+
 ## Wolf Run State Park (`ohwolfrun`)
 
 **Story** (31 words): Wolf Run State Park is a public recreation area located in Ohio, in the United States. It is a 1,338-acre public recreation area featuring hiking on trails and Wolf Run Lake.
@@ -77,16 +89,4 @@
 **Story** (41 words): Dripping Springs Park is located in Okmulgee County, Oklahoma, near the city of Okmulgee. The park features Dripping Springs Lake, which has a surface area of 1,100 acres and a shoreline of 18 miles. Construction of the lake began in 1976.
 
 **Why it matters** (21 words): Dripping Springs Lake was designated as Oklahoma's first trophy bass lake. The park is adjacent to Okmulgee Park and Okmulgee Lake.
-
-## Osage Hills State Park (`okosagehills`)
-
-**Story** (47 words): Osage Hills State Park is a 1,100-acre Oklahoma state park located in eastern Osage County, near the cities of Pawhuska and Bartlesville. Built beginning in 1935, it is one of the seven original parks constructed for the State of Oklahoma by members of the Civilian Conservation Corps.
-
-**Why it matters** (16 words): Wildlife is abundant in the park and includes whitetail deer, wild turkey, bobcat, raccoon, and more.
-
-## Quartz Mountain State Resort Park (`okquartzmountainst`)
-
-**Story** (27 words): Quartz Mountain State Resort Park is located in Oklahoma, USA. It is home to wildlife and plants such as the white-tailed deer, raccoon, and Texas live oak.
-
-**Why it matters** (17 words): The park provides a habitat for various recorded species including the mourning dove and the northern cardinal.
 

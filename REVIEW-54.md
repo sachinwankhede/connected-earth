@@ -1,5 +1,17 @@
 # REVIEW-54.md
 
+## Little Pee Dee State Park (`sclittlepeedee`)
+
+**Story** (34 words): Little Pee Dee State Park is a state park located near the town of Dillon in Dillon County, South Carolina. The park land includes a part of a Carolina Bay and adjacent sand rim.
+
+**Why it matters** (18 words): The park land includes relict thermokarst lakes that formed several thousands of years ago during past ice ages.
+
+## Oconee State Park (`scoconee`)
+
+**Story** (40 words): Oconee State Park is located in the Blue Ridge Mountain region of South Carolina. This 1165-acre park was created by the Civilian Conservation Corps in the 1930s. It features cabins, camping, two small lakes, and eight nature and hiking trails.
+
+**Why it matters** (25 words): The southern end of the Foothills Trail and the western end of the Oconee Passage of the Palmetto Trail are located in Oconee State Park.
+
 ## Paris Mountain State Park (`scparismountain`)
 
 **Story** (48 words): Paris Mountain State Park is located in the U.S. state of South Carolina, five miles north of Greenville. The mountain is a monadnock that rises over 2,000 feet in the Piedmont region of the United States. Animal life on the mountain consists mostly of possums, foxes, and snakes.
@@ -77,16 +89,4 @@
 **Story** (42 words): Chickasaw State Park is a state park located in Chester County, Tennessee, in the Southeastern United States. The park consists of 1,280 acres amidst a 14,384 acres state forest and includes Lake Placid, Lake Lajoie, and some of West Tennessee's highest areas.
 
 **Why it matters** (16 words): The park was named for the Chickasaw Indians who once inhabited West Tennessee and Northern Mississippi.
-
-## Edgar Evins State Park (`tnedgarevins`)
-
-**Story** (30 words): Edgar Evins State Park is a state park in DeKalb County, Tennessee, in the southeastern United States. The park consists of 6,300 acres along the shores of Center Hill Lake.
-
-**Why it matters** (17 words): Most of the park is coated in a second-growth hardwood forest typical of the Eastern Highland Rim.
-
-## Fort Pillow State Historic Park (`tnfortpillow`)
-
-**Story** (41 words): Fort Pillow State Historic Park is located in western Tennessee in Lauderdale County on the Chickasaw Bluffs overlooking the Mississippi River. The 1,642 acre park covers 6.6 km² and preserves the American Civil War site of the Battle of Fort Pillow.
-
-**Why it matters** (14 words): The park preserves historic earthworks and is rich in both historic and archaeological significance.
 

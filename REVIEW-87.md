@@ -20,9 +20,9 @@
 
 ## Joseph H. Williams Tallgrass Prairie Preserve (`xusok`)
 
-**Story** (56 words): The Joseph H. Williams Tallgrass Prairie Preserve is located in Osage County, Oklahoma near Pawhuska, Oklahoma. It is the largest protected tract of tallgrass prairie in the world, covering 39,650 acres owned by The Nature Conservancy and 6,000 acres leased. The preserve is home to prominent bison herds and grasses that can grow 10 feet tall.
+**Story** (51 words): The Joseph H. Williams Tallgrass Prairie Preserve is located in Osage County, Oklahoma near Pawhuska, Oklahoma. Managed by The Nature Conservancy, it contains 39,650 acres owned by the Conservancy and another 6,000 acres leased. It is the largest protected tract of tallgrass prairie in the world and is home to bison.
 
-**Why it matters** (32 words): The preserve protects part of the original tallgrass region of the Great Plains that stretched from Texas to Manitoba. It provides vital habitat for threatened greater prairie-chickens and endangered American burying beetles.
+**Why it matters** (32 words): The preserve protects part of the original tallgrass region of the Great Plains that stretched from Texas to Manitoba. It provides habitat for threatened greater prairie-chickens and the endangered American burying beetle.
 
 ## Allegheny National Forest (`xuspa`)
 

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for a general audience, including children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Fort Robinson State Park is located in the Pine Ridge region of northwest Nebraska. It is a 22,000-acre public recreation and historic preservation area established in 1956.",
+ "matters": "The park preserves historic buildings and features a museum focusing on military and western history.",
+ "id": "nefortrobinson",
+ "name": "Fort Robinson State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3655,
+  "candidatesTokenCount": 50,
+  "totalTokenCount": 3705,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3655
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T12:40:30+00:00"
+}

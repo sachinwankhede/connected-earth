@@ -1,21 +1,22 @@
 {
- "story": "Quartz Mountain State Resort Park is located in Oklahoma, USA. It is home to wildlife and plants such as the white-tailed deer, raccoon, and Texas live oak.",
- "matters": "The park provides a habitat for various recorded species including the mourning dove and the northern cardinal.",
+ "story": "Quartz Mountain State Resort Park is located in southwest Oklahoma at the western end of the Wichita Mountains. Designated in 1935 as one of the original seven Oklahoma State Parks, it now encompasses 4,540 acres of land and more than 6,000 acres of water.",
+ "matters": "The park includes the Baldy Point area, which has been preserved as a popular climbing destination since the 1970s.",
+ "article": "Quartz Mountain Nature Park",
  "id": "okquartzmountainst",
  "name": "Quartz Mountain State Resort Park",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 2149,
-  "candidatesTokenCount": 62,
-  "totalTokenCount": 2211,
+  "promptTokenCount": 3991,
+  "candidatesTokenCount": 98,
+  "totalTokenCount": 4089,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 2149
+    "tokenCount": 3991
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-12T15:07:19+00:00"
+ "at": "2026-12-24T12:29:37+00:00"
 }

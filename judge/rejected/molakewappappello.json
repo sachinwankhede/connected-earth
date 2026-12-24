@@ -1,26 +1,28 @@
 {
- "verdict": "ok",
- "problems": [],
- "reason": "The provided texts accurately reflect the information found in the source document regarding the location and administrative management of the park.",
+ "verdict": "flag",
+ "problems": [
+  "The species name whitetaileddee is a typo for white-tailed deer."
+ ],
+ "reason": "The species name provided in the text is misspelled and does not match the standard common name.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Lake Wappappello State Park is located in Missouri, USA. The division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.",
- "matters": "In the U.S. state of Missouri both state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.",
+ "story": "Lake Wappappello State Park is located in Missouri, USA. Species found near the park include the whitetaileddee and the Turkey Vulture.",
+ "matters": "The park is one of the state parks and state historic sites in Missouri administered by the Division of State Parks of the Missouri Department of Natural Resources.",
  "id": "molakewappappello",
  "name": "Lake Wappappello State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 1445,
-  "candidatesTokenCount": 46,
-  "totalTokenCount": 1491,
+  "promptTokenCount": 1435,
+  "candidatesTokenCount": 49,
+  "totalTokenCount": 1484,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1445
+    "tokenCount": 1435
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T11:02:37+00:00",
- "rejected": "near-duplicate of the draft for mobabler"
+ "at": "2026-12-24T12:38:55+00:00",
+ "rejected": "The species name whitetaileddee is a typo for white-tailed deer."
 }

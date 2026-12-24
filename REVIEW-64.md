@@ -1,5 +1,11 @@
 # REVIEW-64.md
 
+## Mark Twain National Forest (`usmarktwainnationalfores`)
+
+**Story** (46 words): Mark Twain National Forest spans 29 counties in the southern half of Missouri and was established on September 11, 1939. President Franklin D. Roosevelt signed it into existence after extensive logging disappeared by the 1920s. It features Greer Spring, the largest spring on National Forest land.
+
+**Why it matters** (31 words): The forest represents 11% of all forested land in Missouri and is mostly within the Ozarks, an ancient landscape featuring large permanent springs, caves, rocky barren glades, and old volcanic mountains.
+
 ## Maxwell National Wildlife Refuge (`usmaxwellnationalwildlif`)
 
 **Story** (35 words): The Maxwell National Wildlife Refuge is located in the high central plains of northeastern New Mexico and was established in 1965. Over 350 acres of the refuge are planted with wheat, corn, barley, and alfalfa.
@@ -83,10 +89,4 @@
 **Story** (52 words): The Ohio River Islands National Wildlife Refuge was established in 1990 and consists of non-contiguous sites on twenty-two islands and four mainland properties along 362 miles of the Ohio River. Primarily located in West Virginia, it also includes sites in Pennsylvania and Kentucky. It contains 3,354 acres of land and underwater habitat.
 
 **Why it matters** (24 words): The refuge protects a unique island ecosystem supporting diverse species of plants and animals, such as the Eastern cottontail, white-tailed deer, and yellow ratsnake.
-
-## Olympic National Park (`usolympicnationalpark`)
-
-**Story** (43 words): Olympic National Park is located in Washington, on the Olympic Peninsula. It features the Pacific coastline, west-side temperate rainforest, alpine areas, and drier east-side forests. A Western redcedar here is believed to be the oldest tree in Washington at over 1,000 years old.
-
-**Why it matters** (30 words): The park preserves a large wilderness containing primeval forest and provides permanent protection for native Roosevelt elk and other indigenous wildlife. It also features three distinct ecosystems and numerous glaciers.
 

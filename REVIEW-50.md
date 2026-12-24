@@ -1,5 +1,17 @@
 # REVIEW-50.md
 
+## Osage Hills State Park (`okosagehills`)
+
+**Story** (47 words): Osage Hills State Park is a 1,100-acre Oklahoma state park located in eastern Osage County, near the cities of Pawhuska and Bartlesville. Built beginning in 1935, it is one of the seven original parks constructed for the State of Oklahoma by members of the Civilian Conservation Corps.
+
+**Why it matters** (16 words): Wildlife is abundant in the park and includes whitetail deer, wild turkey, bobcat, raccoon, and more.
+
+## Quartz Mountain State Resort Park (`okquartzmountainst`)
+
+**Story** (44 words): Quartz Mountain State Resort Park is located in southwest Oklahoma at the western end of the Wichita Mountains. Designated in 1935 as one of the original seven Oklahoma State Parks, it now encompasses 4,540 acres of land and more than 6,000 acres of water.
+
+**Why it matters** (19 words): The park includes the Baldy Point area, which has been preserved as a popular climbing destination since the 1970s.
+
 ## Robbers Cave State Park (`okrobberscavestate`)
 
 **Story** (49 words): Robbers Cave State Park is a state park located in the scenic, hilly woodlands of the Sans Bois Mountains of southeast Oklahoma. The park and adjoining wildlife management area covers more than 8,000 acres and includes three lakes. It is historically notable as a former hideout for infamous outlaws.
@@ -77,16 +89,4 @@
 **Story** (34 words): Codorus State Park covers 3,500 acres in southwestern York County, Pennsylvania. The park was created around Lake Marburg, an artificial lake covering 1,275 acres, and is named for Codorus Creek, which forms the lake.
 
 **Why it matters** (30 words): The park provides a home for wildlife such as white-tailed deer, eastern gray squirrels, and northern cardinals, and offers a public space for fishing, boating, and hiking along the lakeshore.
-
-## Elk State Park (`paelk`)
-
-**Story** (36 words): Elk State Park is a Pennsylvania state park in Jones Township, Elk County and Sergeant Township, McKean County, covering 3,192 acres. Inside the park sits East Branch Clarion River Lake, a man-made lake covering 1,160 acres.
-
-**Why it matters** (23 words): The park provides woods open to hunting, and hunters use it to gain access to nearby State Game Lands and Elk State Forest.
-
-## Evansburg State Park (`paevansburg`)
-
-**Story** (31 words): Evansburg State Park covers 3,349 acres in Montgomery County, Pennsylvania in the United States. Established in 1979, the park features a variety of habitats including forests, meadows, old fields, and farmlands.
-
-**Why it matters** (25 words): Evansburg State Park was established to protect the rural qualities of the area and to provide outdoor recreational opportunities for the people of southeastern Pennsylvania.
 

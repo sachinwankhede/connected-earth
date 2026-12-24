@@ -1,5 +1,11 @@
 # REVIEW-62.md
 
+## George Washington National Forest (`usgeorgewashingtonnation`)
+
+**Story** (49 words): George Washington National Forest was established on May 16, 1918, as the Shenandoah National Forest and was renamed on June 28, 1932. It is located in Virginia, West Virginia, USA, in the Appalachian Mountains. The black bear, white-tailed deer, bobcat, bald eagles, weasel, otter, and marten inhabit the forests.
+
+**Why it matters** (39 words): The mountainous terrain supports a variety of plant life, including over 50 species of trees and over 2,000 species of shrubs and herbaceous plants. The forests contain old-growth forests representing all of the major forest communities found within them.
+
 ## Gifford Pinchot National Forest (`usgiffordpinchotnational`)
 
 **Story** (41 words): Gifford Pinchot National Forest is located in southern Washington, extending 116 km along the western slopes of the Cascade Range. It includes broad old-growth forests, high mountain meadows, several glaciers, and numerous volcanic peaks, with an area of 1.32 million acres.
@@ -83,10 +89,4 @@
 **Story** (45 words): Katahdin Woods and Waters National Monument spans 87,563 acres of mountains and forestland in northern Penobscot County, Maine. President Barack Obama proclaimed the land as a national monument on August 24, 2016. Native animals found here include moose, bobcats, bald eagles, salmon, and Canada lynx.
 
 **Why it matters** (34 words): The monument is located on the eastern border of Maine's Baxter State Park and includes a section of the East Branch Penobscot River. The Penobscot Nation inhabited the area for more than 11,000 years.
-
-## Klamath Marsh National Wildlife Refuge (`usklamathmarshnationalwi`)
-
-**Story** (41 words): Klamath Marsh National Wildlife Refuge is located in Oregon, USA, and was established in 1958. Originally designated as Klamath Forest National Wildlife Refuge, it primarily consists of 40,000 acres. During summer months, visitors can canoe in Wocus Bay for wildlife observation.
-
-**Why it matters** (32 words): This large natural marsh provides important nesting, feeding, and resting habitat for waterfowl, while surrounding meadowlands and pine forests support diverse wildlife including sandhill cranes, great gray owls, and Rocky Mountain elk.
 

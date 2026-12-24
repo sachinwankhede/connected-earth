@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The species names whitetaileddee and turkeyvulture are misspelled and not formatted for a general audience."
+ ],
+ "reason": "The species names are presented as single, run-together words which is confusing and incorrect for a nature atlas intended for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Fox Ridge State Park is an Illinois state park on 2,064 acres in Coles County, United States. The State of Illinois took over ownership of the park sometime in the 1930s.",
+ "matters": "The park provides a habitat for various recorded species including the whitetaileddee and turkeyvulture.",
+ "id": "ilfoxridge",
+ "name": "Fox Ridge State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1254,
+  "candidatesTokenCount": 75,
+  "totalTokenCount": 1329,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1254
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T12:38:16+00:00",
+ "rejected": "The species names whitetaileddee and turkeyvulture are misspelled and not formatted for a general audience."
+}

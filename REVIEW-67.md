@@ -1,5 +1,11 @@
 # REVIEW-67.md
 
+## Sheldon National Wildlife Refuge (`ussheldonnationalwildlif`)
+
+**Story** (44 words): The Sheldon National Wildlife Refuge is a 573,504-acre national wildlife refuge on the northern border of the U.S. state of Nevada, with a very small part extending northward into Oregon. Established in 1931, it features volcanic terrain and hosts free-range fauna including the pronghorn.
+
+**Why it matters** (34 words): The refuge protects a rare intact sagebrush steppe ecosystem in the Great Basin. It was originally set aside to provide a habitat for the pronghorn and to serve as an inviolate migratory bird sanctuary.
+
 ## Sherburne National Wildlife Refuge (`ussherburnenationalwildl`)
 
 **Story** (53 words): Sherburne National Wildlife Refuge is a National Wildlife Refuge of the United States in Sherburne County, Minnesota. The 30,700-acre refuge protects mixed habitat types including oak savanna, Big Woods, and wetlands. Over 230 species of birds, 58 species of mammals, and 25 species of reptiles and amphibians have been recorded in the refuge.
@@ -83,10 +89,4 @@
 **Story** (31 words): Tule Springs Fossil Beds National Monument is a United States National Monument near Las Vegas, Clark County, Nevada. Established in 2014, it covers 22,650 acres and protects Ice Age paleontological discoveries.
 
 **Why it matters** (27 words): The monument protects part of the Tule Springs in the Upper Las Vegas Wash area, which also includes several patches of the rare Las Vegas bear poppy.
-
-## Upper Mississippi River National Wildlife And Fish Refuge (`usuppermississippirivern`)
-
-**Story** (55 words): The Upper Mississippi River National Wildlife and Fish Refuge is a 240,000-acre, 261-mile-long National Wildlife Refuge located in and along the Upper Mississippi River, running from Wabasha, Minnesota, to Rock Island, Illinois. It features many wooded islands, sloughs, and hardwood forests where wildlife such as the canvasback duck, tundra swan, white-tailed deer, and muskrat live.
-
-**Why it matters** (36 words): The refuge is an important element of the Mississippi Flyway. In its northern portion, it is located in the Driftless Area, a region of North America that remained free from ice during the last ice age.
 

@@ -3,26 +3,26 @@
  "problems": [
   "The text mentions the park was established in 1929, but the source text states it was established as a memorial park in 1929."
  ],
- "reason": "The texts omit the context that the park is named after a controversial historical figure, which is essential for a balanced and accurate description of a place named after a KKK leader.",
+ "reason": "The text omits the context that the park was originally established as a memorial park, which is a significant historical detail provided in the source.",
  "writer_model": "gemini-3.5-flash-lite",
  "story": "Nathan Bedford Forrest State Park is situated on the western shore of the Kentucky Lake impoundment of the Tennessee River in Benton County, Tennessee. Established in 1929, the park consists of 2,587 acres. It features Pilot Knob, which is one of the highest points in West Tennessee.",
- "matters": "The park encompasses part of the operational area of the 1864 Battle of Johnsonville and features Pilot Knob, which offers a direct line of fire into the historical Federal fortifications.",
+ "matters": "The park encompasses part of the operational area of the 1864 Battle of Johnsonville and features Pilot Knob, which offers a direct line of fire into the historical Federal fortifications across the river.",
  "id": "tnnathanbedfordfor",
  "name": "Nathan Bedford Forrest State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 5955,
-  "candidatesTokenCount": 98,
-  "totalTokenCount": 6053,
+  "promptTokenCount": 5958,
+  "candidatesTokenCount": 91,
+  "totalTokenCount": 6049,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 5955
+    "tokenCount": 5958
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T22:39:54+00:00",
+ "at": "2026-12-24T11:05:41+00:00",
  "rejected": "The text mentions the park was established in 1929, but the source text states it was established as a memorial park in 1929."
 }

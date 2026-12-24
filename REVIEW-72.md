@@ -1,5 +1,11 @@
 # REVIEW-72.md
 
+## Darling State Park (`vtdarling`)
+
+**Story** (24 words): Darling State Park is located in Vermont, USA. It is home to wildlife species including the American black bear and the American red squirrel.
+
+**Why it matters** (19 words): The park supports various living species such as the American black bear, which eats Canadian Bunchberry and Wild Sarsaparilla.
+
 ## Elmore State Park (`vtelmore`)
 
 **Story** (43 words): Elmore State Park is a state park located in Elmore, Vermont, United States. The park covers 755 acres, set between Lake Elmore and the summit of 2,608-foot Elmore Mountain. Some of its facilities were developed in the 1930s by the Civilian Conservation Corps.
@@ -83,10 +89,4 @@
 **Story** (48 words): Blake Island is a Puget Sound island in Kitsap County, Washington, United States, that is preserved as Blake Island Marine State Park. The park covers 1,127 acres with five miles of shoreline. It is home to a variety of wildlife, including deer that sometimes swim from the mainland.
 
 **Why it matters** (24 words): The island is a state park managed by the Washington State Parks and Recreation Commission. It is reachable by tour boat or private watercraft.
-
-## Brooks Memorial State Park (`wabrooksmemorial`)
-
-**Story** (37 words): Brooks Memorial State Park is located in Washington, USA in the southern Cascade Mountains. Established after the state acquired land between 1944 and 1957, the 682-acre state park features hiking and equestrian trails through ponderosa pine forest.
-
-**Why it matters** (21 words): The park features a ponderosa pine forest along a prong of the Little Klickitat River and provides habitat for wildlife viewing.
 

@@ -1,5 +1,17 @@
 # REVIEW-51.md
 
+## Elk State Park (`paelk`)
+
+**Story** (36 words): Elk State Park is a Pennsylvania state park in Jones Township, Elk County and Sergeant Township, McKean County, covering 3,192 acres. Inside the park sits East Branch Clarion River Lake, a man-made lake covering 1,160 acres.
+
+**Why it matters** (23 words): The park provides woods open to hunting, and hunters use it to gain access to nearby State Game Lands and Elk State Forest.
+
+## Evansburg State Park (`paevansburg`)
+
+**Story** (31 words): Evansburg State Park covers 3,349 acres in Montgomery County, Pennsylvania in the United States. Established in 1979, the park features a variety of habitats including forests, meadows, old fields, and farmlands.
+
+**Why it matters** (25 words): Evansburg State Park was established to protect the rural qualities of the area and to provide outdoor recreational opportunities for the people of southeastern Pennsylvania.
+
 ## French Creek State Park (`pafrenchcreek`)
 
 **Story** (48 words): French Creek State Park is a 7,730-acre Pennsylvania state park located in northern Chester County and southern Berks County along French Creek. It is located in the Hopewell Big Woods and features extensive forests, hiking and equestrian trails, and two lakes named Hopewell Lake and Scotts Run Lake.
@@ -77,16 +89,4 @@
 **Story** (35 words): Ricketts Glen State Park covers 13,193 acres in Pennsylvania, USA, extending across Luzerne, Columbia, and Sullivan counties. It is a National Natural Landmark known for its old-growth forest and 24 named waterfalls along Kitchen Creek.
 
 **Why it matters** (29 words): The park is home to a wide variety of plants and animals, and was named an Important Bird Area by the Pennsylvania Audubon Society and an Important Mammal Area.
-
-## Ridley Creek State Park (`paridleycreek`)
-
-**Story** (35 words): Ridley Creek State Park is a 2,606-acre Pennsylvania state park in Delaware County, Pennsylvania in the United States. Ridley Creek passes through the park, which offers hiking, biking, fishing, and picnicking within preserved old-growth forest.
-
-**Why it matters** (23 words): In 2024, Ridley Creek State Park was added to the National Old-Growth Forest Network as Pennsylvania's 32nd such woodland added to the registry.
-
-## Tobyhanna State Park (`patobyhanna`)
-
-**Story** (42 words): Tobyhanna State Park is a Pennsylvania state park on 5,440 acres mostly in Coolbaugh Township, Monroe County, with a small portion in Dreher and Lehigh townships in Wayne County. The park includes the 170-acre Tobyhanna Lake and a portion of Tobyhanna Creek.
-
-**Why it matters** (19 words): The park lies immediately adjacent to Gouldsboro State Park, Pennsylvania State Game Lands 312, and State Game Land 127.
 

@@ -1,28 +1,28 @@
 {
  "verdict": "flag",
  "problems": [
-  "The text mentions the park was established in 1929, but the source text states it was established as a memorial park in 1929."
+  "The text mentions the Tennessee River Folklife Center, but the source text refers to the Tennessee River Folklife Museum."
  ],
- "reason": "The text omits the context that the park was originally established as a memorial park, which is a significant historical detail provided in the source.",
+ "reason": "The name of the facility is incorrectly stated in the text compared to the source material.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Nathan Bedford Forrest State Park is situated on the western shore of the Kentucky Lake impoundment of the Tennessee River in Benton County, Tennessee. Established in 1929, the park consists of 2,587 acres. It features Pilot Knob, which is one of the highest points in West Tennessee.",
- "matters": "The park encompasses part of the operational area of the 1864 Battle of Johnsonville and features Pilot Knob, which offers a direct line of fire into the historical Federal fortifications across the river.",
+ "story": "Nathan Bedford Forrest State Park is situated on the western shore of the Kentucky Lake impoundment of the Tennessee River in Benton County, Tennessee, in the southeastern United States. Established in 1929, the park consists of 2,587 acres. It features Pilot Knob, which is one of the highest points in West Tennessee.",
+ "matters": "The park encompasses part of the operational area of the 1864 Battle of Johnsonville. It also contains the Tennessee River Folklife Center, which interprets life in the lower Tennessee Valley.",
  "id": "tnnathanbedfordfor",
  "name": "Nathan Bedford Forrest State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 5958,
-  "candidatesTokenCount": 91,
-  "totalTokenCount": 6049,
+  "promptTokenCount": 5964,
+  "candidatesTokenCount": 72,
+  "totalTokenCount": 6036,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 5958
+    "tokenCount": 5964
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T11:05:41+00:00",
- "rejected": "The text mentions the park was established in 1929, but the source text states it was established as a memorial park in 1929."
+ "at": "2026-12-24T12:45:04+00:00",
+ "rejected": "The text mentions the Tennessee River Folklife Center, but the source text refers to the Tennessee River Folklife Museum."
 }

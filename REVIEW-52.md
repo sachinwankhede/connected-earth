@@ -1,5 +1,17 @@
 # REVIEW-52.md
 
+## Ridley Creek State Park (`paridleycreek`)
+
+**Story** (35 words): Ridley Creek State Park is a 2,606-acre Pennsylvania state park in Delaware County, Pennsylvania in the United States. Ridley Creek passes through the park, which offers hiking, biking, fishing, and picnicking within preserved old-growth forest.
+
+**Why it matters** (23 words): In 2024, Ridley Creek State Park was added to the National Old-Growth Forest Network as Pennsylvania's 32nd such woodland added to the registry.
+
+## Tobyhanna State Park (`patobyhanna`)
+
+**Story** (42 words): Tobyhanna State Park is a Pennsylvania state park on 5,440 acres mostly in Coolbaugh Township, Monroe County, with a small portion in Dreher and Lehigh townships in Wayne County. The park includes the 170-acre Tobyhanna Lake and a portion of Tobyhanna Creek.
+
+**Why it matters** (19 words): The park lies immediately adjacent to Gouldsboro State Park, Pennsylvania State Game Lands 312, and State Game Land 127.
+
 ## Missouri Tallgrass Prairie (`prairie`)
 
 **Story** (25 words): Missouri Tallgrass Prairie is located in Missouri, USA, at coordinates 37.5, -94.6. This grassland supports species such as bluestem, bison, deer, and the greater prairie-chicken.
@@ -32,9 +44,9 @@
 
 ## Fisherman's (`rifishermans`)
 
-**Story** (45 words): Marconi, formerly called Fisherman's, is an unincorporated community in Marin County, California, United States, located on the northeast shore of Tomales Bay. Inhabitants of an old Native American settlement shipped seafood from here via railroad before the Marconi Wireless Company bought the site in 1913.
+**Story** (24 words): Marconi is an unincorporated community in Marin County, California, United States, formerly called Fisherman's. It is located on the northeast shore of Tomales Bay.
 
-**Why it matters** (24 words): The California State Parks system took over the site in the 1980s and now operates it as the Marconi Conference Center State Historic Park.
+**Why it matters** (28 words): The site was once an old Native American settlement where inhabitants shipped seafood via railroad. In 1913, the Marconi Wireless Company established a transpacific wireless telegraph station here.
 
 ## John L. Curran Fishing Area (`rijohnlcurranfishi`)
 
@@ -77,16 +89,4 @@
 **Story** (37 words): Snake Den State Park is a public recreation area occupying 1,000 acres in the town of Johnston, Rhode Island. It includes a working farm, Dame Farm, and features walking trails for visitors to view foliage and wildlife.
 
 **Why it matters** (24 words): The state established the park to rescue open space in the greater Providence metropolitan area and to preserve part of the state's farming history.
-
-## South Shore Management Area (`risouthshoremanage`)
-
-**Story** (28 words): South Shore Management Area is located in Rhode Island, USA. It is home to many animals and plants such as Bear Oak, Song Sparrow, and the Harp seal.
-
-**Why it matters** (21 words): It supports various wildlife species like the Monarch butterfly and the Eastern cottontail, which interact with plants found within the area.
-
-## Aiken State Park (`scaiken`)
-
-**Story** (41 words): Aiken State Park is a state park located near the town of Windsor in Aiken County, South Carolina. Built in 1934, it is one of the 16 original parks in South Carolina and features a boat ramp on the Edisto River.
-
-**Why it matters** (19 words): The park provides amenities like a boat ramp on the Edisto River and includes a 1.7 mile canoe trail.
 

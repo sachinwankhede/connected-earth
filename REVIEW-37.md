@@ -1,5 +1,11 @@
 # REVIEW-37.md
 
+## Natchez State Park (`msnatchez`)
+
+**Story** (30 words): Natchez State Park is a public recreation area located in the U.S. state of Mississippi. The park features Natchez Lake, where the state record largemouth bass was caught in 1992.
+
+**Why it matters** (19 words): The park provides a habitat for various animals and plants, including white-tailed deer, tufted titmouse, sweetgum, and water oak.
+
 ## Paul B. Johnson State Park (`mspaulbjohnson`)
 
 **Story** (30 words): Paul B. Johnson State Park is a public recreation area located in Mississippi, USA. Situated on rolling hills with southern yellow pines, oaks, and flowering dogwoods, it features Geiger Lake.
@@ -83,10 +89,4 @@
 **Story** (41 words): Giant Springs State Park is located in Montana, USA, near Great Falls. It features Giant Springs, a large first-magnitude spring that serves as the headwaters of the Roe River. The park was established in the mid-1970s as a Montana State Park.
 
 **Why it matters** (36 words): The spring is formed by an opening in a part of the vast Madison aquifer, which underlies five United States states and three Canadian provinces. Some of the spring discharge is used for a trout hatchery.
-
-## Hell Creek Recreation Area (`mthellcreek`)
-
-**Story** (36 words): Hell Creek Recreation Area has Bortle scale class 1 skies with low light pollution. Occupying 337 acres on the south side of Fort Peck Lake in Montana, USA, it sits twenty miles due north of Jordan.
-
-**Why it matters** (21 words): The public recreation area provides a habitat where species such as the mule deer, Canada goose, and American Robin are recorded.
 

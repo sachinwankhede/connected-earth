@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims President Theodore Roosevelt signed the deed to the original fort's land over to the state as a park in 1907, but the source text states he signed the deed to the original fort's land over to the state as Fort Abraham Lincoln State Park."
+ ],
+ "reason": "The text incorrectly identifies the name of the park at the time of the deed transfer, which is a factual error.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Fort Abraham Lincoln State Park is a North Dakota state park located 7 miles south of Mandan, United States. The park is home to the replica Mandan On-A-Slant Indian Village and reconstructed military buildings including the Custer House. In 1907, President Theodore Roosevelt signed the deed to the original fort's land over to the state as a park.",
+ "matters": "The Mandan Indian tribe established a village at the confluence of the Missouri and Heart Rivers in about 1575, building earth lodges and thriving by hunting bison and growing crops.",
+ "id": "ndfortabrahamlinco",
+ "name": "Fort Abraham Lincoln State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4191,
+  "candidatesTokenCount": 110,
+  "totalTokenCount": 4301,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4191
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T12:40:14+00:00",
+ "rejected": "The text claims President Theodore Roosevelt signed the deed to the original fort's land over to the state as a park in 1907, but the source text states he signed the deed to the original fort's land over to the state as Fort Abraham Lincoln State Park."
+}

@@ -1,5 +1,11 @@
 # REVIEW-77.md
 
+## Buckhorn State Park (`wibuckhorn`)
+
+**Story** (32 words): Buckhorn State Park is a 6,990-acre Wisconsin state park southeast of Necedah. It occupies a peninsula on Castle Rock Lake, a reservoir formed at the confluence of the Wisconsin and Yellow rivers.
+
+**Why it matters** (36 words): A portion of the park is preserved as Buckhorn Barrens, part of the Wisconsin State Natural Areas Program. Land purchases made between 1974 and 2009 aim to allow the land to return to a natural state.
+
 ## Chippewa Moraine State Recreation Area (`wichippewamoraine`)
 
 **Story** (23 words): Chippewa Moraine State Recreation Area is located in northwestern Chippewa County, Wisconsin, United States. It preserves numerous glacial landforms and is largely undeveloped.
@@ -11,12 +17,6 @@
 **Story** (41 words): Copper Falls State Park is a state park in Ashland County, Wisconsin, United States. Created in 1929, it contains a section of the Bad River and its tributary the Tylers Forks, which flow through a gorge and drop over several waterfalls.
 
 **Why it matters** (23 words): The park includes a portion of the North Country National Scenic Trail and offers trout fishing on the Bad River and Tylers Forks.
-
-## Devil's Lake State Park (`widevilslakestatep`)
-
-**Story** (41 words): Devil's Lake State Park is a state park located in the Baraboo Range in eastern Sauk County, Wisconsin, United States. Encompassing 9,217 acres, it is the largest state park in Wisconsin and is known for its quartzite bluffs along Devil's Lake.
-
-**Why it matters** (33 words): The Southern portion of the Baraboo Hills is a National Natural Landmark and one of the Last Great Places. The park is managed alongside Parfrey's Glen, which is Wisconsin's first state natural area.
 
 ## Governor Dodge State Park (`wigovernordodge`)
 

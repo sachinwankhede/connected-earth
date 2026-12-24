@@ -1,28 +1,28 @@
 {
  "verdict": "flag",
  "problems": [
-  "The location of Fisherman's is identified as Rhode Island in the source text, but the story places it in California."
+  "The texts describe a location in California, while the source file defines the place as being in Rhode Island."
  ],
- "reason": "The provided texts contain a major factual contradiction regarding the geographical location of the place compared to the source data.",
+ "reason": "The provided texts describe a completely different geographical location than the one specified in the source file.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Marconi, formerly called Fisherman's, is an unincorporated community in Marin County, California, United States, located on the northeast shore of Tomales Bay. Inhabitants of an old Native American settlement shipped seafood from here via railroad before the Marconi Wireless Company bought the site in 1913.",
- "matters": "The California State Parks system took over the site in the 1980s and now operates it as the Marconi Conference Center State Historic Park.",
+ "story": "Marconi is an unincorporated community in Marin County, California, United States, formerly called Fisherman's. It is located on the northeast shore of Tomales Bay.",
+ "matters": "The site was once an old Native American settlement where inhabitants shipped seafood via railroad. In 1913, the Marconi Wireless Company established a transpacific wireless telegraph station here.",
  "id": "rifishermans",
  "name": "Fisherman's",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 2099,
-  "candidatesTokenCount": 75,
-  "totalTokenCount": 2174,
+  "promptTokenCount": 2077,
+  "candidatesTokenCount": 69,
+  "totalTokenCount": 2146,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 2099
+    "tokenCount": 2077
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T11:04:08+00:00",
- "rejected": "The location of Fisherman's is identified as Rhode Island in the source text, but the story places it in California."
+ "at": "2026-12-24T12:42:01+00:00",
+ "rejected": "The texts describe a location in California, while the source file defines the place as being in Rhode Island."
 }

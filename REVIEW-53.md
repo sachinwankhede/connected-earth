@@ -1,5 +1,17 @@
 # REVIEW-53.md
 
+## South Shore Management Area (`risouthshoremanage`)
+
+**Story** (28 words): South Shore Management Area is located in Rhode Island, USA. It is home to many animals and plants such as Bear Oak, Song Sparrow, and the Harp seal.
+
+**Why it matters** (21 words): It supports various wildlife species like the Monarch butterfly and the Eastern cottontail, which interact with plants found within the area.
+
+## Aiken State Park (`scaiken`)
+
+**Story** (41 words): Aiken State Park is a state park located near the town of Windsor in Aiken County, South Carolina. Built in 1934, it is one of the 16 original parks in South Carolina and features a boat ramp on the Edisto River.
+
+**Why it matters** (19 words): The park provides amenities like a boat ramp on the Edisto River and includes a 1.7 mile canoe trail.
+
 ## Baker Creek State Park (`scbakercreek`)
 
 **Story** (34 words): Baker Creek State Park is located in South Carolina, USA, adjacent to Lake Thurmond near the town of McCormick. The park sits on land leased in 1967 from the US Army Corps of Engineers.
@@ -77,16 +89,4 @@
 **Story** (49 words): Lee State Park is located in Lee County, South Carolina along the Lynches River. The park was developed by the Civilian Conservation Corps during the Great Depression of the 1930s. Archaeology studies show American Indians occupied the park at least five distinct times between 6000 BC and 1000 AD.
 
 **Why it matters** (24 words): The park features the Lee Environmental Education Center, which includes a wetland ecology lab and exhibits about the habitats and wildlife of the park.
-
-## Little Pee Dee State Park (`sclittlepeedee`)
-
-**Story** (34 words): Little Pee Dee State Park is a state park located near the town of Dillon in Dillon County, South Carolina. The park land includes a part of a Carolina Bay and adjacent sand rim.
-
-**Why it matters** (18 words): The park land includes relict thermokarst lakes that formed several thousands of years ago during past ice ages.
-
-## Oconee State Park (`scoconee`)
-
-**Story** (40 words): Oconee State Park is located in the Blue Ridge Mountain region of South Carolina. This 1165-acre park was created by the Civilian Conservation Corps in the 1930s. It features cabins, camping, two small lakes, and eight nature and hiking trails.
-
-**Why it matters** (25 words): The southern end of the Foothills Trail and the western end of the Oconee Passage of the Palmetto Trail are located in Oconee State Park.
 

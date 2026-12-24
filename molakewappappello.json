@@ -1,6 +1,6 @@
 {
- "story": "Lake Wappappello State Park is located in Missouri, USA. The division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.",
- "matters": "In the U.S. state of Missouri both state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.",
+ "story": "Lake Wappappello State Park is located in Missouri, USA. Species found near the park include the whitetaileddee and the Turkey Vulture.",
+ "matters": "The park is one of the state parks and state historic sites in Missouri administered by the Division of State Parks of the Missouri Department of Natural Resources.",
  "article": "List of Missouri state parks",
  "id": "molakewappappello",
  "name": "Lake Wappappello State Park",
@@ -8,8 +8,8 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 1507,
-  "candidatesTokenCount": 79,
-  "totalTokenCount": 1586,
+  "candidatesTokenCount": 75,
+  "totalTokenCount": 1582,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -18,5 +18,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T10:55:42+00:00"
+ "at": "2026-12-24T12:27:16+00:00"
 }

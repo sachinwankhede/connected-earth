@@ -1,5 +1,17 @@
 # REVIEW-43.md
 
+## Delaware and Raritan Canal State Park (`njdelawareandrarit`)
+
+**Story** (44 words): Delaware and Raritan Canal State Park is a New Jersey state park along the Delaware and Raritan Canal. In 1974, most of the canal system was declared a New Jersey state park. It features a graded natural-surface trail along the side of the canal.
+
+**Why it matters** (35 words): It is a greenway through one of the most heavily populated parts of the world, connecting with the trails in Pennsylvania's Delaware Canal State Park by way of five bridges that cross the Delaware River.
+
+## Double Trouble State Park, New Jersey (`njdoubletrouble`)
+
+**Story** (47 words): Double Trouble State Park is located in Berkeley and Lacey Townships in Ocean County, in the U.S. state of New Jersey. The park was once a company town that grew around a cranberry farm and packing plant. It features fourteen restored historic structures and a wilderness area.
+
+**Why it matters** (32 words): The park's wilderness is part of the Pine Barrens ecosystem. Cedar Creek runs through the area, providing the water needed for cranberry culture and serving as a source of water for wildlife.
+
 ## Hacklebarney State Park (`njhacklebarney`)
 
 **Story** (42 words): Hacklebarney State Park is located in the U.S. state of New Jersey. The park has 978 acres and features the Black River running through the middle of it. Wildlife living within the park includes the black bear, fox, woodchuck, deer, and squirrels.
@@ -77,16 +89,4 @@
 **Story** (43 words): Voorhees State Park is located in Lebanon Township in the U.S. state of New Jersey and covers 1,400 acres. It began in 1929 when a former governor donated his farm, and it later served as a Civilian Conservation Corps camp in the 1930s.
 
 **Why it matters** (24 words): The state park offers views of Spruce Run Reservoir and Round Valley Reservoir and features the Paul Robinson Observatory, which provides public sky-watch programs.
-
-## Washington Crossing State Park (`njwashingtoncrossi`)
-
-**Story** (35 words): Washington Crossing State Park covers 3,575 acres in New Jersey, USA. Its natural area consists of 140 acres of mixed hardwood forests and fields that offer locations for hiking, picnics, nature walks and cross-country skiing.
-
-**Why it matters** (20 words): The park area, together with Washington Crossing Historic Park on the Pennsylvania side, comprise the Washington's Crossing National Historic Landmark.
-
-## Wawayanda State Park (`njwawayanda`)
-
-**Story** (36 words): Wawayanda State Park is a 34,350-acre state park located in northern New Jersey. It features 60 miles of hiking trails, including a 20 miles stretch of the Appalachian Trail, and includes Wawayanda Mountain and Wawayanda Lake.
-
-**Why it matters** (25 words): The park is part of the Northeastern coastal forests ecoregion and is home to the red-shouldered hawk, the barred owl and the great blue heron.
 

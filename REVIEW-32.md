@@ -1,5 +1,11 @@
 # REVIEW-32.md
 
+## Itasca State Park (`mnitasca`)
+
+**Story** (46 words): Itasca State Park is located in Minnesota, United States, and contains the headwaters of the Mississippi River. Established on April 20, 1891, it is Minnesota's first state park and spans 32,690 acres. Some of the red pine trees in the park are over 200 years old.
+
+**Why it matters** (34 words): Three terrestrial biomes intersect in the region to provide a habitat for numerous animals and vegetation. The area includes some of the finest remaining stands of virgin red pine, spruce-balsam fir, and maple-basswood-aspen forest.
+
 ## Jay Cooke State Park (`mnjaycooke`)
 
 **Story** (45 words): Jay Cooke State Park is a state park of Minnesota, United States, protecting the lower reaches of the Saint Louis River. The park reaches a size of 8,818 acres and celebrates its 100-year anniversary. It features a rocky gorge and historic Civilian Conservation Corps structures.
@@ -83,10 +89,4 @@
 **Story** (43 words): Zippel Bay State Park is a state park located in Lake of the Woods County, Minnesota in the United States. Established in 1959, the park is home to a diverse population of jack pine, birch, and quaking aspen trees, along with various wildlife.
 
 **Why it matters** (29 words): The bay in the park is one of four known breeding areas for the rare piping plover, which is nearing extinction in the Great Lakes region of North America.
-
-## Dr. Edmund A. Babler Memorial State Park (`mobabler`)
-
-**Story** (35 words): Dr. Edmund A. Babler Memorial State Park is located in Missouri, USA. In the U.S. state of Missouri, state parks are administered by the Division of State Parks of the Missouri Department of Natural Resources.
-
-**Why it matters** (22 words): As of 2026, the division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
 

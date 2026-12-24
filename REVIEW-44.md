@@ -1,5 +1,17 @@
 # REVIEW-44.md
 
+## Washington Crossing State Park (`njwashingtoncrossi`)
+
+**Story** (35 words): Washington Crossing State Park covers 3,575 acres in New Jersey, USA. Its natural area consists of 140 acres of mixed hardwood forests and fields that offer locations for hiking, picnics, nature walks and cross-country skiing.
+
+**Why it matters** (20 words): The park area, together with Washington Crossing Historic Park on the Pennsylvania side, comprise the Washington's Crossing National Historic Landmark.
+
+## Wawayanda State Park (`njwawayanda`)
+
+**Story** (36 words): Wawayanda State Park is a 34,350-acre state park located in northern New Jersey. It features 60 miles of hiking trails, including a 20 miles stretch of the Appalachian Trail, and includes Wawayanda Mountain and Wawayanda Lake.
+
+**Why it matters** (25 words): The park is part of the Northeastern coastal forests ecoregion and is home to the red-shouldered hawk, the barred owl and the great blue heron.
+
 ## Bluewater Lake State Park (`nmbluewaterlake`)
 
 **Story** (42 words): Bluewater Lake State Park is located in Prewitt, New Mexico, United States, in the Zuni Mountains. The state park encompasses approximately 3,000 acres, and the lake has a surface area of approximately 1,200 acres. It is popular for fishing and bird watching.
@@ -74,19 +86,7 @@
 
 ## Living Desert State Park (`nmlivingdesert`)
 
-**Story** (25 words): Living Desert State Park is located in New Mexico, USA. It is home to various species such as the vine-cactus, cowtongue cactus, and white-tailed deer.
+**Story** (44 words): The Living Desert Zoo and Gardens State Park is located in New Mexico, USA, overlooking the north edge of Carlsbad and the Pecos River. It originated in 1967 with land donations and displays plants and animals of the Chihuahuan Desert in their native habitats.
 
-**Why it matters** (18 words): The park shelters diverse species including the turkey vulture and bobcat, forming a local ecosystem within New Mexico.
-
-## Navajo Lake State Park (`nmnavajolake`)
-
-**Story** (45 words): Navajo Lake State Park is located in northwestern New Mexico, USA, in San Juan County and Rio Arriba County. The park includes portions of a 15,600-acre reservoir that is over 25 miles long and was formed by the completion of the Navajo Dam in 1962.
-
-**Why it matters** (29 words): The park is part of the Colorado River Storage Project, which manages the upper reaches of the San Juan River and stores and releases water used locally for irrigation.
-
-## Percha Dam State Park (`nmperchadam`)
-
-**Story** (44 words): Percha Dam State Park is a state park of New Mexico, United States, encompassing 80 acres on the Rio Grande south of Truth or Consequences. The dam raises the elevation of the Rio Grande slightly to allow irrigation of the chile pepper crop downstream.
-
-**Why it matters** (19 words): The park is popular for fishing, rafting, kayaking, and bird watching, especially during the spring and autumn migration seasons.
+**Why it matters** (23 words): The zoo and botanical garden displays native animal species and hundreds of cacti and succulents from around the world in their native habitats.
 

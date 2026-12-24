@@ -1,5 +1,11 @@
 # REVIEW-19.md
 
+## Thousand Springs State Park (`idthousandsprings`)
+
+**Story** (47 words): Thousand Springs State Park is in Idaho, USA, and consists of multiple units created in 2005. It features lakes and wetlands, including Billingsley Creek, Malad Gorge, Niagara Springs, and Ritter Island. The Earl M. Hardy Box Canyon Springs Nature Preserve contains the eleventh-largest spring in North America.
+
+**Why it matters** (32 words): The park includes a nature preservation area and units that protect local habitats. Rock pigeons, red-tailed hawks, and golden eagles nest in Malad Gorge, while yellow-bellied marmots live on the canyon floor.
+
 ## Three Island Crossing State Park (`idthreeislandcross`)
 
 **Story** (43 words): Three Island Crossing State Park is located in Glenns Ferry, Idaho, United States, and interprets a ford of the Snake River on the Oregon Trail. Opened as a state park in 1971, the area features camping, cabins, disk golf, and a visitors center.
@@ -60,6 +66,12 @@
 
 **Why it matters** (30 words): The conservation area is a principal pheasant hatchery for the Illinois Department of Natural Resources, producing 80,000 to 100,000 hatchlings annually, and contains one of Illinois's largest American sycamore trees.
 
+## Fox Ridge State Park (`ilfoxridge`)
+
+**Story** (31 words): Fox Ridge State Park is an Illinois state park on 2,064 acres in Coles County, United States. The State of Illinois took over ownership of the park sometime in the 1930s.
+
+**Why it matters** (14 words): The park provides a habitat for various recorded species including the whitetaileddee and turkeyvulture.
+
 ## Frank Holten State Recreation Area (`ilfrankholten`)
 
 **Story** (43 words): Frank Holten State Recreation Area is an urban Illinois state park covering 1,080 acres in unincorporated Centreville Township, United States. It contains two lakes, Whispering Willow Lake and Grand Marais Lake, totaling more than 200 acres of water and 5 miles of shoreline.
@@ -77,16 +89,4 @@
 **Story** (29 words): Illini State Park covers 510 acres in LaSalle County, Illinois, United States. It entered into the state park system in 1934 and was dedicated a year later in 1935.
 
 **Why it matters** (22 words): The Department of Natural Resources closed the park from November 2008 to February 2009 due to budget cuts before it was reopened.
-
-## Lake Murphysboro State Park (`illakemurphysboro`)
-
-**Story** (39 words): Lake Murphysboro State Park is an Illinois state park in Jackson County, Illinois, United States. It covers 1,022 acres and features a lake where a famous video was filmed right before the dam drop to the Big Muddy River.
-
-**Why it matters** (20 words): The park contains various recorded species such as the tuliptree, eastern redbud, black sumac, sweetgum, prairie trillium, and Davis sedge.
-
-## Lincoln's New Salem State Historic Site (`illincolnsnewsalem`)
-
-**Story** (34 words): Lincoln's New Salem State Historic Site covers 700 acres in Illinois and includes extensive woodlands. It is a reconstruction of the former village of New Salem, where Abraham Lincoln lived from 1831 to 1837.
-
-**Why it matters** (26 words): The site commemorates Illinois' frontier history and Lincoln's residency, and was added to the National Register of Historic Places under the name Lincoln's New Salem Village.
 

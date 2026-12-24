@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a neutral, informative tone suitable for a general audience.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Fort Pillow State Historic Park is located in western Tennessee in Lauderdale County on the Chickasaw Bluffs overlooking the Mississippi River. The 1,642 acre park preserves the American Civil War site of the Battle of Fort Pillow and features historic earthworks, a museum, and interpretive sites.",
+ "matters": "The earthworks are rich in historic and archaeological significance and were added to the National Register of Historic Places in 1973, later being designated as a National Historic Landmark in 1974.",
+ "id": "tnfortpillow",
+ "name": "Fort Pillow State Historic Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1908,
+  "candidatesTokenCount": 50,
+  "totalTokenCount": 1958,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1908
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T12:44:47+00:00"
+}

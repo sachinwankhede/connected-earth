@@ -1,5 +1,11 @@
 # REVIEW-70.md
 
+## Willard Bay State Park (`utwillardbay`)
+
+**Story** (37 words): Willard Bay State Park is located on the eastern shore of Willard Bay in Utah, USA. The man-made freshwater reservoir was completed in 1964 and covers 9,900 acres. The area features cottonwood and other high desert trees.
+
+**Why it matters** (30 words): In winter, the area serves as a wildlife area for watching nesting eagles. Fish in Willard Bay include black crappie, walleye, wiper, smallmouth bass, channel catfish, bluegill, and gizzard shad.
+
 ## Andy Guest/Shenandoah River State Park (`vaandyguestshenand`)
 
 **Story** (40 words): Shenandoah River State Park covers 1,619 acres along the South Fork Shenandoah River near the town of Bentonville, Virginia, United States. Established in 1994, it was named for Virginia Delegate Andy Guest, who was long a resident of the area.
@@ -83,10 +89,4 @@
 **Story** (25 words): Natural Bridge State Park is located in Virginia, USA. It is home to various species such as the white-tailed deer and the American black bear.
 
 **Why it matters** (14 words): White-tailed deer eat plants like large white trillium and northern white-cedar in this region.
-
-## New River Trail State Park (`vanewrivertrail`)
-
-**Story** (30 words): New River Trail State Park is located in southwest Virginia and spans 1,217 acres alongside a rail trail. Designated a National Recreation Trail, the linear park follows the New River.
-
-**Why it matters** (24 words): The park adjoins Mount Rogers National Recreation Area and features wildlife such as the North American river otter, white-tailed deer, and American black bear.
 
