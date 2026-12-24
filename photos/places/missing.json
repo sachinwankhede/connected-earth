@@ -911,18 +911,6 @@
 },
 "status": "nophoto"
 },
-"metroutpond": {
-"attempts": 3,
-"checkedAt": "2026-11-17T16:09:37.437732+00:00",
-"expiresAt": "2027-05-16T16:09:37.437732+00:00",
-"inputs": {
-"lat": 44.229,
-"lon": -70.8255,
-"name": "Trout Pond",
-"title": "Trout Pond"
-},
-"status": "wrongpage"
-},
 "mikalhaventrailses": {
 "attempts": 2,
 "checkedAt": "2026-11-17T16:09:43.612762+00:00",
@@ -1184,18 +1172,6 @@
 "lon": -71.2227,
 "name": "White Lake State Park",
 "title": "White Lake State Park"
-},
-"status": "nophoto"
-},
-"njbuckmountain": {
-"attempts": 2,
-"checkedAt": "2026-11-17T16:10:59.446337+00:00",
-"expiresAt": "2027-05-16T16:10:59.446337+00:00",
-"inputs": {
-"lat": 40.9773,
-"lon": -74.4148,
-"name": "Buck Mountain",
-"title": "Buck Mountain"
 },
 "status": "nophoto"
 },
@@ -1540,18 +1516,6 @@
 "title": "Queens Forth Historic Site"
 },
 "status": "nophoto"
-},
-"riraymond": {
-"attempts": 3,
-"checkedAt": "2026-11-17T16:12:05.452764+00:00",
-"expiresAt": "2027-05-16T16:12:05.452764+00:00",
-"inputs": {
-"lat": 41.9825,
-"lon": -71.6425,
-"name": "Raymond",
-"title": "Raymond"
-},
-"status": "wrongpage"
 },
 "risaylesfinishing": {
 "attempts": 2,
