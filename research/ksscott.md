@@ -19,7 +19,7 @@ Hackberry (Celtis occidentalis), Swamp Milkweed (Asclepias incarnata), Chokecher
 
 ## 4. Wikipedia text
 ### Lake Scott State Park
-Source: <https://en.wikipedia.org/wiki/Lake_Scott_State_Park> (CC BY-SA), retrieved 2026-12-24. Revision 1364381784.
+Source: <https://en.wikipedia.org/wiki/Lake_Scott_State_Park> (CC BY-SA), retrieved 2026-12-24. Revision 1364381784. Asked as "Scott State Park".
 
 Lake Scott State Park is a 1,020-acre (410 ha) Kansas state park in Scott County, Kansas in the United States. The park was established in 1928 following a donation of the land by the Herbert Steele family. The park, also known as Scott State Park, surrounds Lake Scott, a spring-fed freshwater lake. Lake Scott State Park is between Oakley and Scott City, about one mile west of U.S. Route 83 on Route K-95. The park is open for year-round recreation including camping, hunting, fishing, hiking, boating and picnicking. Lake Scott State Park is home to the only known Indian pueblo in Kansas, El Cuartelejo.
 

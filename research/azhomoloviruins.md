@@ -19,7 +19,7 @@ Silverleaf nightshade (Solanum elaeagnifolium), Gambel oak (Quercus gambelii), S
 
 ## 4. Wikipedia text
 ### Homolovi State Park
-Source: <https://en.wikipedia.org/wiki/Homolovi_State_Park> (CC BY-SA), retrieved 2026-12-24. Revision 1387801823.
+Source: <https://en.wikipedia.org/wiki/Homolovi_State_Park> (CC BY-SA), retrieved 2026-12-24. Revision 1387801823. Asked as "Homolovi Ruins State Park".
 
 Homolovi State Park is a state park of Arizona, United States, preserving over 300 Ancestral Puebloan archaeological sites. Homolovi or Homol'ovi (the Hopi spelling of the word) is a Hopi word meaning "place of the little hills". The park is located just over a mile north of Winslow, Arizona, and features historical exhibits, interpretive programs, birdwatching, and hiking. There is a year-round campground, restrooms with showers  and an RV dump station. The park was closed to visitors from February 22, 2010 to March 18, 2011 due to state budget cuts.
 From 1986 to its 2011 reopening, the name of the park was Homolovi Ruins State Park. The Hopi tribe lobbied the Arizona parks board to remove "Ruins" from the name, as the Hopi tribe considers them spiritually alive. During a meeting in Winslow on March 17, 2011, the board unanimously voted to change the name and to add the tagline "ancestral Hopi villages" to the park.

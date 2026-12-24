@@ -19,7 +19,7 @@ Bull Pine (Pinus ponderosa), Devil's beggartick (Bidens frondosa), Hoary vervain
 
 ## 4. Wikipedia text
 ### Fort Robinson
-Source: <https://en.wikipedia.org/wiki/Fort_Robinson> (CC BY-SA), retrieved 2026-12-24. Revision 1391597287.
+Source: <https://en.wikipedia.org/wiki/Fort_Robinson> (CC BY-SA), retrieved 2026-12-24. Revision 1391597287. Asked as "Fort Robinson State Park".
 
 Fort Robinson is a former U.S. Army fort and now a major feature of Fort Robinson State Park, a 22,000-acre (8,900 ha) public recreation and historic preservation area located 2 miles (3.2 km) west of Crawford on U.S. Route 20 in the Pine Ridge region of northwest Nebraska.
 The fort was declared a National Historic Landmark in 1960 and is part of the Fort Robinson and Red Cloud Agency historic district. This includes Fort Robinson and the site of the second Red Cloud Agency (about 1.5 mi (2.4 km) to the east). The district also includes the Camp Canby site and the 1886 Percy Homestead. The fort is managed by the Nebraska Game and Parks Commission, with some individual buildings operated by the Nebraska State Historical Society and the University of Nebraska–Lincoln.

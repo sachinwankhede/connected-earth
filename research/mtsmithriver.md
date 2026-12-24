@@ -19,7 +19,7 @@ Fee's lip fern (Myriopteris gracilis), Geyer's onion (Allium geyeri), Sprengel s
 
 ## 4. Wikipedia text
 ### Smith River State Recreational Waterway
-Source: <https://en.wikipedia.org/wiki/Smith_River_State_Recreational_Waterway> (CC BY-SA), retrieved 2026-12-24. Revision 1380087818.
+Source: <https://en.wikipedia.org/wiki/Smith_River_State_Recreational_Waterway> (CC BY-SA), retrieved 2026-12-24. Revision 1380087818. Asked as "Smith River State Park".
 
 Smith River State Recreational Waterway, popularly known as the Smith River State Park, is a protected river corridor and "virtual park" owned and operated by the state of Montana in the United States. The site is not officially a state park, but rather a State Recreational Waterway and managed River Corridor. The park consists of the state-owned Smith River; a Montana Department of Fish, Wildlife and Parks (FWP) put-in access point, Camp Baker; 27 FWP-owned and -leased boat camps on the shore of the river; and the FWP-owned Eden Bridge take-out point. Little of the area is owned by FWP. Much of the surrounding shoreline is owned by the United States Forest Service, United States Bureau of Land Management, and private owners. Through management agreements with other government agencies and private landowners, FWP manages the 58.9-mile (94.8 km) Smith River Corridor as a "virtual state park". The Smith River is the only river in the state of Montana where a permit is required to boat or float on the river.
 

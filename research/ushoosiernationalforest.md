@@ -1,6 +1,6 @@
 # Research file: Hoosier National Forest (ushoosiernationalforest)
 
-Retrieved 2026-12-12. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Indiana, Kentucky, USA. Coordinates 39.0065, -86.344. Kind: Forest.
@@ -19,7 +19,7 @@ Fan Clubmoss (Diphasiastrum digitatum), Goldenseal (Hydrastis canadensis), Fire-
 
 ## 4. Wikipedia text
 ### Hoosier National Forest
-Source: <https://en.wikipedia.org/wiki/Hoosier_National_Forest> (CC BY-SA), retrieved 2026-12-12.
+Source: <https://en.wikipedia.org/wiki/Hoosier_National_Forest> (CC BY-SA), retrieved 2026-12-24. Revision 1388528805.
 
 The Hoosier National Forest is a property managed by the United States Forest Service in the hills of Southern Indiana. Composed of four separate sections, each of which has many parcels, it has a total area of 204,303 acres (827 km2; 319 sq mi). Hoosier National Forest's headquarters are located in Bedford, with a regional office in Tell City. Prominent places within the Forest include the Lick Creek Settlement Site, the Potts Creek Rockshelter Archeological Site, and the Jacob Rickenbaugh House.
 
@@ -47,7 +47,7 @@ The trail system has almost 266 miles (428 km), and allows horseback riding and 
 All trail locations are within the state of Indiana.
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-12. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
@@ -73,7 +73,7 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-12. 
 | Eastern cottontail -> Virginia opossum | g | Didelphis virginiana -> Sylvilagus floridanus | 2 record(s): Didelphis virginiana eats Sylvilagus floridanus; Didelphis virginiana preysOn Sylvilagus floridanus |
 | White-tailed deer -> Virginia opossum | g | Didelphis virginiana -> Odocoileus virginianus | 1 record(s): Didelphis virginiana eats Odocoileus virginianus |
 | Southern flying squirrel -> Bobcat | g | Lynx rufus -> Glaucomys volans | 2 record(s): Lynx rufus eats Glaucomys volans |
-| North American beaver -> Bobcat | g | Lynx rufus -> Castor canadensis | 4 record(s): Lynx rufus eats Castor canadensis; Lynx rufus rufus preysOn Castor canadensis; Lynx rufus preysOn Castor canadensis |
+| North American beaver -> Bobcat | g | Lynx rufus -> Castor canadensis | 4 record(s): Lynx rufus eats Castor canadensis; Lynx rufus preysOn Castor canadensis; Lynx rufus rufus preysOn Castor canadensis |
 | Eastern cottontail -> Bobcat | g | Lynx rufus -> Sylvilagus floridanus | 5+ record(s): Lynx rufus eats Sylvilagus floridanus; Lynx rufus preysOn Sylvilagus floridanus |
 | White-tailed deer -> Bobcat | g | Lynx rufus -> Odocoileus virginianus | 5+ record(s): Lynx rufus eats Odocoileus virginianus; Lynx rufus preysOn Odocoileus virginianus |
 | American Crow -> Bobcat | g | Lynx rufus -> Corvus brachyrhynchos | 1 record(s): Lynx rufus eats Corvus brachyrhynchos |
@@ -113,5 +113,5 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-12. 
 | Raccoon -> Bobcat | g | Lynx rufus -> Procyon lotor | 4 record(s): Lynx rufus eats Procyon lotor; Lynx rufus preysOn Procyon lotor |
 
 ### Links with no GloBI record (be careful with these)
-(none)
+- Eastern cottontail -> Raccoon (not queried this run)
 

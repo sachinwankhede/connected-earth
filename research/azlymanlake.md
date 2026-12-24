@@ -1,6 +1,6 @@
 # Research file: Lyman Lake State Park (azlymanlake)
 
-Retrieved 2026-12-23. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Arizona, USA. Coordinates 34.3636, -109.3798. Kind: Lakes & wetlands.
@@ -19,7 +19,7 @@ Fremont cottonwood (Populus fremontii), Rocky Mountain zinnia (Zinnia grandiflor
 
 ## 4. Wikipedia text
 ### Lyman Reservoir
-Source: <https://en.wikipedia.org/wiki/Lyman_Reservoir> (CC BY-SA), retrieved 2026-12-23. Revision 1366457692.
+Source: <https://en.wikipedia.org/wiki/Lyman_Reservoir> (CC BY-SA), retrieved 2026-12-24. Revision 1366457692. Asked as "Lyman Lake State Park".
 
 The Lyman Reservoir is a reservoir on the Little Colorado River located 17 miles (27 km) north of Springerville. It is the largest lake in the region. Lyman Lake State Park attracts anglers, as well as campers and water skiers year-round.
 
@@ -33,7 +33,7 @@ An irrigation impoundment on the Little Colorado River, Lyman Reservoir consists
 The State Parks and Recreation Department maintains year-round visitor amenities. Due to the vast size of Lyman Lake, there are no restrictions on boat sizes. A wide variety of watercraft are also authorized in the park such as canoes, kayaks, and jet skis. The park consists of 56 campsites.
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-23. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|

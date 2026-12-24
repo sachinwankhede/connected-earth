@@ -19,7 +19,7 @@ Parsley-hawthorn (Crataegus marshallii), Muscadine Grape (Vitis rotundifolia), B
 
 ## 4. Wikipedia text
 ### DeGray Lake Resort State Park
-Source: <https://en.wikipedia.org/wiki/DeGray_Lake_Resort_State_Park> (CC BY-SA), retrieved 2026-12-24. Revision 1370228538.
+Source: <https://en.wikipedia.org/wiki/DeGray_Lake_Resort_State_Park> (CC BY-SA), retrieved 2026-12-24. Revision 1370228538. Asked as "De Gray State Park".
 
 DeGray Lake Resort State Park is a 984-acre (398 ha) Arkansas state park in Clark and Hot Spring counties, Arkansas in the United States. Situated in the Ouachita Mountains, the park features the 13,800-acre (5,600 ha) DeGray Lake, the park features a championship rated 18 hole golf course and Arkansas's only state park resort. The United States Army Corps of Engineers began constructing DeGray Dam on the Caddo River in 1963, and support for a state park began growing shortly after. The park was created in 1974, and the resort and golf course were added by 1975.
 
@@ -71,7 +71,7 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. 
 | Parsley-hawthorn -> American Crow | gf | Corvus brachyrhynchos -> Crataegus marshallii | 0 record(s):  |
 | Muscadine Grape -> Turkey vulture | gg | Cathartes aura -> Vitis rotundifolia | 0 record(s):  |
 | Canada goose -> Turkey vulture | g | Cathartes aura -> Branta canadensis | 1 record(s): Cathartes aura eats Branta canadensis |
-| White-tailed deer -> Turkey vulture | g | Cathartes aura -> Odocoileus virginianus | 3 record(s): Cathartes aura eats Odocoileus virginianus; Cathartes aura preysOn Odocoileus virginianus; Cathartes aura septentrionalis eats Odocoileus virginianus |
+| White-tailed deer -> Turkey vulture | g | Cathartes aura -> Odocoileus virginianus | 3 record(s): Cathartes aura septentrionalis eats Odocoileus virginianus; Cathartes aura eats Odocoileus virginianus; Cathartes aura preysOn Odocoileus virginianus |
 | Button-willow -> Green anole | gf | Anolis carolinensis -> Cephalanthus occidentalis | 0 record(s):  |
 | Sweetgum -> Carolina Chickadee | g | Poecile carolinensis -> Liquidambar styraciflua | 1 record(s): Poecile carolinensis eats Liquidambar styraciflua |
 | American beauty-berry -> Northern Cardinal | g | Cardinalis cardinalis -> Callicarpa americana | 1 record(s): Cardinalis cardinalis eats Callicarpa americana |

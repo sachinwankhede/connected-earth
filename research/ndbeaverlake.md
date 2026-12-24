@@ -19,7 +19,7 @@ Nuttall's sunflower (Helianthus nuttallii), Jerusalem Artichoke (Helianthus tube
 
 ## 4. Wikipedia text
 ### Beaver Lake State Park (North Dakota)
-Source: <https://en.wikipedia.org/wiki/Beaver_Lake_State_Park_%28North_Dakota%29> (CC BY-SA), retrieved 2026-12-24. Revision 1362482120.
+Source: <https://en.wikipedia.org/wiki/Beaver_Lake_State_Park_%28North_Dakota%29> (CC BY-SA), retrieved 2026-12-24. Revision 1362482120. Asked as "Beaver Lake State Park".
 
 Beaver Lake State Park is a public recreation area located in Logan County, North Dakota, about equidistant from Napoleon and Wishek. The state park occupies 273 acres (110 ha) of land on the western shore of 968-acre (392 ha) Beaver Lake and offers hiking, boating, swimming, fishing, cabins, and campground.
 

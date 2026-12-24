@@ -19,7 +19,7 @@ Staffvine (Celastrus scandens), Red-osier Dogwood (Cornus sericea), Prairie rose
 
 ## 4. Wikipedia text
 ### Fort Abraham Lincoln
-Source: <https://en.wikipedia.org/wiki/Fort_Abraham_Lincoln> (CC BY-SA), retrieved 2026-12-24. Revision 1377282767.
+Source: <https://en.wikipedia.org/wiki/Fort_Abraham_Lincoln> (CC BY-SA), retrieved 2026-12-24. Revision 1377282767. Asked as "Fort Abraham Lincoln State Park".
 
 Fort Abraham Lincoln State Park is a North Dakota state park located 7 miles (11 km) south of Mandan, North Dakota, United States. The park is home to the replica Mandan On-A-Slant Indian Village and reconstructed military buildings including the Custer House.
 

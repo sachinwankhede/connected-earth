@@ -19,7 +19,7 @@ White Oak (Quercus alba), Elliott's bent (Agrostis elliottiana), Dragon-arum (Ar
 
 ## 4. Wikipedia text
 ### Davidsonville Historic State Park
-Source: <https://en.wikipedia.org/wiki/Davidsonville_Historic_State_Park> (CC BY-SA), retrieved 2026-12-24. Revision 1362542906.
+Source: <https://en.wikipedia.org/wiki/Davidsonville_Historic_State_Park> (CC BY-SA), retrieved 2026-12-24. Revision 1362542906. Asked as "Old Davidsonville State Park".
 
 Davidsonville Historic State Park (formerly Old Davidsonville State Park) is a 163-acre (66 ha) Arkansas state park in Randolph County, Arkansas in the United States. Situated on a border between The Ozarks and the Arkansas Delta, the park preserves the remains of the abandoned frontier town of Davidsonville. The town was one of Arkansas Territory's first settlements when founded in 1815, serving as an important river port town on the Black River. The former townsite was made into a state park in 1957 and a monument was added to the National Register of Historic Places in 1974.
 
@@ -62,8 +62,8 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. 
 | Virginia-creeper -> Blue Jay | gf | Cyanocitta cristata -> Parthenocissus quinquefolia | 0 record(s):  |
 | Virginia-creeper -> Turkey vulture | gf | Cathartes aura -> Parthenocissus quinquefolia | 0 record(s):  |
 | Eastern cottontail -> Turkey vulture | g | Cathartes aura -> Sylvilagus floridanus | 2 record(s): Cathartes aura eats Sylvilagus floridanus; Cathartes aura preysOn Sylvilagus floridanus |
-| Northern Cardinal -> Black Rat Snake | g | Pantherophis obsoletus -> Cardinalis cardinalis | 3 record(s): Pantherophis alleghaniensis eats Cardinalis cardinalis; Pantherophis alleghaniensis preysOn Cardinalis cardinalis; Pantherophis obsoletus preysOn Cardinalis cardinalis |
-| Eastern cottontail -> Black Rat Snake | g | Pantherophis obsoletus -> Sylvilagus floridanus | 6+ record(s): Pantherophis alleghaniensis eats Sylvilagus floridanus; Pantherophis alleghaniensis preysOn Sylvilagus floridanus; Pantherophis obsoletus eats Sylvilagus floridanus |
+| Northern Cardinal -> Black Rat Snake | g | Pantherophis obsoletus -> Cardinalis cardinalis | 3 record(s): Pantherophis alleghaniensis eats Cardinalis cardinalis; Pantherophis obsoletus preysOn Cardinalis cardinalis; Pantherophis alleghaniensis preysOn Cardinalis cardinalis |
+| Eastern cottontail -> Black Rat Snake | g | Pantherophis obsoletus -> Sylvilagus floridanus | 6+ record(s): Pantherophis alleghaniensis eats Sylvilagus floridanus; Pantherophis obsoletus eats Sylvilagus floridanus; Pantherophis obsoletus preysOn Sylvilagus floridanus |
 | Muscadine Grape -> Tufted Titmouse | gg | Baeolophus bicolor -> Vitis rotundifolia | 0 record(s):  |
 | Poison Ivy -> Tufted Titmouse | g | Baeolophus bicolor -> Toxicodendron radicans | 1 record(s): Baeolophus bicolor eats Toxicodendron radicans |
 | Common Greenbrier -> Tufted Titmouse | g | Baeolophus bicolor -> Smilax rotundifolia | 1 record(s): Baeolophus bicolor eats Smilax rotundifolia |

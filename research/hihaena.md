@@ -19,7 +19,7 @@ Blue snakeweed (Stachytarpheta cayennensis), Lantana (Lantana camara), Romerillo
 
 ## 4. Wikipedia text
 ### Hāʻena State Park
-Source: <https://en.wikipedia.org/wiki/H%C4%81%CA%BBena_State_Park> (CC BY-SA), retrieved 2026-12-24. Revision 1373338841.
+Source: <https://en.wikipedia.org/wiki/H%C4%81%CA%BBena_State_Park> (CC BY-SA), retrieved 2026-12-24. Revision 1373338841. Asked as "Ha'ena State Park".
 
 Hāʻena State Park is a state park on the north shore of the Hawaiian island of Kauaʻi. It is often called the "end of the road" and marks the endpoint of the Kuhio Highway. The park provides access to beaches, trails, and several ancient Hawaiian sites, including sea caves estimated to be more than 4,000 years old. Archaeological sites associated with the hula, including a heiau (shrine) dedicated to Laka, are above the park's beaches.
 

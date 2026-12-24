@@ -1,6 +1,6 @@
 # Research file: Mojave National Preserve (usmojavenationalpreserve)
 
-Retrieved 2026-12-12. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 California, Nevada, USA. Coordinates 35.0965, -115.4115. Kind: Desert.
@@ -19,7 +19,7 @@ Le Conte barrel cactus (Ferocactus cylindraceus), Mohave yucca (Yucca schidigera
 
 ## 4. Wikipedia text
 ### Mojave National Preserve
-Source: <https://en.wikipedia.org/wiki/Mojave_National_Preserve> (CC BY-SA), retrieved 2026-12-12.
+Source: <https://en.wikipedia.org/wiki/Mojave_National_Preserve> (CC BY-SA), retrieved 2026-12-24. Revision 1377955291.
 
 Mojave National Preserve is a US National Preserve located in the Mojave Desert of San Bernardino County, California, between Interstate 15 and Interstate 40. Established in 1994, it is the third largest unit of the National Park system within the contiguous United States, and the largest national preserve.
 The preserve spans 1,542,776 acres (6,243 km2). It surrounds Providence Mountains State Recreation Area and Mitchell Caverns Natural Preserve, which are both managed by the California Department of Parks and Recreation.
@@ -62,7 +62,7 @@ Climate in the preserve varies greatly. Summer temperatures average 90 Â°F (32 Â
 The following climate data is for a higher elevation area in the preserve. See also Climate of the Mojave Desert.
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-12. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|

@@ -1,6 +1,6 @@
 # Research file: Ouachita National Forest (usouachitanationalforest)
 
-Retrieved 2026-12-12. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Arkansas, Oklahoma, USA. Coordinates 34.6905, -93.6065. Kind: Forest.
@@ -19,7 +19,7 @@ Hubricht's bluestar (Amsonia hubrichtii), Golden selenia (Selenia aurea), Ozark 
 
 ## 4. Wikipedia text
 ### Ouachita National Forest
-Source: <https://en.wikipedia.org/wiki/Ouachita_National_Forest> (CC BY-SA), retrieved 2026-12-12.
+Source: <https://en.wikipedia.org/wiki/Ouachita_National_Forest> (CC BY-SA), retrieved 2026-12-24. Revision 1388953451.
 
 The Ouachita National Forest is a vast congressionally-designated National Forest that lies in the western portion of Arkansas and portions of extreme-eastern Oklahoma, USA.
 
@@ -72,7 +72,7 @@ Logan County, Arkansas 18,585 acres
 [...trimmed]
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-12. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|

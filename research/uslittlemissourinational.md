@@ -1,6 +1,6 @@
 # Research file: Little Missouri National Grassland (uslittlemissourinational)
 
-Retrieved 2026-12-12. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Montana, North Dakota, USA. Coordinates 47.647, -103.7625. Kind: Grassland.
@@ -14,12 +14,12 @@ Montana, North Dakota, USA. Coordinates 47.647, -103.7625. Kind: Grassland.
 
 **Current sources:** Wikipedia: Little Missouri National Grassland <https://en.wikipedia.org/wiki/Little_Missouri_National_Grassland>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
 
-## 3. Species in the app (18)
-Woolly Indianwheat (Plantago patagonica), Desert-parsley (Lomatium foeniculaceum), Russian Olive (Elaeagnus angustifolia), Fuzzytongue penstemon (Penstemon eriantherus), Two-groove milk-vetch (Astragalus bisulcatus), Old-man's-whiskers (Geum triflorum), Western Meadowlark (Sturnella neglecta), Canada goose (Branta canadensis), Mallard (Anas platyrhynchos), Mourning Dove (Zenaida macroura), Red-winged Blackbird (Agelaius phoeniceus), Colorado potato beetle (Leptinotarsa decemlineata), American Robin (Turdus migratorius), Gopher snake (Pituophis catenifer), Northern Bedstraw (Galium boreale), Golden Currant (Ribes aureum), American Plum (Prunus americana), Chokecherry (Prunus virginiana)
+## 3. Species in the app (15)
+Woolly Indianwheat (Plantago patagonica), Russian Olive (Elaeagnus angustifolia), Fuzzytongue penstemon (Penstemon eriantherus), Two-groove milk-vetch (Astragalus bisulcatus), Old-man's-whiskers (Geum triflorum), Western Meadowlark (Sturnella neglecta), Canada goose (Branta canadensis), Mallard (Anas platyrhynchos), Mourning Dove (Zenaida macroura), Red-winged Blackbird (Agelaius phoeniceus), American Robin (Turdus migratorius), Northern Bedstraw (Galium boreale), Golden Currant (Ribes aureum), American Plum (Prunus americana), Chokecherry (Prunus virginiana)
 
 ## 4. Wikipedia text
 ### Little Missouri National Grassland
-Source: <https://en.wikipedia.org/wiki/Little_Missouri_National_Grassland> (CC BY-SA), retrieved 2026-12-12.
+Source: <https://en.wikipedia.org/wiki/Little_Missouri_National_Grassland> (CC BY-SA), retrieved 2026-12-24. Revision 1377735635.
 
 Little Missouri National Grassland is a National Grassland located in western North Dakota, United States. At 1,028,051 acres (416,037 ha), it is the largest grassland in the country. Enclaved within its borders is Theodore Roosevelt National Park with an additional 70,446 acres (28,508 ha), which is managed by the National Park Service. The Little Missouri National Grassland was once a part of the Custer National Forest, but is now a part of the Dakota Prairie Grasslands, a National Forest unit consisting entirely of National Grasslands. A predominant feature of the grassland is colorful and beautiful badlands, a rugged terrain extensively eroded by wind and water. It is a mixed-grass prairie with both long and short grass.
 The Little Missouri River meanders through the grassland and White Butte, North Dakota's highest point, is located in the extreme southeast corner, south of the town of Amidon.
@@ -28,7 +28,7 @@ The grassland is administered by the Forest Service as part of the Dakota Prairi
 Oil and gas exploration, extraction, and distribution in the region has the potential for long term negative impacts on the soil, water, vegetation, and wildlife of the grassland, including threatened and endangered species.
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-12. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
@@ -38,7 +38,6 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-12. 
 | Two-groove milk-vetch -> Canada goose | gf | Branta canadensis -> Astragalus bisulcatus | 0 record(s):  |
 | Old-man's-whiskers -> Canada goose | gf | Branta canadensis -> Geum triflorum | 0 record(s):  |
 | Woolly Indianwheat -> Mallard | gg | Anas platyrhynchos -> Plantago patagonica | 0 record(s):  |
-| Desert-parsley -> Mallard | gf | Anas platyrhynchos -> Lomatium foeniculaceum | 0 record(s):  |
 | Russian Olive -> Mallard | gg | Anas platyrhynchos -> Elaeagnus angustifolia | 0 record(s):  |
 | Fuzzytongue penstemon -> Mallard | gf | Anas platyrhynchos -> Penstemon eriantherus | 0 record(s):  |
 | Two-groove milk-vetch -> Mallard | gg | Anas platyrhynchos -> Astragalus bisulcatus | 0 record(s):  |
@@ -46,12 +45,8 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-12. 
 | Two-groove milk-vetch -> Mourning Dove | gf | Zenaida macroura -> Astragalus bisulcatus | 0 record(s):  |
 | Two-groove milk-vetch -> Red-winged Blackbird | gf | Agelaius phoeniceus -> Astragalus bisulcatus | 0 record(s):  |
 | Old-man's-whiskers -> Red-winged Blackbird | gf | Agelaius phoeniceus -> Geum triflorum | 0 record(s):  |
-| Old-man's-whiskers -> Colorado potato beetle | gf | Leptinotarsa decemlineata -> Geum triflorum | 0 record(s):  |
 | Two-groove milk-vetch -> American Robin | gf | Turdus migratorius -> Astragalus bisulcatus | 0 record(s):  |
 | Old-man's-whiskers -> American Robin | gf | Turdus migratorius -> Geum triflorum | 0 record(s):  |
-| Colorado potato beetle -> American Robin | g | Turdus migratorius -> Leptinotarsa decemlineata | 1 record(s): Turdus migratorius eats Leptinotarsa decemlineata |
-| Western Meadowlark -> Gopher snake | g | Pituophis catenifer -> Sturnella neglecta | 2 record(s): Pituophis catenifer eats Sturnella neglecta; Pituophis catenifer sayi preysOn Sturnella neglecta |
-| Mourning Dove -> Gopher snake | g | Pituophis catenifer -> Zenaida macroura | 2 record(s): Pituophis catenifer eats Zenaida macroura; Pituophis catenifer sayi preysOn Zenaida macroura |
 | Northern Bedstraw -> Mallard | g | Anas platyrhynchos -> Galium boreale | 1 record(s): Anas platyrhynchos eats Galium boreale |
 | Golden Currant -> Mallard | gg | Anas platyrhynchos -> Ribes aureum | 0 record(s):  |
 | American Plum -> Mallard | gg | Anas platyrhynchos -> Prunus americana | 1 record(s): Anas platyrhynchos eats Prunus spinosa |

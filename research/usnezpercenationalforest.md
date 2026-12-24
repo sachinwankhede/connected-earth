@@ -1,6 +1,6 @@
 # Research file: Nezperce National Forest (usnezpercenationalforest)
 
-Retrieved 2026-12-12. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Idaho, Montana, USA. Coordinates 45.7625, -115.5495. Kind: Forest.
@@ -14,12 +14,12 @@ Idaho, Montana, USA. Coordinates 45.7625, -115.5495. Kind: Forest.
 
 **Current sources:** Wikipedia: Nezperce National Forest <https://en.wikipedia.org/wiki/Nezperce_National_Forest>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
 
-## 3. Species in the app (27)
-Tolmie's onion (Allium tolmiei), Creeping Thistle (Cirsium arvense), Great Mullein (Verbascum thapsus), Panicled Knapweed (Centaurea stoebe), Hound's-tongue (Cynoglossum officinale), Canada goose (Branta canadensis), Mallard (Anas platyrhynchos), Large Heath (Coenonympha tullia), Small Pearl-bordered Fritillary (Boloria selene), American red squirrel (Tamiasciurus hudsonicus), Columbian Ground Squirrel (Urocitellus columbianus), Common raven (Corvus corax), American Robin (Turdus migratorius), Red-breasted Nuthatch (Sitta canadensis), Yellow-rumped Warbler (Setophaga coronata), Stoat (Mustela erminea), Whitebark pine (Pinus albicaulis), Bull Pine (Pinus ponderosa), Dwarf red whortleberry (Vaccinium scoparium), Thimbleberry (Rubus parviflorus), Utah honeysuckle (Lonicera utahensis), Dark-eyed Junco (Junco hyemalis), Western Tanager (Piranga ludoviciana), Eastern deer mouse (Peromyscus maniculatus), Southern red-backed vole (Myodes gapperi), Northern Flicker (Colaptes auratus), Western rattlesnake (Crotalus oreganus)
+## 3. Species in the app (28)
+Tolmie's onion (Allium tolmiei), Creeping Thistle (Cirsium arvense), Great Mullein (Verbascum thapsus), Panicled Knapweed (Centaurea stoebe), Hound's-tongue (Cynoglossum officinale), Canada goose (Branta canadensis), Mallard (Anas platyrhynchos), Large Heath (Coenonympha tullia), Small Pearl-bordered Fritillary (Boloria selene), American red squirrel (Tamiasciurus hudsonicus), Columbian Ground Squirrel (Urocitellus columbianus), Common raven (Corvus corax), American Robin (Turdus migratorius), Red-breasted Nuthatch (Sitta canadensis), Yellow-rumped Warbler (Setophaga coronata), Stoat (Mustela erminea), Whitebark pine (Pinus albicaulis), Bull Pine (Pinus ponderosa), Dwarf red whortleberry (Vaccinium scoparium), Thimbleberry (Rubus parviflorus), Utah honeysuckle (Lonicera utahensis), Dark-eyed Junco (Junco hyemalis), Western Tanager (Piranga ludoviciana), Eastern deer mouse (Peromyscus maniculatus), Southern red-backed vole (Myodes gapperi), Northern Flicker (Colaptes auratus), Western rattlesnake (Crotalus oreganus), Wild Strawberry (Fragaria vesca)
 
 ## 4. Wikipedia text
 ### Nez Perce National Forest
-Source: <https://en.wikipedia.org/wiki/Nez_Perce_National_Forest> (CC BY-SA), retrieved 2026-12-12.
+Source: <https://en.wikipedia.org/wiki/Nez_Perce_National_Forest> (CC BY-SA), retrieved 2026-12-24. Revision 1362863514. Asked as "Nezperce National Forest".
 
 The Nez Perce National Forest is a 4,000,000-acre (16,000 km2) United States National Forest located in west-central Idaho. The forest is bounded on the east by the state of Montana, on the north by the Clearwater National Forest, on the west by a portion of the Wallowa–Whitman National Forest and on the south by the Payette National Forest.
 The mountains in this forest provide wildlife habitat for timber wolf, raccoon, moose, black bear, coyote, cougar, elk, two species of fox, bald eagle, pika, beaver, flammulated owl, pine marten, white-tailed and mule deer, muskrat, river otter, peregrine falcon, mink, marmot, fisher, and mountain goat.
@@ -38,7 +38,7 @@ Hells Canyon Wilderness (mostly in Wallowa National Forest; partly in Payette Na
 Selway-Bitterroot Wilderness (partly in Bitterroot NF; Clearwater National Forest; Lolo NF)
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-12. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
@@ -46,7 +46,7 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-12. 
 | Panicled Knapweed -> Canada goose | gf | Branta canadensis -> Centaurea stoebe | 0 record(s):  |
 | Tolmie's onion -> Mallard | gg | Anas platyrhynchos -> Allium tolmiei | 0 record(s):  |
 | Creeping Thistle -> Mallard | gg | Anas platyrhynchos -> Cirsium arvense | 1 record(s): Anas platyrhynchos eats Cirsium arvense |
-| Great Mullein -> Mallard | g | Anas platyrhynchos -> Verbascum thapsus | 2 record(s): Anas platyrhynchos eats Verbascum thapsus; Anas platyrhynchos eats Verbascum lychnitis |
+| Great Mullein -> Mallard | g | Anas platyrhynchos -> Verbascum thapsus | 3 record(s): Anas platyrhynchos eats Verbascum thapsus; Anas platyrhynchos eats Verbascum lychnitis; Anas platyrhynchos eats Verbascum blattaria |
 | Panicled Knapweed -> Mallard | gg | Anas platyrhynchos -> Centaurea stoebe | 0 record(s):  |
 | Hound's-tongue -> Mallard | gf | Anas platyrhynchos -> Cynoglossum officinale | 1 record(s): Anas platyrhynchos eats Cynoglossum officinale |
 | Panicled Knapweed -> American red squirrel | gf | Tamiasciurus hudsonicus -> Centaurea stoebe | 0 record(s):  |
@@ -59,7 +59,7 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-12. 
 | Panicled Knapweed -> Small Pearl-bordered Fritillary | gg | Boloria selene -> Centaurea stoebe | 0 record(s):  |
 | Tolmie's onion -> Common raven | gg | Corvus corax -> Allium tolmiei | 0 record(s):  |
 | Creeping Thistle -> Common raven | g | Corvus corax -> Cirsium arvense | 1 record(s): Corvus corax eats Cirsium arvense |
-| Great Mullein -> Common raven | g | Corvus corax -> Verbascum thapsus | 2 record(s): Corvus corax eats Verbascum thapsus; Corvus corax eats Verbascum lychnitis |
+| Great Mullein -> Common raven | g | Corvus corax -> Verbascum thapsus | 3 record(s): Corvus corax eats Verbascum thapsus; Corvus corax eats Verbascum lychnitis; Corvus corax eats Verbascum blattaria |
 | Panicled Knapweed -> Common raven | gg | Corvus corax -> Centaurea stoebe | 0 record(s):  |
 | Hound's-tongue -> Common raven | g | Corvus corax -> Cynoglossum officinale | 1 record(s): Corvus corax eats Cynoglossum officinale |
 | American red squirrel -> Stoat | g | Mustela erminea -> Tamiasciurus hudsonicus | 2 record(s): Mustela erminea richardsonii preysOn Tamiasciurus hudsonicus; Mustela erminea eats Tamiasciurus hudsonicus |
@@ -99,7 +99,14 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-12. 
 | Southern red-backed vole -> Stoat | g | Mustela erminea -> Myodes gapperi | 2 record(s): Mustela erminea eats Myodes gapperi |
 | American red squirrel -> Western rattlesnake | g | Crotalus oreganus -> Tamiasciurus hudsonicus | 1 record(s): Crotalus oreganus preysOn Tamiasciurus hudsonicus |
 | Eastern deer mouse -> Western rattlesnake | g | Crotalus oreganus -> Peromyscus maniculatus | 1 record(s): Crotalus oreganus preysOn Peromyscus maniculatus |
+| Wild Strawberry -> Dark-eyed Junco | gf | Junco hyemalis -> Fragaria vesca | 0 record(s):  |
+| Wild Strawberry -> Western Tanager | gf | Piranga ludoviciana -> Fragaria vesca | 0 record(s):  |
+| Wild Strawberry -> American red squirrel | gf | Tamiasciurus hudsonicus -> Fragaria vesca | 0 record(s):  |
 
 ### Links with no GloBI record (be careful with these)
-(none)
+- Wild Strawberry -> Eastern deer mouse (not queried this run)
+- Wild Strawberry -> Southern red-backed vole (not queried this run)
+- Wild Strawberry -> American Robin (not queried this run)
+- Wild Strawberry -> Northern Flicker (not queried this run)
+- Wild Strawberry -> Common raven (not queried this run)
 

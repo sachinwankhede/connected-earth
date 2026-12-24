@@ -19,7 +19,7 @@ Rugosa Rose (Rosa rugosa), Tansy (Tanacetum vulgare), Red Clover (Trifolium prat
 
 ## 4. Wikipedia text
 ### Marconi, California
-Source: <https://en.wikipedia.org/wiki/Marconi%2C_California> (CC BY-SA), retrieved 2026-12-24. Revision 1378548331.
+Source: <https://en.wikipedia.org/wiki/Marconi%2C_California> (CC BY-SA), retrieved 2026-12-24. Revision 1378548331. Asked as "Fisherman's".
 
 Marconi (formerly called Fisherman's) is an unincorporated community in Marin County, California, United States. It is located on the northeast shore of Tomales Bay, approximately seven miles (11 km) south-southeast of the village of Tomales, at an elevation of about 70 feet (21 meters) above sea level. Marconi is located within the area of the town of Marshall.
 The inhabitants of an old Native American settlement called "Fisherman's" later shipped seafood from here via railroad. Then, in 1913, the Marconi Wireless Company bought this site to establish a transpacific wireless telegraph station.  The site was taken over by the federal government, who eventually released it to General Electric ownership.  In the 1960s the facility was renovated to become a residential hotel, but it soon became an addiction-recovery facility operated by the Synanon cult.  The California State Parks system took over the site in the 1980s, and now operates it as the Marconi Conference Center State Historic Park.  The conference center is planned to be restored to a functioning hotel by late 2024.

@@ -19,7 +19,7 @@ Fremont cottonwood (Populus fremontii), Screw-bean (Prosopis pubescens), Common 
 
 ## 4. Wikipedia text
 ### Colorado River State Historic Park
-Source: <https://en.wikipedia.org/wiki/Colorado_River_State_Historic_Park> (CC BY-SA), retrieved 2026-12-24. Revision 1362540498.
+Source: <https://en.wikipedia.org/wiki/Colorado_River_State_Historic_Park> (CC BY-SA), retrieved 2026-12-24. Revision 1362540498. Asked as "Yuma Quartermaster Depot State Historic Park".
 
 Colorado River State Historic Park, formerly Yuma Crossing State Historic Park and Yuma Quartermaster Depot State Historic Park, and now one of the Yuma Crossing and Associated Sites on the National Register of Historic Places in the Yuma Crossing National Heritage Area. It is an Arizona state park in the city of Yuma, Arizona, US.
 The Yuma Quartermaster Depot was an important quartermaster depot during the 1870s. Goods were shipped up the Colorado River from the Gulf of California and stored at Yuma for distribution to the desert frontier forts in the Southwestern United States territories.
