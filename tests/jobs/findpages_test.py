@@ -19,12 +19,20 @@ class Names(unittest.TestCase):
 
 
 class Wrong(unittest.TestCase):
-    PLACE = {'park': True, 'imgwiki': 'Raymond', 'sources': [{'title': 'Wikipedia: Raymond', 'url': 'https://en.wikipedia.org/wiki/Raymond'}, {'title': 'GBIF: x'}]}
+    PLACE = {'park': True, 'name': 'Raymond State Park', 'imgwiki': 'Raymond', 'sources': [{'title': 'Wikipedia: Raymond', 'url': 'https://en.wikipedia.org/wiki/Raymond'}, {'title': 'GBIF: x'}]}
 
     def test_a_page_about_something_else_is_wrong(self):
         self.assertEqual(D.wrong_sources(self.PLACE, lambda t: 'Raymond is a male given name.'), [0])
         self.assertEqual(D.wrong_sources(self.PLACE, lambda t: 'Raymond is a lake and park.'), [])
         self.assertEqual(D.wrong_sources(self.PLACE, lambda t: None), [])
+
+    def test_species_and_own_articles_are_kept(self):
+        for name, title, text in (('Bandelier National Monument', 'Bandelier National Monument', 'A United States national monument.'),
+                                  ('Monarch Butterfly Biosphere Reserve', 'Monarch butterfly', 'The monarch is a milkweed butterfly species.'),
+                                  ('Kruger National Park', 'Impala', 'The impala is a medium-sized antelope.'),
+                                  ('Western Caucasus', 'Western Caucasus', 'A World Heritage site.')):
+            place = {'park': True, 'name': name, 'sources': [{'title': 'Wikipedia: ' + title, 'url': 'https://en.wikipedia.org/wiki/' + title.replace(' ', '_')}]}
+            self.assertEqual(D.wrong_sources(place, lambda t: text), [], title)
 
 
 if __name__ == '__main__': unittest.main()
