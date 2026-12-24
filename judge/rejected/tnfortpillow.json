@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The texts describe a site of a massacre involving the slaughter of troops."
+ ],
+ "reason": "The content includes graphic descriptions of historical violence and massacres which are not suitable for a children-friendly nature atlas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Fort Pillow State Historic Park is located in western Tennessee in Lauderdale County on the Chickasaw Bluffs overlooking the Mississippi River. The 1,642 acre park preserves the American Civil War site of the Battle of Fort Pillow and features earthworks, a museum, and interpretive sites.",
+ "matters": "The park is rich in historic and archaeological significance, preserving the remains of historic earthworks where the Battle of Fort Pillow took place.",
+ "id": "tnfortpillow",
+ "name": "Fort Pillow State Historic Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1891,
+  "candidatesTokenCount": 67,
+  "totalTokenCount": 1958,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1891
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T13:19:18+00:00",
+ "rejected": "The texts describe a site of a massacre involving the slaughter of troops."
+}

@@ -1,5 +1,17 @@
 # REVIEW-59.md
 
+## Canaveral National Seashore (`uscanaveralnationalseash`)
+
+**Story** (40 words): Canaveral National Seashore is located between New Smyrna Beach and Titusville, Florida, in Volusia and Brevard Counties. Created on January 3, 1975, it occupies 57,662 acres and is the longest expanse of undeveloped land along the East Coast of Florida.
+
+**Why it matters** (29 words): The park is home to more than 1,000 plant species and 310 bird species, and consists of beaches, dunes, mangrove wetlands, and a large portion of the Mosquito Lagoon.
+
+## Cape Hatteras National Seashore (`uscapehatterasnationalse`)
+
+**Story** (42 words): Cape Hatteras National Seashore is the first national seashore, stretching over 70 miles of barrier islands from Bodie Island to Ocracoke Island in North Carolina. Congress authorized the park on August 17, 1937, and it was officially established on January 12, 1953.
+
+**Why it matters** (28 words): The islands provide a variety of habitats and serve as a valuable wintering area for migrating waterfowl. The beaches also provide nesting grounds for shorebirds and sea turtles.
+
 ## Cape Lookout National Seashore (`uscapelookoutnationalsea`)
 
 **Story** (37 words): Cape Lookout National Seashore preserves a 56-mile long section of the Southern Outer Banks of North Carolina, United States. Three undeveloped barrier islands make up the seashore, which includes Shackleford's wild horses and the Cape Lookout Lighthouse.
@@ -77,16 +89,4 @@
 **Story** (40 words): Chickasaw National Recreation Area is located in south-central Oklahoma in the foothills of the Arbuckle Mountains near Sulphur in Murray County. It covers 9,888.83 acres, with water covering 2,409 acres. The park preserves partially forested hills, springs, streams, and lakes.
 
 **Why it matters** (22 words): The park preserves natural fresh and mineral springs that were originally protected to prevent developers from turning them into a private resort.
-
-## Chickasaw National Wildlife Refuge (`uschickasawnationalwildl`)
-
-**Story** (38 words): Chickasaw National Wildlife Refuge is a 25,006-acre National Wildlife Refuge located along the Mississippi River in West Tennessee. Established in 1985, the area is noted for a diversity of wildlife, notably white-tailed deer, wild turkey, beaver, and waterfowl.
-
-**Why it matters** (17 words): The refuge protects a diverse range of animals and habitats along the Mississippi River in West Tennessee.
-
-## Chimborazo Park (`uschimborazopark`)
-
-**Story** (54 words): Chimborazo Park is a park and historic land site in Richmond, Virginia, United States. Created in 1874, the park was the site of Chimborazo Hospital, one of the world's largest military hospitals. The site is now owned by the National Park Service and is used as a visitor center for Richmond National Battlefield Park.
-
-**Why it matters** (27 words): The site is owned by the National Park Service and serves as a visitor center for Richmond National Battlefield Park, helping preserve the history of the area.
 

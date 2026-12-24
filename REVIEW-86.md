@@ -1,5 +1,17 @@
 # REVIEW-86.md
 
+## Central Suriname Nature Reserve (`xsuriname`)
+
+**Story** (56 words): The Central Suriname Nature Reserve is a conservation unit in Suriname that preserves an area of pristine tropical rainforest. Created in 1998, it covers 16,000 square kilometres of montane and lowland primary forest, including granite domes and sections of the Guyana Highlands. It is known for large mammals like the jaguar and eight species of primates.
+
+**Why it matters** (37 words): It is in the Guianan moist forests ecoregion and protects a pristine tropical rainforest ecosystem with over 5,000 different plants and endemic plant species. The reserve is supported for protected-area planning and management by Conservation International Suriname.
+
+## Yushan National Park (`xtaiwan`)
+
+**Story** (41 words): Yushan National Park covers a total area of 103,121 hectares in Taiwan. It contains more than thirty peaks over 3,000 metres in elevation, featuring many canyons, cliffs, and valleys. The park is home to a large variety of animals and plants.
+
+**Why it matters** (31 words): The national park is an important nesting ground for the Taiwanese population of the mountain hawk-eagle. It also shelters the Formosan black bear, which is an endangered species endemic to Taiwan.
+
 ## Tajik National Park (Mountains of the Pamirs) (`xtajik`)
 
 **Story** (44 words): Tajik National Park is a national park and nature reserve in eastern Tajikistan that includes parts of the Pamir Mountains. Established in 1992 and expanded in 2001, the park covers 26,116.74 square kilometres. It features a mix of steppe, desert, grassland and alpine regions.
@@ -77,16 +89,4 @@
 **Story** (39 words): The Okefenokee National Wildlife Refuge is a 402,000-acre National Wildlife Refuge located in Georgia and Florida, United States. Established in 1937, it protects a majority of the Okefenokee Swamp and is home to an abundance of plants and animals.
 
 **Why it matters** (27 words): The Okefenokee Swamp is one of the world's largest intact freshwater ecosystems and is world renowned for its amphibian populations that serve as bio-indicators of global health.
-
-## Konza Prairie and the Flint Hills (`xusks`)
-
-**Story** (53 words): The Konza Prairie Biological Station is an 8,616-acre protected area of native tallgrass prairie in the Flint Hills of northeastern Kansas. Owned by The Nature Conservancy and Kansas State University, it is located approximately 10 kilometres south of Manhattan, Kansas. A herd of approximately 200 bison graze on 2,400 acres of its hills.
-
-**Why it matters** (32 words): It serves as a natural laboratory for the study of ecological patterns and processes in native tallgrass prairie ecosystems, and is one of 26 sites within the Long Term Ecological Research Network.
-
-## Cape Cod National Seashore (`xusma`)
-
-**Story** (41 words): Cape Cod National Seashore is a US national seashore on Cape Cod in Massachusetts. Created on August 7, 1961, by President John F. Kennedy, it spans 43,607 acres. It includes ponds, woods, and beachfront of the Atlantic coastal pine barrens ecoregion.
-
-**Why it matters** (30 words): It encompasses habitats like shifting sand dunes and shores that support wildlife such as piping plovers and grey seals. Conservation efforts here include the restoration of the Herring River estuary.
 

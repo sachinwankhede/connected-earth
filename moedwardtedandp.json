@@ -1,0 +1,22 @@
+{
+ "story": "Edward \"ted\" and Pat Jones-confluence Point State Park is located in Missouri, USA. It is part of the state parks and state historic sites in Missouri administered by the Division of State Parks of the Missouri Department of Natural Resources.",
+ "matters": "It belongs to the Missouri state parks system, which includes a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.",
+ "article": "List of Missouri state parks",
+ "id": "moedwardtedandp",
+ "name": "Edward \"ted\" and Pat Jones-confluence Point State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1868,
+  "candidatesTokenCount": 95,
+  "totalTokenCount": 1963,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1868
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T13:11:16+00:00"
+}

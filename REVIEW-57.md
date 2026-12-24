@@ -1,5 +1,17 @@
 # REVIEW-57.md
 
+## Mustang Island State Park (`txmustangisland`)
+
+**Story** (60 words): Mustang Island State Park covers 3,954 acres on a coastal barrier island in Nueces County, Texas, United States, and opened to the public in 1979. Believed to have formed around 2,500 years ago, the island features sand dunes and a 5-mile beachfront on the Gulf of Mexico. Animals living there include the coyote, alongside many waterfowl, shorebirds, and migratory songbirds.
+
+**Why it matters** (34 words): The coastal barrier island is dependent upon sand dunes for protection from storms and the sea. The sand dunes are held in place by drought-resistant vegetation such as sea oats and beach morning glory.
+
+## Palo Duro Canyon State Park (`txpalodurocanyon`)
+
+**Story** (36 words): Palo Duro Canyon State Park is a state park located in Texas, United States. Opened in 1934, the park covers 28,000 acres. Two threatened species live here: the Palo Duro mouse and the Texas horned lizard.
+
+**Why it matters** (19 words): Two threatened species, the Palo Duro mouse and the Texas horned lizard, live in Palo Duro Canyon State Park.
+
 ## Palo Pinto Mountains State Park (`txpalopintomountai`)
 
 **Story** (35 words): Palo Pinto Mountains State Park is a 4,871-acre state park in Palo Pinto and Stephens County, Texas, near the City of Strawn. It surrounds Tucker Lake and is located in the Western Cross Timbers Ecoregion.
@@ -77,16 +89,4 @@
 **Story** (40 words): The Apostle Islands National Lakeshore consists of 21 islands and shoreline encompassing 69,540 acres in northern Wisconsin, on the shore of Lake Superior. Established in 1970, it is known for its historic lighthouses, sandstone sea caves, and old-growth remnant forests.
 
 **Why it matters** (26 words): The national lakeshore contains natural animal habitats and supports larger wildlife such as white-tailed deer and black bears, alongside smaller mammals and over 800 plant species.
-
-## Arapaho National Wildlife Refuge (`usarapahonationalwildlif`)
-
-**Story** (36 words): Arapaho National Wildlife Refuge is a United States National Wildlife Refuge located in north-central Colorado. Established in 1967, it was created in part to furnish waterfowl with a suitable place to nest and rear their young.
-
-**Why it matters** (27 words): The refuge manages and protects natural resources for future generations and was established to offset losses of nesting habitat in the prairie wetland region of the Midwest.
-
-## Aroostook National Wildlife Refuge (`usaroostooknationalwildl`)
-
-**Story** (52 words): Aroostook National Wildlife Refuge is located in Aroostook County, Maine, on part of the former Loring Air Force Base. Established in 1998, it covers 5,252 acres and features forested upland, meadows, and wetlands. The vegetated tops of Cold War era concrete bunkers now serve as habitat for a variety of wildlife species.
-
-**Why it matters** (35 words): In a region where the landscape is dominated by agricultural crops such as potatoes and broccoli, Aroostook National Wildlife Refuge protects valuable wildlife habitat. The variety of habitat types attracts a diversity of wildlife species.
 

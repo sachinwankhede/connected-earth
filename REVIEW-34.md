@@ -38,15 +38,15 @@
 
 ## Lake of The Ozarks State Park (`molakeoftheozarks`)
 
-**Story** (38 words): Lake of The Ozarks State Park is located in Missouri, USA. It is part of the state parks and state historic sites in Missouri administered by the Division of State Parks of the Missouri Department of Natural Resources.
+**Story** (44 words): Lake of The Ozarks State Park is located in Missouri, USA. Species found in the park include the tufted titmouse, bumblebee, great spangled fritillary, white-tailed deer, eastern chipmunks, groundhogs, eastern cottontails, blue jays, red-bellied woodpeckers, American crows, white-breasted nuthatches, turkey vultures, raccoons, and coyotes.
 
-**Why it matters** (28 words): In the U.S. state of Missouri both state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
+**Why it matters** (28 words): The park is part of the state parks and state historic sites in Missouri administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
 ## Lake Wappappello State Park (`molakewappappello`)
 
-**Story** (21 words): Lake Wappappello State Park is located in Missouri, USA. Species found near the park include the whitetaileddee and the Turkey Vulture.
+**Story** (43 words): Lake Wappappello State Park is located in Missouri, USA. Species found within the park include sugar hackberry, flowering dogwood, sweetgum, black oak, post oak, Florida maple, common eastern bumble bee, white-tailed deer, pileated woodpecker, Turkey Vulture, red-bellied woodpecker, blue jay, and white-breasted nuthatch.
 
-**Why it matters** (28 words): The park is one of the state parks and state historic sites in Missouri administered by the Division of State Parks of the Missouri Department of Natural Resources.
+**Why it matters** (30 words): The park is part of the Missouri state parks system in the U.S. state of Missouri, administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
 ## Lewis and Clark State Park (`molewisandclark`)
 

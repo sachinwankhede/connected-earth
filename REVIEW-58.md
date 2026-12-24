@@ -1,5 +1,17 @@
 # REVIEW-58.md
 
+## Arapaho National Wildlife Refuge (`usarapahonationalwildlif`)
+
+**Story** (36 words): Arapaho National Wildlife Refuge is a United States National Wildlife Refuge located in north-central Colorado. Established in 1967, it was created in part to furnish waterfowl with a suitable place to nest and rear their young.
+
+**Why it matters** (27 words): The refuge manages and protects natural resources for future generations and was established to offset losses of nesting habitat in the prairie wetland region of the Midwest.
+
+## Aroostook National Wildlife Refuge (`usaroostooknationalwildl`)
+
+**Story** (52 words): Aroostook National Wildlife Refuge is located in Aroostook County, Maine, on part of the former Loring Air Force Base. Established in 1998, it covers 5,252 acres and features forested upland, meadows, and wetlands. The vegetated tops of Cold War era concrete bunkers now serve as habitat for a variety of wildlife species.
+
+**Why it matters** (35 words): In a region where the landscape is dominated by agricultural crops such as potatoes and broccoli, Aroostook National Wildlife Refuge protects valuable wildlife habitat. The variety of habitat types attracts a diversity of wildlife species.
+
 ## Assateague Island National Seashore (`usassateagueislandnation`)
 
 **Story** (48 words): Assateague Island National Seashore is located on the East Coast along the Atlantic Ocean in Maryland and Virginia. It encompasses a 37-mile-long barrier island and 41,346 acres of land and water. The island is shaped by stormy seas and gentle winds along the coast of the Delmarva Peninsula.
@@ -77,16 +89,4 @@
 **Story** (38 words): Buffalo Lake National Wildlife Refuge is a protected area in Randall County in the Texas Panhandle. It covers 7,664 acres of shortgrass prairies, marshes, woodlands, and canyon walls. The area forms a home for migratory and year-round wildlife.
 
 **Why it matters** (22 words): The refuge forms a habitat for black-tailed prairie dogs and burrowing owls. Its shallow lake provides key roosting habitat for migrating birds.
-
-## Canaveral National Seashore (`uscanaveralnationalseash`)
-
-**Story** (40 words): Canaveral National Seashore is located between New Smyrna Beach and Titusville, Florida, in Volusia and Brevard Counties. Created on January 3, 1975, it occupies 57,662 acres and is the longest expanse of undeveloped land along the East Coast of Florida.
-
-**Why it matters** (29 words): The park is home to more than 1,000 plant species and 310 bird species, and consists of beaches, dunes, mangrove wetlands, and a large portion of the Mosquito Lagoon.
-
-## Cape Hatteras National Seashore (`uscapehatterasnationalse`)
-
-**Story** (42 words): Cape Hatteras National Seashore is the first national seashore, stretching over 70 miles of barrier islands from Bodie Island to Ocracoke Island in North Carolina. Congress authorized the park on August 17, 1937, and it was officially established on January 12, 1953.
-
-**Why it matters** (28 words): The islands provide a variety of habitats and serve as a valuable wintering area for migrating waterfowl. The beaches also provide nesting grounds for shorebirds and sea turtles.
 

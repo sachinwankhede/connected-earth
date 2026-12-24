@@ -1,5 +1,17 @@
 # REVIEW-64.md
 
+## Maggie L. Walker (`usmaggielwalker`)
+
+**Story** (34 words): Maggie L. Walker is located in Virginia, USA, in the historic Jackson Ward neighborhood of Richmond. Walker's restored and furnished home has been designated a National Historic Site operated by the National Park Service.
+
+**Why it matters** (27 words): The site honors Maggie Lena Walker, an American businessperson and teacher who became the first African-American woman to charter a bank and serve as a bank president.
+
+## Manistee National Forest (`usmanisteenationalforest`)
+
+**Story** (28 words): The Manistee National Forest is located in northwest lower Michigan and covers 540,187 acres. It features sandy terrain covered with trees, numerous lakes, and frontage on Lake Michigan.
+
+**Why it matters** (20 words): It provides habitat for fish and wildlife while offering resources for local industry such as timber, minerals, and energy production.
+
 ## Mark Twain National Forest (`usmarktwainnationalfores`)
 
 **Story** (46 words): Mark Twain National Forest spans 29 counties in the southern half of Missouri and was established on September 11, 1939. President Franklin D. Roosevelt signed it into existence after extensive logging disappeared by the 1920s. It features Greer Spring, the largest spring on National Forest land.
@@ -77,16 +89,4 @@
 **Story** (48 words): The Nebraska National Forest is a United States national forest located in western Nebraska, covering 141,864 acres. It began in 1902 as an experiment by botany professor Charles Edwin Bessey to grow trees on treeless sandhills. At one point it was the largest man-made forest in the world.
 
 **Why it matters** (33 words): The artificial forest allows multiple bird species to colonize the area, including the red-breasted nuthatch and the pine siskin. It also includes the Soldier Creek Wilderness and the Pine Ridge National Recreation Area.
-
-## Oconee National Forest (`usoconeenationalforest`)
-
-**Story** (34 words): The Oconee National Forest is located in central Georgia, USA, spread over eight counties. It is organized into one ranger district and features two major man-made lakes within its boundaries on the Oconee River.
-
-**Why it matters** (27 words): The forest includes the Oconee River Recreation Area, Redlands Recreation area on Lake Oconee, and Lake Sinclair Recreation Area, which offer camping, boating, fishing, swimming, and picnicking.
-
-## Ohio River Islands National Wildlife Refuge (`usohioriverislandsnation`)
-
-**Story** (52 words): The Ohio River Islands National Wildlife Refuge was established in 1990 and consists of non-contiguous sites on twenty-two islands and four mainland properties along 362 miles of the Ohio River. Primarily located in West Virginia, it also includes sites in Pennsylvania and Kentucky. It contains 3,354 acres of land and underwater habitat.
-
-**Why it matters** (24 words): The refuge protects a unique island ecosystem supporting diverse species of plants and animals, such as the Eastern cottontail, white-tailed deer, and yellow ratsnake.
 

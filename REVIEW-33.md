@@ -1,11 +1,5 @@
 # REVIEW-33.md
 
-## Dr. Edmund A. Babler Memorial State Park (`mobabler`)
-
-**Story** (35 words): Dr. Edmund A. Babler Memorial State Park is located in Missouri, USA. In the U.S. state of Missouri, state parks are administered by the Division of State Parks of the Missouri Department of Natural Resources.
-
-**Why it matters** (22 words): As of 2026, the division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
-
 ## Bennett Spring State Park (`mobennettspring`)
 
 **Story** (41 words): Bennett Spring State Park is a public recreation area in Missouri, USA, located in Bennett Springs. Centered on a spring that flows into the Niangua River, the park offers trout fishing for rainbow and brown trout, camping, hiking trails, and canoeing.
@@ -59,6 +53,12 @@
 **Story** (38 words): Current River State Park is a public recreation area occupying 839 acres along the Current River in Shannon County, Missouri. The park consists of land and buildings originally developed as the Alton Club in the 1930s and 1940s.
 
 **Why it matters** (18 words): Rustic buildings associated with the Alton Club were added to the National Register of Historic Places in 2005.
+
+## Edward "ted" and Pat Jones-confluence Point State Park (`moedwardtedandp`)
+
+**Story** (40 words): Edward "ted" and Pat Jones-confluence Point State Park is located in Missouri, USA. It is part of the state parks and state historic sites in Missouri administered by the Division of State Parks of the Missouri Department of Natural Resources.
+
+**Why it matters** (26 words): It belongs to the Missouri state parks system, which includes a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
 
 ## Elephant Rocks State Park (`moelephantrocks`)
 

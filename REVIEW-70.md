@@ -1,5 +1,17 @@
 # REVIEW-70.md
 
+## Snow Canyon State Park (`utsnowcanyon`)
+
+**Story** (50 words): Snow Canyon State Park is a state park in Utah located in the Red Cliffs Desert Reserve near the cities of Ivins and St. George in Washington County. Designated a state park in 1958, it features a canyon carved from red and white Navajo sandstone, lava tubes, and sand dunes.
+
+**Why it matters** (33 words): The park provides protection for thirteen sensitive species protected by law, including peregrine falcons, desert tortoises, and gila monsters. It sits at the junction of the Mojave Desert, Great Basin, and Colorado Plateau.
+
+## Starvation State Park (`utstarvation`)
+
+**Story** (49 words): Fred Hayes State Park at Starvation is a state park in Duchesne County, Utah, United States, featuring the Starvation Reservoir. Established in 1972, the park is known for its scenic high-desert landscape and diverse fishery. Wildlife such as the North American beaver and Gray fox live in the area.
+
+**Why it matters** (23 words): The reservoir is fed by the Strawberry River in the Uinta Basin, and is part of the Central Utah Project – Bonneville Unit.
+
 ## Willard Bay State Park (`utwillardbay`)
 
 **Story** (37 words): Willard Bay State Park is located on the eastern shore of Willard Bay in Utah, USA. The man-made freshwater reservoir was completed in 1964 and covers 9,900 acres. The area features cottonwood and other high desert trees.
@@ -77,16 +89,4 @@
 **Story** (45 words): James River State Park is located along the James River in Buckingham County, Virginia. Opened June 20, 1999, it preserves part of the route of the Kanawha Canal and portions of the river. The park features more than 130 acres of native warm season grasses.
 
 **Why it matters** (32 words): Very few areas of this size with warm season grasses still exist in the Eastern United States. These fields are maintained by periodic prescribed fire to facilitate growth of the native grasses.
-
-## Lake Anna State Park (`valakeanna`)
-
-**Story** (46 words): Lake Anna State Park is a state park located in Spotsylvania County in Virginia. Work to create the park began in 1972 and it opened formally in 1983. The land was initially the site of the Goodwin Gold Mine and later played host to Lake Anna.
-
-**Why it matters** (28 words): Lake Anna is a reservoir created to serve as a coolant for Dominion Power's nearby nuclear power plant. It was created by damming up the North Anna River.
-
-## Natural Bridge State Park (`vanaturalbridge`)
-
-**Story** (25 words): Natural Bridge State Park is located in Virginia, USA. It is home to various species such as the white-tailed deer and the American black bear.
-
-**Why it matters** (14 words): White-tailed deer eat plants like large white trillium and northern white-cedar in this region.
 

@@ -1,5 +1,17 @@
 # REVIEW-65.md
 
+## Oconee National Forest (`usoconeenationalforest`)
+
+**Story** (34 words): The Oconee National Forest is located in central Georgia, USA, spread over eight counties. It is organized into one ranger district and features two major man-made lakes within its boundaries on the Oconee River.
+
+**Why it matters** (27 words): The forest includes the Oconee River Recreation Area, Redlands Recreation area on Lake Oconee, and Lake Sinclair Recreation Area, which offer camping, boating, fishing, swimming, and picnicking.
+
+## Ohio River Islands National Wildlife Refuge (`usohioriverislandsnation`)
+
+**Story** (52 words): The Ohio River Islands National Wildlife Refuge was established in 1990 and consists of non-contiguous sites on twenty-two islands and four mainland properties along 362 miles of the Ohio River. Primarily located in West Virginia, it also includes sites in Pennsylvania and Kentucky. It contains 3,354 acres of land and underwater habitat.
+
+**Why it matters** (24 words): The refuge protects a unique island ecosystem supporting diverse species of plants and animals, such as the Eastern cottontail, white-tailed deer, and yellow ratsnake.
+
 ## Olympic National Park (`usolympicnationalpark`)
 
 **Story** (43 words): Olympic National Park is located in Washington, on the Olympic Peninsula. It features the Pacific coastline, west-side temperate rainforest, alpine areas, and drier east-side forests. A Western redcedar here is believed to be the oldest tree in Washington at over 1,000 years old.
@@ -77,16 +89,4 @@
 **Story** (45 words): Port Louisa National Wildlife Refuge covers 10,780 acres on the Mississippi River at the border of Illinois and Iowa. It is divided into four divisions: Louisa, Horseshoe Bend, Big Timber, and Keithsburg. It is the northernmost refuge in the Mark Twain National Wildlife Refuge Complex.
 
 **Why it matters** (37 words): The refuge was established for the protection of migratory birds and is located along the Mississippi Flyway, a major route for migrating waterfowl. Key goals include conserving wildlife habitats and restoring floodplain functions in the river corridor.
-
-## Quivira National Wildlife Refuge (`usquiviranationalwildlif`)
-
-**Story** (31 words): Quivira National Wildlife Refuge in south central Kansas, United States, includes rare inland marshes and sand dunes covered with prairie grasses. Created in 1955, it reaches a size of 22,135 acres.
-
-**Why it matters** (27 words): Its proximity to the Central Flyway migration route and salt marshes provide a home for a large variety of birds, including endangered least terns and whooping cranes.
-
-## Red Rock Lakes National Wildlife Refuge (`usredrocklakesnationalwi`)
-
-**Story** (59 words): Red Rock Lakes National Wildlife Refuge is a remote refuge located in the high elevation of the Centennial Valley in the southwestern region of the U.S. state of Montana. Established in 1935, it covers 65,810.25 acres of high elevation prairie and forested uplands. The refuge is best known as the primary location for saving the trumpeter swan from extinction.
-
-**Why it matters** (34 words): Adjacent to Gallatin National Forest and near Yellowstone National Park, the refuge is an integral part of the Greater Yellowstone Ecosystem. It provides an uncommon wetland environment favored by certain waterfowl and predatory birds.
 

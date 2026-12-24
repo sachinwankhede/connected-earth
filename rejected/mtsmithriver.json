@@ -1,6 +1,6 @@
 {
- "story": "Smith River State Park is a protected river corridor and virtual park owned and operated by the state of Montana in the United States. The park consists of the state-owned Smith River, a put-in access point, boat camps on the shore, and a take-out point. The 110-mile long Smith River begins southwest of White Sulphur Springs, Montana, passing between the Big Belt Mountains and Little Belt Mountains.",
- "matters": "The Smith River is the only river in the state of Montana where a permit is required to boat or float on the river. The water and riverbed are state property, and the state regulates access and use of its property.",
+ "story": "Smith River State Park is a protected river corridor and virtual park owned and operated by the state of Montana in the United States. The park consists of the state-owned Smith River, a put-in access point, boat camps on the shore, and a take-out point. The Smith River is a 110-mile long river passing between the Big Belt Mountains and Little Belt Mountains.",
+ "matters": "The park manages the 58.9-mile Smith River Corridor, which passes through the Smith River Canyon Valley and features spectacular mountain scenery and a wild trout fishery management plan.",
  "article": "Smith River State Recreational Waterway",
  "id": "mtsmithriver",
  "name": "Smith River State Park",
@@ -8,8 +8,8 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 4243,
-  "candidatesTokenCount": 148,
-  "totalTokenCount": 4391,
+  "candidatesTokenCount": 132,
+  "totalTokenCount": 4375,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -18,6 +18,6 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T12:27:48+00:00",
- "rejected": "story has 67 words (limit 60)"
+ "at": "2026-12-24T13:11:32+00:00",
+ "rejected": "story has 63 words (limit 60)"
 }

@@ -1,6 +1,6 @@
 {
- "story": "Fred Hayes State Park at Starvation is a state park in Duchesne County, Utah, United States, featuring the Starvation Reservoir. Established in 1972, it is known for its scenic high-desert landscape and diverse fishery. Animals found in the area include the North American beaver and the gray fox.",
- "matters": "The reservoir is fed by the Strawberry River in the Uinta Basin and is part of the Central Utah Project – Bonneville Unit.",
+ "story": "Fred Hayes State Park at Starvation is a state park in Duchesne County, Utah, United States, featuring the Starvation Reservoir. Established in 1972, the park is known for its scenic high-desert landscape and diverse fishery. Wildlife such as the North American beaver and Gray fox live in the area.",
+ "matters": "The reservoir is fed by the Strawberry River in the Uinta Basin, and is part of the Central Utah Project – Bonneville Unit.",
  "article": "Fred Hayes State Park at Starvation",
  "id": "utstarvation",
  "name": "Starvation State Park",
@@ -8,8 +8,8 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 2538,
-  "candidatesTokenCount": 107,
-  "totalTokenCount": 2645,
+  "candidatesTokenCount": 103,
+  "totalTokenCount": 2641,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -18,5 +18,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T12:33:23+00:00"
+ "at": "2026-12-24T13:08:53+00:00"
 }

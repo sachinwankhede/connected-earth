@@ -1,5 +1,17 @@
 # REVIEW-50.md
 
+## McGee Creek State Park (`okmcgeecreek`)
+
+**Story** (34 words): McGee Creek State Park is a state park in southern Oklahoma on the south side of McGee Creek Reservoir. The park is approximately 2,600 acres and features bear and deer among the animals present.
+
+**Why it matters** (25 words): McGee Creek Natural Scenic Recreation Area is connected to McGee Creek State Park, and both are a part of the McGee Creek Wildlife Management Area.
+
+## Okmulgee/dripping State Park (`okokmulgeedripping`)
+
+**Story** (41 words): Dripping Springs Park is located in Okmulgee County, Oklahoma, near the city of Okmulgee. The park features Dripping Springs Lake, which has a surface area of 1,100 acres and a shoreline of 18 miles. Construction of the lake began in 1976.
+
+**Why it matters** (21 words): Dripping Springs Lake was designated as Oklahoma's first trophy bass lake. The park is adjacent to Okmulgee Park and Okmulgee Lake.
+
 ## Osage Hills State Park (`okosagehills`)
 
 **Story** (47 words): Osage Hills State Park is a 1,100-acre Oklahoma state park located in eastern Osage County, near the cities of Pawhuska and Bartlesville. Built beginning in 1935, it is one of the seven original parks constructed for the State of Oklahoma by members of the Civilian Conservation Corps.
@@ -77,16 +89,4 @@
 **Story** (44 words): Blue Knob State Park is a 6,128-acre Pennsylvania state park in Bedford County, Pennsylvania. It is named for Blue Knob, the second highest mountain in Pennsylvania. The park features hiking trails, wildlife, and the Mountain View Trail where scrub oak and striped maple grow.
 
 **Why it matters** (32 words): Hunting is permitted on about 5,000 acres of the park, and the park is next to Pennsylvania State Game Land 26. The most common game species are turkey, squirrels and white-tailed deer.
-
-## Bucktail State Park Natural Area (`pabucktail`)
-
-**Story** (45 words): Bucktail State Park Natural Area is a 16,433-acre Pennsylvania state park in Cameron and Clinton Counties in the United States. Officially designated in 1933, the park runs along Sinnemahoning Creek and the West Branch Susquehanna River and is primarily dedicated to wildlife viewing, especially elk.
-
-**Why it matters** (30 words): The river valley serves as a natural passageway for plants and animals, acting as an ideal gathering point because valleys tend to be warmer and wetter than the surrounding mountains.
-
-## Codorus State Park (`pacodorus`)
-
-**Story** (34 words): Codorus State Park covers 3,500 acres in southwestern York County, Pennsylvania. The park was created around Lake Marburg, an artificial lake covering 1,275 acres, and is named for Codorus Creek, which forms the lake.
-
-**Why it matters** (30 words): The park provides a home for wildlife such as white-tailed deer, eastern gray squirrels, and northern cardinals, and offers a public space for fishing, boating, and hiking along the lakeshore.
 

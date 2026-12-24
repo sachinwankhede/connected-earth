@@ -1,11 +1,5 @@
 # REVIEW-24.md
 
-## Bayou Segnette State Park (`labayousegnette`)
-
-**Story** (45 words): Bayou Segnette State Park is located in Louisiana, USA, in Westwego, Jefferson Parish, southwest of New Orleans, on the west bank of the Mississippi River. Not far from the urban center of New Orleans, it features access to two types of wetlands, swamp and marsh.
-
-**Why it matters** (22 words): Saltwater intrusion coming into the canals from the Gulf of Mexico created the marsh, forming a remarkable habitat for plant and wildlife.
-
 ## Big Cypress State Park (`labigcypress`)
 
 **Story** (22 words): Big Cypress State Park is located in Louisiana, USA. It features species such as the northern cardinal, Carolina chickadee, and American crow.
@@ -89,4 +83,10 @@
 **Story** (31 words): Old Lake D'arbonne State Park is located in Louisiana, USA. Species found in the park include catbrier, easternpersimm, bayberry, trumpethoneysu, japanesehoneys, chittamwood, carolinachicka, gulffritillary, carpenterbee, whitetaileddee, americancrow, easternbluebir, carolinawren, and greenanole.
 
 **Why it matters** (21 words): The park supports a variety of recorded species and interacts with the surrounding environment through soil, sunlight, rainfall, and decomposer communities.
+
+## Palmetto Island State Park (`lapalmettoisland`)
+
+**Story** (48 words): Palmetto Island State Park is located in Louisiana, USA, south of Abbeville in Vermilion Parish. The state park covers 1,299 acres and is a recent addition to the Louisiana State Park system. It features an abundance of palmettos forming a dense understory in the coastal bottomland hardwood forest.
+
+**Why it matters** (22 words): The park provides interior lagoons that allow visitors to observe native animal and plant life, including a new population of Iris nelsonii.
 

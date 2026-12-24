@@ -1,11 +1,5 @@
 # REVIEW-31.md
 
-## Thompson's Harbor State Park (`mithompsonsharbor`)
-
-**Story** (55 words): Thompson's Harbor State Park is a remote and largely undeveloped public recreation area covering 5,109 acres in Presque Isle County, Michigan. It features seven point five miles of pristine shoreline, limestone cobble beaches, deep sand dunes, and a varying terrain of second growth forest. The park was designated a Michigan dark sky preserve in 2016.
-
-**Why it matters** (27 words): The park's flora and fauna include a large population of dwarf lake iris as well as more than one hundred bird species, coyotes, deer, and black bear.
-
 ## Van Riper State Park (`mivanriper`)
 
 **Story** (43 words): Van Riper State Park is a public recreation area located in the Upper Peninsula of the U.S. state of Michigan, covering 1,100 acres. The state park features frontage along Lake Michigamme and the Peshekee River, and is named after Dr. Paul Van Riper.
@@ -89,4 +83,10 @@
 **Story** (47 words): Great River Bluffs State Park is located in Minnesota, United States, on the Mississippi River southeast of Winona. The 1,350-acre park preserves steep-sided bluffs rising 500 feet above the river and narrow valleys. It supports rare and fragile plant communities including goat prairies and northern white cedar.
 
 **Why it matters** (30 words): The park preserves steep-sided bluffs and narrow valleys that support rare and fragile plant communities. Two of the bluffs receive further protection under the Minnesota Scientific and Natural Areas program.
+
+## Itasca State Park (`mnitasca`)
+
+**Story** (46 words): Itasca State Park is located in Minnesota, United States, and contains the headwaters of the Mississippi River. Established on April 20, 1891, it is Minnesota's first state park and spans 32,690 acres. Some of the red pine trees in the park are over 200 years old.
+
+**Why it matters** (34 words): Three terrestrial biomes intersect in the region to provide a habitat for numerous animals and vegetation. The area includes some of the finest remaining stands of virgin red pine, spruce-balsam fir, and maple-basswood-aspen forest.
 

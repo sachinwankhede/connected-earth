@@ -1,5 +1,17 @@
 # REVIEW-56.md
 
+## South Cumberland State Park (`tnsouthcumberland`)
+
+**Story** (34 words): South Cumberland State Park is a state park located in Tennessee, USA, on the Cumberland Plateau. Established in 1978, the park contains 12,166 acres and features over a dozen large waterfalls, including Foster Falls.
+
+**Why it matters** (20 words): The park protects a series of unique ecosystems on the escarpments and in the ravines of the Southern Cumberland Plateau.
+
+## Tims Ford State Park (`tntimsford`)
+
+**Story** (45 words): Tims Ford State Park is a state park in Franklin County, in the U.S. state of Tennessee, covering 3,546 acres on the north shore of Tims Ford Lake. It opened in 1978 with 478 acres and features steep terrain located in the Highland Rim province.
+
+**Why it matters** (31 words): The park takes its name from Tims Ford Lake, which was formed by a hydroelectric dam over the Elk River. It is managed by the Tennessee Department of Environment and Conservation.
+
 ## Bastrop State Park (`txbastrop`)
 
 **Story** (33 words): Bastrop State Park is a state park located in Bastrop County, Texas, United States. Established in 1933, it covers 2,054 acres and is notable for its stands of loblolly pines and historic buildings.
@@ -77,16 +89,4 @@
 **Story** (49 words): Monahans Sandhills State Park is a 3,840-acre state park located in the southern Llano Estacado in Ward County and Winkler County, Texas, United States. Opened in 1957, the park features sand dunes up to 70 feet high. Animals such as the American badger and coyote are relatively common here.
 
 **Why it matters** (31 words): Although desert-like, the park is part of a semi-arid ecosystem characterized by groundwater and windblown sand. Small groves of Havard oaks help stabilize the sand dunes with their extensive root systems.
-
-## Mustang Island State Park (`txmustangisland`)
-
-**Story** (60 words): Mustang Island State Park covers 3,954 acres on a coastal barrier island in Nueces County, Texas, United States, and opened to the public in 1979. Believed to have formed around 2,500 years ago, the island features sand dunes and a 5-mile beachfront on the Gulf of Mexico. Animals living there include the coyote, alongside many waterfowl, shorebirds, and migratory songbirds.
-
-**Why it matters** (34 words): The coastal barrier island is dependent upon sand dunes for protection from storms and the sea. The sand dunes are held in place by drought-resistant vegetation such as sea oats and beach morning glory.
-
-## Palo Duro Canyon State Park (`txpalodurocanyon`)
-
-**Story** (36 words): Palo Duro Canyon State Park is a state park located in Texas, United States. Opened in 1934, the park covers 28,000 acres. Two threatened species live here: the Palo Duro mouse and the Texas horned lizard.
-
-**Why it matters** (19 words): Two threatened species, the Palo Duro mouse and the Texas horned lizard, live in Palo Duro Canyon State Park.
 

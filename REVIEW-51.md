@@ -1,5 +1,17 @@
 # REVIEW-51.md
 
+## Bucktail State Park Natural Area (`pabucktail`)
+
+**Story** (45 words): Bucktail State Park Natural Area is a 16,433-acre Pennsylvania state park in Cameron and Clinton Counties in the United States. Officially designated in 1933, the park runs along Sinnemahoning Creek and the West Branch Susquehanna River and is primarily dedicated to wildlife viewing, especially elk.
+
+**Why it matters** (30 words): The river valley serves as a natural passageway for plants and animals, acting as an ideal gathering point because valleys tend to be warmer and wetter than the surrounding mountains.
+
+## Codorus State Park (`pacodorus`)
+
+**Story** (34 words): Codorus State Park covers 3,500 acres in southwestern York County, Pennsylvania. The park was created around Lake Marburg, an artificial lake covering 1,275 acres, and is named for Codorus Creek, which forms the lake.
+
+**Why it matters** (30 words): The park provides a home for wildlife such as white-tailed deer, eastern gray squirrels, and northern cardinals, and offers a public space for fishing, boating, and hiking along the lakeshore.
+
 ## Elk State Park (`paelk`)
 
 **Story** (36 words): Elk State Park is a Pennsylvania state park in Jones Township, Elk County and Sergeant Township, McKean County, covering 3,192 acres. Inside the park sits East Branch Clarion River Lake, a man-made lake covering 1,160 acres.
@@ -77,16 +89,4 @@
 **Story** (41 words): Pymatuning State Park is a Pennsylvania state park covering 21,122 acres in Crawford County, Pennsylvania, in the United States. It contains the 17,088-acre Pymatuning Lake and is home to a wide variety of wildlife including bald eagles, white-tailed deer, and waterfowl.
 
 **Why it matters** (33 words): The park provides a protected gameland area where colonies of 20,000 Canada geese and many more ducks winter each year. It is also home to the University of Pittsburgh's Pymatuning Laboratory of Ecology.
-
-## Raccoon Creek State Park (`paraccooncreek`)
-
-**Story** (47 words): Raccoon Creek State Park is a 7,572-acre Pennsylvania state park on Raccoon Creek in Beaver County, Pennsylvania in the United States. Established in the 1930s, it is one of the largest state parks in Pennsylvania and includes large tracts of undeveloped land alongside a 314-acre Wildflower Reserve.
-
-**Why it matters** (32 words): The park lies within the Appalachian mixed mesophytic forests ecoregion. Its Wildflower Reserve contains one of the most diverse stands of wildflowers in western Pennsylvania, with over 700 species of plants identified.
-
-## Ricketts Glen State Park (`parickettsglenn`)
-
-**Story** (35 words): Ricketts Glen State Park covers 13,193 acres in Pennsylvania, USA, extending across Luzerne, Columbia, and Sullivan counties. It is a National Natural Landmark known for its old-growth forest and 24 named waterfalls along Kitchen Creek.
-
-**Why it matters** (29 words): The park is home to a wide variety of plants and animals, and was named an Important Bird Area by the Pennsylvania Audubon Society and an Important Mammal Area.
 

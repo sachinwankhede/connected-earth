@@ -1,5 +1,17 @@
 # REVIEW-68.md
 
+## Tonto National Monument (`ustontonationalmonument`)
+
+**Story** (43 words): Tonto National Monument is located in the Superstition Mountains, in Gila County of central Arizona. It lies on the northeastern edge of the Sonoran Desert ecoregion, featuring well-preserved cliff dwellings occupied by the Salado culture during the 13th, 14th, and early 15th centuries.
+
+**Why it matters** (31 words): The area includes a lush riparian area supported by the Salt River and is surrounded by the Tonto National Forest, serving as a home for native animals and characteristic saguaro cacti.
+
+## Tule Springs Fossil Beds National Monument (`ustulespringsfossilbedsn`)
+
+**Story** (31 words): Tule Springs Fossil Beds National Monument is a United States National Monument near Las Vegas, Clark County, Nevada. Established in 2014, it covers 22,650 acres and protects Ice Age paleontological discoveries.
+
+**Why it matters** (27 words): The monument protects part of the Tule Springs in the Upper Las Vegas Wash area, which also includes several patches of the rare Las Vegas bear poppy.
+
 ## Upper Mississippi River National Wildlife And Fish Refuge (`usuppermississippirivern`)
 
 **Story** (55 words): The Upper Mississippi River National Wildlife and Fish Refuge is a 240,000-acre, 261-mile-long National Wildlife Refuge located in and along the Upper Mississippi River, running from Wabasha, Minnesota, to Rock Island, Illinois. It features many wooded islands, sloughs, and hardwood forests where wildlife such as the canvasback duck, tundra swan, white-tailed deer, and muskrat live.
@@ -77,16 +89,4 @@
 **Story** (31 words): Wupatki National Monument is located in north-central Arizona, near Flagstaff. Established in 1924, it spans 35,422 acres and is rich in Native American archaeological sites built by the Ancient Pueblo People.
 
 **Why it matters** (20 words): The monument is administered by the National Park Service in close conjunction with the nearby Sunset Crater Volcano National Monument.
-
-## Antelope Island State Park (`utantelopeisland`)
-
-**Story** (37 words): Antelope Island State Park is located in Utah, USA, and is protected as Antelope Island State Park. Covering an area of 42 square miles, it is the largest of ten islands located within the Great Salt Lake.
-
-**Why it matters** (30 words): The island holds populations of pronghorn, bighorn sheep, American bison, and millions of waterfowl, with the bison herd serving as a valuable genetic pool for bison breeding and conservation purposes.
-
-## Coral Pink Sand Dunes State Park (`utcoralpinksanddun`)
-
-**Story** (47 words): Coral Pink Sand Dunes State Park is a state park in southwestern Utah, United States. Established as a Utah state park in 1963, the dunes are estimated to be between 10,000 and 15,000 years old. The park features uniquely pink-hued sand dunes located beside red sandstone cliffs.
-
-**Why it matters** (36 words): The Coral Pink Sand Dunes tiger beetle is endemic to the dunes, being found nowhere else in the world. The park also contains most of the remaining individuals of the rare plant known as Welsh's milkweed.
 

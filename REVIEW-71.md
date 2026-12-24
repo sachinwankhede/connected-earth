@@ -1,5 +1,17 @@
 # REVIEW-71.md
 
+## Lake Anna State Park (`valakeanna`)
+
+**Story** (46 words): Lake Anna State Park is a state park located in Spotsylvania County in Virginia. Work to create the park began in 1972 and it opened formally in 1983. The land was initially the site of the Goodwin Gold Mine and later played host to Lake Anna.
+
+**Why it matters** (28 words): Lake Anna is a reservoir created to serve as a coolant for Dominion Power's nearby nuclear power plant. It was created by damming up the North Anna River.
+
+## Natural Bridge State Park (`vanaturalbridge`)
+
+**Story** (25 words): Natural Bridge State Park is located in Virginia, USA. It is home to various species such as the white-tailed deer and the American black bear.
+
+**Why it matters** (14 words): White-tailed deer eat plants like large white trillium and northern white-cedar in this region.
+
 ## New River Trail State Park (`vanewrivertrail`)
 
 **Story** (30 words): New River Trail State Park is located in southwest Virginia and spans 1,217 acres alongside a rail trail. Designated a National Recreation Trail, the linear park follows the New River.
@@ -77,16 +89,4 @@
 **Story** (30 words): Burton Island State Park is a state park in northwest Vermont, United States. It comprises Burton Island, an island of 253 acres located off St. Albans Point in Lake Champlain.
 
 **Why it matters** (23 words): The park is near other islands of Lake Champlain that are state parks, including Woods Island State Park and Knight Island State Park.
-
-## Button Bay State Park (`vtbuttonbay`)
-
-**Story** (44 words): Button Bay State Park is a 253-acre state park located in Ferrisburgh, Vermont, United States, on the shore of Button Bay on Lake Champlain. It includes the Button Point Natural Area, which features an 8-acre peninsula with a mature forest stand and Button Island.
-
-**Why it matters** (27 words): The park includes the Button Point Natural Area and provides habitat for wildlife watching, with species such as the Black-capped Chickadee, Mallard, and White Oak recorded nearby.
-
-## Camel's Hump State Park (`vtcamelshump`)
-
-**Story** (37 words): Camel's Hump State Park is a state park in the U.S. state of Vermont, covering 21,224 acres as of 2017. The park straddles the northern Green Mountains and features Camel's Hump, the third highest mountain in Vermont.
-
-**Why it matters** (27 words): The park includes a 7,850-acre protected area in its heart that was established to protect scarce and rare plants, preserve natural habitat, and maintain a wilderness aspect.
 

@@ -1,5 +1,17 @@
 # REVIEW-49.md
 
+## Shawnee State Park (`ohshawnee`)
+
+**Story** (27 words): Shawnee State Park is a state park located in Ohio, USA. It is home to many species including the white-tailed deer, eastern gray squirrel, and American robin.
+
+**Why it matters** (23 words): The park provides habitat for numerous recorded species that interact within the ecosystem, such as white-tailed deer eating red maple and eastern hemlock.
+
+## Stonelick State Park (`ohstonelick`)
+
+**Story** (42 words): Stonelick State Park is located in Wayne Township, Clermont County, Ohio, United States. The state park covers 1,058 acres of land and 200 acres of water. The land for the park was acquired in 1948, and a dam was completed in 1950.
+
+**Why it matters** (24 words): The lake was dredged in the 1990s to restore the contamination levels of the lake to those that are safe for wildlife and swimming.
+
 ## Sycamore State Park (`ohsycamore`)
 
 **Story** (46 words): Sycamore State Park is a 2,384-acre protected woodlands and public recreation park located in Ohio, United States. Dedicated as a state park in November 1979, it holds a ceremonial mound built by the Adena Native Americans who resided in Ohio around 800 B.C. to 700 A.D.
@@ -77,16 +89,4 @@
 **Story** (47 words): Little Sahara State Park is located in northwest Oklahoma, south of Waynoka. Also called Waynoka Dunes, it was founded in the early 1950s and offers over 1,600 acres of rideable sand dunes. The vast dunes formed over time from terrace deposits, which are remnants of prehistoric times.
 
 **Why it matters** (15 words): The dunes formed from terrace deposits when the Cimarron River flowed over the entire area.
-
-## McGee Creek State Park (`okmcgeecreek`)
-
-**Story** (34 words): McGee Creek State Park is a state park in southern Oklahoma on the south side of McGee Creek Reservoir. The park is approximately 2,600 acres and features bear and deer among the animals present.
-
-**Why it matters** (25 words): McGee Creek Natural Scenic Recreation Area is connected to McGee Creek State Park, and both are a part of the McGee Creek Wildlife Management Area.
-
-## Okmulgee/dripping State Park (`okokmulgeedripping`)
-
-**Story** (41 words): Dripping Springs Park is located in Okmulgee County, Oklahoma, near the city of Okmulgee. The park features Dripping Springs Lake, which has a surface area of 1,100 acres and a shoreline of 18 miles. Construction of the lake began in 1976.
-
-**Why it matters** (21 words): Dripping Springs Lake was designated as Oklahoma's first trophy bass lake. The park is adjacent to Okmulgee Park and Okmulgee Lake.
 

@@ -1,5 +1,17 @@
 # REVIEW-47.md
 
+## Allegany State Park (`nyallegany`)
+
+**Story** (42 words): Allegany State Park covers 64,800 acres in western New York State, located in Cattaraugus County just north of the Allegheny National Forest in Pennsylvania. Referred to as the wilderness playground of Western New York, it features lakes, fire towers, and extensive forests.
+
+**Why it matters** (26 words): The park lies within the Allegheny Highlands forests ecoregion and provides a protected home for local wildlife such as the white-tailed deer and American black bear.
+
+## Bear Mountain State Park (`nybearmountain`)
+
+**Story** (41 words): Bear Mountain State Park is a state park located on the west bank of the Hudson River in Rockland and Orange counties, New York. It lies within the Northeastern coastal forests ecoregion and includes Bear Mountain, Dunderberg Mountain, and West Mountain.
+
+**Why it matters** (29 words): The park lies within the Northeastern coastal forests ecoregion and features the Trailside Museums and Zoo, which is home to a wide variety of local injured or rehabilitating animals.
+
 ## Clarence Fahnestock Memorial State Park (`nyclarencefahnesto`)
 
 **Story** (44 words): Clarence Fahnestock Memorial State Park is a state park located in Putnam and Dutchess counties, New York. Created in 1929 through a donation by Dr. Ernest Fahnestock, the park covers 15,638 acres. It features hiking trails, a beach on Canopus Lake, and fishing ponds.
@@ -77,16 +89,4 @@
 **Story** (31 words): Sterling Forest State Park covers 22,180 acres in the Ramapo Mountains in Orange County, New York. Established in 1998, the state park features lakes, reservoirs, and an eastern hardwood forest habitat.
 
 **Why it matters** (25 words): The park's forest habitat is important for the survival of several species, including timber rattlesnakes, black bear, fox, raptors, songbirds, and rare invertebrates and plants.
-
-## Wellesley Island State Park (`nywellesleyisland`)
-
-**Story** (36 words): Wellesley Island State Park is a state park located on Wellesley Island in the St. Lawrence River in New York, USA. It covers 2,636 acres and has the largest camping complex in the Thousand Islands region.
-
-**Why it matters** (25 words): The park includes the Minna Anthony Common Nature Center and features hiking trails that overlook Eel Bay, providing a home for diverse plants and animals.
-
-## Alum Creek State Park (`ohalumcreek`)
-
-**Story** (44 words): Alum Creek State Park is an Ohio state park in Delaware County, Ohio, in the United States. Alum Creek Lake was constructed from 1970 to 1974. The park is home to many species of plants and animals that cannot live on the surrounding farmland.
-
-**Why it matters** (22 words): The park provides a habitat for white-tail deer, groundhogs, fox squirrels, and rabbits. It is surrounded by farmlands and new housing developments.
 

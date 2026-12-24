@@ -1,5 +1,17 @@
 # REVIEW-46.md
 
+## Rocky Mountain National Park (`nprockymountain`)
+
+**Story** (44 words): Rocky Mountain National Park is located in north-central Colorado, within the Front Range of the Rocky Mountains. Established on January 26, 1915, the park encompasses 265,461 acres of federal land. It features mountains, alpine lakes, and wildlife ranging from wooded forests to mountain tundra.
+
+**Why it matters** (28 words): The Continental Divide runs directly through the center of the park, and national forest lands surround it on all sides to help protect the region for future generations.
+
+## Saguaro National Park (`npsaguaro`)
+
+**Story** (49 words): Saguaro National Park is a national park in southeastern Arizona consisting of two separate areas. The park covers 92,000 acres and preserves Sonoran Desert landscapes, fauna, and flora. It is home to the giant saguaro cactus, which is native to the Sonoran Desert and does not grow naturally elsewhere.
+
+**Why it matters** (32 words): The park was designated in 1933 to help protect the saguaro cactus and its habitat. The saguaro is a keystone species that provides food and habitat to a large number of species.
+
 ## Shenandoah National Park (`npshenandoah`)
 
 **Story** (43 words): Shenandoah National Park encompasses part of the Blue Ridge Mountains in Virginia. Nearly 40 percent of the park's land is protected as part of the National Wilderness Preservation System. It is home to nationally significant natural and cultural resources, scenic beauty, and wildlife.
@@ -77,16 +89,4 @@
 **Story** (26 words): Whitewater Park At Rock is located in Nevada, USA. Animals such as the bobcat and coyote live there, alongside mule deer, Canada geese, and house sparrows.
 
 **Why it matters** (21 words): The park provides a habitat for various species, including the mule deer, which is preyed upon by both bobcats and coyotes.
-
-## Allegany State Park (`nyallegany`)
-
-**Story** (42 words): Allegany State Park covers 64,800 acres in western New York State, located in Cattaraugus County just north of the Allegheny National Forest in Pennsylvania. Referred to as the wilderness playground of Western New York, it features lakes, fire towers, and extensive forests.
-
-**Why it matters** (26 words): The park lies within the Allegheny Highlands forests ecoregion and provides a protected home for local wildlife such as the white-tailed deer and American black bear.
-
-## Bear Mountain State Park (`nybearmountain`)
-
-**Story** (41 words): Bear Mountain State Park is a state park located on the west bank of the Hudson River in Rockland and Orange counties, New York. It lies within the Northeastern coastal forests ecoregion and includes Bear Mountain, Dunderberg Mountain, and West Mountain.
-
-**Why it matters** (29 words): The park lies within the Northeastern coastal forests ecoregion and features the Trailside Museums and Zoo, which is home to a wide variety of local injured or rehabilitating animals.
 

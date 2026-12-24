@@ -1,5 +1,17 @@
 # REVIEW-74.md
 
+## Steamboat Rock (`wasteamboatrock`)
+
+**Story** (25 words): Steamboat Rock State Park is located in Grant County, Washington, in the United States. Species found here include the Bull Pine, Squaw currant, and Coyote.
+
+**Why it matters** (19 words): The park provides a habitat for various recorded species, such as the American Goldfinch, House Finch, and Gopher snake.
+
+## Sucia Island (`wasuciaisland`)
+
+**Story** (47 words): Sucia Island is located in the San Juan Islands, San Juan County, Washington, United States, and is the largest of an archipelago of ten islands. The main island measures 2.259 square kilometers. In 2012, paleontologists discovered a fossilized femur bone from a theropod dinosaur on the shore.
+
+**Why it matters** (29 words): The island is part of Washington State Parks as Sucia Island Marine State Park and contains marine fossils brought to the surface by geologic folding of the Earth's crust.
+
 ## Wallace Falls State Park (`wawallacefalls`)
 
 **Story** (31 words): Wallace Falls State Park is located in Washington, USA, along the Wallace River in Snohomish County. It encompasses 1,380 acres and features three waterfalls, three backcountry lakes, and old-growth coniferous forests.
@@ -77,16 +89,4 @@
 **Story** (54 words): The Volcanoes of Kamchatka are a large group of volcanoes situated on the Kamchatka Peninsula in eastern Russia. Around 160 volcanoes flank the Kamchatka River and central side valley, with 29 of them still active. Twenty-nine active volcanoes are included in the six UNESCO World Heritage List sites in the Volcanoes of Kamchatka group.
 
 **Why it matters** (36 words): The peninsula is home to a relatively large population of Steller's sea eagles, where about 4,000 of these vulnerable birds live. It also hosts the Kamchatka brown bear, which is the biggest brown bear in Eurasia.
-
-## Kruger National Park (`whkruger`)
-
-**Story** (47 words): Kruger National Park is a national park located in South Africa, covering an area of 19,623 km2 in the provinces of Limpopo and Mpumalanga in the country's northeast. Areas of the park were first protected in 1898, and it became South Africa's first national park in 1926.
-
-**Why it matters** (27 words): It is part of Kruger to Canyons Biosphere, an area designated as a biosphere reserve, and is home to growing populations of the endangered African bush elephant.
-
-## Laponian Area (`whlaponia`)
-
-**Story** (54 words): Sarek National Park is located in the Jokkmokk Municipality, Lapland in northern Sweden, and was established in 1909. The park covers an area of 1,977 square kilometres and is among the oldest national parks in Europe. It is the most mountainous region in Sweden, featuring about 100 glaciers and six peaks over 2,000 metres.
-
-**Why it matters** (39 words): The park is adjacent to Padjelanta and Stora Sjöfallet national parks, forming a combined protected area of approximately 5,500 square kilometres. It also provides a remote alpine habitat for various arctic and mountain species such as reindeer and wolverines.
 

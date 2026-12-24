@@ -1,5 +1,17 @@
 # REVIEW-79.md
 
+## Holly River State Park (`wvhollyriver`)
+
+**Story** (48 words): Holly River State Park is a state park located in Webster County, West Virginia. Situated on the Left Fork of the Holly River near the town of Hacker Valley, it is the second largest park in the West Virginia state park system with a total of 8,294 acres.
+
+**Why it matters** (30 words): The park provides a natural habitat for species such as the white-tailed deer and large white trillium, and it connects with other local streams and forest areas in West Virginia.
+
+## Little Beaver State Park (`wvlittlebeaver`)
+
+**Story** (47 words): Little Beaver State Park is a state park in Raleigh County, West Virginia, located near Beckley and sitting on the shores of 18-acre Little Beaver Lake. The park includes a historic dam built between 1938 and 1942 that is listed on the National Register of Historic Places.
+
+**Why it matters** (23 words): The park features a historic dam that was built as a federally supported project of the Works Progress Administration and Civilian Conservation Corps.
+
 ## Lost River State Park (`wvlostriver`)
 
 **Story** (39 words): Lost River State Park is a state park located in Hardy County, West Virginia near the community of Mathias. The park encompasses 3,712 acres and features a selection of twenty-six vacation cabins, hiking trails, horses, and a swimming pool.
@@ -77,16 +89,4 @@
 **Story** (37 words): Fort Phil Kearny was an outpost of the United States Army that existed in the late 1860s in present-day northeastern Wyoming along the Bozeman Trail. Construction began in 1866 under the direction of Colonel Henry B. Carrington.
 
 **Why it matters** (38 words): Today, the fort and the nearby Fetterman and Wagon Box battle sites are maintained by the State of Wyoming as the Fort Phil Kearny State Historic Site, and the location was designated a National Historic Landmark in 1960.
-
-## Glendo Reservoir State Park (`wyglendoreservoir`)
-
-**Story** (40 words): Glendo State Park is a public recreation area surrounding Glendo Reservoir on the North Platte River in Platte and Converse counties in Wyoming in the United States. The Glendo dam, power plant and reservoir were constructed between 1954 and 1958.
-
-**Why it matters** (26 words): The state park offers 45 miles of mountain bike trails, multiple camping areas, and fishing and water activities with the reservoir producing several state record-size fish.
-
-## Guernsey Reservoir State Park (`wyguernseyreservoi`)
-
-**Story** (24 words): Guernsey Reservoir State Park is located in Wyoming, USA. It is home to various species such as the common sunflower, American goldfinch, and coyote.
-
-**Why it matters** (23 words): The park provides a habitat for recorded species where animals like the American goldfinch eat common sunflowers and coyotes prey on gopher snakes.
 

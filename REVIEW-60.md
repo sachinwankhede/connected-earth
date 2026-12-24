@@ -1,5 +1,17 @@
 # REVIEW-60.md
 
+## Chickasaw National Wildlife Refuge (`uschickasawnationalwildl`)
+
+**Story** (38 words): Chickasaw National Wildlife Refuge is a 25,006-acre National Wildlife Refuge located along the Mississippi River in West Tennessee. Established in 1985, the area is noted for a diversity of wildlife, notably white-tailed deer, wild turkey, beaver, and waterfowl.
+
+**Why it matters** (17 words): The refuge protects a diverse range of animals and habitats along the Mississippi River in West Tennessee.
+
+## Chimborazo Park (`uschimborazopark`)
+
+**Story** (54 words): Chimborazo Park is a park and historic land site in Richmond, Virginia, United States. Created in 1874, the park was the site of Chimborazo Hospital, one of the world's largest military hospitals. The site is now owned by the National Park Service and is used as a visitor center for Richmond National Battlefield Park.
+
+**Why it matters** (27 words): The site is owned by the National Park Service and serves as a visitor center for Richmond National Battlefield Park, helping preserve the history of the area.
+
 ## Chiricahua National Monument (`uschiricahuanationalmonu`)
 
 **Story** (44 words): Chiricahua National Park is located in the Chiricahua Mountains of southeastern Arizona. Originally established as Chiricahua National Monument on April 18, 1924, it preserves extensive hoodoos, balancing rocks, and the Faraway Ranch. Just over 85% of the park is protected as the Chiricahua Wilderness.
@@ -77,16 +89,4 @@
 **Story** (55 words): Dale Bumpers White River National Wildlife Refuge is a wildlife refuge located in Desha, Monroe, Phillips, and Arkansas counties in the U.S. state of Arkansas. Created in 1935, it encompasses 90 miles of the lower 100 miles of the White River and is home to four active bald eagle nests and a black bear population.
 
 **Why it matters** (32 words): The refuge lies within the Mississippi lowland forests ecoregion and has the largest concentration of wintering mallard ducks in the Mississippi Flyway. It is also classified as a Wetland of International Importance.
-
-## Delaware Water Gap National Recreation Area (`usdelawarewatergapnation`)
-
-**Story** (49 words): The Delaware Water Gap National Recreation Area is a 70,000-acre national recreation area administered by the National Park Service in northwest New Jersey and northeast Pennsylvania. It features the Delaware Water Gap, a mountain pass where the river cuts between Blue Mountain and Kittatinny Mountain, and includes numerous waterfalls.
-
-**Why it matters** (26 words): The park includes Worthington State Forest and a section of the long-distance Appalachian Trail, and preserves historical sites from early Dutch settlement and the Minisink region.
-
-## Desoto National Wildlife Refuge (`usdesotonationalwildlife`)
-
-**Story** (48 words): Desoto National Wildlife Refuge is located along the banks of the Missouri River in Iowa and Nebraska. Created in 1958, the 8,362-acre refuge preserves an area that would have been otherwise lost to cultivation. Today, the refuge is home to around 30 mammal species and many bird species.
-
-**Why it matters** (27 words): The refuge is a major stopover on the Central Flyway bird migration route, where the population of migratory birds increases substantially in the spring and fall months.
 

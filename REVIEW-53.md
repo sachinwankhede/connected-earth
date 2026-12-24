@@ -1,5 +1,17 @@
 # REVIEW-53.md
 
+## Scarborough Beach (`riscarboroughbeach`)
+
+**Story** (26 words): Scarborough Beach is located in Rhode Island, United States. It is a place that includes species such as the Rugosa Rose, Song Sparrow, and Harp seal.
+
+**Why it matters** (17 words): The location shelters various living species including the Eastern cottontail, Groundhog, White-tailed deer, and American herring gull.
+
+## Snake Den State Park (`risnakeden`)
+
+**Story** (37 words): Snake Den State Park is a public recreation area occupying 1,000 acres in the town of Johnston, Rhode Island. It includes a working farm, Dame Farm, and features walking trails for visitors to view foliage and wildlife.
+
+**Why it matters** (24 words): The state established the park to rescue open space in the greater Providence metropolitan area and to preserve part of the state's farming history.
+
 ## South Shore Management Area (`risouthshoremanage`)
 
 **Story** (28 words): South Shore Management Area is located in Rhode Island, USA. It is home to many animals and plants such as Bear Oak, Song Sparrow, and the Harp seal.
@@ -77,16 +89,4 @@
 **Story** (47 words): Kings Mountain State Park is a state park located in the Piedmont region of South Carolina in York County. This large hilly park includes the Living History Farm, which is representative of a typical early 19th-century Piedmont farm. The park also surrounds Lake York and Lake Crawford.
 
 **Why it matters** (18 words): The park has connecting trails to the adjoining Kings Mountain National Military Park and Crowders Mountain State Park.
-
-## Lake Greenwood State Park (`sclakegreenwood`)
-
-**Story** (32 words): Lake Greenwood State Park is a state park located near the town of Ninety Six in Greenwood County, South Carolina. The 914-acre park partially occupies a series of peninsulas bordering Lake Greenwood.
-
-**Why it matters** (19 words): The park consists of land donated in 1938 by Greenwood County and was developed by the Civilian Conservation Corps.
-
-## Lee Park (`sclee`)
-
-**Story** (49 words): Lee State Park is located in Lee County, South Carolina along the Lynches River. The park was developed by the Civilian Conservation Corps during the Great Depression of the 1930s. Archaeology studies show American Indians occupied the park at least five distinct times between 6000 BC and 1000 AD.
-
-**Why it matters** (24 words): The park features the Lee Environmental Education Center, which includes a wetland ecology lab and exhibits about the habitats and wildlife of the park.
 

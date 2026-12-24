@@ -14,9 +14,9 @@
 
 ## Beaver Lake State Park (`ndbeaverlake`)
 
-**Story** (50 words): Beaver Lake State Park is a public recreation area located in Logan County, North Dakota. Dedicated in July 1932, the state park occupies 273 acres of land on the western shore of Beaver Lake. Local residents promoted its creation to honor the early settlers who lived on the lake's shores.
+**Story** (47 words): Beaver Lake State Park is a public recreation area located in Logan County, North Dakota. The state park occupies 273 acres of land on the western shore of Beaver Lake. Local residents promoted its creation to honor early settlers who lived on the shores of the lake.
 
-**Why it matters** (36 words): The park was established to honor early settlers who lived on the shores of Beaver Lake. Its history is tied to local residents and laborers who created roads, paths, an earthen dock, and a picnic area.
+**Why it matters** (27 words): Dedication ceremonies for the park took place in July 1932. Later, in 1933, the water level of Beaver Lake was raised with the damming of Beaver Creek.
 
 ## Cross Ranch State Park (`ndcrossranch`)
 
@@ -26,9 +26,9 @@
 
 ## Fort Abraham Lincoln State Park (`ndfortabrahamlinco`)
 
-**Story** (58 words): Fort Abraham Lincoln State Park is a North Dakota state park located 7 miles south of Mandan, United States. The park is home to the replica Mandan On-A-Slant Indian Village and reconstructed military buildings including the Custer House. In 1907, President Theodore Roosevelt signed the deed to the original fort's land over to the state as a park.
+**Story** (59 words): Fort Abraham Lincoln State Park is a North Dakota state park located 7 miles south of Mandan. The park is home to the replica Mandan On-A-Slant Indian Village and reconstructed military buildings including the Custer House. In 1907, President Theodore Roosevelt signed the deed to the original fort's land over to the state as Fort Abraham Lincoln State Park.
 
-**Why it matters** (30 words): The Mandan Indian tribe established a village at the confluence of the Missouri and Heart Rivers in about 1575, building earth lodges and thriving by hunting bison and growing crops.
+**Why it matters** (27 words): The Mandan Indian tribe established a village at the confluence of the Missouri and Heart Rivers in about 1575. The Mandan tribe lived on farming and hunting.
 
 ## Fort Ransom State Park (`ndfortransom`)
 

@@ -1,5 +1,17 @@
 # REVIEW-67.md
 
+## Sevilleta National Wildlife Refuge (`ussevilletanationalwildl`)
+
+**Story** (31 words): Sevilleta National Wildlife Refuge covers 230,000 acres in New Mexico, established on December 28, 1973. The Rio Salado and the Rio Grande flow through it, and four major biomes unite here.
+
+**Why it matters** (23 words): The refuge hosts the endangered southwestern willow flycatcher, critical habitat for the threatened southwestern yellow-billed cuckoo, and the endangered Rio Grande silvery minnow.
+
+## Shawnee National Forest (`usshawneenationalforest`)
+
+**Story** (58 words): Shawnee National Forest is a United States National Forest located in the Shawnee Hills of Southern Illinois, United States. It consists of approximately 498,615 acres of federally managed lands and is the single largest publicly owned body of land in Illinois. President Franklin D. Roosevelt declared these purchase units to be the Shawnee National Forest in September 1939.
+
+**Why it matters** (32 words): The forest is home to many hardwood trees and other plant and animal species characteristic of the region. Its 2006 Forest Plan is designed to maintain and enhance the forest's unique biodiversity.
+
 ## Sheldon National Wildlife Refuge (`ussheldonnationalwildlif`)
 
 **Story** (44 words): The Sheldon National Wildlife Refuge is a 573,504-acre national wildlife refuge on the northern border of the U.S. state of Nevada, with a very small part extending northward into Oregon. Established in 1931, it features volcanic terrain and hosts free-range fauna including the pronghorn.
@@ -77,16 +89,4 @@
 **Story** (44 words): The Tonto National Forest is located in Arizona, USA, and encompasses 2,873,200 acres. It is the largest of the six national forests in Arizona and the ninth largest in the United States. Its scenery ranges from the Sonoran Desert to the ponderosa pine forests.
 
 **Why it matters** (22 words): The Tonto National Forest provides a home for many wildlife species, including bald eagles, New Mexico black bears, and American peregrine falcons.
-
-## Tonto National Monument (`ustontonationalmonument`)
-
-**Story** (43 words): Tonto National Monument is located in the Superstition Mountains, in Gila County of central Arizona. It lies on the northeastern edge of the Sonoran Desert ecoregion, featuring well-preserved cliff dwellings occupied by the Salado culture during the 13th, 14th, and early 15th centuries.
-
-**Why it matters** (31 words): The area includes a lush riparian area supported by the Salt River and is surrounded by the Tonto National Forest, serving as a home for native animals and characteristic saguaro cacti.
-
-## Tule Springs Fossil Beds National Monument (`ustulespringsfossilbedsn`)
-
-**Story** (31 words): Tule Springs Fossil Beds National Monument is a United States National Monument near Las Vegas, Clark County, Nevada. Established in 2014, it covers 22,650 acres and protects Ice Age paleontological discoveries.
-
-**Why it matters** (27 words): The monument protects part of the Tule Springs in the Upper Las Vegas Wash area, which also includes several patches of the rare Las Vegas bear poppy.
 

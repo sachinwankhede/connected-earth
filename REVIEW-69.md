@@ -1,5 +1,17 @@
 # REVIEW-69.md
 
+## Antelope Island State Park (`utantelopeisland`)
+
+**Story** (40 words): Antelope Island State Park is located in Utah, USA, and is protected as the largest of ten islands within the Great Salt Lake. Covering an area of 42 square miles, it holds populations of pronghorn, mule deer, and American bison.
+
+**Why it matters** (19 words): The Antelope Island bison herd has proven to be a valuable genetic pool for bison breeding and conservation purposes.
+
+## Coral Pink Sand Dunes State Park (`utcoralpinksanddun`)
+
+**Story** (47 words): Coral Pink Sand Dunes State Park is a state park in southwestern Utah, United States. Established as a Utah state park in 1963, the dunes are estimated to be between 10,000 and 15,000 years old. The park features uniquely pink-hued sand dunes located beside red sandstone cliffs.
+
+**Why it matters** (36 words): The Coral Pink Sand Dunes tiger beetle is endemic to the dunes, being found nowhere else in the world. The park also contains most of the remaining individuals of the rare plant known as Welsh's milkweed.
+
 ## Dead Horse Point State Park (`utdeadhorsepoint`)
 
 **Story** (42 words): Dead Horse Point State Park is located in San Juan County, Utah in the United States, featuring a dramatic overlook of the Colorado River and Canyonlands National Park. Opening to the public in 1959, the park covers 5,362 acres of high desert.
@@ -77,16 +89,4 @@
 **Story** (35 words): Sand Hollow State Park is located in Utah, United States, near the town of Hurricane. Dedicated in April 2003, it features a 1,322-acre reservoir and an extensive off highway vehicle recreation area on Sand Mountain.
 
 **Why it matters** (24 words): The park surrounds the Sand Hollow Reservoir and quickly became a popular site for camping, fishing, boating, and ATV riding on nearby sand dunes.
-
-## Snow Canyon State Park (`utsnowcanyon`)
-
-**Story** (50 words): Snow Canyon State Park is a state park in Utah located in the Red Cliffs Desert Reserve near the cities of Ivins and St. George in Washington County. Designated a state park in 1958, it features a canyon carved from red and white Navajo sandstone, lava tubes, and sand dunes.
-
-**Why it matters** (33 words): The park provides protection for thirteen sensitive species protected by law, including peregrine falcons, desert tortoises, and gila monsters. It sits at the junction of the Mojave Desert, Great Basin, and Colorado Plateau.
-
-## Starvation State Park (`utstarvation`)
-
-**Story** (48 words): Fred Hayes State Park at Starvation is a state park in Duchesne County, Utah, United States, featuring the Starvation Reservoir. Established in 1972, it is known for its scenic high-desert landscape and diverse fishery. Animals found in the area include the North American beaver and the gray fox.
-
-**Why it matters** (23 words): The reservoir is fed by the Strawberry River in the Uinta Basin and is part of the Central Utah Project – Bonneville Unit.
 

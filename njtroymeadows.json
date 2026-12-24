@@ -1,0 +1,22 @@
+{
+ "story": "Troy Meadows is a 3,100-acre nature preserve located in Parsippany, Morris County, New Jersey. Designated a National Natural Landmark in 1967, it is the largest freshwater marsh in New Jersey. The Whippany River goes through the swamp before connecting with the Rockaway River.",
+ "matters": "It is part of the Northeastern coastal forests ecoregion and, along with the Great Swamp, is one of the remnants of Glacial Lake Passaic.",
+ "article": "Troy Meadows",
+ "id": "njtroymeadows",
+ "name": "Troy Meadows State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3170,
+  "candidatesTokenCount": 113,
+  "totalTokenCount": 3283,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3170
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T13:12:36+00:00"
+}

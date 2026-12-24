@@ -48,6 +48,12 @@
 
 **Why it matters** (32 words): The ironworks were founded in 1766 by Peter Hasenclever and produced iron for the Continental Army, the American forces in the War of 1812, and the Union Army during the Civil War.
 
+## Monmouth Battlefield State Park (`njmonmouthbattlefi`)
+
+**Story** (45 words): Monmouth Battlefield State Park is an 1,818-acre New Jersey state park on the border of Manalapan and Freehold Township in Monmouth County, United States. It preserves the ground on which the Battle of Monmouth of the American Revolutionary War was fought on June 28, 1778.
+
+**Why it matters** (30 words): The park preserves a rural eighteenth-century landscape of farmland, orchards, hedgerows, woods and wetlands that served as the setting for one of the largest and longest battles of the war.
+
 ## Parvin State Park (`njparvin`)
 
 **Story** (53 words): Parvin State Park is a state park located in the southwestern part of New Jersey, situated around Parvin Lake on the edge of the Pine Barrens. In 1796, Lemuel Parvin settled in the area and dammed the Muddy Run stream to create Parvin Lake. The park includes pine forests, hardwood forests, and swamps.
@@ -83,10 +89,4 @@
 **Story** (42 words): Swartswood State Park is a protected area located in Sussex County, New Jersey, in the United States. Established in 1915, it is the first state park established by the state of New Jersey. Its main feature is Swartswood Lake, a glacial lake.
 
 **Why it matters** (35 words): The park and its bodies of water are located within the watershed of the Paulins Kill, a tributary of the Delaware River. Recent purchases have connected the park with the Trout Brook Wildlife Management Area.
-
-## Voorhees State Park (`njvoorhees`)
-
-**Story** (43 words): Voorhees State Park is located in Lebanon Township in the U.S. state of New Jersey and covers 1,400 acres. It began in 1929 when a former governor donated his farm, and it later served as a Civilian Conservation Corps camp in the 1930s.
-
-**Why it matters** (24 words): The state park offers views of Spruce Run Reservoir and Round Valley Reservoir and features the Paul Robinson Observatory, which provides public sky-watch programs.
 

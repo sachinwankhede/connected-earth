@@ -1,5 +1,17 @@
 # REVIEW-78.md
 
+## Richard Bong State Recreation Area (`wirichardbong`)
+
+**Story** (45 words): Richard Bong State Recreation Area is a 4,515-acre unit of the state park system located in the town of Brighton, in Kenosha County, Wisconsin, USA. This managed prairie contains a wildlife preserve where great egrets, sandhill cranes, and great blue herons are known to nest.
+
+**Why it matters** (18 words): The Richard Bong State Recreation Area is one of the centerpieces of the proposed Hackmatack National Wildlife Refuge.
+
+## Sauk Prairie State Recreation Area (`wisaukprairie`)
+
+**Story** (33 words): Sauk Prairie State Recreation Area is in Wisconsin, USA. Species found here include squawroot, downyrattlesna, marginalfern, weymouthpine, commonshooting, checkerberry, americangoldfi, songsparrow, northernamberb, commoneasternb, asiangypsymoth, westernharvest, whitetaileddee, americancrow, americanrobin, bluejay, virginiaopossu, redfox, and timberrattlesn.
+
+**Why it matters** (17 words): This location features recorded species occurrences and biotic interaction data within the park location from PAD-US boundary.
+
 ## Wildcat Mountain State Park (`wiwildcatmountain`)
 
 **Story** (35 words): Wildcat Mountain State Park covers 3,643 acres of Vernon County in Wisconsin, United States. It sits on the Kickapoo River in the Driftless Area. Sandstone bluffs topped with limestone provide views over the river valley.
@@ -77,16 +89,4 @@
 **Story** (46 words): Droop Mountain Battlefield State Park in Pocahontas County, West Virginia, was dedicated on July 4, 1928, as the first state park in West Virginia. It was the site of the Battle of Droop Mountain, the last major battle of the American Civil War in the state.
 
 **Why it matters** (23 words): The park is near Beartown State Park and Watoga State Park and was placed on the National Register of Historic Places in 1970.
-
-## Holly River State Park (`wvhollyriver`)
-
-**Story** (48 words): Holly River State Park is a state park located in Webster County, West Virginia. Situated on the Left Fork of the Holly River near the town of Hacker Valley, it is the second largest park in the West Virginia state park system with a total of 8,294 acres.
-
-**Why it matters** (30 words): The park provides a natural habitat for species such as the white-tailed deer and large white trillium, and it connects with other local streams and forest areas in West Virginia.
-
-## Little Beaver State Park (`wvlittlebeaver`)
-
-**Story** (47 words): Little Beaver State Park is a state park in Raleigh County, West Virginia, located near Beckley and sitting on the shores of 18-acre Little Beaver Lake. The park includes a historic dam built between 1938 and 1942 that is listed on the National Register of Historic Places.
-
-**Why it matters** (23 words): The park features a historic dam that was built as a federally supported project of the Works Progress Administration and Civilian Conservation Corps.
 

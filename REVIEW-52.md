@@ -1,5 +1,17 @@
 # REVIEW-52.md
 
+## Raccoon Creek State Park (`paraccooncreek`)
+
+**Story** (47 words): Raccoon Creek State Park is a 7,572-acre Pennsylvania state park on Raccoon Creek in Beaver County, Pennsylvania in the United States. Established in the 1930s, it is one of the largest state parks in Pennsylvania and includes large tracts of undeveloped land alongside a 314-acre Wildflower Reserve.
+
+**Why it matters** (32 words): The park lies within the Appalachian mixed mesophytic forests ecoregion. Its Wildflower Reserve contains one of the most diverse stands of wildflowers in western Pennsylvania, with over 700 species of plants identified.
+
+## Ricketts Glen State Park (`parickettsglenn`)
+
+**Story** (35 words): Ricketts Glen State Park covers 13,193 acres in Pennsylvania, USA, extending across Luzerne, Columbia, and Sullivan counties. It is a National Natural Landmark known for its old-growth forest and 24 named waterfalls along Kitchen Creek.
+
+**Why it matters** (29 words): The park is home to a wide variety of plants and animals, and was named an Important Bird Area by the Pennsylvania Audubon Society and an Important Mammal Area.
+
 ## Ridley Creek State Park (`paridleycreek`)
 
 **Story** (35 words): Ridley Creek State Park is a 2,606-acre Pennsylvania state park in Delaware County, Pennsylvania in the United States. Ridley Creek passes through the park, which offers hiking, biking, fishing, and picnicking within preserved old-growth forest.
@@ -44,9 +56,9 @@
 
 ## Fisherman's (`rifishermans`)
 
-**Story** (24 words): Marconi is an unincorporated community in Marin County, California, United States, formerly called Fisherman's. It is located on the northeast shore of Tomales Bay.
+**Story** (28 words): Marconi, formerly called Fisherman's, is an unincorporated community and state historic park in Marin County, California, United States. It is located on the northeast shore of Tomales Bay.
 
-**Why it matters** (28 words): The site was once an old Native American settlement where inhabitants shipped seafood via railroad. In 1913, the Marconi Wireless Company established a transpacific wireless telegraph station here.
+**Why it matters** (23 words): The site was an old Native American settlement where inhabitants shipped seafood via railroad. In 1913, it became a transpacific wireless telegraph station.
 
 ## John L. Curran Fishing Area (`rijohnlcurranfishi`)
 
@@ -77,16 +89,4 @@
 **Story** (26 words): Sayles Finishing is located in Rhode Island, USA. Species found in the park include the American Robin, Song Sparrow, Black-capped Chickadee, Canada goose, and Blue Jay.
 
 **Why it matters** (20 words): The park supports various species such as the Black-capped Chickadee eating Asian Bittersweet, and the Canada goose eating White Clover.
-
-## Scarborough Beach (`riscarboroughbeach`)
-
-**Story** (26 words): Scarborough Beach is located in Rhode Island, United States. It is a place that includes species such as the Rugosa Rose, Song Sparrow, and Harp seal.
-
-**Why it matters** (17 words): The location shelters various living species including the Eastern cottontail, Groundhog, White-tailed deer, and American herring gull.
-
-## Snake Den State Park (`risnakeden`)
-
-**Story** (37 words): Snake Den State Park is a public recreation area occupying 1,000 acres in the town of Johnston, Rhode Island. It includes a working farm, Dame Farm, and features walking trails for visitors to view foliage and wildlife.
-
-**Why it matters** (24 words): The state established the park to rescue open space in the greater Providence metropolitan area and to preserve part of the state's farming history.
 

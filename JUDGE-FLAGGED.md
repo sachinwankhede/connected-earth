@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1208 passed, 92 flagged. Read only these; the judge flags or passes and never edits.
+1215 passed, 87 flagged. Read only these; the judge flags or passes and never edits.
 
 ## De Gray State Park (`ardegray`)
 
@@ -211,16 +211,6 @@ Judge: The source text identifies the site as a historical site, not a forest, a
 Story: Cahokia Mounds State Historical Site is a forest located in Illinois, USA. It is home to animals such as the whitetaileddee and the groundhog.
 
 Why: The site records species in the area and forms part of the region's environment.
-
-## Fox Ridge State Park (`ilfoxridge`)
-
-Problems: The species names whitetaileddee and turkeyvulture are misspelled and not formatted for a general audience.
-
-Judge: The species names are presented as single, run-together words which is confusing and incorrect for a nature atlas intended for children. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Fox Ridge State Park is an Illinois state park on 2,064 acres in Coles County, United States. The State of Illinois took over ownership of the park sometime in the 1930s.
-
-Why: The park provides a habitat for various recorded species including the whitetaileddee and turkeyvulture.
 
 ## Lake Murphysboro State Park (`illakemurphysboro`)
 
@@ -482,26 +472,6 @@ Story: Grand Gulf State Park is located in Missouri, USA. In the U.S. state of M
 
 Why: The division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
 
-## Lake of The Ozarks State Park (`molakeoftheozarks`)
-
-Problems: near-duplicate of the draft for molewisandclark
-
-Judge: The texts accurately reflect the information provided in the source text regarding the location and administration of the park. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Lake of The Ozarks State Park is located in Missouri, USA. It is part of the state parks and state historic sites in Missouri administered by the Division of State Parks of the Missouri Department of Natural Resources.
-
-Why: In the U.S. state of Missouri both state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
-
-## Lake Wappappello State Park (`molakewappappello`)
-
-Problems: The species name whitetaileddee is a typo for white-tailed deer.
-
-Judge: The species name provided in the text is misspelled and does not match the standard common name. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Lake Wappappello State Park is located in Missouri, USA. Species found near the park include the whitetaileddee and the Turkey Vulture.
-
-Why: The park is one of the state parks and state historic sites in Missouri administered by the Division of State Parks of the Missouri Department of Natural Resources.
-
 ## Legion Lake State Park (`mslegionlake`)
 
 Problems: The text refers to the place as 'Legion Lake State Park' while the source text and the Wikipedia entry refer to it as 'Legion State Park'.
@@ -511,16 +481,6 @@ Judge: The name of the park is incorrectly stated in the provided text compared 
 Story: Legion State Park is located in Mississippi, USA, on the north edge of the city of Louisville and adjacent to Tombigbee National Forest. Developed by the Civilian Conservation Corps in the 1930s, it opened to the public in July 1937. It includes Legion Lodge, which is the oldest structure within a Mississippi state park.
 
 Why: The park is managed by the Mississippi Department of Wildlife, Fisheries and Parks and entered the National Register of Historic Places in 1998 as Legion State Park Historic District.
-
-## Fort Abraham Lincoln State Park (`ndfortabrahamlinco`)
-
-Problems: The text claims President Theodore Roosevelt signed the deed to the original fort's land over to the state as a park in 1907, but the source text states he signed the deed to the original fort's land over to the state as Fort Abraham Lincoln State Park.
-
-Judge: The text incorrectly identifies the name of the park at the time of the deed transfer, which is a factual error. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Fort Abraham Lincoln State Park is a North Dakota state park located 7 miles south of Mandan, United States. The park is home to the replica Mandan On-A-Slant Indian Village and reconstructed military buildings including the Custer House. In 1907, President Theodore Roosevelt signed the deed to the original fort's land over to the state as a park.
-
-Why: The Mandan Indian tribe established a village at the confluence of the Missouri and Heart Rivers in about 1575, building earth lodges and thriving by hunting bison and growing crops.
 
 ## Manchester-Portsmouth RR Bed (`nhmanchesterportsm`)
 
@@ -584,13 +544,13 @@ Why: It shelters various recorded species including the American Robin, which ea
 
 ## Fisherman's (`rifishermans`)
 
-Problems: The texts describe a location in California, while the source file defines the place as being in Rhode Island.
+Problems: The texts describe a location in California, but the source file identifies the place as being in Rhode Island.
 
-Judge: The provided texts describe a completely different geographical location than the one specified in the source file. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The provided texts contradict the primary location data in the source file, making the information factually incorrect for the specified place. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Marconi is an unincorporated community in Marin County, California, United States, formerly called Fisherman's. It is located on the northeast shore of Tomales Bay.
+Story: Marconi, formerly called Fisherman's, is an unincorporated community and state historic park in Marin County, California, United States. It is located on the northeast shore of Tomales Bay.
 
-Why: The site was once an old Native American settlement where inhabitants shipped seafood via railroad. In 1913, the Marconi Wireless Company established a transpacific wireless telegraph station here.
+Why: The site was an old Native American settlement where inhabitants shipped seafood via railroad. In 1913, it became a transpacific wireless telegraph station.
 
 ## Raymond (`riraymond`)
 
@@ -602,15 +562,15 @@ Story: Raymond is located in Rhode Island, USA. Species such as the Common Green
 
 Why: It supports various species that interact through feeding links, such as the Black-capped Chickadee, Tufted Titmouse, and Northern Cardinal eating Common Greenbrier and Asian Bittersweet.
 
-## Nathan Bedford Forrest State Park (`tnnathanbedfordfor`)
+## Fort Pillow State Historic Park (`tnfortpillow`)
 
-Problems: The text mentions the Tennessee River Folklife Center, but the source text refers to the Tennessee River Folklife Museum.
+Problems: The texts describe a site of a massacre involving the slaughter of troops.
 
-Judge: The name of the facility is incorrectly stated in the text compared to the source material. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The content includes graphic descriptions of historical violence and massacres which are not suitable for a children-friendly nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Nathan Bedford Forrest State Park is situated on the western shore of the Kentucky Lake impoundment of the Tennessee River in Benton County, Tennessee, in the southeastern United States. Established in 1929, the park consists of 2,587 acres. It features Pilot Knob, which is one of the highest points in West Tennessee.
+Story: Fort Pillow State Historic Park is located in western Tennessee in Lauderdale County on the Chickasaw Bluffs overlooking the Mississippi River. The 1,642 acre park preserves the American Civil War site of the Battle of Fort Pillow and features earthworks, a museum, and interpretive sites.
 
-Why: The park encompasses part of the operational area of the 1864 Battle of Johnsonville. It also contains the Tennessee River Folklife Center, which interprets life in the lower Tennessee Valley.
+Why: The park is rich in historic and archaeological significance, preserving the remains of historic earthworks where the Battle of Fort Pillow took place.
 
 ## Pickett (`tnpickett`)
 
@@ -701,16 +661,6 @@ Judge: The story incorrectly describes the size of the Button Point Natural Area
 Story: Button Bay State Park is a 253-acre state park located in Ferrisburgh, Vermont, United States, on the shore of Button Bay on Lake Champlain. It includes the Button Point Natural Area, which features an 8-acre peninsula with a mature forest stand and Button Island.
 
 Why: The park includes the Button Point Natural Area and provides habitat for wildlife watching, with species such as the Black-capped Chickadee, Mallard, and White Oak recorded nearby.
-
-## Columbia Hills State Park (`wacolumbiahills`)
-
-Problems: The text refers to the park as 'Columbia Hills State Park' while the source states the full name is 'Columbia Hills Historical State Park'.
-
-Judge: The name of the park is incomplete compared to the official name provided in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Columbia Hills State Park is a Washington state park located in Klickitat County. Created in 2003, it occupies 3,338 acres on Horsethief Lake, an impoundment of the Columbia River. The park features saved petroglyph panels from the nearby Dalles Dam.
-
-Why: The park provides a public recreation area with 12 miles of trails and houses petroglyph panels saved from inundation by the nearby Dalles Dam.
 
 ## Laponian Area (`whlaponia`)
 

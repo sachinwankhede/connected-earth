@@ -1,11 +1,5 @@
 # REVIEW-20.md
 
-## Lake Murphysboro State Park (`illakemurphysboro`)
-
-**Story** (39 words): Lake Murphysboro State Park is an Illinois state park in Jackson County, Illinois, United States. It covers 1,022 acres and features a lake where a famous video was filmed right before the dam drop to the Big Muddy River.
-
-**Why it matters** (20 words): The park contains various recorded species such as the tuliptree, eastern redbud, black sumac, sweetgum, prairie trillium, and Davis sedge.
-
 ## Lincoln's New Salem State Historic Site (`illincolnsnewsalem`)
 
 **Story** (34 words): Lincoln's New Salem State Historic Site covers 700 acres in Illinois and includes extensive woodlands. It is a reconstruction of the former village of New Salem, where Abraham Lincoln lived from 1831 to 1837.
@@ -89,4 +83,10 @@
 **Story** (44 words): Lincoln State Park is a state park of Indiana, United States located in southern Indiana in Spencer County. Established in 1932, it encompasses 1,747 acres and has 10 miles of trails. It provides access to many sites important to Abraham Lincoln during his childhood.
 
 **Why it matters** (16 words): The state park contains the Sarah Lincoln Woods Nature Preserve and receives about 235,000 visitors annually.
+
+## McCormick's Creek State Park (`inmccormickscreek`)
+
+**Story** (34 words): McCormick's Creek State Park is located in Indiana, USA, and is the oldest state park in the U.S. state of Indiana. It features McCormick's Creek Falls, a canyon, a small cave, and sinkhole formations.
+
+**Why it matters** (16 words): The park includes the Wolf Cave Nature Preserve and features towering stands of second-growth Midwestern hardwoods.
 

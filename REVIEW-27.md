@@ -1,11 +1,5 @@
 # REVIEW-27.md
 
-## Calvert Cliffs State Park (`mdcalvertcliffssp`)
-
-**Story** (48 words): Calvert Cliffs State Park is a Maryland state park in Lusby, Calvert County, Maryland, known for the abundance of mainly Middle Miocene fossils found on the shoreline. It protects a portion of cliffs extending along the Chesapeake Bay. The park features marked hiking trails and a sandy beach.
-
-**Why it matters** (33 words): The park provides accessible strata that document a minor mass extinction event known as the Middle Miocene disruption. It is rich in biodiversity and is home to numerous species of plants and animals.
-
 ## Deep Creek Lake Nrma (`mddeepcreeklakenrm`)
 
 **Story** (21 words): Deep Creek Lake Nrma is located in Maryland, USA. Animals such as the black bear, timber rattlesnake, and mallard live here.
@@ -89,4 +83,10 @@
 **Story** (39 words): South Mountain State Park is a Maryland state park that runs for nearly the entire length of South Mountain through Washington and Frederick counties in Maryland. Maryland's 40-mile section of the Appalachian Trail traverses the length of the park.
 
 **Why it matters** (39 words): The park is contiguous with several other national, state and local parks on the mountain, including the Chesapeake and Ohio Canal National Historical Park, Gathland State Park, Washington Monument State Park, Greenbrier State Park and Pen Mar County Park.
+
+## St. Mary's River State Park (`mdstmarysriversp`)
+
+**Story** (37 words): St. Mary's River State Park is a Maryland state park located in St. Mary's County, Maryland. The park consists of two sites, including a 250-acre St. Mary's Lake and a second 2,200-acre site that is largely undeveloped.
+
+**Why it matters** (26 words): Managed by the Maryland Department of Natural Resources, the park features a trail around St. Mary's Lake and provides a protected habitat for various wildlife species.
 

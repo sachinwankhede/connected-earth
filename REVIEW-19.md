@@ -66,12 +66,6 @@
 
 **Why it matters** (30 words): The conservation area is a principal pheasant hatchery for the Illinois Department of Natural Resources, producing 80,000 to 100,000 hatchlings annually, and contains one of Illinois's largest American sycamore trees.
 
-## Fox Ridge State Park (`ilfoxridge`)
-
-**Story** (31 words): Fox Ridge State Park is an Illinois state park on 2,064 acres in Coles County, United States. The State of Illinois took over ownership of the park sometime in the 1930s.
-
-**Why it matters** (14 words): The park provides a habitat for various recorded species including the whitetaileddee and turkeyvulture.
-
 ## Frank Holten State Recreation Area (`ilfrankholten`)
 
 **Story** (43 words): Frank Holten State Recreation Area is an urban Illinois state park covering 1,080 acres in unincorporated Centreville Township, United States. It contains two lakes, Whispering Willow Lake and Grand Marais Lake, totaling more than 200 acres of water and 5 miles of shoreline.
@@ -89,4 +83,10 @@
 **Story** (29 words): Illini State Park covers 510 acres in LaSalle County, Illinois, United States. It entered into the state park system in 1934 and was dedicated a year later in 1935.
 
 **Why it matters** (22 words): The Department of Natural Resources closed the park from November 2008 to February 2009 due to budget cuts before it was reopened.
+
+## Lake Murphysboro State Park (`illakemurphysboro`)
+
+**Story** (39 words): Lake Murphysboro State Park is an Illinois state park in Jackson County, Illinois, United States. It covers 1,022 acres and features a lake where a famous video was filmed right before the dam drop to the Big Muddy River.
+
+**Why it matters** (20 words): The park contains various recorded species such as the tuliptree, eastern redbud, black sumac, sweetgum, prairie trillium, and Davis sedge.
 

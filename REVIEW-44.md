@@ -1,5 +1,17 @@
 # REVIEW-44.md
 
+## Troy Meadows State Park (`njtroymeadows`)
+
+**Story** (43 words): Troy Meadows is a 3,100-acre nature preserve located in Parsippany, Morris County, New Jersey. Designated a National Natural Landmark in 1967, it is the largest freshwater marsh in New Jersey. The Whippany River goes through the swamp before connecting with the Rockaway River.
+
+**Why it matters** (24 words): It is part of the Northeastern coastal forests ecoregion and, along with the Great Swamp, is one of the remnants of Glacial Lake Passaic.
+
+## Voorhees State Park (`njvoorhees`)
+
+**Story** (43 words): Voorhees State Park is located in Lebanon Township in the U.S. state of New Jersey and covers 1,400 acres. It began in 1929 when a former governor donated his farm, and it later served as a Civilian Conservation Corps camp in the 1930s.
+
+**Why it matters** (24 words): The state park offers views of Spruce Run Reservoir and Round Valley Reservoir and features the Paul Robinson Observatory, which provides public sky-watch programs.
+
 ## Washington Crossing State Park (`njwashingtoncrossi`)
 
 **Story** (35 words): Washington Crossing State Park covers 3,575 acres in New Jersey, USA. Its natural area consists of 140 acres of mixed hardwood forests and fields that offer locations for hiking, picnics, nature walks and cross-country skiing.
@@ -77,16 +89,4 @@
 **Story** (51 words): Leasburg Dam State Park is a state park of New Mexico, United States, located on the Rio Grande north of Las Cruces. The dam was completed in 1908 to divert water into canals for nearby farms in the Mesilla Valley. It provides opportunities for camping, hiking, picnicking, swimming, and wildlife viewing.
 
 **Why it matters** (25 words): Early settlers used the area as a passage to El Camino Real and the Jornada del Muerto. Nearby is the historic Fort Selden State Monument.
-
-## Lincoln National Forest (`nmlincolnnationalf`)
-
-**Story** (45 words): Lincoln National Forest is located in southern New Mexico, covering 1.1 million acres. Established in 1902 as the Lincoln Forest Reserve, it contains three major mountain ranges: Sacramento, Guadalupe, and Capitan. The area includes environments ranging from desert to heavily forested mountains and sub-alpine grasslands.
-
-**Why it matters** (32 words): The lands of the Lincoln National Forest contribute clean air, water, and soil to the environment. They include important local timber resources, protected wilderness areas, and popular recreation and winter sports areas.
-
-## Living Desert State Park (`nmlivingdesert`)
-
-**Story** (44 words): The Living Desert Zoo and Gardens State Park is located in New Mexico, USA, overlooking the north edge of Carlsbad and the Pecos River. It originated in 1967 with land donations and displays plants and animals of the Chihuahuan Desert in their native habitats.
-
-**Why it matters** (23 words): The zoo and botanical garden displays native animal species and hundreds of cacti and succulents from around the world in their native habitats.
 

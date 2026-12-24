@@ -30,11 +30,11 @@ Story: Chino Hills State Park spans 14,102 acres in California, in the United St
 
 Why: The park is a critical link in the Chino-Puente Hills wildlife corridor. It serves as a major botanical habitat reserve and a vital refuge for resident and migrating wildlife.
 
-## Red Rock Canyon State Park (`caredrockcanyon`) - story has 117 characters (the place check needs 120 to 620)
+## Red Rock Canyon State Park (`caredrockcanyon`) - story has 98 characters (the place check needs 120 to 620)
 
-Story: Red Rock Canyon State Park is located in Kern County, California, USA. It is one of the places named Red Rock Canyon.
+Story: Red Rock Canyon State Park is located in California, USA, specifically in Kern County, California.
 
-Why: The park is listed among various Red Rock Canyon locations in the USA.
+Why: The park is associated with species occurrence records found in the region.
 
 ## Sleeping Giant State Park (`ctsleepinggiant`) - names not in the research text: States, United
 
@@ -110,9 +110,9 @@ Why: The park is home to the oopu alamo o, an endemic Hawaiian species of goby f
 
 ## Ha'ena State Park (`hihaena`) - names not in the research text: Kaua'i
 
-Story: Ha'ena State Park is a state park on the north shore of the Hawaiian island of Kaua'i. The 230-acre park covers an area where the Kuhio Highway ends. It provides access to beaches, trails, and ancient Hawaiian sites including sea caves estimated to be more than 4,000 years old.
+Story: Ha'ena State Park is a state park on the north shore of the Hawaiian island of Kaua'i. Covering 230 acres, it marks the endpoint of the Kuhio Highway and is often called the end of the road. The park provides access to beaches, trails, and ancient Hawaiian sites including sea caves.
 
-Why: The park provides the Kalalau Trail trailhead, which is an 11-mile footpath that is the only land access to Nā Pali Coast State Park.
+Why: The park provides access to the Kalalau Trail, an 11-mile footpath that is the only land access to Na Pali Coast State Park. It is an environmentally, culturally, and historically unique destination management example.
 
 ## Makena State Park (`himakena`) - matters has 58 characters (the place check needs 80 to 520)
 
@@ -150,11 +150,11 @@ Story: Edward R. Madigan State Fish and Wildlife Area is a 974-acre conservation
 
 Why: The conservation area contains groves of white oak and hickory typical of central Illinois, and its bottomlands hold one of the state's largest American sycamore trees.
 
-## Fox Ridge State Park (`ilfoxridge`) - matters has 49 characters (the place check needs 80 to 520)
+## Fox Ridge State Park (`ilfoxridge`) - matters has 37 characters (the place check needs 80 to 520)
 
 Story: Fox Ridge State Park is an Illinois state park on 2,064 acres in Coles County, Illinois, United States. The State of Illinois took over ownership of the park sometime in the 1930s.
 
-Why: Fox Ridge State Park is located in Illinois, USA.
+Why: The park is located in Illinois, USA.
 
 ## Illini State Park (`ilillini`) - matters has 37 characters (the place check needs 80 to 520)
 
@@ -222,11 +222,11 @@ Story: Fontainebleau State Park is located in St. Tammany Parish, Louisiana, on 
 
 Why: The park has a multitude of habitats for birds.
 
-## Wells State Park (`mawells`) - matters has 39 characters (the place check needs 80 to 520)
+## Wells State Park (`mawells`) - story has 112 characters (the place check needs 120 to 620)
 
-Story: Wells State Park is located in Massachusetts, USA, and refers to Wells State Park in Massachusetts and Michigan. Recorded species include the canadagoose, coyote, and whitetaileddee.
+Story: Wells State Park is located in Massachusetts, USA, and refers to Wells State Park in Massachusetts and Michigan.
 
-Why: It is a named state park in the region.
+Why: The park includes species occurrence records from GBIF such as buckthorn and canadagoose.
 
 ## Greenbrier Sp (`mdgreenbriersp`) - story has 108 characters (the place check needs 120 to 620)
 
@@ -372,11 +372,11 @@ Story: Flathead Lake/Wild Horse Island State Park is located in Montana, USA. It
 
 Why: It shelters various species including the bald eagle and the black bear.
 
-## Smith River State Park (`mtsmithriver`) - story has 67 words (limit 60)
+## Smith River State Park (`mtsmithriver`) - story has 63 words (limit 60)
 
-Story: Smith River State Park is a protected river corridor and virtual park owned and operated by the state of Montana in the United States. The park consists of the state-owned Smith River, a put-in access point, boat camps on the shore, and a take-out point. The 110-mile long Smith River begins southwest of White Sulphur Springs, Montana, passing between the Big Belt Mountains and Little Belt Mountains.
+Story: Smith River State Park is a protected river corridor and virtual park owned and operated by the state of Montana in the United States. The park consists of the state-owned Smith River, a put-in access point, boat camps on the shore, and a take-out point. The Smith River is a 110-mile long river passing between the Big Belt Mountains and Little Belt Mountains.
 
-Why: The Smith River is the only river in the state of Montana where a permit is required to boat or float on the river. The water and riverbed are state property, and the state regulates access and use of its property.
+Why: The park manages the 58.9-mile Smith River Corridor, which passes through the Smith River Canyon Valley and features spectacular mountain scenery and a wild trout fishery management plan.
 
 ## Bald Head Island State Natural Area (`ncbaldheadisland`) - matters has 76 characters (the place check needs 80 to 520)
 
@@ -426,11 +426,11 @@ Story: Monadnock State Park in Jaffrey, New Hampshire, United States, is a 1,017
 
 Why: The park is surrounded by thousands of acres of protected highlands.
 
-## Umbagog National Wildlife Refuge (`nhumbagog`) - story has 77 words (limit 60)
+## Umbagog National Wildlife Refuge (`nhumbagog`) - story has 70 words (limit 60)
 
-Story: Umbagog National Wildlife Refuge protects over 25,650 acres of wetland and forested upland habitat along Umbagog Lake in Coös County, New Hampshire, and Oxford County, Maine. Situated at the southern range of the boreal forests and the northern range of the deciduous forests, it is a transition zone providing homes to species of both habitat types. The diversity of exceptional habitats provides excellent breeding and foraging areas for migratory birds, endangered species, resident wildlife, and rare plants.
+Story: Umbagog National Wildlife Refuge is located in Coös County, New Hampshire, and Oxford County, Maine, protecting over 25,650 acres of wetland and forested upland habitat along Umbagog Lake. Situated at the southern range of the boreal forests and the northern range of the deciduous forests, it provides homes to species of both habitat types. Part of the wetlands at Harper's Meadow was designated as a Floating Island National Natural Landmark.
 
-Why: The refuge is situated at the southern range of the boreal forests and the northern range of the deciduous forests, providing a transition zone with homes to species of both habitat types. It also includes parts of the wetlands at Harper's Meadow designated as a Floating Island National Natural Landmark.
+Why: The diversity of exceptional habitats provides excellent breeding and foraging areas for migratory birds, endangered species, resident wildlife, and rare plants. It supports local populations of bald eagles and one of the highest concentrations of nesting osprey in New Hampshire.
 
 ## Monmouth Battlefield State Park (`njmonmouthbattlefi`) - matters has 45 words (limit 40)
 

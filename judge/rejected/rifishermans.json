@@ -1,20 +1,20 @@
 {
  "verdict": "flag",
  "problems": [
-  "The texts describe a location in California, while the source file defines the place as being in Rhode Island."
+  "The texts describe a location in California, but the source file identifies the place as being in Rhode Island."
  ],
- "reason": "The provided texts describe a completely different geographical location than the one specified in the source file.",
+ "reason": "The provided texts contradict the primary location data in the source file, making the information factually incorrect for the specified place.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Marconi is an unincorporated community in Marin County, California, United States, formerly called Fisherman's. It is located on the northeast shore of Tomales Bay.",
- "matters": "The site was once an old Native American settlement where inhabitants shipped seafood via railroad. In 1913, the Marconi Wireless Company established a transpacific wireless telegraph station here.",
+ "story": "Marconi, formerly called Fisherman's, is an unincorporated community and state historic park in Marin County, California, United States. It is located on the northeast shore of Tomales Bay.",
+ "matters": "The site was an old Native American settlement where inhabitants shipped seafood via railroad. In 1913, it became a transpacific wireless telegraph station.",
  "id": "rifishermans",
  "name": "Fisherman's",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
   "promptTokenCount": 2077,
-  "candidatesTokenCount": 69,
-  "totalTokenCount": 2146,
+  "candidatesTokenCount": 75,
+  "totalTokenCount": 2152,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -23,6 +23,6 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T12:42:01+00:00",
- "rejected": "The texts describe a location in California, while the source file defines the place as being in Rhode Island."
+ "at": "2026-12-24T13:19:01+00:00",
+ "rejected": "The texts describe a location in California, but the source file identifies the place as being in Rhode Island."
 }
