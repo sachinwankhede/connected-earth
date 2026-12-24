@@ -30,11 +30,11 @@ Story: Chino Hills State Park spans 14,102 acres in California, in the United St
 
 Why: The park is a critical link in the Chino-Puente Hills wildlife corridor. It serves as a major botanical habitat reserve and a vital refuge for resident and migrating wildlife.
 
-## Red Rock Canyon State Park (`caredrockcanyon`) - names not in the research text: States, United
+## Red Rock Canyon State Park (`caredrockcanyon`) - story has 117 characters (the place check needs 120 to 620)
 
-Story: Red Rock Canyon State Park is located in Kern County, California, in the United States. It is a state park listed among various other locations sharing the name.
+Story: Red Rock Canyon State Park is located in Kern County, California, USA. It is one of the places named Red Rock Canyon.
 
-Why: The park is associated with species occurrence records such as elk, mountain bluebirds, and common ravens.
+Why: Species recorded near the park location include elk and the common raven.
 
 ## Sleeping Giant State Park (`ctsleepinggiant`) - names not in the research text: States, United
 
@@ -80,9 +80,9 @@ Why: Honeymoon Island supports a healthy gopher tortoise population, one of Flor
 
 ## Little Ocmulgee State Park (`galittleocmulgee`) - names not in the research text: States, United
 
-Story: Little Ocmulgee State Park is a 1,360-acre Georgia state park located in the United States. Part of the park was initially built by the Civilian Conservation Corps during the Great Depression. It includes a 256-acre lake with a beach and a nature trail.
+Story: Little Ocmulgee State Park is a 1,360-acre Georgia state park located in the United States. Part of the park was initially built by the Civilian Conservation Corps around the natural diversion of the Little Ocmulgee into a lake.
 
-Why: The Oak Ridge Trail allows visitors to see native wildlife and plants. The soil around the Little Ocmulgee is a fine white sand.
+Why: The park includes the Oak Ridge Trail, allowing visitors to see native wildlife and plants.
 
 ## Panola Mountain State Park (`gapanolamountain`) - names not in the research text: States, United
 
@@ -110,9 +110,9 @@ Why: The park is home to the oopu alamo o, an endemic Hawaiian species of goby f
 
 ## Ha'ena State Park (`hihaena`) - names not in the research text: Kaua'i
 
-Story: Ha'ena State Park is a state park on the north shore of the Hawaiian island of Kaua'i. The 230-acre park covers an area where the Kuhio Highway ends and features beaches, trails, and ancient Hawaiian sites including sea caves.
+Story: Ha'ena State Park is a state park on the north shore of the Hawaiian island of Kaua'i. Covering 230 acres, it is often called the end of the road and provides access to beaches, trails, and ancient Hawaiian sites including sea caves.
 
-Why: The park provides access to beaches, trails, and sea caves estimated to be more than 4,000 years old. It also serves as a destination management example for state parks that are environmentally, culturally, or historically unique.
+Why: The park provides access to the Kalalau Trail trailhead, which is an 11-mile footpath that serves as the only land access to Nā Pali Coast State Park.
 
 ## Makena State Park (`himakena`) - matters has 58 characters (the place check needs 80 to 520)
 
@@ -150,11 +150,11 @@ Story: Edward R. Madigan State Fish and Wildlife Area is a 974-acre conservation
 
 Why: The conservation area contains groves of white oak and hickory typical of central Illinois, and its bottomlands hold one of the state's largest American sycamore trees.
 
-## Fox Ridge State Park (`ilfoxridge`) - matters has 49 characters (the place check needs 80 to 520)
+## Fox Ridge State Park (`ilfoxridge`) - matters has 37 characters (the place check needs 80 to 520)
 
 Story: Fox Ridge State Park is an Illinois state park on 2,064 acres in Coles County, Illinois, United States. The State of Illinois took over ownership of the park sometime in the 1930s.
 
-Why: Fox Ridge State Park is located in Illinois, USA.
+Why: The park is located in Illinois, USA.
 
 ## Illini State Park (`ilillini`) - matters has 37 characters (the place check needs 80 to 520)
 
@@ -222,11 +222,11 @@ Story: Fontainebleau State Park is located in St. Tammany Parish, Louisiana, on 
 
 Why: The park has a multitude of habitats for birds.
 
-## Wells State Park (`mawells`) - story has 112 characters (the place check needs 120 to 620)
+## Wells State Park (`mawells`) - story has 105 characters (the place check needs 120 to 620)
 
-Story: Wells State Park is located in Massachusetts, USA, and refers to Wells State Park in Massachusetts and Michigan.
+Story: Wells State Park is located in Massachusetts, USA, and refers to locations in Massachusetts and Michigan.
 
-Why: The park includes species such as buckthorn, canadagoose, and coyote.
+Why: The park is associated with species occurrence records from GBIF and Global Biotic Interactions data.
 
 ## Greenbrier Sp (`mdgreenbriersp`) - story has 108 characters (the place check needs 120 to 620)
 
@@ -356,7 +356,7 @@ Why: The state park provides a public recreation area with a visitors center, ca
 
 ## Natchez State Park (`msnatchez`) - matters has 68 characters (the place check needs 80 to 520)
 
-Story: Natchez State Park is a public recreation area in Mississippi. Located near Stanton, the park features boating and fishing on Natchez Lake.
+Story: Natchez State Park is a public recreation area located in Mississippi, USA. It features Natchez Lake, where visitors can enjoy boating and fishing.
 
 Why: The state record largemouth bass was caught in Natchez Lake in 1992.
 

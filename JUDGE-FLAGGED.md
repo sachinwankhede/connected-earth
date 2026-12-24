@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1183 passed, 84 flagged. Read only these; the judge flags or passes and never edits.
+1194 passed, 90 flagged. Read only these; the judge flags or passes and never edits.
 
 ## De Gray State Park (`ardegray`)
 
@@ -51,16 +51,6 @@ Judge: The texts use an outdated name for the park, which is confusing and inacc
 Story: Yuma Quartermaster Depot State Historic Park is an Arizona state park in the city of Yuma, Arizona, US. The depot was established by the U.S. Army in 1864 to store and distribute supplies to frontier army posts.
 
 Why: The site was an important quartermaster depot during the 1870s, where goods were shipped up the Colorado River for distribution to the desert frontier forts in the Southwestern United States territories.
-
-## Red Rock Canyon State Park (`caredrockcanyon`)
-
-Problems: The text claims the park features elk.
-
-Judge: While elk are listed in the provided species data, they are not native to the desert environment of Red Rock Canyon State Park in Kern County, California, making the inclusion of this species misleading for a nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Red Rock Canyon State Park is located in Kern County, California, USA. It is one of the places known as Red Rock Canyon.
-
-Why: The park is associated with California, USA, and features species such as elk and the Common Raven.
 
 ## Mueller State Park (`comueller`)
 
@@ -462,6 +452,26 @@ Story: Scenic State Park is a Minnesota state park near Bigfork in Itasca County
 
 Why: The park surrounds Sandwick Lake and Coon Lake, and also includes portions of Lake of the Isles, Tell Lake, Cedar Lake, and Pine Lake.
 
+## Grand Gulf State Park (`mograndgulf`)
+
+Problems: near-duplicate of the draft for molewisandclark
+
+Judge: The provided texts accurately reflect the information found in the source text regarding the location and administration of Grand Gulf State Park. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Grand Gulf State Park is located in Missouri, USA. It is listed among the state parks and state historic sites in Missouri.
+
+Why: It is administered by the Division of State Parks of the Missouri Department of Natural Resources.
+
+## Lake Wappappello State Park (`molakewappappello`)
+
+Problems: The species name 'whitetaileddee' is a typo and not the correct common name for the species.
+
+Judge: The text contains a typographical error in the species name 'whitetaileddee' which is not suitable for a children's atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Lake Wappappello State Park is located in Missouri, USA. Species found near the park include the whitetaileddee and the Turkey Vulture.
+
+Why: The park is part of the Missouri state parks system administered by the Division of State Parks of the Missouri Department of Natural Resources.
+
 ## Legion Lake State Park (`mslegionlake`)
 
 Problems: The text refers to the place as 'Legion Lake State Park' while the source text and the Wikipedia entry refer to it as 'Legion State Park'.
@@ -534,13 +544,13 @@ Why: It shelters various recorded species including the American Robin, which ea
 
 ## Fisherman's (`rifishermans`)
 
-Problems: The location is described as being in Marin County, California, while the source file identifies the place as being in Rhode Island, USA.
+Problems: Fisherman's, formerly called Marconi; Rhode Island, USA
 
-Judge: The texts provide geographical information that contradicts the provided source file. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The text incorrectly identifies the location as Fisherman's in California (the source states it is in Rhode Island) and reverses the historical naming convention provided in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Marconi, formerly called Fisherman's, is located in Marin County, California, United States, on the northeast shore of Tomales Bay. Inhabitants of an old Native American settlement called Fisherman's shipped seafood from here via railroad before the Marconi Wireless Company established a transpacific wireless telegraph station in 1913.
+Story: Fisherman's, formerly called Marconi, is located in Marin County, California, United States on the northeast shore of Tomales Bay. In 1913, the Marconi Wireless Company bought this site to establish a transpacific wireless telegraph station. The California State Parks system took over the site in the 1980s.
 
-Why: The California State Parks system took over the site in the 1980s and now operates it as the Marconi Conference Center State Historic Park.
+Why: The site is operated by the California State Parks system as the Marconi Conference Center State Historic Park. It was previously an old Native American settlement where inhabitants shipped seafood via railroad.
 
 ## Raymond (`riraymond`)
 
@@ -554,13 +564,13 @@ Why: It supports various species that interact through feeding links, such as th
 
 ## Natchez Trace State Park (`tnnatcheztrace`)
 
-Problems: The text claims the park covers more than 48,000 acres, while the source text states the park was 10,154 acres.
+Problems: The text claims the park covers more than 48,000 acres, but the source states the park was 10,154 acres.
 
-Judge: The acreage figure provided in the story contradicts the specific historical data provided in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The acreage figure provided in the text contradicts the specific historical data provided in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Natchez Trace State Park is a state park located in western Tennessee, in the United States, covering more than 48,000 acres. It was named for the historic Natchez Trace woodland path, an important wilderness trail during the late 18th and early 19th centuries. A western spur of the trace ran through part of the modern-day park.
+Story: Natchez Trace State Park is a state park located in western Tennessee, in the United States. Built during the New Deal on land bought from residents who could no longer farm the land due to erosion, the park covers more than 48,000 acres. It was named for the historic Natchez Trace woodland path.
 
-Why: The park was built during the New Deal on land bought from residents who could no longer farm the land due to erosion, and today it includes woodlands, four lakes, and several wilderness trails.
+Why: The park was named for the historic Natchez Trace woodland path, an important wilderness trail during the late 18th and early 19th centuries.
 
 ## Pickett (`tnpickett`)
 
@@ -652,6 +662,16 @@ Story: Button Bay State Park is a 253-acre state park located in Ferrisburgh, Ve
 
 Why: The park includes the Button Point Natural Area and provides habitat for wildlife watching, with species such as the Black-capped Chickadee, Mallard, and White Oak recorded nearby.
 
+## Columbia Hills State Park (`wacolumbiahills`)
+
+Problems: The text refers to the park as 'Columbia Hills State Park' while the source identifies it as 'Columbia Hills Historical State Park'.
+
+Judge: The name of the park is incomplete compared to the official name provided in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Columbia Hills State Park is a Washington state park occupying 3,338 acres on Horsethief Lake, an impoundment of the Columbia River. Created in 2003, it features petroglyph panels saved from inundation by the nearby Dalles Dam.
+
+Why: The park provides a public recreation area with 12 miles of trails and is located in Klickitat County, Washington, USA.
+
 ## Laponian Area (`whlaponia`)
 
 Problems: The text claims Sarek National Park is the Laponian Area.; The text claims Sarek National Park is 1,977 square kilometres.; The text claims Sarek National Park was established in 1909.
@@ -681,6 +701,16 @@ Judge: The source text attributes these specific species and the waterfowl refug
 Story: The Whale Sanctuary of El Vizcaíno is located in Baja California Sur, Mexico, and covers an area of over 24,930 square kilometers. Created in 1988, it is the largest wildlife refuge in Mexico. The sanctuary serves as an important habitat for reproducing and wintering gray whales.
 
 Why: It is an important habitat for reproducing and wintering gray whales, harbor seals, California sea lions, northern elephant seals, blue whales, and four species of endangered marine turtles. It also serves as an important refuge for waterfowl in the winter.
+
+## Devil's Lake State Park (`widevilslakestatep`)
+
+Problems: The text mentions a murder in the park: 'In 2020, a man was stabbed to death along the Grottos Trail.'
+
+Judge: The inclusion of a violent murder case is inappropriate for a children-friendly nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Devil's Lake State Park is a state park located in the Baraboo Range in eastern Sauk County, Wisconsin, United States. Encompassing 9,217 acres, it is the largest state park in Wisconsin and is known for its quartzite bluffs along Devil's Lake.
+
+Why: The Southern portion of the Baraboo Hills is a National Natural Landmark and one of the Last Great Places. The Baraboo Hills are also home to one of the largest contiguous hardwood forests in the Midwest.
 
 ## Sauk Prairie State Recreation Area (`wisaukprairie`)
 
@@ -841,4 +871,34 @@ Judge: The source text clarifies that the Korean Demilitarized Zone is a border 
 Story: The Korean Demilitarized Zone is a strip of land running across the Korean Peninsula in South Korea. It is 250 kilometers long and about 4 kilometers wide. It serves as a border barrier that divides the peninsula roughly in half.
 
 Why: A population of the long-tailed goral exists in the Korean Demilitarized Zone. The long-tailed goral is classified as endangered in South Korea.
+
+## Syrian Steppe and Palmyra (`xsyria`)
+
+Problems: The text claims the northern bald ibis is a resident of the Syrian Steppe: 'This arid ecosystem provides habitat for diverse wildlife including the northern bald ibis'.
+
+Judge: The source text indicates the northern bald ibis is extinct in the wild in the Middle East and does not list it as a current inhabitant of the Syrian Steppe. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: The Syrian Steppe and Palmyra spans Syria, covering a region of desert, semi-desert, and steppe with stony and salty soils. The ancient city of Palmyra is located in an oasis surrounded by palms and overlooked by mountain ranges, featuring historic sites like the Great Colonnade and the Temple of Bel.
+
+Why: This arid ecosystem provides habitat for diverse wildlife including the northern bald ibis and desert plants like Artemisia herba-alba, though the ecosystem faces threats from drought, over-grazing, and human activities.
+
+## Tajik National Park (Mountains of the Pamirs) (`xtajik`)
+
+Problems: The text claims the park shelters the markhor, but the source text does not list the markhor as a species in the park.
+
+Judge: The claim about the markhor is not supported by the provided source text, which lists other species but not the markhor. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Tajik National Park is a national park and nature reserve in eastern Tajikistan. Established in 1992 and expanded in 2001, it covers 26,116.74 square kilometres, including parts of the Pamir Mountains. The area features a mix of steppe, desert, grassland, and alpine regions.
+
+Why: The park shelters species such as the snow leopard, Marco Polo sheep, and markhor. It is also part of the Fedchenko Glacier, the largest valley glacier in Eurasia.
+
+## Kaçkar Mountains National Park (`xturkey`)
+
+Problems: The text lists 'wild chickens' as wildlife in the park.
+
+Judge: The term 'wild chickens' is not supported by the source text, which lists 'grouse' (specifically Caucasian grouse) rather than chickens. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Kaçkar Mountains National Park is located in Turkey. The area was declared a national park in 1994 and features steep rocky peaks, mountain plateaus, and numerous mountain lakes.
+
+Why: The park boasts a wide variety of plants and wildlife such as wolves, bears, boars, feral goats, deer, jackals, and wild chickens.
 

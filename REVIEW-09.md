@@ -1,11 +1,5 @@
 # REVIEW-09.md
 
-## Air Line State Park Trail (`ctairlinestatepark`)
-
-**Story** (45 words): Air Line State Park Trail is a linear state park and rail trail located in Connecticut. The trail includes sections designated South, North, and Thompson, along with an addition in Thompson reaching the Massachusetts state line. Features include the Rapallo Viaduct and the Lyman Viaduct.
-
-**Why it matters** (36 words): The United States Department of the Interior recognized the southern section of the Air Line State Park Trail as a national recreation trail in 2002. Additionally, the North section forms part of the East Coast Greenway.
-
 ## Beaver Brook State Park (`ctbeaverbrookstate`)
 
 **Story** (42 words): Beaver Brook State Park is an undeveloped public recreation area covering 401 acres in Connecticut. The state park encompasses Bibbins Pond and features Beaver Brook running through the area. It was acquired in the 1950s using funds bequeathed by George Dudley Seymour.
@@ -89,4 +83,10 @@
 **Story** (42 words): Mashamoquet Brook State Park is a public recreation area in the town of Pomfret, Connecticut. It covers over 900 acres and includes the Wolf Den national historic site, the Brayton Grist Mill, and the Table Rock and Indian Chair natural stone formations.
 
 **Why it matters** (35 words): The park grew from an 1918 donation of eleven and a half acres of a stream's hemlock-lined gorge and now preserves historic and natural features managed by the Connecticut Department of Energy and Environmental Protection.
+
+## Mooween State Park (`ctmooween`)
+
+**Story** (56 words): Mooween State Park is a public recreation area covering 577 acres in the town of Lebanon, Connecticut. The park offers hiking and mountain biking plus fishing and boating on 127-acre Red Cedar Lake. The grounds were the home of a summer camp for boys from 1921 through 1960 before the state purchased the site in 1989.
+
+**Why it matters** (18 words): The park provides a natural habitat for wildlife species in Connecticut, including the black bear, bobcat, and coyote.
 

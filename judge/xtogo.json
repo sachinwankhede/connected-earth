@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Fazao-Malfakassa National Park is the largest of three national parks in Togo, situated between the Kara Region and Centrale Region. Established in 1975, the park was formed by the merger of two reserve forests created in 1951, namely Fazao and Malfakassa. The park features rocky hills, savanna woodland, and gallery forest.",
+ "matters": "The park forms part of the border with Ghana and supports significant bird populations, earning designation as an Important Bird Area. It also serves as one of two sites in Togo for monitoring the illegal killing of elephants.",
+ "id": "xtogo",
+ "name": "Fazao-Malfakassa National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5293,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 5338,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5293
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T08:12:20+00:00"
+}

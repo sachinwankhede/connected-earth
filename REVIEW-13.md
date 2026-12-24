@@ -1,11 +1,5 @@
 # REVIEW-13.md
 
-## Werner-Boyce Salt Springs State Park (`flwernerboycesalts`)
-
-**Story** (54 words): Werner-Boyce Salt Springs State Park is located in Florida, USA, in Pasco County near Port Richey, along the Gulf of Mexico on the Atlantic coastal plain. It is named for a 98 meters deep saltwater spring and includes four miles of coastal waters. The park features wildlife such as gray foxes, alligators, and manatees.
-
-**Why it matters** (28 words): The park provides a home for about 150 species of bird, including raptors, wading birds, shore birds, and migratory song birds, as well as animals like gopher tortoises.
-
 ## A. H. Stephens State Park (`gaahstephens`)
 
 **Story** (38 words): A. H. Stephens State Park is a 1,177 acres Georgia state park located in Crawfordville. It is named for Alexander H. Stephens and contains his home, Liberty Hall, along with a museum that houses American Civil War artifacts.
@@ -89,4 +83,10 @@
 **Story** (47 words): Kolomoki Mounds State Park is located in southwest Georgia, near the Chattahoochee River. Covering approximately three hundred acres, it contains one of the largest and earliest Woodland period earthwork mound complexes in the Southeastern United States. The eight visible mounds were built between 350 and 950 CE.
 
 **Why it matters** (38 words): The park is an important archaeological site preserving ancient Native American burial mounds, a ceremonial plaza, and Georgia's oldest great temple mound. Designated as a National Historic Landmark in 1964, it protects significant pieces of North American history.
+
+## Mistletoe State Park (`gamistletoe`)
+
+**Story** (31 words): Mistletoe State Park is a 1,972 acre Georgia state park located northwest of Augusta, Georgia on the southern shore of Lake Strom Thurmond. The park gets its name from Mistletoe Corners.
+
+**Why it matters** (18 words): Its strategic location on the lake makes it one of the finest bass fishing spots in the nation.
 

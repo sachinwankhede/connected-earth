@@ -1,5 +1,41 @@
 # REVIEW-39.md
 
+## Gorges State Park (`ncgorges`)
+
+**Story** (40 words): Gorges State Park is a North Carolina state park in Transylvania County, North Carolina in the United States. It is a 7,709-acre state park that stands as a second growth forest and is home to black bear and white-tailed deer.
+
+**Why it matters** (31 words): Along with other conservation lands, it is part of a conservation corridor stretching along the NC/SC state line and provides the principal access to the Horsepasture River on adjoining public lands.
+
+## Hanging Rock State Park (`nchangingrock`)
+
+**Story** (41 words): Hanging Rock State Park is a 9,011-acre North Carolina state park located in Stokes County in the United States. Established in 1936, the park features scenic ridges, waterfalls, and Moore's Knob, which is the highest point in the Sauratown Mountain Range.
+
+**Why it matters** (32 words): Due to its unique location, the park is home to flora more commonly found in the westernmost part of the state, as well as the rare Wehrle's salamander and nesting peregrine falcons.
+
+## Lake James State Park (`nclakejames`)
+
+**Story** (38 words): Lake James State Park is a North Carolina state park located in Burke and McDowell counties, North Carolina in the United States near Nebo, North Carolina. Started in 1987, it covers 3,743 acres and borders 6,510-acre Lake James.
+
+**Why it matters** (20 words): The further conservation, preservation, and protection of the park is formally supported by the Friends of Lake James State Park.
+
+## Lake Phelps State Lake (`nclakephelpsstatel`)
+
+**Story** (24 words): Lake Phelps State Lake is located in North Carolina, USA. Animals recorded near the park location include the black bear and the timber rattlesnake.
+
+**Why it matters** (17 words): The park provides a habitat for various species recorded within about 4.0 km of the park location.
+
+## Lake Waccamaw State Park (`nclakewaccamaw`)
+
+**Story** (34 words): Lake Waccamaw State Park is a North Carolina state park located in Columbus County, United States, near the town of Lake Waccamaw. It covers 2,398-acre along the shores of Lake Waccamaw, a Carolina bay.
+
+**Why it matters** (28 words): The U.S. Geological Survey has interpreted the Carolina Bays as relict thermokarst lakes that formed several thousands of years ago when the climate was colder, drier, and windier.
+
+## Lumber River State Park (`nclumberriver`)
+
+**Story** (50 words): Lumber River State Park is located in North Carolina's Coastal Plain. Established in 1989, it covers 13,659 acres along a 115-mile stretch of the Lumber River. The area provides a habitat for plants and animals such as the American alligator, white-tailed deer, American black bear, beavers, and northern river otters.
+
+**Why it matters** (34 words): The park is along the Lumber River, which is the only blackwater river in North Carolina to be designated as a National Wild and Scenic River by the United States Department of the Interior.
+
 ## Medoc Mountain State Park (`ncmedocmountain`)
 
 **Story** (43 words): Medoc Mountain State Park is a 3,893-acre North Carolina state park in Halifax County. It includes the 325-foot peak Medoc Mountain, which is the core of what was once a mighty range of mountains formed by volcanic action about 350 million years ago.
@@ -53,40 +89,4 @@
 **Story** (49 words): Cross Ranch State Park is a public recreation area covering 569 acres on the west bank of the Missouri River in Oliver County, North Dakota. The state park and nature preserve provide 16 miles of trails for hiking and cross-country skiing, and offer kayaking, canoeing, cabins, yurts, and campsites.
 
 **Why it matters** (40 words): The Nature Conservancy's Cross Ranch Nature Preserve lies adjacent to the state park and features a roaming herd of more than 200 adult bison. The land was part of an 11,000-acre ranch owned in the late 1800s by A.G. Gaines.
-
-## Fort Ransom State Park (`ndfortransom`)
-
-**Story** (35 words): Fort Ransom State Park is a public recreation area located in North Dakota, USA, within the Sheyenne River Valley. The state park preserves two homesteader farms called the Bjone House and the Andrew Sunne farm.
-
-**Why it matters** (28 words): The park features a visitors center that interprets the lives of the area's nineteenth-century sodbusters and the Mound Builders who lived here from 5000 to 8000 years ago.
-
-## Icelandic State Park (`ndicelandic`)
-
-**Story** (37 words): Icelandic State Park is a public recreation area encompassing more than 900 acres in North Dakota, USA. Established in 1964, the park sits on the north shore of Lake Renwick and features the Gunlogson State Nature Preserve.
-
-**Why it matters** (24 words): The Gunlogson State Nature Preserve is an arboretum and nature preserve dominated by mature elm and basswood along both banks of the Tongue River.
-
-## Lake Metigoshe State Park (`ndlakemetigoshe`)
-
-**Story** (52 words): Lake Metigoshe State Park covers some 1,500 acres on the shores of Lake Metigoshe in the Turtle Mountains, North Dakota. Formally established on February 17, 1937, the park was developed by workers with the WPA beginning in 1934. The name Lake Metigoshe derives from an Ojibwe phrase meaning clearwater lake of scrub-oaks.
-
-**Why it matters** (36 words): The state park lies adjacent to the southwest corner of the much larger Turtle Mountain Provincial Park in Manitoba. It also features the Turtle Mountain Outdoor Learning Center, which offers ecology, conservation, and outdoor recreation programs.
-
-## Lake Sakakawea State Park (`ndlakesakakawea`)
-
-**Story** (48 words): Lake Sakakawea State Park is a public recreation area occupying 739 acres on the southern shore of Lake Sakakawea in Mercer County, North Dakota, United States. The park was originally developed by the U.S. Army Corps of Engineers as Garrison Lake State Park before being renamed in 1973.
-
-**Why it matters** (17 words): The park offers hiking trails that include the western terminus of the North Country National Scenic Trail.
-
-## Little Missouri State Park (`ndlittlemissouri`)
-
-**Story** (31 words): Little Missouri State Park is a public recreation area covering over 6,000 acres in North Dakota, USA. Much of the state park consists of badlands terrain that is accessible by trail.
-
-**Why it matters** (16 words): The park offers more than 45 miles of trails and campgrounds for hiking and equestrian use.
-
-## Myron Atkinson Park (`ndmyronatkinson`)
-
-**Story** (25 words): Myron Atkinson Park is located in North Dakota, USA. It is home to living species such as the House Sparrow, Black-capped Chickadee, and Fox squirrel.
-
-**Why it matters** (15 words): The park shelters various wildlife species and plants, including the Common sunflower and Ashly goldenrod.
 

@@ -1,0 +1,22 @@
+{
+ "story": "Lake Murphysboro State Park is an Illinois state park in Jackson County, Illinois, United States. It covers 1,022 acres and features a lake where a famous video was filmed right before the dam drop to the Big Muddy River.",
+ "matters": "The park contains various recorded species such as the tuliptree, eastern redbud, black sumac, sweetgum, prairie trillium, and Davis sedge.",
+ "article": "Lake Murphysboro State Park",
+ "id": "illakemurphysboro",
+ "name": "Lake Murphysboro State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1491,
+  "candidatesTokenCount": 102,
+  "totalTokenCount": 1593,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1491
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T08:01:32+00:00"
+}

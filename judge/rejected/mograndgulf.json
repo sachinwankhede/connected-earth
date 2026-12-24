@@ -1,0 +1,26 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text regarding the location and administration of Grand Gulf State Park.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Grand Gulf State Park is located in Missouri, USA. It is listed among the state parks and state historic sites in Missouri.",
+ "matters": "It is administered by the Division of State Parks of the Missouri Department of Natural Resources.",
+ "id": "mograndgulf",
+ "name": "Grand Gulf State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1444,
+  "candidatesTokenCount": 39,
+  "totalTokenCount": 1483,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1444
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T08:06:37+00:00",
+ "rejected": "near-duplicate of the draft for molewisandclark"
+}

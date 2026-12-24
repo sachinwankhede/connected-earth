@@ -1,5 +1,41 @@
 # REVIEW-40.md
 
+## Fort Ransom State Park (`ndfortransom`)
+
+**Story** (35 words): Fort Ransom State Park is a public recreation area located in North Dakota, USA, within the Sheyenne River Valley. The state park preserves two homesteader farms called the Bjone House and the Andrew Sunne farm.
+
+**Why it matters** (28 words): The park features a visitors center that interprets the lives of the area's nineteenth-century sodbusters and the Mound Builders who lived here from 5000 to 8000 years ago.
+
+## Icelandic State Park (`ndicelandic`)
+
+**Story** (37 words): Icelandic State Park is a public recreation area encompassing more than 900 acres in North Dakota, USA. Established in 1964, the park sits on the north shore of Lake Renwick and features the Gunlogson State Nature Preserve.
+
+**Why it matters** (24 words): The Gunlogson State Nature Preserve is an arboretum and nature preserve dominated by mature elm and basswood along both banks of the Tongue River.
+
+## Lake Metigoshe State Park (`ndlakemetigoshe`)
+
+**Story** (52 words): Lake Metigoshe State Park covers some 1,500 acres on the shores of Lake Metigoshe in the Turtle Mountains, North Dakota. Formally established on February 17, 1937, the park was developed by workers with the WPA beginning in 1934. The name Lake Metigoshe derives from an Ojibwe phrase meaning clearwater lake of scrub-oaks.
+
+**Why it matters** (36 words): The state park lies adjacent to the southwest corner of the much larger Turtle Mountain Provincial Park in Manitoba. It also features the Turtle Mountain Outdoor Learning Center, which offers ecology, conservation, and outdoor recreation programs.
+
+## Lake Sakakawea State Park (`ndlakesakakawea`)
+
+**Story** (48 words): Lake Sakakawea State Park is a public recreation area occupying 739 acres on the southern shore of Lake Sakakawea in Mercer County, North Dakota, United States. The park was originally developed by the U.S. Army Corps of Engineers as Garrison Lake State Park before being renamed in 1973.
+
+**Why it matters** (17 words): The park offers hiking trails that include the western terminus of the North Country National Scenic Trail.
+
+## Little Missouri State Park (`ndlittlemissouri`)
+
+**Story** (31 words): Little Missouri State Park is a public recreation area covering over 6,000 acres in North Dakota, USA. Much of the state park consists of badlands terrain that is accessible by trail.
+
+**Why it matters** (16 words): The park offers more than 45 miles of trails and campgrounds for hiking and equestrian use.
+
+## Myron Atkinson Park (`ndmyronatkinson`)
+
+**Story** (25 words): Myron Atkinson Park is located in North Dakota, USA. It is home to living species such as the House Sparrow, Black-capped Chickadee, and Fox squirrel.
+
+**Why it matters** (15 words): The park shelters various wildlife species and plants, including the Common sunflower and Ashly goldenrod.
+
 ## Pioneer State Library Park (`ndpioneerstatelibr`)
 
 **Story** (25 words): Pioneer State Library Park is located in North Dakota, USA. It is home to various species including the American Robin, House Sparrow, and Fox squirrel.
@@ -53,40 +89,4 @@
 **Story** (40 words): Smith Falls State Park covers 250 acres in Nebraska, USA, and features the highest waterfall in the state at 63 feet. The narrow canyon provides a cool, sheltered microclimate that is home to paper birch and a grove of aspens.
 
 **Why it matters** (32 words): The cool canyons along the Niobrara River shelter boreal forest trees that survived from the ice age climate when the glaciers retreated. Warming temperatures now threaten the continued survival of these trees.
-
-## Cathedral Ledge State Park (`nhcathedralledge`)
-
-**Story** (24 words): Cathedral Ledge State Park is located in New Hampshire, USA. Species found in the park include the striped maple, pitch pine, and black-capped chickadee.
-
-**Why it matters** (17 words): The park hosts recorded interactions between species such as the black-capped chickadee and the eastern white pine.
-
-## Crawford Notch State Park (`nhcrawfordnotch`)
-
-**Story** (51 words): Crawford Notch State Park is located on U.S. Highway 302, in northern New Hampshire, between Bretton Woods and Bartlett. The 5,775-acre park occupies the center of Crawford Notch, a major pass through the White Mountains. Hiking trails in the park lead to popular destinations such as Ripley Falls and Arethusa Falls.
-
-**Why it matters** (16 words): The park includes the Willey House historical site and the Dry River Campground with 36 sites.
-
-## Dixville Notch State Park (`nhdixvillenotch`)
-
-**Story** (45 words): Dixville Notch State Park is a park in northern New Hampshire, United States. It encompasses 127 acres in Dixville Township where New Hampshire State Route 26 passes through a mountain gap. The park features a scenic gorge, waterfalls on two mountain brooks, and hiking trails.
-
-**Why it matters** (27 words): The notch itself forms the boundary between the Connecticut River and Androscoggin River watersheds. It features a short steep-walled gorge that separates Dixville Peak and Cave Mountain.
-
-## Echo Lake State Park (`nhecholake`)
-
-**Story** (49 words): Echo Lake State Park is a public recreation area in North Conway, New Hampshire, that features 15.7-acre Echo Lake and two rock ledges with scenic views, Cathedral Ledge and White Horse Ledge. In 1899 and 1900, the ledges were purchased and later deeded to the State of New Hampshire.
-
-**Why it matters** (27 words): In 1943, the Society for the Protection of New Hampshire Forests joined with the state to raise funds to buy Echo Lake, protecting it from commercial development.
-
-## Forest Lake State Park (`nhforestlake`)
-
-**Story** (36 words): Forest Lake State Park is a 397-acre state park located in Dalton, New Hampshire. It offers a 200-foot sandy beach on the shore of Forest Lake. Visitors can enjoy swimming, picnicking, mountain biking, fishing, and boating.
-
-**Why it matters** (29 words): The park provides a home for various animals including the Ruffed Grouse, Snowshoe hare, and American black bear that find food sources such as Canadian Bunchberry within the area.
-
-## Franconia Notch State Park (`nhfranconianotch`)
-
-**Story** (53 words): Franconia Notch State Park is a public recreation area and nature preserve in New Hampshire, United States. It straddles eight miles of Interstate 93 as it passes through a mountain pass between the Kinsman Range and Franconia Range in the White Mountains. Eagle Cliffs are named for the eagles that sometimes roost there.
-
-**Why it matters** (25 words): The park features Eagle Cliffs where eagles sometimes roost, and it connects to nearby mountain trails including the Franconia Ridge Trail and the Appalachian Trail.
 

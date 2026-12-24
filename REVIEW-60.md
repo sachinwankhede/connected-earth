@@ -1,5 +1,41 @@
 # REVIEW-60.md
 
+## Crab Orchard National Wildlife Refuge (`uscraborchardnationalwil`)
+
+**Story** (37 words): Crab Orchard National Wildlife Refuge covers 43,890 acres in southern Illinois, primarily in Williamson County. It centers on Crab Orchard Lake and includes hardwood forest, wetlands, and lakes. Wintering numbers of Canada geese can peak at 200,000.
+
+**Why it matters** (33 words): The refuge provides significant resting areas for migratory birds utilizing the Mississippi Flyway. Its primary wildlife management objective is to satisfy the food and resting needs of wintering Canada geese and other wildlife.
+
+## Craters of the Moon National Monument (`uscratersofthemoonnation`)
+
+**Story** (41 words): Craters of the Moon National Monument and Preserve is located in central Idaho in the USA. It features three major lava fields and about 400 square miles of sagebrush steppe grasslands. The area includes volcanic cones, lava tubes, and basaltic lava.
+
+**Why it matters** (32 words): The monument is part of the Snake River Plain volcanic province and the Lava Beds of Idaho. It belongs to a landscape where older lava fields support drought-resistant plants such as sagebrush.
+
+## Crescent Lake National Wildlife Refuge (`uscrescentlakenationalwi`)
+
+**Story** (33 words): Crescent Lake National Wildlife Refuge is located in the U.S. state of Nebraska and includes 45,818 acres. It contains the largest protected continuous sand dunes in the U.S. and a dozen small lakes.
+
+**Why it matters** (24 words): The refuge was protected in 1931 to ensure wetlands would continue to be protected, providing migratory bird species and other animals a safe haven.
+
+## Croatan National Forest (`uscroatannationalforest`)
+
+**Story** (49 words): The Croatan National Forest is located on the Atlantic coast of North Carolina and was established on July 29, 1936. It covers 159,885 acres of coastal land with pine forests, salt estuaries, bogs, and pocosins. The area is home to wildlife including black bears, bobcats, alligators, and carnivorous plants.
+
+**Why it matters** (36 words): The forest lies completely within the Middle Atlantic coastal forests ecoregion and provides vital habitats for the red-cockaded woodpecker. It also contains four officially designated wilderness areas that are part of the National Wilderness Preservation System.
+
+## Crooked River National Grassland (`uscrookedrivernationalgr`)
+
+**Story** (42 words): Crooked River National Grassland is located in Jefferson County in the north-central part of the U.S. state of Oregon. It has a land area of 173,629 acres. It contains two National Wild and Scenic Rivers, the Deschutes River and the Crooked River.
+
+**Why it matters** (16 words): The grassland is managed together with the Ochoco National Forest from Forest Service offices in Prineville.
+
+## Cumberland Island National Seashore (`uscumberlandislandnation`)
+
+**Story** (36 words): Cumberland Island National Seashore preserves most of Cumberland Island in Camden County, Georgia, the largest of Georgia's Golden Isles. The seashore features beaches and dunes, marshes, and freshwater lakes. It includes the 9,886-acre Cumberland Island Wilderness.
+
+**Why it matters** (29 words): The park contains at least 23 distinct ecological communities, making it the largest and most biodiverse of Georgia's barrier islands with a dense diversity of coastal flora and fauna.
+
 ## Curlew National Grassland (`uscurlewnationalgrasslan`)
 
 **Story** (40 words): Curlew National Grassland is a National Grassland located in Oneida and Power counties in the state of Idaho, USA. It has a land area of 47,790 acres, and the land used to make it was purchased between 1934 and 1942.
@@ -53,40 +89,4 @@
 **Story** (32 words): Effigy Mounds National Monument covers 2,526 acres in northeastern Iowa. It preserves more than 200 prehistoric mounds built by pre-Columbian Mound Builder cultures. Some of these effigy mounds are shaped like animals.
 
 **Why it matters** (28 words): The monument is located in the Driftless Area, a region that escaped glaciation during the last ice age. It is adjacent to several wildlife refuges and state forests.
-
-## El Malpais National Monument (`uselmalpaisnationalmonum`)
-
-**Story** (42 words): El Malpais National Monument is located in western New Mexico, in the Southwestern United States. It became a National Monument in 1987. The park features an extremely barren and dramatic volcanic field with lava flows, cinder cones, lava tubes, and ice caves.
-
-**Why it matters** (36 words): The lava flows and associated lava-tubes provide a unique and critical roosting habitat for bats. These underground structures offer stable temperatures, protection, and proximity to limited water resources, making them essential hibernacula for diverse bat species.
-
-## Finger Lakes National Forest (`usfingerlakesnationalfor`)
-
-**Story** (37 words): The Finger Lakes National Forest is the only National Forest in New York and encompasses 16,259 acres of Seneca and Schuyler counties. It has over 30 miles of interconnecting trails that traverse gorges, ravines, pastures, and woodlands.
-
-**Why it matters** (20 words): It is an administrative unit of the Green Mountain National Forest and includes the preservation of historic and archaeological sites.
-
-## Florissant Fossil Beds National Monument (`usflorissantfossilbedsna`)
-
-**Story** (42 words): Florissant Fossil Beds National Monument is located in Colorado, USA. Established in 1969, the monument preserves a 34 million year old Eocene lake environment. It features an estimated 30 preserved redwood stumps that are among the largest petrified stumps in the world.
-
-**Why it matters** (24 words): The site matters because it protects paper shales holding exceptionally preserved insect and plant fossils, offering a detailed record of ancient geology and history.
-
-## Fort Pulaski National Monument (`usfortpulaskinationalmon`)
-
-**Story** (43 words): Fort Pulaski National Monument is located on Cockspur Island between Savannah and Tybee Island, Georgia. President Calvin Coolidge declared Fort Pulaski a National Monument on October 15, 1924, and the site includes most of Cockspur Island and all of the adjacent McQueens Island.
-
-**Why it matters** (31 words): The national monument preserves Fort Pulaski, where the Union Army successfully tested rifled cannons in 1862, rendering brick fortifications obsolete. It was also made a final destination on the Underground Railroad.
-
-## Fossil Butte National Monument (`usfossilbuttenationalmon`)
-
-**Story** (46 words): Fossil Butte National Monument is located 15 miles west of Kemmerer, Wyoming, United States, and covers 13 square miles. It was established as a national monument on October 23, 1972, and centers on an assemblage of Eocene Epoch animal and plant fossils associated with Fossil Lake.
-
-**Why it matters** (28 words): It preserves the best paleontological record of Cenozoic aquatic communities in North America and possibly the world within the Green River Formation, which is the ancient lake bed.
-
-## Francis Marion National Forest (`usfrancismarionnationalf`)
-
-**Story** (31 words): The Francis Marion National Forest is located north of Charleston, South Carolina, and covers 263,904 acres. It lies entirely within the Middle Atlantic coastal forests ecoregion and the Subtropical coniferous forest.
-
-**Why it matters** (19 words): The Forest Service administers wilderness areas, experimental forests, timber production, and protection and management of wildlife and the watershed.
 

@@ -1,5 +1,41 @@
 # REVIEW-68.md
 
+## Wheeler National Wildlife Refuge (`uswheelernationalwildlif`)
+
+**Story** (43 words): Wheeler National Wildlife Refuge is a 35,000-acre national wildlife refuge located along the Tennessee River near Decatur, Alabama. Established in 1938 by executive order of President Franklin D. Roosevelt, it was the first national wildlife refuge to be overlain on a multipurpose reservoir.
+
+**Why it matters** (36 words): The area was established to provide a habitat for wintering and migrating birds in the Eastern United States. It provides a home for Alabama's largest duck population and its only significant concentration of wintering Canada geese.
+
+## Whiskeytown-Shasta-Trinity National Recreation Area (`uswhiskeytownshastatrini`)
+
+**Story** (57 words): The Whiskeytown–Shasta–Trinity National Recreation Area is located in northern California and was authorized in 1965 by the United States Congress. It spans a total of 246,087 acres and is divided into the Shasta, Trinity, and Whiskeytown Units, which encompass large reservoirs and surrounding natural features. Plant communities include riparian areas, chaparral, grasslands, woodlands, and mixed evergreen forests.
+
+**Why it matters** (30 words): The recreation area offers wildlife viewing opportunities that include over sixty pairs of osprey, thirty pairs of nesting bald eagles, resident and migrating birds, and populations of deer and bears.
+
+## White River National Forest (`uswhiterivernationalfore`)
+
+**Story** (39 words): White River National Forest is a National Forest in northwest Colorado. It contains 2,285,970 acres and is named after the White River that passes through its northern section. It is the most visited National Forest in the United States.
+
+**Why it matters** (27 words): The forest provides significant habitat for deer, elk, mountain sheep, mountain goat, bear, mountain lion, bobcat, lynx, moose, raptors, waterfowl, trout and many other species of wildlife.
+
+## Wichita Mountains Wildlife Refuge (`uswichitamountainswildli`)
+
+**Story** (47 words): Wichita Mountains Wildlife Refuge is located in southwestern Oklahoma near Lawton. Measuring about 59,020 acres, it has protected unique wildlife habitats since 1901 and is the oldest managed wildlife facility in the United States Fish and Wildlife Service system. The refuge hosts a great diversity of species.
+
+**Why it matters** (23 words): The refuge was important in saving the American buffalo from extinction. It is also one of the remaining homes of the black-capped vireo.
+
+## Willamette National Forest (`uswillamettenationalfore`)
+
+**Story** (55 words): The Willamette National Forest is located in the central portion of the Cascade Range of the U.S. state of Oregon. It comprises 1,678,031 acres and features seven major mountain peaks and old-growth forests. The forest is home to over 300 species of fish and wildlife, including the northern spotted owl, bald eagle, and black bear.
+
+**Why it matters** (34 words): The forest is central to the famous controversy between the logging industry and the endangered species status of the northern spotted owl. It also provides high-quality drinking water to Eugene, Salem, Corvallis, and Albany.
+
+## Willapa National Wildlife Refuge (`uswillapanationalwildlif`)
+
+**Story** (43 words): Willapa National Wildlife Refuge is located on the shores of Willapa Bay in Washington, United States. It comprises 11,000 acres of sand dunes, beaches, mudflats, grasslands, marshes, and coniferous forest. The refuge is home to Roosevelt elk, black bear, shorebirds, and spawning salmon.
+
+**Why it matters** (37 words): The refuge preserves many unique ecosystems including salt marshes, muddy tideflats, rain drenched old growth forests, and coastal dunes. It is home to several threatened and endangered species including the snowy plover, marbled murrelets, and brown pelican.
+
 ## William B. Bankhead National Forest (`uswilliambbankheadnation`)
 
 **Story** (45 words): The William B. Bankhead National Forest is located in northwestern Alabama, around the town of Double Springs, and covers 181,230 acres. Known as the land of a thousand waterfalls, this national forest is home to Alabama's only National Wild and Scenic River, the Sipsey Fork.
@@ -14,9 +50,9 @@
 
 ## Antelope Island State Park (`utantelopeisland`)
 
-**Story** (40 words): Antelope Island State Park is located in Utah, USA, and covers an area of 42 square miles. It is the largest of ten islands located within the Great Salt Lake and holds populations of pronghorn, bighorn sheep, and American bison.
+**Story** (43 words): Antelope Island State Park is located in Utah, USA, and protects Antelope Island, the largest of ten islands within the Great Salt Lake. Covering an area of 42 square miles, it holds populations of pronghorn, bighorn sheep, American bison, and millions of waterfowl.
 
-**Why it matters** (19 words): The Antelope Island bison herd has proven to be a valuable genetic pool for bison breeding and conservation purposes.
+**Why it matters** (33 words): The park's American bison herd has proven to be a valuable genetic pool for bison breeding and conservation purposes, representing one of the largest and oldest publicly owned herds in the United States.
 
 ## Coral Pink Sand Dunes State Park (`utcoralpinksanddun`)
 
@@ -53,40 +89,4 @@
 **Story** (41 words): Fremont Indian State Park and Museum is a state park located in Sevier County, Utah in the Clear Creek Canyon. The site was discovered during the construction of Interstate 70, and thousands of artifacts have been excavated from the ancient village.
 
 **Why it matters** (21 words): The park interprets archaeological remains of the Fremont culture. The Fremont Indians were agriculturalists who lived from about 400 to 1300.
-
-## Goblin Valley State Park (`utgoblinvalley`)
-
-**Story** (47 words): Goblin Valley State Park is a state park in Emery County, Utah in the United States. The park is known for its thousands of hoodoos, referred to locally as goblins. The distinct shapes of these rocks result from an erosion-resistant layer of rock atop relatively softer sandstone.
-
-**Why it matters** (35 words): Goblin Valley State Park and nearby Bryce Canyon National Park contain some of the largest occurrences of hoodoos in the world. The unique stone formations in Goblin Valley result from the weathering of Entrada sandstone.
-
-## Gunlock State Park (`utgunlock`)
-
-**Story** (46 words): Gunlock State Park is a state park of Utah, United States, adjoining the 266-acre Gunlock Reservoir that impounds the Santa Clara River. The park is located approximately 15 miles northwest of St George. The reservoir dam was constructed in 1970 for irrigation water and flood control.
-
-**Why it matters** (24 words): The park and reservoir are named after the nearby community of Gunlock. The town was named after William Gunlock Will Hamblin, its first settler.
-
-## Huntington State Park (`uthuntington`)
-
-**Story** (27 words): Huntington State Park is a state park of Utah, United States, featuring a warm-water reservoir completed in 1966. The park is located near the town of Huntington.
-
-**Why it matters** (17 words): The warm-water reservoir supports largemouth bass, bluegill, and many migratory birds, specifically waterfowl sighted in this area.
-
-## Hyrum State Park (`uthyrum`)
-
-**Story** (32 words): Hyrum State Park is a state park and reservoir in the northeastern part of Utah, United States. It consists of 265 acres surrounding a 450-acre reservoir and was named for Hyrum Smith.
-
-**Why it matters** (15 words): Fish in the reservoir include yellow perch, channel catfish, rainbow trout, largemouth bass, and bluegill.
-
-## Jordanelle State Park (`utjordanelle`)
-
-**Story** (37 words): Jordanelle State Park opened in Utah on June 29, 1995. A large area at the foot of the dam was converted into an artificial wetland because conservationists wanted to maintain the natural state of the Provo River.
-
-**Why it matters** (21 words): The park is fed and drained primarily by the Provo River and features an artificial wetland created to preserve natural conditions.
-
-## Jordan River OHV/ Modelport State Park (`utjordanriverohvmo`)
-
-**Story** (27 words): Jordan River OHV/ Modelport State Park is located in Utah, USA. It is home to many species such as the North American beaver, Mallard, and Red fox.
-
-**Why it matters** (26 words): The park shelters various animals and plants that interact within the local ecosystem, including the Red fox which preys on the Mallard and North American beaver.
 

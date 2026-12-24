@@ -1,11 +1,5 @@
 # REVIEW-19.md
 
-## Thousand Springs State Park (`idthousandsprings`)
-
-**Story** (47 words): Thousand Springs State Park is in Idaho, USA, and consists of multiple units created in 2005. It features lakes and wetlands, including Billingsley Creek, Malad Gorge, Niagara Springs, and Ritter Island. The Earl M. Hardy Box Canyon Springs Nature Preserve contains the eleventh-largest spring in North America.
-
-**Why it matters** (32 words): The park includes a nature preservation area and units that protect local habitats. Rock pigeons, red-tailed hawks, and golden eagles nest in Malad Gorge, while yellow-bellied marmots live on the canyon floor.
-
 ## Three Island Crossing State Park (`idthreeislandcross`)
 
 **Story** (43 words): Three Island Crossing State Park is located in Glenns Ferry, Idaho, United States, and interprets a ford of the Snake River on the Oregon Trail. Opened as a state park in 1971, the area features camping, cabins, disk golf, and a visitors center.
@@ -83,6 +77,12 @@
 **Story** (29 words): Illini State Park covers 510 acres in LaSalle County, Illinois, United States. It entered into the state park system in 1934 and was dedicated a year later in 1935.
 
 **Why it matters** (22 words): The Department of Natural Resources closed the park from November 2008 to February 2009 due to budget cuts before it was reopened.
+
+## Lake Murphysboro State Park (`illakemurphysboro`)
+
+**Story** (39 words): Lake Murphysboro State Park is an Illinois state park in Jackson County, Illinois, United States. It covers 1,022 acres and features a lake where a famous video was filmed right before the dam drop to the Big Muddy River.
+
+**Why it matters** (20 words): The park contains various recorded species such as the tuliptree, eastern redbud, black sumac, sweetgum, prairie trillium, and Davis sedge.
 
 ## Lincoln's New Salem State Historic Site (`illincolnsnewsalem`)
 

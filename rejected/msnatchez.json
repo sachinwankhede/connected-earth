@@ -1,14 +1,15 @@
 {
- "story": "Natchez State Park is a public recreation area in Mississippi. Located near Stanton, the park features boating and fishing on Natchez Lake.",
+ "story": "Natchez State Park is a public recreation area located in Mississippi, USA. It features Natchez Lake, where visitors can enjoy boating and fishing.",
  "matters": "The state record largemouth bass was caught in Natchez Lake in 1992.",
+ "article": "Natchez State Park",
  "id": "msnatchez",
  "name": "Natchez State Park",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 1850,
-  "candidatesTokenCount": 57,
-  "totalTokenCount": 1907,
+  "candidatesTokenCount": 59,
+  "totalTokenCount": 1909,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -17,6 +18,6 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-06T21:18:28+00:00",
+ "at": "2026-12-24T08:03:51+00:00",
  "rejected": "matters has 68 characters (the place check needs 80 to 520)"
 }

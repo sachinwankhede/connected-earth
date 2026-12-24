@@ -1,0 +1,22 @@
+{
+ "story": "Lake of The Ozarks State Park is located in Missouri, USA. Species found in the park include the tufted titmouse, bumblebee, great spangled fritillary, white-tailed deer, eastern chipmunk, groundhog, eastern cottontail, blue jay, red-bellied woodpecker, American crow, white-breasted nuthatch, turkey vulture, raccoon, and coyote.",
+ "matters": "The park is one of the state parks and state historic sites in Missouri administered by the Division of State Parks of the Missouri Department of Natural Resources.",
+ "article": "List of Missouri state parks",
+ "id": "molakeoftheozarks",
+ "name": "Lake of The Ozarks State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1901,
+  "candidatesTokenCount": 126,
+  "totalTokenCount": 2027,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1901
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T08:02:45+00:00"
+}

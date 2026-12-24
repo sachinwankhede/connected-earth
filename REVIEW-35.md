@@ -1,5 +1,29 @@
 # REVIEW-35.md
 
+## Pilot Knob National Wildlife Refuge (`mopilotknob`)
+
+**Story** (42 words): Pilot Knob National Wildlife Refuge covers the 90-acre summit of Pilot Knob in Missouri, USA. The mountain features a large deposit of iron ore in its upper regions. The summit is home for nearly one-third of the world population of Indiana bats.
+
+**Why it matters** (32 words): The refuge matters because the bats hibernate in the abandoned mine workings left from 19th-century mining. The land is closed to the public to protect the habitat for the endangered Indiana bat.
+
+## Pomme de Terre State Park (`mopommedeterre`)
+
+**Story** (37 words): Pomme de Terre State Park is a public recreation area located on Pomme de Terre Lake in Hickory County in Missouri, USA. It consists of 734.44 acres and features a marina, campgrounds, swimming beaches, and hiking trails.
+
+**Why it matters** (25 words): The park is located in Missouri, USA and is part of a state parks system that includes thousands of campsites, cabins, and miles of trails.
+
+## Prairie State Park (`moprairie`)
+
+**Story** (37 words): Prairie State Park is located in Barton County, Missouri, encompassing nearly 4,000 acres of grasslands and woodlands. Captive wild bison and elk roam the park, with the bison herd containing about 100 individuals as of spring 2021.
+
+**Why it matters** (32 words): The state park preserves much of the few remaining acres of tallgrass prairie in the state. It is in the central forest-grasslands transition ecoregion of the temperate grasslands, savannas and shrublands biome.
+
+## Roaring River State Park (`moroaringriver`)
+
+**Story** (36 words): Roaring River State Park is a public recreation area covering 4,294 acres in Barry County, Missouri. The original park was acquired in 1923 after Thomas Mark "Doc" Sayman purchased and turned over land to the state.
+
+**Why it matters** (23 words): The state park offers trout fishing on the Roaring River, hiking on seven different trails, and the seasonally open Ozark Chinquapin Nature Center.
+
 ## Robertsville State Park (`morobertsville`)
 
 **Story** (37 words): Robertsville State Park is a public recreation area bordering the Meramec River in unincorporated Robertsville in Franklin County, Missouri. The state park covers 1,225 acres and includes a boat launch, campground, playground, picnic shelters, and hiking trails.
@@ -20,9 +44,15 @@
 
 ## Saint Francois State Park (`mosaintfrancois`)
 
-**Story** (54 words): Saint Francois State Park is located in Missouri, USA. In Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources. As of 2026 the division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
+**Story** (43 words): Saint Francois State Park is located in Missouri, USA. It is part of the system managed by the Division of State Parks of the Missouri Department of Natural Resources. Species recorded near the park include the white-tailed deer, groundhog, and wild blue phlox.
 
-**Why it matters** (25 words): The parks system in Missouri includes approximately 3,500 campsites, 194 cabins, and 1,000 miles of trails, featuring the longest developed rails-to-trail project in the nation.
+**Why it matters** (31 words): The park is part of a state system that includes parks, historic sites, and trails across Missouri. It shelters various local species such as the spicebush swallowtail and eastern gray squirrel.
+
+## Saint Joe State Park (`mosaintjoe`)
+
+**Story** (24 words): Saint Joe State Park is located in Missouri, USA. Species found in the park include the Lesser Yellow Lady's Slipper, Elk, and White-tailed deer.
+
+**Why it matters** (23 words): The park is administered by the Division of State Parks of the Missouri Department of Natural Resources within the U.S. state of Missouri.
 
 ## Sam A. Baker State Park (`mosamabaker`)
 
@@ -59,34 +89,4 @@
 **Story** (35 words): Trail of Tears State Park stands as a memorial in Cape Girardeau County, Missouri. It covers 3,415 acres bordering the Mississippi River. The state park features exhibits about the Trail of Tears and local wildlife.
 
 **Why it matters** (24 words): The state park serves as a public recreation area and memorial to those Cherokee Native Americans who died on the Cherokee Trail of Tears.
-
-## Wakonda State Park (`mowakonda`)
-
-**Story** (34 words): Wakonda State Park is a public recreation area covering 1,054 acres near La Grange in Lewis County, Missouri. Established in 1960, the park features water recreation on six small lakes created by open-pit mining.
-
-**Why it matters** (19 words): The park occupies one of the few remaining sand prairie areas found along the central and northern Mississippi River.
-
-## Washington State Park (`mowashington`)
-
-**Story** (39 words): Washington State Park covers 2,157 acres in Washington County in the central eastern part of Missouri, on the eastern edge of the Ozarks. It is noted for its Native American rock carvings and finely crafted stonework from the 1930s.
-
-**Why it matters** (29 words): The park preserves petroglyphs believed to have been made around 1000 to 1600 CE by prehistoric Native Americans, making up almost 75 percent of the known petroglyphs in Missouri.
-
-## Weston Bend State Park (`mowestonbend`)
-
-**Story** (44 words): Weston Bend State Park is a public recreation area covering 1,133 acres on the east bank of the Missouri River in Platte County, Missouri. The topography of the entire park is hilly and forested, featuring scenic river views, trails, picnicking facilities, and a campground.
-
-**Why it matters** (29 words): The park preserves a portion of the Missouri River landscape where historical tobacco farming once took place, leaving behind a surviving tobacco barn that is now an enclosed shelter.
-
-## George P. Cossar State Park (`msgeorgepcossar`)
-
-**Story** (35 words): George P. Cossar State Park is a public recreation area in Mississippi. It opened in 1966 as Yocona Ridge State Park and was renamed in 1979. It is located on the shores of Enid Lake.
-
-**Why it matters** (18 words): Enid Lake features boating, waterskiing, and fishing. The world record crappie was caught in Enid Lake in 1954.
-
-## Great River Road State Park (`msgreatriverroad`)
-
-**Story** (48 words): Great River Road State Park is a public recreation area located in Mississippi, USA. It is situated off Mississippi Highway 1 in the southwest corner of the city of Rosedale. The day-use state park features boating and fishing on 25-acre Perry Martin Lake, picnicking facilities, and a playground.
-
-**Why it matters** (25 words): The park is a public recreation area managed by the city of Rosedale. It features 25-acre Perry Martin Lake, which provides boating and fishing activities.
 

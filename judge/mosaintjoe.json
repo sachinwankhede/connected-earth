@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The information provided in the texts is supported by the source data and is appropriate for a children's atlas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Saint Joe State Park is located in Missouri, USA. Species found in the park include the Lesser Yellow Lady's Slipper, Elk, and White-tailed deer.",
+ "matters": "The park is administered by the Division of State Parks of the Missouri Department of Natural Resources within the U.S. state of Missouri.",
+ "id": "mosaintjoe",
+ "name": "Saint Joe State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1680,
+  "candidatesTokenCount": 38,
+  "totalTokenCount": 1718,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1680
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T08:08:28+00:00"
+}

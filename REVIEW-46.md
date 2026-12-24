@@ -1,5 +1,41 @@
 # REVIEW-46.md
 
+## Cave Lake State Park (`nvcavelake`)
+
+**Story** (33 words): Cave Lake State Park is a public recreation area occupying more than 4,000 acres in White Pine County, Nevada. It features a 32-acre reservoir created by the Cave Creek Dam constructed in 1932.
+
+**Why it matters** (17 words): The state park is located in the Schell Creek Range and is adjacent to Humboldt National Forest.
+
+## Echo Canyon State Park (`nvechocanyon`)
+
+**Story** (31 words): Echo Canyon State Park is located in Nevada, United States, and surrounds the seventy-acre Echo Canyon Reservoir. The park was established after the building in 1969-1970 of the Echo Canyon Dam.
+
+**Why it matters** (20 words): It is a historical site along the Mormon trail and surrounds the Echo Canyon Reservoir in the Meadow Valley Wash.
+
+## Spring Mountain Ranch State Park (`nvspringmountainra`)
+
+**Story** (47 words): Spring Mountain Ranch State Park is a public recreation area located within the Red Rock Canyon National Conservation Area in Nevada's Cottonwood Valley. The state park preserves the historic Sandstone Ranch, which was entered into the National Register of Historic Places as a historic district in 1976.
+
+**Why it matters** (25 words): Because of the higher elevation, the ranch offers a diverse opportunity for plant study, representing four plant communities: Desert Scrub, Black brush, Pinon-Juniper, and Riparian.
+
+## Spring Valley State Park (`nvspringvalley`)
+
+**Story** (33 words): Spring Valley State Park is a public recreation area in eastern Nevada near the border with the state of Utah. Designated a state park in 1969, it adjoins the 65-acre Eagle Valley Reservoir.
+
+**Why it matters** (22 words): The Eagle Valley Reservoir was created for agricultural usage after the Eagle Valley Dam was built on Meadow Valley Wash in 1965.
+
+## Walker Lake State Recreation Area (`nvwalkerlake`)
+
+**Story** (58 words): Walker Lake State Recreation Area was a recreation area of Nevada, United States, located on the south west shore of Walker Lake. The area was previously protected as a Nevada State Park featuring a boat launch and picnic tables. Currently, the Bureau of Land Management manages three campgrounds along the western shore as the Walker Lake Recreation Area.
+
+**Why it matters** (21 words): It is situated within the Great Basin, and located north of the town of Hawthorne, on U.S. Route 95 in Nevada.
+
+## Washoe Lake State Park (`nvwashoelake`)
+
+**Story** (42 words): Washoe Lake State Park occupies over 3,700 acres on the southeast shore of Washoe Lake in Washoe County, Nevada. Opened in 1977, the state park preserves the scenic beauty of the area. Commonly seen wildlife include mule deer, hawk, coyotes, and eagles.
+
+**Why it matters** (26 words): Its protected status ensures that the park will remain in its natural state for years to come despite the encroaching cities of Reno and Carson City.
+
 ## Whitewater Park At Rock (`nvwhitewaterparkat`)
 
 **Story** (26 words): Whitewater Park At Rock is located in Nevada, USA. Animals such as the bobcat and coyote live there, alongside mule deer, Canada geese, and house sparrows.
@@ -53,40 +89,4 @@
 **Story** (38 words): Highland Lakes State Park is an undeveloped state park covering 3,115 acres in Orange County, New York, United States. It is the largest undeveloped park managed by the Palisades Interstate Park Commission and offers opportunities for passive recreation.
 
 **Why it matters** (24 words): The park provides a natural area in the towns of Wallkill and Crawford where visitors can hike, fish, ride horses, and fly model airplanes.
-
-## Hither Hills State Park (`nyhitherhills`)
-
-**Story** (51 words): Hither Hills State Park is a 7.1-square-kilometre state park located on the eastern end of the South Fork of Long Island near Montauk, New York, opened in August 1924. It includes Walking Dunes Trail, featuring a view of the parabolic, migrating sand dunes, which are rare in the Eastern United States.
-
-**Why it matters** (31 words): The park provides a habitat for various recorded species including the Common Eastern Bumble Bee and the Eastern meadow vole. Three additional state parks are located a few miles farther east.
-
-## Jones Beach State Park (`nyjonesbeach`)
-
-**Story** (42 words): Jones Beach State Park is a state park in the U.S. state of New York, located in southern Nassau County on Jones Beach Island. The park is 6.5 miles in length and is renowned for its beaches facing the open Atlantic Ocean.
-
-**Why it matters** (30 words): The park provides one of the most popular summer recreational locations for the New York metropolitan area and is the most popular and heavily visited beach on the East Coast.
-
-## Letchworth State Park (`nyletchworth`)
-
-**Story** (48 words): Letchworth State Park is a 14,427-acre New York State Park located in Livingston and Wyoming Counties in western Upstate New York. The park is roughly 17 miles long, following the course of the Genesee River as it flows north through a deep gorge and over several large waterfalls.
-
-**Why it matters** (38 words): The park features three large waterfalls on the Genesee River and as many as 50 waterfalls found on tributaries that flow into it. The bedrock exposed in the gorge is Devonian in age and holds many marine fossils.
-
-## Montauk Point State Park (`nymontaukpoint`)
-
-**Story** (39 words): Montauk Point State Park is a 3.49-square-kilometre state park located in New York, USA. It is situated at the eastern tip of Long Island in the Town of East Hampton, Suffolk County, and features the historic Montauk Point Light.
-
-**Why it matters** (20 words): Montauk Point is the easternmost point of the South Fork of Long Island, and thus also of New York State.
-
-## Robert Moses State Park (`nyrobertmoses`)
-
-**Story** (42 words): Robert Moses State Park is a state park in southern Suffolk County, New York, on the western end of Fire Island. Established in 1908, it is the oldest state park on Long Island and is known for its five-mile stretch of beaches.
-
-**Why it matters** (23 words): The park facilitates access to the Fire Island National Seashore immediately to the east and is set among native trees and beach vegetation.
-
-## Sampson State Park (`nysampson`)
-
-**Story** (41 words): Sampson State Park is a state park located in Seneca County, New York, on the east shore of Seneca Lake. The 2,070-acre state park is situated on the site of the former Sampson Naval Training Station and Sampson Air Force Base.
-
-**Why it matters** (30 words): The park provides a home for wildlife and plant species such as the Virginian Juniper, American beech, and Bur oak, while preserving the history of a former military training site.
 

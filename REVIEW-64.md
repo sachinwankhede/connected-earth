@@ -1,5 +1,41 @@
 # REVIEW-64.md
 
+## Mojave National Preserve (`usmojavenationalpreserve`)
+
+**Story** (42 words): Mojave National Preserve is a US National Preserve located in the Mojave Desert of California, Nevada, USA. Established in 1994, it spans 1,542,776 acres and features the Kelso Dunes, volcanic formations, and the largest and densest Joshua tree forest in the world.
+
+**Why it matters** (28 words): The endangered desert tortoise population faces a significant threat within the preserve. Additionally, the prairie falcon and the bighorn sheep are both at a risk within the preserve.
+
+## Monomoy National Wildlife Refuge (`usmonomoynationalwildlif`)
+
+**Story** (53 words): Monomoy National Wildlife Refuge is a federal national wildlife refuge in the United States consisting of 3 offshore barrier islands and a parcel of land on the mainland called the Morris Island unit. Established in 1944, it covers 7,604 acres with varied habitats of oceans, salt and freshwater marshes, dunes, and freshwater ponds.
+
+**Why it matters** (24 words): The refuge's goal is to provide habitat for migratory birds. The offshore islands contain sensitive ecosystems and provide critically important habitat for threatened shorebirds.
+
+## Monte Vista National Wildlife Refuge (`usmontevistanationalwild`)
+
+**Story** (44 words): Monte Vista National Wildlife Refuge is located in southern Colorado in the San Luis Valley. Established in 1953, it features diverse wetland habitats ranging from shallow wet meadows to open water. Up to 20,000 greater sandhill cranes pass through in the spring and fall.
+
+**Why it matters** (31 words): It provides a habitat for wildlife, particularly waterfowl, and serves as a major stopover for migrating greater sandhill cranes moving between New Mexico and the northern United States and southern Canada.
+
+## Montezuma Castle National Monument (`usmontezumacastlenationa`)
+
+**Story** (37 words): Montezuma Castle National Monument protects a well-preserved cliff dwelling located in Camp Verde, Arizona. Constructed as early as 1125 AD by the Southern Sinagua people, the five-story structure sits up a limestone cliff and features stone-and-mortar masonry.
+
+**Why it matters** (32 words): The national monument encloses 860 acres near the geographic center of Arizona. It preserves important archaeological structures and houses a museum about the Native American communities with cultural connections to the site.
+
+## Montezuma National Wildlife Refuge (`usmontezumanationalwildl`)
+
+**Story** (55 words): Montezuma National Wildlife Refuge is located in the United States, operated by the United States Fish and Wildlife Service, and encompasses part of the Montezuma Swamp at the north end of Cayuga Lake. Opened in 1938, the 10,004-acre preserve is composed of swamps, pools, and channels and serves as a stopping point for migratory birds.
+
+**Why it matters** (37 words): It is the largest contiguous wetland complex in the northeastern United States and comprises a portion of the larger Montezuma Wetlands Complex, playing a crucial role in offering essential migration and nesting grounds for various bird species.
+
+## Moosehorn National Wildlife Refuge (`usmoosehornnationalwildl`)
+
+**Story** (47 words): Moosehorn National Wildlife Refuge is located in Maine, USA. The Baring Division covers 20,016 acres and the Edmunds Division covers 8,735 acres. The refuge provides important feeding and nesting habitat for many bird species, including waterfowl, wading birds, shorebirds, upland game birds, songbirds, and birds of prey.
+
+**Why it matters** (30 words): The refuge manages the land to protect trust resources, which include migratory birds, endangered species, and wetlands. It is one of the northernmost National Wildlife Refuges in the Atlantic Flyway.
+
 ## Natural Bridges National Monument (`usnaturalbridgesnational`)
 
 **Story** (40 words): Natural Bridges National Monument is located in southeast Utah, at the junction of White Canyon and Armstrong Canyon. It features three natural bridges named Kachina, Owachomo, and Sipapu, which were formed through erosion by water flowing in the stream bed.
@@ -53,40 +89,4 @@
 **Story** (33 words): Ottawa National Wildlife Refuge is located in Ohio, USA. Established in 1961 and covering about 7,000 acres, this refuge provides an ideal habitat for migratory birds, waterfowl, native wildlife, and several bald eagles.
 
 **Why it matters** (18 words): The refuge helps protect remnants of the Lake Erie coastal wetlands and parts of the Great Black Swamp.
-
-## Padre Island National Seashore (`uspadreislandnationalsea`)
-
-**Story** (47 words): Padre Island National Seashore is the world's longest barrier island, located on Padre Island off the coast of South Texas, USA. Developed 4,500 to 5,000 years ago, it is part of the world's longest natural barrier bar system and hosts pristine beach, dune, and tidal flat environments.
-
-**Why it matters** (28 words): The park provides a nesting beach for endangered Kemp's ridley sea turtles and serves as an important habitat along the Central Flyway, a major migratory route for birds.
-
-## Pee Dee National Wildlife Refuge (`uspeedeenationalwildlife`)
-
-**Story** (41 words): Situated along the Pee Dee River, Pee Dee National Wildlife Refuge contains 8,443 acres in Anson and Richmond Counties, North Carolina. Established in October 1963, it provides wintering habitat for geese and other migratory waterfowl, including mallard, ring-necked and wood ducks.
-
-**Why it matters** (23 words): The refuge supports a small population of wintering Southern James Bay Canada geese and remains an important wintering area for thousands of ducks.
-
-## Pictured Rocks National Lakeshore (`uspicturedrocksnationall`)
-
-**Story** (36 words): Pictured Rocks National Lakeshore is located in the Upper Peninsula of Michigan, United States, extending along Lake Superior. Designated in 1966, it was America's first national lakeshore and features colorful sandstone cliffs, waterfalls, and sand dunes.
-
-**Why it matters** (27 words): The U.S. Congress authorized the lakeshore to preserve a significant portion of the diminishing United States shoreline and its related geographic and scientific features for the public.
-
-## Piedmont National Wildlife Refuge (`uspiedmontnationalwildli`)
-
-**Story** (43 words): Piedmont National Wildlife Refuge is a 35,000-acre National Wildlife Refuge established in 1939 and located in central Georgia, USA. It consists primarily of metamorphic rocks and is an upland forest dominated by loblolly pine on the ridges with hardwoods along the creek bottoms.
-
-**Why it matters** (39 words): The Refuge currently has 50 active family groups of the red-cockaded woodpecker, an endangered native bird of the southern US. The diversity of habitats also provides a haven for over 200 species of birds and 50 species of mammals.
-
-## Plumas National Forest (`usplumasnationalforest`)
-
-**Story** (48 words): Plumas National Forest is a 1,146,000-acre United States national forest located in northern California at the northern terminus of the Sierra Nevada mountain range. It was named after its primary watershed, the Rio de las Plumas, or Feather River, and parts of it are recognized as old-growth forest.
-
-**Why it matters** (27 words): The natural area is recognized by the Old-Growth Forest Network and includes old-growth mixed conifer forests containing species such as Coast Douglas-fir, Ponderosa pine, and Jeffrey pine.
-
-## Pocosin Lakes National Wildlife Refuge (`uspocosinlakesnationalwi`)
-
-**Story** (48 words): Pocosin Lakes National Wildlife Refuge is located in North Carolina, USA, and covers 110,106 acres. Established in 1990, it is named for the pocosin peat wetlands that make up the majority of the protected habitat. It is home to more than 200 species of birds and indigenous animals.
-
-**Why it matters** (36 words): The refuge is located along the Atlantic Flyway and was the site chosen for the reintroduction of the endangered red wolf in 1987. Research here has also found that restoring water levels helps peatlands store carbon.
 

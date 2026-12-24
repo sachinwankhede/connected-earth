@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the northern bald ibis is a resident of the Syrian Steppe: 'This arid ecosystem provides habitat for diverse wildlife including the northern bald ibis'."
+ ],
+ "reason": "The source text indicates the northern bald ibis is extinct in the wild in the Middle East and does not list it as a current inhabitant of the Syrian Steppe.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The Syrian Steppe and Palmyra spans Syria, covering a region of desert, semi-desert, and steppe with stony and salty soils. The ancient city of Palmyra is located in an oasis surrounded by palms and overlooked by mountain ranges, featuring historic sites like the Great Colonnade and the Temple of Bel.",
+ "matters": "This arid ecosystem provides habitat for diverse wildlife including the northern bald ibis and desert plants like Artemisia herba-alba, though the ecosystem faces threats from drought, over-grazing, and human activities.",
+ "id": "xsyria",
+ "name": "Syrian Steppe and Palmyra",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7111,
+  "candidatesTokenCount": 94,
+  "totalTokenCount": 7205,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7111
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T08:11:49+00:00",
+ "rejected": "The text claims the northern bald ibis is a resident of the Syrian Steppe: 'This arid ecosystem provides habitat for diverse wildlife including the northern bald ibis'."
+}

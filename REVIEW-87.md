@@ -1,5 +1,41 @@
 # REVIEW-87.md
 
+## Joseph H. Williams Tallgrass Prairie Preserve (`xusok`)
+
+**Story** (56 words): The Joseph H. Williams Tallgrass Prairie Preserve is located in Osage County, Oklahoma near Pawhuska, Oklahoma. It is the largest protected tract of tallgrass prairie in the world, covering 39,650 acres owned by The Nature Conservancy and 6,000 acres leased. The preserve is home to prominent bison herds and grasses that can grow 10 feet tall.
+
+**Why it matters** (32 words): The preserve protects part of the original tallgrass region of the Great Plains that stretched from Texas to Manitoba. It provides vital habitat for threatened greater prairie-chickens and endangered American burying beetles.
+
+## Allegheny National Forest (`xuspa`)
+
+**Story** (37 words): The Allegheny National Forest is a National Forest in Northwestern Pennsylvania, about 100 miles northeast of Pittsburgh. The forest covers 513,175 acres of land. Today the Allegheny Plateau is known for black cherry, maple and other hardwoods.
+
+**Why it matters** (37 words): The National Forest set a goal using the motto Land of Many Uses to have a healthy, vigorous forest that provides wood products, watershed protection, a variety of wildlife habitats and recreational opportunities in a sustainable manner.
+
+## Narragansett Bay and Block Island (`xusri`)
+
+**Story** (44 words): Narragansett Bay and Block Island are located in Rhode Island, USA. Narragansett Bay covers 147 square miles and forms New England's largest estuary. Block Island lies less than 20 miles southwest of its opening and is an island of the Outer Lands coastal archipelago.
+
+**Why it matters** (31 words): About 40 percent of Block Island is set aside for conservation, and much of its northwestern tip is an undeveloped natural area and resting stop for birds along the Atlantic flyway.
+
+## Green Mountain National Forest (`xusvt`)
+
+**Story** (34 words): Green Mountain National Forest is a national forest located in Vermont. Established in 1932, the forest supports a variety of wildlife, including beaver, moose, coyote, black bear, white-tailed deer, wild turkey, and ruffed grouse.
+
+**Why it matters** (28 words): The forest is a temperate broadleaf and mixed forest typical of the New England/Acadian forests ecoregion and is one of only two national forest areas in New England.
+
+## Nuratau-Kyzylkum Biosphere Reserve (`xuzb`)
+
+**Story** (51 words): The Nuratau-Kyzylkum Biosphere Reserve is located in Uzbekistan. It was established to conserve the biodiversity, landscapes, and cultural assets of the Nuratau Mountain Range and the adjacent Kyzylkum Desert. It is said to be the only place in the world where the endangered Severtsov wild sheep still roam in the wild.
+
+**Why it matters** (36 words): The reserve protects the globally important biodiversity of the Nuratau Mountain Range and the adjacent Kyzylkum Desert. It shelters the endangered Severtsov wild sheep and a diverse spread of nut and fruit trees, including rare walnut.
+
+## Espiritu Santo Highland Forest (`xvanuatu`)
+
+**Story** (31 words): Espiritu Santo Highland Forest is in Vanuatu. The island belongs to the archipelago of Vanuatu in the Pacific region of Melanesia. Vanuatu's highest peak is Mount Tabwemasana in west-central Espiritu Santo.
+
+**Why it matters** (19 words): The island provides habitat for various species including the Pacific imperial pigeon, swamp harrier, and the fawn leaf-nosed bat.
+
 ## South Luangwa National Park (`xzambia`)
 
 **Story** (52 words): South Luangwa National Park covers 9,050 square kilometres in eastern Zambia in the valley of the Luangwa River. It was founded as a game reserve in 1938 and became a national park in 1972. The meandering Luangwa River and its lagoons support over 400 bird species and more than 60 mammal species.

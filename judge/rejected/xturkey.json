@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text lists 'wild chickens' as wildlife in the park."
+ ],
+ "reason": "The term 'wild chickens' is not supported by the source text, which lists 'grouse' (specifically Caucasian grouse) rather than chickens.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Kaçkar Mountains National Park is located in Turkey. The area was declared a national park in 1994 and features steep rocky peaks, mountain plateaus, and numerous mountain lakes.",
+ "matters": "The park boasts a wide variety of plants and wildlife such as wolves, bears, boars, feral goats, deer, jackals, and wild chickens.",
+ "id": "xturkey",
+ "name": "Kaçkar Mountains National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3967,
+  "candidatesTokenCount": 72,
+  "totalTokenCount": 4039,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3967
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T08:12:36+00:00",
+ "rejected": "The text lists 'wild chickens' as wildlife in the park."
+}

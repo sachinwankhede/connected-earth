@@ -1,0 +1,22 @@
+{
+ "story": "Harry S Truman State Park occupies 1,440 acres on a peninsula on Truman Lake in Missouri, USA. Truman Lake is a 55,600-acre impoundment of the Osage River near Warsaw.",
+ "matters": "The state park is administered by the Division of State Parks of the Missouri Department of Natural Resources.",
+ "article": "Harry S Truman State Park",
+ "id": "moharrystruman",
+ "name": "Harry S Truman State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1594,
+  "candidatesTokenCount": 83,
+  "totalTokenCount": 1677,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1594
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T08:02:26+00:00"
+}

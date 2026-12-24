@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the Wikipedia source text.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Clarkco State Park is a public recreation area in Mississippi, USA. It is located off Mississippi Highway 145, five miles north of Quitman.",
+ "matters": "The state park features a sixty-five-acre lake that offers boating, waterskiing, and fishing.",
+ "id": "msclarkco",
+ "name": "Clarkco State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1283,
+  "candidatesTokenCount": 30,
+  "totalTokenCount": 1313,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1283
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T08:08:44+00:00"
+}

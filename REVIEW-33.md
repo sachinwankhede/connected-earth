@@ -50,9 +50,9 @@
 
 ## Edward "ted" and Pat Jones-confluence Point State Park (`moedwardtedandp`)
 
-**Story** (40 words): Edward "ted" and Pat Jones-confluence Point State Park is located in Missouri, USA. It is part of the state parks and state historic sites in Missouri administered by the Division of State Parks of the Missouri Department of Natural Resources.
+**Story** (22 words): Edward "ted" and Pat Jones-confluence Point State Park is located in Missouri, USA. It is part of the Missouri state parks system.
 
-**Why it matters** (26 words): It belongs to the Missouri state parks system, which manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
+**Why it matters** (23 words): In the U.S. state of Missouri, state parks are administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
 ## Elephant Rocks State Park (`moelephantrocks`)
 
@@ -78,15 +78,15 @@
 
 **Why it matters** (35 words): The park protects an historically important Pre-Columbian archaeological site dating back to as early as 10,000 years ago. It was the first archaeological site in the United States to be designated a National Historical Landmark.
 
+## Grand Gulf State Park (`mograndgulf`)
+
+**Story** (22 words): Grand Gulf State Park is located in Missouri, USA. It is listed among the state parks and state historic sites in Missouri.
+
+**Why it matters** (16 words): It is administered by the Division of State Parks of the Missouri Department of Natural Resources.
+
 ## Great River National Wildlife Refuge (`mogreatriver`)
 
 **Story** (41 words): The Great River National Wildlife Refuge protects approximately 11,600 acres along 120 miles of the Mississippi River, stretching north of St. Louis, Missouri. Three separate units are located in the floodplain, on both the Illinois and Missouri sides of the river.
 
 **Why it matters** (34 words): In 1998, the refuge was designated as a globally Important Bird Area, due to its value to shorebirds, songbirds, and waterfowl. Its proximity to St. Louis provides excellent educational opportunities to a large population.
-
-## Ha Ha Tonka State Park (`mohahatonka`)
-
-**Story** (28 words): Ha Ha Tonka State Park is located in Missouri, USA. It features the ruins of an early 20th-century stone mansion modeled after European castles of the 16th century.
-
-**Why it matters** (25 words): The park features caves, sinkholes, and bluffs overlooking the lake, serving as a prominent example of karst topography shaped by the dissolution of soluble bedrock.
 

@@ -1,5 +1,41 @@
 # REVIEW-44.md
 
+## Cimarron Canyon State Park (`nmcimarroncanyon`)
+
+**Story** (53 words): Cimarron Canyon State Park is a state park in New Mexico, United States, located 3 miles east of Eagle Nest in the Colin Neblett Wildlife Area. The park extends for 8 miles along the Cimarron Canyon between Tolby Creek and Ute Park, where the Palisades Sill forms spectacular cliffs above the Cimarron River.
+
+**Why it matters** (19 words): The park is popular for trout fishing in the Cimarron River and its tributaries Clear Creek and Tolby Creek.
+
+## City of Rocks State Park (`nmcityofrocks`)
+
+**Story** (46 words): City of Rocks State Park is a state park in New Mexico, consisting of large sculptured rock formations in the shape of pinnacles or boulders rising as high as 40 feet. The bedrock forming the park was created 34.9 million years ago by a volcanic eruption.
+
+**Why it matters** (30 words): The park itself is situated within the Chihuahuan Desert, whose land boasts diverse vegetation including over 10 species of cacti, and it is home to a wide range of wildlife.
+
+## Conchas Lake State Park (`nmconchaslake`)
+
+**Story** (32 words): Conchas Lake State Park is located in northeastern New Mexico. Adjacent to a 25-mile long reservoir on the Canadian River, the state park is divided into two separate areas, north and south.
+
+**Why it matters** (17 words): The area provides a habitat for various animals such as mule deer, Canada geese, and red-tailed hawks.
+
+## Eagle Nest Lake State Park (`nmeaglenestlake`)
+
+**Story** (37 words): Eagle Nest Lake State Park is a state park in New Mexico, United States, established on July 3, 2004. Its main attraction is a 2,400-acre lake situated in a glacial valley on the slopes of Wheeler Peak.
+
+**Why it matters** (31 words): The surrounding mountains are rich in wildlife such as elk, deer, turkeys and bears. The lake is home to several species of fish including rainbow trout, brown trout, and kokanee salmon.
+
+## Elephant Butte Lake State Park (`nmelephantbuttelak`)
+
+**Story** (52 words): Elephant Butte Lake State Park is a state park of New Mexico, United States, located along the shore of Elephant Butte Reservoir in Sierra County. The park is the largest state park in New Mexico and surrounds the state's largest reservoir. A stegomastodon fossil was discovered at the park in June 2014.
+
+**Why it matters** (26 words): The 36,000-acre reservoir was created in 1916 across the Rio Grande and the dam serves as a way to ease flooding, control irrigation and provide electricity.
+
+## Heron Lake State Park (`nmheronlake`)
+
+**Story** (41 words): Heron Lake State Park is located on the southern shore of Heron Lake in New Mexico, USA. A hiking trail crosses the Rio Chama Gorge via a pedestrian suspension bridge and runs to the grounds of El Vado Lake State Park.
+
+**Why it matters** (31 words): The park is located near a reservoir that is part of the San Juan–Chama Project, connecting the San Juan River in Colorado to the Rio Chama and the Rio Grande watershed.
+
 ## Leasburg Dam State Park (`nmleasburgdam`)
 
 **Story** (51 words): Leasburg Dam State Park is a state park of New Mexico, United States, located on the Rio Grande north of Las Cruces. The dam was completed in 1908 to divert water into canals for nearby farms in the Mesilla Valley. It provides opportunities for camping, hiking, picnicking, swimming, and wildlife viewing.
@@ -53,40 +89,4 @@
 **Story** (51 words): Villanueva State Park is a state park of New Mexico, United States, located on the banks of the Pecos River. Established in 1967, the park features red and yellow sandstone cliffs, cottonwood trees, and other native plants. The park sits in the shift from The Rocky Mountains and The Great Plains.
 
 **Why it matters** (27 words): The park offers hiking trails with historical markers and camping and picnicking sites. Visitors on the lookout trails of Villanueva State Park can view the Pecos River.
-
-## Biscayne National Park (`npbiscayne`)
-
-**Story** (37 words): Biscayne National Park is located south of Miami, Florida, in Miami-Dade County. The national park covers 172,971 acres, of which 9,075 acres are on land. It preserves Biscayne Bay and its offshore barrier reefs, including Elliott Key.
-
-**Why it matters** (25 words): As an extension of the Everglades ecosystem, the park protects four distinct ecosystems, including mangrove forests, shallow bay waters, coral limestone keys, and offshore reefs.
-
-## Channel Islands National Park (`npchannelislands`)
-
-**Story** (43 words): Channel Islands National Park consists of five of the eight Channel Islands off the coast of California. Five of the islands were made into the national park on March 5, 1980. The park covers 249,561 acres, of which 79,019 acres are federal land.
-
-**Why it matters** (38 words): The purpose of Channel Islands National Park is to protect and connect the public to the nationally significant natural, scenic, wildlife, marine, ecological, historical, archeological, cultural, and scientific values of the Channel Islands in the state of California.
-
-## Crater Lake National Park (`npcraterlake`)
-
-**Story** (44 words): Crater Lake National Park is located in southern Oregon. Established in 1902, it is the fifth-oldest national park in the United States and the only national park in Oregon. The park protects the caldera of Crater Lake, which was formed around 7,700 years ago.
-
-**Why it matters** (29 words): The park forever preserves Crater Lake, scenic landscapes, volcanic features, and a unique ecological and cultural heritage. It shelters native species and habitats characteristic of the high-elevation Cascade Range.
-
-## Denali National Park and Preserve (`npdenali`)
-
-**Story** (44 words): Denali National Park and Preserve is a United States national park and preserve located in Interior Alaska, centered on Denali, the highest mountain in North America. The park and contiguous preserve encompass 6,045,153 acres. Its landscape features forest, tundra, glaciers, snow, and bare rock.
-
-**Why it matters** (24 words): The park provides a natural home and habitat for diverse wildlife including caribou, moose, Dall sheep, Arctic ground squirrels, snowshoe hares, and Canada lynx.
-
-## Grand Canyon National Park (`npgrandcanyon`)
-
-**Story** (43 words): Grand Canyon National Park is located in northwestern Arizona, USA, and covers 4,926.08 square kilometers. The park's central feature is the Grand Canyon, a gorge of the Colorado River, and it is home to animals like the Kaibab squirrel and the California condor.
-
-**Why it matters** (19 words): The park was an early success of the conservation movement and is designated as a UNESCO World Heritage Site.
-
-## Great Basin National Park (`npgreatbasin`)
-
-**Story** (43 words): Great Basin National Park is a national park located in east-central Nevada, near the Utah border. Established 40 years ago in 1986, the park protects 77,180 acres. It is notable for its groves of ancient bristlecone pines, Lehman Caves, and Wheeler Peak Glacier.
-
-**Why it matters** (30 words): The park lies adjacent to the Highland Ridge Wilderness, and together these two protected areas provide contiguous wildlife habitat and protection to 227.8 square miles of eastern Nevada's basin lands.
 

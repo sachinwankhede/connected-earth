@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text refers to the park as 'Columbia Hills State Park' while the source identifies it as 'Columbia Hills Historical State Park'."
+ ],
+ "reason": "The name of the park is incomplete compared to the official name provided in the source text.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Columbia Hills State Park is a Washington state park occupying 3,338 acres on Horsethief Lake, an impoundment of the Columbia River. Created in 2003, it features petroglyph panels saved from inundation by the nearby Dalles Dam.",
+ "matters": "The park provides a public recreation area with 12 miles of trails and is located in Klickitat County, Washington, USA.",
+ "id": "wacolumbiahills",
+ "name": "Columbia Hills State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2028,
+  "candidatesTokenCount": 74,
+  "totalTokenCount": 2102,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2028
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T08:10:54+00:00",
+ "rejected": "The text refers to the park as 'Columbia Hills State Park' while the source identifies it as 'Columbia Hills Historical State Park'."
+}

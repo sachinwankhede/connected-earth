@@ -1,5 +1,41 @@
 # REVIEW-58.md
 
+## Beltrami Wildlife Management Area (`usbeltramiwildlifemanage`)
+
+**Story** (23 words): Beltrami Wildlife Management Area is located in Minnesota, USA. Recorded species within the park include the American black bear, Groundhog, and Pitcher Plant.
+
+**Why it matters** (22 words): The American black bear lives here and has a recorded feeding link to the groundhog and lowbush blueberry found within the area.
+
+## Benton Lake National Wildlife Refuge (`usbentonlakenationalwild`)
+
+**Story** (40 words): Benton Lake National Wildlife Refuge is a 12,459-acre National Wildlife Refuge located in the central part of the U.S. state of Montana. It includes Benton Lake, shortgrass prairie, and seasonal wetlands on the western edge of the northern Great Plains.
+
+**Why it matters** (24 words): During spring and fall migrations, up to 150,000 ducks, 2,500 Canada geese, 40,000 snow geese, 5,000 tundra swans, and 50,000 shorebirds use the marsh.
+
+## Bighorn Canyon National Recreation Area (`usbighorncanyonnationalr`)
+
+**Story** (42 words): Bighorn Canyon National Recreation Area spans 120,296.22 acres, straddling the border between Wyoming and Montana. Established on October 15, 1966, the area features Bighorn Lake, which extends 71 miles through Wyoming and Montana, with 55 miles lying within the national recreation area.
+
+**Why it matters** (31 words): Nearly one-quarter of the Pryor Mountains Wild Horse Range lies within the Bighorn Canyon National Recreation Area. About one third of the park unit is located on the Crow Indian Reservation.
+
+## Bitter Creek National Wildlife Refuge (`usbittercreeknationalwil`)
+
+**Story** (46 words): The Bitter Creek National Wildlife Refuge is located in the foothills of the southwestern San Joaquin Valley in Kern County, California, and was established in 1985. It features steep canyons formed by the San Andreas Fault Rift Zone and provides essential habitat for the California condor.
+
+**Why it matters** (30 words): The refuge is a major location used by California condors for feeding and roosting, and it plays an integral part in condor monitoring, trapping, health examinations, and release management activities.
+
+## Boise National Forest (`usboisenationalforest`)
+
+**Story** (37 words): Boise National Forest covers 2,203,703 acres of the U.S. state of Idaho. Created on July 1, 1908, it is managed by the U.S. Forest Service as five units. The forest features mountain ranges, streams, rivers, and lakes.
+
+**Why it matters** (19 words): Boise National Forest contains 75 percent of the known populations of Sacajawea's bitterroot, a flowering plant endemic to Idaho.
+
+## Bowdoin National Wildlife Refuge (`usbowdoinnationalwildlif`)
+
+**Story** (39 words): Bowdoin National Wildlife Refuge covers 15,551 acres in the north-central region of Montana. Seasonal floods from spring snow melt created excellent habitat for migratory and nesting waterfowl as well as raptors such as the bald eagle and peregrine falcon.
+
+**Why it matters** (32 words): Lake Bowdoin is on both the Central and Pacific Flyways used by migratory birds and was well known by locals and naturalists as having the largest numbers of migratory birds in Montana.
+
 ## Buffalo Gap National Grassland (`usbuffalogapnationalgras`)
 
 **Story** (40 words): Buffalo Gap National Grassland is located primarily in southwestern South Dakota, United States, and is the second largest National Grassland. Its characteristics include mixed prairie and chalky badlands, and it surrounds Badlands National Park and Minuteman Missile National Historic Site.
@@ -53,40 +89,4 @@
 **Story** (32 words): The Carolina Sandhills National Wildlife Refuge is a 45,348-acre national wildlife refuge located in Chesterfield County, South Carolina. Established in 1939, it consists of wind-blown Quaternary sands that are stabilized by vegetation.
 
 **Why it matters** (30 words): The refuge is dedicated to the preservation of a portion of the Carolina Sandhills, a distinct ecosystem characterized by inland sand dunes, thin or absent topsoil, and frequent brush fires.
-
-## Cedar Breaks National Monument (`uscedarbreaksnationalmon`)
-
-**Story** (48 words): Cedar Breaks National Monument is a natural amphitheater located in Utah, USA, near Cedar City. Established in 1933, the monument stretches across 3 miles with a depth of over 2,000 feet. It features high-altitude forests, subalpine meadows, and bristlecone pines that can be more than 1600 years old.
-
-**Why it matters** (32 words): The monument area forms the headwaters of Mammoth Creek, a tributary of the Sevier River. It covers the west side of the Markagunt Plateau, sharing geological connections with nearby Zion National Park.
-
-## Charles M. Russell National Wildlife Refuge (`uscharlesmrussellnationa`)
-
-**Story** (47 words): The Charles M. Russell National Wildlife Refuge is a National Wildlife Refuge in Montana on the Missouri River. It is 915,814 acres in size and surrounds Fort Peck Reservoir. Created in 1936, the refuge is managed as a single unit with the UL Bend National Wildlife Refuge.
-
-**Why it matters** (25 words): The primary purpose of the range was the preservation of wildlife, and the refuge is rich in readily exposed and recovered fossilized plants and animals.
-
-## Chattahoochee National Forest (`uschattahoocheenationalf`)
-
-**Story** (37 words): The Chattahoochee National Forest covers 751,069 acres in northern Georgia, stretching across the North Georgia Mountains. It was established after land was purchased in 1911 and is home to the blue glow of the Blue ghost firefly.
-
-**Why it matters** (20 words): The area is one of the select wilderness regions chosen for the future reintroduction of the critically endangered red wolf.
-
-## Chattahoochee River National Recreation Area (`uschattahoocheerivernati`)
-
-**Story** (47 words): Chattahoochee River National Recreation Area preserves a series of sites between Atlanta and Lake Sidney Lanier along the Chattahoochee River in Georgia, U.S. Established on August 15, 1978, by President Jimmy Carter, the 48-mile stretch of the river affords public recreation opportunities and access to historic sites.
-
-**Why it matters** (26 words): The Chattahoochee River is one of Georgia's premier trout streams and was designated as the Chattahoochee River Water Trail to increase access to water-based outdoor recreation.
-
-## Chautauqua National Wildlife Refuge (`uschautauquanationalwild`)
-
-**Story** (50 words): The Chautauqua National Wildlife Refuge is located on the Illinois River in Mason County northeast of Havana, Illinois. It consists of 4,388 acres of Illinois River bottomland, nearly all of it wetland. In the winter of 2005 to 06, a nesting pair of bald eagles was observed in the refuge.
-
-**Why it matters** (34 words): The federal government acquired the parcel and began to manage it for wildlife refuge and flood control purposes. Continued agricultural runoff and siltation of the Illinois River have made much of Chautauqua Lake shallower.
-
-## Chequamegon National Forest (`uschequamegonnationalfor`)
-
-**Story** (34 words): Chequamegon National Forest is a U.S. National Forest in northern Wisconsin. Established in 1933, the area comprises three units totaling 865,825 acres. The land, trees and vegetation are part of the North Woods ecoregion.
-
-**Why it matters** (30 words): The forest is part of the upper Great Lakes region and includes the Moquah Barrens Research Natural Area, along with officially designated wilderness areas of the National Wilderness Preservation System.
 

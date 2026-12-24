@@ -1,5 +1,41 @@
 # REVIEW-43.md
 
+## Liberty State Park (`njliberty`)
+
+**Story** (45 words): Liberty State Park is a 1,212 acres state park in the U.S. state of New Jersey, located on Upper New York Bay in Jersey City opposite Liberty Island and Ellis Island. The park opened in 1976 and is the largest urban park in the state.
+
+**Why it matters** (27 words): Communipaw Cove is part of the state nature preserve in the park and is one of the few remaining tidal salt marshes along the Hudson River estuary.
+
+## Long Pond Ironworks State Park (`njlongpondironwork`)
+
+**Story** (53 words): Long Pond Ironworks State Park is located in the community of Hewitt, in West Milford, New Jersey, United States, covering an area of 145 acres. The park is known for its old stone walls, furnaces, and other remnants of a once industrious ironworking community that sits next to the swiftly flowing Wanaque River.
+
+**Why it matters** (32 words): The ironworks were founded in 1766 by Peter Hasenclever and produced iron for the Continental Army, the American forces in the War of 1812, and the Union Army during the Civil War.
+
+## Parvin State Park (`njparvin`)
+
+**Story** (53 words): Parvin State Park is a state park located in the southwestern part of New Jersey, situated around Parvin Lake on the edge of the Pine Barrens. In 1796, Lemuel Parvin settled in the area and dammed the Muddy Run stream to create Parvin Lake. The park includes pine forests, hardwood forests, and swamps.
+
+**Why it matters** (28 words): The park is in an area of transition between the Pine Barrens and hardwood forest, making its ecology unusually diverse. The endangered swamp pink grows in the park.
+
+## Pigeon Swamp State Park (`njpigeonswamp`)
+
+**Story** (46 words): Pigeon Swamp State Park is a 1,078-acre New Jersey state park in South Brunswick. It is an undeveloped park featuring open ponds, uplands hardwood forests, and an inner coastal plain lowland deciduous hardwood forest. At one time, it was a major nesting site for passenger pigeons.
+
+**Why it matters** (19 words): The park was declared a National Natural Landmark in December 1976. It is located in the Lawrence Brook watershed.
+
+## Rancocas State Park (`njrancocas`)
+
+**Story** (38 words): Rancocas State Park covers 1,252 acres in Burlington County, New Jersey, United States. Established in 1965, it is located near the confluence of the South and North branches of the Rancocas Creek and an extensive freshwater tidal marsh.
+
+**Why it matters** (16 words): The protected area is overseen and operated by the New Jersey Division of Parks and Forestry.
+
+## Ringwood State Park (`njringwood`)
+
+**Story** (46 words): Ringwood State Park is a 4,444 acres state park in Passaic County in northeastern New Jersey, USA. Located in the heart of the Ramapo Mountains in Ringwood, it contains the historic Ringwood Manor, the Shepherd Lake Recreation Area, and the New Jersey Botanical Garden at Skylands.
+
+**Why it matters** (20 words): Its forests are part of the Northeastern coastal forests ecoregion and provide habitats for various trees, evergreens, shrubs, and wildlife.
+
 ## Six Mile Run Reservoir Site (`njsixmilerunreserv`)
 
 **Story** (41 words): The Six Mile Run Reservoir Site is located in Franklin Township, Somerset County, New Jersey, United States, and is part of the Delaware and Raritan Canal State Park. It covers 3,037 acres and is adjacent to the Delaware and Raritan Canal.
@@ -53,40 +89,4 @@
 **Story** (35 words): Caballo Lake State Park is a state park of New Mexico, United States, located on the Rio Grande. Caballo Lake was created in the 1930s when the Caballo Dam was built across the Rio Grande.
 
 **Why it matters** (15 words): The primary attraction of the lake is fishing, with bass and walleye fishing most popular.
-
-## Cimarron Canyon State Park (`nmcimarroncanyon`)
-
-**Story** (53 words): Cimarron Canyon State Park is a state park in New Mexico, United States, located 3 miles east of Eagle Nest in the Colin Neblett Wildlife Area. The park extends for 8 miles along the Cimarron Canyon between Tolby Creek and Ute Park, where the Palisades Sill forms spectacular cliffs above the Cimarron River.
-
-**Why it matters** (19 words): The park is popular for trout fishing in the Cimarron River and its tributaries Clear Creek and Tolby Creek.
-
-## City of Rocks State Park (`nmcityofrocks`)
-
-**Story** (46 words): City of Rocks State Park is a state park in New Mexico, consisting of large sculptured rock formations in the shape of pinnacles or boulders rising as high as 40 feet. The bedrock forming the park was created 34.9 million years ago by a volcanic eruption.
-
-**Why it matters** (30 words): The park itself is situated within the Chihuahuan Desert, whose land boasts diverse vegetation including over 10 species of cacti, and it is home to a wide range of wildlife.
-
-## Conchas Lake State Park (`nmconchaslake`)
-
-**Story** (32 words): Conchas Lake State Park is located in northeastern New Mexico. Adjacent to a 25-mile long reservoir on the Canadian River, the state park is divided into two separate areas, north and south.
-
-**Why it matters** (17 words): The area provides a habitat for various animals such as mule deer, Canada geese, and red-tailed hawks.
-
-## Eagle Nest Lake State Park (`nmeaglenestlake`)
-
-**Story** (37 words): Eagle Nest Lake State Park is a state park in New Mexico, United States, established on July 3, 2004. Its main attraction is a 2,400-acre lake situated in a glacial valley on the slopes of Wheeler Peak.
-
-**Why it matters** (31 words): The surrounding mountains are rich in wildlife such as elk, deer, turkeys and bears. The lake is home to several species of fish including rainbow trout, brown trout, and kokanee salmon.
-
-## Elephant Butte Lake State Park (`nmelephantbuttelak`)
-
-**Story** (52 words): Elephant Butte Lake State Park is a state park of New Mexico, United States, located along the shore of Elephant Butte Reservoir in Sierra County. The park is the largest state park in New Mexico and surrounds the state's largest reservoir. A stegomastodon fossil was discovered at the park in June 2014.
-
-**Why it matters** (26 words): The 36,000-acre reservoir was created in 1916 across the Rio Grande and the dam serves as a way to ease flooding, control irrigation and provide electricity.
-
-## Heron Lake State Park (`nmheronlake`)
-
-**Story** (41 words): Heron Lake State Park is located on the southern shore of Heron Lake in New Mexico, USA. A hiking trail crosses the Rio Chama Gorge via a pedestrian suspension bridge and runs to the grounds of El Vado Lake State Park.
-
-**Why it matters** (31 words): The park is located near a reservoir that is part of the San Juan–Chama Project, connecting the San Juan River in Colorado to the Rio Chama and the Rio Grande watershed.
 

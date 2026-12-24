@@ -1,5 +1,41 @@
 # REVIEW-41.md
 
+## Cathedral Ledge State Park (`nhcathedralledge`)
+
+**Story** (24 words): Cathedral Ledge State Park is located in New Hampshire, USA. Species found in the park include the striped maple, pitch pine, and black-capped chickadee.
+
+**Why it matters** (17 words): The park hosts recorded interactions between species such as the black-capped chickadee and the eastern white pine.
+
+## Crawford Notch State Park (`nhcrawfordnotch`)
+
+**Story** (51 words): Crawford Notch State Park is located on U.S. Highway 302, in northern New Hampshire, between Bretton Woods and Bartlett. The 5,775-acre park occupies the center of Crawford Notch, a major pass through the White Mountains. Hiking trails in the park lead to popular destinations such as Ripley Falls and Arethusa Falls.
+
+**Why it matters** (16 words): The park includes the Willey House historical site and the Dry River Campground with 36 sites.
+
+## Dixville Notch State Park (`nhdixvillenotch`)
+
+**Story** (45 words): Dixville Notch State Park is a park in northern New Hampshire, United States. It encompasses 127 acres in Dixville Township where New Hampshire State Route 26 passes through a mountain gap. The park features a scenic gorge, waterfalls on two mountain brooks, and hiking trails.
+
+**Why it matters** (27 words): The notch itself forms the boundary between the Connecticut River and Androscoggin River watersheds. It features a short steep-walled gorge that separates Dixville Peak and Cave Mountain.
+
+## Echo Lake State Park (`nhecholake`)
+
+**Story** (49 words): Echo Lake State Park is a public recreation area in North Conway, New Hampshire, that features 15.7-acre Echo Lake and two rock ledges with scenic views, Cathedral Ledge and White Horse Ledge. In 1899 and 1900, the ledges were purchased and later deeded to the State of New Hampshire.
+
+**Why it matters** (27 words): In 1943, the Society for the Protection of New Hampshire Forests joined with the state to raise funds to buy Echo Lake, protecting it from commercial development.
+
+## Forest Lake State Park (`nhforestlake`)
+
+**Story** (36 words): Forest Lake State Park is a 397-acre state park located in Dalton, New Hampshire. It offers a 200-foot sandy beach on the shore of Forest Lake. Visitors can enjoy swimming, picnicking, mountain biking, fishing, and boating.
+
+**Why it matters** (29 words): The park provides a home for various animals including the Ruffed Grouse, Snowshoe hare, and American black bear that find food sources such as Canadian Bunchberry within the area.
+
+## Franconia Notch State Park (`nhfranconianotch`)
+
+**Story** (53 words): Franconia Notch State Park is a public recreation area and nature preserve in New Hampshire, United States. It straddles eight miles of Interstate 93 as it passes through a mountain pass between the Kinsman Range and Franconia Range in the White Mountains. Eagle Cliffs are named for the eagles that sometimes roost there.
+
+**Why it matters** (25 words): The park features Eagle Cliffs where eagles sometimes roost, and it connects to nearby mountain trails including the Franconia Ridge Trail and the Appalachian Trail.
+
 ## Greenfield State Park (`nhgreenfield`)
 
 **Story** (33 words): Greenfield State Park is a public recreation area covering 400 acres in Greenfield, New Hampshire, USA. The park features ponds, bogs, and a forest that extends to the shore of undeveloped Otter Lake.
@@ -53,40 +89,4 @@
 **Story** (49 words): Pisgah State Park is a public recreation area located in New Hampshire, USA. It is the largest state park in New Hampshire, covering 13,300 acres with seven ponds, four highland ridges, and numerous wetlands. The park contains a complete watershed north of the Ashuelot River and an old-growth forest.
 
 **Why it matters** (17 words): The park contains a complete watershed north of the Ashuelot River and a parcel of old-growth forest.
-
-## Rhododendron State Park (`nhrhododendron`)
-
-**Story** (49 words): Rhododendron State Park is a public recreation area and nature preserve occupying 2,723 acres on and around Little Monadnock Mountain in Fitzwilliam, New Hampshire, United States. Mary Lee Ware bought the property in 1902 to protect the woodland. The state park contains a 16-acre stand of native Rhododendron maximum.
-
-**Why it matters** (37 words): The 16-acre stand of native rhododendron is the largest of nineteen similar stands in central and northern New England, marking the northern limit of their growing range. The stand was designated a National Natural Landmark in 1982.
-
-## Sunapee State Park (`nhsunapee`)
-
-**Story** (29 words): Mount Sunapee State Park is a public recreation area in Newbury, New Hampshire. The nearly 3,000 acres include most of Mount Sunapee and a beach area on Lake Sunapee.
-
-**Why it matters** (25 words): The park is linked to southern New Hampshire by the Monadnock-Sunapee Greenway and connects to several other state parks and forests via the Sunapee-Ragged-Kearsarge Greenway.
-
-## Weeks State Park (`nhweeks`)
-
-**Story** (47 words): Weeks State Park is located in New Hampshire, USA. Built in 1912 for John Wingate Weeks, the 420-acre parcel occupies Prospect Mountain overlooking the Connecticut River. Given to the state in 1941 by Weeks' children, it features a historic estate, a stone observation tower, and hiking trails.
-
-**Why it matters** (35 words): The property connects to the early 20th-century conservation movement and John Wingate Weeks, who was a driving force in the passage of the Weeks Act allowing for the establishment of the White Mountain National Forest.
-
-## Wellington State Park (`nhwellington`)
-
-**Story** (32 words): Wellington State Park is a public recreation area located on the southwest shore of Newfound Lake in New Hampshire, USA. Elizabeth R. Wellington turned over the land to the state in 1931.
-
-**Why it matters** (20 words): The park features the largest freshwater swimming beach in the New Hampshire state park system and offers activities like hiking.
-
-## White Lake State Park (`nhwhitelake`)
-
-**Story** (36 words): White Lake State Park is a public recreation area in Tamworth, New Hampshire, in the United States. It covers 902.7 acres and surrounds White Lake, which is a typical glacial lake. The park is open year-round.
-
-**Why it matters** (31 words): The park's 72-acre stand of pitch pine trees was designated a National Natural Landmark in 1980. It is accessible by a walking trail that also passes a series of kettle bogs.
-
-## Allaire State Park (`njallaire`)
-
-**Story** (54 words): Allaire State Park is located in Monmouth County, New Jersey, United States, and is part of the New Jersey Coastal Heritage Trail Route. The park is known for its restored 19th century ironworks, Allaire Village, on the park premises, and also hosts the Pine Creek Railroad. The Manasquan River flows eastward through the park.
-
-**Why it matters** (31 words): The park is located in the coastal plain geographic region of New Jersey and is an example of podzolic soils, which are high in iron particle content and are fairly acidic.
 

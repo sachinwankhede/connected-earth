@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, age-appropriate, and supported by the provided source material.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Silvio O. Conte National Fish and Wildlife Refuge was established in 1997. The watershed covers large areas of Vermont, New Hampshire, Massachusetts and Connecticut. It contains a great diversity of habitats, including a northern forest and rivers and streams used by migratory fishes.",
+ "matters": "The refuge was established to conserve, protect and enhance the abundance and diversity of native plant, fish and wildlife species and the ecosystems on which they depend throughout the 7,200,000-acre Connecticut River watershed.",
+ "id": "ussilvioocontenationalfi",
+ "name": "Silvio O. Conte National Fish And Wildlife Refuge",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4232,
+  "candidatesTokenCount": 41,
+  "totalTokenCount": 4273,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4232
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T08:10:05+00:00"
+}

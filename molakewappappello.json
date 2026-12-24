@@ -1,0 +1,22 @@
+{
+ "story": "Lake Wappappello State Park is located in Missouri, USA. Species found near the park include the whitetaileddee and the Turkey Vulture.",
+ "matters": "The park is part of the Missouri state parks system administered by the Division of State Parks of the Missouri Department of Natural Resources.",
+ "article": "List of Missouri state parks",
+ "id": "molakewappappello",
+ "name": "Lake Wappappello State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1507,
+  "candidatesTokenCount": 71,
+  "totalTokenCount": 1578,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1507
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T08:03:03+00:00"
+}

@@ -1,28 +1,28 @@
 {
  "verdict": "flag",
  "problems": [
-  "The text states the park covers more than 48,000 acres, while the source text specifies the park was 10,154 acres."
+  "The text claims the park covers more than 48,000 acres, while the source text states the park was 10,154 acres."
  ],
- "reason": "The text contains a factual error regarding the size of the park compared to the provided source text.",
+ "reason": "The acreage figure provided in the story contradicts the specific historical data provided in the source text.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Natchez Trace State Park is a state park located in western Tennessee, in the United States, in Carroll, Henderson, and Benton counties. It covers more than 48,000 acres and was built during the New Deal on land bought from residents who could no longer farm due to erosion. The park gets its name from the historic Natchez Trace woodland path.",
- "matters": "The park was named for the historic Natchez Trace woodland path, an important wilderness trail during the late 18th and early 19th centuries. A western spur of the trace ran through part of the modern-day park.",
+ "story": "Natchez Trace State Park is a state park located in western Tennessee, in the United States, covering more than 48,000 acres. It was named for the historic Natchez Trace woodland path, an important wilderness trail during the late 18th and early 19th centuries. A western spur of the trace ran through part of the modern-day park.",
+ "matters": "The park was built during the New Deal on land bought from residents who could no longer farm the land due to erosion, and today it includes woodlands, four lakes, and several wilderness trails.",
  "id": "tnnatcheztrace",
  "name": "Natchez Trace State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 3967,
-  "candidatesTokenCount": 83,
-  "totalTokenCount": 4050,
+  "promptTokenCount": 3960,
+  "candidatesTokenCount": 82,
+  "totalTokenCount": 4042,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 3967
+    "tokenCount": 3960
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T23:08:19+00:00",
- "rejected": "The text states the park covers more than 48,000 acres, while the source text specifies the park was 10,154 acres."
+ "at": "2026-12-24T03:53:10+00:00",
+ "rejected": "The text claims the park covers more than 48,000 acres, while the source text states the park was 10,154 acres."
 }

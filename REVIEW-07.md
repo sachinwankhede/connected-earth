@@ -18,12 +18,6 @@
 
 **Why it matters** (36 words): The park is jointly managed as part of the Redwood National and State Parks, which has been collectively designated as a World Heritage Site and forms a part of the California Coast Ranges International Biosphere Reserve.
 
-## Red Rock Canyon State Park (`caredrockcanyon`)
-
-**Story** (23 words): Red Rock Canyon State Park is located in Kern County, California, USA. It is one of the places known as Red Rock Canyon.
-
-**Why it matters** (17 words): The park is associated with California, USA, and features species such as elk and the Common Raven.
-
 ## Silver Strand State Beach (`casilverstrandstat`)
 
 **Story** (34 words): Silver Strand State Beach is located in California, USA, in San Diego County. It features a coastline trimmed with silver shells and is a popular recreational destination for camping, fishing, swimming, surfing, and volleyball.
@@ -89,4 +83,10 @@
 **Story** (44 words): Eleven Mile State Park is located in Park County, Colorado, USA, and was established in 1970. The 7,662-acre park surrounds the Eleven Mile Canyon Reservoir and features trails for hikers and bicyclists. Animals such as coyotes and pronghorn can be seen in the park.
 
 **Why it matters** (29 words): The park and reservoir are located within the South Park National Heritage Area and impound the South Platte River. The reservoir is famous for its thriving Kokanee salmon population.
+
+## Elkhead State Park (`coelkhead`)
+
+**Story** (40 words): Elkhead State Park is located in Moffat and Routt counties in northwest Colorado, near Craig. Constructed in 1974, the park surrounds and includes the 900 surface acre Elkhead Reservoir, which dams Elkhead Creek draining the Elkhead Mountains to the north.
+
+**Why it matters** (30 words): The park is managed as a complex out of the Yampa River State Park office and is stocked with primarily warmwater fish species, including largemouth bass, black crappie, and bluegill.
 

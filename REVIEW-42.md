@@ -1,5 +1,41 @@
 # REVIEW-42.md
 
+## Rhododendron State Park (`nhrhododendron`)
+
+**Story** (49 words): Rhododendron State Park is a public recreation area and nature preserve occupying 2,723 acres on and around Little Monadnock Mountain in Fitzwilliam, New Hampshire, United States. Mary Lee Ware bought the property in 1902 to protect the woodland. The state park contains a 16-acre stand of native Rhododendron maximum.
+
+**Why it matters** (37 words): The 16-acre stand of native rhododendron is the largest of nineteen similar stands in central and northern New England, marking the northern limit of their growing range. The stand was designated a National Natural Landmark in 1982.
+
+## Sunapee State Park (`nhsunapee`)
+
+**Story** (29 words): Mount Sunapee State Park is a public recreation area in Newbury, New Hampshire. The nearly 3,000 acres include most of Mount Sunapee and a beach area on Lake Sunapee.
+
+**Why it matters** (25 words): The park is linked to southern New Hampshire by the Monadnock-Sunapee Greenway and connects to several other state parks and forests via the Sunapee-Ragged-Kearsarge Greenway.
+
+## Weeks State Park (`nhweeks`)
+
+**Story** (47 words): Weeks State Park is located in New Hampshire, USA. Built in 1912 for John Wingate Weeks, the 420-acre parcel occupies Prospect Mountain overlooking the Connecticut River. Given to the state in 1941 by Weeks' children, it features a historic estate, a stone observation tower, and hiking trails.
+
+**Why it matters** (35 words): The property connects to the early 20th-century conservation movement and John Wingate Weeks, who was a driving force in the passage of the Weeks Act allowing for the establishment of the White Mountain National Forest.
+
+## Wellington State Park (`nhwellington`)
+
+**Story** (32 words): Wellington State Park is a public recreation area located on the southwest shore of Newfound Lake in New Hampshire, USA. Elizabeth R. Wellington turned over the land to the state in 1931.
+
+**Why it matters** (20 words): The park features the largest freshwater swimming beach in the New Hampshire state park system and offers activities like hiking.
+
+## White Lake State Park (`nhwhitelake`)
+
+**Story** (36 words): White Lake State Park is a public recreation area in Tamworth, New Hampshire, in the United States. It covers 902.7 acres and surrounds White Lake, which is a typical glacial lake. The park is open year-round.
+
+**Why it matters** (31 words): The park's 72-acre stand of pitch pine trees was designated a National Natural Landmark in 1980. It is accessible by a walking trail that also passes a series of kettle bogs.
+
+## Allaire State Park (`njallaire`)
+
+**Story** (54 words): Allaire State Park is located in Monmouth County, New Jersey, United States, and is part of the New Jersey Coastal Heritage Trail Route. The park is known for its restored 19th century ironworks, Allaire Village, on the park premises, and also hosts the Pine Creek Railroad. The Manasquan River flows eastward through the park.
+
+**Why it matters** (31 words): The park is located in the coastal plain geographic region of New Jersey and is an example of podzolic soils, which are high in iron particle content and are fairly acidic.
+
 ## Allamuchy Mountain State Park (`njallamuchymountai`)
 
 **Story** (48 words): Allamuchy Mountain State Park is located in Allamuchy Township and Byram Township in the Allamuchy Mountain region of New Jersey. The 2,440 acres of mixed oak and hardwood forests and maintained fields of this natural area display various stages of succession and are situated on the Musconetcong River.
@@ -53,40 +89,4 @@
 **Story** (53 words): Kittatinny Valley State Park is located in New Jersey, USA, and features glacial lakes, limestone outcroppings, former railroads, and a small airport. Lake Aeroflex and Gardner's Pond form part of the headwaters of the Pequest River. The park is home to wildlife such as whitetail deer, wild turkeys, songbirds, beavers, muskrats, and squirrels.
 
 **Why it matters** (29 words): The park includes Lake Aeroflex and Gardner's Pond, which form part of the headwaters of the Pequest River. The Sussex Branch Trail also crosses through Allamuchy Mountain State Park.
-
-## Liberty State Park (`njliberty`)
-
-**Story** (45 words): Liberty State Park is a 1,212 acres state park in the U.S. state of New Jersey, located on Upper New York Bay in Jersey City opposite Liberty Island and Ellis Island. The park opened in 1976 and is the largest urban park in the state.
-
-**Why it matters** (27 words): Communipaw Cove is part of the state nature preserve in the park and is one of the few remaining tidal salt marshes along the Hudson River estuary.
-
-## Long Pond Ironworks State Park (`njlongpondironwork`)
-
-**Story** (53 words): Long Pond Ironworks State Park is located in the community of Hewitt, in West Milford, New Jersey, United States, covering an area of 145 acres. The park is known for its old stone walls, furnaces, and other remnants of a once industrious ironworking community that sits next to the swiftly flowing Wanaque River.
-
-**Why it matters** (32 words): The ironworks were founded in 1766 by Peter Hasenclever and produced iron for the Continental Army, the American forces in the War of 1812, and the Union Army during the Civil War.
-
-## Parvin State Park (`njparvin`)
-
-**Story** (53 words): Parvin State Park is a state park located in the southwestern part of New Jersey, situated around Parvin Lake on the edge of the Pine Barrens. In 1796, Lemuel Parvin settled in the area and dammed the Muddy Run stream to create Parvin Lake. The park includes pine forests, hardwood forests, and swamps.
-
-**Why it matters** (28 words): The park is in an area of transition between the Pine Barrens and hardwood forest, making its ecology unusually diverse. The endangered swamp pink grows in the park.
-
-## Pigeon Swamp State Park (`njpigeonswamp`)
-
-**Story** (46 words): Pigeon Swamp State Park is a 1,078-acre New Jersey state park in South Brunswick. It is an undeveloped park featuring open ponds, uplands hardwood forests, and an inner coastal plain lowland deciduous hardwood forest. At one time, it was a major nesting site for passenger pigeons.
-
-**Why it matters** (19 words): The park was declared a National Natural Landmark in December 1976. It is located in the Lawrence Brook watershed.
-
-## Rancocas State Park (`njrancocas`)
-
-**Story** (38 words): Rancocas State Park covers 1,252 acres in Burlington County, New Jersey, United States. Established in 1965, it is located near the confluence of the South and North branches of the Rancocas Creek and an extensive freshwater tidal marsh.
-
-**Why it matters** (16 words): The protected area is overseen and operated by the New Jersey Division of Parks and Forestry.
-
-## Ringwood State Park (`njringwood`)
-
-**Story** (46 words): Ringwood State Park is a 4,444 acres state park in Passaic County in northeastern New Jersey, USA. Located in the heart of the Ramapo Mountains in Ringwood, it contains the historic Ringwood Manor, the Shepherd Lake Recreation Area, and the New Jersey Botanical Garden at Skylands.
-
-**Why it matters** (20 words): Its forests are part of the Northeastern coastal forests ecoregion and provide habitats for various trees, evergreens, shrubs, and wildlife.
 

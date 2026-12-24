@@ -1,25 +1,25 @@
 {
  "verdict": "ok",
  "problems": [],
- "reason": "The texts accurately reflect the information provided in the source document regarding the park's location and its administration within the Missouri state park system.",
+ "reason": "The texts are accurate based on the provided source and are written in a neutral, age-appropriate tone.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Edward \"ted\" and Pat Jones-confluence Point State Park is located in Missouri, USA. It is part of the state parks and state historic sites in Missouri administered by the Division of State Parks of the Missouri Department of Natural Resources.",
- "matters": "It belongs to the Missouri state parks system, which manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.",
+ "story": "Edward \"ted\" and Pat Jones-confluence Point State Park is located in Missouri, USA. It is part of the Missouri state parks system.",
+ "matters": "In the U.S. state of Missouri, state parks are administered by the Division of State Parks of the Missouri Department of Natural Resources.",
  "id": "moedwardtedandp",
  "name": "Edward \"ted\" and Pat Jones-confluence Point State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 1816,
-  "candidatesTokenCount": 51,
-  "totalTokenCount": 1867,
+  "promptTokenCount": 1795,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1840,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1816
+    "tokenCount": 1795
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T03:50:20+00:00"
+ "at": "2026-12-24T08:06:21+00:00"
 }

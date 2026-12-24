@@ -1,5 +1,41 @@
 # REVIEW-38.md
 
+## Lone Pine State Park (`mtlonepine`)
+
+**Story** (48 words): Lone Pine State Park is a day-use state park covering 270 acres on the southwest side of Kalispell, Montana, United States. The original 162 acres were donated in 1941 by Ernest and Hazel White. It includes 7.5 miles of trails for hiking, mountain biking, snowshoeing, and horseback riding.
+
+**Why it matters** (21 words): The Whites stipulated that the land be developed for public use and to teach an appreciation for the benefits of conservation.
+
+## Madison Buffalo Jump State Park (`mtmadisonbuffaloju`)
+
+**Story** (48 words): Madison Buffalo Jump State Park is a Montana state park located in the United States, spanning 638 acres. The park preserves a canyon cliff used by Native Americans as a buffalo jump for approximately 2000 years. Main geographic features remain largely unchanged since the days of the jumps.
+
+**Why it matters** (31 words): Archaeologists have found tons of bison bones buried at the base of the cliffs and uncovered the remains of tipi villages. The buffalo jump was used by numerous Native American tribes.
+
+## Makoshika State Park (`mtmakoshika`)
+
+**Story** (41 words): Makoshika State Park is a nature preserve and public recreation area located in Montana, USA. Covering more than 11,000 acres, it is the largest of Montana's state parks and contains badlands with dinosaur fossils and rock from the Hell Creek Formation.
+
+**Why it matters** (21 words): Turkey vultures, prairie falcons, and golden eagles make their home in the park. Dinosaur fossils discovered here include Triceratops and Thescelosaurus.
+
+## Medicine Rocks State Park (`mtmedicinerocks`)
+
+**Story** (39 words): Medicine Rocks State Park is located in Montana, in the United States, and covers 330 acres. It features sandstone pillars similar to hoodoos, which are 60 to 80 feet high and contain holes, tunnels, and Native American rock art.
+
+**Why it matters** (22 words): The site contains numerous medicinal plants and fossil seashells, and features sandstone formations carved by wind, dirt, sand, and rain over millennia.
+
+## Milltown State Park (`mtmilltown`)
+
+**Story** (29 words): Milltown State Park is located in Montana, USA, at the confluence of the Clark Fork River and the Blackfoot River. Opened in 2018, the state park encompasses 635 acres.
+
+**Why it matters** (19 words): The park opened after the removal of the Milltown Dam and the remediation of the Milltown Reservoir Superfund Site.
+
+## Missouri Headwaters State Park (`mtmissouriheadwate`)
+
+**Story** (44 words): Missouri Headwaters State Park is located in Montana, USA, at the site of the official start of the Missouri River. Occupying 535 acres, the park includes the Three Forks of the Missouri National Historic Landmark, where the Lewis and Clark Expedition camped in 1805.
+
+**Why it matters** (29 words): The park marks the convergence of the Jefferson, Madison, and Gallatin rivers to form the Missouri River. It is associated with the historic exploration route of Lewis and Clark.
+
 ## Pirogue Island State Park (`mtpirogueisland`)
 
 **Story** (35 words): Pirogue Island State Park is a public recreation area on an island in the Yellowstone River, two miles north of Miles City, Montana, USA. The 269-acre state park features 2.8 miles of designated hiking trails.
@@ -53,40 +89,4 @@
 **Story** (40 words): Eno River State Park covers 4,319 acres of Durham and Orange Counties in North Carolina, USA. Together with an adjoining city park, it preserves over 14 miles of the Eno River. It features hiking trails, canoe launches, and historic structures.
 
 **Why it matters** (29 words): Efforts to protect the area started after a reservoir was proposed in the river valley. The state approved the park in 1973 to preserve the river and surrounding lands.
-
-## Gorges State Park (`ncgorges`)
-
-**Story** (40 words): Gorges State Park is a North Carolina state park in Transylvania County, North Carolina in the United States. It is a 7,709-acre state park that stands as a second growth forest and is home to black bear and white-tailed deer.
-
-**Why it matters** (31 words): Along with other conservation lands, it is part of a conservation corridor stretching along the NC/SC state line and provides the principal access to the Horsepasture River on adjoining public lands.
-
-## Hanging Rock State Park (`nchangingrock`)
-
-**Story** (41 words): Hanging Rock State Park is a 9,011-acre North Carolina state park located in Stokes County in the United States. Established in 1936, the park features scenic ridges, waterfalls, and Moore's Knob, which is the highest point in the Sauratown Mountain Range.
-
-**Why it matters** (32 words): Due to its unique location, the park is home to flora more commonly found in the westernmost part of the state, as well as the rare Wehrle's salamander and nesting peregrine falcons.
-
-## Lake James State Park (`nclakejames`)
-
-**Story** (38 words): Lake James State Park is a North Carolina state park located in Burke and McDowell counties, North Carolina in the United States near Nebo, North Carolina. Started in 1987, it covers 3,743 acres and borders 6,510-acre Lake James.
-
-**Why it matters** (20 words): The further conservation, preservation, and protection of the park is formally supported by the Friends of Lake James State Park.
-
-## Lake Phelps State Lake (`nclakephelpsstatel`)
-
-**Story** (24 words): Lake Phelps State Lake is located in North Carolina, USA. Animals recorded near the park location include the black bear and the timber rattlesnake.
-
-**Why it matters** (17 words): The park provides a habitat for various species recorded within about 4.0 km of the park location.
-
-## Lake Waccamaw State Park (`nclakewaccamaw`)
-
-**Story** (34 words): Lake Waccamaw State Park is a North Carolina state park located in Columbus County, United States, near the town of Lake Waccamaw. It covers 2,398-acre along the shores of Lake Waccamaw, a Carolina bay.
-
-**Why it matters** (28 words): The U.S. Geological Survey has interpreted the Carolina Bays as relict thermokarst lakes that formed several thousands of years ago when the climate was colder, drier, and windier.
-
-## Lumber River State Park (`nclumberriver`)
-
-**Story** (50 words): Lumber River State Park is located in North Carolina's Coastal Plain. Established in 1989, it covers 13,659 acres along a 115-mile stretch of the Lumber River. The area provides a habitat for plants and animals such as the American alligator, white-tailed deer, American black bear, beavers, and northern river otters.
-
-**Why it matters** (34 words): The park is along the Lumber River, which is the only blackwater river in North Carolina to be designated as a National Wild and Scenic River by the United States Department of the Interior.
 

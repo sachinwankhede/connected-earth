@@ -1,11 +1,5 @@
 # REVIEW-15.md
 
-## Keaīwa Heiau State Recreation Area (`hikeaiwaheiau`)
-
-**Story** (53 words): Keaīwa Heiau State Recreation Area is located on Oʻahu, Hawaiʻi, at the summit of a hill and neighborhood called ʻAiea Heights. It contains the ruins of a temple erected in the 16th century by Kakuhihewa, the 15th Aliʻi ʻAimoku of Oahu. Visitors can view native ohia lehua and koa trees along the trail.
-
-**Why it matters** (30 words): The site features abundant medicinal herbs that were used by kahuna as an ancient herbal clinic for medicinal healing. Its reputed healing powers still draw visitors who leave temple offerings.
-
 ## Koke'e State Park (`hikokee`)
 
 **Story** (28 words): Koke'e State Park includes 4,345 acres of mountainous terrain in Hawaii, United States. The park features native vegetation, native forest birds, and scenic cliffside views on a plateau.
@@ -89,4 +83,10 @@
 **Story** (31 words): Waiʻanapanapa State Park is a 122-acre state park in Hana, on the island of Maui, in Hawaii. Its natural features include coastal mesic forests, seabird colonies, lava tubes, and anchialine pools.
 
 **Why it matters** (26 words): The anchialine tide pools at the park turn red several times a year due to the arrival of shrimp species like Halocaridina rubra and Metabetaeus lohena.
+
+## Wailoa River State Recreation Area (`hiwailoariver`)
+
+**Story** (43 words): Wailoa River State Recreation Area is a 131.9-acre park in Hilo on Hawaiȩi Island in Hawaii. It was developed as a buffer zone following the devastating 1960 tsunami. The park features the Wailoa River, which flows from Waiākea Pond to the Pacific Ocean.
+
+**Why it matters** (27 words): The 131.9-acre park is administered by the Hawaiȩi Department of Land and Natural Resources and acts as a green belt and buffer zone to absorb future tsunamis.
 

@@ -1,0 +1,22 @@
+{
+ "story": "Saint Joe State Park is located in Missouri, USA. Species found in the park include the Lesser Yellow Lady's Slipper, Elk, and White-tailed deer.",
+ "matters": "The park is administered by the Division of State Parks of the Missouri Department of Natural Resources within the U.S. state of Missouri.",
+ "article": "List of Missouri state parks",
+ "id": "mosaintjoe",
+ "name": "Saint Joe State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1750,
+  "candidatesTokenCount": 71,
+  "totalTokenCount": 1821,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1750
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T08:03:19+00:00"
+}

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information in the source file and are written in a tone appropriate for a children's nature atlas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Rock Creek Park is a large urban park that bisects the Northwest quadrant of Washington, D.C. Created by Act of Congress in 1890, the park comprises 1,754 acres generally along Rock Creek, a tributary of the Potomac River. It is the oldest natural urban park in the National Park System.",
+ "matters": "The parklands follow the course of Rock Creek across the D.C.-Maryland border to connect with Rock Creek Stream Valley Park and Rock Creek Regional Park in Montgomery County.",
+ "id": "xusdc",
+ "name": "Rock Creek Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7481,
+  "candidatesTokenCount": 50,
+  "totalTokenCount": 7531,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7481
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T08:12:52+00:00"
+}
