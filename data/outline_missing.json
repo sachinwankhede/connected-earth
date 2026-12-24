@@ -155,18 +155,6 @@
 },
 "status": "none"
 },
-"metroutpond": {
-"attempts": 6,
-"checkedAt": "2026-12-23T12:06:30.294170+00:00",
-"expiresAt": "2026-12-26T04:06:30.294170+00:00",
-"inputs": {
-"lat": 44.229,
-"lon": -70.8255,
-"name": "Trout Pond",
-"title": "Trout Pond"
-},
-"status": "none"
-},
 "miwhitepinetrail": {
 "attempts": 7,
 "checkedAt": "2026-12-23T12:06:30.294170+00:00",
@@ -224,18 +212,6 @@
 "lon": -71.6775,
 "name": "East Beach",
 "title": "East Beach State Beach"
-},
-"status": "none"
-},
-"riraymond": {
-"attempts": 5,
-"checkedAt": "2026-12-23T12:06:30.294170+00:00",
-"expiresAt": "2026-12-24T20:06:30.294170+00:00",
-"inputs": {
-"lat": 41.9825,
-"lon": -71.6425,
-"name": "Raymond",
-"title": "Raymond"
 },
 "status": "none"
 },
