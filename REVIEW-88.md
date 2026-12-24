@@ -1,5 +1,17 @@
 # REVIEW-88.md
 
+## Platte River sandhill crane migration (central Platte valley) (`xusne`)
+
+**Story** (45 words): The Platte River sandhill crane migration takes place in the central Platte valley in Nebraska, USA. Fossil evidence in the river valley indicates this crane stopover has been active for over 10 million years. Up to 450,000 lesser sandhill cranes migrate through the area annually.
+
+**Why it matters** (29 words): The central Platte River valley is an important stopover for migratory water birds, such as the whooping crane and sandhill crane, in their yearly traversal of the Central Flyway.
+
+## White Mountain National Forest (`xusnh`)
+
+**Story** (48 words): The White Mountain National Forest covers 750,852 acres in the northeastern United States, mostly in New Hampshire with a small part in Maine. Established in 1918, it features over 1,200 miles of hiking trails and is home to wildlife species such as the moose, black bear, and beaver.
+
+**Why it matters** (22 words): It is protected from logging and commercial industries within six designated Federal Wilderness Areas and provides crucial habitats for numerous forest animals.
+
 ## Adirondack Park (`xusny`)
 
 **Story** (47 words): The Adirondack Park is a large area of northeastern New York centered on the Adirondack Mountains. Established in 1892, it is the largest park in the contiguous United States at 6.1 million acres and contains the 46 High Peaks, thousands of lakes and ponds, and old-growth forests.

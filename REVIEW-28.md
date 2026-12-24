@@ -1,11 +1,5 @@
 # REVIEW-28.md
 
-## Rosaryville State Park (`mdrosaryvillesp`)
-
-**Story** (35 words): Rosaryville State Park is a Maryland state park with historical features located in Rosaryville, Prince George's County, Maryland. The park includes the restored Mount Airy Mansion and provides hiking, biking and equestrian trails for day-use.
-
-**Why it matters** (40 words): The State of Maryland purchased Mount Airy in 1973 to add it to Rosaryville State Park. Peter and Esther D. Duvall deeded their property to the Maryland Department of Natural Resources, which established the park on the site in 1976.
-
 ## South Mountain State Park (`mdsouthmountain`)
 
 **Story** (36 words): South Mountain State Park is a Maryland state park running for nearly the entire length of South Mountain through Washington and Frederick counties. Maryland's 40-mile section of the Appalachian Trail traverses the length of the park.
@@ -89,4 +83,10 @@
 **Story** (37 words): Bradbury Mountain State Park is located in Maine, USA, in the town of Pownal, Cumberland County. Created in the 1940s, the park covers 730 acres and features a small hill that offers panoramic views from its summit.
 
 **Why it matters** (28 words): The park provides a public recreation area managed by the Department of Agriculture, Conservation and Forestry, with multi-use trails used for hiking, snowmobiling, horseback riding, and mountain biking.
+
+## Camden Hills State Park (`mecamdenhills`)
+
+**Story** (42 words): Camden Hills State Park is a 5,710-acre public recreation area overlooking Penobscot Bay in the town of Camden, Maine. Developed during the 1930s by the Civilian Conservation Corps, the park features multi-use trails to Mount Battie and the tallest peak, Mount Megunticook.
+
+**Why it matters** (22 words): The park provides trails for hiking, horseback riding, mountain biking, cross-country skiing, snowmobiling, and snowshoeing, and includes ocean access and scenic locales.
 

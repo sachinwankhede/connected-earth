@@ -1,22 +1,22 @@
 {
- "story": "Lake of The Ozarks State Park is located in Missouri, USA. The species recorded in the park include the whitetaileddee, easternchipmun, and groundhog.",
- "matters": "The park is part of the Missouri state parks system in the U.S. state of Missouri, administered by the Division of State Parks.",
- "article": "List of Missouri state parks",
+ "story": "Lake of The Ozarks State Park is the largest state park in Missouri, USA. It features 85 miles of shoreline on the Grand Glaize Arm of the Lake of the Ozarks, along with swimming beaches, trails, and the Ozark Caverns.",
+ "matters": "The park was established in 1934 to convert sub-marginal farm lands to recreational purposes as part of a national project by the National Park Service.",
+ "article": "Lake of the Ozarks State Park",
  "id": "molakeoftheozarks",
  "name": "Lake of The Ozarks State Park",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 1901,
-  "candidatesTokenCount": 72,
-  "totalTokenCount": 1973,
+  "promptTokenCount": 4152,
+  "candidatesTokenCount": 102,
+  "totalTokenCount": 4254,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1901
+    "tokenCount": 4152
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T16:15:48+00:00"
+ "at": "2026-12-24T17:35:29+00:00"
 }

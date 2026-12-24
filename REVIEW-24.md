@@ -1,11 +1,5 @@
 # REVIEW-24.md
 
-## Taylorsville Lake State Park (`kytaylorsvillelake`)
-
-**Story** (34 words): Taylorsville Lake State Park is a public recreation area encompassing more than 1,650 acres in Spencer County, Kentucky. Its major feature is Taylorsville Lake, which extends into parts of Anderson County and Nelson County.
-
-**Why it matters** (26 words): Fishing is the main attraction because Taylorsville Lake is the most heavily stocked lake in the Commonwealth of Kentucky, known for its bluegill, bass, and crappie.
-
 ## Yatesville Lake State Park (`kyyatesvillelake`)
 
 **Story** (39 words): Yatesville Lake State Park in Kentucky occupies a peninsula on Yatesville Lake, an impoundment of Blaine Creek in the eastern part of the commonwealth. The park features an 18-hole golf course, boating, fishing and swimming, campsites, and hiking trails.
@@ -89,4 +83,10 @@
 **Story** (32 words): New Lake D'arbonne State Park is located in Louisiana, USA. Species recorded near the location include americanholly, whiteoak, fragrantsumac, poisonivy, americanbeauty, yellowpassionf, tuftedtitmouse, carolinachicka, northerncardin, coypu, easterngraysqu, americancrow, pinewarbler, carolinawren, and raccoon.
 
 **Why it matters** (16 words): The location supports a variety of species along with sunlight, rainfall, soil, and a decomposer community.
+
+## North Toledo Bend State Park (`lanorthtoledobend`)
+
+**Story** (38 words): North Toledo Bend State Park is over 900 acres in size and located in Louisiana, USA, west of the town of Zwolle. It is one of two Louisiana State Parks located on the shores of Toledo Bend Reservoir.
+
+**Why it matters** (21 words): Boating is especially popular on Toledo Bend, and guests often use a boat launch to fish in the nationally acclaimed reservoir.
 

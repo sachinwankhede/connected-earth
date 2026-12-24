@@ -1,11 +1,5 @@
 # REVIEW-27.md
 
-## Wachusett Mountain State Reservation (`mawachusettmountai`)
-
-**Story** (28 words): Wachusett Mountain State Reservation is a protected area encompassing 3,000 acres around the summit of Mount Wachusett in Massachusetts. Views from the top include Mount Monadnock and Boston.
-
-**Why it matters** (22 words): The section of the Midstate Trail traversing the summit of the mountain is one of the only remaining old-growth forests in Massachusetts.
-
 ## Wells State Park (`mawells`)
 
 **Story** (19 words): Wells State Park is located in Massachusetts, USA. Wikipedia notes entries for Wells State Park in Massachusetts and Michigan.
@@ -89,4 +83,10 @@
 **Story** (30 words): Rocky Gap Sp is located in Maryland, USA. Species recorded within about 1.7 km of the park location include the chestnutoak, hickorypine, floweringdogwo, weymouthpine, whiteoak, canadagoose, mallard, songsparrow, and americanbeaver.
 
 **Why it matters** (17 words): The species are the most often recorded in GBIF within about 1.7 km of the park location.
+
+## Rosaryville State Park (`mdrosaryvillesp`)
+
+**Story** (35 words): Rosaryville State Park is a Maryland state park with historical features located in Rosaryville, Prince George's County, Maryland. The park includes the restored Mount Airy Mansion and provides hiking, biking and equestrian trails for day-use.
+
+**Why it matters** (40 words): The State of Maryland purchased Mount Airy in 1973 to add it to Rosaryville State Park. Peter and Esther D. Duvall deeded their property to the Maryland Department of Natural Resources, which established the park on the site in 1976.
 

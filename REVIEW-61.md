@@ -1,5 +1,17 @@
 # REVIEW-61.md
 
+## Chiricahua National Monument (`uschiricahuanationalmonu`)
+
+**Story** (44 words): Chiricahua National Park is located in the Chiricahua Mountains of southeastern Arizona. Originally established as Chiricahua National Monument on April 18, 1924, it preserves extensive hoodoos, balancing rocks, and the Faraway Ranch. Just over 85% of the park is protected as the Chiricahua Wilderness.
+
+**Why it matters** (36 words): The park preserves the remains of an immense volcanic eruption that shook the region about 27 million years ago. It protects towering rock spires and balanced rocks while featuring ecosystems of meadows, forests, and rock formations.
+
+## C. J. Strike Wildlife Management Area (`uscjstrikewildlifemanage`)
+
+**Story** (25 words): C. J. Strike Wildlife Management Area is located in Idaho, USA. It provides a home for various animals including the pronghorn, mule deer, and coyote.
+
+**Why it matters** (21 words): The area supports diverse wildlife species such as the brown-belted bumble bee and mountain cottontail, which interact within the local ecosystem.
+
 ## Coconino National Forest (`uscoconinonationalforest`)
 
 **Story** (54 words): The Coconino National Forest is a 1.856-million acre United States National Forest located in northern Arizona in the vicinity of Flagstaff. Originally established in 1898, the area was designated a U.S. National Forest on July 2, 1908. It contains diverse landscapes, including deserts, ponderosa pine forests, flatlands, mesas, alpine tundra, and ancient volcanic peaks.
@@ -77,16 +89,4 @@
 **Story** (48 words): Desoto National Wildlife Refuge is located along the banks of the Missouri River in Iowa and Nebraska. Created in 1958, the 8,362-acre refuge preserves an area that would have been otherwise lost to cultivation. Today, the refuge is home to around 30 mammal species and many bird species.
 
 **Why it matters** (27 words): The refuge is a major stopover on the Central Flyway bird migration route, where the population of migratory birds increases substantially in the spring and fall months.
-
-## Devils Tower National Monument (`usdevilstowernationalmon`)
-
-**Story** (43 words): Devils Tower National Monument is located in northeastern Wyoming, USA, and covers an area of 1,347 acres. Established in 1906, it was the first United States national monument. The massive igneous rock formation rises above the Belle Fourche River in the Black Hills.
-
-**Why it matters** (28 words): The monument protects a unique geological feature surrounded by sedimentary rocks and forests that serve as a habitat for various plants and animals like mule deer and pronghorn.
-
-## Dinosaur National Monument (`usdinosaurnationalmonume`)
-
-**Story** (42 words): Dinosaur National Monument covers 210,844 acres in Colorado and Utah, encompassing the river canyons of the Green and Yampa. It was proclaimed a national monument in 1915 to protect its famous Dinosaur Quarry and contains over 800 paleontological sites with dinosaur fossils.
-
-**Why it matters** (27 words): The park preserves a wealth of natural history, including rock layers from the Jurassic Period containing ancient animal remains and sites used by the prehistoric Fremont culture.
 

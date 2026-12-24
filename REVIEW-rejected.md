@@ -116,9 +116,9 @@ Why: The park is home to the oopu alamo o, an endemic Hawaiian species of goby f
 
 ## Ha'ena State Park (`hihaena`) - names not in the research text: Kaua'i
 
-Story: Ha'ena State Park is a state park on the north shore of the Hawaiian island of Kaua'i. The 230-acre park covers 93 ha and is often called the end of the road. It provides access to beaches, trails, and ancient Hawaiian sites including sea caves estimated to be more than 4,000 years old.
+Story: Ha'ena State Park is a state park on the north shore of the Hawaiian island of Kaua'i. Covering 230 acres, it features beaches, trails, and ancient Hawaiian sites including sea caves estimated to be more than 4,000 years old.
 
-Why: The park provides the Kalalau Trail trailhead, which is the only land access to Nā Pali Coast State Park. The area is a destination management example for state parks that are environmentally, culturally, or historically unique.
+Why: The park is a destination management example for state parks that are environmentally, culturally, or historically unique. It provides access to the Kalalau Trail, which is the only land access to Nā Pali Coast State Park.
 
 ## Makena State Park (`himakena`) - matters has 58 characters (the place check needs 80 to 520)
 
@@ -426,11 +426,11 @@ Story: Fort Robinson State Park is a 22,000-acre public recreation and historic 
 
 Why: The park shelters various native species such as the Brown-belted Bumble Bee, which feeds on Hoary vervain, and preserves important historic structures.
 
-## Monadnock State Park (`nhmonadnock`) - matters has 74 characters (the place check needs 80 to 520)
+## Monadnock State Park (`nhmonadnock`) - matters has 68 characters (the place check needs 80 to 520)
 
-Story: Monadnock State Park in Jaffrey, New Hampshire, United States, covers 1,017 acres on and around 3,165-foot Mount Monadnock. In 1987, Mount Monadnock was designated a National Natural Landmark.
+Story: Monadnock State Park in Jaffrey, New Hampshire, United States, is a 1,017-acre state park located on and around 3,165-foot Mount Monadnock. In 1987, Mount Monadnock was designated a National Natural Landmark.
 
-Why: The state park is surrounded by thousands of acres of protected highlands.
+Why: The park is surrounded by thousands of acres of protected highlands.
 
 ## Umbagog National Wildlife Refuge (`nhumbagog`) - story has 70 words (limit 60)
 
@@ -452,7 +452,7 @@ Why: The park supports various species including the black bear and red fox.
 
 ## Hyde Memorial State Park (`nmhydememorial`) - matters has 72 characters (the place check needs 80 to 520)
 
-Story: Hyde Memorial State Park is a state park of New Mexico, United States, located 8 miles northeast of Santa Fe in the Sangre de Cristo Mountains. Summertime activities include hiking and camping, and the park is popular for tubing on the snow-covered hillsides in the winter.
+Story: Hyde Memorial State Park is located in New Mexico, United States, 8 miles northeast of Santa Fe in the Sangre de Cristo Mountains. Summertime activities include hiking and camping, and the park is popular for tubing on the snow-covered hillsides in the winter.
 
 Why: The park was listed on the National Register of Historic Places in 2021.
 
@@ -498,11 +498,11 @@ Story: Harriman State Park is a state park in the U.S. state of New York, locate
 
 Why: The park lies within the Northeastern coastal forests ecoregion. On its northeastern edge, it borders Bear Mountain State Park and a forest reserve, and it partly borders the Sterling Forest reserve to the southwest.
 
-## Moreau Lake State Park (`nymoreaulake`) - matters has 48 characters (the place check needs 80 to 520)
+## Moreau Lake State Park (`nymoreaulake`) - matters has 42 characters (the place check needs 80 to 520)
 
-Story: Moreau Lake State Park is a 6,250-acre state park located in Saratoga County, New York, United States. The state park is situated in the southwest part of the town of Moreau on US 9 off Interstate 87 and features over 20 mi of hiking trails.
+Story: Moreau Lake State Park is a 6,250-acre state park located in Saratoga County, New York, United States, in the southwest part of the town of Moreau. It features over 20 miles of hiking trails.
 
-Why: The state park is located near the Hudson River.
+Why: The park is located near the Hudson River.
 
 ## Schunnemunk State Park (`nyschunnemunk`) - story has 51 characters (the place check needs 120 to 620)
 
@@ -512,15 +512,15 @@ Why: Schunnemunk State Park is located in New York, USA.
 
 ## Buck Creek State Park (`ohbuckcreek`) - matters has 42 words (limit 40)
 
-Story: Buck Creek State Park is a public recreation area in Clark County, Ohio, in the United States, covering 4,016 acres. Its main feature is the C. J. Brown Reservoir, a flood control reservoir created on Buck Creek. The park is located in an area of moraines built as glaciers receded over 12,000 years ago.
+Story: Buck Creek State Park is a 4,016-acre public recreation area in Clark County, Ohio, in the United States. Its main feature is the C. J. Brown Reservoir, built to control flooding in the Ohio River basin. The park is located in an area of moraines built as glaciers receded over 12,000 years ago.
 
-Why: The park provides a natural prairie environment and protects bogs and fens that are home to rare and unusual plant species, including round-leaved sundew. It is also home to the spotted turtle, which is endangered in Ohio, and many migrating waterfowl species.
+Why: The park provides a home for rare and unusual plant species like the round-leaved sundew, the endangered spotted turtle in Ohio, and many migrating waterfowl and rare songbirds. More than 4,000 acres of land are protected here, with ongoing prairie restoration efforts.
 
-## North Santiam River State Park (`ornorthsantiamrive`) - story has 57 characters (the place check needs 120 to 620)
+## North Santiam River State Park (`ornorthsantiamrive`) - matters has 70 characters (the place check needs 80 to 520)
 
-Story: North Santiam River State Park is located in Oregon, USA.
+Story: Detroit Lake State Park is along the northern shore of Detroit Lake in Oregon, United States. The lake is formed by Detroit Dam impounding the North Santiam River in the mountains west of Detroit.
 
-Why: The park is home to species such as the North American beaver and Douglas Fir.
+Why: Ten cities draw their drinking water from the North Santiam watershed.
 
 ## Cook Forest State Park (`pacookforest`) - matters has 43 words (limit 40)
 

@@ -1,5 +1,17 @@
 # REVIEW-74.md
 
+## Brooks Memorial State Park (`wabrooksmemorial`)
+
+**Story** (37 words): Brooks Memorial State Park is located in Washington, USA in the southern Cascade Mountains. Established after the state acquired land between 1944 and 1957, the 682-acre state park features hiking and equestrian trails through ponderosa pine forest.
+
+**Why it matters** (21 words): The park features a ponderosa pine forest along a prong of the Little Klickitat River and provides habitat for wildlife viewing.
+
+## Columbia Hills State Park (`wacolumbiahills`)
+
+**Story** (38 words): Columbia Hills Historical State Park is a Washington public recreation area occupying 3,338 acres on Horsethief Lake, an impoundment of the Columbia River. Created in 2003, it features petroglyph panels saved from inundation by the nearby Dalles Dam.
+
+**Why it matters** (18 words): The public recreation area was formed by the merger of Horsethief Lake State Park and Dalles Mountain Ranch.
+
 ## Deception Pass State Park (`wadeceptionpass`)
 
 **Story** (42 words): Deception Pass State Park is a 3,854-acre state park located in Washington state on nine islands. Established on April 17, 1922, it is one of Washington's oldest state parks. The park includes diverse landscapes such as rocky beaches, wetlands, and old-growth forests.
@@ -77,16 +89,4 @@
 **Story** (47 words): Sucia Island is located in the San Juan Islands, San Juan County, Washington, United States, and is the largest of an archipelago of ten islands. The main island measures 2.259 square kilometers. In 2012, paleontologists discovered a fossilized femur bone from a theropod dinosaur on the shore.
 
 **Why it matters** (29 words): The island is part of Washington State Parks as Sucia Island Marine State Park and contains marine fossils brought to the surface by geologic folding of the Earth's crust.
-
-## Wallace Falls State Park (`wawallacefalls`)
-
-**Story** (31 words): Wallace Falls State Park is located in Washington, USA, along the Wallace River in Snohomish County. It encompasses 1,380 acres and features three waterfalls, three backcountry lakes, and old-growth coniferous forests.
-
-**Why it matters** (19 words): The public recreation area protects old-growth coniferous forests and river habitats on the west side of the Cascade Mountains.
-
-## Cocos Island National Park (`whcocos`)
-
-**Story** (51 words): Cocos Island is a volcanic island in the Pacific Ocean administered by Costa Rica. It has an area of approximately 23.85 square kilometers and has been designated a Costa Rican National Park since 1978. Surrounded by deep waters, the island is known for its populations of hammerhead sharks, rays, and dolphins.
-
-**Why it matters** (34 words): Cocos Island National Park became a UNESCO World Heritage Site due to the unique ecology of the island and its surrounding waters. Scuba divers admire the area for its populations of large marine species.
 

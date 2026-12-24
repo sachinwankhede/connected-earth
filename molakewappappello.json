@@ -1,22 +1,22 @@
 {
- "story": "Lake Wappappello State Park is located in Missouri, USA. The division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.",
- "matters": "In the U.S. state of Missouri both state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.",
- "article": "List of Missouri state parks",
+ "story": "Lake Wappapello State Park is a public recreation area covering 1,854 acres bordering Lake Wappapello in Wayne County, Missouri. The state began leasing land for the state park in 1956.",
+ "matters": "The park provides swimming, fishing, and boating on the lake, alongside two campgrounds and trails for hikers, bikers, backpackers, and equestrians.",
+ "article": "Lake Wappapello State Park",
  "id": "molakewappappello",
  "name": "Lake Wappappello State Park",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 1507,
-  "candidatesTokenCount": 79,
-  "totalTokenCount": 1586,
+  "promptTokenCount": 2693,
+  "candidatesTokenCount": 95,
+  "totalTokenCount": 2788,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1507
+    "tokenCount": 2693
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T16:16:05+00:00"
+ "at": "2026-12-24T17:35:45+00:00"
 }

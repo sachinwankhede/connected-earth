@@ -1,5 +1,17 @@
 # REVIEW-56.md
 
+## Edgar Evins State Park (`tnedgarevins`)
+
+**Story** (30 words): Edgar Evins State Park is a state park in DeKalb County, Tennessee, in the southeastern United States. The park consists of 6,300 acres along the shores of Center Hill Lake.
+
+**Why it matters** (17 words): Most of the park is coated in a second-growth hardwood forest typical of the Eastern Highland Rim.
+
+## Fort Pillow State Historic Park (`tnfortpillow`)
+
+**Story** (46 words): Fort Pillow State Historic Park is located in western Tennessee in Lauderdale County on the Chickasaw Bluffs overlooking the Mississippi River. The 1,642 acre park preserves the American Civil War site of the Battle of Fort Pillow and features historic earthworks, a museum, and interpretive sites.
+
+**Why it matters** (32 words): The earthworks are preserved for their historic and archaeological significance and were added to the National Register of Historic Places in 1973 before being designated as a National Historic Landmark in 1974.
+
 ## Frozen Head State Park (`tnfrozenhead`)
 
 **Story** (36 words): Frozen Head State Park and Natural Area is located in Morgan County, Tennessee, in the southeastern United States. The park consists of approximately 24,000 acres, and its namesake mountain is the highest peak at 3,324 feet.
@@ -26,9 +38,9 @@
 
 ## Nathan Bedford Forrest State Park (`tnnathanbedfordfor`)
 
-**Story** (47 words): Nathan Bedford Forrest State Park is situated on the western shore of the Kentucky Lake impoundment of the Tennessee River in Benton County, Tennessee. Established in 1929, the park consists of 2,587 acres. It features Pilot Knob, which is one of the highest points in West Tennessee.
+**Story** (48 words): Nathan Bedford Forrest State Park covers 2,587 acres of Benton County in Tennessee, USA. Established in 1929, it is situated on the western shore of the Kentucky Lake impoundment of the Tennessee River. The park features Pilot Knob, which is one of the highest points in West Tennessee.
 
-**Why it matters** (28 words): The park encompasses part of the operational area of the 1864 Battle of Johnsonville and features Pilot Knob, which is one of the highest points in West Tennessee.
+**Why it matters** (34 words): The park encompasses part of the operational area of the 184 Battle of Johnsonville from the U.S. Civil War and includes the Tennessee River Folklife Center, which interprets life in the lower Tennessee Valley.
 
 ## Norris Dam State Park (`tnnorrisdam`)
 
@@ -77,16 +89,4 @@
 **Story** (45 words): Tims Ford State Park is a state park in Franklin County, in the U.S. state of Tennessee, covering 3,546 acres on the north shore of Tims Ford Lake. It opened in 1978 with 478 acres and features steep terrain located in the Highland Rim province.
 
 **Why it matters** (31 words): The park takes its name from Tims Ford Lake, which was formed by a hydroelectric dam over the Elk River. It is managed by the Tennessee Department of Environment and Conservation.
-
-## Bastrop State Park (`txbastrop`)
-
-**Story** (33 words): Bastrop State Park is a state park located in Bastrop County, Texas, United States. Established in 1933, it covers 2,054 acres and is notable for its stands of loblolly pines and historic buildings.
-
-**Why it matters** (23 words): The park preserves stands of loblolly pines and is a certified site of the El Camino Real de los Tejas National Historic Trail.
-
-## Big Bend Ranch State Park (`txbigbendranch`)
-
-**Story** (58 words): Big Bend Ranch State Park is located on the Rio Grande in Brewster and Presidio counties, Texas, United States. It is a 311,000-acre state park and the largest state park in Texas, offering a rugged, remote, and scenic wilderness. The area contains Native American rock art sites with a history of indigenous presence dating back thousands of years.
-
-**Why it matters** (26 words): The park shares the Chihuahuan Desert ecosystem with adjacent Big Bend National Park and contains most of the existing populations of the federally threatened Hinckley oak.
 

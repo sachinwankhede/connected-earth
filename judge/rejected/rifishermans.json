@@ -1,28 +1,28 @@
 {
  "verdict": "flag",
  "problems": [
-  "The location of Fisherman's is identified as Marin County, California, while the source file states it is in Rhode Island."
+  "The location is described as being in Marin County, California, while the source file identifies the place as being in Rhode Island."
  ],
- "reason": "The texts provide geographical information that contradicts the primary location data provided in the source file.",
+ "reason": "The texts provide geographical information that contradicts the source file provided for the location.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Marconi, formerly called Fisherman's, is located in Marin County, California, United States, on the northeast shore of Tomales Bay. Inhabitants of an old Native American settlement shipped seafood from here via railroad before the Marconi Wireless Company bought the site in 1913.",
- "matters": "The California State Parks system took over the site in the 1980s and now operates it as the Marconi Conference Center State Historic Park.",
+ "story": "Marconi, formerly called Fisherman's, is located in Marin County, California, United States on the northeast shore of Tomales Bay. In 1913, the Marconi Wireless Company bought this site to establish a transpacific wireless telegraph station. The California State Parks system took over the site in the 1980s.",
+ "matters": "The California State Parks system operates the site as the Marconi Conference Center State Historic Park. The inhabitants of an old Native American settlement called Fisherman's once shipped seafood from here via railroad.",
  "id": "rifishermans",
  "name": "Fisherman's",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 2096,
-  "candidatesTokenCount": 72,
-  "totalTokenCount": 2168,
+  "promptTokenCount": 2114,
+  "candidatesTokenCount": 70,
+  "totalTokenCount": 2184,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 2096
+    "tokenCount": 2114
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T16:35:59+00:00",
- "rejected": "The location of Fisherman's is identified as Marin County, California, while the source file states it is in Rhode Island."
+ "at": "2026-12-24T17:44:51+00:00",
+ "rejected": "The location is described as being in Marin County, California, while the source file identifies the place as being in Rhode Island."
 }

@@ -1,5 +1,17 @@
 # REVIEW-66.md
 
+## Olympic National Park (`usolympicnationalpark`)
+
+**Story** (43 words): Olympic National Park is located in Washington, on the Olympic Peninsula. It features the Pacific coastline, west-side temperate rainforest, alpine areas, and drier east-side forests. A Western redcedar here is believed to be the oldest tree in Washington at over 1,000 years old.
+
+**Why it matters** (30 words): The park preserves a large wilderness containing primeval forest and provides permanent protection for native Roosevelt elk and other indigenous wildlife. It also features three distinct ecosystems and numerous glaciers.
+
+## Oregon Caves National Monument and Preserve (`usoregoncavesnationalmon`)
+
+**Story** (44 words): Oregon Caves National Monument and Preserve is located in southwestern Oregon in the United States. Established in 1909 and expanded in 2014, the park features a solutional marble cave with passages totaling about 15,000 feet in length. Elijah Davidson discovered the cave in 1874.
+
+**Why it matters** (38 words): The cavern has scientific value, containing sections with fossils of national importance that are not on tour routes. It also includes the River Styx, which is the only subterranean river in the National Wild and Scenic Rivers System.
+
 ## Organ Pipe Cactus National Monument (`usorganpipecactusnationa`)
 
 **Story** (45 words): Organ Pipe Cactus National Monument covers 1,340 km2 in southern Arizona, sharing a border with Mexico. It is one of the few places in the United States where the senita and organ pipe cactus grow wild, alongside many other plants native to the Sonoran Desert.
@@ -77,16 +89,4 @@
 **Story** (59 words): Red Rock Lakes National Wildlife Refuge is a remote refuge located in the high elevation of the Centennial Valley in the southwestern region of the U.S. state of Montana. Established in 1935, it covers 65,810.25 acres of high elevation prairie and forested uplands. The refuge is best known as the primary location for saving the trumpeter swan from extinction.
 
 **Why it matters** (34 words): Adjacent to Gallatin National Forest and near Yellowstone National Park, the refuge is an integral part of the Greater Yellowstone Ecosystem. It provides an uncommon wetland environment favored by certain waterfowl and predatory birds.
-
-## Rice Lake National Wildlife Refuge (`usricelakenationalwildli`)
-
-**Story** (52 words): Rice Lake National Wildlife Refuge is located in Aitkin County in east central Minnesota, five miles south of the community of McGregor. Established in 1935, it includes a shallow, 3,600-acre wild rice-producing lake. The refuge is also known for a population of native bigmouth buffalo that migrate to Rice Lake each spring.
-
-**Why it matters** (30 words): It has been designated as a Globally Important Bird Area by the American Bird Conservancy because the lake and its wild rice serve as a food source for migrating waterfowl.
-
-## Rocky Mountain Arsenal National Wildlife Refuge (`usrockymountainarsenalna`)
-
-**Story** (36 words): The Rocky Mountain Arsenal National Wildlife Refuge is located in Colorado, United States. More than 330 species of wildlife inhabit the refuge, including raptors, deer, raccoons, coyotes, white pelicans, black-footed ferrets, black-tailed prairie dogs, and bison.
-
-**Why it matters** (24 words): The refuge is home to more than 330 species of wildlife, and supports conservation efforts for bison and endangered species like the bald eagle.
 

@@ -1,22 +1,23 @@
 {
- "story": "Moreau Lake State Park is a 6,250-acre state park located in Saratoga County, New York, United States. The state park is situated in the southwest part of the town of Moreau on US 9 off Interstate 87 and features over 20 mi of hiking trails.",
- "matters": "The state park is located near the Hudson River.",
+ "story": "Moreau Lake State Park is a 6,250-acre state park located in Saratoga County, New York, United States, in the southwest part of the town of Moreau. It features over 20 miles of hiking trails.",
+ "matters": "The park is located near the Hudson River.",
+ "article": "Moreau Lake State Park",
  "id": "nymoreaulake",
  "name": "Moreau Lake State Park",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 2446,
-  "candidatesTokenCount": 88,
-  "totalTokenCount": 2534,
+  "promptTokenCount": 3301,
+  "candidatesTokenCount": 74,
+  "totalTokenCount": 3375,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 2446
+    "tokenCount": 3301
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-12T06:59:36+00:00",
- "rejected": "matters has 48 characters (the place check needs 80 to 520)"
+ "at": "2026-12-24T17:40:31+00:00",
+ "rejected": "matters has 42 characters (the place check needs 80 to 520)"
 }

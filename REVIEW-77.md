@@ -1,5 +1,17 @@
 # REVIEW-77.md
 
+## Socotra Archipelago (`whsocotra`)
+
+**Story** (50 words): Socotra is a Yemeni island in the Indian Ocean situated between the Gulf of Aden, the Guardafui Channel and the Arabian Sea. The island measures 132 km in length and 42 km across at its widest, and it is unusual in hosting a large number of species that are endemic.
+
+**Why it matters** (24 words): About a third of its plant life is found nowhere else on Earth, and the archipelago lies within the Horn of Africa biodiversity hotspot.
+
+## Tasmanian Wilderness World Heritage Area (`whtasmania`)
+
+**Story** (36 words): The Tasmanian Wilderness World Heritage Area is located in Tasmania, Australia. Covering 15,800 km2, it is one of the largest conservation areas in Australia and one of the last expanses of temperate wilderness in the world.
+
+**Why it matters** (22 words): It is home to unique fauna like the Tasmanian devil and includes extensive temperate rainforests, supporting high plant diversity and ancient species.
+
 ## Tikal National Park (`whtikal`)
 
 **Story** (48 words): Tikal National Park covers 570 square kilometers of tropical forests, savannas, and wetlands in northern Guatemala. Established in 1955 as Guatemala's first protected area, it features ancient Mayan ruins alongside trees like the gigantic kapok tree. Animals such as Geoffroy's spider monkeys, toucans, and ocellated turkeys live there.
@@ -77,16 +89,4 @@
 **Story** (38 words): Big Bay State Park is a state park of Wisconsin, United States, on Madeline Island, the largest of 22 Apostle Islands in Lake Superior. The 2,350-acre park has picturesque sandstone bluffs and caves and a 1.5-mile-long sand beach.
 
 **Why it matters** (25 words): It encloses unique habitat types including lakeside dunes, sphagnum bogs, and old-growth forest. Bald eagles return annually to the park to nest and rear offspring.
-
-## Buckhorn State Park (`wibuckhorn`)
-
-**Story** (32 words): Buckhorn State Park is a 6,990-acre Wisconsin state park southeast of Necedah. It occupies a peninsula on Castle Rock Lake, a reservoir formed at the confluence of the Wisconsin and Yellow rivers.
-
-**Why it matters** (36 words): A portion of the park is preserved as Buckhorn Barrens, part of the Wisconsin State Natural Areas Program. Land purchases made between 1974 and 2009 aim to allow the land to return to a natural state.
-
-## Chippewa Moraine State Recreation Area (`wichippewamoraine`)
-
-**Story** (23 words): Chippewa Moraine State Recreation Area is located in northwestern Chippewa County, Wisconsin, United States. It preserves numerous glacial landforms and is largely undeveloped.
-
-**Why it matters** (29 words): The abundance and quality of its geological features led to its inclusion in the Ice Age National Scientific Reserve. The Ice Age National Scenic Trail passes through the park.
 

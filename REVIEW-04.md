@@ -82,7 +82,7 @@
 
 **Story** (35 words): Lyman Lake State Park is located in Arizona, USA. Dedicated on July 1, 1961, it is Arizona's first recreational State Park. The park features a reservoir on the Little Colorado River consisting of 1,400 acres.
 
-**Why it matters** (29 words): Run-offs from nearby Mount Baldy and Escudilla Mountain feed into the Lyman Lake Reservoir. The warm water reservoir contains largemouth bass, channel catfish, crappie, carp, and a few walleye.
+**Why it matters** (31 words): Run-offs from nearby Mount Baldy and Escudilla Mountain feed into Lyman Lake Reservoir. The lake is a warm water reservoir containing largemouth bass, channel catfish, crappie, carp, and a few walleye.
 
 ## McFarland State Historic Park (`azmcfarlandstatehi`)
 

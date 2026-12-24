@@ -1,11 +1,5 @@
 # REVIEW-18.md
 
-## Eagle Island State Park (`ideagleisland`)
-
-**Story** (30 words): Eagle Island State Park is a public recreation area located in Idaho, USA. It covers 545 acres and is bordered by the north and south channels of the Boise River.
-
-**Why it matters** (20 words): The park provides a natural public recreation area featuring lakes and wetlands on the outskirts of the city of Eagle.
-
 ## Farragut State Park (`idfarragut`)
 
 **Story** (39 words): Farragut State Park is a public recreation area in northern Idaho at the southern tip of Lake Pend Oreille in the Coeur d'Alene Mountains. The 4,000-acre state park was formerly the Farragut Naval Training Station during World War II.
@@ -89,4 +83,10 @@
 **Story** (31 words): Ponderosa State Park is a public recreation area occupying a peninsula in Payette Lake in Idaho, United States. The park covers 1,515 acres and includes a second unit called North Beach.
 
 **Why it matters** (20 words): The park provides a home for wildlife watching and is also the location of the University of Idaho Field Campus.
+
+## Priest Lake State Park (`idpriestlake`)
+
+**Story** (48 words): Priest Lake State Park is a public recreation area in Bonner County, Idaho, United States. It covers 755 acres in the Selkirk Mountains about 30 miles from the Canada–United States border. The state park consists of three units near the southern, eastern and northern shores of Priest Lake.
+
+**Why it matters** (21 words): The park provides a public recreation area consisting of three units near the southern, eastern and northern shores of Priest Lake.
 

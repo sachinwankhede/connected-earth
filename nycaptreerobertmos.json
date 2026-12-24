@@ -1,0 +1,22 @@
+{
+ "story": "Captree State Park is a 340-acre state park located in New York, United States. It is situated on the easternmost end of Jones Beach Island and overlooks the Fire Island Inlet. The park is home to the Captree Fleet.",
+ "matters": "The park provides boating and fishing access to the Atlantic Ocean and Long Island's Great South Bay. Anglers typically target flounder, fluke, and sea bass.",
+ "article": "Captree State Park",
+ "id": "nycaptreerobertmos",
+ "name": "Captree/Robert Moses State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2792,
+  "candidatesTokenCount": 93,
+  "totalTokenCount": 2885,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2792
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T17:39:59+00:00"
+}

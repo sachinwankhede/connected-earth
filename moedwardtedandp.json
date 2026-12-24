@@ -1,22 +1,22 @@
 {
- "story": "Edward \"ted\" and Pat Jones-confluence Point State Park is located in Missouri, USA. It is part of the state parks and state historic sites in Missouri administered by the Division of State Parks of the Missouri Department of Natural Resources.",
- "matters": "The division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry, which together total more than 160,000 acres.",
- "article": "List of Missouri state parks",
+ "story": "Edward \"ted\" and Pat Jones-confluence Point State Park is located on the north side of the Missouri River at its confluence with the Mississippi River in St. Charles County, Missouri. The state park encompasses 1,121 acres of shoreline and bottomland. The Lewis and Clark Expedition began at the confluence in 1804.",
+ "matters": "The park is managed by the Missouri Department of Natural Resources, which plans to restore a natural floodplain reminiscent of what Lewis and Clark might have seen along the lower Missouri River. It is part of the Mississippi Greenway.",
+ "article": "Jones-Confluence Point State Park",
  "id": "moedwardtedandp",
  "name": "Edward \"ted\" and Pat Jones-confluence Point State Park",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 1868,
-  "candidatesTokenCount": 102,
-  "totalTokenCount": 1970,
+  "promptTokenCount": 4100,
+  "candidatesTokenCount": 123,
+  "totalTokenCount": 4223,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1868
+    "tokenCount": 4100
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T16:15:32+00:00"
+ "at": "2026-12-24T17:35:09+00:00"
 }

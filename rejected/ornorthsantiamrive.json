@@ -1,22 +1,23 @@
 {
- "story": "North Santiam River State Park is located in Oregon, USA.",
- "matters": "The park is home to species such as the North American beaver and Douglas Fir.",
+ "story": "Detroit Lake State Park is along the northern shore of Detroit Lake in Oregon, United States. The lake is formed by Detroit Dam impounding the North Santiam River in the mountains west of Detroit.",
+ "matters": "Ten cities draw their drinking water from the North Santiam watershed.",
+ "article": "North Santiam River",
  "id": "ornorthsantiamrive",
  "name": "North Santiam River State Park",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 1679,
-  "candidatesTokenCount": 45,
-  "totalTokenCount": 1724,
+  "promptTokenCount": 3070,
+  "candidatesTokenCount": 68,
+  "totalTokenCount": 3138,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1679
+    "tokenCount": 3070
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-12T15:08:54+00:00",
- "rejected": "story has 57 characters (the place check needs 120 to 620)"
+ "at": "2026-12-24T17:41:04+00:00",
+ "rejected": "matters has 70 characters (the place check needs 80 to 520)"
 }

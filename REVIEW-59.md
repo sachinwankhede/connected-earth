@@ -1,5 +1,17 @@
 # REVIEW-59.md
 
+## Assateague Island National Seashore (`usassateagueislandnation`)
+
+**Story** (48 words): Assateague Island National Seashore is located on the East Coast along the Atlantic Ocean in Maryland and Virginia. It encompasses a 37-mile-long barrier island and 41,346 acres of land and water. The island is shaped by stormy seas and gentle winds along the coast of the Delmarva Peninsula.
+
+**Why it matters** (37 words): Assateague Island is the largest natural barrier island ecosystem in the Middle Atlantic states region that remains predominantly unaffected by human development. The park aims to preserve and protect unique coastal resources and the natural ecosystem conditions.
+
+## Baca National Wildlife Refuge (`usbacanationalwildlifere`)
+
+**Story** (46 words): The Baca National Wildlife Refuge is a 78,697-acre United States National Wildlife Refuge located in southern Colorado in the San Luis Valley. Authorized in 2000 and established in 2003, it consists of rangeland and riparian wetlands with streams like Crestone Creek inhabited by native fish species.
+
+**Why it matters** (35 words): The refuge forms part of a complex of wetlands in the San Luis Valley and is within the Sangre de Cristo National Heritage Area. It provides habitat for native fish, waterfowl, and many bird species.
+
 ## Bald Knob National Wildlife Refuge (`usbaldknobnationalwildli`)
 
 **Story** (44 words): The Bald Knob National Wildlife Refuge is located in White County, Arkansas about two miles south of the town of Bald Knob, covering 15,022 acres. Established in 1993, the wildlife refuge features large numbers of migratory waterfowl and bald eagles during the winter months.
@@ -77,16 +89,4 @@
 **Story** (42 words): Cape Hatteras National Seashore is the first national seashore, stretching over 70 miles of barrier islands from Bodie Island to Ocracoke Island in North Carolina. Congress authorized the park on August 17, 1937, and it was officially established on January 12, 1953.
 
 **Why it matters** (28 words): The islands provide a variety of habitats and serve as a valuable wintering area for migrating waterfowl. The beaches also provide nesting grounds for shorebirds and sea turtles.
-
-## Cape Lookout National Seashore (`uscapelookoutnationalsea`)
-
-**Story** (37 words): Cape Lookout National Seashore preserves a 56-mile long section of the Southern Outer Banks of North Carolina, United States. Three undeveloped barrier islands make up the seashore, which includes Shackleford's wild horses and the Cape Lookout Lighthouse.
-
-**Why it matters** (28 words): The seashore was designated the Carolinian-South Atlantic Biosphere Reserve on June 16, 1986. It is authorized as a national seashore and named a North Carolina Natural Heritage Area.
-
-## Cape May National Wildlife Refuge (`uscapemaynationalwildlif`)
-
-**Story** (53 words): The Cape May National Wildlife Refuge is a protected area on the Cape May Peninsula in Cape May County, New Jersey. Established in January 1989, it has grown to more than 11,000 acres in size. Located in the Middle Atlantic coastal forests ecoregion, the cape provides habitat for large numbers of migratory birds.
-
-**Why it matters** (37 words): Cape May National Wildlife Refuge provides critical habitat to a wide variety of migratory birds and other wildlife. It is part of the National Wildlife Refuge System and managed by the United States Fish and Wildlife Service.
 

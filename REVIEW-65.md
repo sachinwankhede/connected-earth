@@ -1,5 +1,17 @@
 # REVIEW-65.md
 
+## Mark Twain National Forest (`usmarktwainnationalfores`)
+
+**Story** (46 words): Mark Twain National Forest spans 29 counties in the southern half of Missouri and was established on September 11, 1939. President Franklin D. Roosevelt signed it into existence after extensive logging disappeared by the 1920s. It features Greer Spring, the largest spring on National Forest land.
+
+**Why it matters** (31 words): The forest represents 11% of all forested land in Missouri and is mostly within the Ozarks, an ancient landscape featuring large permanent springs, caves, rocky barren glades, and old volcanic mountains.
+
+## Maxwell National Wildlife Refuge (`usmaxwellnationalwildlif`)
+
+**Story** (35 words): The Maxwell National Wildlife Refuge is located in the high central plains of northeastern New Mexico and was established in 1965. Over 350 acres of the refuge are planted with wheat, corn, barley, and alfalfa.
+
+**Why it matters** (21 words): The refuge was established as a feeding and resting area for migratory birds. It provides food for resident and migratory wildlife.
+
 ## Mendocino National Forest (`usmendocinonationalfores`)
 
 **Story** (36 words): The Mendocino National Forest is located in the Coastal Mountain Range in northwestern California and comprises 913,306 acres. It is the only national forest in the state of California without a major paved road entering it.
@@ -77,16 +89,4 @@
 **Story** (52 words): The Ohio River Islands National Wildlife Refuge was established in 1990 and consists of non-contiguous sites on twenty-two islands and four mainland properties along 362 miles of the Ohio River. Primarily located in West Virginia, it also includes sites in Pennsylvania and Kentucky. It contains 3,354 acres of land and underwater habitat.
 
 **Why it matters** (24 words): The refuge protects a unique island ecosystem supporting diverse species of plants and animals, such as the Eastern cottontail, white-tailed deer, and yellow ratsnake.
-
-## Olympic National Park (`usolympicnationalpark`)
-
-**Story** (43 words): Olympic National Park is located in Washington, on the Olympic Peninsula. It features the Pacific coastline, west-side temperate rainforest, alpine areas, and drier east-side forests. A Western redcedar here is believed to be the oldest tree in Washington at over 1,000 years old.
-
-**Why it matters** (30 words): The park preserves a large wilderness containing primeval forest and provides permanent protection for native Roosevelt elk and other indigenous wildlife. It also features three distinct ecosystems and numerous glaciers.
-
-## Oregon Caves National Monument and Preserve (`usoregoncavesnationalmon`)
-
-**Story** (44 words): Oregon Caves National Monument and Preserve is located in southwestern Oregon in the United States. Established in 1909 and expanded in 2014, the park features a solutional marble cave with passages totaling about 15,000 feet in length. Elijah Davidson discovered the cave in 1874.
-
-**Why it matters** (38 words): The cavern has scientific value, containing sections with fossils of national importance that are not on tour routes. It also includes the River Styx, which is the only subterranean river in the National Wild and Scenic Rivers System.
 

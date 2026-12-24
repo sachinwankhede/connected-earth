@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Lake Wappapello State Park is a public recreation area covering 1,854 acres bordering Lake Wappapello in Wayne County, Missouri. The state began leasing land for the state park in 1956.",
+ "matters": "The park provides swimming, fishing, and boating on the lake, alongside two campgrounds and trails for hikers, bikers, backpackers, and equestrians.",
+ "id": "molakewappappello",
+ "name": "Lake Wappappello State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2641,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 2686,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2641
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T17:42:24+00:00"
+}

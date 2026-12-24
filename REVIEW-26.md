@@ -1,11 +1,5 @@
 # REVIEW-26.md
 
-## Connecticut River Greenway State Park (`maconnecticutriver`)
-
-**Story** (46 words): Connecticut River Greenway State Park consists of separate state land holdings along the Connecticut River in the Pioneer Valley of western Massachusetts. Most of the parcels were acquired over a period of 20 years beginning around 1986. The state park includes 12 miles of protected shoreline.
-
-**Why it matters** (35 words): The state park includes critical wildlife and plant habitat and is intertwined with other protected land including farmland under state-held agricultural preservation restrictions, municipal and conservation land trust holdings, and state and national wildlife refuges.
-
 ## Cutler Park Reservation (`macutlerparkreserv`)
 
 **Story** (38 words): Cutler Park Reservation is a state-owned nature preserve and public recreation area in Needham, Massachusetts. Covering 772 acres, the state park features the largest remaining freshwater marsh on the middle Charles River and over 100 species of birds.
@@ -89,4 +83,10 @@
 **Story** (26 words): Taconic Trail State Park is located in Massachusetts, USA. It is home to many species such as the American black bear, Red Spruce, and Eastern hemlock.
 
 **Why it matters** (22 words): The park provides a natural habitat recorded in the region for wildlife like the white-footed mouse, Eastern chipmunk, and various bird species.
+
+## Wachusett Mountain State Reservation (`mawachusettmountai`)
+
+**Story** (28 words): Wachusett Mountain State Reservation is a protected area encompassing 3,000 acres around the summit of Mount Wachusett in Massachusetts. Views from the top include Mount Monadnock and Boston.
+
+**Why it matters** (22 words): The section of the Midstate Trail traversing the summit of the mountain is one of the only remaining old-growth forests in Massachusetts.
 

@@ -1,25 +1,25 @@
 {
  "verdict": "ok",
  "problems": [],
- "reason": "The texts accurately reflect the information provided in the source material and are written in an appropriate tone for children.",
+ "reason": "The texts are accurate to the source material and written in a tone appropriate for children.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Fort Robinson State Park is a 22,000-acre public recreation and historic preservation area located in the Pine Ridge region of northwest Nebraska. It includes a former U.S. Army fort established in the nineteenth century. Wildlife living near the park includes the Pronghorn and the Little Brown Bat.",
- "matters": "The park preserves historic buildings and sites from its military past, such as the guardhouse and the post cemetery. It also houses the Trailside Museum of Natural History.",
+ "story": "Fort Robinson State Park is located in the Pine Ridge region of northwest Nebraska. It covers 22,000 acres and was established in 1956.",
+ "matters": "The fort was declared a National Historic Landmark in 1960 and is part of the Fort Robinson and Red Cloud Agency historic district.",
  "id": "nefortrobinson",
  "name": "Fort Robinson State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 3692,
-  "candidatesTokenCount": 45,
-  "totalTokenCount": 3737,
+  "promptTokenCount": 4280,
+  "candidatesTokenCount": 41,
+  "totalTokenCount": 4321,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 3692
+    "tokenCount": 4280
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T16:34:07+00:00"
+ "at": "2026-12-24T17:44:01+00:00"
 }

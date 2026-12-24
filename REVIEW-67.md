@@ -1,5 +1,17 @@
 # REVIEW-67.md
 
+## Rice Lake National Wildlife Refuge (`usricelakenationalwildli`)
+
+**Story** (52 words): Rice Lake National Wildlife Refuge is located in Aitkin County in east central Minnesota, five miles south of the community of McGregor. Established in 1935, it includes a shallow, 3,600-acre wild rice-producing lake. The refuge is also known for a population of native bigmouth buffalo that migrate to Rice Lake each spring.
+
+**Why it matters** (30 words): It has been designated as a Globally Important Bird Area by the American Bird Conservancy because the lake and its wild rice serve as a food source for migrating waterfowl.
+
+## Rocky Mountain Arsenal National Wildlife Refuge (`usrockymountainarsenalna`)
+
+**Story** (36 words): The Rocky Mountain Arsenal National Wildlife Refuge is located in Colorado, United States. More than 330 species of wildlife inhabit the refuge, including raptors, deer, raccoons, coyotes, white pelicans, black-footed ferrets, black-tailed prairie dogs, and bison.
+
+**Why it matters** (24 words): The refuge is home to more than 330 species of wildlife, and supports conservation efforts for bison and endangered species like the bald eagle.
+
 ## Routt National Forest (`usrouttnationalforest`)
 
 **Story** (39 words): Routt National Forest is located in northwestern Colorado and was established in 1905 by President Theodore Roosevelt. The forest is named after John Routt, the first Governor of Colorado, and contains seven wilderness areas entirely or partially within it.
@@ -77,16 +89,4 @@
 **Story** (58 words): Shawnee National Forest is a United States National Forest located in the Shawnee Hills of Southern Illinois, United States. It consists of approximately 498,615 acres of federally managed lands and is the single largest publicly owned body of land in Illinois. President Franklin D. Roosevelt declared these purchase units to be the Shawnee National Forest in September 1939.
 
 **Why it matters** (32 words): The forest is home to many hardwood trees and other plant and animal species characteristic of the region. Its 2006 Forest Plan is designed to maintain and enhance the forest's unique biodiversity.
-
-## Sheldon National Wildlife Refuge (`ussheldonnationalwildlif`)
-
-**Story** (44 words): The Sheldon National Wildlife Refuge is a 573,504-acre national wildlife refuge on the northern border of the U.S. state of Nevada, with a very small part extending northward into Oregon. Established in 1931, it features volcanic terrain and hosts free-range fauna including the pronghorn.
-
-**Why it matters** (34 words): The refuge protects a rare intact sagebrush steppe ecosystem in the Great Basin. It was originally set aside to provide a habitat for the pronghorn and to serve as an inviolate migratory bird sanctuary.
-
-## Sherburne National Wildlife Refuge (`ussherburnenationalwildl`)
-
-**Story** (53 words): Sherburne National Wildlife Refuge is a National Wildlife Refuge of the United States in Sherburne County, Minnesota. The 30,700-acre refuge protects mixed habitat types including oak savanna, Big Woods, and wetlands. Over 230 species of birds, 58 species of mammals, and 25 species of reptiles and amphibians have been recorded in the refuge.
-
-**Why it matters** (29 words): The mixture of habitats and abundance of water bodies produced a large and diverse wildlife population. The area protects mixed habitat types including oak savanna, Big Woods, and wetlands.
 

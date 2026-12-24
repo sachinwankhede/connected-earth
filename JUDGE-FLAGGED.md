@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1218 passed, 95 flagged. Read only these; the judge flags or passes and never edits.
+1224 passed, 91 flagged. Read only these; the judge flags or passes and never edits.
 
 ## De Gray State Park (`ardegray`)
 
@@ -472,16 +472,6 @@ Story: Scenic State Park is a Minnesota state park near Bigfork in Itasca County
 
 Why: The park surrounds Sandwick Lake and Coon Lake, and also includes portions of Lake of the Isles, Tell Lake, Cedar Lake, and Pine Lake.
 
-## Edward "ted" and Pat Jones-confluence Point State Park (`moedwardtedandp`)
-
-Problems: near-duplicate of the draft for motablerock
-
-Judge: The texts accurately reflect the information provided in the source text regarding the park's administration and the scope of the Missouri state park system. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Edward "ted" and Pat Jones-confluence Point State Park is located in Missouri, USA. It is part of the state parks and state historic sites in Missouri administered by the Division of State Parks of the Missouri Department of Natural Resources.
-
-Why: The division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry, which together total more than 160,000 acres.
-
 ## Grand Gulf State Park (`mograndgulf`)
 
 Problems: near-duplicate of the draft for mobabler
@@ -491,36 +481,6 @@ Judge: The provided texts accurately reflect the information found in the source
 Story: Grand Gulf State Park is located in Missouri, USA. In the U.S. state of Missouri both state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
 Why: The division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
-
-## Lake of The Ozarks State Park (`molakeoftheozarks`)
-
-Problems: The species names 'whitetaileddee', 'easternchipmun', and 'groundhog' are truncated or informal versions of the scientific data provided.
-
-Judge: The species names used in the story are poorly formatted and appear to be truncated, which is unsuited for a nature atlas intended for children. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Lake of The Ozarks State Park is located in Missouri, USA. The species recorded in the park include the whitetaileddee, easternchipmun, and groundhog.
-
-Why: The park is part of the Missouri state parks system in the U.S. state of Missouri, administered by the Division of State Parks.
-
-## Lake Wappappello State Park (`molakewappappello`)
-
-Problems: near-duplicate of the draft for mobabler
-
-Judge: The provided texts accurately reflect the information found in the source text regarding the location and administrative management of the park. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Lake Wappappello State Park is located in Missouri, USA. The division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
-
-Why: In the U.S. state of Missouri both state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
-
-## Table Rock State Park (`motablerock`)
-
-Problems: near-duplicate of the draft for mobabler
-
-Judge: The texts accurately reflect the information provided in the source text and are written in a neutral, age-appropriate tone. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Table Rock State Park is located in Missouri, USA. In the U.S. state of Missouri, state parks are administered by the Division of State Parks of the Missouri Department of Natural Resources.
-
-Why: The division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry, which together total more than 160,000 acres.
 
 ## Legion Lake State Park (`mslegionlake`)
 
@@ -532,13 +492,23 @@ Story: Legion State Park is located in Mississippi, USA, on the north edge of th
 
 Why: The park is managed by the Mississippi Department of Wildlife, Fisheries and Parks and entered the National Register of Historic Places in 1998 as Legion State Park Historic District.
 
+## Smith River State Park (`mtsmithriver`)
+
+Problems: The text states it is the only river in the state of Montana where a permit is required to boat or float.
+
+Judge: The source text says it is the only river in Montana where a permit is required to boat or float, but this is presented as a fact about the river's management rather than a claim that could be verified as universally true for all rivers in the state, and the source text only confirms this for the Smith River without explicitly stating no other river in Montana has such a requirement. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Smith River State Park is located in Montana, in the United States. The 110-mile-long Smith River begins southwest of White Sulphur Springs and reaches a confluence with the Missouri River at Ulm. The protected river corridor features spectacular mountain scenery.
+
+Why: The river is managed under a wild trout fishery management plan, stocking only native fish as needed. It is the only river in the state of Montana where a permit is required to boat or float.
+
 ## Fort Abraham Lincoln State Park (`ndfortabrahamlinco`)
 
-Problems: President Theodore Roosevelt signed the deed to the original fort's land over to the state as Fort Abraham Lincoln State Park in 1907.
+Problems: The claim that President Theodore Roosevelt signed the deed to the original fort's land over to the state in 1907 is not supported by the source text.
 
-Judge: The source text states that the fort was abandoned in 1891 and disassembled by 1892, and that the park was established in 1907, but it does not support the claim that Theodore Roosevelt signed the deed to the original fort's land over to the state. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The source text states that the fort was abandoned in 1891 and disassembled by local residents, and that the land was signed over to the state in 1907, but it does not attribute this action to President Theodore Roosevelt. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Fort Abraham Lincoln State Park is located in North Dakota, United States. The state park is home to the replica Mandan On-A-Slant Indian Village and reconstructed military buildings including the Custer House.
+Story: Fort Abraham Lincoln State Park is a North Dakota state park located 7 miles south of Mandan, United States. The park is home to the replica Mandan On-A-Slant Indian Village and reconstructed military buildings including the Custer House.
 
 Why: President Theodore Roosevelt signed the deed to the original fort's land over to the state as Fort Abraham Lincoln State Park in 1907.
 
@@ -604,13 +574,13 @@ Why: It shelters various recorded species including the American Robin, which ea
 
 ## Fisherman's (`rifishermans`)
 
-Problems: The location of Fisherman's is identified as Marin County, California, while the source file states it is in Rhode Island.
+Problems: The location is described as being in Marin County, California, while the source file identifies the place as being in Rhode Island.
 
-Judge: The texts provide geographical information that contradicts the primary location data provided in the source file. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The texts provide geographical information that contradicts the source file provided for the location. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Marconi, formerly called Fisherman's, is located in Marin County, California, United States, on the northeast shore of Tomales Bay. Inhabitants of an old Native American settlement shipped seafood from here via railroad before the Marconi Wireless Company bought the site in 1913.
+Story: Marconi, formerly called Fisherman's, is located in Marin County, California, United States on the northeast shore of Tomales Bay. In 1913, the Marconi Wireless Company bought this site to establish a transpacific wireless telegraph station. The California State Parks system took over the site in the 1980s.
 
-Why: The California State Parks system took over the site in the 1980s and now operates it as the Marconi Conference Center State Historic Park.
+Why: The California State Parks system operates the site as the Marconi Conference Center State Historic Park. The inhabitants of an old Native American settlement called Fisherman's once shipped seafood from here via railroad.
 
 ## Raymond (`riraymond`)
 
@@ -631,6 +601,16 @@ Judge: The source text contains graphic descriptions of a massacre and slaughter
 Story: Fort Pillow State Historic Park is located in western Tennessee in Lauderdale County on the Chickasaw Bluffs overlooking the Mississippi River. The 1,642 acre park preserves the American Civil War site of the Battle of Fort Pillow and features historic earthworks, a museum, and interpretive sites.
 
 Why: The earthworks are preserved for their historic and archaeological significance and were added to the National Register of Historic Places in 1973 before being designated as a National Historic Landmark in 1974.
+
+## Nathan Bedford Forrest State Park (`tnnathanbedfordfor`)
+
+Problems: The text mentions the '184 Battle of Johnsonville' instead of the '1864 Battle of Johnsonville'.
+
+Judge: The date of the battle is incorrectly stated as 184 instead of 1864, which is a factual error. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Nathan Bedford Forrest State Park covers 2,587 acres of Benton County in Tennessee, USA. Established in 1929, it is situated on the western shore of the Kentucky Lake impoundment of the Tennessee River. The park features Pilot Knob, which is one of the highest points in West Tennessee.
+
+Why: The park encompasses part of the operational area of the 184 Battle of Johnsonville from the U.S. Civil War and includes the Tennessee River Folklife Center, which interprets life in the lower Tennessee Valley.
 
 ## Pickett (`tnpickett`)
 
@@ -712,16 +692,6 @@ Story: Jordan River OHV/ Modelport State Park is located in Utah, USA. It is hom
 
 Why: The park shelters various animals and plants that interact within the local ecosystem, including the Red fox which preys on the Mallard and North American beaver.
 
-## Starvation State Park (`utstarvation`)
-
-Problems: The STORY text refers to the park as 'Starvation State Park' while the SOURCE TEXT states it was renamed 'Fred Hayes State Park at Starvation' in 2019.
-
-Judge: The name of the park is outdated in the provided text, which contradicts the official name change documented in the source. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Fred Hayes State Park at Starvation is a state park in Duchesne County, Utah, United States, featuring the Starvation Reservoir. Established in 1972, the park features a marina and a scenic high-desert landscape. Animals such as the North American beaver and Gray fox live in the region.
-
-Why: The reservoir is fed by the Strawberry River in the Uinta Basin, and is part of the Central Utah Project – Bonneville Unit.
-
 ## Button Bay State Park (`vtbuttonbay`)
 
 Problems: The text states the Button Point Natural Area is a 14-acre site, but the story claims it is an 8-acre peninsula.
@@ -731,16 +701,6 @@ Judge: The story incorrectly describes the size of the Button Point Natural Area
 Story: Button Bay State Park is a 253-acre state park located in Ferrisburgh, Vermont, United States, on the shore of Button Bay on Lake Champlain. It includes the Button Point Natural Area, which features an 8-acre peninsula with a mature forest stand and Button Island.
 
 Why: The park includes the Button Point Natural Area and provides habitat for wildlife watching, with species such as the Black-capped Chickadee, Mallard, and White Oak recorded nearby.
-
-## Columbia Hills State Park (`wacolumbiahills`)
-
-Problems: The text refers to the park as 'Columbia Hills State Park' while the source identifies it as 'Columbia Hills Historical State Park'.
-
-Judge: The name of the park is incomplete compared to the official name provided in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Columbia Hills State Park is a Washington public recreation area occupying 3,338 acres on Horsethief Lake, an impoundment of the Columbia River. Created in 2003 with the merger of Horsethief Lake State Park and Dalles Mountain Ranch, it features installed petroglyph panels saved from the nearby Dalles Dam.
-
-Why: The park provides a public space in Klickitat County for camping, boating, hiking, and viewing saved petroglyph panels.
 
 ## Laponian Area (`whlaponia`)
 

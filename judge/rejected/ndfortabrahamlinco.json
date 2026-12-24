@@ -1,28 +1,28 @@
 {
  "verdict": "flag",
  "problems": [
-  "President Theodore Roosevelt signed the deed to the original fort's land over to the state as Fort Abraham Lincoln State Park in 1907."
+  "The claim that President Theodore Roosevelt signed the deed to the original fort's land over to the state in 1907 is not supported by the source text."
  ],
- "reason": "The source text states that the fort was abandoned in 1891 and disassembled by 1892, and that the park was established in 1907, but it does not support the claim that Theodore Roosevelt signed the deed to the original fort's land over to the state.",
+ "reason": "The source text states that the fort was abandoned in 1891 and disassembled by local residents, and that the land was signed over to the state in 1907, but it does not attribute this action to President Theodore Roosevelt.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Fort Abraham Lincoln State Park is located in North Dakota, United States. The state park is home to the replica Mandan On-A-Slant Indian Village and reconstructed military buildings including the Custer House.",
+ "story": "Fort Abraham Lincoln State Park is a North Dakota state park located 7 miles south of Mandan, United States. The park is home to the replica Mandan On-A-Slant Indian Village and reconstructed military buildings including the Custer House.",
  "matters": "President Theodore Roosevelt signed the deed to the original fort's land over to the state as Fort Abraham Lincoln State Park in 1907.",
  "id": "ndfortabrahamlinco",
  "name": "Fort Abraham Lincoln State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 4148,
-  "candidatesTokenCount": 122,
-  "totalTokenCount": 4270,
+  "promptTokenCount": 4938,
+  "candidatesTokenCount": 114,
+  "totalTokenCount": 5052,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 4148
+    "tokenCount": 4938
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T16:33:51+00:00",
- "rejected": "President Theodore Roosevelt signed the deed to the original fort's land over to the state as Fort Abraham Lincoln State Park in 1907."
+ "at": "2026-12-24T17:43:45+00:00",
+ "rejected": "The claim that President Theodore Roosevelt signed the deed to the original fort's land over to the state in 1907 is not supported by the source text."
 }

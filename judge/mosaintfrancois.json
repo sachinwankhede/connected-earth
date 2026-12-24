@@ -1,25 +1,25 @@
 {
  "verdict": "ok",
  "problems": [],
- "reason": "The texts accurately reflect the information provided in the source text regarding the administration and statistics of the Missouri state park system.",
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Saint Francois State Park is located in Missouri, USA. In Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources. As of 2026 the division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.",
- "matters": "The parks system in Missouri includes approximately 3,500 campsites, 194 cabins, and 1,000 miles of trails, including the longest developed rails-to-trail project in the nation.",
+ "story": "St. Francois State Park is a public recreation area occupying 2,735 acres in Missouri, USA, five miles north of Bonne Terre in St. Francois County. It features a campground, trails for hiking and horseback riding, and fishing on the Big River. The 49-acre Coonville Creek Natural Area is found within the park's boundaries.",
+ "matters": "The state park features fishing on the Big River and contains the Coonville Creek Natural Area, which is made up of Coonville Creek and its narrow valley.",
  "id": "mosaintfrancois",
  "name": "Saint Francois State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 2121,
-  "candidatesTokenCount": 48,
-  "totalTokenCount": 2169,
+  "promptTokenCount": 1995,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2041,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 2121
+    "tokenCount": 1995
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T16:33:04+00:00"
+ "at": "2026-12-24T17:42:41+00:00"
 }

@@ -38,9 +38,9 @@
 
 ## Beaver Lake State Park (`ndbeaverlake`)
 
-**Story** (42 words): Beaver Lake State Park is located in Logan County, North Dakota, occupying 273 acres of land on the western shore of Beaver Lake. Local residents promoted its creation in 1929 to honor early settlers, and dedication ceremonies took place in July 1932.
+**Story** (55 words): Beaver Lake State Park is located in Logan County, North Dakota. The state park occupies 273 acres of land on the western shore of 968-acre Beaver Lake. Local residents promoted the creation of the park to honor early settlers who lived on the shores of Beaver Lake, with dedication ceremonies taking place in July 1932.
 
-**Why it matters** (24 words): The state park honors the early settlers who lived on the shores of Beaver Lake and was created through the encouragement of local residents.
+**Why it matters** (28 words): The park honors the early settlers who lived on the shores of Beaver Lake. Laborers with the Works Progress Administration worked in the park in 1935 and 1936.
 
 ## Cross Ranch State Park (`ndcrossranch`)
 
@@ -50,7 +50,7 @@
 
 ## Fort Abraham Lincoln State Park (`ndfortabrahamlinco`)
 
-**Story** (32 words): Fort Abraham Lincoln State Park is located in North Dakota, United States. The state park is home to the replica Mandan On-A-Slant Indian Village and reconstructed military buildings including the Custer House.
+**Story** (38 words): Fort Abraham Lincoln State Park is a North Dakota state park located 7 miles south of Mandan, United States. The park is home to the replica Mandan On-A-Slant Indian Village and reconstructed military buildings including the Custer House.
 
 **Why it matters** (23 words): President Theodore Roosevelt signed the deed to the original fort's land over to the state as Fort Abraham Lincoln State Park in 1907.
 

@@ -1,11 +1,5 @@
 # REVIEW-34.md
 
-## Finger Lakes State Park (`mofingerlakes`)
-
-**Story** (59 words): Finger Lakes State Park is an unusual public recreation area in Boone County near the city of Columbia, Missouri, because the site was reclaimed after having been strip mined for coal. It consists of 1,138 acres and is adjacent to the Rocky Fork Lakes Conservation Area. The park features many hills and gullies crossed by trails for off-road vehicles.
-
-**Why it matters** (31 words): The park is one of two state parks in Missouri used for off-road vehicles. Its history is connected to mining, and it demonstrates the conversion of strip-mined land to recreational use.
-
 ## George Washington Carver National Monument (`mogeorgewashington`)
 
 **Story** (43 words): George Washington Carver National Monument is located in Newton County, Missouri, United States. Founded on July 14, 1943, by Franklin Delano Roosevelt, the 240-acre park preserves the boyhood home of George Washington Carver. His boyhood home consists of rolling hills, woodlands, and prairies.
@@ -62,15 +56,15 @@
 
 ## Lake of The Ozarks State Park (`molakeoftheozarks`)
 
-**Story** (23 words): Lake of The Ozarks State Park is located in Missouri, USA. The species recorded in the park include the whitetaileddee, easternchipmun, and groundhog.
+**Story** (40 words): Lake of The Ozarks State Park is the largest state park in Missouri, USA. It features 85 miles of shoreline on the Grand Glaize Arm of the Lake of the Ozarks, along with swimming beaches, trails, and the Ozark Caverns.
 
-**Why it matters** (23 words): The park is part of the Missouri state parks system in the U.S. state of Missouri, administered by the Division of State Parks.
+**Why it matters** (25 words): The park was established in 1934 to convert sub-marginal farm lands to recreational purposes as part of a national project by the National Park Service.
 
 ## Lake Wappappello State Park (`molakewappappello`)
 
-**Story** (28 words): Lake Wappappello State Park is located in Missouri, USA. The division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
+**Story** (30 words): Lake Wappapello State Park is a public recreation area covering 1,854 acres bordering Lake Wappapello in Wayne County, Missouri. The state began leasing land for the state park in 1956.
 
-**Why it matters** (28 words): In the U.S. state of Missouri both state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.
+**Why it matters** (21 words): The park provides swimming, fishing, and boating on the lake, alongside two campgrounds and trails for hikers, bikers, backpackers, and equestrians.
 
 ## Lewis and Clark State Park (`molewisandclark`)
 
@@ -89,4 +83,10 @@
 **Story** (37 words): Meramec State Park is a public recreation area located near Sullivan, Missouri, along the Meramec River. Acquired by the state in 1927, the park features diverse ecosystems such as hardwood forests and glades, alongside over 40 caves.
 
 **Why it matters** (33 words): The park borders the Meramec Conservation Area. It was once threatened by a dam project that would have permanently flooded much of the area and imperiled many species, including the endangered Indiana bat.
+
+## Middle Mississippi River National Wildlife Refuge (`momiddlemississippi`)
+
+**Story** (38 words): The Middle Mississippi River National Wildlife Refuge is located on the Mississippi River downstream from St. Louis, Missouri, and was established in May 2000. It consists of three parcels of Mississippi River bottomland, nearly all of it wetland.
+
+**Why it matters** (30 words): This refuge was created in response to the Great Flood of 1993, and the Fish and Wildlife Service plans to slowly return the parcels to the status of semi-natural bottomlands.
 

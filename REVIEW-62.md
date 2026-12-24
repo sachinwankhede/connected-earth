@@ -1,5 +1,17 @@
 # REVIEW-62.md
 
+## Devils Tower National Monument (`usdevilstowernationalmon`)
+
+**Story** (43 words): Devils Tower National Monument is located in northeastern Wyoming, USA, and covers an area of 1,347 acres. Established in 1906, it was the first United States national monument. The massive igneous rock formation rises above the Belle Fourche River in the Black Hills.
+
+**Why it matters** (28 words): The monument protects a unique geological feature surrounded by sedimentary rocks and forests that serve as a habitat for various plants and animals like mule deer and pronghorn.
+
+## Dinosaur National Monument (`usdinosaurnationalmonume`)
+
+**Story** (42 words): Dinosaur National Monument covers 210,844 acres in Colorado and Utah, encompassing the river canyons of the Green and Yampa. It was proclaimed a national monument in 1915 to protect its famous Dinosaur Quarry and contains over 800 paleontological sites with dinosaur fossils.
+
+**Why it matters** (27 words): The park preserves a wealth of natural history, including rock layers from the Jurassic Period containing ancient animal remains and sites used by the prehistoric Fremont culture.
+
 ## Dixie National Forest (`usdixienationalforest`)
 
 **Story** (39 words): Dixie National Forest covers almost two million acres and stretches for about 170 miles across southern Utah. Established on September 25, 1905, it is the largest national forest in Utah and features high altitude forests, plateaus, and colorful canyons.
@@ -77,16 +89,4 @@
 **Story** (43 words): The George Washington Memorial Parkway is a 25-mile-long limited-access parkway located in the District of Columbia, Maryland, and Virginia, United States. Maintained by the National Park Service, it runs along the south bank of the Potomac River from Mount Vernon to McLean, Virginia.
 
 **Why it matters** (27 words): The parkway connects to the Potomac Palisades and serves as an extension of the District of Columbia park system, protecting natural and historic areas along the river.
-
-## George Washington National Forest (`usgeorgewashingtonnation`)
-
-**Story** (49 words): George Washington National Forest was established on May 16, 1918, as the Shenandoah National Forest and was renamed on June 28, 1932. It is located in Virginia, West Virginia, USA, in the Appalachian Mountains. The black bear, white-tailed deer, bobcat, bald eagles, weasel, otter, and marten inhabit the forests.
-
-**Why it matters** (39 words): The mountainous terrain supports a variety of plant life, including over 50 species of trees and over 2,000 species of shrubs and herbaceous plants. The forests contain old-growth forests representing all of the major forest communities found within them.
-
-## Gifford Pinchot National Forest (`usgiffordpinchotnational`)
-
-**Story** (41 words): Gifford Pinchot National Forest is located in southern Washington, extending 116 km along the western slopes of the Cascade Range. It includes broad old-growth forests, high mountain meadows, several glaciers, and numerous volcanic peaks, with an area of 1.32 million acres.
-
-**Why it matters** (36 words): The forest is the native habitat for several threatened species, including the spotted owl, bull trout, chinook salmon, coho salmon, and steelhead. It is also home to large predators such as black bears and mountain lions.
 

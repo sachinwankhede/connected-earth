@@ -78,15 +78,15 @@
 
 **Why it matters** (29 words): The park lies within the Northeastern coastal forests ecoregion and features the Trailside Museums and Zoo, which is home to a wide variety of local injured or rehabilitating animals.
 
+## Captree/Robert Moses State Park (`nycaptreerobertmos`)
+
+**Story** (39 words): Captree State Park is a 340-acre state park located in New York, United States. It is situated on the easternmost end of Jones Beach Island and overlooks the Fire Island Inlet. The park is home to the Captree Fleet.
+
+**Why it matters** (25 words): The park provides boating and fishing access to the Atlantic Ocean and Long Island's Great South Bay. Anglers typically target flounder, fluke, and sea bass.
+
 ## Clarence Fahnestock Memorial State Park (`nyclarencefahnesto`)
 
 **Story** (44 words): Clarence Fahnestock Memorial State Park is a state park located in Putnam and Dutchess counties, New York. Created in 1929 through a donation by Dr. Ernest Fahnestock, the park covers 15,638 acres. It features hiking trails, a beach on Canopus Lake, and fishing ponds.
 
 **Why it matters** (25 words): The park's forests form part of the Northeastern coastal forests ecoregion. During the winter season, part of the area functions as the Fahnestock Winter Park.
-
-## Gilgo State Park (`nygilgo`)
-
-**Story** (35 words): Gilgo State Park is a 1,223-acre undeveloped state park located on Jones Beach Island, a barrier island off the southern shore of Long Island, New York. It features waterfront access, tranquility, shore scenery, and surfing.
-
-**Why it matters** (20 words): The park serves as a wildlife reserve, aiming to preserve habitat for the piping plover and the sea beach amaranth.
 

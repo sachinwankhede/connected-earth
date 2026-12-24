@@ -1,0 +1,22 @@
+{
+ "story": "Smith River State Park is located in Montana, in the United States. The 110-mile-long Smith River begins southwest of White Sulphur Springs and reaches a confluence with the Missouri River at Ulm. The protected river corridor features spectacular mountain scenery.",
+ "matters": "The river is managed under a wild trout fishery management plan, stocking only native fish as needed. It is the only river in the state of Montana where a permit is required to boat or float.",
+ "article": "Smith River State Recreational Waterway",
+ "id": "mtsmithriver",
+ "name": "Smith River State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4449,
+  "candidatesTokenCount": 107,
+  "totalTokenCount": 4556,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4449
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T17:39:08+00:00"
+}

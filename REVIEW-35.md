@@ -1,11 +1,5 @@
 # REVIEW-35.md
 
-## Middle Mississippi River National Wildlife Refuge (`momiddlemississippi`)
-
-**Story** (38 words): The Middle Mississippi River National Wildlife Refuge is located on the Mississippi River downstream from St. Louis, Missouri, and was established in May 2000. It consists of three parcels of Mississippi River bottomland, nearly all of it wetland.
-
-**Why it matters** (30 words): This refuge was created in response to the Great Flood of 1993, and the Fish and Wildlife Service plans to slowly return the parcels to the status of semi-natural bottomlands.
-
 ## Morris State Park (`momorris`)
 
 **Story** (29 words): Morris State Park is a public recreation area consisting of 161 acres in Dunklin County, Missouri. It was donated to the state in 1999 by businessman Jim D. Morris.
@@ -74,9 +68,9 @@
 
 ## Saint Francois State Park (`mosaintfrancois`)
 
-**Story** (54 words): Saint Francois State Park is located in Missouri, USA. In Missouri, state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources. As of 2026 the division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry.
+**Story** (53 words): St. Francois State Park is a public recreation area occupying 2,735 acres in Missouri, USA, five miles north of Bonne Terre in St. Francois County. It features a campground, trails for hiking and horseback riding, and fishing on the Big River. The 49-acre Coonville Creek Natural Area is found within the park's boundaries.
 
-**Why it matters** (25 words): The parks system in Missouri includes approximately 3,500 campsites, 194 cabins, and 1,000 miles of trails, including the longest developed rails-to-trail project in the nation.
+**Why it matters** (27 words): The state park features fishing on the Big River and contains the Coonville Creek Natural Area, which is made up of Coonville Creek and its narrow valley.
 
 ## Saint Joe State Park (`mosaintjoe`)
 
@@ -89,4 +83,10 @@
 **Story** (50 words): Sam A. Baker State Park is a public recreation area encompassing 5,323 acres in the Saint Francois Mountains region of the Missouri Ozarks. Acquired in 1926, the state park is named for Missouri governor Sam Aaron Baker. It offers fishing, canoeing, swimming, camping, and trails for hiking and horseback riding.
 
 **Why it matters** (29 words): The park provides views of the 4,420-acre Mudlick Mountain Wild Area and the 1,370-acre Mudlick Natural Area. It also offers access to the St. Francis River and Big Creek.
+
+## Stockton State Park (`mostockton`)
+
+**Story** (42 words): Stockton State Park is a public recreation area covering 2,176 acres in Missouri, USA. It occupies a peninsula on the shore of Stockton Lake, which was created in 1969. Species living in the area include the bald eagle and eastern gray squirrel.
+
+**Why it matters** (30 words): The park provides recreation on a peninsula situated between the Big Sac and Little Sac arms of Stockton Lake. The lake itself was formed when the Sac River was dammed.
 

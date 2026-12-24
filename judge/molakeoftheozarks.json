@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate based on the provided source and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Lake of The Ozarks State Park is the largest state park in Missouri, USA. It features 85 miles of shoreline on the Grand Glaize Arm of the Lake of the Ozarks, along with swimming beaches, trails, and the Ozark Caverns.",
+ "matters": "The park was established in 1934 to convert sub-marginal farm lands to recreational purposes as part of a national project by the National Park Service.",
+ "id": "molakeoftheozarks",
+ "name": "Lake of The Ozarks State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4107,
+  "candidatesTokenCount": 42,
+  "totalTokenCount": 4149,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4107
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T17:42:08+00:00"
+}

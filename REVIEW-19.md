@@ -1,11 +1,5 @@
 # REVIEW-19.md
 
-## Priest Lake State Park (`idpriestlake`)
-
-**Story** (48 words): Priest Lake State Park is a public recreation area in Bonner County, Idaho, United States. It covers 755 acres in the Selkirk Mountains about 30 miles from the Canada–United States border. The state park consists of three units near the southern, eastern and northern shores of Priest Lake.
-
-**Why it matters** (21 words): The park provides a public recreation area consisting of three units near the southern, eastern and northern shores of Priest Lake.
-
 ## Round Lake State Park (`idroundlake`)
 
 **Story** (37 words): Round Lake State Park covers 142 acres in Idaho, USA, surrounding a 55-acre lake formed from glacial activity in the Pleistocene. The park is home to black bear, moose, grizzly bear, waterfowl, beaver, various songbirds, and deer.
@@ -89,4 +83,10 @@
 **Story** (43 words): Frank Holten State Recreation Area is an urban Illinois state park covering 1,080 acres in unincorporated Centreville Township, United States. It contains two lakes, Whispering Willow Lake and Grand Marais Lake, totaling more than 200 acres of water and 5 miles of shoreline.
 
 **Why it matters** (18 words): The park preserves the historic name Grand Marais, which translates from French as large swamp or great marsh.
+
+## Horseshoe Lake State Park (`ilhorshoelake`)
+
+**Story** (35 words): Horseshoe Lake State Park is located in Madison County, Illinois, United States. It covers approximately 2,960 acres and surrounds a large horseshoe-shaped lake called Horseshoe Lake, which is the second largest natural lake in Illinois.
+
+**Why it matters** (30 words): The park has connections to Madison County Transit's Schoolhouse Trail, which connects to over 85 miles of bike trail in Madison County and a trail leading to downtown St. Louis.
 

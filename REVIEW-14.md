@@ -84,9 +84,9 @@
 
 **Why it matters** (30 words): The park is home to the ʻoʻopu ʻalamoʻo, which is an endemic Hawaiian species of goby fish that spawns in the stream above the waterfall, but matures in the sea.
 
-## Ha'ena State Park (`hihaena`)
+## Heeia Kea Valley Nature Park (undevel) (`hiheeiakeavalleyna`)
 
-**Story** (42 words): Hāʻena State Park is a state park on the north shore of the Hawaiian island of Kauaʻi, covering 230 acres. It provides access to beaches, trails, and several ancient Hawaiian sites, including sea caves estimated to be more than 4,000 years old.
+**Story** (12 words): Heeia Kea Valley Nature Park is a forest located in Hawaii, USA.
 
-**Why it matters** (17 words): The park is a destination management example for state parks that are environmentally, culturally, or historically unique.
+**Why it matters** (8 words): The park provides a home for various species.
 

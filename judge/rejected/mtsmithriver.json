@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text states it is the only river in the state of Montana where a permit is required to boat or float."
+ ],
+ "reason": "The source text says it is the only river in Montana where a permit is required to boat or float, but this is presented as a fact about the river's management rather than a claim that could be verified as universally true for all rivers in the state, and the source text only confirms this for the Smith River without explicitly stating no other river in Montana has such a requirement.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Smith River State Park is located in Montana, in the United States. The 110-mile-long Smith River begins southwest of White Sulphur Springs and reaches a confluence with the Missouri River at Ulm. The protected river corridor features spectacular mountain scenery.",
+ "matters": "The river is managed under a wild trout fishery management plan, stocking only native fish as needed. It is the only river in the state of Montana where a permit is required to boat or float.",
+ "id": "mtsmithriver",
+ "name": "Smith River State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4411,
+  "candidatesTokenCount": 129,
+  "totalTokenCount": 4540,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4411
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T17:43:13+00:00",
+ "rejected": "The text states it is the only river in the state of Montana where a permit is required to boat or float."
+}

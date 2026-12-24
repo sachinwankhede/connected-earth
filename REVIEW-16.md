@@ -1,11 +1,5 @@
 # REVIEW-16.md
 
-## Wahiawa Freshwater State Recreation Area (`hiwahiawafreshwate`)
-
-**Story** (27 words): Wahiawa Freshwater State Recreation Area is a forest located in Hawaii, USA. It is home to many species such as the wild boar and the Japanese white-eye.
-
-**Why it matters** (24 words): The park supports various interactions between species, such as the Gulf Fritillary eating wild passion fruit and being preyed on by the green anole.
-
 ## Waiʻanapanapa State Park (`hiwaianapanapa`)
 
 **Story** (31 words): Waiʻanapanapa State Park is a 122-acre state park in Hana, on the island of Maui, in Hawaii. Its natural features include coastal mesic forests, seabird colonies, lava tubes, and anchialine pools.
@@ -89,4 +83,10 @@
 **Story** (37 words): Lake Macbride State Park is a 2,180-acre state park located in Johnson County, Iowa, United States, near the city of Solon. Both the park and the 900-acre Lake Macbride are named for Iowa conservationist Thomas Huston Macbride.
 
 **Why it matters** (26 words): Lake Macbride is a popular fishing site where the rare spotted bass can be found, and it is also home to muskellunge, walleye, and channel catfish.
+
+## Lake Manawa State Park (`ialakemanawa`)
+
+**Story** (31 words): Lake Manawa State Park is located in Council Bluffs, Iowa. It is based around Lake Manawa, which was created by Missouri River flooding during the late 1800s in southwest Council Bluffs.
+
+**Why it matters** (22 words): The park features a paved trail that connects to the Western Trails Center, Council Bluffs trail system, and the Wabash Trace trail.
 
