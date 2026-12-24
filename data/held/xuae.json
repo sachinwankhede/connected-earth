@@ -1,0 +1,107 @@
+{
+"ev": {},
+"nodes": [
+{
+"badge": "Foundation species",
+"desc": "A seagrass resident in the Persian Gulf that forms dense meadows and tolerates a wide salinity range. Dugongs favour Halodule.",
+"id": "halodule",
+"sp": "2g3z6346",
+"xh": 0.12
+},
+{
+"desc": "A low-fibre, nitrogen-rich seagrass that dugongs prefer. It declines fast when light is lost.",
+"id": "halophila",
+"sp": "5jsqz29d",
+"xh": 0.3
+},
+{
+"id": "spinefoot",
+"sp": "d7h7mjzn",
+"xh": 0.06
+},
+{
+"desc": "Adults are mostly herbivores that graze seagrasses and some algae in shallow coastal water.",
+"id": "turtle",
+"sp": "ts9g3j79",
+"xh": 0.34
+},
+{
+"desc": "Sponges make up most of its diet, along with algae, seagrass and mangrove fruits and seeds.",
+"id": "hawksbill",
+"sp": "h43zgmh6",
+"xh": 0.48
+},
+{
+"desc": "Fish-eating raptor that dives feet first onto live fish; about 99% of its diet is fish.",
+"id": "osprey",
+"sp": "p66j3d7z",
+"xh": 0.9
+},
+{
+"badge": "Keystone predator",
+"desc": "Wide-ranging coastal predator that eats fish, sea turtles and dugongs; dugongs often carry scars from shark attacks.",
+"id": "tiger",
+"sp": "zmmj779f",
+"xh": 0.5
+}
+],
+"raw": [
+[
+"sun",
+"halodule",
+"r"
+],
+[
+"sun",
+"halophila",
+"r"
+],
+[
+"halodule",
+"dugong"
+],
+[
+"halophila",
+"dugong"
+],
+[
+"halodule",
+"turtle"
+],
+[
+"halophila",
+"turtle"
+],
+[
+"spinefoot",
+"osprey"
+],
+[
+"dugong",
+"tiger"
+],
+[
+"turtle",
+"tiger"
+],
+[
+"hawksbill",
+"tiger"
+],
+[
+"halodule",
+"decomp",
+"d"
+],
+[
+"halophila",
+"decomp",
+"d"
+],
+[
+"tiger",
+"decomp",
+"d"
+]
+]
+}

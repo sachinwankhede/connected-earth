@@ -1,0 +1,63 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "bamboo",
+"sp": "p6sjgbkj",
+"xh": 0.46
+},
+{
+"id": "treehyrax",
+"sp": "82wc65xs",
+"xh": 0.19
+},
+{
+"badge": "Keystone predator",
+"desc": "A solitary hunter that lives at every altitude of the mountain, even the alpine zone, preying on hyraxes, antelope and monkeys.",
+"id": "leopard",
+"sp": "bxcf25g3",
+"xh": 0.3
+}
+],
+"raw": [
+[
+"rockhyrax",
+"leopard"
+],
+[
+"treehyrax",
+"leopard"
+],
+[
+"duiker",
+"leopard"
+],
+[
+"colobus",
+"leopard"
+],
+[
+"leopard",
+"hyena",
+"s"
+],
+[
+"bamboo",
+"decomp",
+"d"
+],
+[
+"buffalo",
+"leopard"
+],
+[
+"hyena",
+"leopard"
+],
+[
+"sun",
+"bamboo",
+"r"
+]
+]
+}

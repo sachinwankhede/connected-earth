@@ -1,0 +1,123 @@
+{
+"ev": {},
+"nodes": [
+{
+"badge": "Keystone grazer",
+"desc": "Lives on steep slopes and scree. It eats alpine grasses and herbs, and in winter more twigs and needles of trees such as willow.",
+"id": "ibex",
+"sp": "2mq2rstg",
+"xh": 0.08
+},
+{
+"id": "urial",
+"sp": "7pdhk5tz",
+"xh": 0.24
+},
+{
+"desc": "GloBI records it eating many songbirds and small rodents recorded here. It also scavenges carcasses.",
+"id": "fox",
+"sp": "pbt88brt",
+"xh": 0.88
+},
+{
+"desc": "The northern regions of Afghanistan are described as strongholds for wolves. Wolves chiefly hunt hoofed mammals and eat carrion, and the ibex has wolves as a main predator.",
+"id": "wolf",
+"sp": "33g3nxxc",
+"xh": 0.3
+}
+],
+"raw": [
+[
+"fescue",
+"ibex"
+],
+[
+"fescue",
+"urial"
+],
+[
+"hamster",
+"fox"
+],
+[
+"whitethroat",
+"fox"
+],
+[
+"redstart",
+"fox"
+],
+[
+"ibex",
+"wolf"
+],
+[
+"urial",
+"wolf"
+],
+[
+"ibex",
+"eagle"
+],
+[
+"ibex",
+"wolf",
+"s"
+],
+[
+"ibex",
+"fox",
+"s"
+],
+[
+"ibex",
+"eagle",
+"s"
+],
+[
+"urial",
+"fox",
+"s"
+],
+[
+"ibex",
+"decomp",
+"d"
+],
+[
+"urial",
+"decomp",
+"d"
+],
+[
+"fox",
+"decomp",
+"d"
+],
+[
+"wolf",
+"decomp",
+"d"
+],
+[
+"hamster",
+"wolf"
+],
+[
+"whitethroat",
+"wolf"
+],
+[
+"redstart",
+"wolf"
+],
+[
+"fox",
+"wolf"
+],
+[
+"fox",
+"eagle"
+]
+]
+}

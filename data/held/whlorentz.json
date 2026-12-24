@@ -1,0 +1,60 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "sago",
+"sp": "qc7fhmxb",
+"xh": 0.05
+},
+{
+"id": "quoll",
+"sp": "jkcrs54t",
+"xh": 0.4
+},
+{
+"id": "monitor",
+"sp": "d66g8p7w",
+"xh": 0.66
+},
+{
+"id": "eagle",
+"sp": "25ght5zc",
+"xh": 0.3
+}
+],
+"raw": [
+[
+"sun",
+"sago",
+"r"
+],
+[
+"rat",
+"quoll"
+],
+[
+"rat",
+"monitor"
+],
+[
+"sago",
+"decomp",
+"d"
+],
+[
+"quoll",
+"decomp",
+"d"
+],
+[
+"monitor",
+"decomp",
+"d"
+],
+[
+"eagle",
+"decomp",
+"d"
+]
+]
+}

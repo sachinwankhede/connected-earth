@@ -1,0 +1,22 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "The main large cat recorded here. It takes medium-sized antelope, monkeys and pigs.",
+"id": "leopard",
+"sp": "fmgpgtdv",
+"xh": 0.3
+}
+],
+"raw": [
+[
+"civet",
+"leopard"
+],
+[
+"leopard",
+"decomp",
+"d"
+]
+]
+}

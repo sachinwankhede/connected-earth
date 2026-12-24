@@ -1,0 +1,79 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "A flowering shrub of forest edges, introduced to Africa. Its berries are eaten by monkeys, bats and birds, and its flowers attract butterflies.",
+"id": "lantana",
+"sp": "z3vd2342",
+"xh": 0.5
+},
+{
+"desc": "An abundant, fruit-eating songbird recorded taking Galiniera and Lantana fruit.",
+"id": "bulbul",
+"sp": "6xbxpw3d",
+"xh": 0.58
+},
+{
+"id": "flycatcher",
+"sp": "2x5dm5pw",
+"xh": 0.72
+},
+{
+"desc": "Top carnivore of African forests, taking medium-sized prey such as monkeys and duikers; known to prey on chimpanzees in some areas.",
+"id": "leopard",
+"sp": "bxcf25g3",
+"xh": 0.22
+},
+{
+"desc": "Secretive forest cat eating mainly rodents and tree hyrax, plus birds and small monkeys.",
+"id": "golden",
+"sp": "3d83pwg8",
+"tl": 4,
+"xh": 0.5
+}
+],
+"raw": [
+[
+"sun",
+"lantana",
+"r"
+],
+[
+"lantana",
+"decomp",
+"d"
+],
+[
+"lantana",
+"bluemonkey"
+],
+[
+"lantana",
+"bulbul"
+],
+[
+"lantana",
+"flycatcher"
+],
+[
+"bluemonkey",
+"leopard"
+],
+[
+"chimp",
+"leopard"
+],
+[
+"mouse",
+"golden"
+],
+[
+"bluemonkey",
+"golden"
+],
+[
+"lhoest",
+"leopard"
+]
+]
+}

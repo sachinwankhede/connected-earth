@@ -1,0 +1,32 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "dingo",
+"sp": "wtjz539v",
+"xh": 0.7
+}
+],
+"raw": [
+[
+"goose",
+"dingo"
+],
+[
+"wallaby",
+"dingo"
+],
+[
+"rat",
+"dingo"
+],
+[
+"buffalo",
+"dingo"
+],
+[
+"quoll",
+"dingo"
+]
+]
+}

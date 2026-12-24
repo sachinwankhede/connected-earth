@@ -1,0 +1,42 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "americanbeaver",
+"rc": 3,
+"sp": "qm92hg92",
+"xh": 0.672
+}
+],
+"raw": [
+[
+"reedcanarygras",
+"americanbeaver"
+],
+[
+"jackpine",
+"americanbeaver"
+],
+[
+"sweetfern",
+"americanbeaver"
+],
+[
+"sandcherry",
+"americanbeaver"
+],
+[
+"boglabradortea",
+"americanbeaver"
+],
+[
+"americanbeaver",
+"blackbear"
+],
+[
+"americanbeaver",
+"decomp",
+"d"
+]
+]
+}

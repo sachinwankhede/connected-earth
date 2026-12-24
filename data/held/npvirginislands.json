@@ -1,0 +1,35 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "hawksbill",
+"sp": "h43zgmh6",
+"tl": 3,
+"xh": 0.12
+},
+{
+"desc": "A top marine predator of the Caribbean that hunts sea turtles among many other prey.",
+"id": "tigershark",
+"sp": "zmmj779f",
+"xh": 0.3
+}
+],
+"raw": [
+[
+"greenturtle",
+"tigershark"
+],
+[
+"hawksbill",
+"tigershark"
+],
+[
+"parrotfish",
+"tigershark"
+],
+[
+"iguana",
+"tigershark"
+]
+]
+}

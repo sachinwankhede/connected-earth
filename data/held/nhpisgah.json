@@ -1,0 +1,26 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "deermouse",
+"rc": 4,
+"sp": "rhq74fkd",
+"xh": 0.882
+}
+],
+"raw": [
+[
+"americanbeech",
+"deermouse"
+],
+[
+"deermouse",
+"broadwingedhaw"
+],
+[
+"deermouse",
+"decomp",
+"d"
+]
+]
+}

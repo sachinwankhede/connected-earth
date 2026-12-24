@@ -1,0 +1,22 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "muskrat",
+"rc": 1,
+"sp": "hp7zm8mr",
+"xh": 0.823
+}
+],
+"raw": [
+[
+"dwarfspikerush",
+"muskrat"
+],
+[
+"muskrat",
+"decomp",
+"d"
+]
+]
+}

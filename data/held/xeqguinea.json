@@ -1,0 +1,66 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "colobus",
+"sp": "42cvn8zw",
+"xh": 0.48
+},
+{
+"id": "mandrill",
+"sp": "5s883qt5",
+"xh": 0.62
+},
+{
+"desc": "Mostly a fruit eater, with fruit about 60% of the diet, but it also eats insects and occasionally hunts red colobus monkeys. Recorded near the park.",
+"ic": "grizzly",
+"id": "chimp",
+"sp": "rx5c68q6",
+"xh": 0.2
+},
+{
+"badge": "Keystone predator",
+"desc": "Takes mostly medium-sized forest prey such as duikers and guenons and caches larger kills away from rivals.",
+"id": "leopard",
+"sp": "bxcf25g3",
+"xh": 0.3
+},
+{
+"desc": "A forest eagle that hunts monkeys, mostly guenons, and small antelopes such as duikers from perches below the canopy.",
+"id": "eagle",
+"sp": "sgtngh6r",
+"xh": 0.68
+}
+],
+"raw": [
+[
+"guenon",
+"leopard"
+],
+[
+"colobus",
+"leopard"
+],
+[
+"duiker",
+"leopard"
+],
+[
+"leopard",
+"decomp",
+"d"
+],
+[
+"mandrill",
+"leopard"
+],
+[
+"chimp",
+"leopard"
+],
+[
+"colobus",
+"eagle"
+]
+]
+}

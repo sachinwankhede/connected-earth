@@ -1,0 +1,27 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "An omnivore that eats fruit, nuts and acorns, insects and larvae, and carrion.",
+"id": "bear",
+"sp": "tkwvskw5",
+"tl": 2,
+"xh": 0.53
+}
+],
+"raw": [
+[
+"bear",
+"decomp",
+"d"
+],
+[
+"bear",
+"tiger"
+],
+[
+"bear",
+"dhole"
+]
+]
+}

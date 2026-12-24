@@ -1,0 +1,31 @@
+{
+"ev": {
+"nutcracker>sable": [
+"ga",
+"Martes zibellina",
+"Nucifraga caryocatactes"
+]
+},
+"nodes": [
+{
+"desc": "A forest marten; the reserve was founded in 1935 to protect its population.",
+"id": "sable",
+"sp": "ppqtkmp3",
+"xh": 0.15
+}
+],
+"raw": [
+[
+"chipmunk",
+"sable"
+],
+[
+"vole",
+"sable"
+],
+[
+"nutcracker",
+"sable"
+]
+]
+}

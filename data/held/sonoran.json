@@ -1,0 +1,186 @@
+{
+"ev": {},
+"nodes": [
+{
+"badge": "Foundation species",
+"desc": "A giant columnar cactus found in the wild only in the Sonoran Desert. Its nectar and fruit feed bats, doves and woodpeckers, and its trunk holds nest holes.",
+"ic": "sage",
+"id": "saguaro",
+"sp": "p29rcv2n",
+"xh": 0.1
+},
+{
+"desc": "A green-barked desert tree that acts as a nurse plant, sheltering young saguaros from frost and summer heat.",
+"id": "paloverde",
+"sp": "x6xs3s9k",
+"xh": 0.3
+},
+{
+"desc": "A deep-rooted desert legume. Its bean pods and shade are used by many animals, and tortoises draw moisture from it in dry seasons.",
+"id": "mesquite",
+"sp": "34k6j52c",
+"xh": 0.5
+},
+{
+"desc": "Seeds make up most of its diet, and snakes are its main known predators. It fends off snakes by drumming, kicking sand and kicking away strikes.",
+"ic": "gsquirrel",
+"id": "krat",
+"sp": "dgbdx44f",
+"xh": 0.05
+},
+{
+"desc": "A big-eared hare that grazes desert plants and is a main prey of Harris's hawks and coyotes.",
+"ic": "vole",
+"id": "jackrabbit",
+"sp": "x989ft9m",
+"xh": 0.17
+},
+{
+"id": "tortoise",
+"sp": "rfds5cjk",
+"xh": 0.29
+},
+{
+"desc": "Depends heavily on saguaro fruit, which can make up most of its diet in early summer.",
+"id": "dove",
+"sp": "dmv7b85r",
+"xh": 0.53
+},
+{
+"id": "bat",
+"sp": "m4344n96",
+"xh": 0.65
+},
+{
+"desc": "A ground bird that eats seeds, leaves and mesquite beans and is prey for hawks and snakes.",
+"id": "quail",
+"sp": "h2zws9mx",
+"xh": 0.89
+},
+{
+"desc": "Eats mainly insects but also fruit and nectar. Carves nest holes in saguaros that elf owls and other birds later reuse.",
+"id": "woodpecker",
+"sp": "q3ghtp8c",
+"xh": 0.2
+},
+{
+"desc": "A major snake predator of desert rodents, rabbits and ground birds.",
+"id": "rattler",
+"sp": "h38q8vz4",
+"xh": 0.5
+},
+{
+"id": "hawk",
+"sp": "rcr4k7pr",
+"xh": 0.8
+},
+{
+"desc": "An adaptable top predator that eats rabbits, rodents, birds and occasionally tortoises.",
+"id": "coyote",
+"sp": "gjp5pcfz",
+"xh": 0.5
+}
+],
+"raw": [
+[
+"sun",
+"saguaro",
+"r"
+],
+[
+"sun",
+"paloverde",
+"r"
+],
+[
+"sun",
+"mesquite",
+"r"
+],
+[
+"saguaro",
+"dove"
+],
+[
+"saguaro",
+"bat"
+],
+[
+"saguaro",
+"woodpecker"
+],
+[
+"krat",
+"rattler"
+],
+[
+"jackrabbit",
+"rattler"
+],
+[
+"quail",
+"rattler"
+],
+[
+"jackrabbit",
+"hawk"
+],
+[
+"jackrabbit",
+"coyote"
+],
+[
+"krat",
+"coyote"
+],
+[
+"tortoise",
+"coyote"
+],
+[
+"saguaro",
+"decomp",
+"d"
+],
+[
+"paloverde",
+"decomp",
+"d"
+],
+[
+"mesquite",
+"decomp",
+"d"
+],
+[
+"jackrabbit",
+"decomp",
+"d"
+],
+[
+"coyote",
+"decomp",
+"d"
+],
+[
+"mesquite",
+"dove"
+],
+[
+"dove",
+"rattler"
+],
+[
+"dove",
+"coyote"
+],
+[
+"rattler",
+"coyote"
+],
+[
+"hawk",
+"coyote"
+]
+]
+}

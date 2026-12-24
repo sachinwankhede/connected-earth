@@ -1,0 +1,31 @@
+{
+"ev": {},
+"nodes": [
+{
+"badge": "Keystone predator",
+"desc": "In rainforests leopards prey on duikers and primates. They have also been seen taking eastern gorillas near Kisoro.",
+"id": "leopard",
+"sp": "bxcf25g3",
+"xh": 0.3
+}
+],
+"raw": [
+[
+"duiker",
+"leopard"
+],
+[
+"bluem",
+"leopard"
+],
+[
+"guereza",
+"leopard"
+],
+[
+"leopard",
+"decomp",
+"d"
+]
+]
+}

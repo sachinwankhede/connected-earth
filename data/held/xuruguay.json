@@ -1,0 +1,74 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "A small schooling fish feeding on plankton. Anchovies are a main prey of Uruguayan fur seals.",
+"id": "anchovy",
+"sp": "ct3jvhwh",
+"xh": 0.28
+},
+{
+"id": "franc",
+"sp": "9qjtzbx3",
+"xh": 0.3
+},
+{
+"desc": "Nests on the offshore islands and feeds on fish, invertebrates and scavenged food.",
+"id": "gull",
+"sp": "2t6939q9",
+"xh": 0.48
+},
+{
+"desc": "A small canid of open country that eats cavies, hares and reptiles.",
+"id": "fox",
+"sp": "r77pcc5g",
+"xh": 0.82
+},
+{
+"desc": "A top marine predator that visits these waters and hunts seals and sea lions.",
+"id": "orca",
+"sp": "w8spc5mp",
+"xh": 0.6
+}
+],
+"raw": [
+[
+"anchovy",
+"furseal"
+],
+[
+"anchovy",
+"sealion"
+],
+[
+"anchovy",
+"franc"
+],
+[
+"anchovy",
+"gull"
+],
+[
+"furseal",
+"orca"
+],
+[
+"sealion",
+"orca"
+],
+[
+"cavia",
+"fox"
+],
+[
+"orca",
+"decomp",
+"d"
+],
+[
+"fox",
+"decomp",
+"d"
+]
+]
+}

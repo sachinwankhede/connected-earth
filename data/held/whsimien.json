@@ -1,0 +1,60 @@
+{
+"ev": {
+"hyena>leopard": [
+"cd",
+"Panthera pardus",
+"Crocuta crocuta"
+]
+},
+"nodes": [
+{
+"id": "klip",
+"sp": "r2nn9c33",
+"xh": 0.44
+},
+{
+"desc": "A solitary cat; it is among the observed predators of geladas and a predator of walia ibex.",
+"id": "leopard",
+"sp": "bxcf25g3",
+"xh": 0.3
+},
+{
+"desc": "A predator and scavenger that is among the observed predators of geladas and walia ibex.",
+"id": "hyena",
+"sp": "pbrg5hv5",
+"tl": 4,
+"xh": 0.65
+}
+],
+"raw": [
+[
+"walia",
+"leopard"
+],
+[
+"hyrax",
+"leopard"
+],
+[
+"walia",
+"hyena"
+],
+[
+"walia",
+"hyena",
+"s"
+],
+[
+"klip",
+"leopard"
+],
+[
+"klip",
+"hyena"
+],
+[
+"hyena",
+"leopard"
+]
+]
+}

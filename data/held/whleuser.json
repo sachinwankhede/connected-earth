@@ -1,0 +1,28 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "rhino",
+"sp": "6972r9wc",
+"xh": 0.83
+},
+{
+"desc": "The top predator, taking deer, pigs, monkeys and other prey. Wikipedia calls the Sumatran population small and fragmented.",
+"id": "tiger",
+"sp": "wctdh8b4",
+"xh": 0.5
+}
+],
+"raw": [
+[
+"rhino",
+"decomp",
+"d"
+],
+[
+"tiger",
+"decomp",
+"d"
+]
+]
+}

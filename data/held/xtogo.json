@@ -1,0 +1,99 @@
+{
+"ev": {
+"forestgiantsqu>leopard": [
+"cd",
+"Panthera pardus",
+"Protoxerus stangeri"
+],
+"gambianrat>leopard": [
+"cd",
+"Panthera pardus",
+"Cricetomys gambianus"
+]
+},
+"nodes": [
+{
+"desc": "A grazing antelope that favours short grass near water. Aerial surveys in the 1980s counted it as the most numerous antelope in the reserve.",
+"ic": "quad",
+"id": "kob",
+"sp": "cbb4k33f",
+"xh": 0.2
+},
+{
+"desc": "A large grass-eating antelope of woodland and savanna; the western subspecies ranges from Senegal to Benin.",
+"ic": "quad",
+"id": "roan",
+"sp": "t5wxwww9",
+"xh": 0.34
+},
+{
+"desc": "Feeds on fruit, flowers and leaves and spreads seeds through forests. Recorded near the reserve.",
+"id": "eidolon",
+"sp": "h3hx2n8r",
+"xh": 0.64
+},
+{
+"id": "agama",
+"sp": "nks3fxgt",
+"xh": 0.14
+},
+{
+"badge": "Keystone predator",
+"desc": "A generalist cat that takes medium-sized antelope where they are common. It has become rare across West Africa, so its local status is uncertain.",
+"id": "leopard",
+"sp": "bxcf25g3",
+"xh": 0.5
+}
+],
+"raw": [
+[
+"grass",
+"kob"
+],
+[
+"eidolon",
+"kite"
+],
+[
+"kob",
+"leopard"
+],
+[
+"roan",
+"leopard"
+],
+[
+"kob",
+"decomp",
+"d"
+],
+[
+"roan",
+"decomp",
+"d"
+],
+[
+"eidolon",
+"decomp",
+"d"
+],
+[
+"agama",
+"decomp",
+"d"
+],
+[
+"leopard",
+"decomp",
+"d"
+],
+[
+"gambianrat",
+"leopard"
+],
+[
+"forestgiantsqu",
+"leopard"
+]
+]
+}

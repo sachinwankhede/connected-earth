@@ -1,0 +1,40 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "mouse",
+"sp": "ks3839nx",
+"xh": 0.74
+},
+{
+"desc": "Named among the large predators of El Imposible. In El Salvador it has been recorded in montane forest, and it hunts small to medium mammals.",
+"id": "puma",
+"sp": "wcsvmj75",
+"xh": 0.3
+},
+{
+"id": "oncilla",
+"sp": "rknxj7dx",
+"xh": 0.7
+}
+],
+"raw": [
+[
+"squirrel",
+"puma"
+],
+[
+"mouse",
+"puma"
+],
+[
+"mouse",
+"oncilla"
+],
+[
+"puma",
+"decomp",
+"d"
+]
+]
+}

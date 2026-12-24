@@ -1,0 +1,47 @@
+{
+"ev": {},
+"nodes": [
+{
+"badge": "Apex predator",
+"desc": "The steppe predator of the reserve and the main threat to adult saiga; it also hunts marmots.",
+"id": "wolf",
+"sp": "33g3nxxc",
+"xh": 0.3
+}
+],
+"raw": [
+[
+"saiga",
+"wolf"
+],
+[
+"marmot",
+"wolf"
+],
+[
+"wolf",
+"decomp",
+"d"
+],
+[
+"mallard",
+"wolf"
+],
+[
+"flamingo",
+"wolf"
+],
+[
+"pelican",
+"wolf"
+],
+[
+"frog",
+"wolf"
+],
+[
+"fox",
+"wolf"
+]
+]
+}

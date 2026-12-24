@@ -1,0 +1,74 @@
+{
+"ev": {
+"marmot>brownbear": [
+"cd",
+"Ursus arctos",
+"Marmota himalayana"
+]
+},
+"nodes": [
+{
+"desc": "A colonial burrower of alpine grassland that eats grasses and flowering herbs and hibernates for about seven months. Prey for many predators.",
+"id": "marmot",
+"sp": "352btqhf",
+"xh": 0.08
+},
+{
+"desc": "A mountain goat of rocky slopes that eats mainly grasses and sedges in summer. Wolves, snow leopards and brown bears hunt it.",
+"id": "ibex",
+"sp": "2mq2rstg",
+"xh": 0.2
+},
+{
+"desc": "An elusive mountain cat that preys on ibex and marmots on the high slopes.",
+"id": "leopard",
+"no": [
+"badge"
+],
+"sp": "bt475t88",
+"xh": 0.5
+}
+],
+"raw": [
+[
+"marmot",
+"leopard"
+],
+[
+"ibex",
+"leopard"
+],
+[
+"marmot",
+"eagle"
+],
+[
+"ibex",
+"eagle"
+],
+[
+"ibex",
+"vulture",
+"s"
+],
+[
+"marmot",
+"decomp",
+"d"
+],
+[
+"ibex",
+"decomp",
+"d"
+],
+[
+"leopard",
+"decomp",
+"d"
+],
+[
+"marmot",
+"brownbear"
+]
+]
+}

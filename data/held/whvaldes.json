@@ -1,0 +1,34 @@
+{
+"ev": {
+"krill>petrel": [
+"ga",
+"Macronectes giganteus",
+"Euphausia superba"
+]
+},
+"nodes": [
+{
+"desc": "Small shrimp-like crustaceans that filter phytoplankton and are eaten by whales, seals, penguins and seabirds. They live mainly in the Southern Ocean, where right whales are thought to feed.",
+"id": "krill",
+"no": [
+"badge"
+],
+"sp": "mj7g68z7",
+"xh": 0.1
+}
+],
+"raw": [
+[
+"krill",
+"rwhale"
+],
+[
+"krill",
+"eseal"
+],
+[
+"krill",
+"petrel"
+]
+]
+}

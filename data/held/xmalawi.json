@@ -1,0 +1,36 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "kungu",
+"sp": "gq54gchp",
+"xh": 0.07
+},
+{
+"desc": "A secretive big cat of the park. Baboons are a regular prey for leopards across southern Africa.",
+"id": "leopard",
+"sp": "bxcf25g3",
+"xh": 0.8
+}
+],
+"raw": [
+[
+"baboon",
+"leopard"
+],
+[
+"kungu",
+"decomp",
+"d"
+],
+[
+"leopard",
+"decomp",
+"d"
+],
+[
+"domesticgoat",
+"leopard"
+]
+]
+}

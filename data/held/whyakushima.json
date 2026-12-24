@@ -1,0 +1,17 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "A big shark that often eats adult sea turtles, which it is well equipped to bite through.",
+"id": "tiger",
+"sp": "zmmj779f",
+"xh": 0.5
+}
+],
+"raw": [
+[
+"loggerhead",
+"tiger"
+]
+]
+}

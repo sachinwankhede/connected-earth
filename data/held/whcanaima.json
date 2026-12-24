@@ -1,0 +1,39 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "sloth",
+"sp": "kkhkb8zp",
+"xh": 0.53
+},
+{
+"desc": "The top predator of the park. It hunts large mammals such as tapirs and deer, and is one of the few animals known to hunt adult giant anteaters.",
+"id": "jaguar",
+"sp": "4gjjzxz8",
+"xh": 0.62
+}
+],
+"raw": [
+[
+"sloth",
+"harpy"
+],
+[
+"brocket",
+"jaguar"
+],
+[
+"tapir",
+"jaguar"
+],
+[
+"anteater",
+"jaguar"
+],
+[
+"sloth",
+"decomp",
+"d"
+]
+]
+}

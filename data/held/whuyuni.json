@@ -1,0 +1,50 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "dunaliella",
+"sp": "cnzhxfwd",
+"xh": 0.62
+},
+{
+"badge": "Keystone predator",
+"desc": "The top predator of the puna. Hunts vicuñas and other camelids and also takes viscachas, and may kill culpeos.",
+"id": "puma",
+"sp": "wcsvmj75",
+"xh": 0.38
+}
+],
+"raw": [
+[
+"viscacha",
+"puma"
+],
+[
+"vicuna",
+"puma"
+],
+[
+"llama",
+"puma"
+],
+[
+"culpeo",
+"puma"
+],
+[
+"puma",
+"decomp",
+"d"
+],
+[
+"dunaliella",
+"decomp",
+"d"
+],
+[
+"sun",
+"dunaliella",
+"r"
+]
+]
+}

@@ -1,0 +1,27 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "solenodon",
+"sp": "tf7cmbd7",
+"xh": 0.34
+},
+{
+"id": "owl",
+"sp": "5mc2hzcv",
+"xh": 0.65
+}
+],
+"raw": [
+[
+"solenodon",
+"decomp",
+"d"
+],
+[
+"owl",
+"decomp",
+"d"
+]
+]
+}

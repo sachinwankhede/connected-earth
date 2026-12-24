@@ -1,0 +1,54 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "flyfox",
+"sp": "2km8f855",
+"xh": 0.1
+},
+{
+"desc": "Introduced predator on Chichijima that kills Bonin flying foxes and seabirds.",
+"id": "cat",
+"sp": "8kr3rxc7",
+"tl": 4,
+"xh": 0.25
+},
+{
+"desc": "Large shark that eats sea turtles and sometimes whale calves.",
+"id": "shark",
+"sp": "zmmj779f",
+"xh": 0.7
+}
+],
+"raw": [
+[
+"cat",
+"decomp",
+"d"
+],
+[
+"petrel",
+"cat"
+],
+[
+"rat",
+"cat"
+],
+[
+"anole",
+"cat"
+],
+[
+"flyfox",
+"cat"
+],
+[
+"turtle",
+"shark"
+],
+[
+"humpback",
+"shark"
+]
+]
+}

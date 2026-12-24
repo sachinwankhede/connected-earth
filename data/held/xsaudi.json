@@ -1,0 +1,91 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "A salt-tolerant tree recorded on the islands that holds shoreline sediment and shelters young marine life.",
+"id": "mangrove",
+"no": [
+"badge"
+],
+"sp": "k8hccwcp",
+"xh": 0.35
+},
+{
+"desc": "Grazes seagrass, roots included. Wikipedia notes few natural predators, though orcas and sharks threaten young animals.",
+"id": "dugong",
+"sp": "xbqcn5rr",
+"xh": 0.1
+},
+{
+"desc": "Adults mostly graze seagrass and algae. Islands in the area host nesting sea turtles, including endangered green turtles.",
+"ic": "snake",
+"id": "turtle",
+"sp": "ts9g3j79",
+"xh": 0.3
+},
+{
+"desc": "Recorded in the waters off the islands. It hunts small fish and squid in groups.",
+"id": "spinner",
+"sp": "4fgb2nt9",
+"xh": 0.2
+},
+{
+"desc": "Sand-dwelling crabs that scavenge on beaches and take hatchling turtles, according to the turtle source.",
+"id": "ghostcrab",
+"sp": "xkbgf3mw",
+"xh": 0.65
+},
+{
+"badge": "Apex predator",
+"desc": "An occasional visitor to the islands. It hunts dolphins and can take young dugongs.",
+"id": "orca",
+"sp": "w8spc5mp",
+"xh": 0.7
+}
+],
+"raw": [
+[
+"seagrass",
+"dugong"
+],
+[
+"seagrass",
+"turtle"
+],
+[
+"turtle",
+"ghostcrab"
+],
+[
+"spinner",
+"orca"
+],
+[
+"dugong",
+"orca"
+],
+[
+"sun",
+"mangrove",
+"r"
+],
+[
+"mangrove",
+"decomp",
+"d"
+],
+[
+"dugong",
+"decomp",
+"d"
+],
+[
+"mangrove",
+"dugong"
+],
+[
+"turtle",
+"orca"
+]
+]
+}
