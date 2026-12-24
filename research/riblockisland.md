@@ -1,6 +1,6 @@
 # Research file: Block Island (riblockisland)
 
-Retrieved 2026-12-04. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Rhode Island, USA. Coordinates 41.1582, -71.5901. Kind: Lakes & wetlands.
@@ -14,12 +14,12 @@ Rhode Island, USA. Coordinates 41.1582, -71.5901. Kind: Lakes & wetlands.
 
 **Current sources:** Wikipedia: Block Island <https://en.wikipedia.org/wiki/Block_Island>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
 
-## 3. Species in the app (17)
-Asiatic Tearthumb (Persicaria perfoliata), Black Sumac (Rhus copallina), Red Clover (Trifolium pratense), Arrow-wood (Viburnum dentatum), Rum Cherry (Prunus serotina), Himalaya blackberry (Rubus armeniacus), Song Sparrow (Melospiza melodia), Monarch butterfly (Danaus plexippus), White-tailed deer (Odocoileus virginianus), Muskrat (Ondatra zibethicus), White-footed mouse (Peromyscus leucopus), American herring gull (Larus smithsonianus), Great black-backed gull (Larus marinus), American Crow (Corvus brachyrhynchos), American Robin (Turdus migratorius), Carolina Wren (Thryothorus ludovicianus), Gray seal (Halichoerus grypus)
+## 3. Species in the app (23)
+Asiatic Tearthumb (Persicaria perfoliata), Red Clover (Trifolium pratense), Arrow-wood (Viburnum dentatum), Rum Cherry (Prunus serotina), Himalaya blackberry (Rubus armeniacus), Song Sparrow (Melospiza melodia), Monarch butterfly (Danaus plexippus), White-tailed deer (Odocoileus virginianus), Muskrat (Ondatra zibethicus), White-footed mouse (Peromyscus leucopus), American herring gull (Larus smithsonianus), Great black-backed gull (Larus marinus), American Crow (Corvus brachyrhynchos), American Robin (Turdus migratorius), Carolina Wren (Thryothorus ludovicianus), Gray seal (Halichoerus grypus), Sawtooth blackberry (Rubus argutus), Common Winterberry (Ilex verticillata), Poison Ivy (Toxicodendron radicans), Io Moth (Automeris io), Blind-eyed Sphinx (Paonias excaecata), Eastern meadow vole (Microtus pennsylvanicus), Gray Catbird (Dumetella carolinensis)
 
 ## 4. Wikipedia text
 ### Block Island
-Source: <https://en.wikipedia.org/wiki/Block_Island> (CC BY-SA), retrieved 2026-12-04.
+Source: <https://en.wikipedia.org/wiki/Block_Island> (CC BY-SA), retrieved 2026-12-24. Revision 1390410152.
 
 Block Island is an island of the Outer Lands coastal archipelago in New England, located approximately 9 miles (14 km) south of mainland Rhode Island and 14 miles (23 km) east of Long Island's Montauk Point. The island is coterminous with the town of New Shoreham, Rhode Island, and is part of Washington County. The island is named after Dutch explorer Adriaen Block, and the town was named for Shoreham, West Sussex, in England.
 Block Island is a popular summer tourist destination known for its bicycling, hiking, sailing, fishing, surfing and beaches. It is home to the historic lighthouses Block Island North Light, on the northern tip of the island, and Block Island Southeast Light, on the southeastern coast. About 40 percent of the island is set aside for conservation, and much of the northwestern tip of the island is an undeveloped natural area and resting stop for birds along the Atlantic flyway. The Nature Conservancy includes Block Island on its list of "The Last Great Places", which consists of 12 sites in the Western Hemisphere.
@@ -54,19 +54,17 @@ The original North Lighthouse was built in 1829, but it was replaced in 1836 aft
 [...trimmed]
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-04. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
 | Red Clover -> Song Sparrow | gg | Melospiza melodia -> Trifolium pratense | 0 record(s):  |
 | Rum Cherry -> Song Sparrow | g | Melospiza melodia -> Prunus serotina | 1 record(s): Melospiza melodia eats Prunus serotina |
-| Black Sumac -> Song Sparrow | gf | Melospiza melodia -> Rhus copallina | 0 record(s):  |
 | Himalaya blackberry -> Song Sparrow | g | Melospiza melodia -> Rubus armeniacus | 1 record(s): Melospiza melodia eats Rubus armeniacus |
 | Asiatic Tearthumb -> Song Sparrow | g | Melospiza melodia -> Persicaria perfoliata | 1 record(s): Melospiza melodia eats Persicaria perfoliata |
 | Arrow-wood -> Song Sparrow | gf | Melospiza melodia -> Viburnum dentatum | 0 record(s):  |
 | Red Clover -> Monarch butterfly | g | Danaus plexippus -> Trifolium pratense | 2 record(s): Danaus plexippus plexippus eats Trifolium pratense; Danaus plexippus eats Trifolium pratense |
 | Rum Cherry -> Monarch butterfly | gg | Danaus plexippus -> Prunus serotina | 0 record(s):  |
-| Black Sumac -> Monarch butterfly | gg | Danaus plexippus -> Rhus copallina | 0 record(s):  |
 | Himalaya blackberry -> Monarch butterfly | g | Danaus plexippus -> Rubus armeniacus | 1 record(s): Danaus plexippus eats Rubus armeniacus |
 | Asiatic Tearthumb -> Monarch butterfly | gg | Danaus plexippus -> Persicaria perfoliata | 0 record(s):  |
 | Red Clover -> White-tailed deer | gg | Odocoileus virginianus -> Trifolium pratense | 0 record(s):  |
@@ -82,18 +80,39 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-04. 
 | Rum Cherry -> Great black-backed gull | gf | Larus marinus -> Prunus serotina | 0 record(s):  |
 | Himalaya blackberry -> Great black-backed gull | gf | Larus marinus -> Rubus armeniacus | 0 record(s):  |
 | Rum Cherry -> American Crow | gg | Corvus brachyrhynchos -> Prunus serotina | 0 record(s):  |
-| Black Sumac -> American Crow | gg | Corvus brachyrhynchos -> Rhus copallina | 0 record(s):  |
 | Himalaya blackberry -> American Crow | gf | Corvus brachyrhynchos -> Rubus armeniacus | 0 record(s):  |
 | Asiatic Tearthumb -> American Crow | gf | Corvus brachyrhynchos -> Persicaria perfoliata | 0 record(s):  |
 | Red Clover -> American Robin | gg | Turdus migratorius -> Trifolium pratense | 0 record(s):  |
 | Rum Cherry -> American Robin | g | Turdus migratorius -> Prunus serotina | 1 record(s): Turdus migratorius eats Prunus serotina |
-| Black Sumac -> American Robin | gg | Turdus migratorius -> Rhus copallina | 0 record(s):  |
 | Himalaya blackberry -> American Robin | gg | Turdus migratorius -> Rubus armeniacus | 0 record(s):  |
 | Asiatic Tearthumb -> American Robin | gg | Turdus migratorius -> Persicaria perfoliata | 0 record(s):  |
 | Arrow-wood -> American Robin | g | Turdus migratorius -> Viburnum dentatum | 1 record(s): Turdus migratorius eats Viburnum dentatum |
 | Monarch butterfly -> American Robin | g | Turdus migratorius -> Danaus plexippus | 1 record(s): Turdus migratorius eats Danaus plexippus |
-| Black Sumac -> Carolina Wren | gg | Thryothorus ludovicianus -> Rhus copallina | 0 record(s):  |
 | Red Clover -> Gray seal | gf | Halichoerus grypus -> Trifolium pratense | 0 record(s):  |
+| Sawtooth blackberry -> Song Sparrow | gg | Melospiza melodia -> Rubus argutus | 0 record(s):  |
+| Poison Ivy -> Song Sparrow | gg | Melospiza melodia -> Toxicodendron radicans | 0 record(s):  |
+| Rum Cherry -> Io Moth | g | Automeris io -> Prunus serotina | 1 record(s): Automeris io eats Prunus serotina |
+| Sawtooth blackberry -> Io Moth | gg | Automeris io -> Rubus argutus | 0 record(s):  |
+| Red Clover -> Io Moth | g | Automeris io -> Trifolium pratense | 1 record(s): Automeris io eats Trifolium pratense |
+| Common Winterberry -> Io Moth | g | Automeris io -> Ilex verticillata | 1 record(s): Automeris io eats Ilex verticillata |
+| Rum Cherry -> Blind-eyed Sphinx | g | Paonias excaecata -> Prunus serotina | 1 record(s): Paonias excaecata eats Prunus serotina |
+| Sawtooth blackberry -> Blind-eyed Sphinx | gg | Paonias excaecata -> Rubus argutus | 0 record(s):  |
+| Rum Cherry -> Eastern meadow vole | g | Microtus pennsylvanicus -> Prunus serotina | 1 record(s): Microtus pennsylvanicus eats Prunus serotina |
+| Sawtooth blackberry -> Eastern meadow vole | gg | Microtus pennsylvanicus -> Rubus argutus | 0 record(s):  |
+| Red Clover -> Eastern meadow vole | gg | Microtus pennsylvanicus -> Trifolium pratense | 0 record(s):  |
+| Common Winterberry -> Eastern meadow vole | gg | Microtus pennsylvanicus -> Ilex verticillata | 0 record(s):  |
+| Sawtooth blackberry -> White-tailed deer | gg | Odocoileus virginianus -> Rubus argutus | 0 record(s):  |
+| Sawtooth blackberry -> American herring gull | gf | Larus smithsonianus -> Rubus argutus | 0 record(s):  |
+| Sawtooth blackberry -> Great black-backed gull | gf | Larus marinus -> Rubus argutus | 0 record(s):  |
+| Poison Ivy -> Carolina Wren | gf | Thryothorus ludovicianus -> Toxicodendron radicans | 0 record(s):  |
+| Rum Cherry -> Gray Catbird | g | Dumetella carolinensis -> Prunus serotina | 1 record(s): Dumetella carolinensis eats Prunus serotina |
+| Sawtooth blackberry -> Gray Catbird | gg | Dumetella carolinensis -> Rubus argutus | 0 record(s):  |
+| Red Clover -> Gray Catbird | gf | Dumetella carolinensis -> Trifolium pratense | 0 record(s):  |
+| Common Winterberry -> Gray Catbird | gg | Dumetella carolinensis -> Ilex verticillata | 0 record(s):  |
+| Poison Ivy -> Gray Catbird | g | Dumetella carolinensis -> Toxicodendron radicans | 1 record(s): Dumetella carolinensis eats Toxicodendron radicans |
+| Sawtooth blackberry -> American Robin | gg | Turdus migratorius -> Rubus argutus | 0 record(s):  |
+| Common Winterberry -> American Robin | g | Turdus migratorius -> Ilex verticillata | 1 record(s): Turdus migratorius eats Ilex verticillata |
+| Poison Ivy -> American Robin | g | Turdus migratorius -> Toxicodendron radicans | 1 record(s): Turdus migratorius eats Toxicodendron radicans |
 
 ### Links with no GloBI record (be careful with these)
 (none)

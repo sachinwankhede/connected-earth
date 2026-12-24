@@ -1,6 +1,6 @@
 # Research file: Fish Springs National Wildlife Refuge (usfishspringsnationalwil)
 
-Retrieved 2026-12-11. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Utah, USA. Coordinates 39.858, -113.371. Kind: Lakes & wetlands.
@@ -19,7 +19,7 @@ Greek milkweed (Asclepias speciosa), Engelmann's hedgehog cactus (Echinocereus e
 
 ## 4. Wikipedia text
 ### Fish Springs National Wildlife Refuge
-Source: <https://en.wikipedia.org/wiki/Fish_Springs_National_Wildlife_Refuge> (CC BY-SA), retrieved 2026-12-11.
+Source: <https://en.wikipedia.org/wiki/Fish_Springs_National_Wildlife_Refuge> (CC BY-SA), retrieved 2026-12-24. Revision 1370229970.
 
 Fish Springs National Wildlife Refuge is at the southern end of the Great Salt Lake Desert, part of the
 Great Basin in Juab County, Utah, United States. The Refuge is managed by the United States Fish and Wildlife Service. As an oasis in the Great Basin Desert in western Utah, Fish Springs serves a variety of species including fish, migratory birds, deer, coyotes, pronghorn, cougars and other native species.
@@ -31,7 +31,7 @@ The fish are left over from ancient Lake Bonneville which receded about 14,000 y
 The springs and several wells in the area are monitored by Fish and Wildlife personnel and/or the Utah Geological Survey. The water of Fish Springs is not suited for human consumption, being warm (~80 °F (27 °C)) and highly saline.
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-11. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
@@ -48,7 +48,7 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-11. 
 | Crest Lupine -> Common raven | gg | Corvus corax -> Lupinus arbustus | 0 record(s):  |
 | Boraxweed -> Common raven | gf | Corvus corax -> Nitrophila occidentalis | 0 record(s):  |
 | Mallard -> Hen Harrier | g | Circus cyaneus -> Anas platyrhynchos | 2 record(s): Circus cyaneus eats Anas platyrhynchos; Circus cyaneus preysOn Anas platyrhynchos |
-| White-tailed antelope squirrel -> Gopher snake | g | Pituophis catenifer -> Ammospermophilus leucurus | 3 record(s): Pituophis catenifer eats Ammospermophilus leucurus; Pituophis catenifer deserticola eats Ammospermophilus leucurus; Pituophis catenifer deserticola preysOn Ammospermophilus leucurus |
+| White-tailed antelope squirrel -> Gopher snake | g | Pituophis catenifer -> Ammospermophilus leucurus | 3 record(s): Pituophis catenifer deserticola eats Ammospermophilus leucurus; Pituophis catenifer eats Ammospermophilus leucurus; Pituophis catenifer deserticola preysOn Ammospermophilus leucurus |
 | Crest Lupine -> Coyote | gf | Canis latrans -> Lupinus arbustus | 0 record(s):  |
 | Mallard -> Coyote | g | Canis latrans -> Anas platyrhynchos | 3 record(s): Canis latrans eats Anas platyrhynchos; Canis latrans preysOn Anas platyrhynchos; Coyote eats Anas platyrhynchos |
 | Canada goose -> Coyote | g | Canis latrans -> Branta canadensis | 2 record(s): Canis latrans eats Branta canadensis; Canis latrans preysOn Branta canadensis |
@@ -68,9 +68,12 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-11. 
 | House mouse -> Hen Harrier | g | Circus cyaneus -> Mus musculus | 1 record(s): Circus cyaneus eats Mus musculus |
 | Common Reed -> Common raven | g | Corvus corax -> Phragmites australis | 1 record(s): Corvus corax eats Phragmites australis |
 | Tufted evening-primrose -> Common raven | gg | Corvus corax -> Oenothera cespitosa | 0 record(s):  |
-| Eastern deer mouse -> Gopher snake | g | Pituophis catenifer -> Peromyscus maniculatus | 3 record(s): Pituophis catenifer sayi preysOn Peromyscus maniculatus; Pituophis catenifer eats Peromyscus maniculatus; Pituophis catenifer preysOn Peromyscus maniculatus |
+| Eastern deer mouse -> Gopher snake | g | Pituophis catenifer -> Peromyscus maniculatus | 3 record(s): Pituophis catenifer eats Peromyscus maniculatus; Pituophis catenifer preysOn Peromyscus maniculatus; Pituophis catenifer sayi preysOn Peromyscus maniculatus |
 | Muskrat -> Gopher snake | g | Pituophis catenifer -> Ondatra zibethicus | 1 record(s): Pituophis catenifer preysOn Ondatra zibethicus |
 | House mouse -> Gopher snake | g | Pituophis catenifer -> Mus musculus | 2 record(s): Pituophis catenifer preysOn Mus musculus; Pituophis catenifer catenifer preysOn Mus musculus |
+| House mouse -> Coyote | cd | Canis latrans -> Mus musculus | 3 record(s): Canis latrans eats Mus musculus; Canis latrans preysOn Mus musculus |
+| Muskrat -> Coyote | cd | Canis latrans -> Ondatra zibethicus | 4 record(s): Canis latrans eats Ondatra zibethicus; Canis latrans preysOn Ondatra zibethicus; Coyote eats Ondatra zibethicus |
+| Eastern deer mouse -> Coyote | cd | Canis latrans -> Peromyscus maniculatus | 2 record(s): Canis latrans eats Peromyscus maniculatus |
 
 ### Links with no GloBI record (be careful with these)
 (none)

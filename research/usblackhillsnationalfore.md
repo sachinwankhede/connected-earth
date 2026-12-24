@@ -1,6 +1,6 @@
 # Research file: Black Hills National Forest (usblackhillsnationalfore)
 
-Retrieved 2026-12-11. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 South Dakota, Wyoming, USA. Coordinates 43.981, -103.6825. Kind: Forest.
@@ -19,7 +19,7 @@ Mintleaf Beebalm (Monarda fistulosa), Beaked willow (Salix bebbiana), Black-eyed
 
 ## 4. Wikipedia text
 ### Black Hills National Forest
-Source: <https://en.wikipedia.org/wiki/Black_Hills_National_Forest> (CC BY-SA), retrieved 2026-12-11.
+Source: <https://en.wikipedia.org/wiki/Black_Hills_National_Forest> (CC BY-SA), retrieved 2026-12-24. Revision 1386046323.
 
 Black Hills National Forest is located in southwestern South Dakota and northeastern Wyoming, United States. The forest has an area of over 1.25 million acres (5,066 km2) and is managed by the Forest Service. Forest headquarters are located in Custer, South Dakota. There are local ranger district offices in Custer, Rapid City, and Spearfish in South Dakota, and in Sundance, Wyoming.
 Predominantly ponderosa pine, the forest also includes hard woods like aspen, bur oak, and birch.  The lower elevations include grassland prairie, but the National Forest System lands encompass most of the mountainous region known as the Black Hills of South Dakota and Wyoming. Within the forest is Black Elk Peak which is the tallest mountain in South Dakota and the highest peak east of the Rocky Mountains in the United States.
@@ -44,7 +44,7 @@ While ponderosa pine is the most common tree species found in the forest, spruce
 == Gallery ==
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-11. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
@@ -93,7 +93,7 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-11. 
 | Red Clover -> White-tailed deer | gg | Odocoileus virginianus -> Trifolium pratense | 0 record(s):  |
 | Bur oak -> White-tailed deer | gg | Odocoileus virginianus -> Quercus macrocarpa | 0 record(s):  |
 | Great Mullein -> White-tailed deer | g | Odocoileus virginianus -> Verbascum thapsus | 1 record(s): Odocoileus virginianus eats Verbascum thapsus |
-| Chokecherry -> American Robin | g | Turdus migratorius -> Prunus virginiana | 2 record(s): Turdus migratorius eats Prunus virginiana; Turdus migratorius eats Prunus serotina |
+| Chokecherry -> American Robin | g | Turdus migratorius -> Prunus virginiana | 2 record(s): Turdus migratorius eats Prunus serotina; Turdus migratorius eats Prunus virginiana |
 | Bull Pine -> American Robin | gg | Turdus migratorius -> Pinus ponderosa | 0 record(s):  |
 | Red Clover -> American Robin | gg | Turdus migratorius -> Trifolium pratense | 0 record(s):  |
 | Bull Pine -> Red-breasted Nuthatch | gg | Sitta canadensis -> Pinus ponderosa | 1 record(s): Sitta canadensis eats Pinus resinosa |

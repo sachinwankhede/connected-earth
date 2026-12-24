@@ -1,6 +1,6 @@
 # Research file: San Angelo State Park (txsanangelo)
 
-Retrieved 2026-12-05. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Texas, USA. Coordinates 31.5011, -100.5404. Kind: Forest.
@@ -14,12 +14,12 @@ Texas, USA. Coordinates 31.5011, -100.5404. Kind: Forest.
 
 **Current sources:** Wikipedia: San Angelo State Park <https://en.wikipedia.org/wiki/San_Angelo_State_Park>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
 
-## 3. Species in the app (15)
-Silverleaf nightshade (Solanum elaeagnifolium), Texas sage (Salvia texana), Dakota mock vervain (Verbena bipinnatifida), Desert sumac (Rhus microphylla), Antelope horns (Asclepias asperula), Texas nightshade (Solanum triquetrum), White-crowned Sparrow (Zonotrichia leucophrys), Northern Cardinal (Cardinalis cardinalis), White-winged dove (Zenaida asiatica), Variegated Fritillary (Euptoieta claudia), Eastern cottontail (Sylvilagus floridanus), Northern Mockingbird (Mimus polyglottos), Turkey vulture (Cathartes aura), Variegated Meadowhawk (Sympetrum corruptum), Gray fox (Urocyon cinereoargenteus)
+## 3. Species in the app (21)
+Silverleaf nightshade (Solanum elaeagnifolium), Texas sage (Salvia texana), Dakota mock vervain (Verbena bipinnatifida), Desert sumac (Rhus microphylla), Antelope horns (Asclepias asperula), Texas nightshade (Solanum triquetrum), White-crowned Sparrow (Zonotrichia leucophrys), Northern Cardinal (Cardinalis cardinalis), White-winged dove (Zenaida asiatica), Variegated Fritillary (Euptoieta claudia), Eastern cottontail (Sylvilagus floridanus), Northern Mockingbird (Mimus polyglottos), Turkey vulture (Cathartes aura), Variegated Meadowhawk (Sympetrum corruptum), Gray fox (Urocyon cinereoargenteus), Honey mesquite (Prosopis glandulosa), House Finch (Haemorhous mexicanus), House Sparrow (Passer domesticus), Gulf Fritillary (Dione vanillae), White-tailed deer (Odocoileus virginianus), Hispid cotton rat (Sigmodon hispidus)
 
 ## 4. Wikipedia text
 ### San Angelo State Park
-Source: <https://en.wikipedia.org/wiki/San_Angelo_State_Park> (CC BY-SA), retrieved 2026-12-05.
+Source: <https://en.wikipedia.org/wiki/San_Angelo_State_Park> (CC BY-SA), retrieved 2026-12-24. Revision 1368218593.
 
 San Angelo State Park is a 7,677 acres (3,107 ha) state park in Tom Green County, Texas, United States on the shores of the O.C. Fisher Reservoir near the eastern edge of San Angelo. The park is composed of two units, the north unit and south unit. The park opened in 1995 and is managed by the Texas Parks and Wildlife Department.
 
@@ -39,7 +39,7 @@ Prickly pear cactus and Christmas cholla, honey mesquite and redberry juniper fi
 Camping facilities at the park include six enclosed, air-conditioned, and heated cabins and numerous campsites with water and electricity, picnic tables, and grills, and nearby restroom facilities. The park also has over 45 miles of developed trails suitable for hiking, mountain biking, and horseback riding. Boat ramps and a fishing pier support boating, fishing, and paddling pursuits. Swimming in the lake is permitted. With a State Park Annual Hunting Permit, deer and turkey hunting is available at scheduled times.
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-05. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
@@ -71,7 +71,26 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-05. 
 | Texas sage -> Gray fox | gf | Urocyon cinereoargenteus -> Salvia texana | 0 record(s):  |
 | Dakota mock vervain -> Gray fox | gf | Urocyon cinereoargenteus -> Verbena bipinnatifida | 0 record(s):  |
 | Eastern cottontail -> Gray fox | g | Urocyon cinereoargenteus -> Sylvilagus floridanus | 3 record(s): Urocyon cinereoargenteus eats Sylvilagus floridanus; Urocyon cinereoargenteus preysOn Sylvilagus floridanus |
-| Dakota mock vervain -> Variegated Meadowhawk | gf | Sympetrum corruptum -> Verbena bipinnatifida | 0 record(s):  |
+| Honey mesquite -> White-winged dove | gg | Zenaida asiatica -> Prosopis glandulosa | 0 record(s):  |
+| Silverleaf nightshade -> House Finch | gg | Haemorhous mexicanus -> Solanum elaeagnifolium | 0 record(s):  |
+| Desert sumac -> House Finch | gg | Haemorhous mexicanus -> Rhus microphylla | 0 record(s):  |
+| Dakota mock vervain -> House Finch | gf | Haemorhous mexicanus -> Verbena bipinnatifida | 0 record(s):  |
+| Texas sage -> House Finch | gg | Haemorhous mexicanus -> Salvia texana | 0 record(s):  |
+| Honey mesquite -> House Finch | gf | Haemorhous mexicanus -> Prosopis glandulosa | 0 record(s):  |
+| Silverleaf nightshade -> House Sparrow | gg | Passer domesticus -> Solanum elaeagnifolium | 0 record(s):  |
+| Desert sumac -> House Sparrow | gg | Passer domesticus -> Rhus microphylla | 0 record(s):  |
+| Dakota mock vervain -> House Sparrow | gg | Passer domesticus -> Verbena bipinnatifida | 0 record(s):  |
+| Texas sage -> House Sparrow | gg | Passer domesticus -> Salvia texana | 0 record(s):  |
+| Honey mesquite -> House Sparrow | gf | Passer domesticus -> Prosopis glandulosa | 0 record(s):  |
+| Honey mesquite -> Northern Cardinal | gf | Cardinalis cardinalis -> Prosopis glandulosa | 0 record(s):  |
+| Honey mesquite -> White-tailed deer | gf | Odocoileus virginianus -> Prosopis glandulosa | 0 record(s):  |
+| Texas sage -> Hispid cotton rat | gf | Sigmodon hispidus -> Salvia texana | 0 record(s):  |
+| Honey mesquite -> Eastern cottontail | gf | Sylvilagus floridanus -> Prosopis glandulosa | 0 record(s):  |
+| Silverleaf nightshade -> Gulf Fritillary | gg | Dione vanillae -> Solanum elaeagnifolium | 0 record(s):  |
+| Dakota mock vervain -> Gulf Fritillary | gg | Dione vanillae -> Verbena bipinnatifida | 0 record(s):  |
+| Texas sage -> Gulf Fritillary | gg | Dione vanillae -> Salvia texana | 0 record(s):  |
+| Honey mesquite -> Gulf Fritillary | gf | Dione vanillae -> Prosopis glandulosa | 0 record(s):  |
+| Honey mesquite -> Northern Mockingbird | gf | Mimus polyglottos -> Prosopis glandulosa | 0 record(s):  |
 
 ### Links with no GloBI record (be careful with these)
 (none)

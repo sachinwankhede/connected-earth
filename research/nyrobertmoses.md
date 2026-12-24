@@ -1,6 +1,6 @@
 # Research file: Robert Moses State Park (nyrobertmoses)
 
-Retrieved 2026-12-04. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 New York, USA. Coordinates 42.817, -74.0485. Kind: Forest.
@@ -14,12 +14,12 @@ New York, USA. Coordinates 42.817, -74.0485. Kind: Forest.
 
 **Current sources:** Wikipedia: Robert Moses State Park <https://en.wikipedia.org/wiki/Robert_Moses_State_Park>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
 
-## 3. Species in the app (17)
-Fly honeysuckle (Lonicera canadensis), Purpleflowering Raspberry (Rubus odoratus), American beech (Fagus grandifolia), Wild Sarsaparilla (Aralia nudicaulis), Striped maple (Acer pensylvanicum), Chestnut oak (Quercus montana), Black-capped Chickadee (Poecile atricapillus), American Goldfinch (Spinus tristis), Tufted Titmouse (Baeolophus bicolor), Common Eastern Bumble Bee (Bombus impatiens), Io Moth (Automeris io), European rabbit (Oryctolagus cuniculus), White-tailed deer (Odocoileus virginianus), American Crow (Corvus brachyrhynchos), American Robin (Turdus migratorius), Blue Jay (Cyanocitta cristata), Eastern Yellowjacket (Vespula maculifrons)
+## 3. Species in the app (29)
+Fly honeysuckle (Lonicera canadensis), Purpleflowering Raspberry (Rubus odoratus), American beech (Fagus grandifolia), Wild Sarsaparilla (Aralia nudicaulis), Striped maple (Acer pensylvanicum), Chestnut oak (Quercus montana), Black-capped Chickadee (Poecile atricapillus), American Goldfinch (Spinus tristis), Tufted Titmouse (Baeolophus bicolor), Common Eastern Bumble Bee (Bombus impatiens), Io Moth (Automeris io), European rabbit (Oryctolagus cuniculus), White-tailed deer (Odocoileus virginianus), American Crow (Corvus brachyrhynchos), American Robin (Turdus migratorius), Blue Jay (Cyanocitta cristata), Eastern Yellowjacket (Vespula maculifrons), Eastern white pine (Pinus strobus), Many-flowered Rose (Rosa multiflora), Jewelweed (Impatiens pallida), Virginia-creeper (Parthenocissus quinquefolia), Northern Cardinal (Cardinalis cardinalis), Cresson's Andrena (Andrena cressonii), American red squirrel (Tamiasciurus hudsonicus), Eastern cottontail (Sylvilagus floridanus), Groundhog (Marmota monax), Harlequin ladybird (Harmonia axyridis), Milk snake (Lampropeltis triangulum), Coyote (Canis latrans)
 
 ## 4. Wikipedia text
 ### Robert Moses State Park
-Source: <https://en.wikipedia.org/wiki/Robert_Moses_State_Park> (CC BY-SA), retrieved 2026-12-04.
+Source: <https://en.wikipedia.org/wiki/Robert_Moses_State_Park> (CC BY-SA), retrieved 2026-12-24. Revision 1378971804.
 
 Robert Moses State Park is a 875-acre (3.54 km2) state park in southern Suffolk County, New York. The park lies on the western end of Fire Island, one of the central barrier islands off the southern coast of Long Island, and is known for its five-mile (8.0 km) stretch of beaches on the Atlantic Ocean. The park is accessible from Long Island by the Robert Moses Causeway across Great South Bay.
 Established as Fire Island State Park in 1908, the park is the oldest state park on Long Island. It was renamed to honor Robert Moses, the influential mid-20th century urban planner and former president of the Long Island State Park Commission. Recently, some lawmakers have suggested the park should revert to its previous name or to something that better reflects its location.
@@ -52,7 +52,7 @@ In 2019 a proposal was made by Manhattanville representative Daniel J. O'Donnell
 As of 2014, the facility attracts approximately 3.5 million visitors per year.
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-04. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
@@ -97,7 +97,48 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-04. 
 | American beech -> Blue Jay | g | Cyanocitta cristata -> Fagus grandifolia | 0 record(s):  |
 | Chestnut oak -> Eastern Yellowjacket | gg | Vespula maculifrons -> Quercus montana | 0 record(s):  |
 | American beech -> Eastern Yellowjacket | gf | Vespula maculifrons -> Fagus grandifolia | 0 record(s):  |
+| Purpleflowering Raspberry -> Northern Cardinal | gg | Cardinalis cardinalis -> Rubus odoratus | 0 record(s):  |
+| Striped maple -> Northern Cardinal | gg | Cardinalis cardinalis -> Acer pensylvanicum | 0 record(s):  |
+| Many-flowered Rose -> Northern Cardinal | gg | Cardinalis cardinalis -> Rosa multiflora | 0 record(s):  |
+| Virginia-creeper -> Northern Cardinal | gf | Cardinalis cardinalis -> Parthenocissus quinquefolia | 0 record(s):  |
+| Eastern white pine -> Black-capped Chickadee | g | Poecile atricapillus -> Pinus strobus | 1 record(s): Poecile atricapillus eats Pinus strobus |
+| Eastern white pine -> American Goldfinch | gg | Spinus tristis -> Pinus strobus | 0 record(s):  |
+| Purpleflowering Raspberry -> Cresson's Andrena | gf | Andrena cressonii -> Rubus odoratus | 0 record(s):  |
+| Striped maple -> Cresson's Andrena | gf | Andrena cressonii -> Acer pensylvanicum | 0 record(s):  |
+| Many-flowered Rose -> Cresson's Andrena | gf | Andrena cressonii -> Rosa multiflora | 0 record(s):  |
+| Eastern white pine -> American red squirrel | g | Tamiasciurus hudsonicus -> Pinus strobus | 1 record(s): Tamiasciurus hudsonicus eats Pinus strobus |
+| Striped maple -> American red squirrel | gg | Tamiasciurus hudsonicus -> Acer pensylvanicum | 0 record(s):  |
+| Striped maple -> Eastern cottontail | gg | Sylvilagus floridanus -> Acer pensylvanicum | 0 record(s):  |
+| Jewelweed -> Eastern cottontail | gg | Sylvilagus floridanus -> Impatiens pallida | 0 record(s):  |
+| Virginia-creeper -> Eastern cottontail | g | Sylvilagus floridanus -> Parthenocissus quinquefolia | 1 record(s): Sylvilagus floridanus eats Parthenocissus quinquefolia |
+| Many-flowered Rose -> European rabbit | gf | Oryctolagus cuniculus -> Rosa multiflora | 0 record(s):  |
+| Purpleflowering Raspberry -> Groundhog | gg | Marmota monax -> Rubus odoratus | 0 record(s):  |
+| Many-flowered Rose -> Groundhog | gg | Marmota monax -> Rosa multiflora | 0 record(s):  |
+| Jewelweed -> Groundhog | gg | Marmota monax -> Impatiens pallida | 0 record(s):  |
+| Many-flowered Rose -> Blue Jay | gf | Cyanocitta cristata -> Rosa multiflora | 0 record(s):  |
 
 ### Links with no GloBI record (be careful with these)
-(none)
+- Virginia-creeper -> Blue Jay (not queried this run)
+- Eastern white pine -> American Robin (not queried this run)
+- Many-flowered Rose -> American Robin (not queried this run)
+- Virginia-creeper -> American Robin (not queried this run)
+- Many-flowered Rose -> American Crow (not queried this run)
+- Virginia-creeper -> American Crow (not queried this run)
+- Purpleflowering Raspberry -> Harlequin ladybird (not queried this run)
+- Eastern white pine -> Harlequin ladybird (not queried this run)
+- Striped maple -> Harlequin ladybird (not queried this run)
+- Many-flowered Rose -> Harlequin ladybird (not queried this run)
+- Northern Cardinal -> Milk snake (not queried this run)
+- Groundhog -> Milk snake (not queried this run)
+- Purpleflowering Raspberry -> Coyote (not queried this run)
+- Eastern white pine -> Coyote (not queried this run)
+- Striped maple -> Coyote (not queried this run)
+- Many-flowered Rose -> Coyote (not queried this run)
+- Virginia-creeper -> Coyote (not queried this run)
+- American red squirrel -> Coyote (not queried this run)
+- Eastern cottontail -> Coyote (not queried this run)
+- Groundhog -> Coyote (not queried this run)
+- American Crow -> Coyote (not queried this run)
+- Milk snake -> Coyote (not queried this run)
+- White-tailed deer -> Coyote (not queried this run)
 

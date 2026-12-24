@@ -1,6 +1,6 @@
 # Research file: Pinson Mounds (tnpinsonmounds)
 
-Retrieved 2026-11-13. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Tennessee, USA. Coordinates 35.4984, -88.6911. Kind: Forest.
@@ -15,11 +15,11 @@ Tennessee, USA. Coordinates 35.4984, -88.6911. Kind: Forest.
 **Current sources:** Wikipedia: Pinson Mounds <https://en.wikipedia.org/wiki/Pinson_Mounds>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
 
 ## 3. Species in the app (23)
-mayapple (podophyllum peltatum), easternredbud (cercis canadensis), easternpersimm (diospyros virginiana), yarrow (achillea millefolium), blacksumac (rhus copallina), virginiasaxifr (micranthes virginiensis), northerncardin (cardinalis cardinalis), tuftedtitmouse (baeolophus bicolor), variegatedfrit (euptoieta claudia), swarthyskipper (nastra lherminier), gulffritillary (dione vanillae), easterngraysqu (sciurus carolinensis), whitetaileddee (odocoileus virginianus), easterncottont (sylvilagus floridanus), easternbluebir (sialia sialis), americancrow (corvus brachyrhynchos), redbelliedwood (melanerpes carolinus), carolinawren (thryothorus ludovicianus), cottonmouth (agkistrodon piscivorus), sun (sunlight), rain (rainfall), soil (soil and nutrients), decomp (decomposer community)
+Mayapple (Podophyllum peltatum), Eastern Redbud (Cercis canadensis), Eastern Persimmon (Diospyros virginiana), Yarrow (Achillea millefolium), Virginia saxifrage (Micranthes virginiensis), Northern Cardinal (Cardinalis cardinalis), Tufted Titmouse (Baeolophus bicolor), Variegated Fritillary (Euptoieta claudia), Swarthy Skipper (Nastra lherminier), Gulf Fritillary (Dione vanillae), Eastern gray squirrel (Sciurus carolinensis), White-tailed deer (Odocoileus virginianus), Eastern cottontail (Sylvilagus floridanus), Eastern Bluebird (Sialia sialis), American Crow (Corvus brachyrhynchos), Red-bellied Woodpecker (Melanerpes carolinus), Carolina Wren (Thryothorus ludovicianus), Cottonmouth (Agkistrodon piscivorus), Butterfly Milkweed (Asclepias tuberosa), Purple Passionflower (Passiflora incarnata), Sweetgum (Liquidambar styraciflua), Groundhog (Marmota monax), Coyote (Canis latrans)
 
 ## 4. Wikipedia text
 ### Pinson Mounds
-Source: <https://en.wikipedia.org/wiki/Pinson_Mounds> (CC BY-SA), retrieved 2026-11-13.
+Source: <https://en.wikipedia.org/wiki/Pinson_Mounds> (CC BY-SA), retrieved 2026-12-24. Revision 1392772236.
 
 The Pinson Mounds comprise a prehistoric Native American complex located in Madison County, Tennessee, in the region that is known as the Eastern Woodlands. The complex, which includes 17 mounds, an earthen geometric enclosure, and numerous habitation areas, was most likely built during the Middle Woodland period (c. 1-500 AD).  The complex is the largest group of Middle Woodland mounds in the United States.  Sauls' Mound, at 72 feet (22 m), is the second-highest surviving mound in the United States.
 The Pinson Mounds are now part of Pinson Mounds State Archaeological Park, one of two archaeological parks in Tennessee (the other being Old Stone Fort near Manchester). Pinson Mounds is a National Historic Landmark and is listed on the National Register of Historic Places.
@@ -70,41 +70,50 @@ In the 1970s, John Broster of the Tennessee Division of Archaeology carried out 
 [...trimmed]
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-11-13. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
+| Eastern Redbud -> Northern Cardinal | g | Cardinalis cardinalis -> Cercis canadensis | 1 record(s): Cardinalis cardinalis eats Cercis canadensis |
+| Eastern Persimmon -> Northern Cardinal | gg | Cardinalis cardinalis -> Diospyros virginiana | 0 record(s):  |
+| Yarrow -> Northern Cardinal | gf | Cardinalis cardinalis -> Achillea millefolium | 0 record(s):  |
+| Yarrow -> Tufted Titmouse | gf | Baeolophus bicolor -> Achillea millefolium | 0 record(s):  |
+| Mayapple -> Eastern gray squirrel | gf | Sciurus carolinensis -> Podophyllum peltatum | 0 record(s):  |
+| Eastern Redbud -> Eastern gray squirrel | gf | Sciurus carolinensis -> Cercis canadensis | 0 record(s):  |
+| Eastern Redbud -> Variegated Fritillary | gf | Euptoieta claudia -> Cercis canadensis | 0 record(s):  |
+| Yarrow -> Variegated Fritillary | gf | Euptoieta claudia -> Achillea millefolium | 0 record(s):  |
+| Eastern Redbud -> Swarthy Skipper | gf | Nastra lherminier -> Cercis canadensis | 0 record(s):  |
+| Yarrow -> Swarthy Skipper | gf | Nastra lherminier -> Achillea millefolium | 0 record(s):  |
+| Mayapple -> White-tailed deer | gf | Odocoileus virginianus -> Podophyllum peltatum | 0 record(s):  |
+| Eastern Redbud -> White-tailed deer | gf | Odocoileus virginianus -> Cercis canadensis | 0 record(s):  |
+| Yarrow -> White-tailed deer | gf | Odocoileus virginianus -> Achillea millefolium | 0 record(s):  |
+| Eastern Redbud -> Gulf Fritillary | gg | Dione vanillae -> Cercis canadensis | 0 record(s):  |
+| Yarrow -> Gulf Fritillary | g | Dione vanillae -> Achillea millefolium | 1 record(s): Dione vanillae eats Achillea millefolium |
+| Mayapple -> Eastern cottontail | gf | Sylvilagus floridanus -> Podophyllum peltatum | 0 record(s):  |
+| Eastern Redbud -> Eastern cottontail | gf | Sylvilagus floridanus -> Cercis canadensis | 0 record(s):  |
+| Mayapple -> Eastern Bluebird | gf | Sialia sialis -> Podophyllum peltatum | 0 record(s):  |
+| Eastern Persimmon -> Eastern Bluebird | g | Sialia sialis -> Diospyros virginiana | 0 record(s):  |
+| Eastern Persimmon -> American Crow | gg | Corvus brachyrhynchos -> Diospyros virginiana | 0 record(s):  |
+| Yarrow -> American Crow | gf | Corvus brachyrhynchos -> Achillea millefolium | 0 record(s):  |
+| Eastern Redbud -> Red-bellied Woodpecker | gf | Melanerpes carolinus -> Cercis canadensis | 0 record(s):  |
+| Yarrow -> Red-bellied Woodpecker | gf | Melanerpes carolinus -> Achillea millefolium | 0 record(s):  |
+| Northern Cardinal -> Cottonmouth | g | Agkistrodon piscivorus -> Cardinalis cardinalis | 2 record(s): Agkistrodon piscivorus eats Cardinalis cardinalis; Agkistrodon piscivorus preysOn Cardinalis cardinalis |
+| Purple Passionflower -> Northern Cardinal | gg | Cardinalis cardinalis -> Passiflora incarnata | 0 record(s):  |
+| Sweetgum -> Eastern gray squirrel | g | Sciurus carolinensis -> Liquidambar styraciflua | 1 record(s): Sciurus carolinensis eats Liquidambar styraciflua |
+| Butterfly Milkweed -> Variegated Fritillary | g | Euptoieta claudia -> Asclepias tuberosa | 1 record(s): Euptoieta claudia eats Asclepias tuberosa |
+| Purple Passionflower -> Variegated Fritillary | g | Euptoieta claudia -> Passiflora incarnata | 1 record(s): Euptoieta claudia eats Passiflora incarnata |
+| Butterfly Milkweed -> Gulf Fritillary | gg | Dione vanillae -> Asclepias tuberosa | 0 record(s):  |
+| Purple Passionflower -> Gulf Fritillary | g | Dione vanillae -> Passiflora incarnata | 2 record(s): Agraulis vanillae eats Passiflora incarnata; Dione vanillae eats Passiflora incarnata |
+| Butterfly Milkweed -> Eastern cottontail | gg | Sylvilagus floridanus -> Asclepias tuberosa | 0 record(s):  |
+| Sweetgum -> American Crow | g | Corvus brachyrhynchos -> Liquidambar styraciflua | 1 record(s): Corvus brachyrhynchos eats Liquidambar styraciflua |
+| Sweetgum -> Red-bellied Woodpecker | g | Melanerpes carolinus -> Liquidambar styraciflua | 1 record(s): Melanerpes carolinus eats Liquidambar styraciflua |
+| Eastern Persimmon -> Coyote | g | Canis latrans -> Diospyros virginiana | 1 record(s): Canis latrans eats Diospyros virginiana |
+| Eastern gray squirrel -> Coyote | g | Canis latrans -> Sciurus carolinensis | 3 record(s): Canis latrans eats Sciurus carolinensis; Canis latrans preysOn Sciurus carolinensis |
+| White-tailed deer -> Coyote | g | Canis latrans -> Odocoileus virginianus | 5+ record(s): Coyote eats Odocoileus virginianus; Canis latrans eats Odocoileus virginianus; Canis latrans preysOn Odocoileus virginianus |
+| Eastern cottontail -> Coyote | g | Canis latrans -> Sylvilagus floridanus | 3 record(s): Canis latrans eats Sylvilagus floridanus; Canis latrans preysOn Sylvilagus floridanus |
+| Groundhog -> Coyote | g | Canis latrans -> Marmota monax | 3 record(s): Canis latrans eats Marmota monax; Canis latrans preysOn Marmota monax |
+| American Crow -> Coyote | g | Canis latrans -> Corvus brachyrhynchos | 1 record(s): Canis latrans eats Corvus brachyrhynchos |
 
 ### Links with no GloBI record (be careful with these)
-- easternredbud -> northerncardin (no evidence entry)
-- easternpersimm -> northerncardin (no evidence entry)
-- yarrow -> northerncardin (no evidence entry)
-- blacksumac -> northerncardin (no evidence entry)
-- yarrow -> tuftedtitmouse (no evidence entry)
-- blacksumac -> tuftedtitmouse (no evidence entry)
-- mayapple -> easterngraysqu (no evidence entry)
-- easternredbud -> easterngraysqu (no evidence entry)
-- blacksumac -> easterngraysqu (no evidence entry)
-- easternredbud -> variegatedfrit (no evidence entry)
-- yarrow -> variegatedfrit (no evidence entry)
-- easternredbud -> swarthyskipper (no evidence entry)
-- yarrow -> swarthyskipper (no evidence entry)
-- mayapple -> whitetaileddee (no evidence entry)
-- easternredbud -> whitetaileddee (no evidence entry)
-- yarrow -> whitetaileddee (no evidence entry)
-- easternredbud -> gulffritillary (no evidence entry)
-- yarrow -> gulffritillary (no evidence entry)
-- mayapple -> easterncottont (no evidence entry)
-- easternredbud -> easterncottont (no evidence entry)
-- mayapple -> easternbluebir (no evidence entry)
-- easternpersimm -> easternbluebir (no evidence entry)
-- blacksumac -> easternbluebir (no evidence entry)
-- easternpersimm -> americancrow (no evidence entry)
-- yarrow -> americancrow (no evidence entry)
-- blacksumac -> americancrow (no evidence entry)
-- easternredbud -> redbelliedwood (no evidence entry)
-- yarrow -> redbelliedwood (no evidence entry)
-- blacksumac -> redbelliedwood (no evidence entry)
-- blacksumac -> carolinawren (no evidence entry)
-- northerncardin -> cottonmouth (no evidence entry)
+(none)
 

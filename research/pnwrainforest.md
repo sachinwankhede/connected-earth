@@ -1,6 +1,6 @@
 # Research file: Pacific Northwest Rainforest (pnwrainforest)
 
-Retrieved 2026-10-29. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Olympic Peninsula, Washington, USA. Coordinates 47.8, -123.7. Kind: Forest.
@@ -10,18 +10,18 @@ Olympic Peninsula, Washington, USA. Coordinates 47.8, -123.7. Kind: Forest.
 
 **Why it matters:** (none)
 
-**Current notes on sources:** Feeding links were checked against the sources listed where they state them. Where the sources are silent, links come from general ecological knowledge and are illustrative. Feeding links that match a GloBI (Global Biotic Interactions) record are marked in the node details, with a link to the records. A few links were added from GloBI records.
+**Current notes on sources:** The story and why it matters come from the Wikipedia articles listed below (Hoh Rainforest, Olympic National Park, Temperate rainforest). Individual species and links have not been checked one by one. Feeding links that match a GloBI (Global Biotic Interactions) record are marked in the node details, with a link to the records. A few links were added from GloBI records.
 
-**Current sources:** Wikipedia: Olympic National Park <https://en.wikipedia.org/wiki/Olympic_National_Park>; Wikipedia: Temperate rainforest <https://en.wikipedia.org/wiki/Temperate_rainforest>; Wikipedia: Roosevelt elk <https://en.wikipedia.org/wiki/Roosevelt_elk>; Wikipedia: Northern spotted owl <https://en.wikipedia.org/wiki/Northern_spotted_owl>; Wikipedia: Bald eagle <https://en.wikipedia.org/wiki/Bald_eagle>; Helfield & Naiman 2001, Ecology: salmon-derived nitrogen and riparian forest growth <https://www.biol.wwu.edu/hooper/Helfield&Naiman2001Ecol_Salmon-derivedN&ForestGrowth.pdf>
+**Current sources:** Wikipedia: Olympic National Park <https://en.wikipedia.org/wiki/Olympic_National_Park>; Wikipedia: Temperate rainforest <https://en.wikipedia.org/wiki/Temperate_rainforest>; Wikipedia: Roosevelt elk <https://en.wikipedia.org/wiki/Roosevelt_elk>; Wikipedia: Northern spotted owl <https://en.wikipedia.org/wiki/Northern_spotted_owl>; Wikipedia: Bald eagle <https://en.wikipedia.org/wiki/Bald_eagle>; Helfield & Naiman 2001, Ecology: salmon-derived nitrogen and riparian forest growth <https://www.biol.wwu.edu/hooper/Helfield&Naiman2001Ecol_Salmon-derivedN&ForestGrowth.pdf>; Wikipedia: Hoh Rainforest <https://en.wikipedia.org/wiki/Hoh_Rainforest>
 
 ## 3. Species in the app (20)
-rain (heavy rain and fog), sun (sunlight), soil (forest soil nutrients), marinen (salmon-borne nitrogen), Fungi and bacteria (fungi and bacteria), sitka (picea sitchensis), hemlock (tsuga heterophylla), dfir (pseudotsuga menziesii), moss (bryophyta, polypodiopsida), shrubs (rubus spectabilis, oplopanax horridus), phyto (marine algae), Krill and small ocean prey (euphausiacea), slug (ariolimax columbianus), elk (cervus canadensis roosevelti), squirrel (glaucomys sabrinus), salmon (oncorhynchus spp.), American black bear (ursus americanus), eagle (haliaeetus leucocephalus), owl (strix occidentalis caurina), Cougar (puma concolor)
+Sitka spruce (Picea sitchensis), Western hemlock (Tsuga heterophylla), Douglas Fir (Pseudotsuga menziesii), Pacific banana slug (Ariolimax columbianus), Roosevelt elk (Cervus canadensis roosevelti), Northern flying squirrel (Glaucomys sabrinus), American black bear (Ursus americanus), Bald eagle (Haliaeetus leucocephalus), Cougar (Puma concolor), Oregon crab apple (Malus fusca), Pearly Everlasting (Anaphalis margaritacea), Common Cowparsnip (Heracleum maximum), Mountain hemlock (Tsuga mertensiana), Dark-eyed Junco (Junco hyemalis), Western Bumble Bee (Bombus occidentalis), Mule deer (Odocoileus hemionus), Red deer (Cervus elaphus), Northwestern deer mouse (Peromyscus keeni), Varied Thrush (Ixoreus naevius), Hermit Thrush (Catharus guttatus)
 
 ## 4. Wikipedia text
 ### Hoh Rainforest
-Source: <https://en.wikipedia.org/wiki/Hoh_Rainforest> (CC BY-SA), retrieved 2026-10-29.
+Source: <https://en.wikipedia.org/wiki/Hoh_Rainforest> (CC BY-SA), retrieved 2026-12-24. Revision 1392950040.
 
-Hoh Rainforest is one of the largest temperate rainforests in the United States, located on the Olympic Peninsula in western Washington state. It encompasses 24 square miles (62 km2) of low elevation forest along the Hoh River, ranging from 394 to 2,493 feet (120 to 760 m). The rainforest receives an average of 140 inches (360 cm) of annual precipitation—among the rainiest places in the United States. The Hoh River valley was formed thousands of years ago by glaciers and is the ancestral home of the Hoh people.
+Hoh Rainforest is one of the largest temperate rainforests in the United States, located on the Olympic Peninsula in western Washington state. The rainforest receives an average of 140 inches (360 cm) of annual precipitation—among the rainiest places in the United States. The Hoh River valley was formed thousands of years ago by glaciers and is the ancestral home of the Hoh people.
 Within Olympic National Park, the forest is protected from commercial exploitation. Between the park boundary and the Pacific Ocean, 48 km (30 mi) of river, much of the forest has been logged within the last century, although many pockets of forest remain. According to the National Park Service, in 2024 approximately 460,000 people visited the Hoh District, which includes the rainforest and its visitor center.
 The protected portion of the forest includes the "One Square Inch of Silence", a 1-square-inch (6.5 cm2) monument to mark what it deems the "quietest place in the United States". It was placed in 2005 as part of a demonstration in favor of noise control.
 
@@ -52,7 +52,7 @@ The Hoh Rainforest is home to a National Park Service ranger station, from which
 Near the visitor center is the Hall of Mosses Trail, a short trail—0.8 miles (1.3 km)— which gives visitors a feel for the local ecosystem and views of maples draped with large growths of spikemoss. There is also the Spruce Nature Trail (1.2 miles (1.9 km)), which includes signs that identify various trailside trees and plants.
 
 ### Olympic National Park
-Source: <https://en.wikipedia.org/wiki/Olympic_National_Park> (CC BY-SA), retrieved 2026-10-29.
+Source: <https://en.wikipedia.org/wiki/Olympic_National_Park> (CC BY-SA), retrieved 2026-12-24. Revision 1390515608.
 
 Olympic National Park is a national park of the United States located in Washington, on the Olympic Peninsula. The park has four regions: the Pacific coastline, the west-side temperate rainforest, alpine areas, and the forests of the drier east side. Within the park there are three distinct ecosystems, including subalpine forest and wildflower meadow, temperate forest, and the rugged Pacific coast.
 President Theodore Roosevelt originally designated the park as Mount Olympus National Monument on March 2, 1909. The monument was redesignated a national park by Congress and President Franklin D. Roosevelt on June 29, 1938. In 1976, Olympic National Park was designated by UNESCO as an International Biosphere Reserve, and in 1981 as a World Heritage Site. In 1988, Congress designated 95 percent of the park (1,370 square miles (3,500 km2)) as the Olympic Wilderness, which was renamed Daniel J. Evans Wilderness in honor of the former Washington state Governor and U.S. Senator Daniel J. Evans in 2017. During his tenure in the Senate, Evans co-sponsored the 1988 bill that created the state's wilderness areas. It is the largest wilderness area in Washington.
@@ -95,7 +95,7 @@ The park also provides habitat for many species (like the Roosevelt elk) t
 [...trimmed]
 
 ### Temperate rainforest
-Source: <https://en.wikipedia.org/wiki/Temperate_rainforest> (CC BY-SA), retrieved 2026-10-29.
+Source: <https://en.wikipedia.org/wiki/Temperate_rainforest> (CC BY-SA), retrieved 2026-12-24. Revision 1384905778.
 
 Temperate rainforests are rainforests with coniferous or broadleaf forests that occur in the temperate zone and receive heavy rain.
 Temperate rainforests occur in oceanic moist regions around the world: the Pacific temperate rainforests of the North American Pacific Northwest as well as the Appalachian temperate rainforest in the Appalachian region of the United States; the Valdivian temperate rainforests of southwestern South America; the rainforests of New Zealand and southeastern Australia; northwest Europe (small pockets in Great Britain and larger areas in Ireland, southern Norway, northern Iberia and Brittany); the Eastern North Korea continuum; Japan; the White Sea–Prince Caspian Sea region from the southeasternmost coastal zone of the Bulgarian coast, through Turkey, to Georgia, and northern Iran.
@@ -103,7 +103,7 @@ The moist conditions of temperate rainforests generally have an understory of mo
 
 == Definition ==
 
-For temperate wetforests of North America, All black's definition is widely recognized:
+For temperate wetforests of North America, Alaback's definition is widely recognized:
 
 Annual precipitation over 140 cm (55 in) (KJ)
 Mean annual temperature is between 4 and 12 °C (39 and 54 °F).
@@ -143,37 +143,34 @@ The mild and wet environment supports the high diversity of fungi. Over 2,000 sp
 
 ==== Valdivian and Magellanic temperate rainforests ====
 
-The temperate rainforests of South America are located on the Pacific coast of southern Chile, on the west-facing slopes of the southern Chilean coast range, and the Andes Mountains in both Chile and Western Argentina down to the southern tip of South America, and are part of the Neotropical realm. Temperate
+The temperate rainforests of South America are located on the Pacific coast of southern Chile, on the west-facing slopes of the southern Chilean coast range, and the Andes Mountains in both Chile and Western Argentina down to the southern tip of South America, and are part of the Neotropical realm. Temperate r
 [...trimmed]
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-10-29. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
-| Krill and small ocean prey -> salmon | g | Oncorhynchus -> Euphausiacea | 5+ record(s): Oncorhynchus nerka eats Thysanoessa longipes; Oncorhynchus nerka preysOn Thysanoessa longipes; Oncorhynchus keta preysOn Thysanoessa longipes |
-| shrubs -> slug | g | Ariolimax columbianus -> Rubus spectabilis | 0 record(s):  |
-| shrubs -> American black bear | g | Ursus americanus -> Rubus spectabilis | 0 record(s):  |
-| salmon -> American black bear | g | Ursus americanus -> Oncorhynchus | 5+ record(s): Ursus americanus preysOn Oncorhynchus tshawytscha; Ursus americanus californiensis preysOn Oncorhynchus nerka; Ursus americanus preysOn Oncorhynchus nerka |
-| salmon -> eagle | g | Haliaeetus leucocephalus -> Oncorhynchus | 5+ record(s): Haliaeetus leucocephalus washingtoniensis preysOn Oncorhynchus kisutch; Haliaeetus leucocephalus preysOn Oncorhynchus kisutch; Haliaeetus leucocephalus eats Oncorhynchus mykiss |
-| salmon -> eagle | g | Haliaeetus leucocephalus -> Oncorhynchus | 5+ record(s): Haliaeetus leucocephalus washingtoniensis preysOn Oncorhynchus kisutch; Haliaeetus leucocephalus preysOn Oncorhynchus kisutch; Haliaeetus leucocephalus eats Oncorhynchus mykiss |
-| squirrel -> owl | g | Strix occidentalis -> Glaucomys sabrinus | 0 record(s):  |
-| elk -> Cougar | g | Puma concolor -> Cervus canadensis | 1 record(s): Puma concolor preysOn Cervus canadensis canadensis |
-| elk -> American black bear | g | Ursus americanus -> Cervus canadensis | 0 record(s):  |
-| sitka -> salmon | g | Oncorhynchus -> Picea sitchensis | 1 record(s): Oncorhynchus tshawytscha eats Picea sitchensis |
-| moss -> American black bear | g | Ursus americanus -> Bryophyta | 1 record(s): Ursus americanus eats Bryophyta |
-| elk -> eagle | g | Haliaeetus leucocephalus -> Cervus canadensis | 1 record(s): Haliaeetus leucocephalus eats Cervus canadensis roosevelti |
+| Douglas Fir -> Roosevelt elk | gg | Cervus -> Pseudotsuga | 1 record(s): Cervus elaphus eats Pseudotsuga menziesii |
+| Roosevelt elk -> Cougar | g | Puma concolor -> Cervus canadensis | 1 record(s): Puma concolor preysOn Cervus canadensis canadensis |
+| Roosevelt elk -> American black bear | g | Ursus americanus -> Cervus canadensis | 0 record(s):  |
+| Roosevelt elk -> Bald eagle | g | Haliaeetus leucocephalus -> Cervus canadensis | 1 record(s): Haliaeetus leucocephalus eats Cervus canadensis roosevelti |
 | American black bear -> Cougar | g | Puma concolor -> Ursus americanus | 1 record(s): Puma concolor eats Ursus americanus |
+| Oregon crab apple -> Mule deer | gf | Odocoileus hemionus -> Malus fusca | 0 record(s):  |
+| Pearly Everlasting -> Mule deer | gg | Odocoileus hemionus -> Anaphalis margaritacea | 0 record(s):  |
+| Mountain hemlock -> Mule deer | gg | Odocoileus hemionus -> Tsuga mertensiana | 0 record(s):  |
+| Oregon crab apple -> Dark-eyed Junco | gf | Junco hyemalis -> Malus fusca | 0 record(s):  |
+| Pearly Everlasting -> Dark-eyed Junco | gf | Junco hyemalis -> Anaphalis margaritacea | 0 record(s):  |
+| Oregon crab apple -> Red deer | gg | Cervus elaphus -> Malus fusca | 0 record(s):  |
+| Pearly Everlasting -> Red deer | gf | Cervus elaphus -> Anaphalis margaritacea | 0 record(s):  |
+| Mountain hemlock -> Red deer | gg | Cervus elaphus -> Tsuga mertensiana | 0 record(s):  |
+| Oregon crab apple -> Western Bumble Bee | gf | Bombus occidentalis -> Malus fusca | 0 record(s):  |
+| Pearly Everlasting -> Western Bumble Bee | g | Bombus occidentalis -> Anaphalis margaritacea | 1 record(s): Bombus occidentalis eats Anaphalis margaritacea |
+| Common Cowparsnip -> Western Bumble Bee | g | Bombus occidentalis -> Heracleum maximum | 1 record(s): Bombus occidentalis eats Heracleum maximum |
+| Mountain hemlock -> Northwestern deer mouse | gf | Peromyscus keeni -> Tsuga mertensiana | 0 record(s):  |
+| Oregon crab apple -> Varied Thrush | gg | Ixoreus naevius -> Malus fusca | 0 record(s):  |
+| Oregon crab apple -> Hermit Thrush | gf | Catharus guttatus -> Malus fusca | 0 record(s):  |
 
 ### Links with no GloBI record (be careful with these)
-- phyto -> Krill and small ocean prey (no GloBI record found; from general ecology)
-- moss -> slug (no GloBI record found; from general ecology)
-- shrubs -> elk (no GloBI record found; from general ecology)
-- dfir -> elk (no GloBI record found; from general ecology)
-- moss -> elk (no GloBI record found; from general ecology)
-- sitka -> squirrel (no GloBI record found; from general ecology)
-- dfir -> squirrel (no GloBI record found; from general ecology)
-- moss -> squirrel (no GloBI record found; from general ecology)
-- slug -> American black bear (no GloBI record found; from general ecology)
-- hemlock -> squirrel (no GloBI record found; from general ecology)
+(none)
 

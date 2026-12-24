@@ -1,9 +1,9 @@
 # Research file: Cook Forest State Park (pacookforest)
 
-Retrieved 2026-12-06. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
-Pennsylvania, USA. Coordinates 41.3029, -79.2242. Kind: Forest.
+Pennsylvania, USA. Coordinates 41.3236, -79.1639. Kind: Forest.
 
 ## 2. What the app says today
 **Story:** (none)
@@ -14,12 +14,12 @@ Pennsylvania, USA. Coordinates 41.3029, -79.2242. Kind: Forest.
 
 **Current sources:** Wikipedia: Cook Forest State Park <https://en.wikipedia.org/wiki/Cook_Forest_State_Park>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
 
-## 3. Species in the app (13)
-Partridgeberry (Mitchella repens), Eastern white pine (Pinus strobus), Eastern hemlock (Tsuga canadensis), Red Oak (Quercus rubra), Greater Bladder Sedge (Carex intumescens), Checkerberry (Gaultheria procumbens), Red Admiral (Vanessa atalanta), American Dagger Moth (Acronicta americana), Painted Lichen Moth (Hypoprepia fucosa), Eastern chipmunk (Tamias striatus), White-tailed deer (Odocoileus virginianus), American red squirrel (Tamiasciurus hudsonicus), American black bear (Ursus americanus)
+## 3. Species in the app (24)
+Partridgeberry (Mitchella repens), Eastern white pine (Pinus strobus), Eastern hemlock (Tsuga canadensis), Common red oak (Quercus rubra), Greater Bladder Sedge (Carex intumescens), Checkerberry (Gaultheria procumbens), Red Admiral (Vanessa atalanta), American Dagger Moth (Acronicta americana), Eastern chipmunk (Tamias striatus), White-tailed deer (Odocoileus virginianus), American red squirrel (Tamiasciurus hudsonicus), American black bear (Ursus americanus), Mountain Woodsorrel (Oxalis montana), American beech (Fagus grandifolia), Chestnut oak (Quercus montana), Black-capped Chickadee (Poecile atricapillus), Dark-eyed Junco (Junco hyemalis), Hickory Tussock Moth (Lophocampa caryae), North American porcupine (Erethizon dorsatus), Blue Jay (Cyanocitta cristata), American Crow (Corvus brachyrhynchos), American Robin (Turdus migratorius), Red-eyed Vireo (Vireo olivaceus), Raccoon (Procyon lotor)
 
 ## 4. Wikipedia text
 ### Cook Forest State Park
-Source: <https://en.wikipedia.org/wiki/Cook_Forest_State_Park> (CC BY-SA), retrieved 2026-12-06.
+Source: <https://en.wikipedia.org/wiki/Cook_Forest_State_Park> (CC BY-SA), retrieved 2026-12-24. Revision 1391599388.
 
 Cook Forest State Park is a 8,500-acre (3,440 ha) Pennsylvania state park in Farmington Township, Clarion County, Barnett Township, Forest County and Barnett Township, Jefferson County, Pennsylvania in the United States. Located just south of the Allegheny National Forest, the park is a heavily wooded area of rolling hills and mountains along the Clarion River in northwestern Pennsylvania. Cook Forest State Park is known for some of America's finest virgin white pine and hemlock timber stands and was once called the "Black Forest" due to the preponderance of evergreen tree coverage.
 Cook Forest is now a National Natural Landmark and was rated one of America's top 50 state parks by National Geographic Traveler magazine.  It was chosen by the Pennsylvania Department of Conservation and Natural Resources (DCNR) and its Bureau of Parks as one of "25 Must-See Pennsylvania State Parks".
@@ -50,33 +50,64 @@ The swimming pool is permanently closed due to lack of funds to sustain it. Visi
 [...trimmed]
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-06. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
-| Red Oak -> Eastern chipmunk | gg | Tamias striatus -> Quercus rubra | 0 record(s):  |
+| Common red oak -> Eastern chipmunk | gg | Tamias striatus -> Quercus rubra | 0 record(s):  |
 | Checkerberry -> Eastern chipmunk | g | Tamias striatus -> Gaultheria procumbens | 1 record(s): Tamias striatus eats Gaultheria procumbens |
-| Red Oak -> White-tailed deer | g | Odocoileus virginianus -> Quercus rubra | 1 record(s): Odocoileus virginianus eats Quercus rubra |
+| Common red oak -> White-tailed deer | g | Odocoileus virginianus -> Quercus rubra | 1 record(s): Odocoileus virginianus eats Quercus rubra |
 | Eastern white pine -> White-tailed deer | g | Odocoileus virginianus -> Pinus strobus | 1 record(s): Odocoileus virginianus eats Pinus strobus |
 | Eastern hemlock -> White-tailed deer | g | Odocoileus virginianus -> Tsuga canadensis | 1 record(s): Odocoileus virginianus eats Tsuga canadensis |
 | Greater Bladder Sedge -> White-tailed deer | gg | Odocoileus virginianus -> Carex intumescens | 0 record(s):  |
 | Checkerberry -> White-tailed deer | gf | Odocoileus virginianus -> Gaultheria procumbens | 0 record(s):  |
 | Partridgeberry -> White-tailed deer | g | Odocoileus virginianus -> Mitchella repens | 1 record(s): Odocoileus virginianus eats Mitchella repens |
-| Red Oak -> American red squirrel | gg | Tamiasciurus hudsonicus -> Quercus rubra | 0 record(s):  |
+| Common red oak -> American red squirrel | gg | Tamiasciurus hudsonicus -> Quercus rubra | 0 record(s):  |
 | Eastern white pine -> American red squirrel | g | Tamiasciurus hudsonicus -> Pinus strobus | 1 record(s): Tamiasciurus hudsonicus eats Pinus strobus |
 | Eastern hemlock -> American red squirrel | gf | Tamiasciurus hudsonicus -> Tsuga canadensis | 0 record(s):  |
 | Checkerberry -> American red squirrel | gf | Tamiasciurus hudsonicus -> Gaultheria procumbens | 0 record(s):  |
 | Checkerberry -> Red Admiral | gf | Vanessa atalanta -> Gaultheria procumbens | 0 record(s):  |
 | Partridgeberry -> Red Admiral | gf | Vanessa atalanta -> Mitchella repens | 0 record(s):  |
-| Red Oak -> American Dagger Moth | gg | Acronicta americana -> Quercus rubra | 0 record(s):  |
-| Red Oak -> Painted Lichen Moth | gg | Hypoprepia fucosa -> Quercus rubra | 0 record(s):  |
-| Eastern white pine -> Painted Lichen Moth | gf | Hypoprepia fucosa -> Pinus strobus | 0 record(s):  |
-| Eastern hemlock -> Painted Lichen Moth | gf | Hypoprepia fucosa -> Tsuga canadensis | 0 record(s):  |
-| Red Oak -> American black bear | g | Ursus americanus -> Quercus rubra | 1 record(s): Ursus americanus eats Quercus rubra |
+| Common red oak -> American Dagger Moth | gg | Acronicta americana -> Quercus rubra | 0 record(s):  |
+| Common red oak -> American black bear | g | Ursus americanus -> Quercus rubra | 1 record(s): Ursus americanus eats Quercus rubra |
 | Greater Bladder Sedge -> American black bear | gg | Ursus americanus -> Carex intumescens | 0 record(s):  |
 | Checkerberry -> American black bear | g | Ursus americanus -> Gaultheria procumbens | 1 record(s): Ursus americanus eats Gaultheria procumbens |
 | Partridgeberry -> American black bear | gf | Ursus americanus -> Mitchella repens | 0 record(s):  |
 | White-tailed deer -> American black bear | g | Ursus americanus -> Odocoileus virginianus | 2 record(s): Ursus americanus eats Odocoileus virginianus; Ursus americanus preysOn Odocoileus virginianus |
+| Eastern white pine -> Black-capped Chickadee | g | Poecile atricapillus -> Pinus strobus | 1 record(s): Poecile atricapillus eats Pinus strobus |
+| Eastern hemlock -> Black-capped Chickadee | gg | Poecile atricapillus -> Tsuga canadensis | 0 record(s):  |
+| Mountain Woodsorrel -> Dark-eyed Junco | gg | Junco hyemalis -> Oxalis montana | 0 record(s):  |
+| Chestnut oak -> Hickory Tussock Moth | gg | Lophocampa caryae -> Quercus montana | 0 record(s):  |
+| American beech -> Hickory Tussock Moth | g | Lophocampa caryae -> Fagus grandifolia | 0 record(s):  |
+| Eastern white pine -> Hickory Tussock Moth | gf | Lophocampa caryae -> Pinus strobus | 0 record(s):  |
+| Eastern hemlock -> Hickory Tussock Moth | gf | Lophocampa caryae -> Tsuga canadensis | 0 record(s):  |
+| Chestnut oak -> White-tailed deer | gg | Odocoileus virginianus -> Quercus montana | 0 record(s):  |
+| American beech -> White-tailed deer | g | Odocoileus virginianus -> Fagus grandifolia | 0 record(s):  |
+| Chestnut oak -> Eastern chipmunk | gg | Tamias striatus -> Quercus montana | 0 record(s):  |
+| American beech -> Eastern chipmunk | gg | Tamias striatus -> Fagus grandifolia | 0 record(s):  |
+| Chestnut oak -> North American porcupine | gg | Erethizon dorsatus -> Quercus montana | 0 record(s):  |
+| American beech -> North American porcupine | g | Erethizon dorsatus -> Fagus grandifolia | 0 record(s):  |
+| Eastern white pine -> North American porcupine | g | Erethizon dorsatus -> Pinus strobus | 2 record(s): Erethizon dorsatus eats Pinus strobus; Erethizon dorsatum eats Pinus strobus |
+| Eastern hemlock -> North American porcupine | g | Erethizon dorsatus -> Tsuga canadensis | 2 record(s): Erethizon dorsatus eats Tsuga canadensis; Erethizon dorsatum eats Tsuga canadensis |
+| Chestnut oak -> Blue Jay | gg | Cyanocitta cristata -> Quercus montana | 1 record(s): Cyanocitta cristata eats Quercus pumila |
+| American beech -> Blue Jay | g | Cyanocitta cristata -> Fagus grandifolia | 0 record(s):  |
+| Chestnut oak -> American Crow | gg | Corvus brachyrhynchos -> Quercus montana | 0 record(s):  |
+| American beech -> American Crow | gf | Corvus brachyrhynchos -> Fagus grandifolia | 0 record(s):  |
+| Eastern white pine -> American Robin | gg | Turdus migratorius -> Pinus strobus | 0 record(s):  |
+| Eastern hemlock -> American Robin | gf | Turdus migratorius -> Tsuga canadensis | 0 record(s):  |
+| Partridgeberry -> American Robin | g | Turdus migratorius -> Mitchella repens | 1 record(s): Turdus migratorius eats Mitchella repens |
+| Mountain Woodsorrel -> American Robin | gg | Turdus migratorius -> Oxalis montana | 0 record(s):  |
+| Partridgeberry -> Red-eyed Vireo | g | Vireo olivaceus -> Mitchella repens | 1 record(s): Vireo olivaceus eats Mitchella repens |
+| Chestnut oak -> Raccoon | gg | Procyon lotor -> Quercus montana | 0 record(s):  |
+| American beech -> Raccoon | gf | Procyon lotor -> Fagus grandifolia | 0 record(s):  |
+| Eastern white pine -> Raccoon | g | Procyon lotor -> Pinus strobus | 1 record(s): Procyon lotor eats Pinus strobus |
+| Eastern hemlock -> Raccoon | gf | Procyon lotor -> Tsuga canadensis | 0 record(s):  |
+| Partridgeberry -> Raccoon | gf | Procyon lotor -> Mitchella repens | 0 record(s):  |
+| Black-capped Chickadee -> Raccoon | g | Procyon lotor -> Poecile atricapillus | 1 record(s): Procyon lotor eats Poecile atricapillus |
+| White-tailed deer -> Raccoon | g | Procyon lotor -> Odocoileus virginianus | 3 record(s): Procyon lotor lotor eats Odocoileus virginianus; Procyon lotor eats Odocoileus virginianus |
+| Eastern chipmunk -> Raccoon | g | Procyon lotor -> Tamias striatus | 1 record(s): Procyon lotor eats Tamias striatus |
+| Chestnut oak -> American black bear | gg | Ursus americanus -> Quercus montana | 0 record(s):  |
+| American beech -> American black bear | g | Ursus americanus -> Fagus grandifolia | 0 record(s):  |
 
 ### Links with no GloBI record (be careful with these)
 (none)

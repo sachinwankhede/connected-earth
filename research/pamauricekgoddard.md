@@ -1,6 +1,6 @@
 # Research file: Maurice K. Goddard State Park (pamauricekgoddard)
 
-Retrieved 2026-11-14. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Pennsylvania, USA. Coordinates 41.3986, -80.1221. Kind: Forest.
@@ -14,12 +14,12 @@ Pennsylvania, USA. Coordinates 41.3986, -80.1221. Kind: Forest.
 
 **Current sources:** Wikipedia: Maurice K. Goddard State Park <https://en.wikipedia.org/wiki/Maurice_K._Goddard_State_Park>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
 
-## 3. Species in the app (25)
-orangebalsam (impatiens capensis), manyfloweredro (rosa multiflora), jewelweed (impatiens pallida), shallowsedge (carex lurida), greaterbladder (carex intumescens), jumpseed (persicaria virginiana), canadagoose (branta canadensis), northerncardin (cardinalis cardinalis), monarchbutterf (danaus plexippus), hickorytussock (lophocampa caryae), whitetaileddee (odocoileus virginianus), easterncottont (sylvilagus floridanus), easternchipmun (tamias striatus), groundhog (marmota monax), americanbeaver (castor canadensis), americancrow (corvus brachyrhynchos), ringbilledgull (larus delawarensis), spottedladybee (coleomegilla maculata), redfox (vulpes vulpes), easternratsnak (pantherophis alleghaniensis), baldeagle (haliaeetus leucocephalus), sun (sunlight), rain (rainfall), soil (soil and nutrients), decomp (decomposer community)
+## 3. Species in the app (30)
+Orange Balsam (Impatiens capensis), Many-flowered Rose (Rosa multiflora), Jewelweed (Impatiens pallida), Shallow Sedge (Carex lurida), Greater Bladder Sedge (Carex intumescens), Jumpseed (Persicaria virginiana), Canada goose (Branta canadensis), Northern Cardinal (Cardinalis cardinalis), Monarch butterfly (Danaus plexippus), Hickory Tussock Moth (Lophocampa caryae), White-tailed deer (Odocoileus virginianus), Eastern cottontail (Sylvilagus floridanus), Eastern chipmunk (Tamias striatus), Groundhog (Marmota monax), North American beaver (Castor canadensis), American Crow (Corvus brachyrhynchos), Ring-billed Gull (Larus delawarensis), Spotted lady beetle (Coleomegilla maculata), Red fox (Vulpes vulpes), Yellow ratsnake (Pantherophis alleghaniensis), Bald eagle (Haliaeetus leucocephalus), Pickerelweed (Pontederia cordata), Amphibious Bistort (Persicaria amphibia), Bittersweet (Solanum dulcamara), American Blue Vervain (Verbena hastata), Common Eastern Bumble Bee (Bombus impatiens), Banded Tussock Moth (Halysidota tessellaris), American Robin (Turdus migratorius), Raccoon (Procyon lotor), Bobcat (Lynx rufus)
 
 ## 4. Wikipedia text
 ### Maurice K. Goddard State Park
-Source: <https://en.wikipedia.org/wiki/Maurice_K._Goddard_State_Park> (CC BY-SA), retrieved 2026-11-14.
+Source: <https://en.wikipedia.org/wiki/Maurice_K._Goddard_State_Park> (CC BY-SA), retrieved 2026-12-24. Revision 1362588887.
 
 Maurice K. Goddard State Park is a 2,856-acre (1,156 ha) Pennsylvania state park in Deer Creek, Mill Creek, New Vernon and Sandy Lake Townships, Mercer County, Pennsylvania in the United States. It features wildlife, waterways and public recreational facilities.  Lake Wilhelm shares its shorelines with Maurice K. Goddard State Park and State Game Land No. 270. The dam, built in 1971, creates a 1,860-acre (750 ha) reservoir providing a resource for people and wildlife. Many species of fish and amphibians make Lake Wilhelm their home. A variety of outdoor activities are available in and around the park vicinity. Special events and programs are held throughout the summer months. Maurice K. Goddard State Park is just off exit 130 of Interstate 79 on Pennsylvania Route 358.
 The park is one of five Pennsylvania State Parks that were in the path of totality for the April 2024 total solar eclipse, with 59 seconds of totality.
@@ -48,63 +48,101 @@ The Friends of Goddard State Park (FRoG) partner with the park to help conserve 
 Friends of Goddard State Park is a sub-chapter of the Pennsylvania Parks and Forest Foundation and a non-profit 501(c)(3) organization.
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-11-14. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
+| Many-flowered Rose -> Canada goose | gf | Branta canadensis -> Rosa multiflora | 0 record(s):  |
+| Shallow Sedge -> Canada goose | gg | Branta canadensis -> Carex lurida | 0 record(s):  |
+| Greater Bladder Sedge -> Canada goose | gg | Branta canadensis -> Carex intumescens | 0 record(s):  |
+| Jumpseed -> Canada goose | gf | Branta canadensis -> Persicaria virginiana | 0 record(s):  |
+| Many-flowered Rose -> Northern Cardinal | gg | Cardinalis cardinalis -> Rosa multiflora | 0 record(s):  |
+| Shallow Sedge -> Northern Cardinal | gg | Cardinalis cardinalis -> Carex lurida | 0 record(s):  |
+| Greater Bladder Sedge -> Northern Cardinal | gg | Cardinalis cardinalis -> Carex intumescens | 0 record(s):  |
+| Jumpseed -> Northern Cardinal | g | Cardinalis cardinalis -> Persicaria virginiana | 1 record(s): Cardinalis cardinalis eats Persicaria virginiana |
+| Many-flowered Rose -> Monarch butterfly | gg | Danaus plexippus -> Rosa multiflora | 0 record(s):  |
+| Jumpseed -> Monarch butterfly | gg | Danaus plexippus -> Persicaria virginiana | 0 record(s):  |
+| Orange Balsam -> Monarch butterfly | g | Danaus plexippus -> Impatiens capensis | 1 record(s): Danaus plexippus eats Impatiens capensis |
+| Jewelweed -> Monarch butterfly | gg | Danaus plexippus -> Impatiens pallida | 0 record(s):  |
+| Many-flowered Rose -> White-tailed deer | gg | Odocoileus virginianus -> Rosa multiflora | 0 record(s):  |
+| Shallow Sedge -> White-tailed deer | gg | Odocoileus virginianus -> Carex lurida | 0 record(s):  |
+| Greater Bladder Sedge -> White-tailed deer | gg | Odocoileus virginianus -> Carex intumescens | 0 record(s):  |
+| Many-flowered Rose -> Hickory Tussock Moth | gg | Lophocampa caryae -> Rosa multiflora | 0 record(s):  |
+| Shallow Sedge -> Eastern cottontail | gf | Sylvilagus floridanus -> Carex lurida | 0 record(s):  |
+| Greater Bladder Sedge -> Eastern cottontail | gf | Sylvilagus floridanus -> Carex intumescens | 0 record(s):  |
+| Orange Balsam -> Eastern cottontail | g | Sylvilagus floridanus -> Impatiens capensis | 1 record(s): Sylvilagus floridanus eats Impatiens capensis |
+| Jewelweed -> Eastern cottontail | gg | Sylvilagus floridanus -> Impatiens pallida | 0 record(s):  |
+| Jumpseed -> Eastern chipmunk | g | Tamias striatus -> Persicaria virginiana | 1 record(s): Tamias striatus eats Persicaria virginiana |
+| Many-flowered Rose -> Groundhog | gg | Marmota monax -> Rosa multiflora | 0 record(s):  |
+| Jumpseed -> Groundhog | gf | Marmota monax -> Persicaria virginiana | 0 record(s):  |
+| Orange Balsam -> Groundhog | g | Marmota monax -> Impatiens capensis | 1 record(s): Marmota monax eats Impatiens capensis |
+| Jewelweed -> Groundhog | gg | Marmota monax -> Impatiens pallida | 0 record(s):  |
+| Many-flowered Rose -> North American beaver | g | Castor canadensis -> Rosa multiflora | 1 record(s): Castor canadensis eats Rosa multiflora |
+| Shallow Sedge -> North American beaver | gg | Castor canadensis -> Carex lurida | 1 record(s): Castor canadensis eats Carex rostrata |
+| Greater Bladder Sedge -> North American beaver | gg | Castor canadensis -> Carex intumescens | 0 record(s):  |
+| Jumpseed -> North American beaver | gf | Castor canadensis -> Persicaria virginiana | 0 record(s):  |
+| Jumpseed -> American Crow | gf | Corvus brachyrhynchos -> Persicaria virginiana | 0 record(s):  |
+| Many-flowered Rose -> Ring-billed Gull | gf | Larus delawarensis -> Rosa multiflora | 0 record(s):  |
+| Northern Cardinal -> Yellow ratsnake | g | Pantherophis alleghaniensis -> Cardinalis cardinalis | 2 record(s): Pantherophis alleghaniensis eats Cardinalis cardinalis; Pantherophis alleghaniensis preysOn Cardinalis cardinalis |
+| Eastern cottontail -> Yellow ratsnake | g | Pantherophis alleghaniensis -> Sylvilagus floridanus | 3 record(s): Pantherophis alleghaniensis eats Sylvilagus floridanus; Pantherophis alleghaniensis preysOn Sylvilagus floridanus |
+| Eastern chipmunk -> Yellow ratsnake | g | Pantherophis alleghaniensis -> Tamias striatus | 2 record(s): Pantherophis alleghaniensis eats Tamias striatus; Pantherophis alleghaniensis preysOn Tamias striatus |
+| Jumpseed -> Spotted lady beetle | gg | Coleomegilla maculata -> Persicaria virginiana | 0 record(s):  |
+| Many-flowered Rose -> Red fox | gg | Vulpes vulpes -> Rosa multiflora | 0 record(s):  |
+| Shallow Sedge -> Red fox | gf | Vulpes vulpes -> Carex lurida | 0 record(s):  |
+| Greater Bladder Sedge -> Red fox | gf | Vulpes vulpes -> Carex intumescens | 0 record(s):  |
+| Canada goose -> Red fox | g | Vulpes vulpes -> Branta canadensis | 2 record(s): Vulpes vulpes eats Branta canadensis; Vulpes vulpes preysOn Branta canadensis |
+| White-tailed deer -> Red fox | g | Vulpes vulpes -> Odocoileus virginianus | 4 record(s): Vulpes vulpes fulva eats Odocoileus virginianus; Vulpes vulpes eats Odocoileus virginianus; Vulpes vulpes preysOn Odocoileus virginianus |
+| Eastern cottontail -> Red fox | g | Vulpes vulpes -> Sylvilagus floridanus | 5+ record(s): Vulpes vulpes eats Sylvilagus floridanus; Vulpes vulpes fulva preysOn Sylvilagus floridanus; Vulpes vulpes preysOn Sylvilagus floridanus |
+| Eastern chipmunk -> Red fox | g | Vulpes vulpes -> Tamias striatus | 4 record(s): Vulpes vulpes eats Tamias striatus; Vulpes vulpes fulva eats Tamias striatus; Vulpes vulpes preysOn Tamias striatus |
+| Groundhog -> Red fox | g | Vulpes vulpes -> Marmota monax | 4 record(s): Vulpes vulpes eats Marmota monax; Vulpes vulpes fulva preysOn Marmota monax; Vulpes vulpes preysOn Marmota monax |
+| North American beaver -> Red fox | g | Vulpes vulpes -> Castor canadensis | 1 record(s): Vulpes vulpes eats Castor canadensis |
+| Canada goose -> Bald eagle | g | Haliaeetus leucocephalus -> Branta canadensis | 4 record(s): Haliaeetus leucocephalus washingtoniensis eats Branta canadensis; Haliaeetus leucocephalus eats Branta canadensis; Haliaeetus leucocephalus washingtoniensis preysOn Branta canadensis |
+| Northern Cardinal -> Bald eagle | g | Haliaeetus leucocephalus -> Cardinalis cardinalis | 0 record(s):  |
+| White-tailed deer -> Bald eagle | g | Haliaeetus leucocephalus -> Odocoileus virginianus | 1 record(s): Haliaeetus leucocephalus eats Odocoileus virginianus |
+| Eastern cottontail -> Bald eagle | g | Haliaeetus leucocephalus -> Sylvilagus floridanus | 2 record(s): Haliaeetus leucocephalus eats Sylvilagus floridanus; Haliaeetus leucocephalus preysOn Sylvilagus floridanus |
+| Groundhog -> Bald eagle | g | Haliaeetus leucocephalus -> Marmota monax | 1 record(s): Haliaeetus leucocephalus eats Marmota monax |
+| North American beaver -> Bald eagle | g | Haliaeetus leucocephalus -> Castor canadensis | 1 record(s): Haliaeetus leucocephalus eats Castor canadensis |
+| American Crow -> Bald eagle | g | Haliaeetus leucocephalus -> Corvus brachyrhynchos | 2 record(s): Haliaeetus leucocephalus eats Corvus brachyrhynchos; Haliaeetus leucocephalus preysOn Corvus brachyrhynchos |
+| Ring-billed Gull -> Bald eagle | g | Haliaeetus leucocephalus -> Larus delawarensis | 1 record(s): Haliaeetus leucocephalus preysOn Larus delawarensis |
+| Red fox -> Bald eagle | g | Haliaeetus leucocephalus -> Vulpes vulpes | 1 record(s): Haliaeetus leucocephalus eats Vulpes vulpes |
+| Amphibious Bistort -> Canada goose | gf | Branta canadensis -> Persicaria amphibia | 0 record(s):  |
+| Pickerelweed -> Canada goose | gg | Branta canadensis -> Pontederia cordata | 0 record(s):  |
+| Amphibious Bistort -> Northern Cardinal | gg | Cardinalis cardinalis -> Persicaria amphibia | 0 record(s):  |
+| American Blue Vervain -> Northern Cardinal | g | Cardinalis cardinalis -> Verbena hastata | 1 record(s): Cardinalis cardinalis eats Verbena hastata |
+| Amphibious Bistort -> Eastern chipmunk | gg | Tamias striatus -> Persicaria amphibia | 0 record(s):  |
+| Amphibious Bistort -> North American beaver | gf | Castor canadensis -> Persicaria amphibia | 0 record(s):  |
+| Amphibious Bistort -> Monarch butterfly | g | Danaus plexippus -> Persicaria amphibia | 2 record(s): Danaus plexippus eats Persicaria amphibia |
 
 ### Links with no GloBI record (be careful with these)
-- manyfloweredro -> canadagoose (no evidence entry)
-- shallowsedge -> canadagoose (no evidence entry)
-- greaterbladder -> canadagoose (no evidence entry)
-- jumpseed -> canadagoose (no evidence entry)
-- manyfloweredro -> northerncardin (no evidence entry)
-- shallowsedge -> northerncardin (no evidence entry)
-- greaterbladder -> northerncardin (no evidence entry)
-- jumpseed -> northerncardin (no evidence entry)
-- manyfloweredro -> monarchbutterf (no evidence entry)
-- jumpseed -> monarchbutterf (no evidence entry)
-- orangebalsam -> monarchbutterf (no evidence entry)
-- jewelweed -> monarchbutterf (no evidence entry)
-- manyfloweredro -> whitetaileddee (no evidence entry)
-- shallowsedge -> whitetaileddee (no evidence entry)
-- greaterbladder -> whitetaileddee (no evidence entry)
-- manyfloweredro -> hickorytussock (no evidence entry)
-- shallowsedge -> easterncottont (no evidence entry)
-- greaterbladder -> easterncottont (no evidence entry)
-- orangebalsam -> easterncottont (no evidence entry)
-- jewelweed -> easterncottont (no evidence entry)
-- jumpseed -> easternchipmun (no evidence entry)
-- manyfloweredro -> groundhog (no evidence entry)
-- jumpseed -> groundhog (no evidence entry)
-- orangebalsam -> groundhog (no evidence entry)
-- jewelweed -> groundhog (no evidence entry)
-- manyfloweredro -> americanbeaver (no evidence entry)
-- shallowsedge -> americanbeaver (no evidence entry)
-- greaterbladder -> americanbeaver (no evidence entry)
-- jumpseed -> americanbeaver (no evidence entry)
-- jumpseed -> americancrow (no evidence entry)
-- manyfloweredro -> ringbilledgull (no evidence entry)
-- northerncardin -> easternratsnak (no evidence entry)
-- easterncottont -> easternratsnak (no evidence entry)
-- easternchipmun -> easternratsnak (no evidence entry)
-- jumpseed -> spottedladybee (no evidence entry)
-- manyfloweredro -> redfox (no evidence entry)
-- shallowsedge -> redfox (no evidence entry)
-- greaterbladder -> redfox (no evidence entry)
-- canadagoose -> redfox (no evidence entry)
-- whitetaileddee -> redfox (no evidence entry)
-- easterncottont -> redfox (no evidence entry)
-- easternchipmun -> redfox (no evidence entry)
-- groundhog -> redfox (no evidence entry)
-- americanbeaver -> redfox (no evidence entry)
-- canadagoose -> baldeagle (no evidence entry)
-- northerncardin -> baldeagle (no evidence entry)
-- whitetaileddee -> baldeagle (no evidence entry)
-- easterncottont -> baldeagle (no evidence entry)
-- groundhog -> baldeagle (no evidence entry)
-- americanbeaver -> baldeagle (no evidence entry)
-- americancrow -> baldeagle (no evidence entry)
-- ringbilledgull -> baldeagle (no evidence entry)
-- redfox -> baldeagle (no evidence entry)
+- Bittersweet -> Monarch butterfly (not queried this run)
+- Pickerelweed -> Monarch butterfly (not queried this run)
+- American Blue Vervain -> Monarch butterfly (not queried this run)
+- Many-flowered Rose -> Common Eastern Bumble Bee (not queried this run)
+- Amphibious Bistort -> Common Eastern Bumble Bee (not queried this run)
+- Bittersweet -> Common Eastern Bumble Bee (not queried this run)
+- Orange Balsam -> Common Eastern Bumble Bee (not queried this run)
+- Pickerelweed -> Common Eastern Bumble Bee (not queried this run)
+- American Blue Vervain -> Common Eastern Bumble Bee (not queried this run)
+- Amphibious Bistort -> Banded Tussock Moth (not queried this run)
+- Bittersweet -> American Crow (not queried this run)
+- Many-flowered Rose -> American Robin (not queried this run)
+- Amphibious Bistort -> American Robin (not queried this run)
+- Bittersweet -> American Robin (not queried this run)
+- Monarch butterfly -> American Robin (not queried this run)
+- Bittersweet -> Raccoon (not queried this run)
+- Northern Cardinal -> Raccoon (not queried this run)
+- Eastern chipmunk -> Raccoon (not queried this run)
+- Eastern cottontail -> Raccoon (not queried this run)
+- American Robin -> Bald eagle (not queried this run)
+- Raccoon -> Bald eagle (not queried this run)
+- Canada goose -> Bobcat (not queried this run)
+- Northern Cardinal -> Bobcat (not queried this run)
+- Eastern chipmunk -> Bobcat (not queried this run)
+- North American beaver -> Bobcat (not queried this run)
+- Eastern cottontail -> Bobcat (not queried this run)
+- Groundhog -> Bobcat (not queried this run)
+- American Crow -> Bobcat (not queried this run)
+- Raccoon -> Bobcat (not queried this run)
+- White-tailed deer -> Bobcat (not queried this run)
+- White-tailed deer -> Raccoon (not queried this run)
 

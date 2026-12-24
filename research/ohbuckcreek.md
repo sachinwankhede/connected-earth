@@ -1,6 +1,6 @@
 # Research file: Buck Creek State Park (ohbuckcreek)
 
-Retrieved 2026-11-13. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Ohio, USA. Coordinates 39.9711, -83.729. Kind: Lakes & wetlands.
@@ -14,12 +14,12 @@ Ohio, USA. Coordinates 39.9711, -83.729. Kind: Lakes & wetlands.
 
 **Current sources:** Wikipedia: Buck Creek State Park <https://en.wikipedia.org/wiki/Buck_Creek_State_Park>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
 
-## 3. Species in the app (19)
-commonmilkweed (asclepias syriaca), roundleavedsun (drosera rotundifolia), richweed (ageratina altissima), amurhoneysuckl (lonicera maackii), hemlock (conium maculatum), selfheal (prunella vulgaris), canadagoose (branta canadensis), northerncardin (cardinalis cardinalis), songsparrow (melospiza melodia), mallard (anas platyrhynchos), whitetaileddee (odocoileus virginianus), foxsquirrel (sciurus niger), americanrobin (turdus migratorius), familiarbluet (enallagma civile), milksnake (lampropeltis triangulum), sun (sunlight), rain (rainfall), soil (soil and nutrients), decomp (decomposer community)
+## 3. Species in the app (24)
+Common Milkweed (Asclepias syriaca), Round-leaved Sundew (Drosera rotundifolia), Richweed (Ageratina altissima), Amur Honeysuckle (Lonicera maackii), Hemlock (Conium maculatum), Selfheal (Prunella vulgaris), Canada goose (Branta canadensis), Northern Cardinal (Cardinalis cardinalis), Song Sparrow (Melospiza melodia), Mallard (Anas platyrhynchos), White-tailed deer (Odocoileus virginianus), Fox squirrel (Sciurus niger), American Robin (Turdus migratorius), Familiar Bluet (Enallagma civile), Milk snake (Lampropeltis triangulum), Great Blue Lobelia (Lobelia siphilitica), Horse-nettle (Solanum carolinense), Climbing rose (Rosa setigera), Black Raspberry (Rubus occidentalis), Eastern gray squirrel (Sciurus carolinensis), Eastern cottontail (Sylvilagus floridanus), Ring-billed Gull (Larus delawarensis), Blue Jay (Cyanocitta cristata), Raccoon (Procyon lotor)
 
 ## 4. Wikipedia text
 ### Buck Creek State Park
-Source: <https://en.wikipedia.org/wiki/Buck_Creek_State_Park> (CC BY-SA), retrieved 2026-11-13.
+Source: <https://en.wikipedia.org/wiki/Buck_Creek_State_Park> (CC BY-SA), retrieved 2026-12-24. Revision 1367667946.
 
 Buck Creek State Park is a 4,016-acre (1,625 ha) public recreation area in Clark County, Ohio, in the United States, that is leased by the state of Ohio from the U.S. Army Corps of Engineers. The state park's main feature is the C. J. Brown Reservoir, a flood control reservoir created by the USACE on Buck Creek (or Lagonda Creek) as part of a flood control system in the Ohio River drainage basin. The park offers year-round recreation including camping, boating, hunting, fishing, swimming, picnicking, and hiking.
 
@@ -48,32 +48,61 @@ More than 4,000 acres (1,600 ha) of land are protected at Buck Creek State Park.
 The park offers swimming, fishing, camping, cabins, boating, 5.5 miles (8.9 km) of hiking trails, 7.5 miles (12.1 km) of bridle trails, winter recreation, and seasonal hunting. Common game fish include walleye, white bass, and crappie.
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-11-13. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
+| Richweed -> Canada goose | gf | Branta canadensis -> Ageratina altissima | 0 record(s):  |
+| Richweed -> Northern Cardinal | gf | Cardinalis cardinalis -> Ageratina altissima | 1 record(s): Cardinalis cardinalis eats Chromolaena odorata |
+| Amur Honeysuckle -> Northern Cardinal | gg | Cardinalis cardinalis -> Lonicera maackii | 0 record(s):  |
+| Selfheal -> Northern Cardinal | gf | Cardinalis cardinalis -> Prunella vulgaris | 0 record(s):  |
+| Richweed -> Song Sparrow | gf | Melospiza melodia -> Ageratina altissima | 0 record(s):  |
+| Selfheal -> Song Sparrow | gf | Melospiza melodia -> Prunella vulgaris | 0 record(s):  |
+| Common Milkweed -> Mallard | g | Anas platyrhynchos -> Asclepias syriaca | 1 record(s): Anas platyrhynchos eats Asclepias syriaca |
+| Round-leaved Sundew -> Mallard | g | Anas platyrhynchos -> Drosera rotundifolia | 1 record(s): Anas platyrhynchos eats Drosera rotundifolia |
+| Richweed -> Mallard | gf | Anas platyrhynchos -> Ageratina altissima | 0 record(s):  |
+| Amur Honeysuckle -> Mallard | gg | Anas platyrhynchos -> Lonicera maackii | 0 record(s):  |
+| Hemlock -> Mallard | g | Anas platyrhynchos -> Conium maculatum | 0 record(s):  |
+| Selfheal -> Mallard | g | Anas platyrhynchos -> Prunella vulgaris | 1 record(s): Anas platyrhynchos eats Prunella vulgaris |
+| Richweed -> White-tailed deer | gf | Odocoileus virginianus -> Ageratina altissima | 0 record(s):  |
+| Amur Honeysuckle -> White-tailed deer | g | Odocoileus virginianus -> Lonicera maackii | 1 record(s): Odocoileus virginianus eats Lonicera maackii |
+| Hemlock -> White-tailed deer | gf | Odocoileus virginianus -> Conium maculatum | 0 record(s):  |
+| Richweed -> Fox squirrel | gf | Sciurus niger -> Ageratina altissima | 0 record(s):  |
+| Richweed -> American Robin | gf | Turdus migratorius -> Ageratina altissima | 0 record(s):  |
+| Amur Honeysuckle -> American Robin | g | Turdus migratorius -> Lonicera maackii | 1 record(s): Turdus migratorius eats Lonicera maackii |
+| Selfheal -> American Robin | gf | Turdus migratorius -> Prunella vulgaris | 0 record(s):  |
+| Northern Cardinal -> Milk snake | g | Lampropeltis triangulum -> Cardinalis cardinalis | 1 record(s): Lampropeltis triangulum eats Cardinalis cardinalis |
+| Fox squirrel -> Milk snake | g | Lampropeltis triangulum -> Sciurus niger | 1 record(s): Lampropeltis triangulum eats Sciurus niger |
+| Black Raspberry -> Canada goose | gg | Branta canadensis -> Rubus occidentalis | 0 record(s):  |
+| Climbing rose -> Canada goose | gf | Branta canadensis -> Rosa setigera | 0 record(s):  |
+| Black Raspberry -> Northern Cardinal | gg | Cardinalis cardinalis -> Rubus occidentalis | 0 record(s):  |
+| Climbing rose -> Northern Cardinal | gg | Cardinalis cardinalis -> Rosa setigera | 0 record(s):  |
+| Black Raspberry -> Song Sparrow | gg | Melospiza melodia -> Rubus occidentalis | 0 record(s):  |
+| Horse-nettle -> Song Sparrow | gg | Melospiza melodia -> Solanum carolinense | 0 record(s):  |
+| Climbing rose -> Song Sparrow | gf | Melospiza melodia -> Rosa setigera | 0 record(s):  |
+| Black Raspberry -> White-tailed deer | gg | Odocoileus virginianus -> Rubus occidentalis | 0 record(s):  |
+| Climbing rose -> White-tailed deer | gg | Odocoileus virginianus -> Rosa setigera | 0 record(s):  |
+| Great Blue Lobelia -> White-tailed deer | gg | Odocoileus virginianus -> Lobelia siphilitica | 0 record(s):  |
+| Black Raspberry -> Eastern gray squirrel | gg | Sciurus carolinensis -> Rubus occidentalis | 0 record(s):  |
+| Horse-nettle -> Eastern gray squirrel | gg | Sciurus carolinensis -> Solanum carolinense | 0 record(s):  |
+| Climbing rose -> Eastern gray squirrel | gg | Sciurus carolinensis -> Rosa setigera | 0 record(s):  |
+| Climbing rose -> Eastern cottontail | gf | Sylvilagus floridanus -> Rosa setigera | 0 record(s):  |
+| Black Raspberry -> American Robin | gg | Turdus migratorius -> Rubus occidentalis | 0 record(s):  |
+| Horse-nettle -> American Robin | gg | Turdus migratorius -> Solanum carolinense | 0 record(s):  |
+| Climbing rose -> American Robin | gg | Turdus migratorius -> Rosa setigera | 0 record(s):  |
+| Climbing rose -> Ring-billed Gull | gf | Larus delawarensis -> Rosa setigera | 0 record(s):  |
+| Black Raspberry -> Blue Jay | gf | Cyanocitta cristata -> Rubus occidentalis | 0 record(s):  |
+| Climbing rose -> Blue Jay | gf | Cyanocitta cristata -> Rosa setigera | 0 record(s):  |
+| Black Raspberry -> Raccoon | gg | Procyon lotor -> Rubus occidentalis | 0 record(s):  |
+| Horse-nettle -> Raccoon | gg | Procyon lotor -> Solanum carolinense | 0 record(s):  |
+| Amur Honeysuckle -> Raccoon | gf | Procyon lotor -> Lonicera maackii | 0 record(s):  |
+| Northern Cardinal -> Raccoon | g | Procyon lotor -> Cardinalis cardinalis | 2 record(s): Procyon lotor eats Cardinalis cardinalis; Procyon lotor preysOn Cardinalis cardinalis |
+| Song Sparrow -> Raccoon | g | Procyon lotor -> Melospiza melodia | 1 record(s): Procyon lotor eats Melospiza melodia |
+| White-tailed deer -> Raccoon | g | Procyon lotor -> Odocoileus virginianus | 3 record(s): Procyon lotor lotor eats Odocoileus virginianus; Procyon lotor eats Odocoileus virginianus |
+| Eastern gray squirrel -> Raccoon | g | Procyon lotor -> Sciurus carolinensis | 1 record(s): Procyon lotor preysOn Sciurus carolinensis |
+| Eastern cottontail -> Raccoon | g | Procyon lotor -> Sylvilagus floridanus | 3 record(s): Procyon lotor eats Sylvilagus floridanus; Procyon lotor preysOn Sylvilagus floridanus |
+| Eastern gray squirrel -> Milk snake | g | Lampropeltis triangulum -> Sciurus carolinensis | 1 record(s): Lampropeltis triangulum eats Sciurus carolinensis |
 
 ### Links with no GloBI record (be careful with these)
-- richweed -> canadagoose (no evidence entry)
-- richweed -> northerncardin (no evidence entry)
-- amurhoneysuckl -> northerncardin (no evidence entry)
-- selfheal -> northerncardin (no evidence entry)
-- richweed -> songsparrow (no evidence entry)
-- selfheal -> songsparrow (no evidence entry)
-- commonmilkweed -> mallard (no evidence entry)
-- roundleavedsun -> mallard (no evidence entry)
-- richweed -> mallard (no evidence entry)
-- amurhoneysuckl -> mallard (no evidence entry)
-- hemlock -> mallard (no evidence entry)
-- selfheal -> mallard (no evidence entry)
-- richweed -> whitetaileddee (no evidence entry)
-- amurhoneysuckl -> whitetaileddee (no evidence entry)
-- hemlock -> whitetaileddee (no evidence entry)
-- richweed -> foxsquirrel (no evidence entry)
-- richweed -> americanrobin (no evidence entry)
-- amurhoneysuckl -> americanrobin (no evidence entry)
-- selfheal -> americanrobin (no evidence entry)
-- richweed -> familiarbluet (no evidence entry)
-- northerncardin -> milksnake (no evidence entry)
-- foxsquirrel -> milksnake (no evidence entry)
+(none)
 

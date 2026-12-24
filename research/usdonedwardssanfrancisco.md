@@ -1,6 +1,6 @@
 # Research file: Don Edwards San Francisco Bay National Wildlife Refuge (usdonedwardssanfrancisco)
 
-Retrieved 2026-12-11. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 California, USA. Coordinates 37.541, -122.1085. Kind: Lakes & wetlands.
@@ -14,12 +14,12 @@ California, USA. Coordinates 37.541, -122.1085. Kind: Lakes & wetlands.
 
 **Current sources:** Wikipedia: Don Edwards San Francisco Bay National Wildlife Refuge <https://en.wikipedia.org/wiki/Don_Edwards_San_Francisco_Bay_National_Wildlife_Refuge>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
 
-## 3. Species in the app (28)
-Californian Poppy (Eschscholzia californica), Bush monkey-flower (Diplacus aurantiacus), Pacific poison-oak (Toxicodendron diversilobum), Fennel (Foeniculum vulgare), Western blue-eyed grass (Sisyrinchium bellum), Amole (Chlorogalum pomeridianum), Mallard (Anas platyrhynchos), Song Sparrow (Melospiza melodia), Monarch butterfly (Danaus plexippus), Anise Swallowtail (Papilio zelicaon), California ground squirrel (Otospermophilus beecheyi), Mule deer (Odocoileus hemionus), Black Phoebe (Sayornis nigricans), Turkey vulture (Cathartes aura), Raccoon (Procyon lotor), Gopher snake (Pituophis catenifer), Coyote (Canis latrans), Coyote Brush (Baccharis pilularis), California live oak (Quercus agrifolia), Mexican elder (Sambucus cerulea), Canada goose (Branta canadensis), Western pygmy blue (Brephidium exilis), Black-tailed jackrabbit (Lepus californicus), Eastern gray squirrel (Sciurus carolinensis), Great Egret (Ardea alba), Seven-spot Ladybird (Coccinella septempunctata), Feral cat (Felis catus), Western Fence Lizard (Sceloporus occidentalis)
+## 3. Species in the app (29)
+Californian Poppy (Eschscholzia californica), Bush monkey-flower (Diplacus aurantiacus), Pacific poison-oak (Toxicodendron diversilobum), Fennel (Foeniculum vulgare), Western blue-eyed grass (Sisyrinchium bellum), Amole (Chlorogalum pomeridianum), Mallard (Anas platyrhynchos), Song Sparrow (Melospiza melodia), Monarch butterfly (Danaus plexippus), Anise Swallowtail (Papilio zelicaon), California ground squirrel (Otospermophilus beecheyi), Mule deer (Odocoileus hemionus), Black Phoebe (Sayornis nigricans), Turkey vulture (Cathartes aura), Raccoon (Procyon lotor), Gopher snake (Pituophis catenifer), Coyote (Canis latrans), Coyote Brush (Baccharis pilularis), California live oak (Quercus agrifolia), Mexican elder (Sambucus cerulea), Canada goose (Branta canadensis), Western pygmy blue (Brephidium exilis), Black-tailed jackrabbit (Lepus californicus), Eastern gray squirrel (Sciurus carolinensis), Great Egret (Ardea alba), Seven-spot Ladybird (Coccinella septempunctata), Feral cat (Felis catus), Western Fence Lizard (Sceloporus occidentalis), California buckwheat (Eriogonum fasciculatum)
 
 ## 4. Wikipedia text
 ### Don Edwards San Francisco Bay National Wildlife Refuge
-Source: <https://en.wikipedia.org/wiki/Don_Edwards_San_Francisco_Bay_National_Wildlife_Refuge> (CC BY-SA), retrieved 2026-12-11.
+Source: <https://en.wikipedia.org/wiki/Don_Edwards_San_Francisco_Bay_National_Wildlife_Refuge> (CC BY-SA), retrieved 2026-12-24. Revision 1362722383.
 
 Don Edwards San Francisco Bay National Wildlife Refuge (DESFBNWR) is a United States National Wildlife Refuge located in the southern part of San Francisco Bay, California. Its headquarters and visitor center are in the Baylands district of Fremont, next to Coyote Hills Regional Park, in Alameda County.  The visitor center is on Marshlands Rd, off Thornton Ave.
 Most of the refuge stretches along the marshy shoreline north and south of the Dumbarton Bridge, but Bair Island, in San Mateo County, is also part of the system. The southernmost extent is in northern Santa Clara County.
@@ -43,7 +43,7 @@ As of 2023, amidst concerns about sea level rise or earthquakes leading to spill
 == Gallery ==
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-11. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
@@ -69,9 +69,9 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-11. 
 | Amole -> Anise Swallowtail | gf | Papilio zelicaon -> Chlorogalum pomeridianum | 0 record(s):  |
 | Pacific poison-oak -> Black Phoebe | g | Sayornis nigricans -> Toxicodendron diversilobum | 0 record(s):  |
 | Mallard -> Turkey vulture | g | Cathartes aura -> Anas platyrhynchos | 1 record(s): Cathartes aura eats Anas platyrhynchos |
-| California ground squirrel -> Turkey vulture | g | Cathartes aura -> Otospermophilus beecheyi | 3 record(s): Cathartes aura eats Otospermophilus beecheyi douglasii; Cathartes aura eats Otospermophilus beecheyi; Cathartes aura preysOn Otospermophilus beecheyi |
-| Mule deer -> Turkey vulture | g | Cathartes aura -> Odocoileus hemionus | 3 record(s): Cathartes aura eats Odocoileus hemionus fuliginatus; Cathartes aura eats Odocoileus hemionus columbianus; Cathartes aura eats Odocoileus hemionus |
-| California ground squirrel -> Gopher snake | g | Pituophis catenifer -> Otospermophilus beecheyi | 5+ record(s): Pituophis catenifer eats Otospermophilus beecheyi; Pituophis catenifer preysOn Otospermophilus beecheyi; Pituophis catenifer catenifer eats Otospermophilus beecheyi |
+| California ground squirrel -> Turkey vulture | g | Cathartes aura -> Otospermophilus beecheyi | 3 record(s): Cathartes aura eats Otospermophilus beecheyi; Cathartes aura preysOn Otospermophilus beecheyi; Cathartes aura eats Otospermophilus beecheyi douglasii |
+| Mule deer -> Turkey vulture | g | Cathartes aura -> Odocoileus hemionus | 3 record(s): Cathartes aura eats Odocoileus hemionus columbianus; Cathartes aura eats Odocoileus hemionus; Cathartes aura eats Odocoileus hemionus fuliginatus |
+| California ground squirrel -> Gopher snake | g | Pituophis catenifer -> Otospermophilus beecheyi | 6+ record(s): Pituophis catenifer eats Otospermophilus beecheyi; Pituophis catenifer catenifer eats Otospermophilus beecheyi; Pituophis catenifer annectens eats Otospermophilus beecheyi |
 | Amole -> Raccoon | gf | Procyon lotor -> Chlorogalum pomeridianum | 0 record(s):  |
 | Mallard -> Raccoon | g | Procyon lotor -> Anas platyrhynchos | 2 record(s): Procyon lotor preysOn Anas platyrhynchos |
 | Song Sparrow -> Raccoon | g | Procyon lotor -> Melospiza melodia | 1 record(s): Procyon lotor eats Melospiza melodia |
@@ -80,7 +80,7 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-11. 
 | Fennel -> Coyote | gf | Canis latrans -> Foeniculum vulgare | 0 record(s):  |
 | Mallard -> Coyote | g | Canis latrans -> Anas platyrhynchos | 3 record(s): Canis latrans eats Anas platyrhynchos; Canis latrans preysOn Anas platyrhynchos; Coyote eats Anas platyrhynchos |
 | California ground squirrel -> Coyote | g | Canis latrans -> Otospermophilus beecheyi | 2 record(s): Canis latrans eats Otospermophilus beecheyi; Canis latrans preysOn Otospermophilus beecheyi |
-| Mule deer -> Coyote | g | Canis latrans -> Odocoileus hemionus | 5+ record(s): Canis latrans eats Odocoileus hemionus columbianus; Canis latrans eats Odocoileus hemionus californicus; Canis latrans eats Odocoileus hemionus |
+| Mule deer -> Coyote | g | Canis latrans -> Odocoileus hemionus | 6+ record(s): Canis latrans eats Odocoileus hemionus columbianus; Canis latrans preysOn Odocoileus hemionus columbianus; Canis latrans eats Odocoileus hemionus |
 | Gopher snake -> Coyote | g | Canis latrans -> Pituophis catenifer | 3 record(s): Canis latrans eats Pituophis catenifer; Canis latrans preysOn Pituophis catenifer; Canis latrans preysOn Pituophis catenifer affinis |
 | Raccoon -> Coyote | g | Canis latrans -> Procyon lotor | 3 record(s): Canis latrans eats Procyon lotor; Canis latrans preysOn Procyon lotor |
 | California live oak -> Mallard | gg | Anas platyrhynchos -> Quercus agrifolia | 0 record(s):  |
@@ -115,4 +115,14 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-11. 
 - Monarch butterfly -> Feral cat (not queried this run)
 - California ground squirrel -> Feral cat (not queried this run)
 - Eastern gray squirrel -> Feral cat (not queried this run)
+- California buckwheat -> Mallard (not queried this run)
+- California buckwheat -> Canada goose (not queried this run)
+- California buckwheat -> Song Sparrow (not queried this run)
+- California buckwheat -> Monarch butterfly (not queried this run)
+- California buckwheat -> California ground squirrel (not queried this run)
+- California buckwheat -> Anise Swallowtail (not queried this run)
+- California buckwheat -> Western pygmy blue (not queried this run)
+- California buckwheat -> Seven-spot Ladybird (not queried this run)
+- Black-tailed jackrabbit -> Coyote (not queried this run)
+- Eastern gray squirrel -> Coyote (not queried this run)
 

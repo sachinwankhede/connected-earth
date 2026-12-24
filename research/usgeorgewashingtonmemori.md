@@ -1,6 +1,6 @@
 # Research file: George Washington Memorial Parkway (usgeorgewashingtonmemori)
 
-Retrieved 2026-11-13. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 District of Columbia, Maryland, Virginia, USA. Coordinates 38.9035, -77.087. Kind: Forest.
@@ -14,12 +14,12 @@ District of Columbia, Maryland, Virginia, USA. Coordinates 38.9035, -77.087. Kin
 
 **Current sources:** Wikipedia: George Washington Memorial Parkway <https://en.wikipedia.org/wiki/George_Washington_Memorial_Parkway>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>; National Park Service: NPSpecies checklist for GWMP <https://irma.nps.gov/NPSpecies/>
 
-## 3. Species in the app (24)
-mayapple (podophyllum peltatum), Tree of heaven (ailanthus altissima), pokeweed (phytolacca americana), pawpaw (asimina triloba), garlicmustard (alliaria petiolata), amurhoneysuckl (lonicera maackii), northerncardin (cardinalis cardinalis), mourningdove (zenaida macroura), housesparrow (passer domesticus), spottedlantern (lycorma delicatula), honeybee (apis mellifera), easterngraysqu (sciurus carolinensis), easterncottont (sylvilagus floridanus), whitetaileddee (odocoileus virginianus), americanrobin (turdus migratorius), carolinawren (thryothorus ludovicianus), europeanstarli (sturnus vulgaris), harlequinladyb (harmonia axyridis), crossfox (vulpes vulpes), Common raccoon (procyon lotor), sun (sunlight), rain (rainfall), soil (soil and nutrients), decomp (decomposer community)
+## 3. Species in the app (30)
+Mayapple (Podophyllum peltatum), Tree-of-Heaven (Ailanthus altissima), American Pokeweed (Phytolacca americana), Pawpaw (Asimina triloba), Garlic Mustard (Alliaria petiolata), Amur Honeysuckle (Lonicera maackii), Northern Cardinal (Cardinalis cardinalis), Mourning Dove (Zenaida macroura), House Sparrow (Passer domesticus), Spotted lanternfly (Lycorma delicatula), Western honey bee (Apis mellifera), Eastern gray squirrel (Sciurus carolinensis), Eastern cottontail (Sylvilagus floridanus), White-tailed deer (Odocoileus virginianus), American Robin (Turdus migratorius), Carolina Wren (Thryothorus ludovicianus), Common starling (Sturnus vulgaris), Harlequin ladybird (Harmonia axyridis), Red fox (Vulpes vulpes), Raccoon (Procyon lotor), Ashleaf Maple (Acer negundo), Poison Ivy (Toxicodendron radicans), Jumpseed (Persicaria virginiana), Japanese Wineberry (Rubus phoenicolasius), Common Eastern Bumble Bee (Bombus impatiens), Eastern chipmunk (Tamias striatus), North American beaver (Castor canadensis), Blue Jay (Cyanocitta cristata), Yellow ratsnake (Pantherophis alleghaniensis), Coyote (Canis latrans)
 
 ## 4. Wikipedia text
 ### George Washington Memorial Parkway
-Source: <https://en.wikipedia.org/wiki/George_Washington_Memorial_Parkway> (CC BY-SA), retrieved 2026-11-13.
+Source: <https://en.wikipedia.org/wiki/George_Washington_Memorial_Parkway> (CC BY-SA), retrieved 2026-12-24. Revision 1391593380.
 
 The George Washington Memorial Parkway, colloquially the G.W. Parkway, is a 25-mile-long (40 km) limited-access parkway that runs along the south bank of the Potomac River from Mount Vernon, northwest to McLean, Virginia, United States, and is maintained by the National Park Service (NPS). It is located almost entirely in Northern Virginia, except for a short portion of the parkway northwest of the Arlington Memorial Bridge that passes over Columbia Island in Washington, D.C.
 The parkway is separated into two sections joined by Washington Street (State Route 400) in Alexandria. A third section, which is the Clara Barton Parkway, runs on the opposite side of the Potomac River in the District of Columbia and suburban Montgomery County, Maryland. A fourth section was originally proposed for Fort Washington, Maryland, but never built. The parkway has been designated an All-American Road.
@@ -51,59 +51,105 @@ The establishment of the George Washington Bicentennial Commission was the criti
 [...trimmed]
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-11-13. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
+| American Pokeweed -> Northern Cardinal | g | Cardinalis cardinalis -> Phytolacca americana | 1 record(s): Cardinalis cardinalis eats Phytolacca americana |
+| Amur Honeysuckle -> Northern Cardinal | gg | Cardinalis cardinalis -> Lonicera maackii | 0 record(s):  |
+| Garlic Mustard -> Mourning Dove | gf | Zenaida macroura -> Alliaria petiolata | 0 record(s):  |
+| Mayapple -> House Sparrow | gf | Passer domesticus -> Podophyllum peltatum | 0 record(s):  |
+| Tree-of-Heaven -> House Sparrow | g | Passer domesticus -> Ailanthus altissima | 1 record(s): Passer domesticus eats Ailanthus altissima |
+| American Pokeweed -> House Sparrow | g | Passer domesticus -> Phytolacca americana | 1 record(s): Passer domesticus eats Phytolacca americana |
+| Garlic Mustard -> House Sparrow | gf | Passer domesticus -> Alliaria petiolata | 1 record(s): Passer domesticus eats Alliaria petiolata |
+| Amur Honeysuckle -> House Sparrow | gg | Passer domesticus -> Lonicera maackii | 0 record(s):  |
+| Tree-of-Heaven -> Spotted lanternfly | g | Lycorma delicatula -> Ailanthus altissima | 1 record(s): Lycorma delicatula eats Ailanthus altissima |
+| American Pokeweed -> Spotted lanternfly | gg | Lycorma delicatula -> Phytolacca americana | 0 record(s):  |
+| Amur Honeysuckle -> Spotted lanternfly | gg | Lycorma delicatula -> Lonicera maackii | 0 record(s):  |
+| Mayapple -> Western honey bee | gf | Apis mellifera -> Podophyllum peltatum | 0 record(s):  |
+| Tree-of-Heaven -> Western honey bee | g | Apis mellifera -> Ailanthus altissima | 1 record(s): Apis mellifera eats Ailanthus altissima |
+| American Pokeweed -> Western honey bee | gg | Apis mellifera -> Phytolacca americana | 0 record(s):  |
+| Garlic Mustard -> Western honey bee | gf | Apis mellifera -> Alliaria petiolata | 0 record(s):  |
+| Amur Honeysuckle -> Western honey bee | gg | Apis mellifera -> Lonicera maackii | 1 record(s): Apis mellifera eats Lonicera maackii |
+| Mayapple -> Eastern gray squirrel | gf | Sciurus carolinensis -> Podophyllum peltatum | 0 record(s):  |
+| Garlic Mustard -> Eastern gray squirrel | gf | Sciurus carolinensis -> Alliaria petiolata | 0 record(s):  |
+| Mayapple -> Eastern cottontail | gf | Sylvilagus floridanus -> Podophyllum peltatum | 0 record(s):  |
+| Mayapple -> White-tailed deer | gf | Odocoileus virginianus -> Podophyllum peltatum | 0 record(s):  |
+| Amur Honeysuckle -> White-tailed deer | g | Odocoileus virginianus -> Lonicera maackii | 1 record(s): Odocoileus virginianus eats Lonicera maackii |
+| Mayapple -> American Robin | gf | Turdus migratorius -> Podophyllum peltatum | 0 record(s):  |
+| American Pokeweed -> American Robin | g | Turdus migratorius -> Phytolacca americana | 1 record(s): Turdus migratorius eats Phytolacca americana |
+| Garlic Mustard -> American Robin | gf | Turdus migratorius -> Alliaria petiolata | 0 record(s):  |
+| Amur Honeysuckle -> American Robin | g | Turdus migratorius -> Lonicera maackii | 1 record(s): Turdus migratorius eats Lonicera maackii |
+| Western honey bee -> American Robin | g | Turdus migratorius -> Apis mellifera | 1 record(s): Turdus migratorius eats Apis mellifera |
+| Spotted lanternfly -> Carolina Wren | g | Thryothorus ludovicianus -> Lycorma delicatula | 1 record(s): Thryothorus ludovicianus eats Lycorma delicatula |
+| Mayapple -> Common starling | gf | Sturnus vulgaris -> Podophyllum peltatum | 0 record(s):  |
+| Tree-of-Heaven -> Common starling | g | Sturnus vulgaris -> Ailanthus altissima | 1 record(s): Sturnus vulgaris eats Ailanthus altissima |
+| American Pokeweed -> Common starling | gg | Sturnus vulgaris -> Phytolacca americana | 1 record(s): Sturnus vulgaris eats Phytolacca americana |
+| Garlic Mustard -> Common starling | gf | Sturnus vulgaris -> Alliaria petiolata | 1 record(s): Sturnus vulgaris eats Alliaria petiolata |
+| Amur Honeysuckle -> Common starling | gg | Sturnus vulgaris -> Lonicera maackii | 0 record(s):  |
+| Amur Honeysuckle -> Harlequin ladybird | gg | Harmonia axyridis -> Lonicera maackii | 0 record(s):  |
+| Spotted lanternfly -> Harlequin ladybird | g | Harmonia axyridis -> Lycorma delicatula | 1 record(s): Harmonia axyridis preysOn Lycorma delicatula |
+| American Pokeweed -> Red fox | g | Vulpes vulpes -> Phytolacca americana | 1 record(s): Vulpes vulpes eats Phytolacca americana |
+| Pawpaw -> Red fox | g | Vulpes vulpes -> Asimina triloba | 2 record(s): Vulpes vulpes eats Asimina triloba |
+| House Sparrow -> Red fox | g | Vulpes vulpes -> Passer domesticus | 2 record(s): Vulpes vulpes eats Passer domesticus; Vulpes vulpes preysOn Passer domesticus |
+| Eastern gray squirrel -> Red fox | g | Vulpes vulpes -> Sciurus carolinensis | 4 record(s): Vulpes vulpes fulva eats Sciurus carolinensis; Vulpes vulpes eats Sciurus carolinensis; Vulpes vulpes preysOn Sciurus carolinensis |
+| Eastern cottontail -> Red fox | g | Vulpes vulpes -> Sylvilagus floridanus | 5+ record(s): Vulpes vulpes eats Sylvilagus floridanus; Vulpes vulpes fulva preysOn Sylvilagus floridanus; Vulpes vulpes preysOn Sylvilagus floridanus |
+| White-tailed deer -> Red fox | g | Vulpes vulpes -> Odocoileus virginianus | 4 record(s): Vulpes vulpes fulva eats Odocoileus virginianus; Vulpes vulpes eats Odocoileus virginianus; Vulpes vulpes preysOn Odocoileus virginianus |
+| American Pokeweed -> Raccoon | g | Procyon lotor -> Phytolacca americana | 1 record(s): Procyon lotor eats Phytolacca americana |
+| Pawpaw -> Raccoon | g | Procyon lotor -> Asimina triloba | 2 record(s): Procyon lotor eats Asimina triloba |
+| Northern Cardinal -> Raccoon | g | Procyon lotor -> Cardinalis cardinalis | 2 record(s): Procyon lotor eats Cardinalis cardinalis; Procyon lotor preysOn Cardinalis cardinalis |
+| Mourning Dove -> Raccoon | g | Procyon lotor -> Zenaida macroura | 1 record(s): Procyon lotor eats Zenaida macroura |
+| House Sparrow -> Raccoon | g | Procyon lotor -> Passer domesticus | 2 record(s): Procyon lotor eats Passer domesticus; Procyon lotor preysOn Passer domesticus |
+| Western honey bee -> Raccoon | g | Procyon lotor -> Apis mellifera | 1 record(s): Procyon lotor eats Apis mellifera |
+| Eastern gray squirrel -> Raccoon | g | Procyon lotor -> Sciurus carolinensis | 1 record(s): Procyon lotor preysOn Sciurus carolinensis |
+| Eastern cottontail -> Raccoon | g | Procyon lotor -> Sylvilagus floridanus | 3 record(s): Procyon lotor eats Sylvilagus floridanus; Procyon lotor preysOn Sylvilagus floridanus |
+| White-tailed deer -> Raccoon | g | Procyon lotor -> Odocoileus virginianus | 3 record(s): Procyon lotor lotor eats Odocoileus virginianus; Procyon lotor eats Odocoileus virginianus |
+| Ashleaf Maple -> Northern Cardinal | g | Cardinalis cardinalis -> Acer negundo | 1 record(s): Cardinalis cardinalis eats Acer negundo |
+| Japanese Wineberry -> Northern Cardinal | gg | Cardinalis cardinalis -> Rubus phoenicolasius | 0 record(s):  |
+| Jumpseed -> Northern Cardinal | g | Cardinalis cardinalis -> Persicaria virginiana | 1 record(s): Cardinalis cardinalis eats Persicaria virginiana |
+| Poison Ivy -> Northern Cardinal | g | Cardinalis cardinalis -> Toxicodendron radicans | 1 record(s): Cardinalis cardinalis eats Toxicodendron radicans |
+| Poison Ivy -> Mourning Dove | g | Zenaida macroura -> Toxicodendron radicans | 1 record(s): Zenaida macroura eats Toxicodendron radicans |
+| Ashleaf Maple -> Spotted lanternfly | gg | Lycorma delicatula -> Acer negundo | 0 record(s):  |
+| Poison Ivy -> Spotted lanternfly | gg | Lycorma delicatula -> Toxicodendron radicans | 0 record(s):  |
+| Ashleaf Maple -> Eastern gray squirrel | g | Sciurus carolinensis -> Acer negundo | 2 record(s): Sciurus carolinensis eats Acer negundo; Sciurus carolinensis preysOn Acer negundo |
+| Poison Ivy -> Eastern gray squirrel | g | Sciurus carolinensis -> Toxicodendron radicans | 1 record(s): Sciurus carolinensis eats Toxicodendron radicans |
+| Ashleaf Maple -> Common Eastern Bumble Bee | gg | Bombus impatiens -> Acer negundo | 0 record(s):  |
+| Japanese Wineberry -> Common Eastern Bumble Bee | g | Bombus impatiens -> Rubus phoenicolasius | 1 record(s): Bombus impatiens eats Rubus phoenicolasius |
 
 ### Links with no GloBI record (be careful with these)
-- pokeweed -> northerncardin (no evidence entry)
-- amurhoneysuckl -> northerncardin (no evidence entry)
-- garlicmustard -> mourningdove (no evidence entry)
-- mayapple -> housesparrow (no evidence entry)
-- Tree of heaven -> housesparrow (no evidence entry)
-- pokeweed -> housesparrow (no evidence entry)
-- garlicmustard -> housesparrow (no evidence entry)
-- amurhoneysuckl -> housesparrow (no evidence entry)
-- Tree of heaven -> spottedlantern (no evidence entry)
-- pokeweed -> spottedlantern (no evidence entry)
-- amurhoneysuckl -> spottedlantern (no evidence entry)
-- mayapple -> honeybee (no evidence entry)
-- Tree of heaven -> honeybee (no evidence entry)
-- pokeweed -> honeybee (no evidence entry)
-- garlicmustard -> honeybee (no evidence entry)
-- amurhoneysuckl -> honeybee (no evidence entry)
-- mayapple -> easterngraysqu (no evidence entry)
-- garlicmustard -> easterngraysqu (no evidence entry)
-- mayapple -> easterncottont (no evidence entry)
-- mayapple -> whitetaileddee (no evidence entry)
-- amurhoneysuckl -> whitetaileddee (no evidence entry)
-- mayapple -> americanrobin (no evidence entry)
-- pokeweed -> americanrobin (no evidence entry)
-- garlicmustard -> americanrobin (no evidence entry)
-- amurhoneysuckl -> americanrobin (no evidence entry)
-- honeybee -> americanrobin (no evidence entry)
-- spottedlantern -> carolinawren (no evidence entry)
-- mayapple -> europeanstarli (no evidence entry)
-- Tree of heaven -> europeanstarli (no evidence entry)
-- pokeweed -> europeanstarli (no evidence entry)
-- garlicmustard -> europeanstarli (no evidence entry)
-- amurhoneysuckl -> europeanstarli (no evidence entry)
-- amurhoneysuckl -> harlequinladyb (no evidence entry)
-- spottedlantern -> harlequinladyb (no evidence entry)
-- pokeweed -> crossfox (no evidence entry)
-- pawpaw -> crossfox (no evidence entry)
-- housesparrow -> crossfox (no evidence entry)
-- easterngraysqu -> crossfox (no evidence entry)
-- easterncottont -> crossfox (no evidence entry)
-- whitetaileddee -> crossfox (no evidence entry)
-- pokeweed -> Common raccoon (no evidence entry)
-- pawpaw -> Common raccoon (no evidence entry)
-- northerncardin -> Common raccoon (no evidence entry)
-- mourningdove -> Common raccoon (no evidence entry)
-- housesparrow -> Common raccoon (no evidence entry)
-- honeybee -> Common raccoon (no evidence entry)
-- easterngraysqu -> Common raccoon (no evidence entry)
-- easterncottont -> Common raccoon (no evidence entry)
-- whitetaileddee -> Common raccoon (no evidence entry)
+- Amur Honeysuckle -> Common Eastern Bumble Bee (not queried this run)
+- Jumpseed -> Common Eastern Bumble Bee (not queried this run)
+- Poison Ivy -> Common Eastern Bumble Bee (not queried this run)
+- Ashleaf Maple -> Western honey bee (not queried this run)
+- Japanese Wineberry -> Western honey bee (not queried this run)
+- Jumpseed -> Western honey bee (not queried this run)
+- Poison Ivy -> Western honey bee (not queried this run)
+- Ashleaf Maple -> White-tailed deer (not queried this run)
+- Japanese Wineberry -> White-tailed deer (not queried this run)
+- Japanese Wineberry -> Eastern cottontail (not queried this run)
+- Jumpseed -> Eastern chipmunk (not queried this run)
+- Ashleaf Maple -> North American beaver (not queried this run)
+- Japanese Wineberry -> North American beaver (not queried this run)
+- Jumpseed -> North American beaver (not queried this run)
+- Jumpseed -> American Robin (not queried this run)
+- Poison Ivy -> American Robin (not queried this run)
+- Western honey bee -> Blue Jay (not queried this run)
+- Japanese Wineberry -> Common starling (not queried this run)
+- Jumpseed -> Common starling (not queried this run)
+- Ashleaf Maple -> Harlequin ladybird (not queried this run)
+- Japanese Wineberry -> Harlequin ladybird (not queried this run)
+- Jumpseed -> Harlequin ladybird (not queried this run)
+- Northern Cardinal -> Yellow ratsnake (not queried this run)
+- Eastern gray squirrel -> Yellow ratsnake (not queried this run)
+- Eastern cottontail -> Yellow ratsnake (not queried this run)
+- Eastern chipmunk -> Yellow ratsnake (not queried this run)
+- Japanese Wineberry -> Coyote (not queried this run)
+- Poison Ivy -> Coyote (not queried this run)
+- Eastern gray squirrel -> Coyote (not queried this run)
+- White-tailed deer -> Coyote (not queried this run)
+- Eastern cottontail -> Coyote (not queried this run)
+- Eastern chipmunk -> Coyote (not queried this run)
+- North American beaver -> Coyote (not queried this run)
+- Raccoon -> Coyote (not queried this run)
+- Red fox -> Coyote (not queried this run)
 
