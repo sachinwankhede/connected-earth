@@ -1,9 +1,9 @@
 # Research file: Smith River State Park (mtsmithriver)
 
-Retrieved 2026-12-12. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
-Montana, USA. Coordinates 47.0406, -111.2851. Kind: Lakes & wetlands.
+Montana, USA. Coordinates 47.0407, -111.2855. Kind: Lakes & wetlands.
 
 ## 2. What the app says today
 **Story:** (none)
@@ -14,12 +14,12 @@ Montana, USA. Coordinates 47.0406, -111.2851. Kind: Lakes & wetlands.
 
 **Current sources:** Wikipedia: Smith River State Park <https://en.wikipedia.org/wiki/Smith_River_State_Park>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
 
-## 3. Species in the app (23)
-Fee's lip fern (Myriopteris gracilis), Geyer's onion (Allium geyeri), Sprengel sedge (Carex sprengelii), White Bog Orchid (Platanthera dilatata), Brewer's bittercress (Cardamine breweri), Dwarf cliffbrake (Pellaea glabella), Chipping Sparrow (Spizella passerina), Pearl Crescent (Phyciodes tharos), Common Ringlet (Coenonympha california), Boisduval's Blue (Icaricia icarioides), White-spotted Sable Moth (Anania funebris), American Robin (Turdus migratorius), Sticky geranium (Geranium viscosissimum), Green antelopehorn milkweed (Asclepias viridiflora), Cliff prickly-pear (Opuntia polyacantha), Yarrow (Achillea millefolium), Western poison ivy (Toxicodendron rydbergii), Song Sparrow (Melospiza melodia), Muskrat (Ondatra zibethicus), Gray Catbird (Dumetella carolinensis), Gopher snake (Pituophis catenifer), American black bear (Ursus americanus), Coyote (Canis latrans)
+## 3. Species in the app (24)
+Fee's lip fern (Myriopteris gracilis), Geyer's onion (Allium geyeri), Sprengel sedge (Carex sprengelii), White Bog Orchid (Platanthera dilatata), Brewer's bittercress (Cardamine breweri), Dwarf cliffbrake (Pellaea glabella), Chipping Sparrow (Spizella passerina), Pearl Crescent (Phyciodes tharos), Common Ringlet (Coenonympha california), Boisduval's Blue (Icaricia icarioides), White-spotted Sable Moth (Anania funebris), American Robin (Turdus migratorius), Sticky geranium (Geranium viscosissimum), Green antelopehorn milkweed (Asclepias viridiflora), Cliff prickly-pear (Opuntia polyacantha), Yarrow (Achillea millefolium), Western poison ivy (Toxicodendron rydbergii), Song Sparrow (Melospiza melodia), Muskrat (Ondatra zibethicus), Gray Catbird (Dumetella carolinensis), Gopher snake (Pituophis catenifer), American black bear (Ursus americanus), Coyote (Canis latrans), Mule deer (Odocoileus hemionus)
 
 ## 4. Wikipedia text
 ### Smith River State Recreational Waterway
-Source: <https://en.wikipedia.org/wiki/Smith_River_State_Recreational_Waterway> (CC BY-SA), retrieved 2026-12-12.
+Source: <https://en.wikipedia.org/wiki/Smith_River_State_Recreational_Waterway> (CC BY-SA), retrieved 2026-12-24. Revision 1380087818.
 
 Smith River State Recreational Waterway, popularly known as the Smith River State Park, is a protected river corridor and "virtual park" owned and operated by the state of Montana in the United States. The site is not officially a state park, but rather a State Recreational Waterway and managed River Corridor. The park consists of the state-owned Smith River; a Montana Department of Fish, Wildlife and Parks (FWP) put-in access point, Camp Baker; 27 FWP-owned and -leased boat camps on the shore of the river; and the FWP-owned Eden Bridge take-out point. Little of the area is owned by FWP. Much of the surrounding shoreline is owned by the United States Forest Service, United States Bureau of Land Management, and private owners. Through management agreements with other government agencies and private landowners, FWP manages the 58.9-mile (94.8 km) Smith River Corridor as a "virtual state park". The Smith River is the only river in the state of Montana where a permit is required to boat or float on the river.
 
@@ -48,7 +48,7 @@ The Montana Department of Fish, Wildlife and
 [...trimmed]
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-12. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
@@ -85,6 +85,9 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-12. 
 | Muskrat -> Coyote | g | Canis latrans -> Ondatra zibethicus | 4 record(s): Canis latrans eats Ondatra zibethicus; Canis latrans preysOn Ondatra zibethicus; Coyote eats Ondatra zibethicus |
 | Gray Catbird -> Coyote | g | Canis latrans -> Dumetella carolinensis | 1 record(s): Canis latrans eats Dumetella carolinensis |
 | Gopher snake -> Coyote | g | Canis latrans -> Pituophis catenifer | 3 record(s): Canis latrans eats Pituophis catenifer; Canis latrans preysOn Pituophis catenifer; Canis latrans preysOn Pituophis catenifer affinis |
+| Yarrow -> Mule deer | gf | Odocoileus hemionus -> Achillea millefolium | 0 record(s):  |
+| Mule deer -> American black bear | g | Ursus americanus -> Odocoileus hemionus | 4 record(s): Ursus americanus californiensis eats Odocoileus hemionus; Ursus americanus eats Odocoileus hemionus; Ursus americanus preysOn Odocoileus hemionus |
+| Mule deer -> Coyote | g | Canis latrans -> Odocoileus hemionus | 6+ record(s): Canis latrans eats Odocoileus hemionus columbianus; Canis latrans preysOn Odocoileus hemionus columbianus; Canis latrans eats Odocoileus hemionus |
 
 ### Links with no GloBI record (be careful with these)
 (none)

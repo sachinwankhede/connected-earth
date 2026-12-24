@@ -1,6 +1,6 @@
 # Research file: Gunpowder Falls State Park (mdgunpowderfalls)
 
-Retrieved 2026-11-13. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Maryland, USA. Coordinates 39.3533, -76.3547. Kind: Lakes & wetlands.
@@ -14,12 +14,12 @@ Maryland, USA. Coordinates 39.3533, -76.3547. Kind: Lakes & wetlands.
 
 **Current sources:** Wikipedia: Gunpowder Falls State Park <https://en.wikipedia.org/wiki/Gunpowder_Falls_State_Park>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
 
-## 3. Species in the app (22)
-sweetgum (liquidambar styraciflua), blackhaw (viburnum prunifolium), commongreenbri (smilax rotundifolia), japanesehoneys (lonicera japonica), manyfloweredro (rosa multiflora), willowoak (quercus phellos), northerncardin (cardinalis cardinalis), carolinachicka (poecile carolinensis), tuftedtitmouse (baeolophus bicolor), redwingedblack (agelaius phoeniceus), bumpedminerbee (andrena nasonii), dwarfmason (osmia pumila), easterngraysqu (sciurus carolinensis), easterncottont (sylvilagus floridanus), whitetaileddee (odocoileus virginianus), carolinawren (thryothorus ludovicianus), redbelliedwood (melanerpes carolinus), raccoon (procyon lotor), sun (sunlight), rain (rainfall), soil (soil and nutrients), decomp (decomposer community)
+## 3. Species in the app (30)
+Sweetgum (Liquidambar styraciflua), Black Haw (Viburnum prunifolium), Common Greenbrier (Smilax rotundifolia), Japanese Honeysuckle (Lonicera japonica), Many-flowered Rose (Rosa multiflora), Willow oak (Quercus phellos), Northern Cardinal (Cardinalis cardinalis), Carolina Chickadee (Poecile carolinensis), Tufted Titmouse (Baeolophus bicolor), Red-winged Blackbird (Agelaius phoeniceus), Bumped Miner Bee (Andrena nasonii), Dwarf Mason (Osmia pumila), Eastern gray squirrel (Sciurus carolinensis), Eastern cottontail (Sylvilagus floridanus), White-tailed deer (Odocoileus virginianus), Carolina Wren (Thryothorus ludovicianus), Red-bellied Woodpecker (Melanerpes carolinus), Raccoon (Procyon lotor), Japanese Wineberry (Rubus phoenicolasius), Thunberg's Barberry (Berberis thunbergii), American beech (Fagus grandifolia), Horse-nettle (Solanum carolinense), American Holly (Ilex opaca), Eastern Tiger Swallowtail (Papilio glaucus), Monarch butterfly (Danaus plexippus), Green Cloverworm (Hypena scabra), North American beaver (Castor canadensis), Blue Jay (Cyanocitta cristata), American Robin (Turdus migratorius), Coyote (Canis latrans)
 
 ## 4. Wikipedia text
 ### Gunpowder Falls State Park
-Source: <https://en.wikipedia.org/wiki/Gunpowder_Falls_State_Park> (CC BY-SA), retrieved 2026-11-13.
+Source: <https://en.wikipedia.org/wiki/Gunpowder_Falls_State_Park> (CC BY-SA), retrieved 2026-12-24. Revision 1362601541.
 
 Gunpowder Falls State Park is a Maryland state park comprising six non-contiguous areas covering  15,088 acres (6,106 ha) in northeastern Baltimore County and western Harford County, Maryland. The park is primarily made up of the stream valleys of the Big and Little Gunpowder Falls and the Gunpowder River; its natural features range from tidal marshes to rugged interior slopes. The park has over 120 miles of trails for hiking, biking, horseback riding, and cross-country skiing plus facilities for picnicking, tubing, canoeing and kayaking, tide-water fishing and crabbing, fly fishing, and hunting, among other activities. It is managed by the Maryland Department of Natural Resources.
 
@@ -43,51 +43,94 @@ Dundee Creek Marina
 The Dundee Creek Marina is located near the mouth of the Gunpowder River. Marina services include fuel pumps, wet and dry slip leases, boat rentals, and store.
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-11-13. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
+| Black Haw -> Northern Cardinal | gg | Cardinalis cardinalis -> Viburnum prunifolium | 0 record(s):  |
+| Common Greenbrier -> Northern Cardinal | g | Cardinalis cardinalis -> Smilax rotundifolia | 1 record(s): Cardinalis cardinalis eats Smilax rotundifolia |
+| Japanese Honeysuckle -> Northern Cardinal | g | Cardinalis cardinalis -> Lonicera japonica | 1 record(s): Cardinalis cardinalis eats Lonicera japonica |
+| Many-flowered Rose -> Northern Cardinal | gg | Cardinalis cardinalis -> Rosa multiflora | 0 record(s):  |
+| Sweetgum -> Carolina Chickadee | g | Poecile carolinensis -> Liquidambar styraciflua | 1 record(s): Poecile carolinensis eats Liquidambar styraciflua |
+| Willow oak -> Tufted Titmouse | gg | Baeolophus bicolor -> Quercus phellos | 0 record(s):  |
+| Common Greenbrier -> Tufted Titmouse | g | Baeolophus bicolor -> Smilax rotundifolia | 1 record(s): Baeolophus bicolor eats Smilax rotundifolia |
+| Japanese Honeysuckle -> Tufted Titmouse | g | Baeolophus bicolor -> Lonicera japonica | 1 record(s): Baeolophus bicolor eats Lonicera japonica |
+| Many-flowered Rose -> Tufted Titmouse | gf | Baeolophus bicolor -> Rosa multiflora | 0 record(s):  |
+| Willow oak -> Red-winged Blackbird | gg | Agelaius phoeniceus -> Quercus phellos | 0 record(s):  |
+| Sweetgum -> Red-winged Blackbird | g | Agelaius phoeniceus -> Liquidambar styraciflua | 1 record(s): Agelaius phoeniceus eats Liquidambar styraciflua |
+| Many-flowered Rose -> Red-winged Blackbird | gf | Agelaius phoeniceus -> Rosa multiflora | 0 record(s):  |
+| Willow oak -> Bumped Miner Bee | gf | Andrena nasonii -> Quercus phellos | 0 record(s):  |
+| Many-flowered Rose -> Bumped Miner Bee | gf | Andrena nasonii -> Rosa multiflora | 0 record(s):  |
+| Black Haw -> Dwarf Mason | gg | Osmia pumila -> Viburnum prunifolium | 0 record(s):  |
+| Japanese Honeysuckle -> Dwarf Mason | gf | Osmia pumila -> Lonicera japonica | 0 record(s):  |
+| Many-flowered Rose -> Dwarf Mason | gg | Osmia pumila -> Rosa multiflora | 0 record(s):  |
+| Willow oak -> Eastern gray squirrel | gg | Sciurus carolinensis -> Quercus phellos | 0 record(s):  |
+| Black Haw -> Eastern gray squirrel | gg | Sciurus carolinensis -> Viburnum prunifolium | 0 record(s):  |
+| Sweetgum -> Eastern gray squirrel | g | Sciurus carolinensis -> Liquidambar styraciflua | 1 record(s): Sciurus carolinensis eats Liquidambar styraciflua |
+| Many-flowered Rose -> Eastern gray squirrel | gg | Sciurus carolinensis -> Rosa multiflora | 0 record(s):  |
+| Many-flowered Rose -> Eastern cottontail | gf | Sylvilagus floridanus -> Rosa multiflora | 0 record(s):  |
+| Willow oak -> White-tailed deer | g | Odocoileus virginianus -> Quercus phellos | 1 record(s): Odocoileus virginianus eats Quercus phellos |
+| Black Haw -> White-tailed deer | gg | Odocoileus virginianus -> Viburnum prunifolium | 0 record(s):  |
+| Japanese Honeysuckle -> White-tailed deer | g | Odocoileus virginianus -> Lonicera japonica | 1 record(s): Odocoileus virginianus eats Lonicera japonica |
+| Many-flowered Rose -> White-tailed deer | gg | Odocoileus virginianus -> Rosa multiflora | 0 record(s):  |
+| Willow oak -> Carolina Wren | gg | Thryothorus ludovicianus -> Quercus phellos | 0 record(s):  |
+| Willow oak -> Red-bellied Woodpecker | gg | Melanerpes carolinus -> Quercus phellos | 0 record(s):  |
+| Black Haw -> Red-bellied Woodpecker | gg | Melanerpes carolinus -> Viburnum prunifolium | 0 record(s):  |
+| Sweetgum -> Red-bellied Woodpecker | g | Melanerpes carolinus -> Liquidambar styraciflua | 1 record(s): Melanerpes carolinus eats Liquidambar styraciflua |
+| Common Greenbrier -> Red-bellied Woodpecker | g | Melanerpes carolinus -> Smilax rotundifolia | 1 record(s): Melanerpes carolinus eats Smilax rotundifolia |
+| Japanese Honeysuckle -> Red-bellied Woodpecker | g | Melanerpes carolinus -> Lonicera japonica | 1 record(s): Melanerpes carolinus eats Lonicera japonica |
+| Many-flowered Rose -> Red-bellied Woodpecker | gf | Melanerpes carolinus -> Rosa multiflora | 0 record(s):  |
+| Willow oak -> Raccoon | gg | Procyon lotor -> Quercus phellos | 0 record(s):  |
+| Common Greenbrier -> Raccoon | gg | Procyon lotor -> Smilax rotundifolia | 0 record(s):  |
+| Japanese Honeysuckle -> Raccoon | gf | Procyon lotor -> Lonicera japonica | 0 record(s):  |
+| Northern Cardinal -> Raccoon | g | Procyon lotor -> Cardinalis cardinalis | 2 record(s): Procyon lotor eats Cardinalis cardinalis; Procyon lotor preysOn Cardinalis cardinalis |
+| Red-winged Blackbird -> Raccoon | g | Procyon lotor -> Agelaius phoeniceus | 1 record(s): Procyon lotor eats Agelaius phoeniceus |
+| Eastern gray squirrel -> Raccoon | g | Procyon lotor -> Sciurus carolinensis | 1 record(s): Procyon lotor preysOn Sciurus carolinensis |
+| Eastern cottontail -> Raccoon | g | Procyon lotor -> Sylvilagus floridanus | 3 record(s): Procyon lotor eats Sylvilagus floridanus; Procyon lotor preysOn Sylvilagus floridanus |
+| White-tailed deer -> Raccoon | g | Procyon lotor -> Odocoileus virginianus | 3 record(s): Procyon lotor lotor eats Odocoileus virginianus; Procyon lotor eats Odocoileus virginianus |
+| Japanese Wineberry -> Northern Cardinal | gg | Cardinalis cardinalis -> Rubus phoenicolasius | 0 record(s):  |
+| American Holly -> Northern Cardinal | gg | Cardinalis cardinalis -> Ilex opaca | 0 record(s):  |
+| Japanese Wineberry -> Eastern Tiger Swallowtail | gg | Papilio glaucus -> Rubus phoenicolasius | 0 record(s):  |
+| Horse-nettle -> Eastern Tiger Swallowtail | gf | Papilio glaucus -> Solanum carolinense | 0 record(s):  |
+| Thunberg's Barberry -> Eastern Tiger Swallowtail | g | Papilio glaucus -> Berberis thunbergii | 1 record(s): Papilio glaucus eats Berberis thunbergii |
+| Japanese Wineberry -> Monarch butterfly | gg | Danaus plexippus -> Rubus phoenicolasius | 0 record(s):  |
+| Many-flowered Rose -> Monarch butterfly | gg | Danaus plexippus -> Rosa multiflora | 0 record(s):  |
+| American Holly -> Monarch butterfly | gg | Danaus plexippus -> Ilex opaca | 0 record(s):  |
+| Horse-nettle -> Monarch butterfly | gg | Danaus plexippus -> Solanum carolinense | 0 record(s):  |
+| Japanese Wineberry -> White-tailed deer | gg | Odocoileus virginianus -> Rubus phoenicolasius | 0 record(s):  |
+| Thunberg's Barberry -> White-tailed deer | gf | Odocoileus virginianus -> Berberis thunbergii | 0 record(s):  |
+| American beech -> White-tailed deer | g | Odocoileus virginianus -> Fagus grandifolia | 0 record(s):  |
+| Japanese Wineberry -> Green Cloverworm | gg | Hypena scabra -> Rubus phoenicolasius | 0 record(s):  |
+| American Holly -> Eastern gray squirrel | gg | Sciurus carolinensis -> Ilex opaca | 0 record(s):  |
+| Horse-nettle -> Eastern gray squirrel | gg | Sciurus carolinensis -> Solanum carolinense | 0 record(s):  |
+| Thunberg's Barberry -> Eastern gray squirrel | gg | Sciurus carolinensis -> Berberis thunbergii | 0 record(s):  |
+| American beech -> Eastern gray squirrel | gf | Sciurus carolinensis -> Fagus grandifolia | 0 record(s):  |
+| Japanese Wineberry -> North American beaver | g | Castor canadensis -> Rubus phoenicolasius | 1 record(s): Castor canadensis eats Rubus phoenicolasius |
+| Many-flowered Rose -> North American beaver | g | Castor canadensis -> Rosa multiflora | 1 record(s): Castor canadensis eats Rosa multiflora |
 
 ### Links with no GloBI record (be careful with these)
-- blackhaw -> northerncardin (no evidence entry)
-- commongreenbri -> northerncardin (no evidence entry)
-- japanesehoneys -> northerncardin (no evidence entry)
-- manyfloweredro -> northerncardin (no evidence entry)
-- sweetgum -> carolinachicka (no evidence entry)
-- willowoak -> tuftedtitmouse (no evidence entry)
-- commongreenbri -> tuftedtitmouse (no evidence entry)
-- japanesehoneys -> tuftedtitmouse (no evidence entry)
-- manyfloweredro -> tuftedtitmouse (no evidence entry)
-- willowoak -> redwingedblack (no evidence entry)
-- sweetgum -> redwingedblack (no evidence entry)
-- manyfloweredro -> redwingedblack (no evidence entry)
-- willowoak -> bumpedminerbee (no evidence entry)
-- manyfloweredro -> bumpedminerbee (no evidence entry)
-- blackhaw -> dwarfmason (no evidence entry)
-- japanesehoneys -> dwarfmason (no evidence entry)
-- manyfloweredro -> dwarfmason (no evidence entry)
-- willowoak -> easterngraysqu (no evidence entry)
-- blackhaw -> easterngraysqu (no evidence entry)
-- sweetgum -> easterngraysqu (no evidence entry)
-- manyfloweredro -> easterngraysqu (no evidence entry)
-- manyfloweredro -> easterncottont (no evidence entry)
-- willowoak -> whitetaileddee (no evidence entry)
-- blackhaw -> whitetaileddee (no evidence entry)
-- japanesehoneys -> whitetaileddee (no evidence entry)
-- manyfloweredro -> whitetaileddee (no evidence entry)
-- willowoak -> carolinawren (no evidence entry)
-- willowoak -> redbelliedwood (no evidence entry)
-- blackhaw -> redbelliedwood (no evidence entry)
-- sweetgum -> redbelliedwood (no evidence entry)
-- commongreenbri -> redbelliedwood (no evidence entry)
-- japanesehoneys -> redbelliedwood (no evidence entry)
-- manyfloweredro -> redbelliedwood (no evidence entry)
-- willowoak -> raccoon (no evidence entry)
-- commongreenbri -> raccoon (no evidence entry)
-- japanesehoneys -> raccoon (no evidence entry)
-- northerncardin -> raccoon (no evidence entry)
-- redwingedblack -> raccoon (no evidence entry)
-- easterngraysqu -> raccoon (no evidence entry)
-- easterncottont -> raccoon (no evidence entry)
-- whitetaileddee -> raccoon (no evidence entry)
+- American beech -> North American beaver (not queried this run)
+- Thunberg's Barberry -> Eastern cottontail (not queried this run)
+- American beech -> Carolina Wren (not queried this run)
+- American beech -> Blue Jay (not queried this run)
+- Monarch butterfly -> Blue Jay (not queried this run)
+- American Holly -> Red-bellied Woodpecker (not queried this run)
+- American beech -> Red-bellied Woodpecker (not queried this run)
+- Many-flowered Rose -> American Robin (not queried this run)
+- American Holly -> American Robin (not queried this run)
+- Horse-nettle -> American Robin (not queried this run)
+- Thunberg's Barberry -> American Robin (not queried this run)
+- Monarch butterfly -> American Robin (not queried this run)
+- Japanese Wineberry -> Raccoon (not queried this run)
+- American Holly -> Raccoon (not queried this run)
+- Horse-nettle -> Raccoon (not queried this run)
+- American beech -> Raccoon (not queried this run)
+- Japanese Wineberry -> Coyote (not queried this run)
+- Many-flowered Rose -> Coyote (not queried this run)
+- Horse-nettle -> Coyote (not queried this run)
+- White-tailed deer -> Coyote (not queried this run)
+- Eastern gray squirrel -> Coyote (not queried this run)
+- North American beaver -> Coyote (not queried this run)
+- Eastern cottontail -> Coyote (not queried this run)
+- Raccoon -> Coyote (not queried this run)
 

@@ -1,6 +1,6 @@
 # Research file: Fort Abraham Lincoln State Park (ndfortabrahamlinco)
 
-Retrieved 2026-12-04. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 North Dakota, USA. Coordinates 46.7591, -100.8498. Kind: Forest.
@@ -14,12 +14,12 @@ North Dakota, USA. Coordinates 46.7591, -100.8498. Kind: Forest.
 
 **Current sources:** Wikipedia: Fort Abraham Lincoln State Park <https://en.wikipedia.org/wiki/Fort_Abraham_Lincoln_State_Park>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
 
-## 3. Species in the app (18)
-Staffvine (Celastrus scandens), Red-osier Dogwood (Cornus sericea), Prairie rose (Rosa arkansana), Pasture thistle (Cirsium undulatum), Black-sampson echinacea (Echinacea angustifolia), Canada goose (Branta canadensis), Mourning Dove (Zenaida macroura), American Goldfinch (Spinus tristis), Chipping Sparrow (Spizella passerina), Black-capped Chickadee (Poecile atricapillus), Vexans Mosquito (Aedes vexans), Brown-belted Bumble Bee (Bombus griseocollis), Western encephalitis mosquito (Culex tarsalis), Hunt Bumble Bee (Bombus huntii), Eastern cottontail (Sylvilagus floridanus), American Robin (Turdus migratorius), Raccoon (Procyon lotor), Gopher snake (Pituophis catenifer)
+## 3. Species in the app (24)
+Staffvine (Celastrus scandens), Red-osier Dogwood (Cornus sericea), Prairie rose (Rosa arkansana), Pasture thistle (Cirsium undulatum), Black-sampson echinacea (Echinacea angustifolia), Canada goose (Branta canadensis), Mourning Dove (Zenaida macroura), American Goldfinch (Spinus tristis), Chipping Sparrow (Spizella passerina), Black-capped Chickadee (Poecile atricapillus), Vexans Mosquito (Aedes vexans), Brown-belted Bumble Bee (Bombus griseocollis), Western encephalitis mosquito (Culex tarsalis), Hunt Bumble Bee (Bombus huntii), Eastern cottontail (Sylvilagus floridanus), American Robin (Turdus migratorius), Raccoon (Procyon lotor), Gopher snake (Pituophis catenifer), Wolfberry (Symphoricarpos occidentalis), Bur oak (Quercus macrocarpa), White-tailed deer (Odocoileus virginianus), North American beaver (Castor canadensis), Downy Woodpecker (Dryobates pubescens), White-breasted Nuthatch (Sitta carolinensis)
 
 ## 4. Wikipedia text
 ### Fort Abraham Lincoln
-Source: <https://en.wikipedia.org/wiki/Fort_Abraham_Lincoln> (CC BY-SA), retrieved 2026-12-04.
+Source: <https://en.wikipedia.org/wiki/Fort_Abraham_Lincoln> (CC BY-SA), retrieved 2026-12-24. Revision 1377282767.
 
 Fort Abraham Lincoln State Park is a North Dakota state park located 7 miles (11 km) south of Mandan, North Dakota, United States. The park is home to the replica Mandan On-A-Slant Indian Village and reconstructed military buildings including the Custer House.
 
@@ -55,7 +55,7 @@ Mato-tope, Mandan tribal chief who was painted by artists George Catlin and Karl
 Frank L. Anders, Medal of Honor recipient and notable businessman, was born here November 10, 1875.
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-04. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
@@ -97,6 +97,26 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-04. 
 | Mourning Dove -> Raccoon | g | Procyon lotor -> Zenaida macroura | 1 record(s): Procyon lotor eats Zenaida macroura |
 | Black-capped Chickadee -> Raccoon | g | Procyon lotor -> Poecile atricapillus | 1 record(s): Procyon lotor eats Poecile atricapillus |
 | Eastern cottontail -> Raccoon | g | Procyon lotor -> Sylvilagus floridanus | 3 record(s): Procyon lotor eats Sylvilagus floridanus; Procyon lotor preysOn Sylvilagus floridanus |
+| Wolfberry -> Black-capped Chickadee | gf | Poecile atricapillus -> Symphoricarpos occidentalis | 0 record(s):  |
+| Wolfberry -> Mourning Dove | gf | Zenaida macroura -> Symphoricarpos occidentalis | 0 record(s):  |
+| Wolfberry -> Brown-belted Bumble Bee | gf | Bombus griseocollis -> Symphoricarpos occidentalis | 0 record(s):  |
+| Wolfberry -> Hunt Bumble Bee | gf | Bombus huntii -> Symphoricarpos occidentalis | 0 record(s):  |
+| Red-osier Dogwood -> White-tailed deer | g | Odocoileus virginianus -> Cornus sericea | 1 record(s): Odocoileus virginianus eats Cornus sericea |
+| Prairie rose -> White-tailed deer | gg | Odocoileus virginianus -> Rosa arkansana | 0 record(s):  |
+| Bur oak -> White-tailed deer | gg | Odocoileus virginianus -> Quercus macrocarpa | 0 record(s):  |
+| Staffvine -> White-tailed deer | g | Odocoileus virginianus -> Celastrus scandens | 1 record(s): Odocoileus virginianus eats Celastrus scandens |
+| Wolfberry -> White-tailed deer | gg | Odocoileus virginianus -> Symphoricarpos occidentalis | 0 record(s):  |
+| Red-osier Dogwood -> North American beaver | g | Castor canadensis -> Cornus sericea | 1 record(s): Castor canadensis eats Cornus sericea |
+| Prairie rose -> North American beaver | gg | Castor canadensis -> Rosa arkansana | 0 record(s):  |
+| Bur oak -> North American beaver | gg | Castor canadensis -> Quercus macrocarpa | 0 record(s):  |
+| Wolfberry -> American Robin | gg | Turdus migratorius -> Symphoricarpos occidentalis | 0 record(s):  |
+| Red-osier Dogwood -> Downy Woodpecker | gg | Dryobates pubescens -> Cornus sericea | 0 record(s):  |
+| Prairie rose -> Downy Woodpecker | gf | Dryobates pubescens -> Rosa arkansana | 0 record(s):  |
+| Bur oak -> Downy Woodpecker | gg | Dryobates pubescens -> Quercus macrocarpa | 0 record(s):  |
+| Bur oak -> White-breasted Nuthatch | gg | Sitta carolinensis -> Quercus macrocarpa | 0 record(s):  |
+| Bur oak -> Raccoon | gg | Procyon lotor -> Quercus macrocarpa | 0 record(s):  |
+| Wolfberry -> Raccoon | gg | Procyon lotor -> Symphoricarpos occidentalis | 0 record(s):  |
+| White-tailed deer -> Raccoon | g | Procyon lotor -> Odocoileus virginianus | 3 record(s): Procyon lotor lotor eats Odocoileus virginianus; Procyon lotor eats Odocoileus virginianus |
 
 ### Links with no GloBI record (be careful with these)
 (none)

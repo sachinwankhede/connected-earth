@@ -1,6 +1,6 @@
 # Research file: Great Basin National Park (npgreatbasin)
 
-Retrieved 2026-10-29. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Nevada, USA. Coordinates 38.98, -114.3. Kind: Desert.
@@ -10,16 +10,16 @@ Nevada, USA. Coordinates 38.98, -114.3. Kind: Desert.
 
 **Why it matters:** (none)
 
-**Current notes on sources:** The species list comes from GBIF occurrence records inside a circle around the park, so it can include nearby areas. Feeding links come from GloBI records and the sources listed where they state them; others are general ecology and are illustrative.
+**Current notes on sources:** The story and why it matters come from the Wikipedia articles listed below (Great Basin National Park, Pinus longaeva, Clark's nutcracker). Individual species and links have not been checked one by one. Feeding links that match a GloBI (Global Biotic Interactions) record are marked in the node details, with a link to the records. A few links were added from GloBI records.
 
-**Current sources:** Wikipedia: Great Basin National Park <https://en.wikipedia.org/wiki/Great_Basin_National_Park>; National Park Service: Great Basin nature and science <https://www.nps.gov/grba/learn/nature/index.htm>; Wikipedia: Great Basin bristlecone pine <https://en.wikipedia.org/wiki/Great_Basin_bristlecone_pine>; Wikipedia: Clark's nutcracker <https://en.wikipedia.org/wiki/Clark%27s_nutcracker>; Wikipedia: Mule deer <https://en.wikipedia.org/wiki/Mule_deer>; Wikipedia: Cougar <https://en.wikipedia.org/wiki/Cougar>
+**Current sources:** Wikipedia: Great Basin National Park <https://en.wikipedia.org/wiki/Great_Basin_National_Park>; National Park Service: Great Basin nature and science <https://www.nps.gov/grba/learn/nature/index.htm>; Wikipedia: Great Basin bristlecone pine <https://en.wikipedia.org/wiki/Great_Basin_bristlecone_pine>; Wikipedia: Clark's nutcracker <https://en.wikipedia.org/wiki/Clark%27s_nutcracker>; Wikipedia: Mule deer <https://en.wikipedia.org/wiki/Mule_deer>; Wikipedia: Cougar <https://en.wikipedia.org/wiki/Cougar>; Wikipedia: Pinus longaeva <https://en.wikipedia.org/wiki/Pinus_longaeva>
 
-## 3. Species in the app (22)
-bristle (pinus longaeva), limber (pinus flexilis), Quaking aspen (populus tremuloides), mahogany (cercocarpus ledifolius), sage (artemisia tridentata), meadow (poaceae and wildflowers), mdeer (odocoileus hemionus), elk (cervus elaphus), dmouse (peromyscus maniculatus), gsq (callospermophilus lateralis), chip (tamias umbrinus), nutcracker (nucifraga columbiana), raven (corvus corax), Gopher snake (bullsnake) (pituophis catenifer), bobcat (lynx rufus), coyote (canis latrans), Cougar (puma concolor), eagle (aquila chrysaetos), sun (sunlight), snow (snowpack & meltwater), soil (rocky mountain soils), Fungi, bacteria & soil invertebrates (decomposer community)
+## 3. Species in the app (17)
+Great Basin bristlecone pine (Pinus longaeva), Limber pine (Pinus flexilis), American Aspen (Populus tremuloides), Curl-leaf mountain-mahogany (Cercocarpus ledifolius), Big sagebrush (Artemisia tridentata), Mule deer (Odocoileus hemionus), Elk (Cervus canadensis), Eastern deer mouse (Peromyscus maniculatus), Golden-mantled ground squirrel (Callospermophilus lateralis), Uinta chipmunk (Tamias umbrinus), Clark's nutcracker (Nucifraga columbiana), Common raven (Corvus corax), Gopher snake (Pituophis catenifer), Bobcat (Lynx rufus), Coyote (Canis latrans), Cougar (Puma concolor), Golden eagle (Aquila chrysaetos)
 
 ## 4. Wikipedia text
 ### Great Basin National Park
-Source: <https://en.wikipedia.org/wiki/Great_Basin_National_Park> (CC BY-SA), retrieved 2026-10-29.
+Source: <https://en.wikipedia.org/wiki/Great_Basin_National_Park> (CC BY-SA), retrieved 2026-12-24. Revision 1370231113.
 
 Great Basin National Park is a national park of the United States located in White Pine County in east-central Nevada, near the Utah border. Established 40 years ago in 1986, the park is most commonly entered by way of Nevada State Route 488, which is connected to U.S. Routes 6 and 50 by Nevada State Route 487 via the small town of Baker, the closest settlement.
 The park derives its name from the Great Basin, the dry and mountainous region between the Sierra Nevada and the Wasatch Mountains. Topographically, this area is known as the Basin and Range Province. The park is located about 290 miles (470 km) north of Las Vegas and protects 77,180 acres (121 sq mi; 312 km2).
@@ -92,7 +92,7 @@ The park lies in an arid region and receives very little rainfall during most of
 [...trimmed]
 
 ### Pinus longaeva
-Source: <https://en.wikipedia.org/wiki/Pinus_longaeva> (CC BY-SA), retrieved 2026-10-29.
+Source: <https://en.wikipedia.org/wiki/Pinus_longaeva> (CC BY-SA), retrieved 2026-12-24. Revision 1390362209.
 
 Pinus longaeva (commonly referred to as the Great Basin bristlecone pine, intermountain bristlecone pine, or western bristlecone pine) is a long-living species of bristlecone pine tree found in the higher mountains of California, Nevada, and Utah. In 1987, the bristlecone pine was designated one of Nevada's state trees.
 Methuselah is a Great Basin bristlecone pine that is 4,858 years old and has been credited as the oldest known living non-clonal organism on Earth.
@@ -123,7 +123,7 @@ Among the White Mountain specimens, the oldest trees are found on north-facing s
 == Gallery ==
 
 ### Clark's nutcracker
-Source: <https://en.wikipedia.org/wiki/Clark%27s_nutcracker> (CC BY-SA), retrieved 2026-10-29.
+Source: <https://en.wikipedia.org/wiki/Clark%27s_nutcracker> (CC BY-SA), retrieved 2026-12-24. Revision 1370744881.
 
 Clark's nutcracker (Nucifraga columbiana), also known as Clark's crow, is a passerine bird in the family Corvidae, native to the mountains of western North America. The nutcracker is an omnivore, but subsists mainly on pine nuts, burying seeds in the ground in the late summer and fall, and then retrieving them in the winter and spring by memory. The bird was described by the Lewis and Clark Expedition, with William Clark first observing it in 1805 along the banks of the Salmon River, a tributary of the Columbia River.
 
@@ -165,55 +165,43 @@ Clark's nutcracker is the primary seed disperser for whitebark pine (Pinus albic
 Corvids, of which Clark's nutcracker is a member, do not typically have songs. However, they produce between eight and thirteen variable calls, generally phonetically described as "kraak" or "kraa".  Additional clicking or crackling calls are made, likely used for pair bonding.
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-10-29. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
-| limber -> nutcracker | g | Nucifraga columbiana -> Pinus flexilis | 1 record(s): Nucifraga columbiana eats Pinus flexilis |
-| bristle -> nutcracker | gg | Nucifraga columbiana -> Pinus longaeva | 0 record(s):  |
-| meadow -> elk | g | Cervus elaphus -> Poaceae | 5+ record(s): Cervus elaphus eats Poaceae; Cervus elaphus eats Setaria; Cervus elaphus eats Setaria verticillata |
-| Quaking aspen -> elk | g | Cervus elaphus -> Populus tremuloides | 1 record(s): Cervus elaphus eats Populus tremuloides |
-| sage -> mdeer | gg | Odocoileus hemionus -> Artemisia tridentata | 0 record(s):  |
-| meadow -> mdeer | g | Odocoileus hemionus -> Poaceae | 5+ record(s): Odocoileus hemionus columbianus eats Poaceae; Odocoileus hemionus eats Poaceae; Odocoileus hemionus californicus eats Poaceae |
-| meadow -> gsq | g | Callospermophilus lateralis -> Poaceae | 1 record(s): Callospermophilus lateralis eats Poaceae |
-| dmouse -> Gopher snake (bullsnake) | g | Pituophis catenifer -> Peromyscus maniculatus | 3 record(s): Pituophis catenifer eats Peromyscus maniculatus; Pituophis catenifer preysOn Peromyscus maniculatus; Pituophis catenifer sayi preysOn Peromyscus maniculatus |
-| dmouse -> bobcat | g | Lynx rufus -> Peromyscus maniculatus | 2 record(s): Lynx rufus eats Peromyscus maniculatus; Lynx rufus preysOn Peromyscus maniculatus |
-| dmouse -> coyote | g | Canis latrans -> Peromyscus maniculatus | 2 record(s): Canis latrans eats Peromyscus maniculatus |
-| gsq -> bobcat | g | Lynx rufus -> Callospermophilus lateralis | 3 record(s): Lynx rufus preysOn Callospermophilus lateralis; Lynx rufus fasciatus preysOn Callospermophilus lateralis; Lynx rufus eats Callospermophilus lateralis |
-| gsq -> coyote | g | Canis latrans -> Callospermophilus lateralis | 1 record(s): Canis latrans eats Callospermophilus lateralis |
-| chip -> bobcat | gg | Lynx rufus -> Tamias umbrinus | 0 record(s):  |
-| chip -> coyote | gg | Canis latrans -> Tamias umbrinus | 0 record(s):  |
-| mdeer -> bobcat | g | Lynx rufus -> Odocoileus hemionus | 4 record(s): Lynx rufus eats Odocoileus hemionus columbianus; Lynx rufus eats Odocoileus hemionus; Lynx rufus preysOn Odocoileus hemionus |
-| mdeer -> coyote | g | Canis latrans -> Odocoileus hemionus | 5+ record(s): Canis latrans eats Odocoileus hemionus columbianus; Canis latrans preysOn Odocoileus hemionus columbianus; Canis latrans eats Odocoileus hemionus |
-| mdeer -> Cougar | g | Puma concolor -> Odocoileus hemionus | 5+ record(s): Puma concolor eats Odocoileus hemionus columbianus; Puma concolor preysOn Odocoileus hemionus columbianus; Puma concolor eats Odocoileus hemionus |
-| elk -> Cougar | g | Puma concolor -> Cervus elaphus | 4 record(s): Puma concolor eats Cervus elaphus; Puma concolor preysOn Cervus elaphus; Puma concolor preysOn Cervus canadensis canadensis |
-| Gopher snake (bullsnake) -> raven | g | Corvus corax -> Pituophis catenifer | 3 record(s): Corvus corax eats Pituophis catenifer; Corvus corax preysOn Pituophis catenifer catenifer; Corvus corax preysOn Pituophis catenifer deserticola |
-| mdeer -> raven | gg | Corvus corax -> Odocoileus hemionus | 3 record(s): Corvus corax eats Odocoileus hemionus columbianus; Corvus corax eats Odocoileus hemionus; Corvus corax eats Odocoileus hemionus hemionus |
-| elk -> raven | gg | Corvus corax -> Cervus elaphus | 0 record(s):  |
-| mdeer -> coyote | g | Canis latrans -> Odocoileus hemionus | 5+ record(s): Canis latrans eats Odocoileus hemionus columbianus; Canis latrans preysOn Odocoileus hemionus columbianus; Canis latrans eats Odocoileus hemionus |
-| meadow -> raven | ga | Corvus corax -> Poaceae | 5+ record(s): Corvus corax eats Poaceae; Corvus corax eats Zea mays; Corvus corax eats Poa pratensis |
-| elk -> bobcat | ga | Lynx rufus -> Cervus elaphus | 2 record(s): Lynx rufus eats Cervus elaphus; Lynx rufus preysOn Cervus elaphus |
-| elk -> coyote | ga | Canis latrans -> Cervus elaphus | 5+ record(s): Canis latrans eats Cervus elaphus; Canis latrans preysOn Cervus elaphus; Canis latrans eats Cervus canadensis canadensis |
-| meadow -> Cougar | ga | Puma concolor -> Poaceae | 1 record(s): Puma concolor eats Poaceae |
-| bobcat -> Cougar | ga | Puma concolor -> Lynx rufus | 2 record(s): Puma concolor eats Lynx rufus |
-| coyote -> Cougar | ga | Puma concolor -> Canis latrans | 3 record(s): Puma concolor eats Canis latrans; Puma concolor preysOn Canis latrans |
-| mdeer -> eagle | ga | Aquila chrysaetos -> Odocoileus hemionus | 3 record(s): Aquila chrysaetos eats Odocoileus hemionus; Aquila chrysaetos preysOn Odocoileus hemionus; Aquila chrysaetos eats Odocoileus hemionus californicus |
-| elk -> eagle | ga | Aquila chrysaetos -> Cervus elaphus | 5+ record(s): Aquila chrysaetos eats Cervus elaphus; Aquila chrysaetos preysOn Cervus elaphus; Aquila chrysaetos eats Cervus canadensis canadensis |
-| dmouse -> eagle | ga | Aquila chrysaetos -> Peromyscus maniculatus | 1 record(s): Aquila chrysaetos eats Peromyscus maniculatus |
-| nutcracker -> eagle | ga | Aquila chrysaetos -> Nucifraga columbiana | 1 record(s): Aquila chrysaetos eats Nucifraga columbiana |
-| raven -> eagle | ga | Aquila chrysaetos -> Corvus corax | 2 record(s): Aquila chrysaetos eats Corvus corax; Aquila chrysaetos preysOn Corvus corax |
-| Gopher snake (bullsnake) -> eagle | ga | Aquila chrysaetos -> Pituophis catenifer | 1 record(s): Aquila chrysaetos eats Pituophis catenifer |
-| bobcat -> eagle | ga | Aquila chrysaetos -> Lynx rufus | 2 record(s): Aquila chrysaetos eats Lynx rufus; Aquila chrysaetos preysOn Lynx rufus |
-| coyote -> eagle | ga | Aquila chrysaetos -> Canis latrans | 2 record(s): Aquila chrysaetos eats Canis latrans; Aquila chrysaetos preysOn Canis latrans |
+| Limber pine -> Clark's nutcracker | g | Nucifraga columbiana -> Pinus flexilis | 1 record(s): Nucifraga columbiana eats Pinus flexilis |
+| Great Basin bristlecone pine -> Clark's nutcracker | gg | Nucifraga columbiana -> Pinus longaeva | 0 record(s):  |
+| Limber pine -> Eastern deer mouse | gg | Peromyscus -> Pinus | 1 record(s): Peromyscus leucopus eats Pinus banksiana |
+| American Aspen -> Elk | gg | Cervus -> Populus | 2 record(s): Cervus elaphus eats Populus X berolinensis; Cervus elaphus eats Populus tremuloides |
+| Big sagebrush -> Mule deer | gg | Odocoileus hemionus -> Artemisia tridentata | 0 record(s):  |
+| Eastern deer mouse -> Gopher snake | g | Pituophis catenifer -> Peromyscus maniculatus | 3 record(s): Pituophis catenifer eats Peromyscus maniculatus; Pituophis catenifer preysOn Peromyscus maniculatus; Pituophis catenifer sayi preysOn Peromyscus maniculatus |
+| Eastern deer mouse -> Bobcat | g | Lynx rufus -> Peromyscus maniculatus | 2 record(s): Lynx rufus eats Peromyscus maniculatus; Lynx rufus preysOn Peromyscus maniculatus |
+| Eastern deer mouse -> Coyote | g | Canis latrans -> Peromyscus maniculatus | 2 record(s): Canis latrans eats Peromyscus maniculatus |
+| Golden-mantled ground squirrel -> Bobcat | g | Lynx rufus -> Callospermophilus lateralis | 3 record(s): Lynx rufus preysOn Callospermophilus lateralis; Lynx rufus fasciatus preysOn Callospermophilus lateralis; Lynx rufus eats Callospermophilus lateralis |
+| Golden-mantled ground squirrel -> Coyote | g | Canis latrans -> Callospermophilus lateralis | 1 record(s): Canis latrans eats Callospermophilus lateralis |
+| Uinta chipmunk -> Bobcat | gg | Lynx rufus -> Tamias umbrinus | 0 record(s):  |
+| Uinta chipmunk -> Coyote | gg | Canis latrans -> Tamias umbrinus | 0 record(s):  |
+| Mule deer -> Bobcat | g | Lynx rufus -> Odocoileus hemionus | 4 record(s): Lynx rufus eats Odocoileus hemionus columbianus; Lynx rufus eats Odocoileus hemionus; Lynx rufus preysOn Odocoileus hemionus |
+| Mule deer -> Coyote | g | Canis latrans -> Odocoileus hemionus | 6+ record(s): Canis latrans eats Odocoileus hemionus columbianus; Canis latrans preysOn Odocoileus hemionus columbianus; Canis latrans eats Odocoileus hemionus |
+| Mule deer -> Cougar | g | Puma concolor -> Odocoileus hemionus | 9+ record(s): Puma concolor eats Odocoileus hemionus columbianus; Puma concolor preysOn Odocoileus hemionus columbianus; Puma concolor eats Odocoileus hemionus |
+| Elk -> Cougar | g | Puma concolor -> Cervus canadensis | 1 record(s): Puma concolor preysOn Cervus canadensis canadensis |
+| Gopher snake -> Common raven | g | Corvus corax -> Pituophis catenifer | 3 record(s): Corvus corax eats Pituophis catenifer; Corvus corax preysOn Pituophis catenifer catenifer; Corvus corax preysOn Pituophis catenifer deserticola |
+| Mule deer -> Common raven | gg | Corvus corax -> Odocoileus hemionus | 3 record(s): Corvus corax eats Odocoileus hemionus columbianus; Corvus corax eats Odocoileus hemionus; Corvus corax eats Odocoileus hemionus hemionus |
+| Elk -> Common raven | g | Corvus corax -> Cervus canadensis | 0 record(s):  |
+| Mule deer -> Coyote | g | Canis latrans -> Odocoileus hemionus | 6+ record(s): Canis latrans eats Odocoileus hemionus columbianus; Canis latrans preysOn Odocoileus hemionus columbianus; Canis latrans eats Odocoileus hemionus |
+| Elk -> Bobcat | ga | Lynx rufus -> Cervus elaphus | 2 record(s): Lynx rufus eats Cervus elaphus; Lynx rufus preysOn Cervus elaphus |
+| Elk -> Coyote | ga | Canis latrans -> Cervus elaphus | 5+ record(s): Canis latrans eats Cervus elaphus; Canis latrans preysOn Cervus elaphus; Canis latrans eats Cervus canadensis canadensis |
+| Bobcat -> Cougar | ga | Puma concolor -> Lynx rufus | 2 record(s): Puma concolor eats Lynx rufus |
+| Coyote -> Cougar | ga | Puma concolor -> Canis latrans | 3 record(s): Puma concolor eats Canis latrans; Puma concolor preysOn Canis latrans |
+| Mule deer -> Golden eagle | ga | Aquila chrysaetos -> Odocoileus hemionus | 3 record(s): Aquila chrysaetos eats Odocoileus hemionus; Aquila chrysaetos preysOn Odocoileus hemionus; Aquila chrysaetos eats Odocoileus hemionus californicus |
+| Elk -> Golden eagle | ga | Aquila chrysaetos -> Cervus canadensis | 1 record(s): Aquila chrysaetos eats Cervus canadensis canadensis |
+| Eastern deer mouse -> Golden eagle | ga | Aquila chrysaetos -> Peromyscus maniculatus | 1 record(s): Aquila chrysaetos eats Peromyscus maniculatus |
+| Clark's nutcracker -> Golden eagle | ga | Aquila chrysaetos -> Nucifraga columbiana | 1 record(s): Aquila chrysaetos eats Nucifraga columbiana |
+| Common raven -> Golden eagle | ga | Aquila chrysaetos -> Corvus corax | 2 record(s): Aquila chrysaetos eats Corvus corax; Aquila chrysaetos preysOn Corvus corax |
+| Gopher snake -> Golden eagle | ga | Aquila chrysaetos -> Pituophis catenifer | 1 record(s): Aquila chrysaetos eats Pituophis catenifer |
+| Bobcat -> Golden eagle | ga | Aquila chrysaetos -> Lynx rufus | 2 record(s): Aquila chrysaetos eats Lynx rufus; Aquila chrysaetos preysOn Lynx rufus |
+| Coyote -> Golden eagle | ga | Aquila chrysaetos -> Canis latrans | 2 record(s): Aquila chrysaetos eats Canis latrans; Aquila chrysaetos preysOn Canis latrans |
 
 ### Links with no GloBI record (be careful with these)
-- limber -> chip (no GloBI record found; from general ecology)
-- limber -> dmouse (no GloBI record found; from general ecology)
-- limber -> gsq (no GloBI record found; from general ecology)
-- Quaking aspen -> mdeer (no GloBI record found; from general ecology)
-- mahogany -> mdeer (no GloBI record found; from general ecology)
-- sage -> dmouse (no GloBI record found; from general ecology)
-- meadow -> dmouse (no GloBI record found; from general ecology)
-- meadow -> chip (no GloBI record found; from general ecology)
-- gsq -> eagle (no GloBI record found; from general ecology)
+(none)
 

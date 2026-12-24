@@ -1,6 +1,6 @@
 # Research file: Rosaryville State Park (mdrosaryvillesp)
 
-Retrieved 2026-11-13. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Maryland, USA. Coordinates 38.773, -76.8134. Kind: Forest.
@@ -14,17 +14,17 @@ Maryland, USA. Coordinates 38.773, -76.8134. Kind: Forest.
 
 **Current sources:** Wikipedia: Rosaryville State Park <https://en.wikipedia.org/wiki/Rosaryville_State_Park>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
 
-## 3. Species in the app (24)
-americanbeech (fagus grandifolia), floweringdogwo (cornus florida), americanpokewe (phytolacca americana), arrowwood (viburnum acerifolium), commonmilkweed (asclepias syriaca), poisonivy (toxicodendron radicans), northerncardin (cardinalis cardinalis), tuftedtitmouse (baeolophus bicolor), carolinachicka (poecile carolinensis), easterntigersw (papilio glaucus), carlinsandrena (andrena carlini), monarchbutterf (danaus plexippus), greatspangledf (speyeria cybele), easterncottont (sylvilagus floridanus), easternchipmun (tamias striatus), carolinawren (thryothorus ludovicianus), bluejay (cyanocitta cristata), redbelliedwood (melanerpes carolinus), raccoon (procyon lotor), redfox (vulpes vulpes), sun (sunlight), rain (rainfall), soil (soil and nutrients), decomp (decomposer community)
+## 3. Species in the app (25)
+American beech (Fagus grandifolia), Flowering Dogwood (Cornus florida), American Pokeweed (Phytolacca americana), Mapleleaf viburnum (Viburnum acerifolium), Common Milkweed (Asclepias syriaca), Poison Ivy (Toxicodendron radicans), Northern Cardinal (Cardinalis cardinalis), Tufted Titmouse (Baeolophus bicolor), Carolina Chickadee (Poecile carolinensis), Eastern Tiger Swallowtail (Papilio glaucus), Carlin's Andrena (Andrena carlini), Monarch butterfly (Danaus plexippus), Great Spangled Fritillary (Speyeria cybele), Eastern chipmunk (Tamias striatus), Carolina Wren (Thryothorus ludovicianus), Blue Jay (Cyanocitta cristata), Red-bellied Woodpecker (Melanerpes carolinus), Raccoon (Procyon lotor), Red fox (Vulpes vulpes), Rum Cherry (Prunus serotina), Japanese Wineberry (Rubus phoenicolasius), Eastern gray squirrel (Sciurus carolinensis), White-tailed deer (Odocoileus virginianus), Groundhog (Marmota monax), Feral cat (Felis catus)
 
 ## 4. Wikipedia text
 ### Rosaryville Sp
-Source: <https://en.wikipedia.org/wiki/Rosaryville_Sp> (CC BY-SA), retrieved 2026-11-13.
+Source: <https://en.wikipedia.org/wiki/Rosaryville_Sp> (CC BY-SA), retrieved 2026-12-24.
 
 (not retrieved)
 
 ### Rosaryville State Park
-Source: <https://en.wikipedia.org/wiki/Rosaryville_State_Park> (CC BY-SA), retrieved 2026-11-13.
+Source: <https://en.wikipedia.org/wiki/Rosaryville_State_Park> (CC BY-SA), retrieved 2026-12-24. Revision 1362622078.
 
 Rosaryville State Park is a Maryland state park with historical features located three miles southeast of Joint Base Andrews (formerly Andrews Air Force Base) in Rosaryville, Prince George's County, Maryland. The park includes the restored Mount Airy Mansion, which was formerly operated as an event facility, as well as hiking, biking and equestrian trails for day-use.
 
@@ -42,52 +42,75 @@ Matilda Duvall purchased the property in 1902, ending the Calvert family's hered
 In 1976, Peter and Esther D. Duvall deeded their 341-acre (138 ha) property, including the 274 acres (111 ha) of  Mount Airy, to the Maryland Department of Natural Resources, which established Rosaryville State Park on the site.
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-11-13. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
+| Flowering Dogwood -> Northern Cardinal | g | Cardinalis cardinalis -> Cornus florida | 1 record(s): Cardinalis cardinalis eats Cornus florida |
+| American Pokeweed -> Northern Cardinal | g | Cardinalis cardinalis -> Phytolacca americana | 1 record(s): Cardinalis cardinalis eats Phytolacca americana |
+| Mapleleaf viburnum -> Northern Cardinal | gg | Cardinalis cardinalis -> Viburnum acerifolium | 0 record(s):  |
+| Poison Ivy -> Northern Cardinal | g | Cardinalis cardinalis -> Toxicodendron radicans | 1 record(s): Cardinalis cardinalis eats Toxicodendron radicans |
+| Flowering Dogwood -> Tufted Titmouse | g | Baeolophus bicolor -> Cornus florida | 1 record(s): Baeolophus bicolor eats Cornus florida |
+| American Pokeweed -> Tufted Titmouse | g | Baeolophus bicolor -> Phytolacca americana | 1 record(s): Baeolophus bicolor eats Phytolacca americana |
+| American beech -> Tufted Titmouse | gf | Baeolophus bicolor -> Fagus grandifolia | 0 record(s):  |
+| Poison Ivy -> Tufted Titmouse | g | Baeolophus bicolor -> Toxicodendron radicans | 1 record(s): Baeolophus bicolor eats Toxicodendron radicans |
+| Poison Ivy -> Carolina Chickadee | g | Poecile carolinensis -> Toxicodendron radicans | 1 record(s): Poecile carolinensis eats Toxicodendron radicans |
+| Mapleleaf viburnum -> Eastern Tiger Swallowtail | gg | Papilio glaucus -> Viburnum acerifolium | 0 record(s):  |
+| Common Milkweed -> Eastern Tiger Swallowtail | g | Papilio glaucus -> Asclepias syriaca | 1 record(s): Papilio glaucus eats Asclepias syriaca |
+| American beech -> Carlin's Andrena | gf | Andrena carlini -> Fagus grandifolia | 0 record(s):  |
+| Flowering Dogwood -> Monarch butterfly | gg | Danaus plexippus -> Cornus florida | 0 record(s):  |
+| American Pokeweed -> Monarch butterfly | g | Danaus plexippus -> Phytolacca americana | 1 record(s): Danaus plexippus eats Phytolacca americana |
+| Common Milkweed -> Monarch butterfly | g | Danaus plexippus -> Asclepias syriaca | 4 record(s): Danaus plexippus plexippus eats Asclepias syriaca; Danaus plexippus eats Asclepias syriaca; Danaus plexippus plexippus preysOn Asclepias syriaca |
+| Poison Ivy -> Monarch butterfly | gf | Danaus plexippus -> Toxicodendron radicans | 0 record(s):  |
+| Common Milkweed -> Great Spangled Fritillary | gg | Speyeria cybele -> Asclepias syriaca | 0 record(s):  |
+| Mapleleaf viburnum -> Eastern chipmunk | g | Tamias striatus -> Viburnum acerifolium | 1 record(s): Tamias striatus eats Viburnum acerifolium |
+| American beech -> Eastern chipmunk | gg | Tamias striatus -> Fagus grandifolia | 0 record(s):  |
+| American beech -> Carolina Wren | gf | Thryothorus ludovicianus -> Fagus grandifolia | 0 record(s):  |
+| Poison Ivy -> Carolina Wren | gf | Thryothorus ludovicianus -> Toxicodendron radicans | 0 record(s):  |
+| American beech -> Blue Jay | g | Cyanocitta cristata -> Fagus grandifolia | 0 record(s):  |
+| Monarch butterfly -> Blue Jay | g | Cyanocitta cristata -> Danaus plexippus | 0 record(s):  |
+| Flowering Dogwood -> Red-bellied Woodpecker | g | Melanerpes carolinus -> Cornus florida | 1 record(s): Melanerpes carolinus eats Cornus florida |
+| American Pokeweed -> Red-bellied Woodpecker | g | Melanerpes carolinus -> Phytolacca americana | 1 record(s): Melanerpes carolinus eats Phytolacca americana |
+| Mapleleaf viburnum -> Red-bellied Woodpecker | gg | Melanerpes carolinus -> Viburnum acerifolium | 0 record(s):  |
+| American beech -> Red-bellied Woodpecker | gg | Melanerpes carolinus -> Fagus grandifolia | 0 record(s):  |
+| Poison Ivy -> Red-bellied Woodpecker | g | Melanerpes carolinus -> Toxicodendron radicans | 1 record(s): Melanerpes carolinus eats Toxicodendron radicans |
+| Flowering Dogwood -> Raccoon | gg | Procyon lotor -> Cornus florida | 0 record(s):  |
+| American Pokeweed -> Raccoon | g | Procyon lotor -> Phytolacca americana | 1 record(s): Procyon lotor eats Phytolacca americana |
+| American beech -> Raccoon | gf | Procyon lotor -> Fagus grandifolia | 0 record(s):  |
+| Northern Cardinal -> Raccoon | g | Procyon lotor -> Cardinalis cardinalis | 2 record(s): Procyon lotor eats Cardinalis cardinalis; Procyon lotor preysOn Cardinalis cardinalis |
+| Eastern chipmunk -> Raccoon | g | Procyon lotor -> Tamias striatus | 1 record(s): Procyon lotor eats Tamias striatus |
+| Flowering Dogwood -> Red fox | gg | Vulpes vulpes -> Cornus florida | 0 record(s):  |
+| American Pokeweed -> Red fox | g | Vulpes vulpes -> Phytolacca americana | 1 record(s): Vulpes vulpes eats Phytolacca americana |
+| Mapleleaf viburnum -> Red fox | gg | Vulpes vulpes -> Viburnum acerifolium | 0 record(s):  |
+| American beech -> Red fox | g | Vulpes vulpes -> Fagus grandifolia | 0 record(s):  |
+| Poison Ivy -> Red fox | gf | Vulpes vulpes -> Toxicodendron radicans | 0 record(s):  |
+| Eastern chipmunk -> Red fox | g | Vulpes vulpes -> Tamias striatus | 4 record(s): Vulpes vulpes eats Tamias striatus; Vulpes vulpes fulva eats Tamias striatus; Vulpes vulpes preysOn Tamias striatus |
+| Rum Cherry -> Northern Cardinal | gg | Cardinalis cardinalis -> Prunus serotina | 0 record(s):  |
+| Japanese Wineberry -> Northern Cardinal | gg | Cardinalis cardinalis -> Rubus phoenicolasius | 0 record(s):  |
+| Rum Cherry -> Tufted Titmouse | g | Baeolophus bicolor -> Prunus serotina | 1 record(s): Baeolophus bicolor eats Prunus serotina |
+| Japanese Wineberry -> Tufted Titmouse | gf | Baeolophus bicolor -> Rubus phoenicolasius | 0 record(s):  |
+| Rum Cherry -> Eastern Tiger Swallowtail | g | Papilio glaucus -> Prunus serotina | 1 record(s): Papilio glaucus eats Prunus serotina |
+| Japanese Wineberry -> Eastern Tiger Swallowtail | gg | Papilio glaucus -> Rubus phoenicolasius | 0 record(s):  |
+| Rum Cherry -> Eastern gray squirrel | gg | Sciurus carolinensis -> Prunus serotina | 0 record(s):  |
+| Flowering Dogwood -> Eastern gray squirrel | g | Sciurus carolinensis -> Cornus florida | 1 record(s): Sciurus carolinensis eats Cornus florida |
+| Mapleleaf viburnum -> Eastern gray squirrel | gg | Sciurus carolinensis -> Viburnum acerifolium | 0 record(s):  |
+| Japanese Wineberry -> Eastern gray squirrel | gg | Sciurus carolinensis -> Rubus phoenicolasius | 0 record(s):  |
+| Poison Ivy -> Eastern gray squirrel | g | Sciurus carolinensis -> Toxicodendron radicans | 1 record(s): Sciurus carolinensis eats Toxicodendron radicans |
+| American beech -> Eastern gray squirrel | gf | Sciurus carolinensis -> Fagus grandifolia | 0 record(s):  |
+| Rum Cherry -> White-tailed deer | g | Odocoileus virginianus -> Prunus serotina | 2 record(s): Odocoileus virginianus eats Prunus serotina |
+| Flowering Dogwood -> White-tailed deer | gg | Odocoileus virginianus -> Cornus florida | 0 record(s):  |
+| Mapleleaf viburnum -> White-tailed deer | g | Odocoileus virginianus -> Viburnum acerifolium | 1 record(s): Odocoileus virginianus eats Viburnum acerifolium |
+| Japanese Wineberry -> White-tailed deer | gg | Odocoileus virginianus -> Rubus phoenicolasius | 0 record(s):  |
+| American beech -> White-tailed deer | g | Odocoileus virginianus -> Fagus grandifolia | 0 record(s):  |
+| Japanese Wineberry -> Groundhog | gg | Marmota monax -> Rubus phoenicolasius | 0 record(s):  |
+| Rum Cherry -> Red-bellied Woodpecker | g | Melanerpes carolinus -> Prunus serotina | 1 record(s): Melanerpes carolinus eats Prunus serotina |
+| Rum Cherry -> Red fox | g | Vulpes vulpes -> Prunus serotina | 1 record(s): Vulpes vulpes eats Prunus serotina |
+| Japanese Wineberry -> Red fox | gg | Vulpes vulpes -> Rubus phoenicolasius | 0 record(s):  |
 
 ### Links with no GloBI record (be careful with these)
-- floweringdogwo -> northerncardin (no evidence entry)
-- americanpokewe -> northerncardin (no evidence entry)
-- arrowwood -> northerncardin (no evidence entry)
-- poisonivy -> northerncardin (no evidence entry)
-- floweringdogwo -> tuftedtitmouse (no evidence entry)
-- americanpokewe -> tuftedtitmouse (no evidence entry)
-- americanbeech -> tuftedtitmouse (no evidence entry)
-- poisonivy -> tuftedtitmouse (no evidence entry)
-- poisonivy -> carolinachicka (no evidence entry)
-- arrowwood -> easterntigersw (no evidence entry)
-- commonmilkweed -> easterntigersw (no evidence entry)
-- americanbeech -> carlinsandrena (no evidence entry)
-- floweringdogwo -> monarchbutterf (no evidence entry)
-- americanpokewe -> monarchbutterf (no evidence entry)
-- commonmilkweed -> monarchbutterf (no evidence entry)
-- poisonivy -> monarchbutterf (no evidence entry)
-- commonmilkweed -> greatspangledf (no evidence entry)
-- commonmilkweed -> easterncottont (no evidence entry)
-- arrowwood -> easternchipmun (no evidence entry)
-- americanbeech -> easternchipmun (no evidence entry)
-- americanbeech -> carolinawren (no evidence entry)
-- poisonivy -> carolinawren (no evidence entry)
-- americanbeech -> bluejay (no evidence entry)
-- monarchbutterf -> bluejay (no evidence entry)
-- floweringdogwo -> redbelliedwood (no evidence entry)
-- americanpokewe -> redbelliedwood (no evidence entry)
-- arrowwood -> redbelliedwood (no evidence entry)
-- americanbeech -> redbelliedwood (no evidence entry)
-- poisonivy -> redbelliedwood (no evidence entry)
-- floweringdogwo -> raccoon (no evidence entry)
-- americanpokewe -> raccoon (no evidence entry)
-- americanbeech -> raccoon (no evidence entry)
-- northerncardin -> raccoon (no evidence entry)
-- easterncottont -> raccoon (no evidence entry)
-- easternchipmun -> raccoon (no evidence entry)
-- floweringdogwo -> redfox (no evidence entry)
-- americanpokewe -> redfox (no evidence entry)
-- arrowwood -> redfox (no evidence entry)
-- americanbeech -> redfox (no evidence entry)
-- poisonivy -> redfox (no evidence entry)
-- easterncottont -> redfox (no evidence entry)
-- easternchipmun -> redfox (no evidence entry)
+- Eastern gray squirrel -> Red fox (not queried this run)
+- White-tailed deer -> Red fox (not queried this run)
+- Groundhog -> Red fox (not queried this run)
+- Eastern gray squirrel -> Feral cat (not queried this run)
+- White-tailed deer -> Raccoon (not queried this run)
 

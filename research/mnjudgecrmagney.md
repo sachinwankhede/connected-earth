@@ -1,6 +1,6 @@
 # Research file: Judge C. R. Magney State Park (mnjudgecrmagney)
 
-Retrieved 2026-11-13. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Minnesota, USA. Coordinates 47.8514, -90.0798. Kind: Forest.
@@ -14,12 +14,12 @@ Minnesota, USA. Coordinates 47.8514, -90.0798. Kind: Forest.
 
 **Current sources:** Wikipedia: Judge C. R. Magney State Park <https://en.wikipedia.org/wiki/Judge_C._R._Magney_State_Park>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
 
-## 3. Species in the app (19)
-canadianbunchb (cornus canadensis), bluebead (clintonia borealis), fireweed (chamaenerion angustifolium), thimbleberry (rubus parviflorus), orangebalsam (impatiens capensis), ostrichfern (matteuccia struthiopteris), blackcappedchi (poecile atricapillus), confusingbumbl (bombus perplexus), redspottedadmi (limenitis arthemis), deermouse (peromyscus maniculatus), americanredsqu (tamiasciurus hudsonicus), meadowjumpingm (zapus hudsonius), Common Raven (corvus corax), americanredsta (setophaga ruticilla), americancrow (corvus brachyrhynchos), sun (sunlight), rain (rainfall), soil (soil and nutrients), decomp (decomposer community)
+## 3. Species in the app (18)
+Canadian Bunchberry (Cornus canadensis), Bluebead (Clintonia borealis), Fireweed (Chamaenerion angustifolium), Thimbleberry (Rubus parviflorus), Orange Balsam (Impatiens capensis), Black-capped Chickadee (Poecile atricapillus), Confusing Bumble Bee (Bombus perplexus), Red-spotted Admiral (Limenitis arthemis), Eastern deer mouse (Peromyscus maniculatus), American red squirrel (Tamiasciurus hudsonicus), Meadow jumping mouse (Zapus hudsonius), Common raven (Corvus corax), American Redstart (Setophaga ruticilla), American Crow (Corvus brachyrhynchos), Wild Sarsaparilla (Aralia nudicaulis), Mountain maple (Acer spicatum), Dwarf Red Blackberry (Rubus pubescens), North American beaver (Castor canadensis)
 
 ## 4. Wikipedia text
 ### Judge C. R. Magney State Park
-Source: <https://en.wikipedia.org/wiki/Judge_C._R._Magney_State_Park> (CC BY-SA), retrieved 2026-11-13.
+Source: <https://en.wikipedia.org/wiki/Judge_C._R._Magney_State_Park> (CC BY-SA), retrieved 2026-12-24. Revision 1378596163.
 
 Judge C. R. Magney State Park is a state park in the U.S. state of Minnesota, on Lake Superior's North Shore. It was named for Clarence R. Magney, a former mayor of Duluth and justice of the Minnesota Supreme Court who was instrumental in getting 11 state parks and scenic waysides established along the North Shore. The park is best known for the Devil's Kettle, an unusual waterfall and rock formation in which half of the Brule River disappears into a pothole and reemerges underground downstream.
 
@@ -53,27 +53,42 @@ The Ojibwe called the river Wiskode-zibi (Half-burned Wood River), which was tra
 [...trimmed]
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-11-13. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
+| Canadian Bunchberry -> Black-capped Chickadee | gg | Poecile atricapillus -> Cornus canadensis | 0 record(s):  |
+| Thimbleberry -> Black-capped Chickadee | gg | Poecile atricapillus -> Rubus parviflorus | 0 record(s):  |
+| Canadian Bunchberry -> Confusing Bumble Bee | g | Bombus perplexus -> Cornus canadensis | 1 record(s): Bombus perplexus eats Cornus canadensis |
+| Fireweed -> Confusing Bumble Bee | g | Bombus perplexus -> Chamaenerion angustifolium | 1 record(s): Bombus perplexus eats Chamaenerion angustifolium |
+| Thimbleberry -> Confusing Bumble Bee | gg | Bombus perplexus -> Rubus parviflorus | 0 record(s):  |
+| Thimbleberry -> Red-spotted Admiral | gf | Limenitis arthemis -> Rubus parviflorus | 0 record(s):  |
+| Bluebead -> Eastern deer mouse | gf | Peromyscus maniculatus -> Clintonia borealis | 0 record(s):  |
+| Thimbleberry -> Eastern deer mouse | gf | Peromyscus maniculatus -> Rubus parviflorus | 0 record(s):  |
+| Canadian Bunchberry -> American red squirrel | gg | Tamiasciurus hudsonicus -> Cornus canadensis | 0 record(s):  |
+| Thimbleberry -> Meadow jumping mouse | gg | Zapus hudsonius -> Rubus parviflorus | 0 record(s):  |
+| Bluebead -> Common raven | gf | Corvus corax -> Clintonia borealis | 0 record(s):  |
+| Fireweed -> Common raven | gf | Corvus corax -> Chamaenerion angustifolium | 1 record(s): Corvus corax eats Epilobium montanum |
+| Thimbleberry -> Common raven | gg | Corvus corax -> Rubus parviflorus | 0 record(s):  |
+| Orange Balsam -> Common raven | gg | Corvus corax -> Impatiens capensis | 0 record(s):  |
+| Thimbleberry -> American Redstart | gf | Setophaga ruticilla -> Rubus parviflorus | 0 record(s):  |
+| Thimbleberry -> American Crow | gf | Corvus brachyrhynchos -> Rubus parviflorus | 0 record(s):  |
+| Dwarf Red Blackberry -> Black-capped Chickadee | gg | Poecile atricapillus -> Rubus pubescens | 0 record(s):  |
+| Dwarf Red Blackberry -> Confusing Bumble Bee | gg | Bombus perplexus -> Rubus pubescens | 0 record(s):  |
+| Wild Sarsaparilla -> Confusing Bumble Bee | g | Bombus perplexus -> Aralia nudicaulis | 1 record(s): Bombus perplexus eats Aralia nudicaulis |
+| Dwarf Red Blackberry -> Red-spotted Admiral | gf | Limenitis arthemis -> Rubus pubescens | 0 record(s):  |
+| Dwarf Red Blackberry -> Eastern deer mouse | gf | Peromyscus maniculatus -> Rubus pubescens | 0 record(s):  |
+| Mountain maple -> American red squirrel | gg | Tamiasciurus hudsonicus -> Acer spicatum | 0 record(s):  |
+| Wild Sarsaparilla -> American red squirrel | gg | Tamiasciurus hudsonicus -> Aralia nudicaulis | 0 record(s):  |
+| Canadian Bunchberry -> North American beaver | gg | Castor canadensis -> Cornus canadensis | 0 record(s):  |
+| Thimbleberry -> North American beaver | gg | Castor canadensis -> Rubus parviflorus | 0 record(s):  |
+| Dwarf Red Blackberry -> North American beaver | gg | Castor canadensis -> Rubus pubescens | 0 record(s):  |
+| Mountain maple -> North American beaver | g | Castor canadensis -> Acer spicatum | 1 record(s): Castor canadensis eats Acer spicatum |
+| Dwarf Red Blackberry -> Common raven | gg | Corvus corax -> Rubus pubescens | 1 record(s): Corvus corax eats Rubus saxatilis |
+| Mountain maple -> Common raven | gg | Corvus corax -> Acer spicatum | 0 record(s):  |
+| Dwarf Red Blackberry -> American Crow | gf | Corvus brachyrhynchos -> Rubus pubescens | 0 record(s):  |
+| Dwarf Red Blackberry -> American Redstart | gf | Setophaga ruticilla -> Rubus pubescens | 0 record(s):  |
 
 ### Links with no GloBI record (be careful with these)
-- canadianbunchb -> blackcappedchi (no evidence entry)
-- thimbleberry -> blackcappedchi (no evidence entry)
-- canadianbunchb -> confusingbumbl (no evidence entry)
-- fireweed -> confusingbumbl (no evidence entry)
-- thimbleberry -> confusingbumbl (no evidence entry)
-- thimbleberry -> redspottedadmi (no evidence entry)
-- bluebead -> deermouse (no evidence entry)
-- thimbleberry -> deermouse (no evidence entry)
-- canadianbunchb -> americanredsqu (no evidence entry)
-- thimbleberry -> meadowjumpingm (no evidence entry)
-- bluebead -> Common Raven (no evidence entry)
-- fireweed -> Common Raven (no evidence entry)
-- thimbleberry -> Common Raven (no evidence entry)
-- orangebalsam -> Common Raven (no evidence entry)
-- ostrichfern -> Common Raven (no evidence entry)
-- thimbleberry -> americanredsta (no evidence entry)
-- thimbleberry -> americancrow (no evidence entry)
+(none)
 

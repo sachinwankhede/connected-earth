@@ -1,6 +1,6 @@
 # Research file: Knob Noster State Park (moknobnoster)
 
-Retrieved 2026-11-13. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Missouri, USA. Coordinates 38.7467, -93.5995. Kind: Forest.
@@ -12,14 +12,14 @@ Missouri, USA. Coordinates 38.7467, -93.5995. Kind: Forest.
 
 **Current notes on sources:** Built automatically, not checked by a person. The species are the most often recorded in GBIF within about 2.4 km of the park location (approximate location). Feeding links are only those with a GloBI record: for the species itself, its genus or, for plants and insects, its family. Library: automatic.
 
-**Current sources:** Wikipedia: List of Missouri state parks <https://en.wikipedia.org/wiki/List_of_Missouri_state_parks>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
+**Current sources:** Wikipedia: Knob Noster State Park <https://en.wikipedia.org/wiki/Knob_Noster_State_Park>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
 
-## 3. Species in the app (21)
-springbeauty (claytonia virginica), springblueeyed (collinsia verna), broadleafchasm (chasmanthium latifolium), dwarflarkspur (delphinium tricorne), virginiabluebe (mertensia virginica), wildbluephlox (phlox divaricata), northerncardin (cardinalis cardinalis), whitefootedmou (peromyscus leucopus), americanbeaver (castor canadensis), easterncottont (sylvilagus floridanus), whitetaileddee (odocoileus virginianus), redbelliedwood (melanerpes carolinus), bluejay (cyanocitta cristata), whitebreastedn (sitta carolinensis), americancrow (corvus brachyrhynchos), raccoon (procyon lotor), coyote (canis latrans), sun (sunlight), rain (rainfall), soil (soil and nutrients), decomp (decomposer community)
+## 3. Species in the app (29)
+Virginia springbeauty (Claytonia virginica), Spring blue eyed Mary (Collinsia verna), Broadleaf chasmanthium (Chasmanthium latifolium), Dwarf larkspur (Delphinium tricorne), Virginia bluebells (Mertensia virginica), Wild blue phlox (Phlox divaricata), Northern Cardinal (Cardinalis cardinalis), White-footed mouse (Peromyscus leucopus), North American beaver (Castor canadensis), Eastern cottontail (Sylvilagus floridanus), White-tailed deer (Odocoileus virginianus), Red-bellied Woodpecker (Melanerpes carolinus), Blue Jay (Cyanocitta cristata), White-breasted Nuthatch (Sitta carolinensis), American Crow (Corvus brachyrhynchos), Raccoon (Procyon lotor), Coyote (Canis latrans), Fragrant sumac (Rhus aromatica), Many-flowered Rose (Rosa multiflora), Post Oak (Quercus stellata), Amur Honeysuckle (Lonicera maackii), Eastern Persimmon (Diospyros virginiana), Bur oak (Quercus macrocarpa), Tufted Titmouse (Baeolophus bicolor), Black-capped Chickadee (Poecile atricapillus), Green Stink Bug (Chinavia hilaris), American Robin (Turdus migratorius), Virginia opossum (Didelphis virginiana), Black Rat Snake (Pantherophis obsoletus)
 
 ## 4. Wikipedia text
 ### Knob Noster State Park
-Source: <https://en.wikipedia.org/wiki/Knob_Noster_State_Park> (CC BY-SA), retrieved 2026-11-13.
+Source: <https://en.wikipedia.org/wiki/Knob_Noster_State_Park> (CC BY-SA), retrieved 2026-12-24. Revision 1391676004.
 
 Knob Noster State Park is a public recreation area covering 3,934 acres (1,592 ha) in Johnson County, Missouri, in the United States. The state park bears the name of the nearby town of Knob Noster, which itself is named for one of two small hills or "knobs" that rise up in an otherwise flat section of Missouri. Noster is a Latin adjective meaning "our"—therefore, Knob Noster translates as "our hill." A local Indian belief stated that the hills were "raised up as monuments to slain warriors." The park offers year-round camping, hiking, and fishing and is managed by the Missouri Department of Natural Resources.
 
@@ -47,46 +47,85 @@ Knob Noster State Park and the Osage Plains are underlain by soft shales with sa
 == Recreation ==
 Knob Knoster State Park is open for year-round recreation. Two lakes, Buteo and Clearfork, and Clearfork Creek are open to fishing. The most common game fish are channel catfish, crappie, bass and bluegill. Small boats and electric trolling motors are permitted on the lakes. Several picnic areas are spread throughout the park on the shores of the various lakes. Three picnic pavilions are available. Five different types of camping areas are available at Knob Noster State Park. There are basic campsites with a fire ring and pad, electric campsites are similar to the basic, only with electric hook-ups, equestrian campsites have facilities for horses and the special-use and group camping areas are provided.
 
-### List of Missouri state parks
-Source: <https://en.wikipedia.org/wiki/List_of_Missouri_state_parks> (CC BY-SA), retrieved 2026-11-13.
-
-This is a list of state parks and state historic sites in Missouri.  In the U.S. state of Missouri both state parks and state historic sites are administered by the Division of State Parks of the Missouri Department of Natural Resources.  As of 2026 the division manages a total of 93 parks and historic sites plus the trails at Roger Pryor Pioneer Backcountry, which together total more than 160,000 acres (65,000 ha).  According to the state, its parks system includes approximately 3,500 campsites, 194 cabins, and 1,000 miles (1,600 km) of trails, including the longest developed rails-to-trail project in the nation.
-
-== State parks ==
-
-== State historic sites ==
-
-== Other facilities ==
-
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-11-13. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
+| Spring blue eyed Mary -> Northern Cardinal | gf | Cardinalis cardinalis -> Collinsia verna | 0 record(s):  |
+| Broadleaf chasmanthium -> Northern Cardinal | gf | Cardinalis cardinalis -> Chasmanthium latifolium | 0 record(s):  |
+| Broadleaf chasmanthium -> White-footed mouse | gf | Peromyscus leucopus -> Chasmanthium latifolium | 0 record(s):  |
+| Broadleaf chasmanthium -> North American beaver | gf | Castor canadensis -> Chasmanthium latifolium | 0 record(s):  |
+| Spring blue eyed Mary -> Eastern cottontail | gf | Sylvilagus floridanus -> Collinsia verna | 0 record(s):  |
+| Broadleaf chasmanthium -> White-tailed deer | gf | Odocoileus virginianus -> Chasmanthium latifolium | 0 record(s):  |
+| Dwarf larkspur -> White-tailed deer | gf | Odocoileus virginianus -> Delphinium tricorne | 0 record(s):  |
+| Broadleaf chasmanthium -> Red-bellied Woodpecker | gf | Melanerpes carolinus -> Chasmanthium latifolium | 0 record(s):  |
+| Broadleaf chasmanthium -> Blue Jay | gf | Cyanocitta cristata -> Chasmanthium latifolium | 0 record(s):  |
+| Broadleaf chasmanthium -> White-breasted Nuthatch | gf | Sitta carolinensis -> Chasmanthium latifolium | 0 record(s):  |
+| Broadleaf chasmanthium -> American Crow | gf | Corvus brachyrhynchos -> Chasmanthium latifolium | 0 record(s):  |
+| Broadleaf chasmanthium -> Raccoon | gf | Procyon lotor -> Chasmanthium latifolium | 0 record(s):  |
+| Dwarf larkspur -> Raccoon | gf | Procyon lotor -> Delphinium tricorne | 0 record(s):  |
+| Virginia bluebells -> Raccoon | gf | Procyon lotor -> Mertensia virginica | 0 record(s):  |
+| Northern Cardinal -> Raccoon | g | Procyon lotor -> Cardinalis cardinalis | 2 record(s): Procyon lotor eats Cardinalis cardinalis; Procyon lotor preysOn Cardinalis cardinalis |
+| Eastern cottontail -> Raccoon | g | Procyon lotor -> Sylvilagus floridanus | 3 record(s): Procyon lotor eats Sylvilagus floridanus; Procyon lotor preysOn Sylvilagus floridanus |
+| White-tailed deer -> Raccoon | g | Procyon lotor -> Odocoileus virginianus | 3 record(s): Procyon lotor lotor eats Odocoileus virginianus; Procyon lotor eats Odocoileus virginianus |
+| Virginia bluebells -> Coyote | gf | Canis latrans -> Mertensia virginica | 0 record(s):  |
+| White-footed mouse -> Coyote | g | Canis latrans -> Peromyscus leucopus | 2 record(s): Canis latrans eats Peromyscus leucopus |
+| North American beaver -> Coyote | g | Canis latrans -> Castor canadensis | 4 record(s): Coyote eats Castor canadensis; Canis latrans eats Castor canadensis; Canis latrans preysOn Castor canadensis |
+| Eastern cottontail -> Coyote | g | Canis latrans -> Sylvilagus floridanus | 3 record(s): Canis latrans eats Sylvilagus floridanus; Canis latrans preysOn Sylvilagus floridanus |
+| White-tailed deer -> Coyote | g | Canis latrans -> Odocoileus virginianus | 5+ record(s): Coyote eats Odocoileus virginianus; Canis latrans eats Odocoileus virginianus; Canis latrans preysOn Odocoileus virginianus |
+| American Crow -> Coyote | g | Canis latrans -> Corvus brachyrhynchos | 1 record(s): Canis latrans eats Corvus brachyrhynchos |
+| Raccoon -> Coyote | g | Canis latrans -> Procyon lotor | 3 record(s): Canis latrans eats Procyon lotor; Canis latrans preysOn Procyon lotor |
+| Fragrant sumac -> Northern Cardinal | g | Cardinalis cardinalis -> Rhus aromatica | 0 record(s):  |
+| Amur Honeysuckle -> Northern Cardinal | gg | Cardinalis cardinalis -> Lonicera maackii | 0 record(s):  |
+| Eastern Persimmon -> Northern Cardinal | gg | Cardinalis cardinalis -> Diospyros virginiana | 0 record(s):  |
+| Many-flowered Rose -> Northern Cardinal | gg | Cardinalis cardinalis -> Rosa multiflora | 0 record(s):  |
+| Post Oak -> Tufted Titmouse | gg | Baeolophus bicolor -> Quercus stellata | 0 record(s):  |
+| Bur oak -> Tufted Titmouse | gg | Baeolophus bicolor -> Quercus macrocarpa | 0 record(s):  |
+| Fragrant sumac -> Tufted Titmouse | gg | Baeolophus bicolor -> Rhus aromatica | 1 record(s): Baeolophus bicolor preysOn Rhus typhina |
+| Amur Honeysuckle -> Tufted Titmouse | gg | Baeolophus bicolor -> Lonicera maackii | 0 record(s):  |
+| Many-flowered Rose -> Tufted Titmouse | gf | Baeolophus bicolor -> Rosa multiflora | 0 record(s):  |
+| Fragrant sumac -> Black-capped Chickadee | gg | Poecile atricapillus -> Rhus aromatica | 1 record(s): Poecile atricapillus eats Rhus typhina |
+| Amur Honeysuckle -> Black-capped Chickadee | gg | Poecile atricapillus -> Lonicera maackii | 0 record(s):  |
+| Many-flowered Rose -> Green Stink Bug | gf | Chinavia hilaris -> Rosa multiflora | 0 record(s):  |
+| Many-flowered Rose -> Eastern cottontail | gf | Sylvilagus floridanus -> Rosa multiflora | 0 record(s):  |
+| Post Oak -> North American beaver | gg | Castor canadensis -> Quercus stellata | 0 record(s):  |
+| Bur oak -> North American beaver | gg | Castor canadensis -> Quercus macrocarpa | 0 record(s):  |
+| Fragrant sumac -> North American beaver | gg | Castor canadensis -> Rhus aromatica | 1 record(s): Castor canadensis eats Rhus typhina |
+| Many-flowered Rose -> North American beaver | g | Castor canadensis -> Rosa multiflora | 1 record(s): Castor canadensis eats Rosa multiflora |
+| Post Oak -> White-tailed deer | gg | Odocoileus virginianus -> Quercus stellata | 0 record(s):  |
+| Bur oak -> White-tailed deer | gg | Odocoileus virginianus -> Quercus macrocarpa | 0 record(s):  |
+| Amur Honeysuckle -> White-tailed deer | g | Odocoileus virginianus -> Lonicera maackii | 1 record(s): Odocoileus virginianus eats Lonicera maackii |
+| Many-flowered Rose -> White-tailed deer | gg | Odocoileus virginianus -> Rosa multiflora | 0 record(s):  |
+| Post Oak -> Blue Jay | gg | Cyanocitta cristata -> Quercus stellata | 0 record(s):  |
+| Bur oak -> Blue Jay | gg | Cyanocitta cristata -> Quercus macrocarpa | 0 record(s):  |
+| Many-flowered Rose -> Blue Jay | gf | Cyanocitta cristata -> Rosa multiflora | 0 record(s):  |
+| Fragrant sumac -> American Robin | gg | Turdus migratorius -> Rhus aromatica | 2 record(s): Turdus migratorius eats Rhus typhina; Turdus migratorius preysOn Rhus typhina |
+| Amur Honeysuckle -> American Robin | g | Turdus migratorius -> Lonicera maackii | 1 record(s): Turdus migratorius eats Lonicera maackii |
+| Eastern Persimmon -> American Robin | g | Turdus migratorius -> Diospyros virginiana | 1 record(s): Turdus migratorius eats Diospyros virginiana |
+| Many-flowered Rose -> American Robin | g | Turdus migratorius -> Rosa multiflora | 1 record(s): Turdus migratorius eats Rosa multiflora |
+| Post Oak -> Red-bellied Woodpecker | gg | Melanerpes carolinus -> Quercus stellata | 0 record(s):  |
+| Bur oak -> Red-bellied Woodpecker | gg | Melanerpes carolinus -> Quercus macrocarpa | 0 record(s):  |
+| Fragrant sumac -> Red-bellied Woodpecker | gg | Melanerpes carolinus -> Rhus aromatica | 0 record(s):  |
+| Amur Honeysuckle -> Red-bellied Woodpecker | gg | Melanerpes carolinus -> Lonicera maackii | 0 record(s):  |
+| Northern Cardinal -> Black Rat Snake | g | Pantherophis obsoletus -> Cardinalis cardinalis | 3 record(s): Pantherophis alleghaniensis eats Cardinalis cardinalis; Pantherophis obsoletus preysOn Cardinalis cardinalis; Pantherophis alleghaniensis preysOn Cardinalis cardinalis |
+| Eastern cottontail -> Black Rat Snake | g | Pantherophis obsoletus -> Sylvilagus floridanus | 6+ record(s): Pantherophis alleghaniensis eats Sylvilagus floridanus; Pantherophis obsoletus eats Sylvilagus floridanus; Pantherophis obsoletus preysOn Sylvilagus floridanus |
+| Post Oak -> Raccoon | gg | Procyon lotor -> Quercus stellata | 0 record(s):  |
+| Bur oak -> Raccoon | gg | Procyon lotor -> Quercus macrocarpa | 0 record(s):  |
 
 ### Links with no GloBI record (be careful with these)
-- springblueeyed -> northerncardin (no evidence entry)
-- broadleafchasm -> northerncardin (no evidence entry)
-- broadleafchasm -> whitefootedmou (no evidence entry)
-- broadleafchasm -> americanbeaver (no evidence entry)
-- springblueeyed -> easterncottont (no evidence entry)
-- broadleafchasm -> whitetaileddee (no evidence entry)
-- dwarflarkspur -> whitetaileddee (no evidence entry)
-- broadleafchasm -> redbelliedwood (no evidence entry)
-- broadleafchasm -> bluejay (no evidence entry)
-- broadleafchasm -> whitebreastedn (no evidence entry)
-- broadleafchasm -> americancrow (no evidence entry)
-- broadleafchasm -> raccoon (no evidence entry)
-- dwarflarkspur -> raccoon (no evidence entry)
-- virginiabluebe -> raccoon (no evidence entry)
-- northerncardin -> raccoon (no evidence entry)
-- easterncottont -> raccoon (no evidence entry)
-- whitetaileddee -> raccoon (no evidence entry)
-- virginiabluebe -> coyote (no evidence entry)
-- whitefootedmou -> coyote (no evidence entry)
-- americanbeaver -> coyote (no evidence entry)
-- easterncottont -> coyote (no evidence entry)
-- whitetaileddee -> coyote (no evidence entry)
-- americancrow -> coyote (no evidence entry)
-- raccoon -> coyote (no evidence entry)
+- Amur Honeysuckle -> Raccoon (not queried this run)
+- Eastern Persimmon -> Raccoon (not queried this run)
+- Black-capped Chickadee -> Raccoon (not queried this run)
+- Post Oak -> Virginia opossum (not queried this run)
+- Bur oak -> Virginia opossum (not queried this run)
+- Amur Honeysuckle -> Virginia opossum (not queried this run)
+- Eastern Persimmon -> Virginia opossum (not queried this run)
+- Northern Cardinal -> Virginia opossum (not queried this run)
+- Eastern cottontail -> Virginia opossum (not queried this run)
+- White-tailed deer -> Virginia opossum (not queried this run)
+- Fragrant sumac -> Coyote (not queried this run)
+- Eastern Persimmon -> Coyote (not queried this run)
+- Many-flowered Rose -> Coyote (not queried this run)
+- Virginia opossum -> Coyote (not queried this run)
 

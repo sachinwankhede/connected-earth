@@ -1,6 +1,6 @@
 # Research file: Fort Robinson State Park (nefortrobinson)
 
-Retrieved 2026-12-04. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Nebraska, USA. Coordinates 42.6735, -103.4926. Kind: Forest.
@@ -14,12 +14,12 @@ Nebraska, USA. Coordinates 42.6735, -103.4926. Kind: Forest.
 
 **Current sources:** Wikipedia: Fort Robinson State Park <https://en.wikipedia.org/wiki/Fort_Robinson_State_Park>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
 
-## 3. Species in the app (17)
-Bull Pine (Pinus ponderosa), Devil's beggartick (Bidens frondosa), Hoary vervain (Verbena stricta), Great Mullein (Verbascum thapsus), Common Salsify (Tragopogon dubius), Western Meadowlark (Sturnella neglecta), American Goldfinch (Spinus tristis), Mourning Dove (Zenaida macroura), Red-winged Blackbird (Agelaius phoeniceus), Brown-belted Bumble Bee (Bombus griseocollis), Golden northern bumble bee (Bombus fervidus), Nebraska Calliopsis (Calliopsis nebraskensis), Pronghorn (Antilocapra americana), American Robin (Turdus migratorius), Common starling (Sturnus vulgaris), Little Brown Bat (Myotis lucifugus), Gopher snake (Pituophis catenifer)
+## 3. Species in the app (22)
+Bull Pine (Pinus ponderosa), Devil's beggartick (Bidens frondosa), Hoary vervain (Verbena stricta), Great Mullein (Verbascum thapsus), Common Salsify (Tragopogon dubius), Western Meadowlark (Sturnella neglecta), American Goldfinch (Spinus tristis), Mourning Dove (Zenaida macroura), Red-winged Blackbird (Agelaius phoeniceus), Brown-belted Bumble Bee (Bombus griseocollis), Golden northern bumble bee (Bombus fervidus), Nebraska Calliopsis (Calliopsis nebraskensis), Pronghorn (Antilocapra americana), American Robin (Turdus migratorius), Common starling (Sturnus vulgaris), Little Brown Bat (Myotis lucifugus), Gopher snake (Pituophis catenifer), Plains yellow primrose (Oenothera serrulata), Fringed gromwell (Lithospermum incisum), Black-capped Chickadee (Poecile atricapillus), House Sparrow (Passer domesticus), Bumble bee (Bombus pensylvanicus)
 
 ## 4. Wikipedia text
 ### Fort Robinson
-Source: <https://en.wikipedia.org/wiki/Fort_Robinson> (CC BY-SA), retrieved 2026-12-04.
+Source: <https://en.wikipedia.org/wiki/Fort_Robinson> (CC BY-SA), retrieved 2026-12-24. Revision 1391597287.
 
 Fort Robinson is a former U.S. Army fort and now a major feature of Fort Robinson State Park, a 22,000-acre (8,900 ha) public recreation and historic preservation area located 2 miles (3.2 km) west of Crawford on U.S. Route 20 in the Pine Ridge region of northwest Nebraska.
 The fort was declared a National Historic Landmark in 1960 and is part of the Fort Robinson and Red Cloud Agency historic district. This includes Fort Robinson and the site of the second Red Cloud Agency (about 1.5 mi (2.4 km) to the east). The district also includes the Camp Canby site and the 1886 Percy Homestead. The fort is managed by the Nebraska Game and Parks Commission, with some individual buildings operated by the Nebraska State Historical Society and the University of Nebraska–Lincoln.
@@ -28,7 +28,7 @@ The fort was declared a National Historic Landmark in 1960 and is part of the Fo
 In August 1873, the Red Cloud Agency was moved from the North Platte River to the White River, near what is now Crawford, Nebraska, in the northwest corner of the state. The following March, the U. S. Government authorized the establishment of a military camp at the agency site. Some 13,000 Lakota had been subject to resettlement.
 The camp was named Camp Robinson in honor of Lt. Levi H. Robinson, who had been killed by Indians near Fort Laramie in February. In May, the military camp was moved 1.5 miles (2.4 km) west of the agency to its present location; the camp was renamed Fort Robinson in January 1878.
 Fort Robinson was a base of US military forces and played a major role in the Sioux Wars from 1876 to 1890. The Battle of Warbonnet Creek took place nearby in July 1876. The great war leader Crazy Horse surrendered at the fort along with his 1,100 followers on May 6, 1877, and on September 5 that year, he was killed there while resisting imprisonment. Upon getting outside the guardhouse door, he was bayoneted in the back by Private William Gentles. The bayonet pierced through his lung and kidney leaving behind a deadly wound. As Crazy Horse collapsed to the ground, Dr. McGillicuddy, order his body to be placed in the nearby Adjutant's Office. Near midnight on September 5th, 1877, Crazy Horse died of his wounds in the Camp Robinson Adjutant's Office. A historic plaque marks the site of his death.
-On January 9th,1879, Chief Morning Star (also known as Dull Knife) led the Northern Cheyenne in a breakout from one of the Fort Robinson soldiers' barracks they were being held in. The Northern Cheyenne that were following Dull Knife surrendered to US forces on the banks of Chadron Creek and were then brought into what was then Camp Robinson in mid-October of 1878. Because the Cheyenne had refused to return to Indian Territory, on January 3rd, the military operating at Fort Robinson decided that they were going to withhold food, water and firewood to try to force the Cheyenne into a quicker submission. After arrests of Chiefs Wild Hog and Old Crow and the morning of January 9th, the young men took control and decided that night would be the best time to escape. At 10:00 pm, gunshots rang out from the barrack the Cheyenne were being held in. As the shots erupted the Cheyenne fled out of the barrack heading to Soldier Creek to the south of the fort grounds. Alerted by the gunshots, soldiers from the other barracks began pursuing the escaping Cheyenne. U.S. soldiers began hunting down the escapees, killing men, women, and children in the Fort Robinson massacre. The U.S. Supreme Court described it as a "shocking story", "one of the most melancholy of Indian tragedies". The event marked the end of the Sioux and Cheyenne wars in Nebraska.
+On January 9th, 1879, Chief Morning Star (also known as Dull Knife) led the Northern Cheyenne in a breakout from one of the Fort Robinson soldiers' barracks they were being held in. The Northern Cheyenne that were following Dull Knife surrendered to US forces on the banks of Chadron Creek and were then brought into what was then Camp Robinson in mid-October of 1878. Because the Cheyenne had refused to return to Indian Territory, on January 3rd, the military operating at Fort Robinson decided that they were going to withhold food, water and firewood to try to force the Cheyenne into a quicker submission. After arrests of Chiefs Wild Hog and Old Crow and the morning of January 9th, the young men took control and decided that night would be the best time to escape. At 10:00 pm, gunshots rang out from the barrack the Cheyenne were being held in. As the shots erupted the Cheyenne fled out of the barrack heading to Soldier Creek to the south of the fort grounds. Alerted by the gunshots, soldiers from the other barracks began pursuing the escaping Cheyenne. U.S. soldiers began hunting down the escapees, killing men, women, and children in the Fort Robinson massacre. The U.S. Supreme Court described it as a "shocking story", "one of the most melancholy of Indian tragedies". The event marked the end of the Sioux and Cheyenne wars in Nebraska.
 
 In 1885, the 9th Cavalry Regiment, nicknamed the Buffalo Soldiers by Native Americans, was stationed at Fort Robinson. During the next several years, the fort was enlarged, and military training was a major activity. From 1889 to 1890, Second Lieutenant Charles Young served here and later was reassigned to the regiment. A black pioneer officer who had graduated from West Point, he was the highest-ranking black person in the US Army throughout his career and achieved the rank of colonel. From 1887 to 1898, the fort served as regimental headquarters. The post gymnasium and theatre, built in 1904, provided entertainment for the soldiers.
 In 1919 at the end of World War I, Fort Robinson became the world's largest quartermaster remount depot. It was used as a breeding and training center for horses and mules for the military. In addition, stallions owned by the military were used to breed with local stock to improve it.  During the Great Depression, a hobo was murdered on a Chicago & Northwestern freight train within the fort. During World War II, the fort was the site of a K-9 corps training center and a German prisoner-of-war camp.
@@ -46,7 +46,7 @@ The Fort Robinson Museum is located in the 1905 post headquarters building. Exhi
 Fort Robinson is also home to The Post Playhouse, a professional theatre company that produces live theatre during summer months with creative teams of actors, musicians, and directors assembled from across the United States and nearby.
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-04. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
@@ -76,11 +76,26 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-04. 
 | Common Salsify -> American Robin | gf | Turdus migratorius -> Tragopogon dubius | 0 record(s):  |
 | Bull Pine -> Common starling | gg | Sturnus vulgaris -> Pinus ponderosa | 0 record(s):  |
 | Hoary vervain -> Common starling | gg | Sturnus vulgaris -> Verbena stricta | 0 record(s):  |
-| Great Mullein -> Common starling | g | Sturnus vulgaris -> Verbascum thapsus | 2 record(s): Sturnus vulgaris eats Verbascum thapsus; Sturnus vulgaris eats Verbascum lychnitis |
+| Great Mullein -> Common starling | g | Sturnus vulgaris -> Verbascum thapsus | 3 record(s): Sturnus vulgaris eats Verbascum thapsus; Sturnus vulgaris eats Verbascum lychnitis; Sturnus vulgaris eats Verbascum blattaria |
 | Devil's beggartick -> Common starling | g | Sturnus vulgaris -> Bidens frondosa | 1 record(s): Sturnus vulgaris eats Bidens frondosa |
 | Common Salsify -> Common starling | g | Sturnus vulgaris -> Tragopogon dubius | 1 record(s): Sturnus vulgaris eats Tragopogon dubius |
 | Western Meadowlark -> Gopher snake | g | Pituophis catenifer -> Sturnella neglecta | 2 record(s): Pituophis catenifer eats Sturnella neglecta; Pituophis catenifer sayi preysOn Sturnella neglecta |
 | Mourning Dove -> Gopher snake | g | Pituophis catenifer -> Zenaida macroura | 2 record(s): Pituophis catenifer eats Zenaida macroura; Pituophis catenifer sayi preysOn Zenaida macroura |
+| Plains yellow primrose -> American Goldfinch | gg | Spinus tristis -> Oenothera serrulata | 0 record(s):  |
+| Fringed gromwell -> Mourning Dove | gg | Zenaida macroura -> Lithospermum incisum | 0 record(s):  |
+| Plains yellow primrose -> Mourning Dove | gg | Zenaida macroura -> Oenothera serrulata | 0 record(s):  |
+| Bull Pine -> Black-capped Chickadee | gg | Poecile atricapillus -> Pinus ponderosa | 1 record(s): Poecile atricapillus eats Pinus resinosa |
+| Bull Pine -> House Sparrow | gg | Passer domesticus -> Pinus ponderosa | 0 record(s):  |
+| Hoary vervain -> House Sparrow | gg | Passer domesticus -> Verbena stricta | 0 record(s):  |
+| Fringed gromwell -> House Sparrow | gg | Passer domesticus -> Lithospermum incisum | 0 record(s):  |
+| Great Mullein -> House Sparrow | g | Passer domesticus -> Verbascum thapsus | 3 record(s): Passer domesticus eats Verbascum thapsus; Passer domesticus eats Verbascum lychnitis; Passer domesticus eats Verbascum blattaria |
+| Plains yellow primrose -> House Sparrow | gf | Passer domesticus -> Oenothera serrulata | 0 record(s):  |
+| Fringed gromwell -> Brown-belted Bumble Bee | gg | Bombus griseocollis -> Lithospermum incisum | 0 record(s):  |
+| Plains yellow primrose -> Brown-belted Bumble Bee | gf | Bombus griseocollis -> Oenothera serrulata | 0 record(s):  |
+| Hoary vervain -> Bumble bee | gg | Bombus pensylvanicus -> Verbena stricta | 0 record(s):  |
+| Fringed gromwell -> Bumble bee | gg | Bombus pensylvanicus -> Lithospermum incisum | 0 record(s):  |
+| Great Mullein -> Bumble bee | gf | Bombus pensylvanicus -> Verbascum thapsus | 0 record(s):  |
+| Plains yellow primrose -> Bumble bee | gg | Bombus pensylvanicus -> Oenothera serrulata | 0 record(s):  |
 
 ### Links with no GloBI record (be careful with these)
 (none)

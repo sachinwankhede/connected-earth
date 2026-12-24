@@ -1,6 +1,6 @@
 # Research file: Harriman State Park (nyharriman)
 
-Retrieved 2026-12-06. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 New York, USA. Coordinates 41.2305, -74.093. Kind: Forest.
@@ -12,14 +12,14 @@ New York, USA. Coordinates 41.2305, -74.093. Kind: Forest.
 
 **Current notes on sources:** Built automatically, not checked by a person. The species are the most often recorded in GBIF within about 7.0 km of the park location (location from PAD-US boundary). Feeding links are only those with a GloBI record: for the species itself, its genus or, for plants and insects, its family. Library: automatic.
 
-**Current sources:** Wikipedia: Harriman State Park <https://en.wikipedia.org/wiki/Harriman_State_Park>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
+**Current sources:** Wikipedia: Harriman State Park <https://en.wikipedia.org/wiki/Harriman_State_Park_(New_York)>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
 
-## 3. Species in the app (22)
-Sassafras (Sassafras albidum), Japanese Wineberry (Rubus phoenicolasius), Japanese Angelica Tree (Aralia elata), White Oak (Quercus alba), American beech (Fagus grandifolia), Arrow-wood (Viburnum dentatum), Tufted Titmouse (Baeolophus bicolor), Asian gypsy moth (Lymantria dispar asiatica), Eastern Tent Caterpillar (Malacosoma americana), Hickory Tussock Moth (Lophocampa caryae), White-tailed deer (Odocoileus virginianus), Eastern gray squirrel (Sciurus carolinensis), Blue Jay (Cyanocitta cristata), Gray Catbird (Dumetella carolinensis), White-breasted Nuthatch (Sitta carolinensis), American Robin (Turdus migratorius), Red-eyed Vireo (Vireo olivaceus), Raccoon (Procyon lotor), Yellow ratsnake (Pantherophis alleghaniensis), American black bear (Ursus americanus), Bobcat (Lynx rufus), Coyote (Canis latrans)
+## 3. Species in the app (29)
+Sassafras (Sassafras albidum), Japanese Wineberry (Rubus phoenicolasius), Japanese Angelica Tree (Aralia elata), White Oak (Quercus alba), American beech (Fagus grandifolia), Arrow-wood (Viburnum dentatum), Tufted Titmouse (Baeolophus bicolor), Eastern Tent Caterpillar (Malacosoma americana), Hickory Tussock Moth (Lophocampa caryae), White-tailed deer (Odocoileus virginianus), Eastern gray squirrel (Sciurus carolinensis), Blue Jay (Cyanocitta cristata), Gray Catbird (Dumetella carolinensis), White-breasted Nuthatch (Sitta carolinensis), American Robin (Turdus migratorius), Red-eyed Vireo (Vireo olivaceus), Raccoon (Procyon lotor), Yellow ratsnake (Pantherophis alleghaniensis), American black bear (Ursus americanus), Bobcat (Lynx rufus), Coyote (Canis latrans), Striped maple (Acer pensylvanicum), Mapleleaf viburnum (Viburnum acerifolium), Many-flowered Rose (Rosa multiflora), Northern Cardinal (Cardinalis cardinalis), Common Eastern Bumble Bee (Bombus impatiens), Spongy moth (Lymantria dispar), North American beaver (Castor canadensis), Red-bellied Woodpecker (Melanerpes carolinus)
 
 ## 4. Wikipedia text
 ### Harriman State Park (New York)
-Source: <https://en.wikipedia.org/wiki/Harriman_State_Park_%28New_York%29> (CC BY-SA), retrieved 2026-12-06.
+Source: <https://en.wikipedia.org/wiki/Harriman_State_Park_%28New_York%29> (CC BY-SA), retrieved 2026-12-24. Revision 1382393318.
 
 Harriman State Park is a 48,556-acre (196.50 km2) state park in the U.S. state of New York. Located in Rockland and Orange counties 30 miles (48 km) north of New York City, it is the state's second largest, and features 31 lakes, multiple streams, public camping area, and great vistas. Its over 200 miles (320 km) of trails, maintained by volunteers from the New York–New Jersey Trail Conference, are a haven for hikers.
 On its northeastern edge, Harriman State Park borders the 5,000-acre (20 km2) Bear Mountain State Park and the United States Military Academy's 16,000-acre (65 km2) forest reserve. To the southwest, it partly borders the state-owned 22,000-acre (89 km2) Sterling Forest reserve. Together with the state's 1,900-acre (7.7 km2) Storm King, these contiguous protected forests are almost as large as Harriman alone.
@@ -72,16 +72,8 @@ Tiorati Brook Road
 Arden Valley Road
 Orange-Rockland CR 106
 
-### Harriman State Park
-Source: <https://en.wikipedia.org/wiki/Harriman_State_Park> (CC BY-SA), retrieved 2026-12-06.
-
-Harriman State Park may refer to:
-
-Harriman State Park (Idaho)
-Harriman State Park (New York)
-
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-06. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
@@ -116,7 +108,7 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-06. 
 | White Oak -> Raccoon | gg | Procyon lotor -> Quercus alba | 0 record(s):  |
 | Sassafras -> Raccoon | gf | Procyon lotor -> Sassafras albidum | 0 record(s):  |
 | American beech -> Raccoon | gf | Procyon lotor -> Fagus grandifolia | 0 record(s):  |
-| White-tailed deer -> Raccoon | g | Procyon lotor -> Odocoileus virginianus | 3 record(s): Procyon lotor eats Odocoileus virginianus; Procyon lotor lotor eats Odocoileus virginianus |
+| White-tailed deer -> Raccoon | g | Procyon lotor -> Odocoileus virginianus | 3 record(s): Procyon lotor lotor eats Odocoileus virginianus; Procyon lotor eats Odocoileus virginianus |
 | Eastern gray squirrel -> Raccoon | g | Procyon lotor -> Sciurus carolinensis | 1 record(s): Procyon lotor preysOn Sciurus carolinensis |
 | Eastern gray squirrel -> Yellow ratsnake | g | Pantherophis alleghaniensis -> Sciurus carolinensis | 2 record(s): Pantherophis alleghaniensis eats Sciurus carolinensis; Pantherophis alleghaniensis preysOn Sciurus carolinensis |
 | Japanese Angelica Tree -> American black bear | gg | Ursus americanus -> Aralia elata | 0 record(s):  |
@@ -124,17 +116,57 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-06. 
 | American beech -> American black bear | g | Ursus americanus -> Fagus grandifolia | 0 record(s):  |
 | White-tailed deer -> American black bear | g | Ursus americanus -> Odocoileus virginianus | 2 record(s): Ursus americanus eats Odocoileus virginianus; Ursus americanus preysOn Odocoileus virginianus |
 | White-tailed deer -> Bobcat | g | Lynx rufus -> Odocoileus virginianus | 5+ record(s): Lynx rufus eats Odocoileus virginianus; Lynx rufus preysOn Odocoileus virginianus |
-| Eastern gray squirrel -> Bobcat | g | Lynx rufus -> Sciurus carolinensis | 4 record(s): Lynx rufus eats Sciurus carolinensis; Lynx rufus preysOn Sciurus carolinensis; Lynx rufus rufus preysOn Sciurus carolinensis |
+| Eastern gray squirrel -> Bobcat | g | Lynx rufus -> Sciurus carolinensis | 4 record(s): Lynx rufus eats Sciurus carolinensis; Lynx rufus rufus preysOn Sciurus carolinensis; Lynx rufus preysOn Sciurus carolinensis |
 | Gray Catbird -> Bobcat | g | Lynx rufus -> Dumetella carolinensis | 1 record(s): Lynx rufus eats Dumetella carolinensis |
 | Raccoon -> Bobcat | g | Lynx rufus -> Procyon lotor | 4 record(s): Lynx rufus eats Procyon lotor; Lynx rufus preysOn Procyon lotor |
 | Japanese Wineberry -> Coyote | gg | Canis latrans -> Rubus phoenicolasius | 0 record(s):  |
 | Japanese Angelica Tree -> Coyote | gf | Canis latrans -> Aralia elata | 0 record(s):  |
 | Sassafras -> Coyote | gf | Canis latrans -> Sassafras albidum | 0 record(s):  |
-| White-tailed deer -> Coyote | g | Canis latrans -> Odocoileus virginianus | 5+ record(s): Canis latrans eats Odocoileus virginianus; Canis latrans preysOn Odocoileus virginianus leucurus; Canis latrans preysOn Odocoileus virginianus |
+| White-tailed deer -> Coyote | g | Canis latrans -> Odocoileus virginianus | 5+ record(s): Coyote eats Odocoileus virginianus; Canis latrans eats Odocoileus virginianus; Canis latrans preysOn Odocoileus virginianus |
 | Eastern gray squirrel -> Coyote | g | Canis latrans -> Sciurus carolinensis | 3 record(s): Canis latrans eats Sciurus carolinensis; Canis latrans preysOn Sciurus carolinensis |
 | Gray Catbird -> Coyote | g | Canis latrans -> Dumetella carolinensis | 1 record(s): Canis latrans eats Dumetella carolinensis |
 | Raccoon -> Coyote | g | Canis latrans -> Procyon lotor | 3 record(s): Canis latrans eats Procyon lotor; Canis latrans preysOn Procyon lotor |
+| Japanese Wineberry -> Northern Cardinal | gg | Cardinalis cardinalis -> Rubus phoenicolasius | 0 record(s):  |
+| Mapleleaf viburnum -> Northern Cardinal | gg | Cardinalis cardinalis -> Viburnum acerifolium | 0 record(s):  |
+| Many-flowered Rose -> Northern Cardinal | gg | Cardinalis cardinalis -> Rosa multiflora | 0 record(s):  |
+| Striped maple -> Northern Cardinal | gg | Cardinalis cardinalis -> Acer pensylvanicum | 0 record(s):  |
+| Mapleleaf viburnum -> White-tailed deer | g | Odocoileus virginianus -> Viburnum acerifolium | 1 record(s): Odocoileus virginianus eats Viburnum acerifolium |
+| Many-flowered Rose -> White-tailed deer | gg | Odocoileus virginianus -> Rosa multiflora | 0 record(s):  |
+| Striped maple -> White-tailed deer | gg | Odocoileus virginianus -> Acer pensylvanicum | 0 record(s):  |
+| Japanese Wineberry -> Common Eastern Bumble Bee | g | Bombus impatiens -> Rubus phoenicolasius | 1 record(s): Bombus impatiens eats Rubus phoenicolasius |
+| Mapleleaf viburnum -> Common Eastern Bumble Bee | gg | Bombus impatiens -> Viburnum acerifolium | 0 record(s):  |
+| Many-flowered Rose -> Common Eastern Bumble Bee | g | Bombus impatiens -> Rosa multiflora | 1 record(s): Bombus impatiens eats Rosa multiflora |
+| Striped maple -> Common Eastern Bumble Bee | gg | Bombus impatiens -> Acer pensylvanicum | 0 record(s):  |
 
 ### Links with no GloBI record (be careful with these)
-(none)
+- Japanese Angelica Tree -> Common Eastern Bumble Bee (not queried this run)
+- Japanese Wineberry -> Spongy moth (not queried this run)
+- White Oak -> Spongy moth (not queried this run)
+- Mapleleaf viburnum -> Spongy moth (not queried this run)
+- Many-flowered Rose -> Spongy moth (not queried this run)
+- Striped maple -> Spongy moth (not queried this run)
+- Japanese Angelica Tree -> Spongy moth (not queried this run)
+- Many-flowered Rose -> Eastern Tent Caterpillar (not queried this run)
+- Striped maple -> Eastern Tent Caterpillar (not queried this run)
+- Japanese Wineberry -> North American beaver (not queried this run)
+- White Oak -> North American beaver (not queried this run)
+- Mapleleaf viburnum -> North American beaver (not queried this run)
+- Many-flowered Rose -> North American beaver (not queried this run)
+- Striped maple -> North American beaver (not queried this run)
+- Mapleleaf viburnum -> Eastern gray squirrel (not queried this run)
+- Many-flowered Rose -> Eastern gray squirrel (not queried this run)
+- Striped maple -> Eastern gray squirrel (not queried this run)
+- Spongy moth -> Blue Jay (not queried this run)
+- Mapleleaf viburnum -> American Robin (not queried this run)
+- Many-flowered Rose -> American Robin (not queried this run)
+- Spongy moth -> White-breasted Nuthatch (not queried this run)
+- White Oak -> Red-bellied Woodpecker (not queried this run)
+- Mapleleaf viburnum -> Red-bellied Woodpecker (not queried this run)
+- Striped maple -> Red-bellied Woodpecker (not queried this run)
+- Japanese Angelica Tree -> Red-bellied Woodpecker (not queried this run)
+- Northern Cardinal -> Yellow ratsnake (not queried this run)
+- North American beaver -> American black bear (not queried this run)
+- Northern Cardinal -> Bobcat (not queried this run)
+- North American beaver -> Bobcat (not queried this run)
+- North American beaver -> Coyote (not queried this run)
 
