@@ -382,6 +382,9 @@ class Places:
         if worse: return _res('update', 'refused', pid, dry, reason='admission', errors=worse)
         if self.places[pid].get('stage') == 'pilot' and new.get('stage') != 'pilot' and not os.path.exists(os.path.join(self.root, 'data', 'outlines', pid + '.json')):   # a species is verified against the outline, so a place enters main only with one (#1617)
             return _res('update', 'refused', pid, dry, reason='outline', errors=['a place needs an outline to enter main'])
+        if self.places[pid].get('stage') == 'pilot' and new.get('stage') != 'pilot':   # sourced before it moves (owner 22 Dec, #2122), held here too and not only by the callers (owner 25 Dec); places already on main are not re-judged on edits
+            un_src = admission.unsourced(new, self.root)
+            if un_src: return _res('update', 'refused', pid, dry, reason='admission', errors=['not sourced: %s' % w for w in un_src])
         if new.get('stage') == 'pilot' and self.places[pid].get('stage') != 'pilot':   # the main build draws every main journey, so its stops stay on main (#1617)
             js = self.journeys_ending_in(pid, main_only=True)
             if js: return _res('update', 'refused', pid, dry, reason='journey', errors=['main journeys stop in this place: %s (change them first)' % ', '.join(js)])
