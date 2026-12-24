@@ -460,4 +460,17 @@ class RenamedPageTests(unittest.TestCase):   # arolddavidsonville, 24 Dec
         self.assertEqual(g.names_read(self.TEXT), {'New Name', 'Old Name'})
 
 
+class GlobiDownTests(unittest.TestCase):
+    def test_a_failing_lookup_does_not_stop_the_run(self):
+        import research
+        def boom(url, *a, **k): raise RuntimeError('too many errors (HTTP 502)')
+        real, off = research.wm.get, research.OFFLINE
+        research.wm.get, research.OFFLINE, research.GLOBI_FAILS[0] = boom, False, 0
+        try:
+            for _ in range(4): self.assertIsNone(research.globi('a', 'b'))
+            self.assertEqual(research.GLOBI_FAILS[0], 3)
+        finally:
+            research.wm.get, research.OFFLINE, research.GLOBI_FAILS[0] = real, off, 0
+
+
 if __name__ == '__main__': unittest.main()
