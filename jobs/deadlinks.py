@@ -67,16 +67,25 @@ def list_sources(place, disamb=()):
     """The indexes of the Wikipedia source entries of `place` whose page is a list ("List of Missouri state parks", #1982) or a disambiguation page ("Harriman State Park may refer to", #2003), which say nothing about the place itself."""
     return [i for i, s in enumerate(place.get('sources') or []) if LIST_TITLE.match(str(s.get('title') or '')) or (wiki_title(s) and wiki_title(s) in disamb)]
 
+SPECIES = re.compile(r'\b(species|subspecies|genus|reef|wetlands?|reserve|sanctuary|archipelago|ancient|rock|region|protected area|world heritage|seashore|monument|mountains?|range)\b', re.I)   # what a real source of a place speaks of
+
+def _words(text): return re.findall(r'[a-z0-9]+', str(text or '').lower().replace("'", '').replace('’', ''))
+
+def namesake(title, name):
+    """The title is made only of words from the place's name ("Raymond", "Pickett"): the page may have been picked from the name alone, so its text is checked."""
+    t = _words(title.split(' (')[0]); n = _words(name)
+    return bool(t) and set(t) <= set(n)
+
 def wrong_sources(place, pages):
-    """The indexes of a park's Wikipedia source entries whose page is about something else ("Raymond", "Pickett" for a park of that name, #1969): the title has no park word and the opening text speaks of no park and no natural feature. `pages(title)` gives the page's opening text, or None when it cannot be read (then the entry is kept)."""
+    """The indexes of a park's Wikipedia source entries whose page is about something else ("Raymond", "Pickett" for a park of that name, #1969): the title is made of the place's name, has no park word, and the opening text speaks of no park, natural feature, protected site or species. Any other article (a species the park lists, the place under another name) is a real source and stays. `pages(title)` gives the page's opening text, or None when it cannot be read (then the entry is kept)."""
     import wikinames as W
     out = []
     if not place.get('park'): return out
     for i, s in enumerate(place.get('sources') or []):
         t = wiki_title(s)
-        if not t or W.TYPE.search(t): continue
+        if not t or W.TYPE.search(t) or not namesake(t, place.get('name')): continue
         x = pages(t)
-        if x and not (W.TYPE.search(x) or W.PARKTEXT.search(x) or W.FEATURE.search(x)): out.append(i)
+        if x and not (W.TYPE.search(x) or W.PARKTEXT.search(x) or W.FEATURE.search(x) or SPECIES.search(x)): out.append(i)
     return out
 
 def fix_wrong(place, bad, get, lookup, choose, revision_of, wurl, base, today):
