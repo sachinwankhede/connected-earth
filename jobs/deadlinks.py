@@ -67,7 +67,7 @@ def list_sources(place, disamb=()):
     """The indexes of the Wikipedia source entries of `place` whose page is a list ("List of Missouri state parks", #1982) or a disambiguation page ("Harriman State Park may refer to", #2003), which say nothing about the place itself."""
     return [i for i, s in enumerate(place.get('sources') or []) if LIST_TITLE.match(str(s.get('title') or '')) or (wiki_title(s) and wiki_title(s) in disamb)]
 
-SPECIES = re.compile(r'\b(species|subspecies|genus)\b', re.I)
+SPECIES = re.compile(r'\b(species|subspecies|genus|reef|wetlands?|reserve|sanctuary|archipelago|ancient)\b', re.I)   # what a real source of a place speaks of
 
 def _words(text): return re.findall(r'[a-z0-9]+', str(text or '').lower().replace("'", '').replace('’', ''))
 
