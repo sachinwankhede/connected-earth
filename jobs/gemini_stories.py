@@ -71,10 +71,11 @@ def check(draft, source, kind='', ids=()):
 
 def article_read(text):
     """(title, revision or None) of the first Wikipedia article whose text is in the research file, else None. A page that was asked for and not there ("(not retrieved)") was never read: no story is written from such a file and no record names that page (owner 23 Dec)."""
+    import research
     m = re.search(r'^## 4\. Wikipedia text\n(.*?)(?=^## |\Z)', text or '', re.M | re.S)
     for block in re.split(r'^### ', m.group(1) if m else '', flags=re.M)[1:]:
         lines = block.split('\n'); body = [x for x in lines[1:] if x.strip() and not x.startswith('Source:') and x.strip() != '(not retrieved)']
-        if not body: continue
+        if not body or research.is_list_page('\n'.join(body)): continue   # an old file may hold a list page: not read
         rev = re.search(r'Revision (\d+)\.', block)
         return lines[0].strip(), int(rev.group(1)) if rev else None
     return None

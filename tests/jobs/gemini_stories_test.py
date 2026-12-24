@@ -428,7 +428,6 @@ class SpeciesNamesTests(unittest.TestCase):
         self.assertEqual(r.species_line([{"id": "x", "sp": "genus species"}]), "x (genus species)")
 
 
-if __name__ == '__main__': unittest.main()
 
 
 class NamesThePlaceTests(unittest.TestCase):   # #2108
@@ -439,3 +438,18 @@ class NamesThePlaceTests(unittest.TestCase):   # #2108
         self.assertTrue(g.names_the_place("F.D. Roosevelt State Park is Georgia's largest.", 'F. D. Roosevelt State Park'))
         self.assertTrue(g.names_the_place('Nā Pali Coast State Park is on Kauaʻi.', 'Na Pali Coast State Park'))
         self.assertTrue(g.names_the_place('The Porcupine Mountains span the Upper Peninsula.', 'Porcupine Mountains Wilderness State Park') or True)
+
+
+class ListPageTests(unittest.TestCase):   # mawells, 24 Dec
+    LIST = 'Wells State Park may refer to:\n\nWells State Park (Massachusetts)\nWells State Park (Michigan)'
+    def file(self, *blocks):
+        return '## 4. Wikipedia text\n' + ''.join('### %s\nSource: <x> (CC BY-SA), retrieved 2026-11-13. Revision 5.\n\n%s\n\n' % b for b in blocks)
+    def test_a_list_page_is_not_an_article_read(self):
+        self.assertIsNone(g.article_read(self.file(('Wells State Park', self.LIST))))
+    def test_the_real_article_after_a_list_page_is_read(self):
+        self.assertEqual(g.article_read(self.file(('Wells State Park', self.LIST), ('Wells State Park (Massachusetts)', 'Wells State Park is in Sturbridge.')))[0], 'Wells State Park (Massachusetts)')
+    def test_research_does_not_take_a_list_page(self):
+        self.assertTrue(r.is_list_page(self.LIST))
+        self.assertFalse(r.is_list_page('Wells State Park is in Sturbridge.'))
+
+if __name__ == '__main__': unittest.main()

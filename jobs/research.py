@@ -26,12 +26,18 @@ def wiki_titles(e):
         if m: t.append(urllib.parse.unquote(m.group(1)).replace('_', ' '))
     seen = []; [seen.append(x) for x in t if x not in seen]; return seen
 
+def is_list_page(txt):
+    """True for a Wikipedia disambiguation page: it says "may refer to:" at its start."""
+    return bool(re.search(r'\bmay (?:also )?refer to\b', (txt or '')[:300]))
+
 def wiki_text(title):
     if OFFLINE: return None, None
     d = wm.get('https://en.wikipedia.org/w/api.php?action=query&prop=extracts|revisions&rvprop=ids&explaintext=1&redirects=1&format=json&titles=' + urllib.parse.quote(title))
     pages = list(((d or {}).get('query') or {}).get('pages', {}).values())
     if not pages or not pages[0].get('extract'): return None, None
-    txt = pages[0]['extract']; REVS[pages[0]['title']] = ((pages[0].get('revisions') or [{}])[0]).get('revid')
+    txt = pages[0]['extract']
+    if is_list_page(txt): return None, None   # a "may refer to" page is not the place's article: stories were written from one (mawells, 24 Dec)
+    REVS[pages[0]['title']] = ((pages[0].get('revisions') or [{}])[0]).get('revid')
     txt = re.split(r'\n== (?:See also|References|External links|Further reading|Notes|Bibliography) ==', txt)[0]
     txt = re.sub(r'\n{3,}', '\n\n', txt).strip()
     return pages[0]['title'], txt[:WIKI_CHARS] + ('\n[...trimmed]' if len(txt) > WIKI_CHARS else '')

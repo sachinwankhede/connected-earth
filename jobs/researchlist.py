@@ -11,7 +11,7 @@ def have():
     r = subprocess.run(['git', 'ls-tree', '--name-only', 'origin/research', 'research/'], capture_output=True, text=True, cwd=ROOT)
     return {os.path.basename(l)[:-3] for l in r.stdout.split() if l.endswith('.md')}
 def stale():
-    """Ids whose research file has no article text although the place now names one with its revision: read again, first (23 Dec)."""
+    """Ids whose research file has no article text, or text with no revision, although the place now names one with its revision: read again, first (23 Dec)."""
     import gemini_stories as g
     out = []
     for pid in sorted(have()):
@@ -20,7 +20,8 @@ def stale():
         with open(f, encoding='utf-8') as h: p = json.load(h)
         if p.get('story') or not any('wikipedia.org/wiki/' in str(s.get('url')) and s.get('rev') for s in p.get('sources') or []): continue
         r = subprocess.run(['git', 'show', 'origin/research:research/%s.md' % pid], capture_output=True, text=True, cwd=ROOT)
-        if not g.article_read(r.stdout): out.append(pid)
+        a = g.article_read(r.stdout)
+        if not a or a[1] is None: out.append(pid)   # no revision: a file from before #1795, read again (Yellowstone, Davidsonville, 24 Dec)
     return out
 def pick(spec):
     if not spec.startswith('next:'): return [s.strip() for s in spec.split(',') if s.strip()]
