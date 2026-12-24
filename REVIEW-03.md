@@ -86,7 +86,7 @@
 
 ## Old Davidsonville State Park (`arolddavidsonville`)
 
-**Story** (42 words): Old Davidsonville State Park is a 163-acre Arkansas state park located in Randolph County, Arkansas in the United States. Situated on a border between The Ozarks and the Arkansas Delta, the park preserves the remains of the abandoned frontier town of Davidsonville.
+**Story** (38 words): Davidsonville Historic State Park is a 163-acre Arkansas state park in Randolph County, United States. Situated on a border between The Ozarks and the Arkansas Delta, the park preserves the remains of the abandoned frontier town of Davidsonville.
 
-**Why it matters** (25 words): The park preserves the remains of Davidsonville, which was founded in 1815 as an important river port town and one of Arkansas Territory's first settlements.
+**Why it matters** (29 words): The park preserves the remains of the abandoned frontier town of Davidsonville, which was founded in 1815 and served as an important river port town on the Black River.
 

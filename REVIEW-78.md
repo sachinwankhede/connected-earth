@@ -1,5 +1,53 @@
 # REVIEW-78.md
 
+## Tasmanian Wilderness World Heritage Area (`whtasmania`)
+
+**Story** (36 words): The Tasmanian Wilderness World Heritage Area is located in Tasmania, Australia. Covering 15,800 km2, it is one of the largest conservation areas in Australia and one of the last expanses of temperate wilderness in the world.
+
+**Why it matters** (22 words): It is home to unique fauna like the Tasmanian devil and includes extensive temperate rainforests, supporting high plant diversity and ancient species.
+
+## Tikal National Park (`whtikal`)
+
+**Story** (48 words): Tikal National Park covers 570 square kilometers of tropical forests, savannas, and wetlands in northern Guatemala. Established in 1955 as Guatemala's first protected area, it features ancient Mayan ruins alongside trees like the gigantic kapok tree. Animals such as Geoffroy's spider monkeys, toucans, and ocellated turkeys live there.
+
+**Why it matters** (32 words): The park is part of the Maya Biosphere Reserve, which protects the largest area of American tropical forest remaining north of the Amazon. It shelters wildlife populations including jaguars, ocelots, and pumas.
+
+## Torres del Paine National Park (`whtorres`)
+
+**Story** (45 words): Torres del Paine National Park is a national park encompassing mountains, glaciers, lakes, and rivers in southern Chilean Patagonia. Established as a national park in 1959, it features the Cordillera del Paine group of mountains and granite peaks that rise 2,500 metres above sea level.
+
+**Why it matters** (26 words): The park lies in a transition area between the Magellanic subpolar forests and the Patagonian Steppes. It is designated as a World Biosphere Reserve by UNESCO.
+
+## Ujung Kulon National Park (`whujungkulon`)
+
+**Story** (47 words): Ujung Kulon National Park covers an area of 1,056.95 square kilometers at the westernmost tip of Java, Indonesia. It encompasses the Ujung Kulon peninsula, surrounding islands, and the Gunung Honje mountain range. The park houses a lowland rainforest ecosystem and provides a home for the Javan rhinoceros.
+
+**Why it matters** (32 words): It is the last known refuge for the critically endangered Javan rhinoceros and has been declared a UNESCO World Heritage Site for containing the largest remaining area of lowland rainforests in Java.
+
+## Eduardo Avaroa Andean Fauna National Reserve (`whuyuni`)
+
+**Story** (33 words): Eduardo Avaroa Andean Fauna National Reserve covers 714,745 hectares of southwestern Bolivia, featuring mountainous, desert-like landscapes and high-altitude lakes. Established in December 1973, it is home to vicuñas, pumas, and three flamingo species.
+
+**Why it matters** (28 words): The reserve protects an extreme environment and species adapted to high altitudes, serving as an important habitat for birds and part of the larger Los Lípez Ramsar site.
+
+## Península Valdés (`whvaldes`)
+
+**Story** (43 words): Península Valdés is a peninsula into the Atlantic Ocean in Chubut, Argentina. It is about 3,625 square kilometers in size and is an important nature reserve listed as a World Heritage Site by UNESCO in 1999. The coastline is inhabited by marine mammals.
+
+**Why it matters** (28 words): The adjacent waters contain the most important breeding ground for southern right whales in the world. These whales arrive between May and December for mating and giving birth.
+
+## Vatnajökull National Park (`whvatnajokull`)
+
+**Story** (51 words): Vatnajökull National Park in Iceland covers 14,967 km2, making it Europe's second largest national park. Established on June 7, 2008, and inscribed as a World Heritage Site on July 5, 2019, it encompasses the vast Vatnajökull glacier and features a landscape shaped by rivers, glacial ice, and volcanic and geothermal activity.
+
+**Why it matters** (27 words): Areas near the glacier and around Snæfell provide an important habitat for reindeer and pink-footed geese. The park aims to preserve unimpaired natural beauty for future generations.
+
+## Whale Sanctuary of El Vizcaíno (`whvizcaino`)
+
+**Story** (46 words): The Whale Sanctuary of El Vizcaíno is located in Baja California Sur, Mexico, and covers an area of over 24,930 square kilometers. Created in 1988, it is the largest wildlife refuge in Mexico. The sanctuary serves as an important habitat for reproducing and wintering gray whales.
+
+**Why it matters** (40 words): It is an important habitat for reproducing and wintering gray whales, harbor seals, California sea lions, northern elephant seals, blue whales, and four species of endangered marine turtles. It also serves as an important refuge for waterfowl in the winter.
+
 ## Western Caucasus (`whwcaucasus`)
 
 **Story** (51 words): The Western Caucasus is a western region of the North Caucasus in Southern Russia, extending from the Black Sea to Mount Elbrus. It includes a UNESCO World Heritage Site with varied habitats ranging from lowlands to glaciers. The area features large areas of undisturbed mountain forest and tall Nordmann fir trees.
@@ -41,52 +89,4 @@
 **Story** (32 words): Buckhorn State Park is a 6,990-acre Wisconsin state park southeast of Necedah. It occupies a peninsula on Castle Rock Lake, a reservoir formed at the confluence of the Wisconsin and Yellow rivers.
 
 **Why it matters** (36 words): A portion of the park is preserved as Buckhorn Barrens, part of the Wisconsin State Natural Areas Program. Land purchases made between 1974 and 2009 aim to allow the land to return to a natural state.
-
-## Chippewa Moraine State Recreation Area (`wichippewamoraine`)
-
-**Story** (23 words): Chippewa Moraine State Recreation Area is located in northwestern Chippewa County, Wisconsin, United States. It preserves numerous glacial landforms and is largely undeveloped.
-
-**Why it matters** (29 words): The abundance and quality of its geological features led to its inclusion in the Ice Age National Scientific Reserve. The Ice Age National Scenic Trail passes through the park.
-
-## Copper Falls State Park (`wicopperfalls`)
-
-**Story** (41 words): Copper Falls State Park is a state park in Ashland County, Wisconsin, United States. Created in 1929, it contains a section of the Bad River and its tributary the Tylers Forks, which flow through a gorge and drop over several waterfalls.
-
-**Why it matters** (23 words): The park includes a portion of the North Country National Scenic Trail and offers trout fishing on the Bad River and Tylers Forks.
-
-## Governor Dodge State Park (`wigovernordodge`)
-
-**Story** (41 words): Governor Dodge State Park covers 5,270 acres in Wisconsin, USA, outside Dodgeville in Iowa County. Named after Henry Dodge, the park contains geologic features indicative of the Driftless Area. It features oak and hickory forest, sandstone bluff outcroppings, and Stephen's Falls.
-
-**Why it matters** (31 words): The park contains geologic features indicative of the Driftless Area and provides habitat for a large variety of fauna, such as white-tailed deer, beaver, and more than 150 species of birds.
-
-## Kinnickinnic State Park (`wikinnickinnic`)
-
-**Story** (33 words): Kinnickinnic State Park covers 1,242 acres in Wisconsin, USA, where the Kinnickinnic River joins the St. Croix River. The mouth of the river forms a sandy delta where boaters can picnic and camp.
-
-**Why it matters** (29 words): The park provides a home for various animals including white-tailed deer and bald eagles, and the Kinnickinnic Valley is visited by more than 140 species of birds during migration.
-
-## Menominee River State Park and Recreation Area (`wimenomineeriver`)
-
-**Story** (49 words): Menominee River State Park and Recreation Area is located in northeast Wisconsin, United States, in the towns of Niagara, Pembine, and Beecher in Marinette County. Created in 2010, the 7,652-acre park comprises an undeveloped northern unit and a southern portion with primitive hiking trails and canoe and walk-in campsites.
-
-**Why it matters** (29 words): The park is part of a two-state protected area along the Menominee River that began with donations in 1997 by the Richard King Mellon Foundation and The Conservation Fund.
-
-## Mill Bluff State Park (`wimillbluffstatepa`)
-
-**Story** (55 words): Mill Bluff State Park is a state park in west-central Wisconsin, United States, located near the village of Camp Douglas. It protects several prominent sandstone bluffs 80 feet to 200 feet high that formed as sea stacks 12,000 years ago in Glacial Lake Wisconsin. Several of the bluffs bear 400-year-old petroglyphs shaped like bird tracks.
-
-**Why it matters** (28 words): The park is a unit of the Ice Age National Scientific Reserve and lies in the Driftless Area, a part of the American Midwest that was never glaciated.
-
-## Mirror Lake State Park (`wimirrorlake`)
-
-**Story** (35 words): Mirror Lake State Park is a Wisconsin state park in the Wisconsin Dells region. It contains Mirror Lake, which is a narrow reservoir with steep sandstone sides. The lakeshore is covered in a pine-oak forest.
-
-**Why it matters** (33 words): The northwest corner of the park was added to the Wisconsin State Natural Areas Program because of its botanical quality and is listed as the Mirror Lake Pine Oak Forest State Natural Area.
-
-## Newport State Park (`winewport`)
-
-**Story** (45 words): Newport State Park is a 2,373-acre Wisconsin state park at the tip of Door Peninsula near Europe Lake. Protecting 11 miles of shoreline on Lake Michigan, Newport is Wisconsin's only wilderness-designated state park. In 2017, the International Dark-Sky Association named Newport a Dark Sky Park.
-
-**Why it matters** (31 words): The climate of the park is modified considerably by its close proximity to Lake Michigan and Green Bay. The park also hosts the only public air pollution monitor in the county.
 

@@ -1,25 +1,25 @@
 {
  "verdict": "ok",
  "problems": [],
- "reason": "The texts accurately reflect the information provided in the Wikipedia section of the source text regarding the location and history of Marconi, California.",
+ "reason": "The texts accurately reflect the historical information provided in the source text and are written in a tone appropriate for children.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Marconi, formerly called Fisherman's, is located in Marin County, California, United States. It sits on the northeast shore of Tomales Bay at an elevation of about 70 feet above sea level. An old Native American settlement called Fisherman's once shipped seafood from here via railroad.",
- "matters": "In 1913, the Marconi Wireless Company bought this site to establish a transpacific wireless telegraph station. The California State Parks system took over the site in the 1980s and now operates it as the Marconi Conference Center State Historic Park.",
+ "story": "Marconi, formerly called Fisherman's, is an unincorporated community located on the northeast shore of Tomales Bay in Marin County, California, United States. In 1913, the Marconi Wireless Company bought this site, which was later taken over by the federal government and then the California State Parks system in the 1980s.",
+ "matters": "The site is operated as the Marconi Conference Center State Historic Park. The inhabitants of an old Native American settlement called Fisherman's once shipped seafood from here via railroad.",
  "id": "rifishermans",
  "name": "Fisherman's",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 3185,
-  "candidatesTokenCount": 49,
-  "totalTokenCount": 3234,
+  "promptTokenCount": 3184,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 3230,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 3185
+    "tokenCount": 3184
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T19:13:55+00:00"
+ "at": "2026-12-24T20:18:55+00:00"
 }

@@ -1,0 +1,22 @@
+{
+ "story": "The Blackstone River in the United States flows through Massachusetts and Rhode Island. It is 48 mi (77 km) long and drains into the Seekonk River at Pawtucket, Rhode Island. The river has a long history of industrial use and was designated an American Heritage River in 1998.",
+ "matters": "Industrial activities and wastewater discharges have caused significant pollution in the river. Cleanup efforts and the federal Clean Water Act provide a framework for protecting its water quality.",
+ "article": "Blackstone River",
+ "id": "riblackstoneriver",
+ "name": "Blackstone River",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 5413,
+  "candidatesTokenCount": 110,
+  "totalTokenCount": 5523,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5413
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T20:13:11+00:00"
+}

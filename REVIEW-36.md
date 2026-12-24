@@ -8,9 +8,9 @@
 
 ## Table Rock State Park (`motablerock`)
 
-**Story** (53 words): Table Rock State Park is a public recreation area in the U.S. state of Missouri consisting of 356 acres located in Taney County and Stone County on Table Rock Lake along the southern side of the city of Branson. The state park's facilities include a marina, campgrounds, and trails for hiking and bicycling.
+**Story** (51 words): Table Rock State Park is a public recreation area in the U.S. state of Missouri consisting of 356 acres located in Taney County and Stone County on Table Rock Lake along the southern side of the city of Branson. Its facilities include a marina, campgrounds, and trails for hiking and bicycling.
 
-**Why it matters** (23 words): Wildlife such as the white-tailed deer and eastern gray squirrel live in the area, interacting with plants like the Chinese Bush-clover and button-willow.
+**Why it matters** (25 words): The public recreation area provides a habitat and food source for local wildlife species such as the white-tailed deer, eastern gray squirrel, and wild birds.
 
 ## Thousand Hills State Park (`mothousandhills`)
 

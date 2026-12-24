@@ -1,5 +1,53 @@
 # REVIEW-61.md
 
+## Cape May National Wildlife Refuge (`uscapemaynationalwildlif`)
+
+**Story** (53 words): The Cape May National Wildlife Refuge is a protected area on the Cape May Peninsula in Cape May County, New Jersey. Established in January 1989, it has grown to more than 11,000 acres in size. Located in the Middle Atlantic coastal forests ecoregion, the cape provides habitat for large numbers of migratory birds.
+
+**Why it matters** (37 words): Cape May National Wildlife Refuge provides critical habitat to a wide variety of migratory birds and other wildlife. It is part of the National Wildlife Refuge System and managed by the United States Fish and Wildlife Service.
+
+## Cape Romain National Wildlife Refuge (`uscaperomainnationalwild`)
+
+**Story** (35 words): Cape Romain National Wildlife Refuge is a National Wildlife Refuge in southeastern South Carolina near Awendaw, covering 66,287 acres. Its lands and waters include water impoundments, creeks and bays, emergent salt marsh, and barrier islands.
+
+**Why it matters** (29 words): Established in 1932 as a haven for migratory birds, the refuge is managed for threatened and endangered species such as the loggerhead sea turtle, wood stork, and piping plover.
+
+## Carlsbad Wildife Refuge (`uscarlsbadwildiferefuge`)
+
+**Story** (26 words): Carlsbad Wildife Refuge is located in New Mexico, USA. It is home to many species including the creosote bush, black-tailed jackrabbit, coyote, and western diamondback rattlesnake.
+
+**Why it matters** (27 words): The refuge supports a variety of interacting wildlife species, with recorded feeding links showing predators like coyotes and bobcats preying on animals such as jackrabbits and cottontails.
+
+## Carolina Sandhills National Wildlife Refuge (`uscarolinasandhillsnatio`)
+
+**Story** (32 words): The Carolina Sandhills National Wildlife Refuge is a 45,348-acre national wildlife refuge located in Chesterfield County, South Carolina. Established in 1939, it consists of wind-blown Quaternary sands that are stabilized by vegetation.
+
+**Why it matters** (30 words): The refuge is dedicated to the preservation of a portion of the Carolina Sandhills, a distinct ecosystem characterized by inland sand dunes, thin or absent topsoil, and frequent brush fires.
+
+## Cedar Breaks National Monument (`uscedarbreaksnationalmon`)
+
+**Story** (48 words): Cedar Breaks National Monument is a natural amphitheater located in Utah, USA, near Cedar City. Established in 1933, the monument stretches across 3 miles with a depth of over 2,000 feet. It features high-altitude forests, subalpine meadows, and bristlecone pines that can be more than 1600 years old.
+
+**Why it matters** (32 words): The monument area forms the headwaters of Mammoth Creek, a tributary of the Sevier River. It covers the west side of the Markagunt Plateau, sharing geological connections with nearby Zion National Park.
+
+## Charles M. Russell National Wildlife Refuge (`uscharlesmrussellnationa`)
+
+**Story** (47 words): The Charles M. Russell National Wildlife Refuge is a National Wildlife Refuge in Montana on the Missouri River. It is 915,814 acres in size and surrounds Fort Peck Reservoir. Created in 1936, the refuge is managed as a single unit with the UL Bend National Wildlife Refuge.
+
+**Why it matters** (25 words): The primary purpose of the range was the preservation of wildlife, and the refuge is rich in readily exposed and recovered fossilized plants and animals.
+
+## Chattahoochee National Forest (`uschattahoocheenationalf`)
+
+**Story** (37 words): The Chattahoochee National Forest covers 751,069 acres in northern Georgia, stretching across the North Georgia Mountains. It was established after land was purchased in 1911 and is home to the blue glow of the Blue ghost firefly.
+
+**Why it matters** (20 words): The area is one of the select wilderness regions chosen for the future reintroduction of the critically endangered red wolf.
+
+## Chattahoochee River National Recreation Area (`uschattahoocheerivernati`)
+
+**Story** (47 words): Chattahoochee River National Recreation Area preserves a series of sites between Atlanta and Lake Sidney Lanier along the Chattahoochee River in Georgia, U.S. Established on August 15, 1978, by President Jimmy Carter, the 48-mile stretch of the river affords public recreation opportunities and access to historic sites.
+
+**Why it matters** (26 words): The Chattahoochee River is one of Georgia's premier trout streams and was designated as the Chattahoochee River Water Trail to increase access to water-based outdoor recreation.
+
 ## Chautauqua National Wildlife Refuge (`uschautauquanationalwild`)
 
 **Story** (50 words): The Chautauqua National Wildlife Refuge is located on the Illinois River in Mason County northeast of Havana, Illinois. It consists of 4,388 acres of Illinois River bottomland, nearly all of it wetland. In the winter of 2005 to 06, a nesting pair of bald eagles was observed in the refuge.
@@ -41,52 +89,4 @@
 **Story** (44 words): Chiricahua National Park is located in the Chiricahua Mountains of southeastern Arizona. Originally established as Chiricahua National Monument on April 18, 1924, it preserves extensive hoodoos, balancing rocks, and the Faraway Ranch. Just over 85% of the park is protected as the Chiricahua Wilderness.
 
 **Why it matters** (36 words): The park preserves the remains of an immense volcanic eruption that shook the region about 27 million years ago. It protects towering rock spires and balanced rocks while featuring ecosystems of meadows, forests, and rock formations.
-
-## C. J. Strike Wildlife Management Area (`uscjstrikewildlifemanage`)
-
-**Story** (25 words): C. J. Strike Wildlife Management Area is located in Idaho, USA. It provides a home for various animals including the pronghorn, mule deer, and coyote.
-
-**Why it matters** (21 words): The area supports diverse wildlife species such as the brown-belted bumble bee and mountain cottontail, which interact within the local ecosystem.
-
-## Coconino National Forest (`uscoconinonationalforest`)
-
-**Story** (54 words): The Coconino National Forest is a 1.856-million acre United States National Forest located in northern Arizona in the vicinity of Flagstaff. Originally established in 1898, the area was designated a U.S. National Forest on July 2, 1908. It contains diverse landscapes, including deserts, ponderosa pine forests, flatlands, mesas, alpine tundra, and ancient volcanic peaks.
-
-**Why it matters** (32 words): The forest contains all or parts of nine designated wilderness areas, including the Kachina Peaks Wilderness, and is located in the midst of the largest contiguous ponderosa pine forest in North America.
-
-## Colorado National Monument (`uscoloradonationalmonume`)
-
-**Story** (31 words): Colorado National Monument is a National Park Service unit near Grand Junction, Colorado, covering 20,500 acres. Sheer-walled canyons cut deep into sandstone and granite-gneiss-schist rock formations in this high desert area.
-
-**Why it matters** (24 words): The park sits on a large area of high desert in Western Colorado and hosts a wide range of wildlife, including desert bighorn sheep.
-
-## Comanche National Grassland (`uscomanchenationalgrassl`)
-
-**Story** (25 words): Comanche National Grassland is located in southeastern Colorado, United States, and covers 463,373 acres. Established in 1960, it contains prairie grasslands, canyons, and ancient petroglyphs.
-
-**Why it matters** (15 words): The area provides a habitat for wildlife such as pronghorn and the lesser prairie chicken.
-
-## Crab Orchard National Wildlife Refuge (`uscraborchardnationalwil`)
-
-**Story** (37 words): Crab Orchard National Wildlife Refuge covers 43,890 acres in southern Illinois, primarily in Williamson County. It centers on Crab Orchard Lake and includes hardwood forest, wetlands, and lakes. Wintering numbers of Canada geese can peak at 200,000.
-
-**Why it matters** (33 words): The refuge provides significant resting areas for migratory birds utilizing the Mississippi Flyway. Its primary wildlife management objective is to satisfy the food and resting needs of wintering Canada geese and other wildlife.
-
-## Craters of the Moon National Monument (`uscratersofthemoonnation`)
-
-**Story** (41 words): Craters of the Moon National Monument and Preserve is located in central Idaho in the USA. It features three major lava fields and about 400 square miles of sagebrush steppe grasslands. The area includes volcanic cones, lava tubes, and basaltic lava.
-
-**Why it matters** (32 words): The monument is part of the Snake River Plain volcanic province and the Lava Beds of Idaho. It belongs to a landscape where older lava fields support drought-resistant plants such as sagebrush.
-
-## Crescent Lake National Wildlife Refuge (`uscrescentlakenationalwi`)
-
-**Story** (33 words): Crescent Lake National Wildlife Refuge is located in the U.S. state of Nebraska and includes 45,818 acres. It contains the largest protected continuous sand dunes in the U.S. and a dozen small lakes.
-
-**Why it matters** (24 words): The refuge was protected in 1931 to ensure wetlands would continue to be protected, providing migratory bird species and other animals a safe haven.
-
-## Croatan National Forest (`uscroatannationalforest`)
-
-**Story** (49 words): The Croatan National Forest is located on the Atlantic coast of North Carolina and was established on July 29, 1936. It covers 159,885 acres of coastal land with pine forests, salt estuaries, bogs, and pocosins. The area is home to wildlife including black bears, bobcats, alligators, and carnivorous plants.
-
-**Why it matters** (36 words): The forest lies completely within the Middle Atlantic coastal forests ecoregion and provides vital habitats for the red-cockaded woodpecker. It also contains four officially designated wilderness areas that are part of the National Wilderness Preservation System.
 

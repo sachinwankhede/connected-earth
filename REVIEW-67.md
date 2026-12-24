@@ -1,5 +1,53 @@
 # REVIEW-67.md
 
+## Oregon Caves National Monument and Preserve (`usoregoncavesnationalmon`)
+
+**Story** (44 words): Oregon Caves National Monument and Preserve is located in southwestern Oregon in the United States. Established in 1909 and expanded in 2014, the park features a solutional marble cave with passages totaling about 15,000 feet in length. Elijah Davidson discovered the cave in 1874.
+
+**Why it matters** (38 words): The cavern has scientific value, containing sections with fossils of national importance that are not on tour routes. It also includes the River Styx, which is the only subterranean river in the National Wild and Scenic Rivers System.
+
+## Organ Pipe Cactus National Monument (`usorganpipecactusnationa`)
+
+**Story** (45 words): Organ Pipe Cactus National Monument covers 1,340 km2 in southern Arizona, sharing a border with Mexico. It is one of the few places in the United States where the senita and organ pipe cactus grow wild, alongside many other plants native to the Sonoran Desert.
+
+**Why it matters** (33 words): In 1976 the monument was declared a Biosphere Reserve by UNESCO. It is bordered to the northwest by Cabeza Prieta National Wildlife Refuge and to the east by the Tohono Oʼodham Indian Reservation.
+
+## Ottawa National Forest (`usottawanationalforest`)
+
+**Story** (42 words): The Ottawa National Forest covers 993,010 acres in the Upper Peninsula of the U.S. state of Michigan, reaching its maximum size in 1935. Established in 1931, the national forest is home to several clans of the Ojibwa people and numerous rocky wetlands.
+
+**Why it matters** (22 words): The forested area features a highly characteristic boreal forest ecosystem. It contains three designated U.S. wilderness areas managed by the Forest Service.
+
+## Ottawa National Wildlife Refuge (`usottawanationalwildlife`)
+
+**Story** (33 words): Ottawa National Wildlife Refuge is located in Ohio, USA. Established in 1961 and covering about 7,000 acres, this refuge provides an ideal habitat for migratory birds, waterfowl, native wildlife, and several bald eagles.
+
+**Why it matters** (18 words): The refuge helps protect remnants of the Lake Erie coastal wetlands and parts of the Great Black Swamp.
+
+## Padre Island National Seashore (`uspadreislandnationalsea`)
+
+**Story** (47 words): Padre Island National Seashore is the world's longest barrier island, located on Padre Island off the coast of South Texas, USA. Developed 4,500 to 5,000 years ago, it is part of the world's longest natural barrier bar system and hosts pristine beach, dune, and tidal flat environments.
+
+**Why it matters** (28 words): The park provides a nesting beach for endangered Kemp's ridley sea turtles and serves as an important habitat along the Central Flyway, a major migratory route for birds.
+
+## Pee Dee National Wildlife Refuge (`uspeedeenationalwildlife`)
+
+**Story** (41 words): Situated along the Pee Dee River, Pee Dee National Wildlife Refuge contains 8,443 acres in Anson and Richmond Counties, North Carolina. Established in October 1963, it provides wintering habitat for geese and other migratory waterfowl, including mallard, ring-necked and wood ducks.
+
+**Why it matters** (23 words): The refuge supports a small population of wintering Southern James Bay Canada geese and remains an important wintering area for thousands of ducks.
+
+## Pictured Rocks National Lakeshore (`uspicturedrocksnationall`)
+
+**Story** (36 words): Pictured Rocks National Lakeshore is located in the Upper Peninsula of Michigan, United States, extending along Lake Superior. Designated in 1966, it was America's first national lakeshore and features colorful sandstone cliffs, waterfalls, and sand dunes.
+
+**Why it matters** (27 words): The U.S. Congress authorized the lakeshore to preserve a significant portion of the diminishing United States shoreline and its related geographic and scientific features for the public.
+
+## Piedmont National Wildlife Refuge (`uspiedmontnationalwildli`)
+
+**Story** (43 words): Piedmont National Wildlife Refuge is a 35,000-acre National Wildlife Refuge established in 1939 and located in central Georgia, USA. It consists primarily of metamorphic rocks and is an upland forest dominated by loblolly pine on the ridges with hardwoods along the creek bottoms.
+
+**Why it matters** (39 words): The Refuge currently has 50 active family groups of the red-cockaded woodpecker, an endangered native bird of the southern US. The diversity of habitats also provides a haven for over 200 species of birds and 50 species of mammals.
+
 ## Plumas National Forest (`usplumasnationalforest`)
 
 **Story** (48 words): Plumas National Forest is a 1,146,000-acre United States national forest located in northern California at the northern terminus of the Sierra Nevada mountain range. It was named after its primary watershed, the Rio de las Plumas, or Feather River, and parts of it are recognized as old-growth forest.
@@ -41,52 +89,4 @@
 **Story** (52 words): Rice Lake National Wildlife Refuge is located in Aitkin County in east central Minnesota, five miles south of the community of McGregor. Established in 1935, it includes a shallow, 3,600-acre wild rice-producing lake. The refuge is also known for a population of native bigmouth buffalo that migrate to Rice Lake each spring.
 
 **Why it matters** (30 words): It has been designated as a Globally Important Bird Area by the American Bird Conservancy because the lake and its wild rice serve as a food source for migrating waterfowl.
-
-## Rocky Mountain Arsenal National Wildlife Refuge (`usrockymountainarsenalna`)
-
-**Story** (36 words): The Rocky Mountain Arsenal National Wildlife Refuge is located in Colorado, United States. More than 330 species of wildlife inhabit the refuge, including raptors, deer, raccoons, coyotes, white pelicans, black-footed ferrets, black-tailed prairie dogs, and bison.
-
-**Why it matters** (24 words): The refuge is home to more than 330 species of wildlife, and supports conservation efforts for bison and endangered species like the bald eagle.
-
-## Routt National Forest (`usrouttnationalforest`)
-
-**Story** (39 words): Routt National Forest is located in northwestern Colorado and was established in 1905 by President Theodore Roosevelt. The forest is named after John Routt, the first Governor of Colorado, and contains seven wilderness areas entirely or partially within it.
-
-**Why it matters** (26 words): The Continental Divide divides the forest in half, with the eastern part drained by the North Platte River and the west drained by the Yampa River.
-
-## Saint Croix National Scenic Riverway (`ussaintcroixnationalscen`)
-
-**Story** (45 words): Saint Croix National Scenic Riverway is a federally protected system of riverways located in eastern Minnesota and northwestern Wisconsin. It protects 252 miles of river, including the St. Croix River and the Namekagon River, and is the largest scenic riverway east of the Mississippi River.
-
-**Why it matters** (21 words): It is one of the original eight National Wild and Scenic Rivers and is managed overall by the National Park Service.
-
-## Salt Plains National Wildlife Refuge (`ussaltplainsnationalwild`)
-
-**Story** (41 words): Salt Plains National Wildlife Refuge is located in northern Oklahoma along Great Salt Plains Lake. Established in March 1930, it contains 32,080 acres of protected land. The area is home to about 312 species of birds and 30 species of mammals.
-
-**Why it matters** (21 words): The refuge serves as a resting and breeding ground for migratory waterfowl and provides critical habitat for the endangered whooping crane.
-
-## Sam D. Hamilton Noxubee National Wildlife Refuge (`ussamdhamiltonnoxubeenat`)
-
-**Story** (43 words): Sam D. Hamilton Noxubee National Wildlife Refuge is a National Wildlife Refuge located in the U.S. state of Mississippi, in Noxubee, Oktibbeha, and Winston Counties. Established in 1940, the refuge covers 48,000 acres, with approximately 44,500 acres consisting of bottomland and upland forest.
-
-**Why it matters** (31 words): The refuge serves as a resting and feeding area for migratory birds and as an example of proper land stewardship, providing a safe haven for migratory bird species and other animals.
-
-## San Bernardino National Forest (`ussanbernardinonationalf`)
-
-**Story** (35 words): San Bernardino National Forest is a United States national forest in Southern California. It encompasses 823,816 acres and includes seven wilderness areas. The forest features the two tallest waterfalls in Southern California and Lost Lake.
-
-**Why it matters** (21 words): The reserve was created for the protection of watersheds and water resources. It contains an estimated 87,400 acres of old growth.
-
-## San Juan National Forest (`ussanjuannationalforest`)
-
-**Story** (41 words): The San Juan National Forest covers over 1,878,846 acres in western Colorado. Theodore Roosevelt created the forest by proclamation on June 3, 1905. It contains two alpine wilderness areas, the Weminuche and South San Juan, as well as the Piedra Area.
-
-**Why it matters** (36 words): The forest contains four officially designated wilderness areas that are part of the National Wilderness Preservation System. It also borders the Uncompahgre National Forest to the north and the Rio Grande National Forest to the east.
-
-## San Luis National Wildlife Refuge (`ussanluisnationalwildlif`)
-
-**Story** (53 words): The San Luis National Wildlife Refuge is located in the San Joaquin Valley of Central California. It is one of the remnants of wintering grounds for migratory waterfowl on the Pacific Flyway, featuring tree-lined channels, oxbows, wetlands, and native grasslands. Thousands of mallard, pintail, green-winged teal, and ring-necked ducks flock into the refuge.
-
-**Why it matters** (40 words): The refuge holds a herd of reintroduced endangered tule elk, which is the smallest subspecies of all American elks. It also contains the most extensive network of native grasslands, shrubs, and vernal pools that still remain within the Central Valley.
 

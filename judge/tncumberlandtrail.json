@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The Justin P. Wilson Cumberland Trail State Park is a hiking trail and state park following a line of ridges and gorges along the eastern escarpment of the Cumberland Plateau and Cumberland Mountains in Tennessee. The Cumberland Trail became Tennessee's 53rd state park in 1998 and the state's only linear park.",
+ "matters": "The trail is designed and built to minimize the potential environmental impact on sensitive wildlife habitat, unique aquatic or terrestrial habitats, or endangered and threatened species.",
+ "id": "tncumberlandtrail",
+ "name": "Cumberland Trail",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3949,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3994,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3949
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T20:19:11+00:00"
+}

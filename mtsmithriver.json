@@ -1,22 +1,22 @@
 {
- "story": "Smith River State Park is a protected river corridor in the United States state of Montana. The Smith River is a 110-mile long river that passes between the Big Belt Mountains and Little Belt Mountains. The park consists of the state-owned Smith River, boat camps, and access points.",
- "matters": "The Smith River is the only river in the state of Montana where a permit is required to boat or float on the river.",
- "article": "Smith River State Recreational Waterway",
+ "story": "Smith River State Park is a protected river corridor and virtual park located in Montana, in the United States. The site consists of the state-owned Smith River and spans a length of 58.9 miles. It features spectacular mountain scenery and passes between the Big Belt Mountains and Little Belt Mountains.",
+ "matters": "The park shelters a wild trout fishery and various native species, including the American black bear, coyote, and mule deer. The Smith River is a navigable waterway where water and riverbed are state property.",
+ "article": "Smith River State Park",
  "id": "mtsmithriver",
  "name": "Smith River State Park",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 4449,
-  "candidatesTokenCount": 102,
-  "totalTokenCount": 4551,
+  "promptTokenCount": 4457,
+  "candidatesTokenCount": 116,
+  "totalTokenCount": 4573,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 4449
+    "tokenCount": 4457
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T19:00:49+00:00"
+ "at": "2026-12-24T20:09:22+00:00"
 }

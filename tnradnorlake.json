@@ -1,0 +1,22 @@
+{
+ "story": "Radnor Lake State Natural Area is a popular state natural area and state park located in Oak Hill, Tennessee within Nashville. Created in 1914 by the Louisville and Nashville Railroad Company, the 1,368 acres nature preserve features five miles of unpaved trails through the woods surrounding the lake.",
+ "matters": "Visitors enjoy wildlife native to Middle Tennessee, including river otters, beavers, mink, muskrat, wild turkey, bald eagle, bobcat, coyote, and the white-tailed deer. Efforts to preserve the area began in 1923 when it was declared a wildlife sanctuary.",
+ "article": "Radnor Lake State Natural Area",
+ "id": "tnradnorlake",
+ "name": "Radnor Lake State Natural Area",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4371,
+  "candidatesTokenCount": 139,
+  "totalTokenCount": 4510,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4371
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T20:14:41+00:00"
+}

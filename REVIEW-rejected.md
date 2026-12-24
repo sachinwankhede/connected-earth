@@ -116,9 +116,9 @@ Why: The park is home to the oopu alamo o, an endemic Hawaiian species of goby f
 
 ## Ha'ena State Park (`hihaena`) - names not in the research text: Kaua'i
 
-Story: Ha'ena State Park is a state park on the north shore of the Hawaiian island of Kaua'i. Covering 230 acres, it features beaches, trails, and ancient Hawaiian sites including sea caves estimated to be more than 4,000 years old.
+Story: Ha'ena State Park covers 230 acres on the north shore of the Hawaiian island of Kaua'i. It is often called the end of the road and provides access to beaches, trails, and ancient Hawaiian sites including sea caves estimated to be more than 4,000 years old.
 
-Why: The park is a destination management example for state parks that are environmentally, culturally, or historically unique. It provides the trailhead for the Kalalau Trail, which is the only land access to Nā Pali Coast State Park.
+Why: The park is a destination management example for state parks that are environmentally, culturally, or historically unique. It features archaeological sites associated with the hula, including a heiau dedicated to Laka.
 
 ## Makena State Park (`himakena`) - matters has 58 characters (the place check needs 80 to 520)
 
@@ -446,7 +446,7 @@ Why: The park supports various species including the black bear and red fox.
 
 ## Hyde Memorial State Park (`nmhydememorial`) - matters has 72 characters (the place check needs 80 to 520)
 
-Story: Hyde Memorial State Park is a state park of New Mexico, United States, located 8 miles northeast of Santa Fe in the Sangre de Cristo Mountains. Summertime activities include hiking and camping, and the park is popular for tubing on the snow-covered hillsides in the winter.
+Story: Hyde Memorial State Park is located in New Mexico, United States, 8 miles northeast of Santa Fe in the Sangre de Cristo Mountains. Summertime activities include hiking and camping, while the park is popular for tubing on the snow-covered hillsides in the winter.
 
 Why: The park was listed on the National Register of Historic Places in 2021.
 
@@ -560,9 +560,9 @@ Why: It hosts species such as the Northern Cardinal, Song Sparrow, and Eastern g
 
 ## East Bay Bikepath (`rieastbaybikepath`) - names not in the research text: Canada-US
 
-Story: The East Bay Bikepath is a 14.5-mile paved rail trail located in Rhode Island, USA. Originally opening in 1855 between Providence and Bristol as a railroad, it was later converted into a shared-use path constructed between 1987 and 1992.
+Story: The East Bay Bikepath is a 14.5-mile paved rail trail in Rhode Island. It originates in Providence and continues southeast to Bristol along the shoreline of Narragansett Bay.
 
-Why: The path is part of the East Coast Greenway, which is a 3,000-mile system of trails connecting the Canada-US border in Maine to Key West.
+Why: The path is part of the East Coast Greenway, which connects the Canada-US border in Maine to Key West.
 
 ## Cumberland Trail (`tncumberlandtrail`) - matters has 76 characters (the place check needs 80 to 520)
 

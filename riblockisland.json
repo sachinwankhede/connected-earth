@@ -1,0 +1,22 @@
+{
+ "story": "Block Island is an island of the Outer Lands coastal archipelago located in Rhode Island, USA. About 40 percent of the island is set aside for conservation. Much of the northwestern tip of the island is an undeveloped natural area and resting stop for birds.",
+ "matters": "The island serves as a resting stop for birds along the Atlantic flyway. The Nature Conservancy includes Block Island on its list of The Last Great Places.",
+ "article": "Block Island",
+ "id": "riblockisland",
+ "name": "Block Island",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4968,
+  "candidatesTokenCount": 97,
+  "totalTokenCount": 5065,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4968
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T20:13:31+00:00"
+}

@@ -1,5 +1,23 @@
 # REVIEW-56.md
 
+## Woods Bay State Park (`scwoodsbay`)
+
+**Story** (40 words): Woods Bay State Park is located near the town of Olanta in Florence County, South Carolina. The state park contains some of the last remaining large Carolina Bays, which are relict thermokarst lakes that formed several thousands of years ago.
+
+**Why it matters** (23 words): The park contains a boardwalk through a cypress-tupelo swamp. Activities available at the park include picnicking, fishing, hiking, bird watching, geocaching, and canoeing.
+
+## Custer State Park (`sdcuster`)
+
+**Story** (51 words): Custer State Park is a South Dakota State Park and wildlife reserve in the Black Hills of the United States. Located in Custer County, the park is South Dakota's first and largest state park, covering an area of over 71,000 acres of varied terrain including rolling prairie grasslands and rugged mountains.
+
+**Why it matters** (34 words): Thirty-six bison were bought in 1914 to begin a herd, creating one of the earliest public efforts to preserve the species. Those animals became the foundation for many modern bison herds across the USA.
+
+## Hartford Beach State Park (`sdhartfordbeach`)
+
+**Story** (45 words): Hartford Beach State Park is a South Dakota state park located on Big Stone Lake in Roberts County, South Dakota in the United States. Established in 1945, the state park was originally purchased in March of 1944 and described as being for a game refuge.
+
+**Why it matters** (25 words): Before the park was created, Big Stone Lake had been a popular recreational area where people could catch boats to other locations on the lake.
+
 ## Serengeti (`serengeti`)
 
 **Story** (45 words): The Serengeti spans the Mara and Arusha Regions of Tanzania and extends to southwestern Kenya. Over 1.5 million wildebeest, along with zebras and gazelles, make the largest annual animal migration in the world across the region. Lions, hyenas, leopards and crocodiles live off those herds.
@@ -36,6 +54,12 @@
 
 **Why it matters** (16 words): The park was named for the Chickasaw Indians who once inhabited West Tennessee and Northern Mississippi.
 
+## Cumberland Trail (`tncumberlandtrail`)
+
+**Story** (51 words): The Justin P. Wilson Cumberland Trail State Park is a hiking trail and state park following a line of ridges and gorges along the eastern escarpment of the Cumberland Plateau and Cumberland Mountains in Tennessee. The Cumberland Trail became Tennessee's 53rd state park in 1998 and the state's only linear park.
+
+**Why it matters** (26 words): The trail is designed and built to minimize the potential environmental impact on sensitive wildlife habitat, unique aquatic or terrestrial habitats, or endangered and threatened species.
+
 ## Edgar Evins State Park (`tnedgarevins`)
 
 **Story** (30 words): Edgar Evins State Park is a state park in DeKalb County, Tennessee, in the southeastern United States. The park consists of 6,300 acres along the shores of Center Hill Lake.
@@ -65,28 +89,4 @@
 **Story** (45 words): Long Hunter State Park is a state park located in Davidson County and Rutherford County, Tennessee, in the southeastern United States. It consists of approximately 2,600 acres and is mostly situated along the eastern shores of Percy Priest Lake. The park officially opened in 1978.
 
 **Why it matters** (39 words): Native Americans were hunting in the Stones River Basin as early as 12,000 years ago, as evidenced by flint tools found on the grounds of Long Hunter State Park. The park also manages Sellars Farm, a state archaeological area.
-
-## Montgomery Bell State Park (`tnmontgomerybell`)
-
-**Story** (30 words): Montgomery Bell State Park is a Tennessee state park in Burns, Tennessee, United States. The park covers 3,782 acres and is known as the birthplace of the Cumberland Presbyterian Church.
-
-**Why it matters** (25 words): The entire course is heavily wooded and features an abundance of wildlife. Common game fish in the lakes include crappie, channel catfish, bluegill and shellcracker.
-
-## Nathan Bedford Forrest State Park (`tnnathanbedfordfor`)
-
-**Story** (49 words): Nathan Bedford Forrest State Park is a state park situated on the western shore of the Kentucky Lake impoundment of the Tennessee River in Benton County, Tennessee. Established in 1929, the park consists of 2,587 acres. It encompasses part of the operational area of the 1864 Battle of Johnsonville.
-
-**Why it matters** (30 words): The park includes Pilot Knob, which is one of the highest points in West Tennessee. It also features the Tennessee River Folklife Center, interpreting life in the lower Tennessee Valley.
-
-## Norris Dam State Park (`tnnorrisdam`)
-
-**Story** (45 words): Norris Dam State Park consists of 4,038 acres in Anderson County and Campbell County, Tennessee, in the southeastern United States. The park is situated along the shores of Norris Lake, an impoundment of the Clinch River created by the completion of Norris Dam in 1936.
-
-**Why it matters** (31 words): Most of the park is coated by an Appalachian oak-pine forest within the Appalachian Ridge-and-Valley Range. Other protected areas nearby include Chuck Swan State Forest and Cove Creek Wildlife Management Area.
-
-## Panther Creek State Park (`tnpanthercreek`)
-
-**Story** (31 words): Panther Creek State Park is a state park in Morristown, Tennessee, United States. It has an area of approximately 1,444 acres and is located prominently on the shore of Cherokee Lake.
-
-**Why it matters** (16 words): The park offers a variety of recreational activities and features over 30 miles of hiking trails.
 

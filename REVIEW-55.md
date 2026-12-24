@@ -1,5 +1,23 @@
 # REVIEW-55.md
 
+## Edisto Beach State Park (`scedistobeach`)
+
+**Story** (52 words): Edisto Beach State Park is located on the coast of South Carolina, on Edisto Island. It was created in 1935 on land donated by the Edisto Company and developed by the Civilian Conservation Corps. The park features South Carolina's longest system of handicapped-accessible hiking and biking trails winding through a maritime forest.
+
+**Why it matters** (35 words): The park includes an exhibit teaching visitors about the ACE Basin estuarine reserve through interactive displays. Its trails also lead to important historical sites such as a Native American shell midden dated to 2000 BC.
+
+## Hamilton Branch State Park (`schamiltonbranch`)
+
+**Story** (41 words): Hamilton Branch State Park is located near the town of Plum Branch in McCormick County, South Carolina, USA. It sits on a 731-acre peninsula in Lake Strom Thurmond. The park became part of the South Carolina State Park Service in 1972.
+
+**Why it matters** (24 words): A short bike trail provides access to the Steven's Creek Bike Trail. The park is a popular spot for geocaching, fishing and bird watching.
+
+## Hickory Knob State Resort Park (`schickoryknobstate`)
+
+**Story** (40 words): Hickory Knob State Resort Park is a state park located on the shores of Lake Strom Thurmond near the town of McCormick in McCormick County, South Carolina. It is the only resort park in the South Carolina State Park system.
+
+**Why it matters** (25 words): The park features the Guillebeau House, which was listed on the National Register of Historic Places in 1973 and moved to the park about 1983.
+
 ## Hunting Island State Park (`schuntingisland`)
 
 **Story** (56 words): Hunting Island State Park is a 5,000-acre secluded semitropical barrier island located in South Carolina, United States, and has been classified as a state park since 1935. It is known for its natural environment, a dense maritime forest, and a 19th-century lighthouse. The island is home to wildlife including loggerhead turtles, deer, alligators, raccoons, and herons.
@@ -71,22 +89,4 @@
 **Story** (38 words): Waccamaw National Wildlife Refuge is located in South Carolina, USA, and contains lands adjacent to the Pee Dee River, the Little Pee Dee River, and the Waccamaw River near their confluence. Established in 1997, it covers 22,931 acres.
 
 **Why it matters** (24 words): It preserves valuable undeveloped coastal wetland and adjacent uplands that provide habitats for wildlife. Among the species protected there is the endangered red-cockaded woodpecker.
-
-## Woods Bay State Park (`scwoodsbay`)
-
-**Story** (40 words): Woods Bay State Park is located near the town of Olanta in Florence County, South Carolina. The state park contains some of the last remaining large Carolina Bays, which are relict thermokarst lakes that formed several thousands of years ago.
-
-**Why it matters** (23 words): The park contains a boardwalk through a cypress-tupelo swamp. Activities available at the park include picnicking, fishing, hiking, bird watching, geocaching, and canoeing.
-
-## Custer State Park (`sdcuster`)
-
-**Story** (51 words): Custer State Park is a South Dakota State Park and wildlife reserve in the Black Hills of the United States. Located in Custer County, the park is South Dakota's first and largest state park, covering an area of over 71,000 acres of varied terrain including rolling prairie grasslands and rugged mountains.
-
-**Why it matters** (34 words): Thirty-six bison were bought in 1914 to begin a herd, creating one of the earliest public efforts to preserve the species. Those animals became the foundation for many modern bison herds across the USA.
-
-## Hartford Beach State Park (`sdhartfordbeach`)
-
-**Story** (45 words): Hartford Beach State Park is a South Dakota state park located on Big Stone Lake in Roberts County, South Dakota in the United States. Established in 1945, the state park was originally purchased in March of 1944 and described as being for a game refuge.
-
-**Why it matters** (25 words): Before the park was created, Big Stone Lake had been a popular recreational area where people could catch boats to other locations on the lake.
 

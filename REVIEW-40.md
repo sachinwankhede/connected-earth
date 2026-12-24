@@ -38,9 +38,9 @@
 
 ## Beaver Lake State Park (`ndbeaverlake`)
 
-**Story** (49 words): Beaver Lake State Park is located in Logan County, North Dakota, about equidistant from Napoleon and Wishek. The state park occupies 273 acres of land on the western shore of 968-acre Beaver Lake. It began through the encouragement of local residents who met in 1929 to honor early settlers.
+**Story** (41 words): Beaver Lake State Park is a public recreation area located in Logan County, North Dakota. The state park occupies 273 acres of land on the western shore of 968-acre Beaver Lake. Dedication ceremonies for the park took place in July 1932.
 
-**Why it matters** (22 words): The park honors the early settlers who lived on the shores of Beaver Lake. Its dedication ceremonies took place in July 1932.
+**Why it matters** (17 words): The park was created to honor the early settlers who lived on the shores of Beaver Lake.
 
 ## Cross Ranch State Park (`ndcrossranch`)
 
@@ -50,9 +50,9 @@
 
 ## Fort Abraham Lincoln State Park (`ndfortabrahamlinco`)
 
-**Story** (38 words): Fort Abraham Lincoln State Park is a North Dakota state park located 7 miles south of Mandan, United States. The park is home to the replica Mandan On-A-Slant Indian Village and reconstructed military buildings including the Custer House.
+**Story** (36 words): Fort Abraham Lincoln State Park is located in North Dakota, United States, 7 miles south of Mandan. The park is home to the replica Mandan On-A-Slant Indian Village and reconstructed military buildings including the Custer House.
 
-**Why it matters** (23 words): President Theodore Roosevelt signed the deed to the original fort's land over to the state as Fort Abraham Lincoln State Park in 1907.
+**Why it matters** (32 words): The park preserves the heritage and historic perspectives of Fort Lincoln and the Mandan Indian tribe, which established a village at the confluence of the Missouri and Heart Rivers in about 1575.
 
 ## Fort Ransom State Park (`ndfortransom`)
 

@@ -1,25 +1,25 @@
 {
  "verdict": "ok",
  "problems": [],
- "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for a children's nature atlas.",
+ "reason": "The texts accurately reflect the information provided in the source text and are written in an appropriate tone for a general audience.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Fort Robinson State Park is located in the Pine Ridge region of northwest Nebraska. It covers 22,000 acres and includes a former U.S. Army fort that now serves as a public recreation and historic preservation area.",
- "matters": "The park preserves historic sites and buildings from its time as a military fort, a remount depot, and a base that played a major role in the Sioux Wars.",
+ "story": "Fort Robinson State Park is located in the Pine Ridge region of northwest Nebraska. It is a 22,000-acre public recreation and historic preservation area established in 1956. The park features historic buildings and is home to the Fort Robinson Museum and the Trailside Museum of Natural History.",
+ "matters": "The fort was a base of US military forces and played a major role in the Sioux Wars from 1876 to 1890, and was declared a National Historic Landmark in 1960.",
  "id": "nefortrobinson",
  "name": "Fort Robinson State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 4297,
-  "candidatesTokenCount": 50,
-  "totalTokenCount": 4347,
+  "promptTokenCount": 4333,
+  "candidatesTokenCount": 39,
+  "totalTokenCount": 4372,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 4297
+    "tokenCount": 4333
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T19:09:04+00:00"
+ "at": "2026-12-24T20:17:12+00:00"
 }

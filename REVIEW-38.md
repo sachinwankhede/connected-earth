@@ -80,9 +80,9 @@
 
 ## Smith River State Park (`mtsmithriver`)
 
-**Story** (48 words): Smith River State Park is a protected river corridor in the United States state of Montana. The Smith River is a 110-mile long river that passes between the Big Belt Mountains and Little Belt Mountains. The park consists of the state-owned Smith River, boat camps, and access points.
+**Story** (50 words): Smith River State Park is a protected river corridor and virtual park located in Montana, in the United States. The site consists of the state-owned Smith River and spans a length of 58.9 miles. It features spectacular mountain scenery and passes between the Big Belt Mountains and Little Belt Mountains.
 
-**Why it matters** (24 words): The Smith River is the only river in the state of Montana where a permit is required to boat or float on the river.
+**Why it matters** (34 words): The park shelters a wild trout fishery and various native species, including the American black bear, coyote, and mule deer. The Smith River is a navigable waterway where water and riverbed are state property.
 
 ## Bushy Lake State Natural Area (`ncbushylake`)
 

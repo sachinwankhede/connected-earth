@@ -48,6 +48,12 @@
 
 **Why it matters** (19 words): The park lies immediately adjacent to Gouldsboro State Park, Pennsylvania State Game Lands 312, and State Game Land 127.
 
+## Pacific Northwest Rainforest (`pnwrainforest`)
+
+**Story** (38 words): The Pacific Northwest Rainforest is located on the Olympic Peninsula in Washington, USA. The forest is protected from commercial exploitation within Olympic National Park. It is home to wildlife including the Roosevelt elk and the northern spotted owl.
+
+**Why it matters** (20 words): The park provides habitat and permanent protection for herds of native Roosevelt elk and other wildlife indigenous to the area.
+
 ## Missouri Tallgrass Prairie (`prairie`)
 
 **Story** (25 words): Missouri Tallgrass Prairie is located in Missouri, USA, at coordinates 37.5, -94.6. This grassland supports species such as bluestem, bison, deer, and the greater prairie-chicken.
@@ -60,6 +66,18 @@
 
 **Why it matters** (20 words): The state park features a scenic shoreline that offers hiking, picnicking, and saltwater fishing, and seasonal nature programs are offered.
 
+## Blackstone River (`riblackstoneriver`)
+
+**Story** (48 words): The Blackstone River in the United States flows through Massachusetts and Rhode Island. It is 48 mi (77 km) long and drains into the Seekonk River at Pawtucket, Rhode Island. The river has a long history of industrial use and was designated an American Heritage River in 1998.
+
+**Why it matters** (28 words): Industrial activities and wastewater discharges have caused significant pollution in the river. Cleanup efforts and the federal Clean Water Act provide a framework for protecting its water quality.
+
+## Block Island (`riblockisland`)
+
+**Story** (45 words): Block Island is an island of the Outer Lands coastal archipelago located in Rhode Island, USA. About 40 percent of the island is set aside for conservation. Much of the northwestern tip of the island is an undeveloped natural area and resting stop for birds.
+
+**Why it matters** (27 words): The island serves as a resting stop for birds along the Atlantic flyway. The Nature Conservancy includes Block Island on its list of The Last Great Places.
+
 ## Brenton Point State Park (`ribrentonpoint`)
 
 **Story** (53 words): Brenton Point State Park offers wide vistas of the Atlantic Ocean where it meets Narragansett Bay in Newport, Rhode Island. Occupying 89 acres at the southwestern tip of Aquidneck Island, the public recreation area was dedicated as a state park in 1974. Visitors can enjoy hiking paths and the annual Newport Kite Festival.
@@ -71,22 +89,4 @@
 **Story** (44 words): Burlingame State Park is a public recreation area located in the town of Charlestown, Rhode Island. Covering 3,100 acres, it features Watchaug Pond and opened as a campground in 1934. Mammals observed at the park include deer, rabbits, muskrat, mink, foxes, otters, and weasels.
 
 **Why it matters** (29 words): Up to 80 bird species nest in the park, and many more pass through during migration season. The campground's area abuts the Burlingame Management Area and Kimball Wildlife Sanctuary.
-
-## East Beach (`rieastbeach`)
-
-**Story** (39 words): East Beach or East State Beach is a seaside public recreation area on Quonochontaug Neck in the town of Charlestown, Rhode Island, United States. Established as East Beach State Park in 1967, the area encompasses three miles of oceanfront.
-
-**Why it matters** (25 words): The state beach abuts Ninigret National Wildlife Refuge and the state began setting up this natural reserve in a major way by acquiring additional parcels.
-
-## Fisherman's (`rifishermans`)
-
-**Story** (45 words): Marconi, formerly called Fisherman's, is located in Marin County, California, United States. It sits on the northeast shore of Tomales Bay at an elevation of about 70 feet above sea level. An old Native American settlement called Fisherman's once shipped seafood from here via railroad.
-
-**Why it matters** (40 words): In 1913, the Marconi Wireless Company bought this site to establish a transpacific wireless telegraph station. The California State Parks system took over the site in the 1980s and now operates it as the Marconi Conference Center State Historic Park.
-
-## John L. Curran Fishing Area (`rijohnlcurranfishi`)
-
-**Story** (27 words): John L. Curran Fishing Area is located in Rhode Island, USA. Species such as the Monarch butterfly, Song Sparrow, and American Robin are recorded near the location.
-
-**Why it matters** (19 words): The area supports various species occurrences including the Monarch butterfly, which eats plants like Common Milkweed and White Clover.
 

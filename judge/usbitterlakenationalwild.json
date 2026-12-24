@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, supported by the source, and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Bitter Lake National Wildlife Refuge is located in central Chaves County, New Mexico, United States, a few miles northeast of the city of Roswell. Established in 1937, it spans two separate sections on the banks of the Pecos River and hosts over 90 species of dragonflies and damselflies.",
+ "matters": "Where the Chihuahuan Desert meets the Southern Plains, Bitter Lake is one of the most biologically significant wetland areas of the Pecos River basin and was listed as a National Natural Landmark in 1980.",
+ "id": "usbitterlakenationalwild",
+ "name": "Bitter Lake National Wildlife Refuge",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3094,
+  "candidatesTokenCount": 43,
+  "totalTokenCount": 3137,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3094
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T20:20:14+00:00"
+}

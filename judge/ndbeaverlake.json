@@ -3,23 +3,23 @@
  "problems": [],
  "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Beaver Lake State Park is located in Logan County, North Dakota, about equidistant from Napoleon and Wishek. The state park occupies 273 acres of land on the western shore of 968-acre Beaver Lake. It began through the encouragement of local residents who met in 1929 to honor early settlers.",
- "matters": "The park honors the early settlers who lived on the shores of Beaver Lake. Its dedication ceremonies took place in July 1932.",
+ "story": "Beaver Lake State Park is a public recreation area located in Logan County, North Dakota. The state park occupies 273 acres of land on the western shore of 968-acre Beaver Lake. Dedication ceremonies for the park took place in July 1932.",
+ "matters": "The park was created to honor the early settlers who lived on the shores of Beaver Lake.",
  "id": "ndbeaverlake",
  "name": "Beaver Lake State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 2861,
-  "candidatesTokenCount": 46,
-  "totalTokenCount": 2907,
+  "promptTokenCount": 2851,
+  "candidatesTokenCount": 38,
+  "totalTokenCount": 2889,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 2861
+    "tokenCount": 2851
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T19:08:32+00:00"
+ "at": "2026-12-24T20:16:40+00:00"
 }

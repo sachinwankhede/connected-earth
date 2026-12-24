@@ -1,5 +1,53 @@
 # REVIEW-81.md
 
+## North Bend State Park (`wvnorthbend`)
+
+**Story** (58 words): North Bend State Park sits on 2,459 acres along the North Fork of the Hughes River in Ritchie County near Harrisville, West Virginia. The park is named after the sharp bend in the river that formed three sides of the original park boundary, and it includes a 72-mile hiking and biking corridor called the North Bend Rail Trail.
+
+**Why it matters** (26 words): A new 305 acre lake was recently added to the park, which also features a handicapped fishing pier and an Extra Mile Trail suitable for wheelchairs.
+
+## Pipestem Resort State Park (`wvpipestemresort`)
+
+**Story** (38 words): Pipestem Resort State Park is a 4,050-acre state park located in southern West Virginia, on the border between Mercer and Summers counties. It sits in the gorge of the Bluestone River and officially opened on Memorial Day 1970.
+
+**Why it matters** (17 words): The park features a nature center with displays of native plants and animals that offers nature programs.
+
+## Stonewall Resort State Park (`wvstonewallresort`)
+
+**Story** (57 words): Stonewall Jackson Lake State Park is a state park along the shores of Stonewall Jackson Lake in the U.S. state of West Virginia. The original park was completed in 1990 and consisted of a campground, marina, multi-purpose building, and park offices. For marketing purposes, the resort is referred to as Stonewall Resort and Stonewall Resort State Park.
+
+**Why it matters** (19 words): The park provides fishing and boating in Stonewall Jackson Lake, which is an impoundment on the West Fork River.
+
+## Tygart Lake State Park (`wvtygartlake`)
+
+**Story** (33 words): Tygart Lake State Park sits on 391 acres along the shores of Tygart Lake in Taylor County near Grafton, West Virginia, United States. Visitors can enjoy hiking trails, boating, fishing, swimming, and camping.
+
+**Why it matters** (19 words): The park provides a natural habitat for various recorded local species including white-tailed deer, sugar maple, and white oak.
+
+## Watoga State Park (`wvwatoga`)
+
+**Story** (39 words): Watoga State Park is the largest of West Virginia's state parks, covering slightly over 10,100 acres near Seebert in Pocahontas County. Its name comes from the Cherokee word for starry waters, and it first opened on July 1, 1937.
+
+**Why it matters** (27 words): The park is home to one of the darkest night skies of all of West Virginia State Parks and contains the 400-acre Fred E. Brooks Memorial Arboretum.
+
+## Bear River State Park (`wybearriver`)
+
+**Story** (43 words): Bear River State Park is a public recreation area straddling the Bear River on the east side of the city of Evanston, Wyoming. Established in 1991, the 324-acre state park offers wildlife viewing that includes a small herd of captive bison and elk.
+
+**Why it matters** (27 words): The state park is at the eastern terminus of the Bear River Greenway, a trail system developed by the city that connects the park with downtown Evanston.
+
+## Boysen State Park (`wyboysen`)
+
+**Story** (35 words): Boysen State Park covers more than 35,000 acres in Wyoming, USA, surrounding the Boysen Reservoir in Fremont County. Established in 1956, the public recreation area sits at the south end of the Owl Creek Mountains.
+
+**Why it matters** (23 words): The park surrounds the Boysen Reservoir, which is an impoundment of the north-flowing Wind River at the mouth of the Wind River Canyon.
+
+## Buffalo Bill State Park (`wybuffalobill`)
+
+**Story** (50 words): Buffalo Bill State Park is a public recreation area in Wyoming, USA, surrounding the reservoir formed by the Buffalo Bill Dam on the Shoshone River. Established in 1957 and rebuilt in 1993, the park occupies the Shoshone Canyon portion of the Shoshone River in the Rocky Mountains of northwestern Wyoming.
+
+**Why it matters** (24 words): The park area is part of the Absaroka Range and supports various animal species including the bald eagle, Canada goose, and great blue heron.
+
 ## Curt Gowdy State Park (`wycurtgowdy`)
 
 **Story** (36 words): Curt Gowdy State Park is a public recreation area covering 3,395 acres in Wyoming, United States, established in 1971. The terrain consists of rolling hills and sharp granite outcroppings in the foothills of the Laramie Mountains.
@@ -41,52 +89,4 @@
 **Story** (31 words): Hawk Springs State Recreation Area is a public recreation area on Hawk Springs Reservoir in Goshen County, Wyoming. The state park occupies fifty-nine acres of land on the reservoir's western shore.
 
 **Why it matters** (26 words): The reservoir is home to a great blue heron rookery, accessible by boat. Other area waterfowl include blue-winged and green-winged teals, gadwalls, wood ducks, and pintails.
-
-## Hot Springs State Park (`wyhotsprings`)
-
-**Story** (50 words): Hot Springs State Park is a public recreation area in Thermopolis, Wyoming, known for its hot springs. A small herd of bison was established in 1916 and maintained at 15 animals. The park features a suspension foot bridge across the Big Horn River and terraces made of naturally forming travertine.
-
-**Why it matters** (30 words): Designated as the State Bison Herd, the bison are maintained according to the carrying capacity of the pasture. The petroglyph site at Legend Rock is also part of the park.
-
-## Independence Rock (`wyindependencerock`)
-
-**Story** (52 words): Independence Rock is a large granite rock approximately 130 feet high, 1,900 feet long, and 850 feet wide, located in southwestern Natrona County, Wyoming, United States. It is an isolated peak at the southeast end of the Granite Mountains in the high plateau region of central Wyoming, adjacent to the Sweetwater River.
-
-**Why it matters** (27 words): During the middle of the 19th century, it formed a prominent and well-known landmark on the Oregon, Mormon, and California emigrant trails where travelers carved their names.
-
-## Keyhole Reservoir State Park (`wykeyholereservoir`)
-
-**Story** (40 words): Keyhole State Park is a public recreation area surrounding Keyhole Reservoir, located ten miles northeast of Moorcroft in Crook County, Wyoming. Completed in 1952, the reservoir was formed by the Keyhole Dam project of the United States Bureau of Reclamation.
-
-**Why it matters** (32 words): The reservoir provides storage for fish and wildlife conservation, irrigation, flood control, and recreation. Its waters are allocated by compact to go ninety percent to South Dakota and ten percent to Wyoming.
-
-## Names Hill (`wynameshill`)
-
-**Story** (47 words): Names Hill is a bluff located on the bank of the Green River in the U.S. state of Wyoming. Travelers on the Oregon and California trails carved their names into the rock. The site was listed on the National Register of Historic Places on April 16, 1969.
-
-**Why it matters** (21 words): It is one of three notable recording areas along the emigrant trails in Wyoming along with Register Cliff and Independence Rock.
-
-## Sinks Canyon State Park (`wysinkscanyon`)
-
-**Story** (42 words): Sinks Canyon State Park is located in Wyoming, USA, in the Wind River Range. It features a river flowing into an underground limestone cavern called the Sinks and emerging at the Rise. Wildlife in the area includes mule deer and prairie rattlesnakes.
-
-**Why it matters** (38 words): Large portions of the canyon were purchased by the state to be set aside as a wildlife habitat and to protect the fishery. Above the canyon there are several lakes and other recreational areas offering access to trails.
-
-## South Pass City / Edness K Wilkins (`wysouthpasscityedn`)
-
-**Story** (30 words): South Pass City / Edness K Wilkins is located in Wyoming, USA. It is home to many species such as the pronghorn, mule deer, white-tailed deer, and the black-capped chickadee.
-
-**Why it matters** (23 words): The area supports various animals and plants like fringed-sage and fragrant sumac, which form part of local feeding links recorded in the region.
-
-## Trail End (`wytrailend`)
-
-**Story** (46 words): Trail End is a historic home located in Sheridan, Wyoming. Built from 1908 to 1913, the 13,748 square foot house is one of the few examples of Flemish Revival architecture in Wyoming. It was built and inhabited by Wyoming governor and U.S. Senator John B. Kendrick.
-
-**Why it matters** (25 words): The Sheridan County Historical Society purchased Trail End in 1969, saving it from threatened destruction and opening it to the public as a community museum.
-
-## Band-e Amir National Park (`xafghan`)
-
-**Story** (37 words): Band-e Amir National Park is located in the central Bamyan Province of Afghanistan. Established on 22 May 2009, it protects a chain of six intensely blue lakes created by natural travertine dams high in the Hindu Kush.
-
-**Why it matters** (24 words): The park provides a pristine landscape and habitat for over 170 bird species, including populations of Himalayan snowcocks within its designated Important Bird Area.
 

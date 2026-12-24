@@ -1,5 +1,23 @@
 # REVIEW-54.md
 
+## East Beach (`rieastbeach`)
+
+**Story** (39 words): East Beach or East State Beach is a seaside public recreation area on Quonochontaug Neck in the town of Charlestown, Rhode Island, United States. Established as East Beach State Park in 1967, the area encompasses three miles of oceanfront.
+
+**Why it matters** (25 words): The state beach abuts Ninigret National Wildlife Refuge and the state began setting up this natural reserve in a major way by acquiring additional parcels.
+
+## Fisherman's (`rifishermans`)
+
+**Story** (50 words): Marconi, formerly called Fisherman's, is an unincorporated community located on the northeast shore of Tomales Bay in Marin County, California, United States. In 1913, the Marconi Wireless Company bought this site, which was later taken over by the federal government and then the California State Parks system in the 1980s.
+
+**Why it matters** (29 words): The site is operated as the Marconi Conference Center State Historic Park. The inhabitants of an old Native American settlement called Fisherman's once shipped seafood from here via railroad.
+
+## John L. Curran Fishing Area (`rijohnlcurranfishi`)
+
+**Story** (27 words): John L. Curran Fishing Area is located in Rhode Island, USA. Species such as the Monarch butterfly, Song Sparrow, and American Robin are recorded near the location.
+
+**Why it matters** (19 words): The area supports various species occurrences including the Monarch butterfly, which eats plants like Common Milkweed and White Clover.
+
 ## Misquamicut State Beach (`rimisquamicutstate`)
 
 **Story** (56 words): Misquamicut State Beach is a seaside public recreation area in the town of Westerly, Rhode Island. The state beach covers 51 acres and is 2 miles long, occupying a portion of a barrier island that separates Winnapaug Pond from the Atlantic Ocean. Following hurricane damage, condemnation proceedings culminated in the creation of the beach in 1959.
@@ -71,22 +89,4 @@
 **Story** (53 words): Croft State Park is a state park in Spartanburg County, South Carolina, located on land used during World War II as Camp Croft. The land was farmed from the late 18th century before the government sold 7,000 of its 19,000 acres to the state for use as a park that opened in 1949.
 
 **Why it matters** (30 words): The park provides a home for various wildlife species including the white-tailed deer, Northern cardinal, and Eastern gray squirrel. Visitors can fish on two lakes, including the 165-acre Lake Craig.
-
-## Edisto Beach State Park (`scedistobeach`)
-
-**Story** (52 words): Edisto Beach State Park is located on the coast of South Carolina, on Edisto Island. It was created in 1935 on land donated by the Edisto Company and developed by the Civilian Conservation Corps. The park features South Carolina's longest system of handicapped-accessible hiking and biking trails winding through a maritime forest.
-
-**Why it matters** (35 words): The park includes an exhibit teaching visitors about the ACE Basin estuarine reserve through interactive displays. Its trails also lead to important historical sites such as a Native American shell midden dated to 2000 BC.
-
-## Hamilton Branch State Park (`schamiltonbranch`)
-
-**Story** (41 words): Hamilton Branch State Park is located near the town of Plum Branch in McCormick County, South Carolina, USA. It sits on a 731-acre peninsula in Lake Strom Thurmond. The park became part of the South Carolina State Park Service in 1972.
-
-**Why it matters** (24 words): A short bike trail provides access to the Steven's Creek Bike Trail. The park is a popular spot for geocaching, fishing and bird watching.
-
-## Hickory Knob State Resort Park (`schickoryknobstate`)
-
-**Story** (40 words): Hickory Knob State Resort Park is a state park located on the shores of Lake Strom Thurmond near the town of McCormick in McCormick County, South Carolina. It is the only resort park in the South Carolina State Park system.
-
-**Why it matters** (25 words): The park features the Guillebeau House, which was listed on the National Register of Historic Places in 1973 and moved to the park about 1983.
 

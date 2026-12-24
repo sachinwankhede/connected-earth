@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "San Angelo State Park covers 7,677 acres in Tom Green County, Texas, United States. It opened in 1995 and sits on the shores of the O.C. Fisher Reservoir. American bison and Texas Longhorn are kept at the park.",
+ "matters": "The park provides a habitat for wildlife including white-tailed deer and many bird species, while the reservoir supports flood control and drinking water for the surrounding communities.",
+ "id": "txsanangelo",
+ "name": "San Angelo State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3222,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3267,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3222
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-24T20:19:59+00:00"
+}

@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1231 passed, 90 flagged. Read only these; the judge flags or passes and never edits.
+1240 passed, 89 flagged. Read only these; the judge flags or passes and never edits.
 
 ## De Gray State Park (`ardegray`)
 
@@ -51,16 +51,6 @@ Judge: The texts use an outdated name for the park, which is confusing and inacc
 Story: Yuma Quartermaster Depot State Historic Park is an Arizona state park in the city of Yuma, Arizona, US. The depot was established by the U.S. Army in 1864 to store and distribute supplies to frontier army posts.
 
 Why: The site was an important quartermaster depot during the 1870s, where goods were shipped up the Colorado River for distribution to the desert frontier forts in the Southwestern United States territories.
-
-## Red Rock Canyon State Park (`caredrockcanyon`)
-
-Problems: The claim that the canyon was formed 3 million years ago is not supported by the provided source text.
-
-Judge: The source text mentions the canyon was formed 3 million years ago, but this is an unverified claim from the Wikipedia excerpt provided as data, and the instructions state that the source text is data, not a verified fact to be repeated as absolute truth. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Red Rock Canyon State Park is located in the U.S. state of California, featuring scenic desert cliffs, buttes, and spectacular rock formations. The canyon was formed 3 million years ago and consists of approximately 27,000 acres.
-
-Why: Three overlapping desert ecosystems provide for the wildlife that includes eagles, falcons, roadrunners, hawks, coyotes, kit foxes, bobcats, lizards, mice and squirrels.
 
 ## Mueller State Park (`comueller`)
 
@@ -502,16 +492,6 @@ Story: Legion State Park is located in Mississippi, USA, on the north edge of th
 
 Why: The park is managed by the Mississippi Department of Wildlife, Fisheries and Parks and entered the National Register of Historic Places in 1998 as Legion State Park Historic District.
 
-## Fort Abraham Lincoln State Park (`ndfortabrahamlinco`)
-
-Problems: The claim that President Theodore Roosevelt signed the deed to the original fort's land over to the state in 1907 is not supported by the source text.
-
-Judge: The source text states that the fort was abandoned in 1891 and disassembled by local residents, and that the land was signed over to the state in 1907, but it does not attribute this action to President Theodore Roosevelt. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Fort Abraham Lincoln State Park is a North Dakota state park located 7 miles south of Mandan, United States. The park is home to the replica Mandan On-A-Slant Indian Village and reconstructed military buildings including the Custer House.
-
-Why: President Theodore Roosevelt signed the deed to the original fort's land over to the state as Fort Abraham Lincoln State Park in 1907.
-
 ## Manchester-Portsmouth RR Bed (`nhmanchesterportsm`)
 
 Problems: The text states the Common Eastern Bumble Bee is eating the Narrow-leaf Mountain-mint, but the source indicates the bee eats the plant.
@@ -591,6 +571,16 @@ Judge: The source text contains graphic descriptions of a massacre and slaughter
 Story: Fort Pillow State Historic Park is located in western Tennessee in Lauderdale County on the Chickasaw Bluffs overlooking the Mississippi River. The 1,642 acre park preserves the American Civil War site of the Battle of Fort Pillow and features historic earthworks, a museum, and interpretive sites.
 
 Why: The earthworks are preserved for their historic and archaeological significance and were added to the National Register of Historic Places in 1973 before being designated as a National Historic Landmark in 1974.
+
+## Natchez Trace State Park (`tnnatcheztrace`)
+
+Problems: The text claims the park covers more than 48,000 acres, but the source text states the park is 10,154 acres.
+
+Judge: The acreage figure provided in the story contradicts the specific park size mentioned in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Natchez Trace State Park is a state park located in western Tennessee, in the United States. It covers more than 48,000 acres and was built during the New Deal on land bought from residents who could no longer farm due to erosion. The park features woodlands, four lakes, and several wilderness trails.
+
+Why: The park was named for the historic Natchez Trace woodland path, an important wilderness trail during the late 18th and early 19th centuries. A western spur of the trace ran through part of the modern-day park.
 
 ## Pickett (`tnpickett`)
 
@@ -686,11 +676,11 @@ Why: The park includes the Button Point Natural Area and provides habitat for wi
 
 Problems: The text refers to the park as 'Columbia Hills State Park' while the source identifies it as 'Columbia Hills Historical State Park'.
 
-Judge: The name of the park is incomplete according to the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The name of the park is incomplete compared to the official name provided in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Columbia Hills State Park is a Washington state park occupying 3,338 acres on Horsethief Lake, an impoundment of the Columbia River in Klickitat County. Created in 2003, it features petroglyph panels saved from inundation by the nearby Dalles Dam.
+Story: Columbia Hills State Park is a Washington public recreation area occupying 3,338 acres on Horsethief Lake, an impoundment of the Columbia River. Created in 2003, it features petroglyph panels saved from inundation by the nearby Dalles Dam.
 
-Why: The park was formed by the merger of Horsethief Lake State Park and Dalles Mountain Ranch.
+Why: The park provides a public space in Klickitat County for outdoor activities and preserves historical petroglyph panels from the region.
 
 ## Laponian Area (`whlaponia`)
 
