@@ -575,6 +575,18 @@
 "expiresAt": "2026-12-23T14:06:30.294170+00:00",
 "status": "wrong"
 },
+"xluxembourg": {
+"attempts": 7,
+"checkedAt": "2026-12-23T12:06:30.294170+00:00",
+"expiresAt": "2026-12-28T20:06:30.294170+00:00",
+"inputs": {
+"lat": 49.9,
+"lon": 5.9,
+"name": "Müllerthal and Upper Sûre forests",
+"title": "Upper Sûre Lake"
+},
+"status": "none"
+},
 "xmoldova": {
 "attempts": 8,
 "checkedAt": "2026-12-24T20:16:53.702821+00:00",
