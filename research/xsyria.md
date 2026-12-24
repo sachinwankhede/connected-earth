@@ -1,6 +1,6 @@
 # Research file: Syrian Steppe and Palmyra (xsyria)
 
-Retrieved 2026-11-13. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Syria. Coordinates 34.5, 38.3. Kind: Desert.
@@ -12,14 +12,14 @@ Syria. Coordinates 34.5, 38.3. Kind: Desert.
 
 **Current notes on sources:** The species list comes from GBIF occurrence records inside a circle around the park, so it can include nearby areas. Feeding links come from GloBI records and the sources listed where they state them; others are general ecology and are illustrative.
 
-**Current sources:** Wikipedia: Syrian Desert <https://en.wikipedia.org/wiki/Syrian_Desert>; Wikipedia: Palmyra <https://en.wikipedia.org/wiki/Palmyra>; Wikipedia: Northern bald ibis <https://en.wikipedia.org/wiki/Northern_bald_ibis>; Wikipedia: Long-legged buzzard <https://en.wikipedia.org/wiki/Long-legged_buzzard>; Wikipedia: Artemisia herba-alba <https://en.wikipedia.org/wiki/Artemisia_herba-alba>; Wikipedia: Egyptian vulture <https://en.wikipedia.org/wiki/Egyptian_vulture>
+**Current sources:** Wikipedia: Northern bald ibis <https://en.wikipedia.org/wiki/Northern_bald_ibis>; Wikipedia: Syrian Desert <https://en.wikipedia.org/wiki/Syrian_Desert>; Wikipedia: Long-legged buzzard <https://en.wikipedia.org/wiki/Long-legged_buzzard>; Wikipedia: Artemisia herba-alba <https://en.wikipedia.org/wiki/Artemisia_herba-alba>; Wikipedia: Egyptian vulture <https://en.wikipedia.org/wiki/Egyptian_vulture>
 
-## 3. Species in the app (21)
-rain (winter rain), spring (oasis springs and wadi), soil (stony, salty soils), decomp (bacteria and fungi), artemisia (artemisia herba-alba), salsola (nitrosalsola vermiculata), stipa (stipa barbata), palm (phoenix dactylifera), Domestic sheep and goats (ovis aries), jird (meriones tristrami), squirrel (spermophilus xanthoprymnus), Pitted darkling beetle (adesmia cancellata), lark (galerida cristata), lizard (acanthodactylus boskianus), hedgehog (hemiechinus auritus), snake (dolichophis jugularis), ibis (geronticus eremita), kestrel (falco tinnunculus), owl (athene noctua), vulture (neophron percnopterus), buzzard (buteo rufinus)
+## 3. Species in the app (14)
+White wormwood (Artemisia herba-alba), Stipa barbata (Stipa barbata), Date palm (Phoenix dactylifera), Sheep (Ovis aries), Tristram's jird (Meriones tristrami), Asia Minor ground squirrel (Spermophilus xanthoprymnus), Crested lark (Galerida cristata), Bosc's fringe-toed lizard (Acanthodactylus boskianus), Long-eared hedgehog (Hemiechinus auritus), Large whip snake (Dolichophis jugularis), Northern bald ibis (Geronticus eremita), Common kestrel (Falco tinnunculus), Little owl (Athene noctua), Long-legged buzzard (Buteo rufinus)
 
 ## 4. Wikipedia text
 ### Palmyra
-Source: <https://en.wikipedia.org/wiki/Palmyra> (CC BY-SA), retrieved 2026-11-13.
+Source: <https://en.wikipedia.org/wiki/Palmyra> (CC BY-SA), retrieved 2026-12-24. Revision 1391639876.
 
 Palmyra is an ancient city in central Syria. Located in the eastern part of the Levant, archaeological finds around the site date back to the Neolithic period, and documents first mention the city in the early second millennium BC. Palmyra changed hands on a number of occasions between different empires before becoming a subject of the Roman Empire in the first century AD.
 The city grew wealthy from trade caravans; the Palmyrenes became renowned as merchants who established colonies along the Silk Road and operated throughout the Roman Empire. Palmyra's wealth enabled the construction of monumental projects, such as the Great Colonnade, the Temple of Bel, and the distinctive tower tombs. Ethnically, the Palmyrenes combined elements of Amorites, Arameans, and Arabs. Socially structured around kinship and clans, Palmyra's inhabitants spoke Palmyrene Aramaic, a variety of Western Middle Aramaic, while using Koine Greek for commercial and diplomatic purposes. The Hellenistic period of West Asia influenced the culture of Palmyra, which produced distinctive art and architecture that combined different Mediterranean traditions. The city's inhabitants worshiped local Semitic, Mesopotamian, and Arab deities.
@@ -47,46 +47,8 @@ The earliest known inhabitants were the Amorites in the early second millennium 
 The classical city also had a Je
 [...trimmed]
 
-### Syrian desert
-Source: <https://en.wikipedia.org/wiki/Syrian_desert> (CC BY-SA), retrieved 2026-11-13.
-
-The Syrian desert (Arabic: بادية الشام Bādiyat Ash-Shām), also known as the North Arabian desert, the Jordanian steppe, the Syrian steppe, or the Badiya, or Badiyat al-Sham, is a region of desert, semi-desert, and steppe, covering about 500,000 square kilometers (200,000 square miles) of West Asia, including parts of northern Saudi Arabia, eastern Jordan, southern Syria, and western Iraq. It accounts for about 85% of the land area of Jordan and 55% of Syria. To the south, it borders and merges into the Arabian Desert. The land is open, rocky or gravelly desert pavement, cut with occasional wadis, or river valleys, generally dry riverbeds.
-
-== Location and name ==
-The desert is bounded by the Orontes Valley and the volcanic field of Harrat al-Shamah to the west, and by the Euphrates to the east. In the north, the desert gives way to the more fertile areas and to the south it runs into the deserts of the Arabian Peninsula.
-Parts of the Syrian Desert have been referred to otherwise, such as Homs Desert, Palmyrene Desert for the part around Palmyra, and, from an Iraqi point of view, Western Desert for the part of the eastern section of the Syrian Desert that lies entirely within the borders of Iraq. The name Shamiyah has also been used for the Syrian Desert, the name having been translated in the past as Badiyat al-Sham or Badiyat ash-Sham.
-
-== Geography ==
-The 700–900-metre high (2,300–3,000 ft) region in the middle of the desert is the Hamad Plateau, a rather flat, stony semi-desert consisting of limestone bedrock covered with chert gravel. What little rain arrives on the plateau flows into local salt flats. The highest peaks of the plateau are those of the 1,000 m (3,300 ft)+ Khawr um Wual in Saudi Arabia, and the 960-metre high (3,150 ft) Jebel Aneiza, at the border tripoint of Jordan, Iraq and Saudi Arabia.
-Together with the other deserts of the Arabian Peninsula, the Hamad Desert has been described as one of the most arid deserts of the world.
-
-== Wildlife ==
-Some of the climax plants in the Syrian Badia are Caroxylon vermiculatum, Stipa barbata, Artemisia herba-alba and Atriplex leucoclada. This desert ecosystem is under threat from drought, over-grazing, hunting and other human activities. Some native animals no longer inhabit this area, and many plant species have died out while grasses with a lower nutritional value to livestock have replaced them.
-The Syrian Desert is the origin of the golden hamster.
-Storks, herons, cranes, small waders, waterfowl, and also raptors visit the seasonal lakes. Small rodents are common, as are their predators such as snakes, scorpions and camel spiders. Previously common were Arabian sand gazelle, Indian wolf, golden jackal, Arabian red fox, sand cat and caracal, as well as ostrich, Asiatic cheetah, hartebeest, and onager, but larger mammals are now locally extinct.
-
-== History ==
-
-=== Ancient ===
-
-The desert was historically inhabited by nomadic Arabs (Bedouins) and nomadic Aramean tribes, and many tribes still remain in the region, their members living mainly in towns and settlements built near oases. Some Bedouin still maintain their traditional way of life in the desert. Safaitic inscriptions, proto-Arabic texts written by literate Bedouin, are found throughout the Syrian Desert. These date roughly from the first century BC to the fourth century AD.
-One of the most important ancient settlements in the Syrian desert is Palmyra; first mentioned in the second millennium BC, the city was an important trading center in Roman times, and its people were renowned merchants who took advantage of its strategic position on the Silk Road linking the Far East to the Mediterranean Sea, by taxing caravans that were passing by, establishing colonies on the silk road, and trading in the rare commodities from the far east, thus bringing enormous wealth to their city.
-Another important ancient settlement is the city of Dura-Europos on the Euphrates. Originally a fortress, it was founded during the Seleucid Empire and initially given the name Dura, which means "Fortress", but was called Europos by the Greeks. The combination Dura-Europos is a modern invention. The city prospered, mainly for its location on the Euphrates, fostering commercial and military connections between Mesopotamia to the Mediterranean. After it was raided by the Sasanian emperor Shapur I in the 250s, most of its citizens fled, and under Sasanian rule, the city was abandoned.
-
-=== Modern ===
-During the Ottoman Empire's Armenian genocide, large numbers of victims were deported across the Euphrates River into the desert to die.
-The Syrian desert was first traversed by motor vehicle in 1919.
-During the Iraq War, the desert served as a major supply line for the Iraqi resistance, with the Iraq portion of the desert becoming a primary stronghold of the Sunni resistance operating in the Al Anbar Governorate, particularly after the Multi-National Force – Iraq capture of Fallujah during the Second Battle of Fallujah. A series of Coalition military operations were relatively ineffective at removing the insurgency presence in the Desert. As the resistance began to gain control of the surrounding areas, coalition spokesmen began to downplay the importance of the Syrian Desert as a center of operations; nevertheless the Syrian Desert remained one of the primary routes for smuggling equipment and insurgents due to its location near the Syrian border. By September 2006, the resistance had gained control of virtually all of the Anbar Governorate and had moved most of their forces, equipment and leaders further east to resistance-controlled cities near the Euphrates river.
-During the Syrian civil war and concurrent War in Iraq, ISIS managed to occupy most of the desert region in both Iraq and Syria between 2013 and 2015 during the Anbar campaign and Eastern Syria offensive. Starting in December 2016 and throughout 2017, several campaigns successfully retook the entire region from the militant group, leaving only sporadic skirmishes.
-
-== Economy and agriculture ==
-With low rainfall and poor-quality soils, today the region is principally used as rangeland for livestock. Bedouin herdsmen, many of whom are still nomadic, graze about twelve million sheep and goats here, as well as a smaller number of camels.
-The International Fund for Agricultural Development aims to alleviate rural poverty, and in 1995, in cooperation with the Syrian government, it started a project to rehabilitate over a million hectares of degraded land in the Syrian Badia. In some areas, when grazing was restricted, there was a spontaneous return of many of the native plants. In other areas which were more heavily degraded, grazing restrictions were supplemented by reseeding and the planting of fodder species. By the time the project ended in 2010, nearly a quarter of a million hectares had been reseeded, and nearly a hundred thousand hectares had been planted with native fodder shrubs. The result has been a great success, with some herdsmen reporting tenfold increases in the productivity of their livestock.
-
-== Gallery ==
-
 ### Northern bald ibis
-Source: <https://en.wikipedia.org/wiki/Northern_bald_ibis> (CC BY-SA), retrieved 2026-11-13.
+Source: <https://en.wikipedia.org/wiki/Northern_bald_ibis> (CC BY-SA), retrieved 2026-12-24. Revision 1390973606.
 
 The northern bald ibis, hermit ibis, or Waldrapp (Geronticus eremita) is a migratory Old World ibis found in open areas such as grasslands, rocky mountains, and semi-deserts, often close to running water. This 70–80 cm (28–31 in) glossy black ibis, which, unlike many members of the ibis family, is non-wading, has an unfeathered red face and head, and a long, curved red bill. It breeds colonially on coastal or mountain cliff ledges, where it typically lays two to three eggs in a stick nest, and feeds on lizards, insects, and other small animals.
 The northern bald ibis was once widespread across the Middle East, northern Africa, southern and central Europe, with a fossil record dating back at least 1.8 million years. It disappeared from Europe over 300 years ago, although reintroduction programmes in the region are underway. In 2019 there were about 700 wild birds remaining in southern Morocco.
@@ -121,44 +83,69 @@ Religious traditions helped this species to survive in one Turkish colony long a
 After the demise of the migratory Turkish colony, the
 [...trimmed]
 
+### Syrian desert
+Source: <https://en.wikipedia.org/wiki/Syrian_desert> (CC BY-SA), retrieved 2026-12-24. Revision 1393009835. Asked as "Syrian Desert".
+
+The Syrian desert (Arabic: بادية الشام Bādiyat Ash-Shām), also known as the North Arabian desert, the Syrian steppe, or the Badiya, or Badiyat al-Sham, is a region of desert, semi-desert, and steppe, covering about 500,000 square kilometers (200,000 square miles) of West Asia, including parts of northern Saudi Arabia, eastern Jordan, southern Syria, and western Iraq. It accounts for about 85% of the land area of Jordan and 55% of Syria. To the south, it borders and merges into the Arabian Desert. The land is open, rocky or gravelly desert pavement, cut with occasional wadis, or river valleys, generally dry riverbeds.
+
+== Location and name ==
+The desert is bounded by the Orontes Valley and the volcanic field of Harrat al-Shamah to the west, and by the Euphrates to the east. In the north, the desert gives way to the more fertile areas and to the south it runs into the deserts of the Arabian Peninsula.
+Parts of the Syrian Desert have been referred to otherwise, such as Homs Desert, Palmyrene Desert for the part around Palmyra, and, from an Iraqi point of view, Western Desert for the part of the eastern section of the Syrian Desert that lies entirely within the borders of Iraq. The name Shamiyah has also been used for the Syrian Desert, the name having been translated in the past as Badiyat al-Sham or Badiyat ash-Sham.
+
+== Geography ==
+The 700–900-metre high (2,300–3,000 ft) region in the middle of the desert is the Hamad Plateau, a rather flat, stony semi-desert consisting of limestone bedrock covered with chert gravel. What little rain arrives on the plateau flows into local salt flats. The highest peaks of the plateau are those of the 1,000 m (3,300 ft)+ Khawr um Wual in Saudi Arabia, and the 960-metre high (3,150 ft) Jebel Aneiza, at the border tripoint of Jordan, Iraq and Saudi Arabia.
+Together with the other deserts of the Arabian Peninsula, the Hamad Desert has been described as one of the most arid deserts of the world.
+
+== Wildlife ==
+Some of the climax plants in the Syrian Badia are Caroxylon vermiculatum, Stipa barbata, Artemisia herba-alba and Atriplex leucoclada. This desert ecosystem is under threat from drought, over-grazing, hunting and other human activities. Some native animals no longer inhabit this area, and many plant species have died out while grasses with a lower nutritional value to livestock have replaced them.
+The Syrian Desert is the origin of the golden hamster.
+Storks, herons, cranes, small waders, waterfowl, and also raptors visit the seasonal lakes. Small rodents are common, as are their predators such as snakes, scorpions and camel spiders. Previously common were Arabian sand gazelle, Indian wolf, golden jackal, Arabian red fox, sand cat and caracal, as well as ostrich, Asiatic cheetah, hartebeest, and onager, but larger mammals are now locally extinct.
+
+== History ==
+
+=== Ancient ===
+
+The desert was historically inhabited by nomadic Arabs (Bedouins) and nomadic Aramean tribes, and many tribes still remain in the region, their members living mainly in towns and settlements built near oases. Some Bedouin still maintain their traditional way of life in the desert. Safaitic inscriptions, proto-Arabic texts written by literate Bedouin, are found throughout the Syrian Desert. These date roughly from the first century BC to the fourth century AD.
+One of the most important ancient settlements in the Syrian desert is Palmyra; first mentioned in the second millennium BC, the city was an important trading center in Roman times, and its people were renowned merchants who took advantage of its strategic position on the Silk Road linking the Far East to the Mediterranean Sea, by taxing caravans that were passing by, establishing colonies on the silk road, and trading in the rare commodities from the far east, thus bringing enormous wealth to their city.
+Another important ancient settlement is the city of Dura-Europos on the Euphrates. Originally a fortress, it was founded during the Seleucid Empire and initially given the name Dura, which means "Fortress", but was called Europos by the Greeks. The combination Dura-Europos is a modern invention. The city prospered, mainly for its location on the Euphrates, fostering commercial and military connections between Mesopotamia to the Mediterranean. After it was raided by the Sasanian emperor Shapur I in the 250s, most of its citizens fled, and under Sasanian rule, the city was abandoned.
+
+=== Modern ===
+During the Ottoman Empire's Armenian genocide, large numbers of victims were deported across the Euphrates River into the desert to die.
+The Syrian desert was first traversed by motor vehicle in 1919.
+During the Iraq War, the desert served as a major supply line for the Iraqi resistance, with the Iraq portion of the desert becoming a primary stronghold of the Sunni resistance operating in the Al Anbar Governorate, particularly after the Multi-National Force – Iraq capture of Fallujah during the Second Battle of Fallujah. A series of Coalition military operations were relatively ineffective at removing the insurgency presence in the Desert. As the resistance began to gain control of the surrounding areas, coalition spokesmen began to downplay the importance of the Syrian Desert as a center of operations; nevertheless the Syrian Desert remained one of the primary routes for smuggling equipment and insurgents due to its location near the Syrian border. By September 2006, the resistance had gained control of virtually all of the Anbar Governorate and had moved most of their forces, equipment and leaders further east to resistance-controlled cities near the Euphrates river.
+During the Syrian civil war and concurrent War in Iraq, ISIS managed to occupy most of the desert region in both Iraq and Syria between 2013 and 2015 during the Anbar campaign and Eastern Syria offensive. Starting in December 2016 and throughout 2017, several campaigns successfully retook the entire region from the militant group, leaving only sporadic skirmishes.
+
+== Economy and agriculture ==
+With low rainfall and poor-quality soils, today the region is principally used as rangeland for livestock. Bedouin herdsmen, many of whom are still nomadic, graze about twelve million sheep and goats here, as well as a smaller number of camels.
+The International Fund for Agricultural Development aims to alleviate rural poverty, and in 1995, in cooperation with the Syrian government, it started a project to rehabilitate over a million hectares of degraded land in the Syrian Badia. In some areas, when grazing was restricted, there was a spontaneous return of many of the native plants. In other areas which were more heavily degraded, grazing restrictions were supplemented by reseeding and the planting of fodder species. By the time the project ended in 2010, nearly a quarter of a million hectares had been reseeded, and nearly a hundred thousand hectares had been planted with native fodder shrubs. The result has been a great success, with some herdsmen reporting tenfold increases in the productivity of their livestock.
+
+== Gallery ==
+
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-11-13. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
+| White wormwood -> Sheep | gg | Ovis aries -> Artemisia herba-alba | 0 record(s):  |
+| Stipa barbata -> Sheep | gg | Ovis -> Stipa | 1 record(s): Ovis eats Stipa grandis |
+| Bosc's fringe-toed lizard -> Common kestrel | g | Falco tinnunculus -> Acanthodactylus boskianus | 1 record(s): Falco tinnunculus eats Acanthodactylus boskianus |
+| Bosc's fringe-toed lizard -> Large whip snake | g | Dolichophis jugularis -> Acanthodactylus boskianus | 1 record(s): Dolichophis jugularis eats Acanthodactylus boskianus |
+| Bosc's fringe-toed lizard -> Long-eared hedgehog | g | Hemiechinus auritus -> Acanthodactylus boskianus | 1 record(s): Hemiechinus auritus eats Acanthodactylus boskianus |
+| Bosc's fringe-toed lizard -> Long-legged buzzard | g | Buteo rufinus -> Acanthodactylus boskianus | 1 record(s): Buteo rufinus eats Acanthodactylus boskianus |
+| Tristram's jird -> Common kestrel | g | Falco tinnunculus -> Meriones tristrami | 1 record(s): Falco tinnunculus eats Meriones tristrami |
+| Tristram's jird -> Large whip snake | g | Dolichophis jugularis -> Meriones tristrami | 1 record(s): Dolichophis jugularis eats Meriones tristrami |
+| Tristram's jird -> Long-legged buzzard | g | Buteo rufinus -> Meriones tristrami | 1 record(s): Buteo rufinus eats Meriones tristrami |
+| Asia Minor ground squirrel -> Long-legged buzzard | g | Buteo rufinus -> Spermophilus xanthoprymnus | 1 record(s): Buteo rufinus eats Spermophilus xanthoprymnus |
+| Asia Minor ground squirrel -> Common kestrel | g | Falco tinnunculus -> Spermophilus xanthoprymnus | 1 record(s): Falco tinnunculus eats Spermophilus xanthoprymnus |
+| Crested lark -> Common kestrel | g | Falco tinnunculus -> Galerida cristata | 2 record(s): Falco tinnunculus eats Galerida cristata; Falco tinnunculus preysOn Galerida cristata |
+| Crested lark -> Little owl | g | Athene noctua -> Galerida cristata | 2 record(s): Athene noctua eats Galerida cristata; Athene noctua preysOn Galerida cristata |
+| Crested lark -> Large whip snake | g | Dolichophis jugularis -> Galerida cristata | 1 record(s): Dolichophis jugularis eats Galerida cristata |
+| Crested lark -> Long-legged buzzard | g | Buteo rufinus -> Galerida cristata | 2 record(s): Buteo rufinus eats Galerida cristata; Buteo rufinus preysOn Galerida cristata |
+| Long-eared hedgehog -> Long-legged buzzard | g | Buteo rufinus -> Hemiechinus auritus | 1 record(s): Buteo rufinus eats Hemiechinus auritus |
+| Little owl -> Long-legged buzzard | g | Buteo rufinus -> Athene noctua | 1 record(s): Buteo rufinus preysOn Athene noctua |
+| Crested lark -> Long-eared hedgehog | ga | Hemiechinus auritus -> Galerida cristata | 1 record(s): Hemiechinus auritus eats Galerida cristata |
+| Asia Minor ground squirrel -> Large whip snake | ga | Dolichophis jugularis -> Spermophilus xanthoprymnus | 1 record(s): Dolichophis jugularis eats Spermophilus xanthoprymnus |
 
 ### Links with no GloBI record (be careful with these)
-- Domestic sheep and goats -> vulture (no evidence entry)
-- artemisia -> Domestic sheep and goats (no evidence entry)
-- salsola -> Domestic sheep and goats (no evidence entry)
-- stipa -> Domestic sheep and goats (no evidence entry)
-- stipa -> jird (no evidence entry)
-- stipa -> squirrel (no evidence entry)
-- stipa -> lark (no evidence entry)
-- stipa -> Pitted darkling beetle (no evidence entry)
-- salsola -> Pitted darkling beetle (no evidence entry)
-- Pitted darkling beetle -> ibis (no evidence entry)
-- Pitted darkling beetle -> vulture (no evidence entry)
-- Pitted darkling beetle -> lizard (no evidence entry)
-- Pitted darkling beetle -> hedgehog (no evidence entry)
-- lizard -> ibis (no evidence entry)
-- lizard -> kestrel (no evidence entry)
-- lizard -> snake (no evidence entry)
-- lizard -> hedgehog (no evidence entry)
-- lizard -> buzzard (no evidence entry)
-- jird -> kestrel (no evidence entry)
-- jird -> snake (no evidence entry)
-- jird -> buzzard (no evidence entry)
-- jird -> owl (no evidence entry)
-- jird -> ibis (no evidence entry)
-- squirrel -> buzzard (no evidence entry)
-- squirrel -> kestrel (no evidence entry)
-- lark -> kestrel (no evidence entry)
-- lark -> owl (no evidence entry)
-- lark -> snake (no evidence entry)
-- lark -> buzzard (no evidence entry)
-- hedgehog -> buzzard (no evidence entry)
-- owl -> buzzard (no evidence entry)
-- lark -> hedgehog (no evidence entry)
-- squirrel -> snake (no evidence entry)
+(none)
 

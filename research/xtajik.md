@@ -1,6 +1,6 @@
 # Research file: Tajik National Park (Mountains of the Pamirs) (xtajik)
 
-Retrieved 2026-11-13. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Tajikistan. Coordinates 38.5, 72.5. Kind: Polar & mountain.
@@ -14,12 +14,12 @@ Tajikistan. Coordinates 38.5, 72.5. Kind: Polar & mountain.
 
 **Current sources:** Wikipedia: Tajik National Park <https://en.wikipedia.org/wiki/Tajik_National_Park>; Wikipedia: Snow leopard <https://en.wikipedia.org/wiki/Snow_leopard>; Wikipedia: Argali <https://en.wikipedia.org/wiki/Argali>; Wikipedia: Siberian ibex <https://en.wikipedia.org/wiki/Siberian_ibex>; Wikipedia: Bearded vulture <https://en.wikipedia.org/wiki/Bearded_vulture>; Wikipedia: Long-tailed marmot <https://en.wikipedia.org/wiki/Long-tailed_marmot>
 
-## 3. Species in the app (20)
-grass (leymus), carex (carex), winter (krascheninnikovia ceratoides), oxy (oxytropis), birch (betula tianschanica), Marco Polo sheep (ovis ammon), ibex (capra sibirica), marmot (marmota caudata), snowcock (tetraogallus himalayensis), lark (eremophila alpestris), stoat (mustela erminea), Yellow-billed chough (pyrrhocorax graculus), vulture (gypaetus barbatus), leopard (panthera uncia), Grey wolf (canis lupus), eagle (aquila chrysaetos), sun (sunlight), melt (glacial meltwater), soil (thin rocky soil), Soil microbes (decomposer community)
+## 3. Species in the app (12)
+Pamirian winterfat (Krascheninnikovia ceratoides), Marco Polo sheep (Ovis ammon polii), Long-tailed marmot (Marmota caudata), Horned Lark (Eremophila alpestris), Stoat (Mustela erminea), Alpine chough (Pyrrhocorax graculus), Bearded vulture (Gypaetus barbatus), Snow leopard (Uncia uncia), Golden eagle (Aquila chrysaetos), Glaucous bluegrass (Poa glauca), Argali (Ovis ammon), Eurasian magpie (Pica pica)
 
 ## 4. Wikipedia text
 ### Tajik National Park
-Source: <https://en.wikipedia.org/wiki/Tajik_National_Park> (CC BY-SA), retrieved 2026-11-13.
+Source: <https://en.wikipedia.org/wiki/Tajik_National_Park> (CC BY-SA), retrieved 2026-12-24. Revision 1366156914.
 
 Tajik National Park (Tajik: Боғи миллии Тоҷикистон, romanized: Boghi millii Tojikiston; Russian: Таджикский национальный парк, romanized: Tadzhikskiy natsional'nyy park) is a national park and nature reserve in eastern Tajikistan. It was established in 1992 and expanded in 2001 to include parts of the Pamir Mountains, the third-highest mountain system in the world. The park covers 26,116.74 square kilometres (10,083.73 sq mi) or a little over 18 percent of Tajikistan's total area.
 
@@ -37,9 +37,9 @@ It is also part of the Fedchenko Glacier, the largest valley glacier in Eurasia 
 In 2008, the national park was submitted to UNESCO with a view to becoming a World Heritage Site. In 2013, the park was accepted as World Heritage.
 
 ### Snow leopard
-Source: <https://en.wikipedia.org/wiki/Snow_leopard> (CC BY-SA), retrieved 2026-11-13.
+Source: <https://en.wikipedia.org/wiki/Snow_leopard> (CC BY-SA), retrieved 2026-12-24. Revision 1392147388.
 
-The snow leopard (Panthera uncia) is a felid species in the genus Panthera. It has a thick whitish to grey fur with black spots on the head and neck, with larger rosettes on the back, flanks and bushy tail. Males are larger than the females, and both sexes have long canine teeth. Its small rounded ears, broad paws, and thick tails are adaptations for living in cold, mountainous environments.
+The snow leopard (Panthera uncia) is a felid species in the genus Panthera. It has a thick whitish to grey fur with black spots on the head and neck and larger rosettes on the back, flanks and bushy tail. Males are larger than the females, and both sexes have long canine teeth. Its small rounded ears, broad paws, and thick tails are adaptations for living in cold, mountainous environments.
 The snow leopard is native to the mountain ranges of Asia, ranging from eastern Hindu Kush, the Himalayas and the Tibetan Plateau to southern Siberia, Mongolia and western China. It inhabits alpine and subalpine zones at elevations of 3,000–4,500 m (9,800–14,800 ft) featuring cliffs and ridges, but also lives at lower elevations in the northern part of its range. It is a solitary animal and is mostly active at dawn and twilight. It is a carnivore and actively hunts its prey, which include various ungulates and domestic livestock.
 The snow leopard was long classified in the monotypic genus Uncia. Since phylogenetic studies revealed the relationships among Panthera species, it has been considered a member of that genus. Two subspecies were described based on morphological differences, but genetic differences between the two have not been confirmed. It is therefore regarded as a monotypic species. It forms a sister group with the tiger and the genetic divergence is estimated to have occurred 4.62 to 1.82 million years ago.
 The snow leopard is listed as Vulnerable on the IUCN Red List because the global population is estimated to number fewer than 10,000 mature individuals and is expected to decline about 10% by 2040. It is mainly threatened by poaching and habitat destruction. It is listed in CITES Appendix I and legally protected in most countries of its range. It is widely used in heraldry and as an emblem in Central Asia and parts of North India.
@@ -76,11 +76,11 @@ Its nasal openings are large in relation to the length of its skull and width of
 
 == Distribution and habitat ==
 
-The snow leopard is distributed from the west of Lake Baikal through southern Siberia, in the Kunlun Mountains, Altai Mountains, Sayan and Tannu-Ola Mountains, in the Tian Shan, through Tajikistan, Kyrgyzstan, Uzbekistan and Kazakhstan to the Hindu Kush in eastern Afghanistan, Karakoram in northern Pakistan, in the Pamir Mounta
+The snow leopard is distributed from the west of Lake Baikal through southern Siberia, in the Kunlun Mountains, Altai Mountains, Sayan and Tannu-Ola Mountains, in the Tian Shan, through Tajikistan, Kyrgyzstan, Uzbekistan and Kazakhstan to the Hindu Kush in eastern Afghanistan, Karakoram in northern Pakistan, in the Pamir Mountain
 [...trimmed]
 
 ### Argali
-Source: <https://en.wikipedia.org/wiki/Argali> (CC BY-SA), retrieved 2026-11-13.
+Source: <https://en.wikipedia.org/wiki/Argali> (CC BY-SA), retrieved 2026-12-24. Revision 1387274144.
 
 The argali (Ovis ammon), also known as the mountain sheep, is the largest species of wild sheep. It is native to the highlands of western East Asia, the Himalayas, Tibet, and the Altai Mountains.
 
@@ -122,43 +122,22 @@ Tibetan Sheep have a significantly higher genetic diversity than lower altitude 
 [...trimmed]
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-11-13. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
-| lark -> eagle | ga | Aquila chrysaetos -> Eremophila alpestris | 2 record(s): Aquila chrysaetos eats Eremophila alpestris; Aquila chrysaetos preysOn Eremophila alpestris |
+| Horned Lark -> Stoat | g | Mustela erminea -> Eremophila alpestris | 2 record(s): Mustela erminea eats Eremophila alpestris; Mustela erminea preysOn Eremophila alpestris |
+| Long-tailed marmot -> Golden eagle | g | Aquila chrysaetos -> Marmota caudata | 1 record(s): Aquila chrysaetos eats Marmota caudata |
+| Stoat -> Golden eagle | g | Aquila chrysaetos -> Mustela erminea | 3 record(s): Aquila chrysaetos eats Mustela erminea; Aquila chrysaetos preysOn Mustela erminea |
+| Long-tailed marmot -> Snow leopard | g | Panthera uncia -> Marmota caudata | 0 record(s):  |
+| Horned Lark -> Alpine chough | ga | Pyrrhocorax graculus -> Eremophila alpestris | 2 record(s): Pyrrhocorax graculus eats Eremophila alpestris; Pyrrhocorax graculus preysOn Eremophila alpestris |
+| Horned Lark -> Golden eagle | ga | Aquila chrysaetos -> Eremophila alpestris | 2 record(s): Aquila chrysaetos eats Eremophila alpestris; Aquila chrysaetos preysOn Eremophila alpestris |
+| Bearded vulture -> Golden eagle | ga | Aquila chrysaetos -> Gypaetus barbatus | 1 record(s): Aquila chrysaetos preysOn Gypaetus barbatus |
+| Glaucous bluegrass -> Long-tailed marmot | gf | Marmota caudata -> Poa glauca | 0 record(s):  |
+| Glaucous bluegrass -> Argali | gf | Ovis ammon -> Poa glauca | 0 record(s):  |
+| Glaucous bluegrass -> Horned Lark | gf | Eremophila alpestris -> Poa glauca | 0 record(s):  |
+| Glaucous bluegrass -> Eurasian magpie | gg | Pica pica -> Poa glauca | 1 record(s): Pica pica eats Poa glauca |
 
 ### Links with no GloBI record (be careful with these)
-- grass -> Marco Polo sheep (no evidence entry)
-- carex -> Marco Polo sheep (no evidence entry)
-- oxy -> Marco Polo sheep (no evidence entry)
-- winter -> Marco Polo sheep (no evidence entry)
-- grass -> ibex (no evidence entry)
-- carex -> ibex (no evidence entry)
-- birch -> ibex (no evidence entry)
-- grass -> marmot (no evidence entry)
-- carex -> marmot (no evidence entry)
-- oxy -> marmot (no evidence entry)
-- grass -> snowcock (no evidence entry)
-- grass -> lark (no evidence entry)
-- grass -> Yellow-billed chough (no evidence entry)
-- winter -> Yellow-billed chough (no evidence entry)
-- lark -> stoat (no evidence entry)
-- marmot -> eagle (no evidence entry)
-- stoat -> eagle (no evidence entry)
-- Marco Polo sheep -> leopard (no evidence entry)
-- ibex -> leopard (no evidence entry)
-- marmot -> leopard (no evidence entry)
-- Marco Polo sheep -> Grey wolf (no evidence entry)
-- ibex -> Grey wolf (no evidence entry)
-- marmot -> Grey wolf (no evidence entry)
-- Marco Polo sheep -> eagle (no evidence entry)
-- Marco Polo sheep -> vulture (no evidence entry)
-- ibex -> vulture (no evidence entry)
-- marmot -> vulture (no evidence entry)
-- lark -> Yellow-billed chough (no evidence entry)
-- lark -> Grey wolf (no evidence entry)
-- stoat -> Grey wolf (no evidence entry)
-- Yellow-billed chough -> Grey wolf (no evidence entry)
-- vulture -> eagle (no evidence entry)
+(none)
 

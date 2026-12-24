@@ -1,6 +1,6 @@
 # Research file: Konza Prairie and the Flint Hills (xusks)
 
-Retrieved 2026-11-13. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Kansas, USA. Coordinates 39.1, -96.6. Kind: Grassland.
@@ -14,12 +14,12 @@ Kansas, USA. Coordinates 39.1, -96.6. Kind: Grassland.
 
 **Current sources:** Wikipedia: Konza Prairie Biological Station <https://en.wikipedia.org/wiki/Konza_Prairie_Biological_Station>; Wikipedia: Flint Hills <https://en.wikipedia.org/wiki/Flint_Hills>; Wikipedia: Tallgrass prairie <https://en.wikipedia.org/wiki/Tallgrass_prairie>; Wikipedia: Greater prairie chicken <https://en.wikipedia.org/wiki/Greater_prairie_chicken>
 
-## 3. Species in the app (23)
-bluestem (andropogon gerardi), Indiangrass (sorghastrum nutans), little (schizachyrium scoparium), forbs (silphium laciniatum), Eastern red cedar (juniperus virginiana), bison (bison bison), deer (odocoileus virginianus), cottontail (sylvilagus floridanus), vole (microtus ochrogaster), hopper (acrididae), chicken (tympanuchus cupido), Eastern meadowlark (sturnella magna), raccoon (procyon lotor), ratsnake (pantherophis obsoletus), hawk (buteo jamaicensis), vulture (cathartes aura), coyote (canis latrans), bobcat (lynx rufus), sun (sunlight), rain (rainfall), fire (fire), soil (prairie soil), Fungi, insects & bacteria (decomposer community)
+## 3. Species in the app (17)
+Big bluestem (Andropogon gerardi), Indian Grass (Sorghastrum nutans), Little bluestem (Schizachyrium scoparium), Compassplant (Silphium laciniatum), Virginian Juniper (Juniperus virginiana), American bison (Bison bison), White-tailed deer (Odocoileus virginianus), Eastern cottontail (Sylvilagus floridanus), Prairie vole (Microtus ochrogaster), Greater prairie-chicken (Tympanuchus cupido), Eastern Meadowlark (Sturnella magna), Raccoon (Procyon lotor), Black Rat Snake (Pantherophis obsoletus), Red-tailed hawk (Buteo jamaicensis), Turkey vulture (Cathartes aura), Coyote (Canis latrans), Bobcat (Lynx rufus)
 
 ## 4. Wikipedia text
 ### Konza Prairie Biological Station
-Source: <https://en.wikipedia.org/wiki/Konza_Prairie_Biological_Station> (CC BY-SA), retrieved 2026-11-13.
+Source: <https://en.wikipedia.org/wiki/Konza_Prairie_Biological_Station> (CC BY-SA), retrieved 2026-12-24. Revision 1362781533.
 
 The Konza Prairie Biological Station is a 8,616-acre (3,487 ha) protected area of native tallgrass prairie in the Flint Hills of northeastern Kansas. "Konza" is an alternative name for the Kansa or Kaw Indians who inhabited this area until the mid-19th century. The Konza Prairie is owned by The Nature Conservancy and Kansas State University.
 
@@ -41,7 +41,7 @@ Members of the public are allowed onto portions of the Konza Prairie through thr
 The Konza prairie was designated a UNESCO biosphere reserve in 1978. It was one of 17 reserves in the United States withdrawn from the programme in June 2017 by request of the U.S. government.
 
 ### Flint Hills
-Source: <https://en.wikipedia.org/wiki/Flint_Hills> (CC BY-SA), retrieved 2026-11-13.
+Source: <https://en.wikipedia.org/wiki/Flint_Hills> (CC BY-SA), retrieved 2026-12-24. Revision 1384359362.
 
 The Flint Hills, historically known as Bluestem Pastures or Blue Stem Hills, are a region of hills and prairies that lie mostly in eastern Kansas. It is named for the abundant residual flint eroded from the bedrock that lies near or at the surface. It consists of a band of hills extending from Marshall and Washington counties in the north to Cowley County, Kansas and Kay and Osage counties in Oklahoma in the south, to Geary and Shawnee counties west to east. Oklahomans generally refer to the same geologic formation as the Osage Hills or "the Osage."
 The Flint Hills Ecoregion is designated as a distinct region because it has the densest coverage of intact tallgrass prairie in North America. Due to its rocky soil, the early settlers were unable to plow the area, resulting in the prevalence of cattle ranches as opposed to the crop land more typical of the Great Plains. These ranches rely on annual controlled burns conducted by ranchers every spring to renew the prairie grasses for cattle to graze.
@@ -70,7 +70,7 @@ William Least Heat-Moon wrote a tribute to the Flint Hills and the Kansans who l
 In mathematics, the Flint Hills series (which is named after the region) is an infinite series whose convergence is related to how irrational the number π is. Prior to 2026 it was not known whether or not the Flint Hill series converges.  On October 7, 2026, artificial intelligence research company OpenAI announced claimed solutions to 377 previously open problems in mathematics with machine-checkable proofs.  Among these solutions was a claimed proof that the irrationality exponent of 𝜋 is 2, which if true, establishes convergence of the Flint Hills series.
 
 ### Tallgrass prairie
-Source: <https://en.wikipedia.org/wiki/Tallgrass_prairie> (CC BY-SA), retrieved 2026-11-13.
+Source: <https://en.wikipedia.org/wiki/Tallgrass_prairie> (CC BY-SA), retrieved 2026-12-24. Revision 1385527207.
 
 The tallgrass prairie is an ecosystem native to central North America. Historically, natural and anthropogenic fire, as well as grazing by large mammals (primarily bison) provided periodic disturbances to these ecosystems, limiting the encroachment of trees, recycling soil nutrients, and facilitating seed dispersal and germination. Prior to widespread use of the steel plow, which enabled large scale conversion to agricultural land use, tallgrass prairies extended throughout the American Midwest and smaller portions of southern central Canada, from the transitional ecotones out of eastern North American forests, west to a climatic threshold based on precipitation and soils, to the southern reaches of the Flint Hills in Kansas, to a transition into forest in Manitoba.
 They were characteristically found in parts of the upper Mississippi River Valley, in the central forest-grasslands transition, the central tall grasslands, the upper Midwest forest-savanna transition, and the northern tall grasslands ecoregions. They flourished in areas with rich loess soils and moderate rainfall around 30-35 inches (700–900 mm) per year. To the east were the fire-maintained eastern savannas. In the northeast, where fire was infrequent and periodic windthrow represented the main source of disturbance, beech-maple forests dominated. In contrast, shortgrass prairie was typical in the western Great Plains, where rainfall is less frequent, and soils are less fertile. Due to expansive agricultural land use, very little tallgrass prairie remains.
@@ -103,60 +103,34 @@ Considered the birthplace of ecological restoration, the first tallgrass prairie
 [...trimmed]
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-11-13. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
-| Eastern red cedar -> deer | g | Odocoileus virginianus -> Juniperus virginiana | 1 record(s): Odocoileus virginianus borealis eats Juniperus virginiana |
-| deer -> raccoon | ga | Procyon lotor -> Odocoileus virginianus | 3 record(s): Procyon lotor lotor eats Odocoileus virginianus; Procyon lotor eats Odocoileus virginianus |
-| cottontail -> raccoon | ga | Procyon lotor -> Sylvilagus floridanus | 3 record(s): Procyon lotor eats Sylvilagus floridanus; Procyon lotor preysOn Sylvilagus floridanus |
-| deer -> hawk | ga | Buteo jamaicensis -> Odocoileus virginianus | 2 record(s): Buteo jamaicensis borealis eats Odocoileus virginianus; Buteo jamaicensis eats Odocoileus virginianus |
-| raccoon -> bobcat | ga | Lynx rufus -> Procyon lotor | 4 record(s): Lynx rufus eats Procyon lotor; Lynx rufus preysOn Procyon lotor |
+| Little bluestem -> American bison | gg | Bison -> Schizachyrium | 2 record(s): Bison eats Schizachyrium; Bison eats Schizachyrium scoparium |
+| Virginian Juniper -> White-tailed deer | g | Odocoileus virginianus -> Juniperus virginiana | 1 record(s): Odocoileus virginianus borealis eats Juniperus virginiana |
+| Eastern cottontail -> Black Rat Snake | g | Pantherophis obsoletus -> Sylvilagus floridanus | 6+ record(s): Pantherophis alleghaniensis eats Sylvilagus floridanus; Pantherophis obsoletus eats Sylvilagus floridanus; Pantherophis obsoletus preysOn Sylvilagus floridanus |
+| Prairie vole -> Black Rat Snake | gg | Pantherophis obsoletus -> Microtus ochrogaster | 0 record(s):  |
+| Eastern cottontail -> Red-tailed hawk | g | Buteo jamaicensis -> Sylvilagus floridanus | 3 record(s): Buteo jamaicensis eats Sylvilagus floridanus; Buteo jamaicensis borealis preysOn Sylvilagus floridanus; Buteo jamaicensis preysOn Sylvilagus floridanus |
+| Prairie vole -> Red-tailed hawk | g | Buteo jamaicensis -> Microtus ochrogaster | 1 record(s): Buteo jamaicensis eats Microtus ochrogaster |
+| Greater prairie-chicken -> Red-tailed hawk | gg | Buteo jamaicensis -> Tympanuchus cupido | 0 record(s):  |
+| Eastern Meadowlark -> Red-tailed hawk | gg | Buteo jamaicensis -> Sturnella magna | 0 record(s):  |
+| Eastern cottontail -> Coyote | g | Canis latrans -> Sylvilagus floridanus | 3 record(s): Canis latrans eats Sylvilagus floridanus; Canis latrans preysOn Sylvilagus floridanus |
+| Prairie vole -> Coyote | g | Canis latrans -> Microtus ochrogaster | 2 record(s): Canis latrans eats Microtus ochrogaster; Coyote preysOn Microtus ochrogaster |
+| White-tailed deer -> Coyote | g | Canis latrans -> Odocoileus virginianus | 5+ record(s): Coyote eats Odocoileus virginianus; Canis latrans eats Odocoileus virginianus; Canis latrans preysOn Odocoileus virginianus |
+| Raccoon -> Coyote | g | Canis latrans -> Procyon lotor | 3 record(s): Canis latrans eats Procyon lotor; Canis latrans preysOn Procyon lotor |
+| Eastern cottontail -> Bobcat | g | Lynx rufus -> Sylvilagus floridanus | 5+ record(s): Lynx rufus eats Sylvilagus floridanus; Lynx rufus preysOn Sylvilagus floridanus |
+| Prairie vole -> Bobcat | g | Lynx rufus -> Microtus ochrogaster | 1 record(s): Lynx rufus eats Microtus ochrogaster |
+| White-tailed deer -> Bobcat | g | Lynx rufus -> Odocoileus virginianus | 5+ record(s): Lynx rufus eats Odocoileus virginianus; Lynx rufus preysOn Odocoileus virginianus |
+| White-tailed deer -> Turkey vulture | g | Cathartes aura -> Odocoileus virginianus | 3 record(s): Cathartes aura septentrionalis eats Odocoileus virginianus; Cathartes aura eats Odocoileus virginianus; Cathartes aura preysOn Odocoileus virginianus |
+| Eastern cottontail -> Turkey vulture | g | Cathartes aura -> Sylvilagus floridanus | 2 record(s): Cathartes aura eats Sylvilagus floridanus; Cathartes aura preysOn Sylvilagus floridanus |
+| Little bluestem -> Eastern Meadowlark | ga | Sturnella magna -> Schizachyrium scoparium | 1 record(s): Sturnella magna eats Schizachyrium scoparium |
+| White-tailed deer -> Raccoon | ga | Procyon lotor -> Odocoileus virginianus | 3 record(s): Procyon lotor lotor eats Odocoileus virginianus; Procyon lotor eats Odocoileus virginianus |
+| Eastern cottontail -> Raccoon | ga | Procyon lotor -> Sylvilagus floridanus | 3 record(s): Procyon lotor eats Sylvilagus floridanus; Procyon lotor preysOn Sylvilagus floridanus |
+| White-tailed deer -> Red-tailed hawk | ga | Buteo jamaicensis -> Odocoileus virginianus | 2 record(s): Buteo jamaicensis borealis eats Odocoileus virginianus; Buteo jamaicensis eats Odocoileus virginianus |
+| Eastern Meadowlark -> Coyote | ga | Canis latrans -> Sturnella magna | 1 record(s): Canis latrans eats Sturnella magna |
+| Raccoon -> Bobcat | ga | Lynx rufus -> Procyon lotor | 4 record(s): Lynx rufus eats Procyon lotor; Lynx rufus preysOn Procyon lotor |
 
 ### Links with no GloBI record (be careful with these)
-- bluestem -> bison (no evidence entry)
-- Indiangrass -> bison (no evidence entry)
-- little -> bison (no evidence entry)
-- bluestem -> vole (no evidence entry)
-- Indiangrass -> vole (no evidence entry)
-- little -> vole (no evidence entry)
-- bluestem -> cottontail (no evidence entry)
-- little -> cottontail (no evidence entry)
-- forbs -> cottontail (no evidence entry)
-- forbs -> deer (no evidence entry)
-- bluestem -> hopper (no evidence entry)
-- Indiangrass -> hopper (no evidence entry)
-- little -> hopper (no evidence entry)
-- forbs -> hopper (no evidence entry)
-- bluestem -> chicken (no evidence entry)
-- Indiangrass -> chicken (no evidence entry)
-- forbs -> chicken (no evidence entry)
-- hopper -> chicken (no evidence entry)
-- hopper -> Eastern meadowlark (no evidence entry)
-- Indiangrass -> Eastern meadowlark (no evidence entry)
-- bluestem -> Eastern meadowlark (no evidence entry)
-- hopper -> raccoon (no evidence entry)
-- chicken -> raccoon (no evidence entry)
-- cottontail -> ratsnake (no evidence entry)
-- vole -> ratsnake (no evidence entry)
-- cottontail -> hawk (no evidence entry)
-- vole -> hawk (no evidence entry)
-- hopper -> hawk (no evidence entry)
-- chicken -> hawk (no evidence entry)
-- Eastern meadowlark -> hawk (no evidence entry)
-- cottontail -> coyote (no evidence entry)
-- vole -> coyote (no evidence entry)
-- deer -> coyote (no evidence entry)
-- hopper -> coyote (no evidence entry)
-- chicken -> coyote (no evidence entry)
-- raccoon -> coyote (no evidence entry)
-- cottontail -> bobcat (no evidence entry)
-- vole -> bobcat (no evidence entry)
-- deer -> bobcat (no evidence entry)
-- chicken -> bobcat (no evidence entry)
-- deer -> vulture (no evidence entry)
-- cottontail -> vulture (no evidence entry)
-- bison -> vulture (no evidence entry)
-- little -> Eastern meadowlark (no evidence entry)
-- Eastern meadowlark -> coyote (no evidence entry)
+(none)
 

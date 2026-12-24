@@ -1,6 +1,6 @@
 # Research file: Delaware Bay and Bombay Hook (xusde)
 
-Retrieved 2026-11-13. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Delaware, USA. Coordinates 39.2, -75.4. Kind: Coast & ocean.
@@ -14,12 +14,12 @@ Delaware, USA. Coordinates 39.2, -75.4. Kind: Coast & ocean.
 
 **Current sources:** Wikipedia: Bombay Hook National Wildlife Refuge <https://en.wikipedia.org/wiki/Bombay_Hook_National_Wildlife_Refuge>; Wikipedia: Delaware Bay <https://en.wikipedia.org/wiki/Delaware_Bay>; Wikipedia: Red knot <https://en.wikipedia.org/wiki/Red_knot>; Wikipedia: American horseshoe crab <https://en.wikipedia.org/wiki/American_horseshoe_crab>; Wikipedia: Spartina alterniflora <https://en.wikipedia.org/wiki/Spartina_alterniflora>; Wikipedia: Atlantic ribbed mussel <https://en.wikipedia.org/wiki/Atlantic_ribbed_mussel>
 
-## 3. Species in the app (20)
-spartina (spartina alterniflora), phrag (phragmites australis), Diatoms and dinoflagellates (phytoplankton), sweetgum (liquidambar styraciflua), mussel (geukensia demissa), snowgoose (anser caerulescens), muskrat (ondatra zibethicus), mallard (anas platyrhynchos), graysq (sciurus carolinensis), crab (limulus polyphemus), knot (calidris canutus), lgull (leucophaeus atricilla), raccoon (procyon lotor), vulture (cathartes aura), eagle (haliaeetus leucocephalus), fox (vulpes vulpes), sun (sunlight), tide (tides), mud (marsh mud & nutrients), Decomposers (decomposer community)
+## 3. Species in the app (27)
+Sweetgum (Liquidambar styraciflua), Atlantic ribbed mussel (Geukensia demissa), Snow goose (Anser caerulescens), Muskrat (Ondatra zibethicus), Mallard (Anas platyrhynchos), Eastern gray squirrel (Sciurus carolinensis), Atlantic horseshoe crab (Limulus polyphemus), Red knot (Calidris canutus), Laughing gull (Leucophaeus atricilla), Raccoon (Procyon lotor), Turkey vulture (Cathartes aura), Bald eagle (Haliaeetus leucocephalus), Red fox (Vulpes vulpes), Common Milkweed (Asclepias syriaca), Black-eyed-susan (Rudbeckia hirta), Horse-nettle (Solanum carolinense), Japanese Honeysuckle (Lonicera japonica), American Pokeweed (Phytolacca americana), Canada goose (Branta canadensis), Red-winged Blackbird (Agelaius phoeniceus), Monarch butterfly (Danaus plexippus), Common Eastern Bumble Bee (Bombus impatiens), Common Buckeye (Junonia coenia), White-tailed deer (Odocoileus virginianus), Eastern cottontail (Sylvilagus floridanus), North American beaver (Castor canadensis), Great Egret (Ardea alba)
 
 ## 4. Wikipedia text
 ### Bombay Hook National Wildlife Refuge
-Source: <https://en.wikipedia.org/wiki/Bombay_Hook_National_Wildlife_Refuge> (CC BY-SA), retrieved 2026-11-13.
+Source: <https://en.wikipedia.org/wiki/Bombay_Hook_National_Wildlife_Refuge> (CC BY-SA), retrieved 2026-12-24. Revision 1362702788.
 
 The Bombay Hook National Wildlife Refuge is a 15,978-acre (64.66 km2) National Wildlife Refuge located along the eastern coast of Kent County, Delaware, United States, on Delaware Bay. It was established on March 16, 1937, as a refuge and breeding ground for migratory and wintering waterfowl along the Atlantic Flyway. The Refuge was purchased from local land owners with federal duck stamp funds.
 Today, the refuge protects wildlife of all kinds, with emphasis on all migratory birds. The refuge also contains the Allee House, a pre-revolutionary war farmhouse on the National Register of Historic Places. It is a stop on Delaware's Coastal Heritage Greenway.
@@ -66,7 +66,7 @@ Port Mahon, located at the southern boundary of the Refuge, was named after the 
 [...trimmed]
 
 ### Delaware Bay
-Source: <https://en.wikipedia.org/wiki/Delaware_Bay> (CC BY-SA), retrieved 2026-11-13.
+Source: <https://en.wikipedia.org/wiki/Delaware_Bay> (CC BY-SA), retrieved 2026-12-24. Revision 1391417625.
 
 Delaware Bay is the estuary outlet of the Delaware River on the northeast seaboard of the United States, lying between the states of Delaware and New Jersey. Approximately 782 square miles (2,030 km2) in area, the bay's freshwater mixes for many miles with the saltwater of the Atlantic Ocean.
 The bay is bordered inland by the states of Delaware and New Jersey, and its mouth is framed by Cape Henlopen in Delaware and Cape May in New Jersey, on the Atlantic. Delaware Bay is bordered by six counties: Sussex, Kent, and New Castle in Delaware, and Cape May, Cumberland, and Salem in New Jersey. The Cape May–Lewes Ferry crosses Delaware Bay from North Cape May, New Jersey, to Lewes, Delaware. The bay's ports are managed by the Delaware River and Bay Authority.
@@ -75,7 +75,7 @@ Delaware Bay was designated a Ramsar Wetland of International Importance on May 
 
 == Hydrology ==
 
-Delaware Bay is the ria of the Delaware River, i.e. the drowned river valley that had been the river’s alluvial plain in periods of lower sea level during the Quaternary glaciation. While the Delaware River is by far the largest tributary of Delaware Bay, numerous smaller rivers and streams also drain to the bay. These include the Appoquinimink River, Leipsic River, Smyrna River, St. Jones River, Mispillion River, Broadkill River and Murderkill Rivers on the Delaware side, and the Salem River, Cohansey River, and Maurice Rivers on the New Jersey side.
+Delaware Bay is the ria of the Delaware River, i.e. the drowned river valley that had been the river's alluvial plain in periods of lower sea level during the Quaternary glaciation. While the Delaware River is by far the largest tributary of Delaware Bay, numerous smaller rivers and streams also drain to the bay. These include the Appoquinimink River, Leipsic River, Smyrna River, St. Jones River, Mispillion River, Broadkill River and Murderkill Rivers on the Delaware side, and the Salem River, Cohansey River, and Maurice Rivers on the New Jersey side.
 
 == Ecology ==
 Delaware Bay ecosystem is a key stopover site for over 30 species of migrating shorebirds that migrate north come May. Many birds like red knots use this Bay area to fuel up their energy reserves on horseshoe crab eggs after the long journey. Delaware Bay hosts the largest population of horseshoe crabs in the world.
@@ -95,7 +95,7 @@ The bay is one of the most important navigational channels in the United States;
 The U.S Coast Guard sector for Delaware Bay was established in 2005, and has 570 active personnel, and 195 reservists.
 
 ### Red knot
-Source: <https://en.wikipedia.org/wiki/Red_knot> (CC BY-SA), retrieved 2026-11-13.
+Source: <https://en.wikipedia.org/wiki/Red_knot> (CC BY-SA), retrieved 2026-12-24. Revision 1387261113.
 
 The red knot or just knot (Calidris canutus) is a medium-sized shorebird which breeds in tundra and the Arctic Cordillera in the far north of Canada, Europe, and Russia. It is the type species of the genus Calidris. Six subspecies are recognised.
 Their diet varies according to season; arthropods and larvae are the preferred food items at the breeding grounds, while various hard-shelled molluscs are consumed at other feeding sites at other times. North American breeders migrate to coastal areas in Europe and South America, while the Eurasian populations winter in Africa, Papua New Guinea, Australia, and New Zealand. This species forms enormous flocks when not breeding.
@@ -138,43 +138,80 @@ While feeding in mudflats during the winter and migration red knots are tactile 
 [...trimmed]
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-11-13. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
-| graysq -> vulture | ga | Cathartes aura -> Sciurus carolinensis | 2 record(s): Cathartes aura eats Sciurus carolinensis; Cathartes aura preysOn Sciurus carolinensis |
-| graysq -> eagle | ga | Haliaeetus leucocephalus -> Sciurus carolinensis | 2 record(s): Haliaeetus leucocephalus eats Sciurus carolinensis; Haliaeetus leucocephalus preysOn Sciurus carolinensis |
-| vulture -> eagle | ga | Haliaeetus leucocephalus -> Cathartes aura | 1 record(s): Haliaeetus leucocephalus eats Cathartes aura |
+| Sweetgum -> Eastern gray squirrel | g | Sciurus carolinensis -> Liquidambar styraciflua | 1 record(s): Sciurus carolinensis eats Liquidambar styraciflua |
+| Atlantic ribbed mussel -> Atlantic horseshoe crab | g | Limulus polyphemus -> Geukensia demissa | 1 record(s): Limulus polyphemus preysOn Geukensia demissa |
+| Atlantic ribbed mussel -> Red knot | gg | Calidris -> Geukensia | 1 record(s): Calidris mauri preysOn Geukensia demissa |
+| Atlantic horseshoe crab -> Red knot | g | Calidris canutus -> Limulus polyphemus | 1 record(s): Calidris canutus eats Limulus polyphemus |
+| Muskrat -> Raccoon | g | Procyon lotor -> Ondatra zibethicus | 3 record(s): Procyon lotor eats Ondatra zibethicus; Procyon lotor preysOn Ondatra zibethicus |
+| Mallard -> Raccoon | g | Procyon lotor -> Anas platyrhynchos | 2 record(s): Procyon lotor preysOn Anas platyrhynchos |
+| Eastern gray squirrel -> Raccoon | g | Procyon lotor -> Sciurus carolinensis | 1 record(s): Procyon lotor preysOn Sciurus carolinensis |
+| Muskrat -> Red fox | g | Vulpes vulpes -> Ondatra zibethicus | 4 record(s): Vulpes vulpes eats Ondatra zibethicus; Vulpes vulpes fulva preysOn Ondatra zibethicus; Vulpes vulpes preysOn Ondatra zibethicus |
+| Mallard -> Red fox | g | Vulpes vulpes -> Anas platyrhynchos | 3 record(s): Vulpes vulpes eats Anas platyrhynchos; Vulpes vulpes preysOn Anas platyrhynchos |
+| Eastern gray squirrel -> Red fox | g | Vulpes vulpes -> Sciurus carolinensis | 4 record(s): Vulpes vulpes fulva eats Sciurus carolinensis; Vulpes vulpes eats Sciurus carolinensis; Vulpes vulpes preysOn Sciurus carolinensis |
+| Raccoon -> Red fox | g | Vulpes vulpes -> Procyon lotor | 3 record(s): Vulpes vulpes eats Procyon lotor; Vulpes vulpes preysOn Procyon lotor |
+| Muskrat -> Bald eagle | g | Haliaeetus leucocephalus -> Ondatra zibethicus | 2 record(s): Haliaeetus leucocephalus eats Ondatra zibethicus; Haliaeetus leucocephalus preysOn Ondatra zibethicus |
+| Mallard -> Bald eagle | g | Haliaeetus leucocephalus -> Anas platyrhynchos | 2 record(s): Haliaeetus leucocephalus eats Anas platyrhynchos; Haliaeetus leucocephalus preysOn Anas platyrhynchos |
+| Snow goose -> Bald eagle | g | Haliaeetus leucocephalus -> Anser caerulescens | 2 record(s): Haliaeetus leucocephalus eats Anser caerulescens; Haliaeetus leucocephalus preysOn Anser caerulescens |
+| Laughing gull -> Bald eagle | g | Haliaeetus leucocephalus -> Leucophaeus atricilla | 0 record(s):  |
+| Raccoon -> Bald eagle | g | Haliaeetus leucocephalus -> Procyon lotor | 2 record(s): Haliaeetus leucocephalus eats Procyon lotor; Haliaeetus leucocephalus preysOn Procyon lotor |
+| Muskrat -> Turkey vulture | g | Cathartes aura -> Ondatra zibethicus | 1 record(s): Cathartes aura eats Ondatra zibethicus |
+| Mallard -> Turkey vulture | g | Cathartes aura -> Anas platyrhynchos | 1 record(s): Cathartes aura eats Anas platyrhynchos |
+| Snow goose -> Turkey vulture | g | Cathartes aura -> Anser caerulescens | 1 record(s): Cathartes aura eats Anser caerulescens |
+| Raccoon -> Turkey vulture | g | Cathartes aura -> Procyon lotor | 4 record(s): Cathartes aura septentrionalis eats Procyon lotor; Cathartes aura eats Procyon lotor; Cathartes aura preysOn Procyon lotor |
+| Eastern gray squirrel -> Turkey vulture | ga | Cathartes aura -> Sciurus carolinensis | 2 record(s): Cathartes aura eats Sciurus carolinensis; Cathartes aura preysOn Sciurus carolinensis |
+| Eastern gray squirrel -> Bald eagle | ga | Haliaeetus leucocephalus -> Sciurus carolinensis | 2 record(s): Haliaeetus leucocephalus eats Sciurus carolinensis; Haliaeetus leucocephalus preysOn Sciurus carolinensis |
+| Turkey vulture -> Bald eagle | ga | Haliaeetus leucocephalus -> Cathartes aura | 1 record(s): Haliaeetus leucocephalus eats Cathartes aura |
+| Snow goose -> Red fox | ga | Vulpes vulpes -> Anser caerulescens | 1 record(s): Vulpes vulpes eats Anser caerulescens |
+| Red knot -> Red fox | ga | Vulpes vulpes -> Calidris canutus | 2 record(s): Vulpes vulpes eats Calidris canutus; Vulpes vulpes preysOn Calidris canutus |
+| Turkey vulture -> Red fox | ga | Vulpes vulpes -> Cathartes aura | 1 record(s): Vulpes vulpes eats Cathartes aura |
+| Black-eyed-susan -> Canada goose | gf | Branta canadensis -> Rudbeckia hirta | 0 record(s):  |
+| Horse-nettle -> Red-winged Blackbird | gg | Agelaius phoeniceus -> Solanum carolinense | 0 record(s):  |
+| Black-eyed-susan -> Red-winged Blackbird | gf | Agelaius phoeniceus -> Rudbeckia hirta | 0 record(s):  |
+| American Pokeweed -> Red-winged Blackbird | gg | Agelaius phoeniceus -> Phytolacca americana | 0 record(s):  |
+| Horse-nettle -> Mallard | gg | Anas platyrhynchos -> Solanum carolinense | 0 record(s):  |
+| Common Milkweed -> Mallard | g | Anas platyrhynchos -> Asclepias syriaca | 1 record(s): Anas platyrhynchos eats Asclepias syriaca |
+| Black-eyed-susan -> Mallard | g | Anas platyrhynchos -> Rudbeckia hirta | 1 record(s): Anas platyrhynchos eats Rudbeckia hirta |
+| Japanese Honeysuckle -> Mallard | g | Anas platyrhynchos -> Lonicera japonica | 2 record(s): Anas platyrhynchos eats Lonicera japonica; Anas platyrhynchos eats Lonicera nigra |
+| American Pokeweed -> Mallard | g | Anas platyrhynchos -> Phytolacca americana | 1 record(s): Anas platyrhynchos eats Phytolacca americana |
+| Horse-nettle -> Monarch butterfly | gg | Danaus plexippus -> Solanum carolinense | 0 record(s):  |
+| Common Milkweed -> Monarch butterfly | g | Danaus plexippus -> Asclepias syriaca | 4 record(s): Danaus plexippus plexippus eats Asclepias syriaca; Danaus plexippus eats Asclepias syriaca; Danaus plexippus plexippus preysOn Asclepias syriaca |
+| Black-eyed-susan -> Monarch butterfly | g | Danaus plexippus -> Rudbeckia hirta | 1 record(s): Danaus plexippus eats Rudbeckia hirta |
+| Japanese Honeysuckle -> Monarch butterfly | gg | Danaus plexippus -> Lonicera japonica | 0 record(s):  |
+| American Pokeweed -> Monarch butterfly | g | Danaus plexippus -> Phytolacca americana | 1 record(s): Danaus plexippus eats Phytolacca americana |
+| Japanese Honeysuckle -> White-tailed deer | g | Odocoileus virginianus -> Lonicera japonica | 1 record(s): Odocoileus virginianus eats Lonicera japonica |
+| Horse-nettle -> Common Eastern Bumble Bee | g | Bombus impatiens -> Solanum carolinense | 1 record(s): Bombus impatiens eats Solanum carolinense |
+| Common Milkweed -> Common Eastern Bumble Bee | gg | Bombus impatiens -> Asclepias syriaca | 0 record(s):  |
+| Black-eyed-susan -> Common Eastern Bumble Bee | g | Bombus impatiens -> Rudbeckia hirta | 1 record(s): Bombus impatiens eats Rudbeckia hirta |
+| Japanese Honeysuckle -> Common Eastern Bumble Bee | gg | Bombus impatiens -> Lonicera japonica | 0 record(s):  |
+| Common Milkweed -> Common Buckeye | g | Junonia coenia -> Asclepias syriaca | 1 record(s): Junonia coenia eats Asclepias syriaca |
+| Black-eyed-susan -> Common Buckeye | gg | Junonia coenia -> Rudbeckia hirta | 0 record(s):  |
+| Japanese Honeysuckle -> Common Buckeye | gf | Junonia coenia -> Lonicera japonica | 0 record(s):  |
+| Common Milkweed -> Eastern cottontail | g | Sylvilagus floridanus -> Asclepias syriaca | 1 record(s): Sylvilagus floridanus eats Asclepias syriaca |
+| Black-eyed-susan -> Eastern cottontail | gg | Sylvilagus floridanus -> Rudbeckia hirta | 0 record(s):  |
+| Black-eyed-susan -> Great Egret | gf | Ardea alba -> Rudbeckia hirta | 0 record(s):  |
+| Horse-nettle -> Red fox | gg | Vulpes vulpes -> Solanum carolinense | 0 record(s):  |
+| Japanese Honeysuckle -> Red fox | g | Vulpes vulpes -> Lonicera japonica | 2 record(s): Vulpes vulpes eats Lonicera japonica; Vulpes vulpes eats Lonicera nigra |
+| American Pokeweed -> Red fox | g | Vulpes vulpes -> Phytolacca americana | 1 record(s): Vulpes vulpes eats Phytolacca americana |
+| Canada goose -> Red fox | g | Vulpes vulpes -> Branta canadensis | 2 record(s): Vulpes vulpes eats Branta canadensis; Vulpes vulpes preysOn Branta canadensis |
+| White-tailed deer -> Red fox | g | Vulpes vulpes -> Odocoileus virginianus | 4 record(s): Vulpes vulpes fulva eats Odocoileus virginianus; Vulpes vulpes eats Odocoileus virginianus; Vulpes vulpes preysOn Odocoileus virginianus |
+| Eastern cottontail -> Red fox | g | Vulpes vulpes -> Sylvilagus floridanus | 5+ record(s): Vulpes vulpes eats Sylvilagus floridanus; Vulpes vulpes fulva preysOn Sylvilagus floridanus; Vulpes vulpes preysOn Sylvilagus floridanus |
+| North American beaver -> Red fox | g | Vulpes vulpes -> Castor canadensis | 1 record(s): Vulpes vulpes eats Castor canadensis |
+| Horse-nettle -> Raccoon | gg | Procyon lotor -> Solanum carolinense | 0 record(s):  |
+| Japanese Honeysuckle -> Raccoon | gf | Procyon lotor -> Lonicera japonica | 0 record(s):  |
 
 ### Links with no GloBI record (be careful with these)
-- spartina -> snowgoose (no evidence entry)
-- phrag -> muskrat (no evidence entry)
-- phrag -> mallard (no evidence entry)
-- Diatoms and dinoflagellates -> mussel (no evidence entry)
-- sweetgum -> graysq (no evidence entry)
-- mussel -> crab (no evidence entry)
-- mussel -> knot (no evidence entry)
-- mussel -> raccoon (no evidence entry)
-- crab -> knot (no evidence entry)
-- crab -> lgull (no evidence entry)
-- muskrat -> raccoon (no evidence entry)
-- mallard -> raccoon (no evidence entry)
-- graysq -> raccoon (no evidence entry)
-- muskrat -> fox (no evidence entry)
-- mallard -> fox (no evidence entry)
-- graysq -> fox (no evidence entry)
-- raccoon -> fox (no evidence entry)
-- muskrat -> eagle (no evidence entry)
-- mallard -> eagle (no evidence entry)
-- snowgoose -> eagle (no evidence entry)
-- lgull -> eagle (no evidence entry)
-- raccoon -> eagle (no evidence entry)
-- muskrat -> vulture (no evidence entry)
-- mallard -> vulture (no evidence entry)
-- snowgoose -> vulture (no evidence entry)
-- raccoon -> vulture (no evidence entry)
-- phrag -> snowgoose (no evidence entry)
-- snowgoose -> fox (no evidence entry)
-- knot -> fox (no evidence entry)
-- vulture -> fox (no evidence entry)
+- American Pokeweed -> Raccoon (not queried this run)
+- Red-winged Blackbird -> Raccoon (not queried this run)
+- White-tailed deer -> Raccoon (not queried this run)
+- Eastern cottontail -> Raccoon (not queried this run)
+- Canada goose -> Bald eagle (not queried this run)
+- Red-winged Blackbird -> Bald eagle (not queried this run)
+- White-tailed deer -> Bald eagle (not queried this run)
+- Eastern cottontail -> Bald eagle (not queried this run)
+- North American beaver -> Bald eagle (not queried this run)
+- Great Egret -> Bald eagle (not queried this run)
 

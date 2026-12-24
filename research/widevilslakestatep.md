@@ -1,6 +1,6 @@
 # Research file: Devil's Lake State Park (widevilslakestatep)
 
-Retrieved 2026-11-13. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Wisconsin, USA. Coordinates 43.408, -89.7095. Kind: Lakes & wetlands.
@@ -14,17 +14,17 @@ Wisconsin, USA. Coordinates 43.408, -89.7095. Kind: Lakes & wetlands.
 
 **Current sources:** Wikipedia: Devil's Lake State Park <https://en.wikipedia.org/wiki/Devil's_Lake_State_Park_(Wisconsin)>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
 
-## 3. Species in the app (23)
-squawroot (conopholis americana), marginalfern (dryopteris marginalis), weymouthpine (pinus strobus), whiteflowerlea (polymnia canadensis), polecatweed (symplocarpus foetidus), redpuccoon (sanguinaria canadensis), blackcappedchi (poecile atricapillus), americangoldfi (spinus tristis), americanredsqu (tamiasciurus hudsonicus), easterngraysqu (sciurus carolinensis), whitetaileddee (odocoileus virginianus), americanbeaver (castor canadensis), americancrow (corvus brachyrhynchos), bluejay (cyanocitta cristata), americanrobin (turdus migratorius), turkeyvulture (cathartes aura), raccoon (procyon lotor), timberrattlesn (crotalus horridus), blackbear (ursus americanus), sun (sunlight), rain (rainfall), soil (soil and nutrients), decomp (decomposer community)
+## 3. Species in the app (26)
+Squawroot (Conopholis americana), Marginal Fern (Dryopteris marginalis), Eastern white pine (Pinus strobus), Whiteflower leafcup (Polymnia canadensis), Polecatweed (Symplocarpus foetidus), Black-capped Chickadee (Poecile atricapillus), American Goldfinch (Spinus tristis), American red squirrel (Tamiasciurus hudsonicus), Eastern gray squirrel (Sciurus carolinensis), White-tailed deer (Odocoileus virginianus), North American beaver (Castor canadensis), American Crow (Corvus brachyrhynchos), Blue Jay (Cyanocitta cristata), American Robin (Turdus migratorius), Turkey vulture (Cathartes aura), Raccoon (Procyon lotor), Timber rattlesnake (Crotalus horridus), American black bear (Ursus americanus), Mapleleaf viburnum (Viburnum acerifolium), Virginian Juniper (Juniperus virginiana), Stag's-horn Sumach (Rhus typhina), Bittersweet (Solanum dulcamara), Buckthorn (Rhamnus cathartica), Common Eastern Bumble Bee (Bombus impatiens), Spongy moth (Lymantria dispar), Harlequin ladybird (Harmonia axyridis)
 
 ## 4. Wikipedia text
 ### Devils Lake State Park-Iansr
-Source: <https://en.wikipedia.org/wiki/Devils_Lake_State_Park-Iansr> (CC BY-SA), retrieved 2026-11-13.
+Source: <https://en.wikipedia.org/wiki/Devils_Lake_State_Park-Iansr> (CC BY-SA), retrieved 2026-12-24.
 
 (not retrieved)
 
 ### Devil's Lake State Park (Wisconsin)
-Source: <https://en.wikipedia.org/wiki/Devil%27s_Lake_State_Park_%28Wisconsin%29> (CC BY-SA), retrieved 2026-11-13.
+Source: <https://en.wikipedia.org/wiki/Devil%27s_Lake_State_Park_%28Wisconsin%29> (CC BY-SA), retrieved 2026-12-24. Revision 1392189912.
 
 Devil's Lake State Park is a state park located in the Baraboo Range in eastern Sauk County, Wisconsin, United States. It is just south of the city of Baraboo, around 35 mi (56 km) northwest of Madison, and is on the western edge of the last ice-sheet deposited during the Wisconsin glaciation. The state park encompasses 9,217 acres (3,730 ha); it is the largest state park in Wisconsin. The state park is known for its 500-foot-high (150 m) quartzite bluffs along the 360-acre (150 ha) Devil's Lake, which was created by a glacier depositing terminal moraines that plugged the north and south ends of the gap in the bluffs during the last ice age approximately 12,000 years ago. The sand at the bottom of Devil's Lake is thought to be deposited by glaciers.
 There are many quartzite rock formations, such as Balanced Rock and Devil's Doorway, throughout the park. Effigy mounds are also located throughout the park. The park contains approximately eleven miles of the 1,200-mile (1,900 km) Ice Age Trail. It is consistently ranked as the most visited Wisconsin state park. During the fall, the park's brilliant foliage makes it a popular attraction. Parfrey's Glen, Wisconsin's first state natural area, is managed by Devil's Lake State Park and located just east of the park.
@@ -88,7 +88,7 @@ Northern Lights Campground features a decent sledding hill.
 
 === Rock climbing ===
 
-The geology of the Baraboo Hills surrounding Devil's Lake makes it one of the premier rock climbing areas in the Midwest, with climbs of varying difficulty. The Baraboo Hills are primarily quartzite, which is solid enough to climb. Most outcroppings in the region, especially in the Driftless Area, are composed of sandstone or limestone, which are too brittle to climb safely.
+The geology of the Baraboo Hills surrounding Devil's Lake makes it one of the premier rock climbing areas in the Midwest, with climbs of varying difficulty. The Baraboo Hills are primarily quartzite, a hard rock that is solid for climbing. This contrasts with the sandstone and limestone outcroppings in the wider region, especially in the Driftless Area, which are softer and generally more easily broken.
 Devil's Lake has enjoyed a history of rock climbing since early ascents in the 20th century. Climbers such as the Stettner Brothers, and members of the hard-climbing group "DLFA" have frequented the park extensively. Guidebooks cover more than a lifetime's worth of unique "routes" and sub-areas of the park. For climbers, unique names for each major bluff formation is important in finding specific climbs and areas. The climbing style and protection system at Devil's Lake is known for its difficult, glassy rock and traditional fall-protection methods and anchors.
 There have been occasional deaths, injuries, and emergency rescues among the rock climbers at Devil's Lake.
 
@@ -96,45 +96,78 @@ There have been occasional deaths, injuries, and emergency rescues among the roc
 The "East Bluff" refers to the Eastern outcroppings in the park, and includes many sub-areas for climbers, including "Doorway Mass" which are climbs surrounding the famous Devil's Doorway formation, "Balanced Rock Wall" near the famous Balanced rock, and an area off of the CCC trail known as the "East Ramparts" which is the most popular due to the high concentration of sheer, unbroken cliff faces to climb.
 
 ==== West Bluff ====
-The west side of the park features climbing areas such as "Stettner Rocks", The Cleo Amphitheatre, and the "Lost Face". The Cleo Amphitheatre features the classic climb of a 25 ft freestanding spire known as "Cleopatra
+The west side of the park features climbing areas such as "Stettner Rocks", The Cleo Amphitheatre, and the "Lost Face". The Cleo Amphitheatre features the classic climb of a 25 ft freestand
 [...trimmed]
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-11-13. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
+| Eastern white pine -> Black-capped Chickadee | g | Poecile atricapillus -> Pinus strobus | 1 record(s): Poecile atricapillus eats Pinus strobus |
+| Whiteflower leafcup -> Black-capped Chickadee | gf | Poecile atricapillus -> Polymnia canadensis | 0 record(s):  |
+| Eastern white pine -> American Goldfinch | gg | Spinus tristis -> Pinus strobus | 0 record(s):  |
+| Whiteflower leafcup -> American Goldfinch | gf | Spinus tristis -> Polymnia canadensis | 0 record(s):  |
+| Eastern white pine -> American red squirrel | g | Tamiasciurus hudsonicus -> Pinus strobus | 1 record(s): Tamiasciurus hudsonicus eats Pinus strobus |
+| Whiteflower leafcup -> American red squirrel | gf | Tamiasciurus hudsonicus -> Polymnia canadensis | 0 record(s):  |
+| Eastern white pine -> Eastern gray squirrel | g | Sciurus carolinensis -> Pinus strobus | 1 record(s): Sciurus carolinensis eats Pinus strobus |
+| Whiteflower leafcup -> Eastern gray squirrel | gf | Sciurus carolinensis -> Polymnia canadensis | 0 record(s):  |
+| Eastern white pine -> White-tailed deer | g | Odocoileus virginianus -> Pinus strobus | 1 record(s): Odocoileus virginianus eats Pinus strobus |
+| Whiteflower leafcup -> White-tailed deer | gf | Odocoileus virginianus -> Polymnia canadensis | 0 record(s):  |
+| Eastern white pine -> North American beaver | g | Castor canadensis -> Pinus strobus | 1 record(s): Castor canadensis eats Pinus strobus |
+| Whiteflower leafcup -> American Crow | gf | Corvus brachyrhynchos -> Polymnia canadensis | 0 record(s):  |
+| Whiteflower leafcup -> Blue Jay | gf | Cyanocitta cristata -> Polymnia canadensis | 0 record(s):  |
+| Eastern white pine -> American Robin | gg | Turdus migratorius -> Pinus strobus | 0 record(s):  |
+| Whiteflower leafcup -> American Robin | gf | Turdus migratorius -> Polymnia canadensis | 0 record(s):  |
+| American red squirrel -> Turkey vulture | g | Cathartes aura -> Tamiasciurus hudsonicus | 1 record(s): Cathartes aura eats Tamiasciurus hudsonicus |
+| Eastern gray squirrel -> Turkey vulture | g | Cathartes aura -> Sciurus carolinensis | 2 record(s): Cathartes aura eats Sciurus carolinensis; Cathartes aura preysOn Sciurus carolinensis |
+| White-tailed deer -> Turkey vulture | g | Cathartes aura -> Odocoileus virginianus | 3 record(s): Cathartes aura septentrionalis eats Odocoileus virginianus; Cathartes aura eats Odocoileus virginianus; Cathartes aura preysOn Odocoileus virginianus |
+| North American beaver -> Turkey vulture | g | Cathartes aura -> Castor canadensis | 1 record(s): Cathartes aura eats Castor canadensis |
+| Eastern white pine -> Raccoon | g | Procyon lotor -> Pinus strobus | 1 record(s): Procyon lotor eats Pinus strobus |
+| Polecatweed -> Raccoon | gf | Procyon lotor -> Symplocarpus foetidus | 0 record(s):  |
+| Black-capped Chickadee -> Raccoon | g | Procyon lotor -> Poecile atricapillus | 1 record(s): Procyon lotor eats Poecile atricapillus |
+| Eastern gray squirrel -> Raccoon | g | Procyon lotor -> Sciurus carolinensis | 1 record(s): Procyon lotor preysOn Sciurus carolinensis |
+| White-tailed deer -> Raccoon | g | Procyon lotor -> Odocoileus virginianus | 3 record(s): Procyon lotor lotor eats Odocoileus virginianus; Procyon lotor eats Odocoileus virginianus |
+| American red squirrel -> Timber rattlesnake | g | Crotalus horridus -> Tamiasciurus hudsonicus | 1 record(s): Crotalus horridus preysOn Tamiasciurus hudsonicus |
+| Eastern gray squirrel -> Timber rattlesnake | g | Crotalus horridus -> Sciurus carolinensis | 2 record(s): Crotalus horridus eats Sciurus carolinensis; Crotalus horridus preysOn Sciurus carolinensis |
+| Polecatweed -> American black bear | g | Ursus americanus -> Symplocarpus foetidus | 1 record(s): Ursus americanus eats Symplocarpus foetidus |
+| White-tailed deer -> American black bear | g | Ursus americanus -> Odocoileus virginianus | 2 record(s): Ursus americanus eats Odocoileus virginianus; Ursus americanus preysOn Odocoileus virginianus |
+| North American beaver -> American black bear | g | Ursus americanus -> Castor canadensis | 1 record(s): Ursus americanus eats Castor canadensis |
+| Stag's-horn Sumach -> Black-capped Chickadee | g | Poecile atricapillus -> Rhus typhina | 1 record(s): Poecile atricapillus eats Rhus typhina |
+| Virginian Juniper -> American Goldfinch | gf | Spinus tristis -> Juniperus virginiana | 0 record(s):  |
+| Mapleleaf viburnum -> Common Eastern Bumble Bee | gg | Bombus impatiens -> Viburnum acerifolium | 0 record(s):  |
+| Stag's-horn Sumach -> Common Eastern Bumble Bee | g | Bombus impatiens -> Rhus typhina | 1 record(s): Bombus impatiens eats Rhus typhina |
+| Bittersweet -> Common Eastern Bumble Bee | g | Bombus impatiens -> Solanum dulcamara | 0 record(s):  |
+| Buckthorn -> Common Eastern Bumble Bee | gg | Bombus impatiens -> Rhamnus cathartica | 0 record(s):  |
+| Eastern white pine -> Spongy moth | g | Lymantria dispar -> Pinus strobus | 1 record(s): Lymantria dispar eats Pinus strobus |
+| Mapleleaf viburnum -> Spongy moth | g | Lymantria dispar -> Viburnum acerifolium | 1 record(s): Lymantria dispar eats Viburnum acerifolium |
+| Stag's-horn Sumach -> Spongy moth | g | Lymantria dispar -> Rhus typhina | 1 record(s): Lymantria dispar eats Rhus typhina |
+| Virginian Juniper -> Spongy moth | g | Lymantria dispar -> Juniperus virginiana | 1 record(s): Lymantria dispar eats Juniperus virginiana |
+| Buckthorn -> Spongy moth | gg | Lymantria dispar -> Rhamnus cathartica | 0 record(s):  |
+| Virginian Juniper -> American red squirrel | gf | Tamiasciurus hudsonicus -> Juniperus virginiana | 0 record(s):  |
+| Mapleleaf viburnum -> Eastern gray squirrel | gg | Sciurus carolinensis -> Viburnum acerifolium | 0 record(s):  |
+| Stag's-horn Sumach -> Eastern gray squirrel | gf | Sciurus carolinensis -> Rhus typhina | 0 record(s):  |
+| Virginian Juniper -> Eastern gray squirrel | g | Sciurus carolinensis -> Juniperus virginiana | 1 record(s): Sciurus carolinensis eats Juniperus virginiana |
+| Bittersweet -> Eastern gray squirrel | gg | Sciurus carolinensis -> Solanum dulcamara | 0 record(s):  |
+| Mapleleaf viburnum -> White-tailed deer | g | Odocoileus virginianus -> Viburnum acerifolium | 1 record(s): Odocoileus virginianus eats Viburnum acerifolium |
+| Virginian Juniper -> White-tailed deer | gf | Odocoileus virginianus -> Juniperus virginiana | 1 record(s): Odocoileus virginianus borealis eats Juniperus virginiana |
+| Mapleleaf viburnum -> North American beaver | g | Castor canadensis -> Viburnum acerifolium | 1 record(s): Castor canadensis eats Viburnum acerifolium |
+| Stag's-horn Sumach -> North American beaver | g | Castor canadensis -> Rhus typhina | 1 record(s): Castor canadensis eats Rhus typhina |
+| Stag's-horn Sumach -> American Crow | g | Corvus brachyrhynchos -> Rhus typhina | 1 record(s): Corvus brachyrhynchos eats Rhus typhina |
+| Bittersweet -> American Crow | gg | Corvus brachyrhynchos -> Solanum dulcamara | 0 record(s):  |
+| Spongy moth -> American Crow | g | Corvus brachyrhynchos -> Lymantria dispar | 1 record(s): Corvus brachyrhynchos eats Lymantria dispar |
+| Spongy moth -> Blue Jay | g | Cyanocitta cristata -> Lymantria dispar | 1 record(s): Cyanocitta cristata eats Lymantria dispar |
+| Mapleleaf viburnum -> American Robin | gg | Turdus migratorius -> Viburnum acerifolium | 0 record(s):  |
+| Stag's-horn Sumach -> American Robin | g | Turdus migratorius -> Rhus typhina | 2 record(s): Turdus migratorius eats Rhus typhina; Turdus migratorius preysOn Rhus typhina |
+| Virginian Juniper -> American Robin | g | Turdus migratorius -> Juniperus virginiana | 1 record(s): Turdus migratorius eats Juniperus virginiana |
+| Bittersweet -> American Robin | g | Turdus migratorius -> Solanum dulcamara | 0 record(s):  |
+| Buckthorn -> American Robin | g | Turdus migratorius -> Rhamnus cathartica | 1 record(s): Turdus migratorius eats Rhamnus cathartica |
+| Eastern white pine -> Harlequin ladybird | gg | Harmonia axyridis -> Pinus strobus | 0 record(s):  |
+| Mapleleaf viburnum -> Harlequin ladybird | gg | Harmonia axyridis -> Viburnum acerifolium | 0 record(s):  |
 
 ### Links with no GloBI record (be careful with these)
-- weymouthpine -> blackcappedchi (no evidence entry)
-- whiteflowerlea -> blackcappedchi (no evidence entry)
-- weymouthpine -> americangoldfi (no evidence entry)
-- whiteflowerlea -> americangoldfi (no evidence entry)
-- redpuccoon -> americangoldfi (no evidence entry)
-- weymouthpine -> americanredsqu (no evidence entry)
-- whiteflowerlea -> americanredsqu (no evidence entry)
-- weymouthpine -> easterngraysqu (no evidence entry)
-- whiteflowerlea -> easterngraysqu (no evidence entry)
-- weymouthpine -> whitetaileddee (no evidence entry)
-- whiteflowerlea -> whitetaileddee (no evidence entry)
-- weymouthpine -> americanbeaver (no evidence entry)
-- whiteflowerlea -> americancrow (no evidence entry)
-- whiteflowerlea -> bluejay (no evidence entry)
-- weymouthpine -> americanrobin (no evidence entry)
-- whiteflowerlea -> americanrobin (no evidence entry)
-- redpuccoon -> americanrobin (no evidence entry)
-- americanredsqu -> turkeyvulture (no evidence entry)
-- easterngraysqu -> turkeyvulture (no evidence entry)
-- whitetaileddee -> turkeyvulture (no evidence entry)
-- americanbeaver -> turkeyvulture (no evidence entry)
-- weymouthpine -> raccoon (no evidence entry)
-- polecatweed -> raccoon (no evidence entry)
-- blackcappedchi -> raccoon (no evidence entry)
-- easterngraysqu -> raccoon (no evidence entry)
-- whitetaileddee -> raccoon (no evidence entry)
-- americanredsqu -> timberrattlesn (no evidence entry)
-- easterngraysqu -> timberrattlesn (no evidence entry)
-- polecatweed -> blackbear (no evidence entry)
-- whitetaileddee -> blackbear (no evidence entry)
-- americanbeaver -> blackbear (no evidence entry)
+- Buckthorn -> Harlequin ladybird (not queried this run)
+- Mapleleaf viburnum -> American black bear (not queried this run)
+- Virginian Juniper -> American black bear (not queried this run)
+- Buckthorn -> American black bear (not queried this run)
 

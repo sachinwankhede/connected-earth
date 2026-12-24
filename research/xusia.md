@@ -1,6 +1,6 @@
 # Research file: Loess Hills (xusia)
 
-Retrieved 2026-11-13. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Iowa, USA. Coordinates 41.8, -95.8. Kind: Grassland.
@@ -12,14 +12,14 @@ Iowa, USA. Coordinates 41.8, -95.8. Kind: Grassland.
 
 **Current notes on sources:** The species list comes from GBIF occurrence records inside a circle around the park, so it can include nearby areas. Feeding links come from GloBI records and the sources listed where they state them; others are general ecology and are illustrative.
 
-**Current sources:** Wikipedia: Loess Hills <https://en.wikipedia.org/wiki/Loess_Hills>; Wikipedia: Juniperus virginiana <https://en.wikipedia.org/wiki/Juniperus_virginiana>; Wikipedia: Bullsnake <https://en.wikipedia.org/wiki/Bullsnake>; Wikipedia: Prairie vole <https://en.wikipedia.org/wiki/Prairie_vole>; Wikipedia: Plains pocket gopher <https://en.wikipedia.org/wiki/Plains_pocket_gopher>
+**Current sources:** Wikipedia: Loess Hills <https://en.wikipedia.org/wiki/Loess_Hills>; Wikipedia: Loess Hills <https://en.wikipedia.org/wiki/Loess_Hills>; Wikipedia: Juniperus virginiana <https://en.wikipedia.org/wiki/Juniperus_virginiana>; Wikipedia: Bullsnake <https://en.wikipedia.org/wiki/Bullsnake>; Wikipedia: Prairie vole <https://en.wikipedia.org/wiki/Prairie_vole>; Wikipedia: Plains pocket gopher <https://en.wikipedia.org/wiki/Plains_pocket_gopher>
 
-## 3. Species in the app (23)
-bluestem (andropogon gerardi), littlebluestem (schizachyrium scoparium), leadplant (amorpha canescens), milkweed (asclepias syriaca), Eastern red cedar (juniperus virginiana), monarch (danaus plexippus), bumblebee (bombus griseocollis), vole (microtus ochrogaster), deer (odocoileus virginianus), robin (turdus migratorius), shrew (blarina brevicauda), bullsnake (pituophis catenifer), badger (taxidea taxus), raccoon (procyon lotor), vulture (cathartes aura), hawk (buteo jamaicensis), coyote (canis latrans), bobcat (lynx rufus), sun (sunlight), rain (rainfall), fire (fire), loess (loess soil), decomp (decomposers)
+## 3. Species in the app (18)
+Big bluestem (Andropogon gerardi), Little bluestem (Schizachyrium scoparium), Leadplant (Amorpha canescens), Common Milkweed (Asclepias syriaca), Virginian Juniper (Juniperus virginiana), Monarch butterfly (Danaus plexippus), Brown-belted Bumble Bee (Bombus griseocollis), Prairie vole (Microtus ochrogaster), White-tailed deer (Odocoileus virginianus), American Robin (Turdus migratorius), Northern short-tailed shrew (Blarina brevicauda), Bullsnake (Pituophis catenifer sayi), American badger (Taxidea taxus), Raccoon (Procyon lotor), Turkey vulture (Cathartes aura), Red-tailed hawk (Buteo jamaicensis), Coyote (Canis latrans), Bobcat (Lynx rufus)
 
 ## 4. Wikipedia text
 ### Loess Hills
-Source: <https://en.wikipedia.org/wiki/Loess_Hills> (CC BY-SA), retrieved 2026-11-13.
+Source: <https://en.wikipedia.org/wiki/Loess_Hills> (CC BY-SA), retrieved 2026-12-24. Revision 1365442015.
 
 The Loess Hills are a formation of wind-deposited loess soil in the westernmost parts of Iowa and Missouri, and the easternmost parts of Nebraska and Kansas, along the Missouri River.
 
@@ -51,7 +51,7 @@ The Loess Hills have a rich archaeological heritage. The hills around Glenwood, 
 [...trimmed]
 
 ### Juniperus virginiana
-Source: <https://en.wikipedia.org/wiki/Juniperus_virginiana> (CC BY-SA), retrieved 2026-11-13.
+Source: <https://en.wikipedia.org/wiki/Juniperus_virginiana> (CC BY-SA), retrieved 2026-12-24. Revision 1386369045.
 
 Juniperus virginiana, also known as eastern red cedar, red cedar, Virginian juniper, eastern juniper, red juniper, and other local names, is a species of juniper native to eastern North America from southeastern Canada to the Gulf of Mexico and east of the Great Plains. Farther west it is replaced by the closely related Juniperus scopulorum (Rocky Mountain juniper) and to the southwest by Juniperus ashei (Ashe juniper).  It is not to be confused with Thuja occidentalis (eastern white cedar).
 
@@ -80,16 +80,16 @@ The pollen of Juniperus virginiana var. virginiana is a known allergen. The nomi
 
 == Uses ==
 
-The fragrant, finely grained, soft, brittle, very light, pinkish to brownish red heartwood is very durable, even in contact with soil. Because of its resistance to decay, the wood is often used for fence posts. Moths avoid the aromatic wood, and therefore it is in demand as lining for clothes chests and closets, which are often denominated "cedar closets" and "cedar chests". If correctly prepared, excellent English longbows, flatbows, and Native American sinew-backed bows can be made from it. It is marketed as "eastern red cedar" and "aromatic cedar". The best portions of the heartwood are one of the few woods that are suitable for making pencils, however the supply had so diminished by the 1940s that the wood of the incense-cedar largely replaced it.
+The fragrant, finely grained, soft, brittle, very light, pinkish to brownish red heartwood is very durable, even in contact with soil. Because of its resistance to decay, the wood is often used for fence posts. Moths avoid the aromatic wood, and therefore it is in demand as lining for clothes chests and closets, which are often denominated "cedar closets" and "cedar chests". If correctly prepared, excellent English longbows, flatbows, and Native American sinew-backed bows can be made from it. It is marketed as "eastern red cedar" and "aromatic cedar". The best portions of the heartwood are one of the few woods that are suitable for making pencils; however, the supply had so diminished by the 1940s that the wood of the incense-cedar largely replaced it.
 
 Part of the commercially available cedar oil is produced by steam distillation from wood shavings. It contains a wide variety of terpenes. The three major components, alpha-cedrene, thujopsene and cedrol, constitute more than 60% of the essential oil. The fruits also yield an essential oil which contains mostly D-Limonene.
 The oil derived from foliage and twigs has two main constituents: safrole and limonene. One minor compound is the podophyllotoxin, a non-alkaloid toxin lignan.
 Native American tribes have historically used poles of eastern red cedar wood to demarcate agreed tribal hunting territories. French traders named Baton Rouge, Louisiana, which denotes "red stick", from the reddish color of these poles. Some nations continue to use it ceremonially.
-The Cahokia Woodhenge series of timber circles that the pre-Columbian Mississippian culture in western Illinois erected 
+The Cahokia Woodhenge series of timber circles that the pre-Columbian Mississippian culture in western Illinois erected
 [...trimmed]
 
 ### Bullsnake
-Source: <https://en.wikipedia.org/wiki/Bullsnake> (CC BY-SA), retrieved 2026-11-13.
+Source: <https://en.wikipedia.org/wiki/Bullsnake> (CC BY-SA), retrieved 2026-12-24. Revision 1384382051.
 
 The bullsnake (Pituophis catenifer sayi) is a large, nonvenomous, colubrid snake. It is a subspecies of the gopher snake (Pituophis catenifer). The bullsnake is one of the largest/longest snakes of North America, reaching lengths up to 8 ft.
 
@@ -130,50 +130,40 @@ Male bullsnakes reach maturity in 1-2 years, while females reach maturity in 3-5
 == Gallery ==
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-11-13. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
-| Eastern red cedar -> deer | ga | Odocoileus virginianus -> Juniperus virginiana | 1 record(s): Odocoileus virginianus borealis eats Juniperus virginiana |
-| Eastern red cedar -> robin | ga | Turdus migratorius -> Juniperus virginiana | 1 record(s): Turdus migratorius eats Juniperus virginiana |
-| deer -> raccoon | ga | Procyon lotor -> Odocoileus virginianus | 3 record(s): Procyon lotor lotor eats Odocoileus virginianus; Procyon lotor eats Odocoileus virginianus |
-| deer -> hawk | ga | Buteo jamaicensis -> Odocoileus virginianus | 2 record(s): Buteo jamaicensis borealis eats Odocoileus virginianus; Buteo jamaicensis eats Odocoileus virginianus |
-| bullsnake -> bobcat | ga | Lynx rufus -> Pituophis catenifer | 1 record(s): Lynx rufus preysOn Pituophis catenifer |
+| Leadplant -> Brown-belted Bumble Bee | g | Bombus griseocollis -> Amorpha canescens | 1 record(s): Bombus griseocollis eats Amorpha canescens |
+| Common Milkweed -> Brown-belted Bumble Bee | g | Bombus griseocollis -> Asclepias syriaca | 1 record(s): Bombus griseocollis eats Asclepias syriaca |
+| Common Milkweed -> Monarch butterfly | g | Danaus plexippus -> Asclepias syriaca | 4 record(s): Danaus plexippus plexippus eats Asclepias syriaca; Danaus plexippus eats Asclepias syriaca; Danaus plexippus plexippus preysOn Asclepias syriaca |
+| Monarch butterfly -> American Robin | g | Turdus migratorius -> Danaus plexippus | 1 record(s): Turdus migratorius eats Danaus plexippus |
+| Prairie vole -> Northern short-tailed shrew | gg | Blarina brevicauda -> Microtus ochrogaster | 0 record(s):  |
+| Prairie vole -> American badger | gg | Taxidea taxus -> Microtus ochrogaster | 0 record(s):  |
+| Prairie vole -> Red-tailed hawk | g | Buteo jamaicensis -> Microtus ochrogaster | 1 record(s): Buteo jamaicensis eats Microtus ochrogaster |
+| Prairie vole -> Coyote | g | Canis latrans -> Microtus ochrogaster | 2 record(s): Canis latrans eats Microtus ochrogaster; Coyote preysOn Microtus ochrogaster |
+| Prairie vole -> Bobcat | g | Lynx rufus -> Microtus ochrogaster | 1 record(s): Lynx rufus eats Microtus ochrogaster |
+| American Robin -> Red-tailed hawk | g | Buteo jamaicensis -> Turdus migratorius | 2 record(s): Buteo jamaicensis eats Turdus migratorius; Buteo jamaicensis preysOn Turdus migratorius |
+| American Robin -> Raccoon | g | Procyon lotor -> Turdus migratorius | 2 record(s): Procyon lotor eats Turdus migratorius; Procyon lotor preysOn Turdus migratorius |
+| White-tailed deer -> Coyote | g | Canis latrans -> Odocoileus virginianus | 5+ record(s): Coyote eats Odocoileus virginianus; Canis latrans eats Odocoileus virginianus; Canis latrans preysOn Odocoileus virginianus |
+| White-tailed deer -> Bobcat | g | Lynx rufus -> Odocoileus virginianus | 5+ record(s): Lynx rufus eats Odocoileus virginianus; Lynx rufus preysOn Odocoileus virginianus |
+| White-tailed deer -> Turkey vulture | g | Cathartes aura -> Odocoileus virginianus | 3 record(s): Cathartes aura septentrionalis eats Odocoileus virginianus; Cathartes aura eats Odocoileus virginianus; Cathartes aura preysOn Odocoileus virginianus |
+| White-tailed deer -> American badger | g | Taxidea taxus -> Odocoileus virginianus | 1 record(s): Taxidea taxus eats Odocoileus virginianus |
+| Coyote -> Turkey vulture | g | Cathartes aura -> Canis latrans | 1 record(s): Cathartes aura eats Canis latrans |
+| Bobcat -> Turkey vulture | g | Cathartes aura -> Lynx rufus | 1 record(s): Cathartes aura eats Lynx rufus |
+| Northern short-tailed shrew -> Red-tailed hawk | g | Buteo jamaicensis -> Blarina brevicauda | 2 record(s): Buteo jamaicensis eats Blarina brevicauda; Buteo jamaicensis preysOn Blarina brevicauda |
+| Northern short-tailed shrew -> American badger | g | Taxidea taxus -> Blarina brevicauda | 1 record(s): Taxidea taxus eats Blarina brevicauda |
+| Northern short-tailed shrew -> Coyote | g | Canis latrans -> Blarina brevicauda | 1 record(s): Canis latrans eats Blarina brevicauda |
+| Raccoon -> Coyote | g | Canis latrans -> Procyon lotor | 3 record(s): Canis latrans eats Procyon lotor; Canis latrans preysOn Procyon lotor |
+| Raccoon -> Bobcat | g | Lynx rufus -> Procyon lotor | 4 record(s): Lynx rufus eats Procyon lotor; Lynx rufus preysOn Procyon lotor |
+| American badger -> Coyote | g | Canis latrans -> Taxidea taxus | 1 record(s): Canis latrans eats Taxidea taxus |
+| American badger -> Bobcat | g | Lynx rufus -> Taxidea taxus | 1 record(s): Lynx rufus eats Taxidea taxus |
+| Virginian Juniper -> White-tailed deer | ga | Odocoileus virginianus -> Juniperus virginiana | 1 record(s): Odocoileus virginianus borealis eats Juniperus virginiana |
+| Virginian Juniper -> American Robin | ga | Turdus migratorius -> Juniperus virginiana | 1 record(s): Turdus migratorius eats Juniperus virginiana |
+| White-tailed deer -> Raccoon | ga | Procyon lotor -> Odocoileus virginianus | 3 record(s): Procyon lotor lotor eats Odocoileus virginianus; Procyon lotor eats Odocoileus virginianus |
+| White-tailed deer -> Red-tailed hawk | ga | Buteo jamaicensis -> Odocoileus virginianus | 2 record(s): Buteo jamaicensis borealis eats Odocoileus virginianus; Buteo jamaicensis eats Odocoileus virginianus |
+| Bullsnake -> Bobcat | ga | Lynx rufus -> Pituophis catenifer | 1 record(s): Lynx rufus preysOn Pituophis catenifer |
 
 ### Links with no GloBI record (be careful with these)
-- bluestem -> vole (no evidence entry)
-- littlebluestem -> vole (no evidence entry)
-- bluestem -> deer (no evidence entry)
-- littlebluestem -> deer (no GloBI record found; from general ecology)
-- leadplant -> deer (no GloBI record found; from general ecology)
-- leadplant -> bumblebee (no evidence entry)
-- milkweed -> bumblebee (no evidence entry)
-- milkweed -> monarch (no evidence entry)
-- Eastern red cedar -> raccoon (no evidence entry)
-- Eastern red cedar -> coyote (no GloBI record found; from general ecology)
-- monarch -> robin (no evidence entry)
-- vole -> shrew (no evidence entry)
-- vole -> bullsnake (no evidence entry)
-- vole -> badger (no evidence entry)
-- vole -> hawk (no evidence entry)
-- vole -> coyote (no evidence entry)
-- vole -> bobcat (no evidence entry)
-- robin -> hawk (no evidence entry)
-- robin -> raccoon (no evidence entry)
-- robin -> bullsnake (no evidence entry)
-- deer -> coyote (no evidence entry)
-- deer -> bobcat (no evidence entry)
-- deer -> vulture (no evidence entry)
-- deer -> badger (no evidence entry)
-- coyote -> vulture (no evidence entry)
-- bobcat -> vulture (no evidence entry)
-- shrew -> hawk (no evidence entry)
-- shrew -> badger (no evidence entry)
-- shrew -> coyote (no evidence entry)
-- bullsnake -> hawk (no evidence entry)
-- bullsnake -> coyote (no evidence entry)
-- raccoon -> coyote (no evidence entry)
-- raccoon -> bobcat (no evidence entry)
-- badger -> coyote (no evidence entry)
-- badger -> bobcat (no evidence entry)
+(none)
 

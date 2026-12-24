@@ -1,9 +1,9 @@
 # Research file: Pascagoula River (xusms)
 
-Retrieved 2026-11-13. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
-Mississippi, USA. Coordinates 30.55, -88.6. Kind: Lakes & wetlands.
+Mississippi, USA. Coordinates 30.755, -88.6669. Kind: Lakes & wetlands.
 
 ## 2. What the app says today
 **Story:** (none)
@@ -12,14 +12,14 @@ Mississippi, USA. Coordinates 30.55, -88.6. Kind: Lakes & wetlands.
 
 **Current notes on sources:** The species list comes from GBIF occurrence records inside a circle around the park, so it can include nearby areas. Feeding links come from GloBI records and the sources listed where they state them; others are general ecology and are illustrative.
 
-**Current sources:** Wikipedia: Pascagoula River <https://en.wikipedia.org/wiki/Pascagoula_River>; Wikipedia: American alligator <https://en.wikipedia.org/wiki/American_alligator>; Wikipedia: Taxodium distichum <https://en.wikipedia.org/wiki/Taxodium_distichum>; Wikipedia: North American river otter <https://en.wikipedia.org/wiki/North_American_river_otter>; Wikipedia: Osprey <https://en.wikipedia.org/wiki/Osprey>; Wikipedia: Gulf sturgeon <https://en.wikipedia.org/wiki/Gulf_sturgeon>
+**Current sources:** Wikipedia: Pascagoula River <https://en.wikipedia.org/wiki/Pascagoula_River>; Wikipedia: Pascagoula River <https://en.wikipedia.org/wiki/Pascagoula_River>; Wikipedia: Taxodium distichum <https://en.wikipedia.org/wiki/Taxodium_distichum>; Wikipedia: North American river otter <https://en.wikipedia.org/wiki/North_American_river_otter>; Wikipedia: Osprey <https://en.wikipedia.org/wiki/Osprey>; Wikipedia: Gulf sturgeon <https://en.wikipedia.org/wiki/Gulf_sturgeon>; Wikipedia: American alligator <https://en.wikipedia.org/wiki/American_alligator>
 
-## 3. Species in the app (21)
-sun (sunlight), flood (river flood pulse), soil (alluvial soil & nutrients), decomp (fungi and bacteria), cypress (taxodium distichum), Water oak (quercus nigra), catbrier (smilax bona-nox), yaupon (ilex vomitoria), deer (odocoileus virginianus), foxsq (sciurus niger), Nutria (myocastor coypus), jay (cyanocitta cristata), Aquatic insect larvae (ephemeroptera), Bluegill (lepomis macrochirus), raccoon (procyon lotor), otter (lontra canadensis), osprey (pandion haliaetus), vulture (cathartes aura), cotton (agkistrodon piscivorus), gator (alligator mississippiensis), bobcat (lynx rufus)
+## 3. Species in the app (14)
+Bald cypress (Taxodium distichum), Water Oak (Quercus nigra), Catbrier (Smilax bona-nox), Yaupon (Ilex vomitoria), White-tailed deer (Odocoileus virginianus), Blue Jay (Cyanocitta cristata), Bluegill (Lepomis macrochirus), Raccoon (Procyon lotor), North American river otter (Lontra canadensis), Osprey (Pandion haliaetus), Turkey vulture (Cathartes aura), Cottonmouth (Agkistrodon piscivorus), American alligator (Alligator mississippiensis), Bobcat (Lynx rufus)
 
 ## 4. Wikipedia text
 ### Pascagoula River
-Source: <https://en.wikipedia.org/wiki/Pascagoula_River> (CC BY-SA), retrieved 2026-11-13.
+Source: <https://en.wikipedia.org/wiki/Pascagoula_River> (CC BY-SA), retrieved 2026-12-24. Revision 1390425788.
 
 The Pascagoula River is a river, about 80 miles (130 km) long, in southeastern Mississippi in the United States. The river drains an area of about 8,800 square miles (23,000 km2) and flows into Mississippi Sound of the Gulf of Mexico. The Pascagoula River Basin is managed by the Pat Harrison Waterway District.
 
@@ -52,48 +52,8 @@ Singing River (lower 8 miles of the river)
 == History ==
 According to local Euro-American legend, the peace-loving Pascagoula tribe walked single file into the Singing River because the local Biloxi tribe were planning to attack. Anola, a Biloxi "princess", eloped with the Pascagoula chief Altama, although she was engaged to a Biloxi chieftain. Anola's angry would-be husband led his soldiers into battle with the Pascagoula. Outnumbered and fearing enslavement by the Biloxi, the tribe joined hands and walked into the river singing a death song. This section of the Pascagoula River became known as the "Singing River" because of this death song, which reportedly can still be heard at night.
 
-### American alligator
-Source: <https://en.wikipedia.org/wiki/American_alligator> (CC BY-SA), retrieved 2026-11-13.
-
-The American alligator (Alligator mississippiensis), sometimes referred to as a common alligator or just gator, is a large crocodilian reptile native to the Southeastern United States. It is one of the two extant species in the genus Alligator, and is larger than the only other living alligator species, the Chinese alligator.
-Adult male American alligators measure 3.4 to 4.8 m (11.2 to 15.7 ft) in length, and can weigh up to 450 kg (1,000 lb), with unverified sizes of up to 5.84 m (19.2 ft) and weights of 1,000 kg (2,200 lb) making it the heaviest member of the family Alligatoridae, and the second longest one, after the black caiman. Females are smaller, measuring 2.6 to 3.35 m (8.5 to 11.0 ft) in length. The American alligator inhabits subtropical and tropical freshwater wetlands, such as marshes and cypress swamps, from southern Oklahoma and Texas to North Carolina. It is distinguished from the sympatric American crocodile by its broader U-shaped snout, with overlapping jaws and darker coloration, and is less tolerant of saltwater but more tolerant of cooler climates than the American crocodile, which is found only in tropical and warm subtropical climates.
-American alligators are apex predators and consume fish, amphibians, reptiles, birds, mammals, and other American alligators. Hatchlings feed mostly on invertebrates. They play an important role as ecosystem engineers in wetland ecosystems through the creation of alligator holes, which provide both wet and dry habitats for other organisms. Throughout the year (in particular during the breeding season), American alligators bellow to declare territory, and locate suitable mates. Male American alligators use infrasound to attract females. Eggs are laid in a nest of vegetation, sticks, leaves, and mud in a sheltered spot on land near water. Young are born with yellow bands around their bodies and are protected by their mother for up to one year. This species displays parental care, which is rare for most reptiles. Mothers protect their eggs during the incubation period, and move the hatchlings to the water using their mouths. American alligators exhibit parental care for up to 3 years post birth.
-The conservation status of the American alligator is listed as Least Concern by the International Union for Conservation of Nature. Historically, hunting had decimated their population, and the American alligator was listed as an endangered species by the Endangered Species Act of 1973. Subsequent conservation efforts have allowed their numbers to increase and the species was removed from endangered status in 1987. The species is the official state reptile of three states: Florida, Louisiana, and Mississippi.
-
-== History and taxonomy ==
-The American alligator was first classified in 1801 by French zoologist François Marie Daudin as Crocodilus mississipiensis. In 1807, Georges Cuvier created the genus Alligator for it, based on the English common name alligator (derived from Spanish word el lagarto, "the lizard").
-The American alligator and its closest living relative, the Chinese alligator, belong the subfamily Alligatorinae. Alligatorinae is the sister group to the caimans of Caimaninae, which together comprise the family Alligatoridae shown in this cladogram:
-
-=== Evolution ===
-
-Fossils identical to the American alligator are found throughout the Pleistocene, from 2.5 million to 11.7 thousand years ago. In 2016, a Late Miocene fossil skull of an alligator, dating to approximately seven or eight million years ago, was discovered in Marion County, Florida. Unlike the other extinct alligator species of the same genus, the fossil skull was virtually indistinguishable from that of the modern American alligator. This alligator and the American alligator are considered to be sister taxa, suggesting that the A. mississippiensis lineage has existed in North America for seven to eight million years. However in 2020, a study reconsiders that American alligators Late Miocene record, with the older fossils being reassigned to Alligator mefferdi and Alligator hailensis, and with American alligators evolving sometime during the Middle Pleistocene.
-The alligator's full mitochondrial genome was sequenced in the 1990s, and it suggests the animal evolved at a rate similar to mammals and greater than birds and most cold-blooded vertebrates. However, the full genome, published in 2014, suggests that the alligator evolved much more slowly than mammals and birds.
-
-== Characteristics ==
-
-Domestic American alligators range from long and slender to short and robust, possibly in response to variations in factors such as growth rate, diet, and climate.
-
-=== Size ===
-The American alligator is a relatively large species of crocodilian. On average, it is the largest species in the family Alligatoridae, with only the black caiman being possibly larger. Weight varies considerably depending on length, age, health, season, and available food sources. Similar to many other reptiles that range expansively into temperate zones, American alligators from the northern end of their range, such as southern Arkansas, Alabama, and northern North Carolina, tend to reach smaller sizes. Large adult American alligators tend to be relatively robust and bulky compared to other similar-length crocodilians; for example, captive males measuring 3 to 4 m (9 ft 10 in to 13 ft 1 in) were found to weigh 200 to 350 kg (440 to 770 lb), although captive specimens may outweigh wild specimens due to lack of hunting behavior and other stressors.
-Large male American alligators reach an expected maximum size up to 4.6 m (15 ft 1 in) in length and weigh up to 900 kg (2,000 lb), while females reach an expected maximum of 3 m (9 ft 10 in). However, the largest free-ranging female had a total length of 3.35 m (11 ft 0 in) and weighed 147 kg (324 lb). On rare occasions, a large, old male may grow to an even greater length.
-
-==== Largest ====
-During the 19th and 20th centuries, larger males reaching 5 to 6 m (16 ft 5 in to 19 ft 8 in) were reported. The largest reported individual size was a male killed in 1890 by Edward McIlhenny on Marsh Island, Louisiana, and reportedly measured at 5.84 m (19 ft 2 in) in length, but no voucher specimen was available, since the American alligator was left on a muddy bank after having been measured due to having been too massive to relocate. If the size of this animal was correct, it would have weighed about 1,000 kg (2,200 lb). In Arkansas, a man killed an American alligator that was 4.04 m (13 ft 3 in) and 626 kg (1,380 lb). The largest American alligator ever killed in Florida was 5.31 m (17 ft 5 in), as reported by the Everglades National Park, although this record is unverified. The largest American alligator scientifically verified in Florida for the period from 1977 to 1993 was reportedly 4.23 m (13 ft 11 in) and weighed 473 kg (1,043 lb), although another specimen (size estimated from skull) may have measured 4.54 m (14 ft 11 in). A specimen that was 4.5 m (14 ft 9 in) long and weighed 458.8 kg (1,011.5 lb) is the largest American alligator killed in Alabama and has been declared the SCI world record in 2014.
-
-==== Reported sizes ====
-
-==== Average ====
-American alligators do not normally reach such extreme sizes. In mature males, most specimens grow up to about 3.4 m (11 ft 2 in) in length, and weigh up to 360 kg (790 lb), while in females, the mature size is normally around 2.6 m (8 ft 6 in), with a body weight up to 91 kg (201 lb). In Newnans Lake, Florida, adult males averaged 73.2 kg (161 lb) in weight and 2.47 m (8 ft 1 in) in length, while adult females averaged 55.1 kg (121 lb) and measured 2.22 m (7 ft 3 in). In Lake Griffin State Park, Florida, adults weighed on average 57.9 kg (128 lb). Weight at sexual maturity per one study was stated as averaging 30 kg (66 lb) while adult weight was claimed as 160 kg (350 lb).
-
-==== Relation to age ====
-There is a common presumption stated throughout reptilian literature that crocodilians, including the American alligator, exhibit indeterminate growth, meaning the animal continues to grow for the duration of its life. However, these claims are largely based on assumptions and observations of juvenile and young adult crocodilians, and recent studies are beginning to contradict this claim. For example, one long-term mark-recapture study (1979–2015) done at the Tom Yawkey Wildlife Center in South Carolina found evidence to support patterns of determinate growth, with growth ceasing upon reaching a certain age (43 years for males and 31 years for females).
-
-==== Sexual dimorphism ====
-While noticeable in very mature specimens, the sexual dimorphism in size of the American alligator is relatively modest among crocodilians. For contrast, the sexual dimorphism of saltwater crocodiles is much more extreme, with mature males nearly twice as long as and at least four times as heavy as female saltwater crocodiles. Given that female American alligators have relatively higher s
-[...trimmed]
-
 ### Taxodium distichum
-Source: <https://en.wikipedia.org/wiki/Taxodium_distichum> (CC BY-SA), retrieved 2026-11-13.
+Source: <https://en.wikipedia.org/wiki/Taxodium_distichum> (CC BY-SA), retrieved 2026-12-24. Revision 1388519498.
 
 Taxodium distichum, the bald cypress, bald-cypress, baldcypress, or swamp cypress; French: cyprès chauve;
 cipre in Louisiana) is a deciduous conifer in the cypress family, Cupressaceae. It is native to the Southeastern United States. Hardy and tough, this tree adapts to a wide range of soil types, whether wet, salty, dry, or swampy. It is noted for the russet-red fall color of its lacy needles. It is both extremely flood tolerant and rather drought hardy. 
@@ -118,6 +78,7 @@ The closely related Taxodium ascendens (pond cypress) is treated by some botanis
 == Habitat and distribution ==
 
 The native range extends from southeastern New Jersey south to Florida and west to Central Texas and southeastern Oklahoma, and also inland up the Mississippi River to southernmost Illinois and Indiana. Ancient bald cypress forests, with some trees more than 1,700 years old, once dominated swamps in the Southeast. The original range had been thought to only reach as far north as Delaware, but researchers have now found a natural forest on the Cape May Peninsula in southern New Jersey. The species can also be found growing outside its natural native range, in New York and Pennsylvania. 
+
 The largest remaining old-growth stands are at Corkscrew Swamp Sanctuary, near Naples, Florida, and in the Three Sisters tract along eastern North Carolina's Black River. The Corkscrew trees are around 500 years of age, and some exceed 40 m (130 ft) in height. In 1985, the Black River trees were cored by a dendrochronologist from the University of Arkansas, who found that some began growing as early as 364 AD.  A subsequent visit to the area in 2019 revealed a tree dated by its tree-ring count to 605 BC, ranking as the ninth-oldest tree in the world. 
 
 In 2012, scuba divers discovered an underwater cypress forest several miles off the coast of Mobile, Alabama, in 60 feet of water. The forest contains trees that could not be dated with radiocarbon methods, indicating that they are more than 50,000 years old and thus most likely lived in the early glacial interval of the last ice age. The cypress forest is well preserved, and when samples are cut, they still smell like fresh cypress. A team, which has not yet published its results in a peer-reviewed journal, is studying the site. One possibility is that Hurricane Katrina exposed the grove of bald cypress, which had been protected under ocean floor sediments.
@@ -133,46 +94,83 @@ Some seeds are produced every year, and good seed crops occur at three- to five-
 
 Germination is epigeal. Under swamp conditions, germination generally takes place on a sphagnum moss or a wet-muck seedbed. Seeds will not germinate under water, but some will remain viable for 30 months under water. By contrast, seeds usually fail to germinate on better drained soils because of the lack of surface water. Thus, a soil saturated but not flooded for a period of one to three months after seedfall is required for germination.
 After germination, seedlings must grow fast enough to keep at least part of their crowns above floodwaters for most of the growing season. Bald cypress seedlings can endure partial shading, but require overhead light for good growth. Seedlings in swamps often reach heights of 20 to 75 cm (8 to 29.5 in) their first year. Growth is checked when a seedling is completely submerged by flooding, and prolonged submergence kills the seedling.
-In nurseries, Taxodium distichum seeds show an apparent internal dormancy that can be overcome by various treatments, usually inclu
+In nurseries, Taxodium distichum seeds show an apparent internal dormancy that can be overcome by various treatments, usually incl
+[...trimmed]
+
+### North American river otter
+Source: <https://en.wikipedia.org/wiki/North_American_river_otter> (CC BY-SA), retrieved 2026-12-24. Revision 1390502692.
+
+The North American river otter (Lontra canadensis), also known as the northern river otter and river otter, is a semiaquatic mammal that is endemic to the North American continent throughout most of Canada and along the coasts of the United States and its inland waterways. An adult North American river otter can weigh between 5 and 14 kilograms (11–31 lb). The river otter is protected and insulated by a thick, water-repellent coat of fur.
+The North American river otter, a member of the subfamily Lutrinae in the weasel family (Mustelidae), is equally versatile in the water and on land. It establishes a burrow close to the water's edge in river, lake, swamp, coastal shoreline, tidal flat, or estuary ecosystems. The den typically has many tunnel openings, one of which generally allows the otter to enter and exit the body of water. Females give birth in these burrows, producing litters of one to six young.
+North American river otters, like most predators, prey upon the most readily accessible species. Fish is a favored food among the otters, but they also consume various amphibians (such as salamanders and frogs), freshwater clams, mussels, snails, small turtles, and crayfish. The most common fish consumed are perch, suckers, and catfish. Occasional reports also show the river otter eating other small animals, such as mice, squirrels, birds, and even dogs that they have attacked and drowned.
+The range of the North American river otter has been significantly reduced by habitat loss, beginning with the European colonization of the Americas. In some regions, though, their population is controlled to allow the trapping and harvesting of otters for their fur. North American river otters are very susceptible to the effects of environmental pollution, which is a likely factor in the continued decline of their numbers. A number of reintroduction projects have been initiated to help halt the reduction in their overall population.
+
+== Taxonomy and evolution ==
+The North American river otter was first described by German naturalist Johann Christian Daniel von Schreber in 1777. The mammal was identified as a species of otter and has a variety of common names, including North American river otter, northern river otter, common otter, and simply river otter. Other documented common names are American otter, Canada otter, Canadian otter, fish otter, land otter, nearctic river otter, and Prince of Wales otter. The North American river otter was first classified in the genus Lutra, which was the early European name (from Latin), and the specific epithet canadensis means "of Canada". 
+In a new classification, the species is called Lontra canadensis, where the genus Lontra includes all the New World river otters.
+Molecular biological techniques have been used to determine when the river otter and the giant otter (Pteronura brasiliensis) of South America diverged. These analyses suggest they diverged in the Miocene epoch 23.03 to 5.33 million years ago (Mya), which is "much earlier" than indicated in the fossil record. Fossils of a giant otter dating back 3.5 Mya (during the Pliocene) have been found in the US Midwest; however, fossils of the modern river otter did not appear in North America until about 1.9 Mya.  The New World river otters originated from the Old World river otters following a migration across the Bering Land Bridge, which existed off and on between 1.8 million and 10,000 years ago. The otters migrated to North America and southwards again across the Panamanian Land Bridge, which formed 3 Mya.
+
+=== Subspecies ===
+Listed alphabetically:
+
+L. c. canadensis (Schreber, 1777) – (eastern Canada, U.S., Newfoundland)
+L. c. kodiacensis (Goldman, 1935) – (Kodiak Island, Alaska)
+L. c. lataxina (Cuvier, 1823) – (U.S.)
+L. c. mira (Goldman, 1935) – (Alaska, British Columbia)
+L. c. pacifica (J. A. Allen, 1898) – (Alaska, Canada, northern U.S., south to central California, northern Nevada, and northeastern Utah)
+L. c. periclyzomae (Elliot, 1905) – (Queen Charlotte Islands, British Columbia)
+L. c. sonora (Rhoads, 1898) – (U.S., Mexico)
+
+== Description ==
+
+The North American river otter has long and thin whiskers that are used to detect prey in dark waters. An average adult male weighs about 11.3 kilograms (25 lb) against the female's average of 8.3 kg (18 lb). Its body length ranges from 66 to 107 cm (26–42 in). About one-third of the animal's total length consists of a long, tapered tail. Tail lengths range from 30 to 50 cm (12–20 in). Large males can exceed a weight of 15 kg (33 lb). It differs from the Eurasian otter by its longer neck, narrower visage, the smaller space between the ears, and shorter tail.
+Males and female river otters show different nonsexual physical characteristics, with males typically being larger.
+North American river otters can live 21–25 years in captivity, or 8–13 years in the wild.
+
+=== Form and function ===
+
+North American river otters characteristically approach within a few meters (a few feet) of a boat or a person on shore due to their near-sightedness, a consequence of vision adapted for underwater sight. These otters have a transparent inner eyelid (called a nictitating membrane) to protect their eyes while swimming.
+Otters, like most mustelids, have 36 specialized teeth, including sharp canines and carnassials that inflict lethal bites to prey. Also, North American river otters have large molars used for crushing hard objects, such as the shells of molluscs. Additional premolars may be present. The dental formula is 3.1.4.13.1.3.2.
+
+== Distribution and habitat ==
+
+The North American river otter is found throughout North America, inhabiting inland waterways and coastal areas in Canada, the Pacific Northwest, the Atlantic states, and states on the Gulf of Mexico. They also inhabit the forested regions near the Pacific coast in North America. The species is also present throughout Alaska, including the Aleutian Islands, and the north slope of the Brooks Range.
+Urbanization and pollution, though, have resulted in a reduction in the otters' range in the United States. They are now absent or rare in Arizona, Kansas, Nebraska, New Mexico, North Dakota, Ohio, Oklahoma, South Dakota, and Tennessee. Reintroduction projects have expanded their distribution in recent years, such as in West Virginia, and especially in the Midwestern United States. Since their reintroduction to Kentucky in the early 1990s, the otters have recovered to the point that a trapping season was implemented in 2006, and the species is now found in all of the state's major waterways. In 2010, the Colorado Department of Wildlife reported the river otter, reintroduced to the state in the 1980s, was "thriving" and recommended its protection status be reconsidered. In late 2012, a river otter nicknamed Sutro Sam took up residence around the former site of the Sutro Baths in San Francisco, the first river otter sighting in that city since the 1950s. North American river otters occupy all Canadian provinces and territories, except until recently, Prince Edward Island. Otters have recently begun re-establishing themselves on Prince Edward Island. In Minnesota, otter populations have rebounded due to reintroduction efforts in the 1980s, improvements in water quality, habitat restoration, and harvest regulation. While river otters are most common in northern Minnesota, they can be seen in urban areas including the Twin Cities.
+Historical records indicate North American river otters were once populous throughout most major drainages in the continental United States and Canada prior to European settlement. North America's largest populations were found in areas with an abundance and diversity of aquatic habitats, such as coastal marshes, the Great Lakes region, and glaciated areas of New England. In addition, riverine habitats in interior regions supported smaller otter populations. The North American river otter existed on all parts of the Pacific Coast, including the seashore and inland streams and lakes.  In Mexico, North American river otters lived in the Rio Grande and Colorado River Deltas.
+
+Although commonly called a "river otter", the North American river otter is found in a wide variety of aquatic habitats, both freshwater and coastal marine, including lakes, rivers, inland wetlands, coastal shorelines, marshes, and estuaries. It can tolerate a great range of temperature and elevations. Aquatic life ties them almost exclusively to permanent watersheds. Their main requirements are a steady food supply and easy access to a body of water,  but they are sensitive to pollution and disappear from tainted areas.
+Like other otters, the North American river otter lives in a holt, or den, constructed in the burrows of other animals, or in natural hollows, such as under a log or in riverbanks. An entrance, which may be under water or above ground, leads to a nest chamber lined with leaves, grass, moss, bark, and hair.
+
+== Behavior ==
+
+North American river otters only s
 [...trimmed]
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-11-13. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
-| deer -> raccoon | ga | Procyon lotor -> Odocoileus virginianus | 3 record(s): Procyon lotor lotor eats Odocoileus virginianus; Procyon lotor eats Odocoileus virginianus |
-| cotton -> gator | ga | Alligator mississippiensis -> Agkistrodon piscivorus | 1 record(s): Alligator mississippiensis eats Agkistrodon piscivorus |
+| Water Oak -> White-tailed deer | g | Odocoileus virginianus -> Quercus nigra | 1 record(s): Odocoileus virginianus eats Quercus nigra |
+| Water Oak -> Blue Jay | gg | Cyanocitta cristata -> Quercus nigra | 0 record(s):  |
+| Yaupon -> Raccoon | g | Procyon lotor -> Ilex vomitoria | 1 record(s): Procyon lotor eats Ilex vomitoria |
+| Catbrier -> Raccoon | g | Procyon lotor -> Smilax bona-nox | 1 record(s): Procyon lotor eats Smilax bona-nox |
+| Blue Jay -> Raccoon | g | Procyon lotor -> Cyanocitta cristata | 1 record(s): Procyon lotor eats Cyanocitta cristata |
+| Bluegill -> American alligator | g | Alligator mississippiensis -> Lepomis macrochirus | 1 record(s): Alligator mississippiensis eats Lepomis macrochirus |
+| Raccoon -> American alligator | g | Alligator mississippiensis -> Procyon lotor | 3 record(s): Alligator mississippiensis eats Procyon lotor; Alligator mississippiensis preysOn Procyon lotor |
+| North American river otter -> American alligator | g | Alligator mississippiensis -> Lontra canadensis | 2 record(s): Alligator mississippiensis eats Lontra canadensis; Alligator mississippiensis preysOn Lontra canadensis |
+| Bluegill -> North American river otter | g | Lontra canadensis -> Lepomis macrochirus | 1 record(s): Lontra canadensis preysOn Lepomis macrochirus |
+| Bluegill -> Osprey | g | Pandion haliaetus -> Lepomis macrochirus | 4 record(s): Pandion haliaetus eats Lepomis macrochirus; Pandion haliaetus carolinensis eats Lepomis macrochirus; Pandion haliaetus carolinensis preysOn Lepomis macrochirus |
+| Bluegill -> Cottonmouth | gg | Agkistrodon piscivorus -> Lepomis macrochirus | 0 record(s):  |
+| White-tailed deer -> Bobcat | g | Lynx rufus -> Odocoileus virginianus | 5+ record(s): Lynx rufus eats Odocoileus virginianus; Lynx rufus preysOn Odocoileus virginianus |
+| Raccoon -> Bobcat | g | Lynx rufus -> Procyon lotor | 4 record(s): Lynx rufus eats Procyon lotor; Lynx rufus preysOn Procyon lotor |
+| White-tailed deer -> Turkey vulture | g | Cathartes aura -> Odocoileus virginianus | 3 record(s): Cathartes aura septentrionalis eats Odocoileus virginianus; Cathartes aura eats Odocoileus virginianus; Cathartes aura preysOn Odocoileus virginianus |
+| Raccoon -> Turkey vulture | g | Cathartes aura -> Procyon lotor | 4 record(s): Cathartes aura septentrionalis eats Procyon lotor; Cathartes aura eats Procyon lotor; Cathartes aura preysOn Procyon lotor |
+| White-tailed deer -> Raccoon | ga | Procyon lotor -> Odocoileus virginianus | 3 record(s): Procyon lotor lotor eats Odocoileus virginianus; Procyon lotor eats Odocoileus virginianus |
+| White-tailed deer -> American alligator | ga | Alligator mississippiensis -> Odocoileus virginianus | 2 record(s): Alligator mississippiensis eats Odocoileus virginianus; Alligator mississippiensis preysOn Odocoileus virginianus |
+| Cottonmouth -> American alligator | ga | Alligator mississippiensis -> Agkistrodon piscivorus | 1 record(s): Alligator mississippiensis eats Agkistrodon piscivorus |
+| North American river otter -> Bobcat | ga | Lynx rufus -> Lontra canadensis | 1 record(s): Lynx rufus eats Lontra canadensis |
 
 ### Links with no GloBI record (be careful with these)
-- Water oak -> deer (no evidence entry)
-- catbrier -> deer (no evidence entry)
-- cypress -> foxsq (no evidence entry)
-- yaupon -> foxsq (no evidence entry)
-- Water oak -> foxsq (no evidence entry)
-- cypress -> Nutria (no evidence entry)
-- Water oak -> jay (no evidence entry)
-- cypress -> Aquatic insect larvae (no evidence entry)
-- Water oak -> Aquatic insect larvae (no evidence entry)
-- Aquatic insect larvae -> Bluegill (no evidence entry)
-- yaupon -> raccoon (no evidence entry)
-- catbrier -> raccoon (no evidence entry)
-- jay -> raccoon (no evidence entry)
-- Bluegill -> gator (no evidence entry)
-- Nutria -> gator (no evidence entry)
-- raccoon -> gator (no evidence entry)
-- otter -> gator (no evidence entry)
-- Bluegill -> otter (no evidence entry)
-- Bluegill -> osprey (no evidence entry)
-- Bluegill -> cotton (no evidence entry)
-- deer -> bobcat (no evidence entry)
-- foxsq -> bobcat (no evidence entry)
-- Nutria -> bobcat (no evidence entry)
-- raccoon -> bobcat (no evidence entry)
-- deer -> vulture (no evidence entry)
-- raccoon -> vulture (no evidence entry)
-- foxsq -> vulture (no evidence entry)
-- Aquatic insect larvae -> vulture (no evidence entry)
-- deer -> gator (no evidence entry)
-- otter -> bobcat (no evidence entry)
+(none)
 

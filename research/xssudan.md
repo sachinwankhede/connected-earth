@@ -1,6 +1,6 @@
 # Research file: The Sudd (Ramsar wetland) (xssudan)
 
-Retrieved 2026-11-13. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 South Sudan. Coordinates 7.5, 30.5. Kind: Lakes & wetlands.
@@ -14,15 +14,15 @@ South Sudan. Coordinates 7.5, 30.5. Kind: Lakes & wetlands.
 
 **Current sources:** Wikipedia: Sudd <https://en.wikipedia.org/wiki/Sudd>
 
-## 3. Species in the app (23)
-flood (white nile flood pulse), sun (sunlight), fire (dry-season fire), soil (clay floodplain soil), Decomposers (decomposer community), papyrus (cyperus papyrus), vossia (vossia cuspidata), echino (echinochloa), phyto (microscopic algae), lechwe (kobus megaceros), White-eared kob (kobus kob), tiang (damaliscus lunatus), hippo (hippopotamus amphibius), tilapia (oreochromis niloticus), crane (balearica pavonina), lungfish (protopterus aethiopicus), tigerfish (hydrocynus forskahlii), shoebill (balaeniceps rex), pelican (pelecanus onocrotalus), fisheagle (haliaeetus vocifer), vulture (necrosyrtes monachus), croc (crocodylus niloticus), lion (panthera leo)
+## 3. Species in the app (7)
+Papyrus (Cyperus papyrus), Hippo grass (Vossia cuspidata), Phytoplankton (Microscopic algae), Nile lechwe (Kobus megaceros), Kob (Kobus kob), Hooded vulture (Necrosyrtes monachus), Nile crocodile (Crocodylus niloticus)
 
 ## 4. Wikipedia text
 ### Sudd
-Source: <https://en.wikipedia.org/wiki/Sudd> (CC BY-SA), retrieved 2026-11-13.
+Source: <https://en.wikipedia.org/wiki/Sudd> (CC BY-SA), retrieved 2026-12-24. Revision 1391147598.
 
 The Sudd (Arabic: السد, romanized: as-Sudd, Nuer: Baki̱ec, Dinka: Toc) is a vast swamp in South Sudan, formed by the White Nile's Baḥr al-Jabal section. The Arabic word sudd is derived from sadd (سد), meaning "barrier" or "obstruction". The term "the sudd" has come to refer to any large solid floating vegetation island or mat. The area which the swamp covers is one of the world's largest wetlands and the largest freshwater wetland in the Nile Basin.
-For millenia the swamp, and especially its thicket of vegetation, proved an impenetrable barrier to navigation along the Nile. The ancient Egyptians failed to penetrate the Sudd and reach the areas south of it. In AD 61, a party of Roman soldiers sent by the Emperor Nero proceeded up the White Nile but were not able to get beyond the Sudd, which marked the limit of Roman penetration into equatorial Africa. For the same reasons in later times, the search for the source of the Nile was particularly difficult; it eventually involved overland expeditions from the central African coast, so as to avoid having to travel through the Sudd.
+For millennia the swamp, and especially its thicket of vegetation, proved an impenetrable barrier to navigation along the Nile. The ancient Egyptians failed to penetrate the Sudd and reach the areas south of it. In AD 61, a party of Roman soldiers sent by the Emperor Nero proceeded up the White Nile but were not able to get beyond the Sudd, which marked the limit of Roman penetration into equatorial Africa. For the same reasons in later times, the search for the source of the Nile was particularly difficult; it eventually involved overland expeditions from the central African coast, so as to avoid having to travel through the Sudd.
 In 2019, a study suggested that increased water flows into the Sudd may be partly causing up to a third of the whole West African rise in atmospheric methane levels over the previous decade.
 
 == Location ==
@@ -57,47 +57,22 @@ Typha domingensis
 The first three species are anchored so their distribution is limited to the depth of flooding. For the last species their root system needs to be permanently in water or saturated soil, which is a good indicator of flood patterns. P. communis, E. pyramidalis and O. barthii for example dominate only in areas where the depth of flooding does not exceed 130 cm over a period of ten years or 118 cm for one month in the year.
 Floating vegetation of C. papyrus had caused blockages in the Sudd swamps on a number of occasions between 1879 and 1900, when the plants were torn out by increased flooding. C. papyrus needs saturated conditions and can tolerate flooding that is not more than 150 cm deep.
 When the matted vegetation breaks free of its moorings, it forms floating islands of vegetation up to 30 km in length. Such islands, in varying stages of decomposition, eventually break up.
-Historically, the fully floating Nile cabbage (Pistia stratiotes) was an important plant in the Sudd, but it has largely been replaced by the invasive water hyacinth (Eichhornia crassipes). The sluggish waters are host to a large population of mosquitoes and parasites that cause waterborne diseases.
+Historically, the fully floating Nile cabbage (Pistia stratiotes) was an important plant in the Sudd, but it has largely been replaced by the invasive water hyacinth (Pontederia crassipes). The sluggish waters are host to a large population of mosquitoes and parasites that cause waterborne diseases.
 
 === Fauna ===
-Including several diverse aquatic habitats like swamps, lakes, c
+Including several diverse aquatic habitats like swamps, lakes, 
 [...trimmed]
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-11-13. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
-| hippo -> vulture | ga | Necrosyrtes monachus -> Hippopotamus amphibius | 0 record(s):  |
-| hippo -> croc | ga | Crocodylus niloticus -> Hippopotamus amphibius | 0 record(s):  |
-| hippo -> lion | ga | Panthera leo -> Hippopotamus amphibius | 2 record(s): Panthera leo eats Hippopotamus amphibius |
+| Kob -> Nile crocodile | gg | Crocodylus niloticus -> Kobus kob | 0 record(s):  |
+| Nile lechwe -> Nile crocodile | gg | Crocodylus niloticus -> Kobus megaceros | 0 record(s):  |
+| Kob -> Hooded vulture | gg | Necrosyrtes monachus -> Kobus kob | 0 record(s):  |
+| Nile lechwe -> Hooded vulture | gg | Necrosyrtes monachus -> Kobus megaceros | 0 record(s):  |
 
 ### Links with no GloBI record (be careful with these)
-- vossia -> lechwe (no evidence entry)
-- echino -> lechwe (no evidence entry)
-- echino -> White-eared kob (no evidence entry)
-- echino -> tiang (no evidence entry)
-- vossia -> hippo (no evidence entry)
-- echino -> hippo (no evidence entry)
-- echino -> crane (no evidence entry)
-- phyto -> tilapia (no evidence entry)
-- tilapia -> lungfish (no evidence entry)
-- lungfish -> shoebill (no evidence entry)
-- tilapia -> shoebill (no evidence entry)
-- tilapia -> tigerfish (no evidence entry)
-- tilapia -> pelican (no evidence entry)
-- tilapia -> fisheagle (no evidence entry)
-- tilapia -> croc (no evidence entry)
-- tigerfish -> croc (no evidence entry)
-- lungfish -> croc (no evidence entry)
-- White-eared kob -> croc (no evidence entry)
-- lechwe -> croc (no evidence entry)
-- White-eared kob -> lion (no evidence entry)
-- tiang -> lion (no evidence entry)
-- White-eared kob -> vulture (no evidence entry)
-- tiang -> vulture (no evidence entry)
-- lechwe -> vulture (no evidence entry)
-- lion -> vulture (no evidence entry)
-- tiang -> croc (no evidence entry)
-- lechwe -> lion (no evidence entry)
+(none)
 

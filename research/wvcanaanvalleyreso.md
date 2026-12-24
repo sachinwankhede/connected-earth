@@ -1,6 +1,6 @@
 # Research file: Canaan Valley Resort State Park (wvcanaanvalleyreso)
 
-Retrieved 2026-11-14. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 West Virginia, USA. Coordinates 39.0288, -79.4528. Kind: Forest.
@@ -14,12 +14,12 @@ West Virginia, USA. Coordinates 39.0288, -79.4528. Kind: Forest.
 
 **Current sources:** Wikipedia: Canaan Valley Resort State Park <https://en.wikipedia.org/wiki/Canaan_Valley_Resort_State_Park>; GBIF: species occurrence records <https://www.gbif.org/>; GloBI: Global Biotic Interactions <https://www.globalbioticinteractions.org/>
 
-## 3. Species in the app (26)
-balsamfir (abies balsamea), redspruce (picea rubens), mountainwoodso (oxalis montana), cranberry (vaccinium macrocarpon), americanbeech (fagus grandifolia), orangebalsam (impatiens capensis), blackcappedchi (poecile atricapillus), darkeyedjunco (junco hyemalis), westernhoneybe (apis mellifera), monarchbutterf (danaus plexippus), commoneasternb (bombus impatiens), whitetaileddee (odocoileus virginianus), americanredsqu (tamiasciurus hudsonicus), americanbeaver (castor canadensis), groundhog (marmota monax), bluejay (cyanocitta cristata), americancrow (corvus brachyrhynchos), americanrobin (turdus migratorius), redbreastednut (sitta canadensis), timberrattlesn (crotalus horridus), blackbear (ursus americanus), coyote (canis latrans), sun (sunlight), rain (rainfall), soil (soil and nutrients), decomp (decomposer community)
+## 3. Species in the app (27)
+Balsam Fir (Abies balsamea), Red Spruce (Picea rubens), Mountain Woodsorrel (Oxalis montana), Cranberry (Vaccinium macrocarpon), American beech (Fagus grandifolia), Orange Balsam (Impatiens capensis), Black-capped Chickadee (Poecile atricapillus), Dark-eyed Junco (Junco hyemalis), Western honey bee (Apis mellifera), Monarch butterfly (Danaus plexippus), Common Eastern Bumble Bee (Bombus impatiens), White-tailed deer (Odocoileus virginianus), American red squirrel (Tamiasciurus hudsonicus), North American beaver (Castor canadensis), Groundhog (Marmota monax), Blue Jay (Cyanocitta cristata), American Crow (Corvus brachyrhynchos), American Robin (Turdus migratorius), Red-breasted Nuthatch (Sitta canadensis), Timber rattlesnake (Crotalus horridus), American black bear (Ursus americanus), Coyote (Canis latrans), Swamp dewberry (Rubus hispidus), Wild Teasel (Dipsacus fullonum), Song Sparrow (Melospiza melodia), American Goldfinch (Spinus tristis), Red-winged Blackbird (Agelaius phoeniceus)
 
 ## 4. Wikipedia text
 ### Canaan Valley Resort State Park
-Source: <https://en.wikipedia.org/wiki/Canaan_Valley_Resort_State_Park> (CC BY-SA), retrieved 2026-11-14.
+Source: <https://en.wikipedia.org/wiki/Canaan_Valley_Resort_State_Park> (CC BY-SA), retrieved 2026-12-24. Revision 1370753024.
 
 Canaan Valley Resort State Park is a state park in the eastern United States, within Canaan Valley in  Tucker County, West Virginia.  Located in the highest valley east of the Mississippi River, the park contains the second-largest inland wetland area in the United States.  The valley featured the first commercial ski development in West Virginia.
 
@@ -41,62 +41,83 @@ Canaan Valley Resort State Park features a 160 room lodge, plus 23 cabins & cott
 On Sunday, February 14, 1988, a mid-day explosion and fire in a maintenance building killed three men who were attending an air compressor for the snowmaking system. The building also contained several drums of chemicals.
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-11-14. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
-| balsamfir -> coyote | g | Canis latrans -> Abies balsamea | 1 record(s): Canis latrans eats Abies balsamea |
+| Cranberry -> Black-capped Chickadee | gg | Poecile atricapillus -> Vaccinium macrocarpon | 0 record(s):  |
+| Red Spruce -> Black-capped Chickadee | gg | Poecile atricapillus -> Picea rubens | 0 record(s):  |
+| Balsam Fir -> Black-capped Chickadee | gf | Poecile atricapillus -> Abies balsamea | 0 record(s):  |
+| Mountain Woodsorrel -> Dark-eyed Junco | gg | Junco hyemalis -> Oxalis montana | 0 record(s):  |
+| Cranberry -> White-tailed deer | gg | Odocoileus virginianus -> Vaccinium macrocarpon | 0 record(s):  |
+| Red Spruce -> White-tailed deer | gg | Odocoileus virginianus -> Picea rubens | 0 record(s):  |
+| Balsam Fir -> White-tailed deer | g | Odocoileus virginianus -> Abies balsamea | 1 record(s): Odocoileus virginianus eats Abies balsamea |
+| American beech -> White-tailed deer | g | Odocoileus virginianus -> Fagus grandifolia | 0 record(s):  |
+| Cranberry -> Western honey bee | gg | Apis mellifera -> Vaccinium macrocarpon | 0 record(s):  |
+| Mountain Woodsorrel -> Western honey bee | g | Apis mellifera -> Oxalis montana | 1 record(s): Apis mellifera eats Oxalis montana |
+| American beech -> Western honey bee | gf | Apis mellifera -> Fagus grandifolia | 0 record(s):  |
+| Orange Balsam -> Western honey bee | gg | Apis mellifera -> Impatiens capensis | 2 record(s): Apis mellifera eats Impatiens capensis; Apis eats Impatiens capensis |
+| Mountain Woodsorrel -> Monarch butterfly | gg | Danaus plexippus -> Oxalis montana | 0 record(s):  |
+| Orange Balsam -> Monarch butterfly | g | Danaus plexippus -> Impatiens capensis | 1 record(s): Danaus plexippus eats Impatiens capensis |
+| Cranberry -> Common Eastern Bumble Bee | g | Bombus impatiens -> Vaccinium macrocarpon | 1 record(s): Bombus impatiens eats Vaccinium macrocarpon |
+| American beech -> Common Eastern Bumble Bee | gf | Bombus impatiens -> Fagus grandifolia | 0 record(s):  |
+| Orange Balsam -> Common Eastern Bumble Bee | g | Bombus impatiens -> Impatiens capensis | 1 record(s): Bombus impatiens eats Impatiens capensis |
+| Red Spruce -> American red squirrel | g | Tamiasciurus hudsonicus -> Picea rubens | 2 record(s): Tamiasciurus hudsonicus eats Picea mariana; Tamiasciurus hudsonicus eats Picea rubens |
+| Balsam Fir -> American red squirrel | g | Tamiasciurus hudsonicus -> Abies balsamea | 2 record(s): Tamiasciurus hudsonicus eats Abies balsamea |
+| American beech -> American red squirrel | gf | Tamiasciurus hudsonicus -> Fagus grandifolia | 0 record(s):  |
+| Cranberry -> North American beaver | gf | Castor canadensis -> Vaccinium macrocarpon | 0 record(s):  |
+| Red Spruce -> North American beaver | g | Castor canadensis -> Picea rubens | 2 record(s): Castor canadensis eats Picea mariana; Castor canadensis eats Picea rubens |
+| Balsam Fir -> North American beaver | g | Castor canadensis -> Abies balsamea | 1 record(s): Castor canadensis eats Abies balsamea |
+| American beech -> North American beaver | g | Castor canadensis -> Fagus grandifolia | 0 record(s):  |
+| Orange Balsam -> Groundhog | g | Marmota monax -> Impatiens capensis | 1 record(s): Marmota monax eats Impatiens capensis |
+| American beech -> Blue Jay | g | Cyanocitta cristata -> Fagus grandifolia | 0 record(s):  |
+| Western honey bee -> Blue Jay | g | Cyanocitta cristata -> Apis mellifera | 1 record(s): Cyanocitta cristata preysOn Apis mellifera |
+| Monarch butterfly -> Blue Jay | g | Cyanocitta cristata -> Danaus plexippus | 0 record(s):  |
+| American beech -> American Crow | gf | Corvus brachyrhynchos -> Fagus grandifolia | 0 record(s):  |
+| Cranberry -> American Robin | gg | Turdus migratorius -> Vaccinium macrocarpon | 0 record(s):  |
+| Red Spruce -> American Robin | gf | Turdus migratorius -> Picea rubens | 0 record(s):  |
+| Balsam Fir -> American Robin | gf | Turdus migratorius -> Abies balsamea | 0 record(s):  |
+| Mountain Woodsorrel -> American Robin | gg | Turdus migratorius -> Oxalis montana | 0 record(s):  |
+| Western honey bee -> American Robin | g | Turdus migratorius -> Apis mellifera | 1 record(s): Turdus migratorius eats Apis mellifera |
+| Monarch butterfly -> American Robin | g | Turdus migratorius -> Danaus plexippus | 1 record(s): Turdus migratorius eats Danaus plexippus |
+| Red Spruce -> Red-breasted Nuthatch | gg | Sitta canadensis -> Picea rubens | 0 record(s):  |
+| Balsam Fir -> Red-breasted Nuthatch | gf | Sitta canadensis -> Abies balsamea | 0 record(s):  |
+| American red squirrel -> Timber rattlesnake | g | Crotalus horridus -> Tamiasciurus hudsonicus | 1 record(s): Crotalus horridus preysOn Tamiasciurus hudsonicus |
+| Cranberry -> American black bear | g | Ursus americanus -> Vaccinium macrocarpon | 0 record(s):  |
+| American beech -> American black bear | g | Ursus americanus -> Fagus grandifolia | 0 record(s):  |
+| White-tailed deer -> American black bear | g | Ursus americanus -> Odocoileus virginianus | 2 record(s): Ursus americanus eats Odocoileus virginianus; Ursus americanus preysOn Odocoileus virginianus |
+| Western honey bee -> American black bear | g | Ursus americanus -> Apis mellifera | 1 record(s): Ursus americanus eats Apis mellifera |
+| North American beaver -> American black bear | g | Ursus americanus -> Castor canadensis | 1 record(s): Ursus americanus eats Castor canadensis |
+| Groundhog -> American black bear | g | Ursus americanus -> Marmota monax | 1 record(s): Ursus americanus eats Marmota monax |
+| Cranberry -> Coyote | gg | Canis latrans -> Vaccinium macrocarpon | 0 record(s):  |
+| Red Spruce -> Coyote | gf | Canis latrans -> Picea rubens | 0 record(s):  |
+| Balsam Fir -> Coyote | g | Canis latrans -> Abies balsamea | 1 record(s): Canis latrans eats Abies balsamea |
+| White-tailed deer -> Coyote | g | Canis latrans -> Odocoileus virginianus | 5+ record(s): Coyote eats Odocoileus virginianus; Canis latrans eats Odocoileus virginianus; Canis latrans preysOn Odocoileus virginianus |
+| American red squirrel -> Coyote | g | Canis latrans -> Tamiasciurus hudsonicus | 3 record(s): Canis latrans eats Tamiasciurus hudsonicus; Coyote eats Tamiasciurus hudsonicus |
+| North American beaver -> Coyote | g | Canis latrans -> Castor canadensis | 4 record(s): Coyote eats Castor canadensis; Canis latrans eats Castor canadensis; Canis latrans preysOn Castor canadensis |
+| Groundhog -> Coyote | g | Canis latrans -> Marmota monax | 3 record(s): Canis latrans eats Marmota monax; Canis latrans preysOn Marmota monax |
+| American Crow -> Coyote | g | Canis latrans -> Corvus brachyrhynchos | 1 record(s): Canis latrans eats Corvus brachyrhynchos |
+| Swamp dewberry -> Song Sparrow | gg | Melospiza melodia -> Rubus hispidus | 0 record(s):  |
+| Balsam Fir -> American Goldfinch | gf | Spinus tristis -> Abies balsamea | 0 record(s):  |
+| Wild Teasel -> American Goldfinch | g | Spinus tristis -> Dipsacus fullonum | 0 record(s):  |
+| Red Spruce -> American Goldfinch | gg | Spinus tristis -> Picea rubens | 0 record(s):  |
+| American beech -> American Goldfinch | g | Spinus tristis -> Fagus grandifolia | 0 record(s):  |
+| Swamp dewberry -> Red-winged Blackbird | gg | Agelaius phoeniceus -> Rubus hispidus | 0 record(s):  |
+| Balsam Fir -> Red-winged Blackbird | gf | Agelaius phoeniceus -> Abies balsamea | 0 record(s):  |
+| Red Spruce -> Red-winged Blackbird | gf | Agelaius phoeniceus -> Picea rubens | 0 record(s):  |
 
 ### Links with no GloBI record (be careful with these)
-- cranberry -> blackcappedchi (no evidence entry)
-- redspruce -> blackcappedchi (no evidence entry)
-- balsamfir -> blackcappedchi (no evidence entry)
-- mountainwoodso -> darkeyedjunco (no evidence entry)
-- cranberry -> whitetaileddee (no evidence entry)
-- redspruce -> whitetaileddee (no evidence entry)
-- balsamfir -> whitetaileddee (no evidence entry)
-- americanbeech -> whitetaileddee (no evidence entry)
-- cranberry -> westernhoneybe (no evidence entry)
-- mountainwoodso -> westernhoneybe (no evidence entry)
-- americanbeech -> westernhoneybe (no evidence entry)
-- orangebalsam -> westernhoneybe (no evidence entry)
-- mountainwoodso -> monarchbutterf (no evidence entry)
-- orangebalsam -> monarchbutterf (no evidence entry)
-- cranberry -> commoneasternb (no evidence entry)
-- americanbeech -> commoneasternb (no evidence entry)
-- orangebalsam -> commoneasternb (no evidence entry)
-- redspruce -> americanredsqu (no evidence entry)
-- balsamfir -> americanredsqu (no evidence entry)
-- americanbeech -> americanredsqu (no evidence entry)
-- cranberry -> americanbeaver (no evidence entry)
-- redspruce -> americanbeaver (no evidence entry)
-- balsamfir -> americanbeaver (no evidence entry)
-- americanbeech -> americanbeaver (no evidence entry)
-- orangebalsam -> groundhog (no evidence entry)
-- americanbeech -> bluejay (no evidence entry)
-- westernhoneybe -> bluejay (no evidence entry)
-- monarchbutterf -> bluejay (no evidence entry)
-- americanbeech -> americancrow (no evidence entry)
-- cranberry -> americanrobin (no evidence entry)
-- redspruce -> americanrobin (no evidence entry)
-- balsamfir -> americanrobin (no evidence entry)
-- mountainwoodso -> americanrobin (no evidence entry)
-- westernhoneybe -> americanrobin (no evidence entry)
-- monarchbutterf -> americanrobin (no evidence entry)
-- redspruce -> redbreastednut (no evidence entry)
-- balsamfir -> redbreastednut (no evidence entry)
-- americanredsqu -> timberrattlesn (no evidence entry)
-- cranberry -> blackbear (no evidence entry)
-- americanbeech -> blackbear (no evidence entry)
-- whitetaileddee -> blackbear (no evidence entry)
-- westernhoneybe -> blackbear (no evidence entry)
-- americanbeaver -> blackbear (no evidence entry)
-- groundhog -> blackbear (no evidence entry)
-- cranberry -> coyote (no evidence entry)
-- redspruce -> coyote (no evidence entry)
-- whitetaileddee -> coyote (no evidence entry)
-- americanredsqu -> coyote (no evidence entry)
-- americanbeaver -> coyote (no evidence entry)
-- groundhog -> coyote (no evidence entry)
-- americancrow -> coyote (no evidence entry)
+- American beech -> Red-winged Blackbird (not queried this run)
+- Wild Teasel -> White-tailed deer (not queried this run)
+- Swamp dewberry -> Common Eastern Bumble Bee (not queried this run)
+- Wild Teasel -> Common Eastern Bumble Bee (not queried this run)
+- Swamp dewberry -> Western honey bee (not queried this run)
+- Wild Teasel -> Western honey bee (not queried this run)
+- Swamp dewberry -> Monarch butterfly (not queried this run)
+- Wild Teasel -> Monarch butterfly (not queried this run)
+- Swamp dewberry -> North American beaver (not queried this run)
+- Swamp dewberry -> Groundhog (not queried this run)
+- Wild Teasel -> American Robin (not queried this run)
+- Song Sparrow -> Timber rattlesnake (not queried this run)
+- Swamp dewberry -> Coyote (not queried this run)
 

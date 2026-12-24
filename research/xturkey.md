@@ -1,6 +1,6 @@
 # Research file: Kaçkar Mountains National Park (xturkey)
 
-Retrieved 2026-11-13. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Turkey. Coordinates 40.83, 41.15. Kind: Polar & mountain.
@@ -14,12 +14,12 @@ Turkey. Coordinates 40.83, 41.15. Kind: Polar & mountain.
 
 **Current sources:** Wikipedia: Kaçkar Mountains <https://en.wikipedia.org/wiki/Kaçkar_Mountains>; Wikipedia: Caucasian grouse <https://en.wikipedia.org/wiki/Caucasian_grouse>; Wikipedia: Chamois <https://en.wikipedia.org/wiki/Chamois>; Wikipedia: Brown bear <https://en.wikipedia.org/wiki/Brown_bear>
 
-## 3. Species in the app (23)
-rhodo (rhododendron caucasicum), Alpine meadow grasses (poa), gentian (gentiana septemfida), spruce (picea orientalis), beech (fagus orientalis), chamois (rupicapra rupicapra), roe (capreolus capreolus), goat (capra hircus), grouse (lyrurus mlokosiewiczi), squirrel (sciurus anomalus), dormouse (glis glis), boar (sus scrofa), fox (vulpes vulpes), raven (corvus corax), vulture (gypaetus barbatus), bear (ursus arctos), wolf (canis lupus), lynx (lynx lynx), sun (summer sun), snow (snowpack & glaciers), rain (black sea rain), soil (mountain soil), Fungi & soil microbes (decomposer community)
+## 3. Species in the app (12)
+Caucasian rhododendron (Rhododendron caucasicum), Crested gentian (Gentiana septemfida), Oriental spruce (Picea orientalis), Oriental beech (Fagus orientalis), Chamois (Rupicapra rupicapra), Feral goat (Capra hircus), Caucasian grouse (Lyrurus mlokosiewiczi), Caucasian squirrel (Sciurus anomalus), Common raven (Corvus corax), Bearded vulture (Gypaetus barbatus), Brown bear (Ursus arctos), Wolf (Canis lupus)
 
 ## 4. Wikipedia text
 ### Kaçkar Mountains
-Source: <https://en.wikipedia.org/wiki/Ka%C3%A7kar_Mountains> (CC BY-SA), retrieved 2026-11-13.
+Source: <https://en.wikipedia.org/wiki/Ka%C3%A7kar_Mountains> (CC BY-SA), retrieved 2026-12-24. Revision 1369306172.
 
 The Kaçkar Mountains (Turkish: Kaçkar Dağları; Armenian: Քաջքար, Kajkar), formerly known as the Lazistan Mountains or the Mountains of Khaghtik(Armenian: Խաղտեաց լեռներ), are a mountain range that rises above the Black Sea coast in northeastern Turkey.
 With the highest peak, Kaçkar Dağı, at an elevation of 3,937 metres (12,917 ft), and mountain plateaus at about 3,000 m (9,800 ft) in elevation, the range is the highest part of the Pontic Mountains. The Kaçkars are glaciated mountains that are alpine in character, with steep rocky peaks and numerous mountain lakes. The area was declared a national park in 1994.  Recreational activities in the park include hiking, camping, mountaineering, and, increasingly, heliskiing. The Kackar range boasts a wide variety of plants and wildlife such as wolves, bears, boars, feral goats, deer, jackals and wild chickens.
@@ -45,7 +45,7 @@ Kaçkar Mountains are among the most glaciated in Turkey hence ice axes and cram
 == Gallery ==
 
 ### Caucasian grouse
-Source: <https://en.wikipedia.org/wiki/Caucasian_grouse> (CC BY-SA), retrieved 2026-11-13.
+Source: <https://en.wikipedia.org/wiki/Caucasian_grouse> (CC BY-SA), retrieved 2026-12-24. Revision 1350366667.
 
 The Caucasian grouse or Caucasian black grouse (Lyrurus mlokosiewiczi) is a large bird in the grouse tribe. It is closely related to the black grouse (L. tetrix).
 
@@ -62,7 +62,7 @@ They have a group display or lek in May and June. Unlike the male Eurasian black
 It is perhaps the least-studied of all grouse in the world, and it was formerly classified as Data Deficient by the IUCN. Recent research shows that it is declining to some extent, and it is consequently listed as a Near Threatened species in 2008 with an estimated population of 30,203–63,034 worldwide in 2010. Conservation efforts have included encouraging ecotourism as a way to promote awareness of the bird and its habitat.
 
 ### Chamois
-Source: <https://en.wikipedia.org/wiki/Chamois> (CC BY-SA), retrieved 2026-11-13.
+Source: <https://en.wikipedia.org/wiki/Chamois> (CC BY-SA), retrieved 2026-12-24. Revision 1391086503.
 
 The chamois (; French: [ʃamwa] ; Rupicapra rupicapra), or Alpine chamois, is a species of goat-antelope native to mountainous parts of Europe and Western Asia, from the Pyrenees and the Cantabrian Mountain Range, the Alps, the Apennines, the Dinarides, the Tatra to the Carpathian Mountains, the Balkan Mountains, the Rila–Rhodope massif, Pindus, the northeastern mountains of Turkey, and the Caucasus. It has also been introduced to the South Island of New Zealand. Some subspecies of chamois are strictly protected in the EU under the European Habitats Directive.
 
@@ -101,68 +101,29 @@ Chamois leather, traditionally made from the hide of the chamois, is very smooth
 An artificial fabric known as "chamois" is made variously from cotton flannel, PVA, viscose, and other materials with similar qualities. It is napped to produce a plush surface similar to moleskin or chamois leather.
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-11-13. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
-| fox -> wolf | g | Canis lupus -> Vulpes vulpes | 2 record(s): Canis lupus eats Vulpes vulpes; Canis lupus preysOn Vulpes vulpes |
-| dormouse -> lynx | g | Lynx lynx -> Glis glis | 3 record(s): Lynx lynx eats Glis glis; Lynx lynx preysOn Glis glis |
+| Oriental spruce -> Caucasian squirrel | gg | Sciurus -> Picea | 4 record(s): Sciurus vulgaris eats Picea; Sciurus carolinensis eats Picea sitchensis; Sciurus vulgaris eats Picea sitchensis |
+| Oriental beech -> Caucasian squirrel | gg | Sciurus -> Fagus | 3 record(s): Sciurus vulgaris eats Fagus sylvatica; Sciurus vulgaris eats Fagus; Sciurus niger eats Fagus |
+| Feral goat -> Common raven | g | Corvus corax -> Capra hircus | 1 record(s): Corvus corax eats Capra hircus |
+| Chamois -> Bearded vulture | g | Gypaetus barbatus -> Rupicapra rupicapra | 1 record(s): Gypaetus barbatus barbatus eats Rupicapra rupicapra |
+| Feral goat -> Bearded vulture | gg | Gypaetus barbatus -> Capra hircus | 0 record(s):  |
+| Oriental beech -> Brown bear | gg | Ursus arctos -> Fagus orientalis | 0 record(s):  |
+| Chamois -> Brown bear | g | Ursus arctos -> Rupicapra rupicapra | 2 record(s): Ursus arctos eats Rupicapra rupicapra; Ursus arctos preysOn Rupicapra rupicapra |
+| Feral goat -> Brown bear | g | Ursus arctos -> Capra hircus | 5+ record(s): Ursus arctos eats Capra hircus; Ursus arctos eats Capra hircus aegagrus |
+| Caucasian grouse -> Brown bear | g | Ursus arctos -> Lyrurus mlokosiewiczi | 1 record(s): Ursus arctos eats Lyrurus mlokosiewiczi |
+| Chamois -> Brown bear | g | Ursus arctos -> Rupicapra rupicapra | 2 record(s): Ursus arctos eats Rupicapra rupicapra; Ursus arctos preysOn Rupicapra rupicapra |
+| Feral goat -> Brown bear | g | Ursus arctos -> Capra hircus | 5+ record(s): Ursus arctos eats Capra hircus; Ursus arctos eats Capra hircus aegagrus |
+| Chamois -> Wolf | g | Canis lupus -> Rupicapra rupicapra | 3 record(s): Canis lupus eats Rupicapra rupicapra; Canis lupus preysOn Rupicapra rupicapra |
+| Feral goat -> Wolf | g | Canis lupus -> Capra hircus | 8+ record(s): Canis lupus italicus eats Capra hircus; Canis lupus dingo eats Capra hircus; Canis familiaris dingo preysOn Capra hircus |
+| Caucasian grouse -> Common raven | ga | Corvus corax -> Lyrurus mlokosiewiczi | 1 record(s): Corvus corax eats Lyrurus mlokosiewiczi |
+| Caucasian squirrel -> Common raven | ga | Corvus corax -> Sciurus anomalus | 1 record(s): Corvus corax eats Sciurus anomalus |
+| Caucasian grouse -> Wolf | ga | Canis lupus -> Lyrurus mlokosiewiczi | 1 record(s): Canis lupus eats Lyrurus mlokosiewiczi |
+| Caucasian squirrel -> Wolf | ga | Canis lupus -> Sciurus anomalus | 1 record(s): Canis lupus eats Sciurus anomalus |
+| Common raven -> Wolf | ga | Canis lupus -> Corvus corax | 2 record(s): Canis lupus eats Corvus corax; Canis lupus preysOn Corvus corax |
 
 ### Links with no GloBI record (be careful with these)
-- Alpine meadow grasses -> chamois (no evidence entry)
-- spruce -> chamois (no evidence entry)
-- Alpine meadow grasses -> roe (no evidence entry)
-- spruce -> roe (no evidence entry)
-- Alpine meadow grasses -> goat (no evidence entry)
-- Alpine meadow grasses -> grouse (no evidence entry)
-- gentian -> grouse (no evidence entry)
-- spruce -> squirrel (no evidence entry)
-- beech -> squirrel (no evidence entry)
-- beech -> dormouse (no evidence entry)
-- beech -> boar (no evidence entry)
-- Alpine meadow grasses -> boar (no evidence entry)
-- grouse -> fox (no evidence entry)
-- dormouse -> fox (no evidence entry)
-- squirrel -> fox (no evidence entry)
-- roe -> fox (no evidence entry)
-- chamois -> raven (no evidence entry)
-- goat -> raven (no evidence entry)
-- roe -> raven (no evidence entry)
-- boar -> raven (no evidence entry)
-- chamois -> vulture (no evidence entry)
-- goat -> vulture (no evidence entry)
-- roe -> vulture (no evidence entry)
-- Alpine meadow grasses -> bear (no evidence entry)
-- gentian -> bear (no evidence entry)
-- beech -> bear (no evidence entry)
-- chamois -> bear (no evidence entry)
-- roe -> bear (no evidence entry)
-- goat -> bear (no evidence entry)
-- boar -> bear (no evidence entry)
-- grouse -> bear (no evidence entry)
-- dormouse -> bear (no evidence entry)
-- chamois -> bear (no evidence entry)
-- goat -> bear (no evidence entry)
-- chamois -> wolf (no evidence entry)
-- roe -> wolf (no evidence entry)
-- goat -> wolf (no evidence entry)
-- boar -> wolf (no evidence entry)
-- chamois -> lynx (no evidence entry)
-- roe -> lynx (no evidence entry)
-- goat -> lynx (no evidence entry)
-- grouse -> lynx (no evidence entry)
-- fox -> lynx (no evidence entry)
-- squirrel -> lynx (no evidence entry)
-- chamois -> fox (no evidence entry)
-- goat -> fox (no evidence entry)
-- boar -> fox (no evidence entry)
-- grouse -> raven (no evidence entry)
-- squirrel -> raven (no evidence entry)
-- dormouse -> raven (no evidence entry)
-- fox -> bear (no evidence entry)
-- grouse -> wolf (no evidence entry)
-- squirrel -> wolf (no evidence entry)
-- dormouse -> wolf (no evidence entry)
-- raven -> wolf (no evidence entry)
-- boar -> lynx (no evidence entry)
+(none)
 

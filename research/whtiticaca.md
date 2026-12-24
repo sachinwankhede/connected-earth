@@ -1,6 +1,6 @@
 # Research file: Lake Titicaca (whtiticaca)
 
-Retrieved 2026-11-14. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Peru and Bolivia. Coordinates -15.9, -69.4. Kind: Lakes & wetlands.
@@ -12,23 +12,23 @@ Peru and Bolivia. Coordinates -15.9, -69.4. Kind: Lakes & wetlands.
 
 **Current notes on sources:** The species list comes from GBIF occurrence records inside a circle around the park, so it can include nearby areas. Feeding links come from GloBI records and the sources listed where they state them; others are general ecology and are illustrative.
 
-**Current sources:** Wikipedia: Lake Titicaca <https://en.wikipedia.org/wiki/Lake_Titicaca>; Wikipedia: Titicaca water frog <https://en.wikipedia.org/wiki/Titicaca_water_frog>; Wikipedia: Titicaca grebe <https://en.wikipedia.org/wiki/Titicaca_grebe>; Wikipedia: Slate-colored coot <https://en.wikipedia.org/wiki/Slate-colored_coot>; Wikipedia: Orestias <https://en.wikipedia.org/wiki/Orestias_(fish)>; Wikipedia: Andean gull <https://en.wikipedia.org/wiki/Andean_gull>
+**Current sources:** Wikipedia: Lake Titicaca <https://en.wikipedia.org/wiki/Lake_Titicaca>; Wikipedia: Titicaca water frog <https://en.wikipedia.org/wiki/Titicaca_water_frog>; Wikipedia: Titicaca grebe <https://en.wikipedia.org/wiki/Titicaca_grebe>; Wikipedia: Orestias <https://en.wikipedia.org/wiki/Orestias_(fish)>; Wikipedia: Slate-colored coot <https://en.wikipedia.org/wiki/Slate-colored_coot>; Wikipedia: Andean gull <https://en.wikipedia.org/wiki/Andean_gull>
 
 ## 3. Species in the app (15)
-Totora reed (Schoenoplectus californicus), Stoneworts and pondweeds (Chara), Phytoplankton and algae (Diatoms and green algae), Ichu bunchgrass (Jarava ichu), Hyalella amphipods (Hyalella), Heleobia snails (Heleobia), Slate-colored coot (Fulica ardesiaca), Chilean flamingo (Phoenicopterus chilensis), Southern viscacha (Lagidium viscacia), Orestias killifish (Orestias), Titicaca water frog (Telmatobius culeus), Andean gull (Chroicocephalus serranus), Puna ibis (Plegadis ridgwayi), Rainbow trout (Oncorhynchus mykiss), Titicaca grebe (Rollandia microptera)
+California bulrush (Schoenoplectus californicus), Chara (Chara), Peruvian feathergrass (Jarava ichu), Hyalella amphipods (Hyalella), Heleobia snails (Heleobia), Andean coot (Fulica ardesiaca), Orestias (Orestias), Titicaca water frog (Telmatobius culeus), Puna ibis (Plegadis ridgwayi), Rainbow trout (Oncorhynchus mykiss), Titicaca grebe (Rollandia microptera), Dandelion (Taraxacum officinale), Rufous-collared sparrow (Zonotrichia capensis), Tasmanian bluegum (Eucalyptus globulus), Vanessa carye (Vanessa carye)
 
 ## 4. Wikipedia text
 ### Lake Titicaca
-Source: <https://en.wikipedia.org/wiki/Lake_Titicaca> (CC BY-SA), retrieved 2026-11-14.
+Source: <https://en.wikipedia.org/wiki/Lake_Titicaca> (CC BY-SA), retrieved 2026-12-24. Revision 1392206439.
 
-Lake Titicaca (; Spanish: Lago Titicaca [ˈlaɣo titiˈkaka]; Quechua: Titiqaqa and Aymara: Titiqaqa) is a large lake in the Andes mountains on the border of Bolivia and Peru. It is often called the highest navigable lake in the world. It is often listed as a freshwater lake, though its waters are slightly brackish.  Titicaca is the largest lake in South America, both in terms of the volume of water and surface area. It is the 18th largest lake in the world.  It has a surface elevation of 3,812 m (12,507 ft).
+Lake Titicaca (; Spanish: Lago Titicaca [ˈlaɣo titiˈkaka]; Quechua: Titiqaqa and Aymara: Titiqaqa) is a large lake in the Andes mountains on the border of Bolivia and Peru. It is often called the highest navigable lake in the world. It is often listed as a freshwater lake, though its waters are slightly brackish. Titicaca is the largest lake in South America, both in terms of the volume of water and surface area. It is the 18th largest lake in the world. It has a surface elevation of 3,812 m (12,507 ft).
 
 == Overview ==
 
 The lake is located at the northern end of the endorheic Altiplano basin high in the Andes on the border of Peru and Bolivia. The western part of the lake lies within the Puno Region of Peru, and the eastern side is located in the Bolivian La Paz Department.
 The lake consists of two nearly separate subbasins connected by the Strait of Tiquina, which is 800 m (2,620 ft) across at the narrowest point. The larger subbasin, Lago Grande (also called Lago Chucuito), has a mean depth of 135 m (443 ft) and a maximum depth of 284 m (932 ft). The smaller subbasin, Wiñaymarka (also called Lago Pequeño, "little lake"), has an average depth of 9 m (30 ft) and a maximum depth of 40 m (131 ft). The overall average depth of the lake is 107 m (351 ft).
 Five major river systems feed into Lake Titicaca. In order of their relative flow volumes, these are Ramis, Coata, Ilave, Huancané, and Suchez. More than 20 other smaller streams empty into Titicaca. The lake has 41 islands, some of which are densely populated.
-Having only a single season of free circulation, the lake is monomictic, and water passes through Lago Huiñaimarca and flows out the single outlet at the Río Desaguadero, which then flows south through Bolivia to Lake Poopó. This only accounts for about 10% of the lake's water balance. Evapotranspiration, caused by strong winds and intense sunlight at high altitude, balances the remaining 90% of the water loss. Its waters are slightly brackish, with UNESCO reporting its salinity as ranging from 5.2-5.5 parts per 1000.  It is nearly a closed lake.
+Having only a single season of free circulation, the lake is monomictic, and water passes through Lago Huiñaimarca and flows out the single outlet at the Río Desaguadero, which then flows south through Bolivia to Lake Poopó. This only accounts for about 10% of the lake's water balance. Evapotranspiration, caused by strong winds and intense sunlight at high altitude, balances the remaining 90% of the water loss. Its waters are slightly brackish, with UNESCO reporting its salinity as ranging from 5.2 to 5.5 parts per 1000. It is nearly a closed lake.
 
 Since 2000, Lake Titicaca has experienced constantly receding water levels. Between April and November 2009 alone, the water level dropped by 81 cm (32 in), reaching the lowest level since 1949. This drop is caused by shortened rainy seasons and the melting of glaciers feeding the tributaries of the lake. Water pollution is also an increasing concern because cities in the Titicaca watershed grow, sometimes outpacing solid waste and sewage treatment infrastructure. According to the Global Nature Fund (GNF), Titicaca's biodiversity is threatened by water pollution and the introduction of new species by humans. A 2011 United Nations report found alarming concentrations of cadmium, arsenic, and lead in various parts of the lake. In 2012, the GNF nominated the lake "Threatened Lake of the Year".
 
@@ -45,7 +45,7 @@ With a surface area of 8,372 km2 (3,232 sq mi) and an elevation of 3,812 m (12,5
 == Ecology ==
 
 Lake Titicaca is home to more than 530 aquatic species.
-The lake holds large populations of water birds and was designated as a Ramsar Site on August 26, 1998. It has also been designated an Important Bird Area (IBA), in both Bolivia and Peru, by BirdLife International because it supports significant populations of many bird species. Several threatened species such as the huge Titicaca water frog and the flightless Titicaca grebe are largely or entirely restricted to the lake. 
+The lake holds large populations of water birds and was designated as a Ramsar Site on 26 August 1998. It has also been designated an Important Bird Area (IBA), in both Bolivia and Peru, by BirdLife International because it supports significant populations of many bird species. Several threatened species such as the huge Titicaca water frog and the flightless Titicaca grebe are largely or entirely restricted to the lake.
 In addition to the threatened Titicaca grebe, some of the birds associated with water at Titicaca are the white-tufted grebe, Puna ibis, Chilean flamingo, Andean gull, Andean lapwing, white-backed stilt, greater yellowlegs, snowy egret, black-crowned night-heron, Andean coot, common gallinule, plumbeous rail, various ducks, wren-like rushbird, many-colored rush-tyrant, and yellow-winged blackbird.
 
 The Titicaca orestias has likely become extinct (last seen in 1938) due to competition and predation by the introduced rainbow trout and the silverside Odontesthes bonariensis. In addition to the Titicaca orestias, native fish species in the lake's basin are other species of Orestias, and the catfish Trichomycterus dispar, T. rivulatus, and Astroblepus stuebeli (the last species not in the lake itself, but in associated ecosystems). The many Orestias species in Lake Titicaca differ significantly in both habitat preference and feeding behavior. About 90% of the fish species in the basin are endemic, including 23 species of Orestias that only are found in the lake.Titicaca is home to 24 described species of freshwater snails (15 endemics, including several tiny Heleobia spp.) and less than half a dozen bivalves (all in family Sphaeriidae), but in general these are very poorly known and their taxonomy is in need of a review. The lake also has an endemic species flock of amphipods consisting of 11 Hyalella (an additional Titicaca Hyalella species is nonendemic).
@@ -53,11 +53,11 @@ Reeds and other aquatic vegetation are widespread in Lake Titicaca. Totora sedge
 
 == Geology ==
 
-The Tinajani Basin, in which Lake Titicaca lies, is an intermontane basin. This basin is a pull-apart basin created by strike-slip movement along regional faults starting in the late Oligocene and ending in the late Miocene. The initial development of the Tinajani Basin is indicated by volcanic rocks, which accumulated between 27 and 20 million years ago within this basin. They lie upon an angular unconformity which cuts across pre-basin strata. Lacustrine sediments of the Lower Tinajani Formation, which are exposed within the Tinajani Basin, demonstrate the presence of a pre-Quaternary, ancestral Lake Titicaca within it between 18 and 14 million years ago (Mya). Little is known about the prehistory of Lake Titicaca between 14 Mya and 370,000 BP because the lake sediments dating to this period lie buried beneath the bottom of Lake Titicaca and have not yet been s
+The Tinajani Basin, in which Lake Titicaca lies, is an intermontane basin. This basin is a pull-apart basin created by strike-slip movement along regional faults starting in the late Oligocene and ending in the late Miocene. The initial development of the Tinajani Basin is indicated by volcanic rocks, which accumulated between 27 and 20 million years ago within this basin. They lie upon an angular unconformity which cuts across pre-basin strata. Lacustrine sediments of the Lower Tinajani Formation, which are exposed within the Tinajani Basin, demonstrate the presence of a pre-Quaternary, ancestral Lake Titicaca within it between 18 and 14 million years ago (Mya). Little is known about the prehistory of Lake Titicaca between 14 Mya and 370,000 BP because the lake sediments dating to this period lie buried beneath the bottom of Lake Titicaca and have not yet been sam
 [...trimmed]
 
 ### Telmatobius culeus
-Source: <https://en.wikipedia.org/wiki/Telmatobius_culeus> (CC BY-SA), retrieved 2026-11-14.
+Source: <https://en.wikipedia.org/wiki/Telmatobius_culeus> (CC BY-SA), retrieved 2026-12-24. Revision 1392256864. Asked as "Titicaca water frog".
 
 Telmatobius culeus, commonly known as the Titicaca water frog or Lake Titicaca frog, is a medium-large to very large and endangered species of frog in the family Telmatobiidae. It is entirely aquatic and found only in the Lake Titicaca basin, including rivers that flow into it and smaller connected lakes like Arapa, Lagunillas and Saracocha, in the Andean highlands of Bolivia and Peru. In reference to its loose skin, it is sometimes jokingly referred to as the Titicaca scrotum frog.
 It is closely related to the more widespread and semiaquatic marbled water frog (T. marmoratus), which also occurs in shallow, coastal parts of Lake Titicaca, but lacks the excessive skin and is generally smaller (although overlapping in size with some forms of the Titicaca water frog).
@@ -108,7 +108,7 @@ The species is consumed as a traditional food or blended drink known as frog jui
 [...trimmed]
 
 ### Titicaca grebe
-Source: <https://en.wikipedia.org/wiki/Titicaca_grebe> (CC BY-SA), retrieved 2026-11-14.
+Source: <https://en.wikipedia.org/wiki/Titicaca_grebe> (CC BY-SA), retrieved 2026-12-24. Revision 1379734812.
 
 The Titicaca grebe (Rollandia microptera), also known as the Titicaca flightless grebe or short-winged grebe, is a flightless species of grebe found on the altiplano of Peru and Bolivia. As its name implies, its main population occurs on Lake Titicaca. Lake Uru Uru and Poopó, the Rio Desaguadero, and small lakes that connect to Lake Titicaca in wet years, serve as "spillovers" territory. In the past, the population was larger and several of these lakes – such as Lakes Umayo and Arapa – apparently had and may still have permanent large colonies (BirdLife International 2006). It is sometimes placed in Podiceps or a monotypic genus Centropelma. Its local name is zampullín del Titicaca.
 
@@ -135,33 +135,19 @@ Apart from drowning in gill nets, other threats are probably only relevant in th
 Pejerrey fishery occurs mostly in waters too deep to be utilized by the grebes.  While the coarser gill nets used for fishing pejerrey are technically more of a threat to the sizable grebes than the finer ones preferred for Orestias, the latter will still catch and drown especially young and inexperienced birds, and probably even attract these due to holding their favorite food. O. bonariensis is not only one of the two major hauls of the local fishing industries, but places a strain on the Orestias stocks. Insofar, a shift by the fishermen from Orestias to the silversides is likely to benefit them, the grebes, and the entire lake ecosystem.
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-11-14. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
+| Chara -> Andean coot | gg | Fulica -> Chara | 2 record(s): Fulica americana eats Chara; Fulica americana eats Chara hornemannii |
+| Hyalella amphipods -> Titicaca water frog | w | Wikipedia article Telmatobius culeus | not a GloBI link |
+| Heleobia snails -> Titicaca water frog | w | Wikipedia article Telmatobius culeus | not a GloBI link |
+| Orestias -> Titicaca water frog | w | Wikipedia article Telmatobius culeus | not a GloBI link |
+| Orestias -> Titicaca grebe | w | Wikipedia article Titicaca grebe | not a GloBI link |
+| Dandelion -> Rufous-collared sparrow | g | Zonotrichia capensis -> Taraxacum officinale | 1 record(s): Zonotrichia capensis eats Taraxacum officinale |
+| Tasmanian bluegum -> Rufous-collared sparrow | gf | Zonotrichia capensis -> Eucalyptus globulus | 0 record(s):  |
+| Dandelion -> Vanessa carye | g | Vanessa carye -> Taraxacum officinale | 1 record(s): Vanessa carye eats Taraxacum officinale |
 
 ### Links with no GloBI record (be careful with these)
-- Phytoplankton and algae -> Hyalella amphipods (no GloBI record found; from general ecology)
-- Stoneworts and pondweeds -> Hyalella amphipods (no GloBI record found; from general ecology)
-- Phytoplankton and algae -> Heleobia snails (no GloBI record found; from general ecology)
-- Stoneworts and pondweeds -> Heleobia snails (no GloBI record found; from general ecology)
-- Stoneworts and pondweeds -> Slate-colored coot (no GloBI record found; from general ecology)
-- Phytoplankton and algae -> Chilean flamingo (no GloBI record found; from general ecology)
-- Hyalella amphipods -> Chilean flamingo (no GloBI record found; from general ecology)
-- Ichu bunchgrass -> Southern viscacha (no GloBI record found; from general ecology)
-- Hyalella amphipods -> Titicaca water frog (no GloBI record found; from general ecology)
-- Heleobia snails -> Titicaca water frog (no GloBI record found; from general ecology)
-- Orestias killifish -> Titicaca water frog (no GloBI record found; from general ecology)
-- Hyalella amphipods -> Orestias killifish (no GloBI record found; from general ecology)
-- Heleobia snails -> Orestias killifish (no GloBI record found; from general ecology)
-- Phytoplankton and algae -> Orestias killifish (no GloBI record found; from general ecology)
-- Orestias killifish -> Andean gull (no GloBI record found; from general ecology)
-- Titicaca water frog -> Andean gull (no GloBI record found; from general ecology)
-- Hyalella amphipods -> Puna ibis (no GloBI record found; from general ecology)
-- Heleobia snails -> Puna ibis (no GloBI record found; from general ecology)
-- Orestias killifish -> Puna ibis (no GloBI record found; from general ecology)
-- Orestias killifish -> Rainbow trout (no GloBI record found; from general ecology)
-- Hyalella amphipods -> Rainbow trout (no GloBI record found; from general ecology)
-- Orestias killifish -> Titicaca grebe (no GloBI record found; from general ecology)
-- Titicaca water frog -> Titicaca grebe (no GloBI record found; from general ecology)
+(none)
 

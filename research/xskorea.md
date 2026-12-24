@@ -1,9 +1,9 @@
 # Research file: Korean Demilitarized Zone (xskorea)
 
-Retrieved 2026-10-29. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
-South Korea. Coordinates 38.0, 127.0. Kind: Forest.
+South Korea. Coordinates 38.0392, 126.8546. Kind: Forest.
 
 ## 2. What the app says today
 **Story:** (none)
@@ -14,15 +14,15 @@ South Korea. Coordinates 38.0, 127.0. Kind: Forest.
 
 **Current sources:** Wikipedia: Korean Demilitarized Zone <https://en.wikipedia.org/wiki/Korean_Demilitarized_Zone>; Wikipedia: Red-crowned crane <https://en.wikipedia.org/wiki/Red-crowned_crane>; Wikipedia: Long-tailed goral <https://en.wikipedia.org/wiki/Long-tailed_goral>; Wikipedia: Chinese water deer <https://en.wikipedia.org/wiki/Chinese_water_deer>; Wikipedia: Cinereous vulture <https://en.wikipedia.org/wiki/Cinereous_vulture>
 
-## 3. Species in the app (22)
-reed (phragmites australis), rice (oryza sativa), oak (quercus mongolica), Grasses & meadow herbs (setaria viridis), deer (hydropotes inermis), goral (naemorhedus caudatus), boar (sus scrofa), goose (anser albifrons), mouse (apodemus agrarius), hare (lepus coreanus), crane (grus japonensis), rdog (nyctereutes procyonoides), weasel (mustela sibirica), lcat (prionailurus bengalensis), Steppes ratsnake (elaphe dione), vulture (aegypius monachus), bear (ursus thibetanus), sun (sunlight), rain (monsoon rain), cold (winter cold), soil (soil nutrients), Fungi & bacteria (decomposer community)
+## 3. Species in the app (19)
+Mongolian oak (Quercus mongolica), Green Bristle-grass (Setaria viridis), Water deer (Hydropotes inermis), Wild boar (Sus scrofa), Greater white-fronted goose (Anser albifrons), Striped field mouse (Apodemus agrarius), Korean hare (Lepus coreanus), Red-crowned crane (Grus japonensis), Siberian weasel (Mustela sibirica), Steppe rat snake (Elaphe dione), Cinereous vulture (Aegypius monachus), Annual Fleabane (Erigeron annuus), Dandelion (Taraxacum officinale), Common Evening-primrose (Oenothera biennis), White Clover (Trifolium repens), Bristly Lady's Thumb (Persicaria longiseta), Water Chickweed (Stellaria aquatica), Small White (Pieris rapae), Red squirrel (Sciurus vulgaris)
 
 ## 4. Wikipedia text
 ### Korean Demilitarized Zone
-Source: <https://en.wikipedia.org/wiki/Korean_Demilitarized_Zone> (CC BY-SA), retrieved 2026-10-29.
+Source: <https://en.wikipedia.org/wiki/Korean_Demilitarized_Zone> (CC BY-SA), retrieved 2026-12-24. Revision 1393060044.
 
 The Korean Demilitarized Zone (Korean: 한반도/조선반도 비무장 지대), also known as the Korean DMZ, KDMZ, or simply the DMZ, is a strip of land running across the Korean Peninsula which intersects the 38th parallel north. The DMZ is a border barrier that divides the peninsula roughly in half. It was established to serve as a demilitarized zone between the sovereign states of the Democratic People's Republic of Korea (North Korea) and the Republic of Korea (South Korea) under the provisions of the Korean Armistice Agreement in 1953, an agreement between North Korea, China, and the United Nations Command.
-The DMZ is 250 kilometers (160 mi) long and about 4 kilometers (2.5 mi) wide (2 kilometers on either side of the Military demarcation line - MDL. On either side of the zone the border is heavily militarized. The zone is a frontline in the ongoing Korean conflict. There have been various incidents in and around the DMZ, with military and civilian casualties on both sides. Within the DMZ is a meeting point between the two Korean states, where negotiations take place: the small Joint Security Area (JSA) near the western end of the zone, not far from the South Korean capital Seoul. The DMZ's heavy security, particularly from the North Koreans, serves as a barrier against North Korean citizens trying to defect to South Korea. 
+The DMZ is 250 kilometers (160 mi) long and about 4 kilometers (2.5 mi) wide (2 kilometers on either side of the Military demarcation line - MDL). On either side of the zone the border is heavily militarized. The zone is a frontline in the ongoing Korean conflict. There have been various incidents in and around the DMZ, with military and civilian casualties on both sides. Within the DMZ is a meeting point between the two Korean states, where negotiations take place: the small Joint Security Area (JSA) near the western end of the zone, not far from the South Korean capital Seoul. The DMZ's heavy security, particularly from the North Koreans, serves as a barrier against North Korean citizens trying to defect to South Korea. 
 
 == Location ==
 
@@ -50,11 +50,11 @@ In late 2009, South Korean forces in conjunction with the United Nations Command
 
 == Villages ==
 
-Both North and South Korea maintain peace villages in sight of each other's side of the DMZ. In the South, Daeseong-dong is administered under the terms of the DMZ. Villagers are classed as South Korean citizens, but are exempt from paying tax and other civic requirements such as military service. In the North, Kijŏng-dong features a number of brightly painted, poured-concrete multi-story buildings and apartments with electric lighting. These features represented an unheard-of level of luxury for rural Koreans, North or South, in the 1950s. The town was oriented so that the bright blue roofs and white sides of the buildings would be the most distinguishing features when viewed from the border. However, based on scrutiny with modern telescopic lenses, it has been confirmed that the buildings are mere concrete shells lacking window glass or even interior rooms, with the building lights turned on and off at set t
+Both North and South Korea maintain peace villages in sight of each other's side of the DMZ. In the South, Daeseong-dong is administered under the terms of the DMZ. Villagers are classed as South Korean citizens, but are exempt from paying tax and other civic requirements such as military service. In the North, Kijŏng-dong features a number of brightly painted, poured-concrete multi-story buildings and apartments with electric lighting. These features represented an unheard-of level of luxury for rural Koreans, North or South, in the 1950s. The town was oriented so that the bright blue roofs and white sides of the buildings would be the most distinguishing features when viewed from the border. However, based on scrutiny with modern telescopic lenses, it has been confirmed that the buildings are mere concrete shells lacking window glass or even interior rooms, with the building lights turned on and off at set 
 [...trimmed]
 
 ### Red-crowned crane
-Source: <https://en.wikipedia.org/wiki/Red-crowned_crane> (CC BY-SA), retrieved 2026-10-29.
+Source: <https://en.wikipedia.org/wiki/Red-crowned_crane> (CC BY-SA), retrieved 2026-12-24. Revision 1385494177.
 
 The red-crowned crane (Grus japonensis), also called the Japanese crane and the Manchurian crane, is a large Northeast Asian crane among the rarest cranes in the world. In some parts of its range, it is known as a symbol of luck, longevity, and fidelity.
 
@@ -96,7 +96,7 @@ The red-crowned crane is monogamous and long-lived, with stable pair-bonding bot
 [...trimmed]
 
 ### Long-tailed goral
-Source: <https://en.wikipedia.org/wiki/Long-tailed_goral> (CC BY-SA), retrieved 2026-10-29.
+Source: <https://en.wikipedia.org/wiki/Long-tailed_goral> (CC BY-SA), retrieved 2026-12-24. Revision 1387545829.
 
 The long-tailed goral or Amur goral (Naemorhedus caudatus) is a species of ungulate of the family Bovidae found in the mountains of eastern and northern Asia, including Russia, China, and Korea. A population of this species exists in the Korean Demilitarized Zone, near the tracks of the Donghae Bukbu Line. The species is classified as endangered in South Korea, with an estimated population less than 250. It has been designated South Korean natural monument 217.
 
@@ -128,46 +128,42 @@ The agriculture business has not been kind to the goral; their habitat is being 
 Eliminating poaching will be difficult, since the most common reason is sustenance hunting. Increasing ecotourism would bring money to the poachers, so they would not have to further exploit the goral population. Captive populations in zoos are healthy, so reintroduction of this species is possible. The goral has been on the endangered species list for some time, but the species' conservation status has not changed. As long as the population continues to decline, the long-tailed goral's outlook is not a healthy one.
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-10-29. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
-| reed -> deer | gg | Hydropotes inermis -> Phragmites australis | 0 record(s):  |
-| Grasses & meadow herbs -> goose | g | Anser albifrons -> Setaria viridis | 1 record(s): Anser albifrons eats Setaria viridis |
-| rice -> goose | g | Anser albifrons -> Oryza sativa | 0 record(s):  |
-| oak -> boar | gg | Sus scrofa -> Quercus mongolica | 0 record(s):  |
-| rice -> boar | g | Sus scrofa -> Oryza sativa | 1 record(s): Sus scrofa eats Oryza sativa |
-| mouse -> boar | g | Sus scrofa -> Apodemus agrarius | 1 record(s): Sus scrofa eats Apodemus agrarius |
-| Steppes ratsnake -> boar | g | Sus scrofa -> Elaphe dione | 1 record(s): Sus scrofa eats Elaphe dione |
-| goose -> boar | g | Sus scrofa -> Anser albifrons | 2 record(s): Sus scrofa eats Anser albifrons; Sus scrofa preysOn Anser albifrons |
-| mouse -> weasel | g | Mustela sibirica -> Apodemus agrarius | 1 record(s): Mustela sibirica eats Apodemus agrarius |
-| hare -> weasel | g | Mustela sibirica -> Lepus coreanus | 1 record(s): Mustela sibirica preysOn Lepus coreanus |
-| mouse -> rdog | gg | Nyctereutes procyonoides -> Apodemus agrarius | 0 record(s):  |
-| mouse -> lcat | gg | Prionailurus bengalensis -> Apodemus agrarius | 0 record(s):  |
-| weasel -> lcat | g | Prionailurus bengalensis -> Mustela sibirica | 1 record(s): Prionailurus bengalensis eats Mustela sibirica |
-| mouse -> Steppes ratsnake | g | Elaphe dione -> Apodemus agrarius | 2 record(s): Elaphe dione eats Apodemus agrarius; Elaphe dione preysOn Apodemus agrarius |
-| hare -> rdog | gg | Nyctereutes procyonoides -> Lepus coreanus | 0 record(s):  |
-| deer -> vulture | g | Aegypius monachus -> Hydropotes inermis | 2 record(s): Aegypius monachus eats Hydropotes inermis; Aegypius monachus preysOn Hydropotes inermis |
-| deer -> rdog | g | Nyctereutes procyonoides -> Hydropotes inermis | 1 record(s): Nyctereutes procyonoides koreensis eats Hydropotes inermis |
-| boar -> lcat | ga | Prionailurus bengalensis -> Sus scrofa | 1 record(s): Prionailurus bengalensis eats Sus scrofa |
-| goose -> Steppes ratsnake | ga | Elaphe dione -> Anser albifrons | 1 record(s): Elaphe dione eats Anser albifrons |
+| Green Bristle-grass -> Greater white-fronted goose | g | Anser albifrons -> Setaria viridis | 1 record(s): Anser albifrons eats Setaria viridis |
+| Mongolian oak -> Striped field mouse | gg | Apodemus -> Quercus | 7+ record(s): Apodemus flavicollis eats Quercus; Apodemus flavicollis eats Quercus rubra; Apodemus flavicollis eats Quercus robur |
+| Mongolian oak -> Wild boar | gg | Sus scrofa -> Quercus mongolica | 0 record(s):  |
+| Striped field mouse -> Wild boar | g | Sus scrofa -> Apodemus agrarius | 1 record(s): Sus scrofa eats Apodemus agrarius |
+| Steppe rat snake -> Wild boar | g | Sus scrofa -> Elaphe dione | 1 record(s): Sus scrofa eats Elaphe dione |
+| Greater white-fronted goose -> Wild boar | g | Sus scrofa -> Anser albifrons | 2 record(s): Sus scrofa eats Anser albifrons; Sus scrofa preysOn Anser albifrons |
+| Striped field mouse -> Red-crowned crane | gg | Grus -> Apodemus | 11+ record(s): Grus grus eats Apodemus flavicollis; Grus grus preysOn Apodemus flavicollis; Grus grus eats Apodemus agrarius |
+| Steppe rat snake -> Red-crowned crane | gg | Grus -> Elaphe | 3 record(s): Grus grus eats Elaphe dione; Grus grus eats Elaphe quatuorlineata; Grus grus eats Elaphe sauromates |
+| Striped field mouse -> Siberian weasel | g | Mustela sibirica -> Apodemus agrarius | 1 record(s): Mustela sibirica eats Apodemus agrarius |
+| Korean hare -> Siberian weasel | g | Mustela sibirica -> Lepus coreanus | 1 record(s): Mustela sibirica preysOn Lepus coreanus |
+| Striped field mouse -> Steppe rat snake | g | Elaphe dione -> Apodemus agrarius | 2 record(s): Elaphe dione eats Apodemus agrarius; Elaphe dione preysOn Apodemus agrarius |
+| Water deer -> Cinereous vulture | g | Aegypius monachus -> Hydropotes inermis | 2 record(s): Aegypius monachus eats Hydropotes inermis; Aegypius monachus preysOn Hydropotes inermis |
+| Wild boar -> Cinereous vulture | g | Aegypius monachus -> Sus scrofa | 1 record(s): Aegypius monachus eats Sus scrofa |
+| Greater white-fronted goose -> Steppe rat snake | ga | Elaphe dione -> Anser albifrons | 1 record(s): Elaphe dione eats Anser albifrons |
+| Dandelion -> Greater white-fronted goose | g | Anser albifrons -> Taraxacum officinale | 1 record(s): Anser albifrons eats Taraxacum officinale |
+| White Clover -> Greater white-fronted goose | g | Anser albifrons -> Trifolium repens | 1 record(s): Anser albifrons eats Trifolium repens |
+| Bristly Lady's Thumb -> Greater white-fronted goose | gg | Anser albifrons -> Persicaria longiseta | 0 record(s):  |
+| Annual Fleabane -> Greater white-fronted goose | gf | Anser albifrons -> Erigeron annuus | 0 record(s):  |
+| Dandelion -> Wild boar | g | Sus scrofa -> Taraxacum officinale | 1 record(s): Sus scrofa eats Taraxacum officinale |
+| White Clover -> Wild boar | gf | Sus scrofa -> Trifolium repens | 0 record(s):  |
+| Bristly Lady's Thumb -> Wild boar | gf | Sus scrofa -> Persicaria longiseta | 0 record(s):  |
+| Water Chickweed -> Wild boar | gg | Sus scrofa -> Stellaria aquatica | 0 record(s):  |
+| Annual Fleabane -> Wild boar | gf | Sus scrofa -> Erigeron annuus | 0 record(s):  |
+| Dandelion -> Red squirrel | gg | Sciurus vulgaris -> Taraxacum officinale | 0 record(s):  |
+| Annual Fleabane -> Red squirrel | gf | Sciurus vulgaris -> Erigeron annuus | 0 record(s):  |
+| Dandelion -> Small White | g | Pieris rapae -> Taraxacum officinale | 1 record(s): Pieris rapae eats Taraxacum officinale |
+| White Clover -> Small White | g | Pieris rapae -> Trifolium repens | 2 record(s): Pieris rapae eats Trifolium repens; Pieris rapae eats Trifolium pallescens |
+| Bristly Lady's Thumb -> Small White | gg | Pieris rapae -> Persicaria longiseta | 0 record(s):  |
+| Water Chickweed -> Small White | gg | Pieris rapae -> Stellaria aquatica | 1 record(s): Pieris rapae eats Myosoton aquaticum |
+| Annual Fleabane -> Small White | g | Pieris rapae -> Erigeron annuus | 1 record(s): Pieris rapae eats Erigeron annuus |
+| Common Evening-primrose -> Small White | gg | Pieris rapae -> Oenothera biennis | 0 record(s):  |
 
 ### Links with no GloBI record (be careful with these)
-- Grasses & meadow herbs -> deer (no GloBI record found; from general ecology)
-- Grasses & meadow herbs -> goral (no GloBI record found; from general ecology)
-- oak -> goral (no GloBI record found; from general ecology)
-- Grasses & meadow herbs -> hare (no GloBI record found; from general ecology)
-- Grasses & meadow herbs -> mouse (no GloBI record found; from general ecology)
-- oak -> mouse (no GloBI record found; from general ecology)
-- rice -> mouse (no GloBI record found; from general ecology)
-- rice -> crane (no GloBI record found; from general ecology)
-- reed -> crane (no GloBI record found; from general ecology)
-- mouse -> crane (no GloBI record found; from general ecology)
-- Steppes ratsnake -> crane (no GloBI record found; from general ecology)
-- crane -> lcat (no GloBI record found; from general ecology)
-- oak -> bear (no GloBI record found; from general ecology)
-- Grasses & meadow herbs -> bear (no GloBI record found; from general ecology)
-- mouse -> vulture (no GloBI record found; from general ecology)
-- boar -> vulture (no GloBI record found; from general ecology)
-- deer -> bear (no GloBI record found; from general ecology)
+(none)
 

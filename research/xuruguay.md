@@ -1,6 +1,6 @@
 # Research file: Cabo Polonio National Park (xuruguay)
 
-Retrieved 2026-11-13. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Rocha, Uruguay. Coordinates -34.4, -53.8. Kind: Coast & ocean.
@@ -12,14 +12,14 @@ Rocha, Uruguay. Coordinates -34.4, -53.8. Kind: Coast & ocean.
 
 **Current notes on sources:** The species list comes from GBIF occurrence records inside a circle around the park, so it can include nearby areas. Feeding links come from GloBI records and the sources listed where they state them; others are general ecology and are illustrative.
 
-**Current sources:** Wikipedia: Cabo Polonio <https://en.wikipedia.org/wiki/Cabo_Polonio>; Wikipedia: Cabo Polonio National Park <https://en.wikipedia.org/wiki/Cabo_Polonio_National_Park>; Wikipedia: South American sea lion <https://en.wikipedia.org/wiki/South_American_sea_lion>; Wikipedia: South American fur seal <https://en.wikipedia.org/wiki/South_American_fur_seal>
+**Current sources:** Wikipedia: Cabo Polonio National Park <https://en.wikipedia.org/wiki/Cabo_Polonio_National_Park>; Wikipedia: South American fur seal <https://en.wikipedia.org/wiki/South_American_fur_seal>; Wikipedia: South American sea lion <https://en.wikipedia.org/wiki/South_American_sea_lion>
 
-## 3. Species in the app (21)
-sun (sunlight), upwell (cold nutrient-rich water), dune (moving sand dunes), Dune insects & bacteria (decomposer community), phyto (microscopic algae), Dune grasses (poaceae), cakile (cakile maritima), cereus (cereus hildmannianus), zoo (zooplankton), anchovy (engraulis anchoita), tuco (ctenomys pearsoni), cavia (cavia aperea), sparrow (zonotrichia capensis), furseal (arctocephalus australis), franc (pontoporia blainvillei), gull (larus dominicanus), tegu (salvator merianae), fox (lycalopex gymnocercus), vulture (cathartes aura), sealion (otaria flavescens), orca (orcinus orca)
+## 3. Species in the app (13)
+Phytoplankton (Microscopic algae), Sea rocket (Cakile maritima), Hedge cactus (Cereus hildmannianus), Brazilian guinea pig (Cavia aperea), Rufous-collared sparrow (Zonotrichia capensis), South American fur seal (Arctocephalus australis), Argentine black and white tegu (Salvator merianae), Turkey vulture (Cathartes aura), South American sea lion (Otaria byronia), Large white petunia (Petunia axillaris), Varronia curassavica (Varronia curassavica), Scarlet pimpernel (Lysimachia arvensis), Nutria (Myocastor coypus)
 
 ## 4. Wikipedia text
 ### Cabo Polonio
-Source: <https://en.wikipedia.org/wiki/Cabo_Polonio> (CC BY-SA), retrieved 2026-11-13.
+Source: <https://en.wikipedia.org/wiki/Cabo_Polonio> (CC BY-SA), retrieved 2026-12-24. Revision 1392641261.
 
 Cabo Polonio is a hamlet located in the eastern coast of Uruguay in the Rocha Department. It is located in one of the country's SNAP areas and is notable for its natural features. According to the 2023 census, it had a population of 128, but its population swells during the summer when it receives thousands of tourists.
 Prior to Spanish colonisation, Cabo Polonio was inhabited by Indigenous Uruguayans who used the site to hunt the sea lion population concentrated on the islands off the cape. This practice continued during and after Spanish rule, and would lead to the establishment of the first homes on the cape for workers and their families in the 1800s. Despite continuous exploitation, the sea lion population continues to be the largest in Uruguay. Alongside the sea lions, Cabo Polonio is rich in natural features and is notable for its sand dunes. Cabo Polonio is also important for its number of shipwrecks, with the place taking its name from the captain of a ship shipwrecked in 1753.
@@ -52,7 +52,7 @@ There are thr
 [...trimmed]
 
 ### Cabo Polonio
-Source: <https://en.wikipedia.org/wiki/Cabo_Polonio> (CC BY-SA), retrieved 2026-11-13.
+Source: <https://en.wikipedia.org/wiki/Cabo_Polonio> (CC BY-SA), retrieved 2026-12-24. Revision 1392641261. Asked as "Cabo Polonio National Park".
 
 Cabo Polonio is a hamlet located in the eastern coast of Uruguay in the Rocha Department. It is located in one of the country's SNAP areas and is notable for its natural features. According to the 2023 census, it had a population of 128, but its population swells during the summer when it receives thousands of tourists.
 Prior to Spanish colonisation, Cabo Polonio was inhabited by Indigenous Uruguayans who used the site to hunt the sea lion population concentrated on the islands off the cape. This practice continued during and after Spanish rule, and would lead to the establishment of the first homes on the cape for workers and their families in the 1800s. Despite continuous exploitation, the sea lion population continues to be the largest in Uruguay. Alongside the sea lions, Cabo Polonio is rich in natural features and is notable for its sand dunes. Cabo Polonio is also important for its number of shipwrecks, with the place taking its name from the captain of a ship shipwrecked in 1753.
@@ -84,62 +84,61 @@ Cabo Polonio's vegetation is mainly herbaceous and shrub ecosystems. The vegetat
 There are thr
 [...trimmed]
 
-### South American sea lion
-Source: <https://en.wikipedia.org/wiki/South_American_sea_lion> (CC BY-SA), retrieved 2026-11-13.
+### South American fur seal
+Source: <https://en.wikipedia.org/wiki/South_American_fur_seal> (CC BY-SA), retrieved 2026-12-24. Revision 1378539019.
 
-The South American sea lion (Otaria flavescens, formerly Otaria byronia), also called the southern sea lion and the Patagonian sea lion, is a sea lion found on the western and southeastern coasts of South America. It is the only extant member of the genus Otaria, which also includes the extinct Otaria josefinae. The species is highly sexually dimorphic. Males have a large head and prominent mane. They mainly feed on fish and cephalopods and haul out on sand, gravel, rocky, or pebble beaches. Breeding males typically defend both territories and individual females, though this can vary. Less dominant males may try to achieve success by causing chaos in the group. The overall population of the species is considered stable, estimated at 265,000 animals.
-
-== Naming ==
-The South American sea lion was classified as Phoca flavescens by George Shaw in 1800 and as Otaria byronia by Henri Marie Ducrotay de Blainville in 1820. The two nomenclatures were historically used interchangeably, but O. flavescens has become the preferred name. The species is also known by the common name "southern sea lion", although it is not preferred since the Australian sea lion and New Zealand sea lion also range in the Southern Hemisphere. Locally, it is known by several names, including león marino (sea lion) and lobo marino  (sea wolf).
+The South American fur seal (Arctocephalus australis) breeds on the coasts of Peru, Chile, the Falkland Islands, Argentina, Uruguay and Brazil. South American fur seals are of least concern on the IUCN Red List. The total population is around 300,000-450,000. Populations are affected by hunting and environmental stressors.Arctocephalus australis have a dark grey or brown fur coat and are sexually dimorphic. Males compete for territory and females to mate with, forming a dominance hierarchy. Breeding season is from October to December, whereas multiple pups are bred each season. South American fur seals are nocturnal, carnivorous hunters that primarily eat demersal and pelagic fish. They are social and often hunt in groups. Communication within the species occurs through a variety of vocalizations, such as guttural threats, barks, whimpers, or submissive calls from the males and growls or high-pitched wails to gather pups from females. Four subspecies may be recognized: A. a. australis (Falkland Island fur seal), A. a. gracilis (South American fur seal), A. a. forsteri (New Zealand fur seal), and an unnamed species (Peruvian Fur Seal).
+A description of the species and their distribution and habitat, conservation status, feeding behaviors, lifespan and mating practices, field identification, and additional behaviors is further discussed in this article.
 
 == Description ==
-The South American sea lion is among the largest of and most sexually dimorphic of the eared seals. Males measure up to 3 m (9.8 ft) in length with a weight of 350 kg (770 lb) while females reach a length 2 m (6 ft 7 in) and reach 150 kg (330 lb) in weight. Pups are born 0.86 m (2 ft 10 in) long and weigh 12–15 kg (26–33 lb). Size differences between the sexes exists in both newborns and juveniles.
-Adult males have large heads with short, upturned snouts and long manes which reach the shoulders. The fur is mainly brownish with adult males being dark brown and females being nearly yellowish. Pups are born black but become reddish-brown after their first molt.
 
-== Ecology ==
-The South American sea lion is found along the coasts and offshore islands of South America, from Peru south to Cape Horn and then north to southern Brazil. Notable breeding colonies include Lobos Island, Uruguay; Peninsula Valdes, Argentina; Beagle Channel, and the Falkland Islands. Some individuals wander as far north as southern Ecuador, although apparently they never bred there. However, the movement ecology of South American sea lions remains poorly understood, although biologging studies in recent years have advanced our understanding of their at-sea movements at some breeding locations. There is no evidence of a winter migration of sea lions from the Falkland Islands.
-South American sea lions breed on beaches made of sand, gravel, rocks, or pebbles. They can also be seen on flat, rocky cliffs with tidepools. Sea lion colonies tend to be small and scattered, especially on rocky beaches. The colonies make spaces between each individual when the weather is warm and sunny.
+The South American fur seal has a dark grey or brown coat of fur. The size of the seals varies based on region, but on average, adult males measure up to 2 m long and weigh 150–200 kg and females measure up to 1.5 m long and weigh 30–60 kg. Newborns are 60 to 65 cm and 3.5 to 5.5 kg. The species is sexually dimorphic. Coloring of adult females and subadults includes dark brown or grayish black on their dorsal side and shades of tan, grayish, or rusty brown on the underside. Coloring of adult males is more uniform and darker, typically dark brown with a gray or yellowish tan. Adult males also have thicker necks and shoulders than females, along with larger teeth and longer guard hairs forming a mane. The front flippers of both females and males are hairless and leathery with the first digit being the longest and the other 2-5 digits being shorter. The hind flippers are also hairless and leathery but each digit is closer in length and long. Both males and females are stocky and robust with large eyes, a moderately long muzzle, and a rounded crown.
+South American fur seals are often confused with South American sea lions, as well as Juan Fernandez fur seals, Antarctic fur seals, Subantarctic fur seals, Galapagos fur seals, and Galapagos sea lions due to a similar appearance.
 
-South American sea lions consume numerous species of fishes, including Argentine hake and anchovies. They also eat cephalopods, such as shortfin squid, Patagonian squid, and octopus, as well as crustaceans and other invertebrates depending on local abundance. They have even been observed preying on penguins, pelicans, and female and young South American fur seals. South American sea lions may forage at the ocean floor for slow-moving prey or hunt schooling prey in groups, depending on the area. They have been observed to chase penguins on land. When captured, the prey is shaken violently and torn apart. South American sea lions have been recorded to take advantage of the hunting efforts of dusky dolphins. The sea lions themselves are preyed on by orcas and sharks; at Peninsula Valdes, orcas will beach themselves and grab sea lions near shore.
+== Distribution and habitat ==
 
-== Life history ==
-Mating occurs between December and February. Males arrive first to establish and defend territories. Estrus in females usually begins six days after the birth of a pup and soon after the copulations start with a peak in January. At Peninsula Valdes, males first defend territories, but then switch to defending females when they arrive. A male aggressively herds females in his territory—even chasing after those that escape—and defends them from both neighbors and intruders. At Isla de Lobos, males near the surf have a similar breeding system, defending females and "floating" territories, while those further inland strictly defend territories around tide pools which attract females. The number of actual fights between males depends on the number of females in heat. The earlier a male arrives at the site, the longer his tenure will be and the more copulations he will achieve. Males are usually able to keep around three females in their harems, but some have as many as 18.
+The South American fur seal is found on neotropical ocean coasts from the Paracas Peninsula of southern Peru, around Cape Horn on the Pacific coast, and northward to southern Brazil on the Atlantic coast. They are also found on the Falkland Islands, Staten Island, and Escondida Island. Arctocephalus australis seals prefer rocky shores and islands, particularly those with steep slopes. They have been found in sea caves in Peru, where some climb up to 15 m to find a spot to rest. There have been isolated records from continental Ecuador, the Galápagos Islands, and the Gorgona Island (Colombia). Recent tracking studies reveal that South American fur seals breeding at the Falkland Islands use a vast area of the Patagonian Shelf.
+The total population is around 300,000-450,000. Although Uruguay has long been considered to be the largest population of South American fur seals, recent census data indicates that the largest breeding population of the subspecies A. a. australis (that breeds in Chile, the Falkland Islands, Argentina, Uruguay) are at the Falkland Islands (estimated pup abundance ~36,000) followed by Uruguay (pup abundance ~31,000). The population of South American fur seals in 1999 was estimated at 390,000, a drop from a 1987 estimate of 500,000 - however a paucity of population data, combined with inconsistent census methods, makes it difficult to interpret global population trends.
 
-During the breeding season, males that fail to secure territories and harems, most often subadults, will cause group raids in an attempt to change the status quo and gain access to the females. Group raids are more common on sandy beaches than rocky ones. These raids cause chaos in the breeding harems, often splitting mothers from their young. The resident males try to fight off the raiders and keep all the females in their territorial boundaries. Raiders are often unsuccessful in securing a female, but some are able to capture some females or even stay in the breeding area with one or more females. Sometimes, an invading male abducts pups, possibly as an attempt to control the females. They also take pups as substitutes for mature females. Subadults herd their captured pups and prevent them from escaping, much like adult males do to females. A pup may be mounted by its abductor, but intromission does not occur. While abducting pups does not give males immediate reproductive benefits, these males may gain experience in controlling females. Pups are sometimes severely injured or killed during abductions.
-Despite being mostly a harem-territorial species, one population in Peru has been recorded having a lek-like breeding system. Here, with its longer ratio of males in comparison to females, the males cluster together and display and try to attract females while allowing them to move freely. The warmer climate also makes the females move constantly to the water, further making the traditional mating system difficult to maintain. The group raids that exist in temperate populations are virtually non-existent here. 
+== Conservation ==
+South American Fur Seals are of least concern on the IUCN Red List. Despite this, the species has been targeted by hunters for their fur, oil, and leather for thousands of years. Commercial hunting of the species is currently banned in Uruguay. However, fishermen in Uruguay blame the seals for jeopardizing their catch by wrecking nets and eating the fish so they called for a seal cull. An initiative for tourists in 1996 was launched to raise some money to counteract the need for a cull, however it was not as successful as hoped. Conversely, South American fur seals are protected in Peru and have been since 1959, however poaching is still performed on the species. Environmental stressors also put the species at risk, such as oil tank spillage. In 1997, 6,000 seals were killed from an oil tank that spilled ~4,500 cubic meters of oil off the Uruguay coast. Previous El Niño events have driven seals to migrate from Peru to northern Chile, decreased the birth rate of pups, and killed ~80% of the adult female and pup seals in Peru, of which they are still recovering from. Commercial fishing can also put the species at risk via entanglement in gillnets and a lack of available fish for food. The exact effect of fisheries on the species' conservation status is not known.
 
-Sea lion mothers remain with their newborn pups for nearly a week before making a routine of taking three-day foraging trips and coming back to nurse the pups. They act aggressively to other females that come close to their pups, as well as alien pups that try to get milk from them. Pups first enter the water at about four weeks and are weaned at about 12 months. This is normally when the mother gives birth to a new pup. Pups gradually spend more time in the nearshore surf and develop swimming skills.
-South American sea lions are observed to make various vocalizations and calls which differ between sexes and ages. Adult males make high-pitched calls during aggressive interactions, barks and growls when establishing territories, growls when interacting with females, and exhalations after antagonistic encounters. Females with pups make a mother primary call when interacting with their pups, and grunts during aggressive encounters with other females. Pups make pup primary calls. Some of those vocalizations and acoustic features may support individuality.
+== Lifespan and mating ==
+Female South American fur seals reach sexual maturity and begin breeding at age 3 while males reach sexual maturity at 7 years and begin breeding at 8 years due to competition. The breeding season is from October to December. They are polygynous, meaning males have more than one breeding partner during a single breeding season. This makes males competitive for territory and females with the most dominant male seals gaining a higher ratio of both, forming a dominance hierarchy. In Uruguay, individual male seals can typically have up to 13 females on their territories, of which they can occupy for up to 60 days.
+Multiple pups are bred each breeding season and pups wean between 6-12 months, sometimes taking up to 3 years, in which females would nurse two pups at once. Breeding begins again just 5-10 days after giving birth with embryonic diapause lasting 3-4 months and gestation lasting 8-12 months. Females undertake a feeding cycle while nursing where they search for food for 3-5 days and return to land to nurse for 1-2 days, this lasts a total of 6-12 months. The rate of mortality among pups increases as the density of the colony increases, because the mother and the pup can become separated leaving the pup vulnerable to injury from aggressive adults. A mortality rate as high as 31-49% has previously been recorded in Peru. Overall, the lifespan of fur seals tend to be between 12-30 years.
 
-== Human interactions ==
+== Feeding behavior (ecology) ==
+South American fur seals are nocturnal carnivorous hunters that primarily eat a variety of demersal and pelagic fish depending on location. South American fur seals typically eat anchovies, weakfish, cutlassfish, anchoveta, cephalopods, lamellibranchs, and gastropods. Additionally, those of Uruguay and Peru also feed on anchovies, those of Brazil feed on shrimp, those of Chile feed on lobster krill, and those of the Falkland Islands feed on squid primarily.
+The South American fur seals are prey to sharks and orcas, although pups are also preyed on by male South American sea lions in Peru and Uruguay.
 
-The Moche people of ancient Peru worshipped the sea and its animals. They often depicted South American sea lions in their art. Two statues of this species are the symbol of the city of Mar del Plata.
-This species was exploited by Indigenous peoples of South America for millennia and by Europeans around the 16th century. The hunting has since gone down and the species is no longer threatened. The species is protected in most of its range. Numerous reserves and protected areas at rookeries and haul-out sites exist for the sea lions. Despite this, protection regulations are not effectively enforced in much of animals' range.
-The overall population of sea lions is considered stable; the estimate is 265,000 animals. They are declining in the Falkland Islands, and in Argentina Patagonia, but are increasing in Chile and Uruguay. Many sea lions of the Peruvian population died in the 1997/1998 el Niño. They still are killed due to their habits of stealing fish and damaging fishing nets.
+== Additional behaviors ==
+Communication among the South American fur seals include vocalizations, such as guttural threats, barks, whimpers, or submissive calls from the males and growls or high-pitched wails to gather pups from females. Studies have even shown that the pup call from a mother is unique and only distinguishable between each other. This mother and pup communication is important so that the mother can find the pup after returning from hunting for a couple of days to continue lactation and for the safety of the pup, as it risks being trampled by other adult seals.
+South American fur seals are social and often fish in groups, spending most of their time swimming. However, during breeding season they reside mainly on land. Territory is fought for by males as they aim for the largest rocky and shady area for breeding with multiple females.
+
+== Subspecies ==
+Four subspecies may be recognized:
+
+A. a. australis - Falkland Islands
+A. a. gracilis - South America
+A. a. forsteri - New Zealand
+Unnamed - Peru
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-11-13. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
+| South American fur seal -> South American sea lion | g | Otaria flavescens -> Arctocephalus australis | 1 record(s): Otaria byronia eats Arctocephalus australis |
+| Hedge cactus -> Rufous-collared sparrow | g | Zonotrichia capensis -> Cereus hildmannianus | 1 record(s): Zonotrichia capensis eats Cereus hildmannianus |
+| Hedge cactus -> Argentine black and white tegu | g | Salvator merianae -> Cereus hildmannianus | 1 record(s): Salvator merianae eats Cereus hildmannianus |
+| Brazilian guinea pig -> Argentine black and white tegu | g | Salvator merianae -> Cavia aperea | 1 record(s): Salvator merianae preysOn Cavia aperea |
+| Argentine black and white tegu -> Turkey vulture | g | Cathartes aura -> Salvator merianae | 2 record(s): Cathartes aura ruficollis eats Salvator merianae; Cathartes aura preysOn Salvator merianae |
+| Varronia curassavica -> Rufous-collared sparrow | gg | Zonotrichia capensis -> Varronia curassavica | 0 record(s):  |
+| Scarlet pimpernel -> Rufous-collared sparrow | gf | Zonotrichia capensis -> Lysimachia arvensis | 0 record(s):  |
+| Large white petunia -> Rufous-collared sparrow | gf | Zonotrichia capensis -> Petunia axillaris | 0 record(s):  |
+| Scarlet pimpernel -> Nutria | gg | Myocastor coypus -> Lysimachia arvensis | 0 record(s):  |
+| Large white petunia -> Nutria | gf | Myocastor coypus -> Petunia axillaris | 0 record(s):  |
 
 ### Links with no GloBI record (be careful with these)
-- phyto -> zoo (no evidence entry)
-- phyto -> anchovy (no evidence entry)
-- zoo -> anchovy (no evidence entry)
-- anchovy -> furseal (no evidence entry)
-- anchovy -> sealion (no evidence entry)
-- anchovy -> franc (no evidence entry)
-- anchovy -> gull (no evidence entry)
-- furseal -> sealion (no evidence entry)
-- furseal -> orca (no evidence entry)
-- sealion -> orca (no evidence entry)
-- Dune grasses -> tuco (no evidence entry)
-- Dune grasses -> cavia (no evidence entry)
-- cereus -> sparrow (no evidence entry)
-- cereus -> tegu (no evidence entry)
-- cavia -> fox (no evidence entry)
-- cavia -> tegu (no evidence entry)
-- tuco -> fox (no evidence entry)
-- tegu -> vulture (no evidence entry)
+(none)
 

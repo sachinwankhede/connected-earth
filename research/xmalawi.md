@@ -1,6 +1,6 @@
 # Research file: Lake Malawi National Park (xmalawi)
 
-Retrieved 2026-11-14. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Malawi. Coordinates -14.0, 34.9. Kind: Lakes & wetlands.
@@ -12,14 +12,14 @@ Malawi. Coordinates -14.0, 34.9. Kind: Lakes & wetlands.
 
 **Current notes on sources:** The species list comes from GBIF occurrence records inside a circle around the park, so it can include nearby areas. Feeding links come from GloBI records and the sources listed where they state them; others are general ecology and are illustrative.
 
-**Current sources:** Wikipedia: Lake Malawi National Park <https://en.wikipedia.org/wiki/Lake_Malawi_National_Park>; Wikipedia: Lake Malawi <https://en.wikipedia.org/wiki/Lake_Malawi>; Wikipedia: African fish eagle <https://en.wikipedia.org/wiki/African_fish_eagle>; Wikipedia: Nile crocodile <https://en.wikipedia.org/wiki/Nile_crocodile>; Wikipedia: Nile monitor <https://en.wikipedia.org/wiki/Nile_monitor>; Wikipedia: Chacma baboon <https://en.wikipedia.org/wiki/Chacma_baboon>
+**Current sources:** Wikipedia: Lake Malawi National Park <https://en.wikipedia.org/wiki/Lake_Malawi_National_Park>; Wikipedia: Lake Malawi <https://en.wikipedia.org/wiki/Lake_Malawi>; Wikipedia: Nile crocodile <https://en.wikipedia.org/wiki/Nile_crocodile>; Wikipedia: Nile monitor <https://en.wikipedia.org/wiki/Nile_monitor>; Wikipedia: African fish eagle <https://en.wikipedia.org/wiki/African_fish_eagle>; Wikipedia: Chacma baboon <https://en.wikipedia.org/wiki/Chacma_baboon>
 
-## 3. Species in the app (18)
-Phytoplankton (Microscopic algae), Rock algae (aufwuchs) (Periphyton), Baobab (Adansonia digitata), Rock fig (Ficus abutilifolia), Zooplankton (Copepoda), Chambo (Oreochromis), Mbuna (Maylandia), Yellow baboon (Papio cynocephalus), Common bulbul (Pycnonotus barbatus), Lake fly (kungu) (Chaoborus edulis), Utaka (Copadichromis), Predatory haps (Nimbochromis), Pied kingfisher (Ceryle rudis), Hamerkop (Scopus umbretta), Nile monitor (Varanus niloticus), African fish eagle (Haliaeetus vocifer), Nile crocodile (Crocodylus niloticus), Leopard (Panthera pardus)
+## 3. Species in the app (17)
+Phytoplankton (Microscopic algae), River algae (Periphyton), Baobab (Adansonia digitata), Large-leaved rock fig (Ficus abutilifolia), Yellow baboon (Papio cynocephalus), Common bulbul (Pycnonotus barbatus), Pied kingfisher (Ceryle rudis), Hamerkop (Scopus umbretta), Nile monitor (Varanus niloticus), African fish eagle (Haliaeetus vocifer), Nile crocodile (Crocodylus niloticus), Babul (Vachellia nilotica), Buffalo thorn (Ziziphus mucronata), Caper white (Belenois aurota), Plain tiger (Danaus chrysippus), Feral goat (Capra hircus), Knobthorn (Senegalia nigrescens)
 
 ## 4. Wikipedia text
 ### Lake Malawi National Park
-Source: <https://en.wikipedia.org/wiki/Lake_Malawi_National_Park> (CC BY-SA), retrieved 2026-11-14.
+Source: <https://en.wikipedia.org/wiki/Lake_Malawi_National_Park> (CC BY-SA), retrieved 2026-12-24. Revision 1391423607.
 
 Lake Malawi National Park is a national park at the southern end of Lake Malawi in Malawi, Southeast Africa. It is the only national park in Malawi that was created with the purpose of protecting fish and aquatic habitats. Despite this being its main purpose, Lake Malawi National Park includes a fair amount of land, including a headland, the foreshore and several small rocky islands in Lake Malawi.
 Lake Malawi National Park was inscribed as a UNESCO World Heritage Site in 1984, being of "global importance for biodiversity conservation due particularly to its fish diversity". This fish diversity is remarkable because the mbuna, as the cichlid fish are known locally, provide an outstanding example of evolution at work. Other attributes of the park include the outstanding natural beauty of the area, with its craggy landscape contrasting with the clear waters of the lake.
@@ -40,7 +40,7 @@ Dr. David Livingstone was the first European to see Lake Nyassa, as it was then 
 == Gallery ==
 
 ### Lake Malawi
-Source: <https://en.wikipedia.org/wiki/Lake_Malawi> (CC BY-SA), retrieved 2026-11-14.
+Source: <https://en.wikipedia.org/wiki/Lake_Malawi> (CC BY-SA), retrieved 2026-12-24. Revision 1391415249.
 
 Lake Malawi, also known as Lake Nyasa in Tanzania and Lago Niassa in Mozambique, (Swahili: Ziwa Nyasa) is an African Great Lake and the southernmost lake in the East African Rift system, located between Malawi, Mozambique and Tanzania.
 It is the fourth largest freshwater lake in the world by volume, the ninth largest lake in the world by area and the third largest and second deepest lake in Africa. Lake Malawi is home to more species of fish than any other lake in the world, including at least 700 species of cichlid. The Mozambique portion of the lake was officially declared a reserve by the Government of Mozambique on June 10, 2011, while in Malawi a portion of the lake is included in Lake Malawi National Park.
@@ -77,7 +77,7 @@ In 1954, an agreement was signed between the British and the Portuguese making t
 
 == Transport ==
 
-MV Chauncy Maples began service on the lake in 1901 as the SS Chauncy Maples: a floating clinic and church for the Universities' Mission to Central Africa. She later served as a ferry and is currently being renovated into a mobile clinic at Monkey Bay. The renovation was expected to be complete during the first half of 2014, but was halted in 2017. MV Mpasa entered service in 1935. The ferry MV Ilala entered service in 1951. In recent years she has often been out of service, but when operational she runs between Monkey Bay at the southern end of the lake to Karonga on the northern end, and occasionally to the Iringa Region of Tanzania. The ferry MV Mtendere entered service in 1980. By 1982 she was carrying 100,000 passengers each year., but as of 2014 she was out of service. She normally serves the southern part of the lake but if Ilala was out of service she operated the route to Karonga. The Tanzanian ferry MV Songea was built in 1988. Her operator was the Tanzania Railway Corporation Marine Division until 1997, when it became the Marine Services Company Limited. Songea plies weekly between Liuli and Nkhata Bay via Itungi and Mbamba Bay. The worst Lake disaster was the sinking of the MV Vipya in 1946, which resulted in 145 deaths.
+MV Chauncy Maples began service on the lake in 1901 as the SS Chauncy Maples: a floating clinic and church for the Universities' Mission to Central Africa. She later served as a ferry and is currently being renovated into a mobile clinic at Monkey Bay. The renovation was expected to be complete during the first half of 2014, but was halted in 2017. MV Mpasa entered service in 1935. The ferry MV Ilala entered service in 1951. In recent years she has often been out of service, but when operational she runs between Monkey Bay at the southern end of the lake to Karonga on the northern end, and occasionally to the Iringa Region of Tanzania. The ferry MV Mtendere entered service in 1980. By 1982 she was carrying 100,000 passengers each year., but as of 2014 she was out of service. She normally serves the southern part of the lake but if Ilala was out of service she operated the route to Karonga. The Tanzanian ferry MV Songea was built in 1988. Her operator was the Tanzania Railway Corporation Marine Division until 1997, when it became the Marine Services Company. Songea plies weekly between Liuli and Nkhata Bay via Itungi and Mbamba Bay. The worst Lake disaster was the sinking of the MV Vipya in 1946, which resulted in 145 deaths.
 
 == Wildlife ==
 
@@ -87,79 +87,60 @@ Wildlife found in and around Lake Malawi or Nyasa includes Nile crocodiles, hipp
 
 ==== Fishing ====
 
-Lake Malawi has for millennia provided a major food source to the residents of its shores since its waters are rich in fish. Among the most popular are the fo
+Lake Malawi has for millennia provided a major food source to the residents of its shores since its waters are rich in fish. Among the most popular are the four speci
 [...trimmed]
 
-### African fish eagle
-Source: <https://en.wikipedia.org/wiki/African_fish_eagle> (CC BY-SA), retrieved 2026-11-14.
+### Nile crocodile
+Source: <https://en.wikipedia.org/wiki/Nile_crocodile> (CC BY-SA), retrieved 2026-12-24. Revision 1389408068.
 
-The African fish eagle (Icthyophaga vocifer) or the African sea eagle is a large species of eagle found throughout sub-Saharan Africa wherever large bodies of open water with an abundant food supply occur. It is the national bird of Malawi, Namibia, Zambia, and Zimbabwe. As a result of its large range, it is known in many languages. Examples of names include: visarend in Afrikaans, nkwazi in Chewa, aigle pêcheur in French, idì in Yoruba, hungwe in Shona, inkwazi in isiZulu, and ntšhu in Northern Sotho. Though this species may superficially resemble the bald eagle in appearance they are not closely related and the two species occur on different continents, with the bald eagle being endemic to North America.
+The Nile crocodile (Crocodylus niloticus) is a large crocodilian native to freshwater habitats in Africa, where it is present in 26 countries. It is widely distributed in sub-Saharan Africa, occurring mostly in the eastern, southern, and central regions of the continent, and lives in different types of aquatic environments such as lakes, rivers, swamps and marshlands. It occasionally inhabits deltas, brackish lakes and rarely also saltwater. Its range once stretched from the Nile Delta throughout the Nile River. Lake Turkana in Kenya has one of the largest undisturbed Nile crocodile populations.
+Generally, the adult male Nile crocodile is between 3.5 and 5 m (11 ft 6 in and 16 ft 5 in) in length and weighs 225 to 750 kg (496 to 1,653 lb). However, specimens exceeding 6.1 m (20 ft) in length and 1,000 kg (2,200 lb) in weight have been recorded. It is the largest predator in Africa, and may be considered the second-largest extant reptile in the world, after the saltwater crocodile (Crocodylus porosus). Size is sexually dimorphic, with females usually about 30% smaller than males. The crocodile has thick, scaly, heavily armoured skin.
+Nile crocodiles are opportunistic apex predators, being capable of taking on almost any animal within their range. They are generalists, taking a variety of prey, with a diet consisting mostly of different species of fish, reptiles, birds, and mammals. As ambush predators, they can wait for hours, days, and even weeks for the suitable moment to attack. They are agile predators and wait for the opportunity for a prey item to come well within attack range. Even swift prey are not immune to attack. Like other crocodiles, Nile crocodiles have a powerful bite that is unique among all animals, and sharp, conical teeth that sink into flesh, allowing a grip that is almost impossible to loosen. They can apply high force for extended periods of time, a great advantage for holding down large prey underwater to drown.
+Nile crocodiles are relatively social amongst themselves. They share basking spots and large food sources, such as schools of fish and big carcasses. Their strict hierarchy is determined by size. Large, old males are at the top of this hierarchy and have first access to food and the best basking spots. Crocodiles tend to respect this order; when it is infringed, the results are often violent and sometimes fatal. Like most other reptiles, Nile crocodiles lay eggs; these are guarded by the females but also males, making the Nile crocodiles one of few reptile species whose males contribute to parental care. The hatchlings are also protected for a period of time, but hunt by themselves and are not fed by the parents.
+The Nile crocodile is one of the most dangerous species of crocodile and is responsible for hundreds of human deaths every year. It is common and is not endangered, despite some regional declines or extirpations in the Maghreb.
+
+== Etymology and naming ==
+The binomial name Crocodylus niloticus is derived from the Greek κρόκη, kroke ("pebble"), δρῖλος, drilos ("worm"), referring to its rough skin; and niloticus, meaning "from the Nile River". The Nile crocodile is called timsah al-nil in Arabic, mamba in Swahili, yaxaas in Somali, garwe in Shona, ngwenya in Ndebele, ngwena in Venda, kwena in Sotho and Tswana, and tanin ha-yeor in Hebrew. It also sometimes referred to as the African crocodile, Ethiopian crocodile, and common crocodile.
 
 == Taxonomy ==
-The African fish eagle is a species placed in the genus Icthyophaga (fish eagles). Its closest relative appears to be the critically endangered Madagascar fish eagle (I. vociferoides). Like all sea eagle species pairs, this one consists of a white-headed species (the African fish eagle) and a tan-headed one (Madagascar fish eagle). These are an ancient lineage of sea eagles; like other sea eagles, they have dark talons, beaks, and eyes. Both species have at least partially white tails even as juveniles. The vocifer is derived from its original genus name, so named by the French naturalist François Levaillant, who called it 'the vociferous one'.
+Although no subspecies are currently formally recognized, as many as seven have been proposed, mostly due to variations in appearance and size noted in various populations throughout Africa. These have consisted of C. n. africanus (informally named the East African Nile crocodile), C. n. chamses (the West African Nile crocodile), C. n. cowiei (the South African Nile crocodile), C. n. madagascariensis (the Malagasy or Madagascar Nile crocodile, regionally also known as the croco Mada, which translates to Malagasy crocodile), C. n. niloticus (the Ethiopian Nile crocodile; this would be the nominate subspecies), C. n. pauciscutatus (the Kenyan Nile crocodile) and C. (n.) suchus (now widely considered a separate species).
+In a study of the morphology of the various populations, including C. (n.) suchus, the appearance of the Nile crocodile sensu lato was found to be more variable than that of any other currently recognized crocodile species, and at least some of these variations were related to locality. For example, a study on Lake Turkana in Kenya (informally this population would be placed in C. n. pauciscutatus) found that the local crocodiles have more osteoderms in their ventral surface than other known populations, and thus are of lesser value in leather trading, accounting for an exceptionally large (possibly overpopulated) local population there in the late 20th century. The segregation of the West African crocodile (C. suchus) from the Nile crocodile has been supported by morphological characteristics, studies of genetic materials and habitat preferences. The separation of the two is not recognized by the IUCN as their last evaluations of the group was in 2008 and 2009, years before the primary publications supporting the distinctiveness of the West African crocodiles.
 
-== Description ==
+== Evolution ==
+Although originally thought to be the same species as the West African crocodile, genetic studies using DNA sequencing have revealed that the Nile crocodile is actually more closely related to the crocodiles of the Americas, namely the American (C. acutus), Cuban (C. rhombifer), Morelet's (C. moreletii), and Orinoco crocodiles (C. intermedius). The extant Nile crocodiles first appeared during the Late Miocene-Early Pliocene in Kenya based on fossil remains dated to approximately 7 to 5 million years ago, and the related fossil species C. checchiai from the same strata was similar in size and shared similar physical characteristics to this specific species.
+At one time, the fossil species Rimasuchus lloydi was thought to be the closest relative of the Nile crocodile, but more recent research has indicated that Rimasuchus, despite its very large size (about 20–30% bigger than a Nile crocodile with a skull length estimated up to 97 cm (38 in)), is more closely related to the dwarf crocodile (Osteolaemus tetraspis) among living species. Two other fossil species from Africa retained in the genus Crocodylus appear to be closely related to the Nile crocodile: C. anthropophagus from Plio-Pleistocene Tanzania and C. thorbjarnarsoni from Plio-Pleistocene Kenya. C. anthropophagus and C. thorbjarnarsoni were both somewhat larger, with projected total lengths up to 7.5–7.6 m (24 ft 7 in – 24 ft 11 in). As well as being larger, C. anthropophagus and C. thorbjarnarsoni, as well as Rimasuchus spp., were all relatively broad-snouted, indicating a specialization at hunting sizeable prey, such as large mammals and freshwater turtles, the latter much larger than any in present-day Africa. Studies have since shown these other African crocodiles to be only more distantly related to the Nile crocodile.
+Below is a cladogram based on a 2018 tip dating study by Lee & Yates simultaneously using morphological, molecular (DNA sequencing), and stratigraphic (fossil age) data, as revised by the 2021 Hekkala et al. paleogenomics study using DNA extracted from the extinct Voay. Hall's New Guinea crocodile placement suggested in 2023 study by Sales-Oliveira et al.
 
-The African fish eagle is a large bird. The female, at 3.2–3.6 kg (7.1–7.9 lb) is larger than the male, at 2.0–2.5 kg (4.4–5.5 lb). This is typical sexual dimorphism in birds of prey. Males usually have wingspans around 2.0 m (6.6 ft), while females have wingspans of 2.4 m (7.9 ft). The body length is 63–75 cm (25–29.5 in). The adult is very distinctive in appearance with a mostly brown body with a white head like the bald eagle and large, powerful, black wings. The head, breast, and tail of African fish eagles are snow white, except for the featherless face, which is yellow. The eyes are dark brown in colour. The hook-shaped beak, ideal for a carnivorous lifestyle, is yellow with a black tip. The plumage of the juvenile is brown, and the eyes are paler than the adult's. The feet have rough soles and are equipped with powerful talons to enable the eagle to grasp slippery aquatic prey. While this species mainly subsists on fish, it is opportunistic and may take a wider variety of prey, such as waterbirds. Its distinctive cry is, for many, evocative of the spirit or essence of Africa. The call, shriller when uttered by males, is a weee-ah, hyo-hyo or a heee-ah, heeah-heeah.
+== Characteristics and physiology ==
 
-== Distribution and habitat ==
-This species is still quite common near freshwater lakes, reservoirs, and rivers, although it can sometimes be found near the coast at the mouths of rivers or lagoons. African fish eagles are indigenous to sub-Saharan Africa, ranging over most of continental Africa south of the Sahara Desert. Several examples of places where they may be resident, include the Orange River in South Africa and Namibia, the Okavango Delta in Botswana, and Lake Malawi bordering Malawi, Tanzania, and Mozambique. The African fish eagle is thought to occur in substantial numbers around the locations of Lake Victoria and other large lakes in Central Africa, particularly the Rift Valley lakes. This is a generalist species, requiring only open water with sufficient prey and a good perch, as evidenced by the number of habitat types in which this species may be found, including grasslands, swamps, marshes, tropical rainforests, fynbos, and even desert-bordering coastlines, such as that of Namibia. The African fish eagle is absent from arid areas with little surface water.
-
-== Reproduction ==
-African fish eagles breed during the dry season, when water levels are low. They are believed to mate for life. Pairs often maintain two or more nests, which they frequently reuse. Because nests are reused and built upon over the years, they can grow quite large, some reaching 2.0 m (6.5 ft) across and 1.2 m (3.9 ft) deep. The nests are placed in a large tree and are built mostly of sticks and other pieces of wood.
-
-The female lays one to three eggs, which are primarily white with a few reddish speckles. Incubation is mostly done by the female, but the male incubates when the female leaves to hunt. Incubation lasts for 42 to 45 days before the chicks hatch. Siblicide does not normally occur in this taxon, and the parents often successfully rear two or three chicks. Chicks fledge around 70 to 75 days old. Post-fledgling dependence lasts up to three months, whereafter the juveniles become nomadic and may congregate in groups away from territorial adults. Those that survive their first year have a life expectancy of some 12 to 24 years.
-
-== Diet ==
-
-The African fish eagle feeds mainly on fish, which it swoops down upon from a perch in a tree, snatching the prey from the water with its large, clawed talons. The eagle then flies back to its perch to eat its catch. Like other sea eagles, the African fish eagle has structures on its toes called spiricules that allow it to grasp fish and other slippery prey. The osprey, a winter visitor to Africa, also has this adaptation. African fish eagles usually catch fish around 200 to 1,000 g (0.44 to 2.20 lb), but fish up to 4,200 g (9.3 lb) can be taken. If it catches a fish too heavy to allow the eagle to sustain flight, it will drop into the water and paddle to the nearest shore with its wings. Mullets and catfish (Clarias) are common prey, though various fish such as cichlids, tilapias (Oreochromis), lungfish (Protopterus), characins, and eels can be also taken. Even African tigerfish (Hydrocynus vittatus) can be preyed upon by fish eagles, especially while predating barn swallows (Hirundo rustica) in flight.
-It also feeds on birds, especially waterbirds such as ducks, coots, cormorants, grebes, darters, hatchlings of herons and egrets, storks, ibises, spoonbills, cormorants, whiskered terns, and ducks, and both adult and hatchling greater and lesser flamingos. Other prey include doves, small turtles and terrapins, baby crocodiles, Nile monitors, skinks, frogs (bullfrogs), insects (especially termites), and carrion. Occasionally, it may even take mammalian prey, such as hyrax, monkeys, rats, hares, and dik-diks. It has also been observed feeding on domestic fowl (chickens). The African fish eagle is known to steal the catch of other bird species, a practice known as kleptoparasitism. Targeted species are usually large wading birds such as goliath herons, hammerkops, marabou storks, and shoebills, as well as kingfishers, pelicans, ospreys, and other fish eagles, which usually hunt large fish and take a long time to handle them.
-
-== Relationship with humans ==
-
-=== Conservation ===
-This species is listed as least concern by the IUCN. The estimated population size is about 300,000 individuals with a distribution area of 18,300,000 km2.
-
-=== Heraldry ===
-In the form of the Zimbabwe Bird, it is the national bird of Zimbabwe and appears on the Zimbabwean flag. The bird also figures in the coats of arms of Malawi, Namibia, Zambia, and South Sudan, and on the Zambian flag.
-
-== Mummies ==
-Mummified examples of the African fish eagle  have been found at the Necropolis at Elkab.
-
-== Gallery ==
+Adult Nile crocodiles have a dark bronze colouration above, with faded blackish spots and stripes variably appearing across the back and a dingy off-yellow on the belly, although mud can often obscure the crocodile's actual colour. The flanks, which are yellowish-green in colour, have dark patches arranged in oblique stripes in highly variable patterns. Some variation occurs relative to environment; specimens from swift-flowing waters tend to be lighter in colour than those dwelling in murkier lakes or swamps, which provides camouflage that suits their environment, an example of clinal variation. Nile crocodiles have green eyes. The colouration also helps to camouflage them; juveniles are grey, multicoloured, or brown, with dark cross-bands on the tail and body. The underbelly of young crocodiles is yellowish green. As they mature, Nile crocodiles become darker and the cross-bands fade, especially those on the upper-body. A similar tendency in coloration change during maturation has been noted in most crocodile species.
+Most morphological attributes of Nile crocodiles are typical of crocodilians as a whole. Like all crocodilians, for example, the Nile crocodile is a quadruped with four short, splayed legs, a long, powerful tail, a scaly hide with rows of ossified scutes running down its back and tail, and powerful, elongated jaws. Their skin has a number of poorly understood integumentary sense organs that may react to changes in water pressure, presumably allowing them to track prey movements
+[...trimmed]
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-11-14. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
-| Rock algae (aufwuchs) -> Mbuna | g | Maylandia -> Periphyton | 0 record(s):  |
-| Lake fly (kungu) -> Utaka | g | Copadichromis -> Chaoborus edulis | 2 record(s): Copadichromis jacksoni eats Chaoborus edulis; Copadichromis quadrimaculatus eats Chaoborus edulis |
-| Chambo -> Nile crocodile | g | Crocodylus niloticus -> Oreochromis | 1 record(s): Crocodylus niloticus africanus preysOn Oreochromis |
+| Common bulbul -> Nile monitor | gg | Varanus -> Pycnonotus | 1 record(s): Varanus griseus eats Pycnonotus xanthopygos |
+| Nile monitor -> African fish eagle | w | Wikipedia article African fish eagle | not a GloBI link |
 | Yellow baboon -> Nile crocodile | gg | Crocodylus niloticus -> Papio cynocephalus | 0 record(s):  |
-| Yellow baboon -> Leopard | g | Panthera pardus -> Papio cynocephalus | 1 record(s): Panthera pardus eats Papio cynocephalus |
 | Baobab -> Yellow baboon | g | Papio cynocephalus -> Adansonia digitata | 1 record(s): Papio cynocephalus eats Adansonia digitata |
-| Rock fig -> Common bulbul | g | Pycnonotus barbatus -> Ficus abutilifolia | 1 record(s): Pycnonotus barbatus eats Ficus abutilifolia |
-| Rock algae (aufwuchs) -> Chambo | ga | Oreochromis -> Periphyton | 1 record(s): Oreochromis macrochir eats Periphyton |
-| Chambo -> Hamerkop | ga | Scopus umbretta -> Oreochromis | 3 record(s): Scopus umbretta eats Oreochromis; Scopus umbretta preysOn Oreochromis; Scopus umbretta umbretta preysOn Oreochromis |
+| Large-leaved rock fig -> Common bulbul | g | Pycnonotus barbatus -> Ficus abutilifolia | 1 record(s): Pycnonotus barbatus eats Ficus abutilifolia |
 | Nile monitor -> Nile crocodile | ga | Crocodylus niloticus -> Varanus niloticus | 2 record(s): Crocodylus niloticus preysOn Varanus niloticus; Crocodylus niloticus cowiei preysOn Varanus niloticus |
+| Babul -> Caper white | gf | Belenois aurota -> Vachellia nilotica | 0 record(s):  |
+| Babul -> Plain tiger | gg | Danaus chrysippus -> Vachellia nilotica | 0 record(s):  |
+| Buffalo thorn -> Plain tiger | gg | Danaus chrysippus -> Ziziphus mucronata | 0 record(s):  |
+| Babul -> Feral goat | g | Capra hircus -> Vachellia nilotica | 1 record(s): Capra hircus eats Vachellia nilotica |
+| Babul -> Common bulbul | gf | Pycnonotus barbatus -> Vachellia nilotica | 0 record(s):  |
+| Buffalo thorn -> Common bulbul | gf | Pycnonotus barbatus -> Ziziphus mucronata | 0 record(s):  |
+| Babul -> Yellow baboon | gf | Papio cynocephalus -> Vachellia nilotica | 0 record(s):  |
+| Buffalo thorn -> Yellow baboon | gg | Papio cynocephalus -> Ziziphus mucronata | 0 record(s):  |
+| Knobthorn -> Caper white | gg | Belenois aurota -> Senegalia nigrescens | 0 record(s):  |
+| Knobthorn -> Plain tiger | gf | Danaus chrysippus -> Senegalia nigrescens | 0 record(s):  |
+| Knobthorn -> Feral goat | gf | Capra hircus -> Senegalia nigrescens | 0 record(s):  |
+| Knobthorn -> Common bulbul | gf | Pycnonotus barbatus -> Senegalia nigrescens | 0 record(s):  |
 
 ### Links with no GloBI record (be careful with these)
-- Phytoplankton -> Zooplankton (no GloBI record found; from general ecology)
-- Phytoplankton -> Chambo (no GloBI record found; from general ecology)
-- Zooplankton -> Lake fly (kungu) (no GloBI record found; from general ecology)
-- Zooplankton -> Utaka (no GloBI record found; from general ecology)
-- Mbuna -> Predatory haps (no GloBI record found; from general ecology)
-- Utaka -> Predatory haps (no GloBI record found; from general ecology)
-- Chambo -> Predatory haps (no GloBI record found; from general ecology)
-- Utaka -> Pied kingfisher (no GloBI record found; from general ecology)
-- Mbuna -> Pied kingfisher (no GloBI record found; from general ecology)
-- Mbuna -> Hamerkop (no GloBI record found; from general ecology)
-- Mbuna -> Nile monitor (no GloBI record found; from general ecology)
-- Common bulbul -> Nile monitor (no GloBI record found; from general ecology)
-- Predatory haps -> African fish eagle (no GloBI record found; from general ecology)
-- Utaka -> African fish eagle (no GloBI record found; from general ecology)
-- Chambo -> African fish eagle (no GloBI record found; from general ecology)
-- Nile monitor -> African fish eagle (no GloBI record found; from general ecology)
-- Predatory haps -> Nile crocodile (no GloBI record found; from general ecology)
+(none)
 
