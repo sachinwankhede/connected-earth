@@ -221,6 +221,15 @@ class WriterTests(unittest.TestCase):
         self.assertEqual(self.w.delete('nope', 'x')['reason'], 'no such journey')
 
 
+class ResourceRowTests(unittest.TestCase):
+    def test_a_node_takes_its_category_from_the_species_row(self):
+        r = tempfile.mkdtemp()
+        for d in ('data/places', 'data/journeys', 'data/species/rows/so'): os.makedirs(os.path.join(r, d))
+        json.dump({'nodes': [{'id': 'soil', 'sp': 'soil-and-nutrients'}]}, open(os.path.join(r, 'data/places/p.json'), 'w'))
+        json.dump({'cat': 'abiotic'}, open(os.path.join(r, 'data/species/rows/so/soil-and-nutrients.json'), 'w'))
+        self.assertEqual(journeys.Journeys(r).node_of('p', 'soil')['cat'], 'abiotic')
+
+
 class PilotJourneyTests(unittest.TestCase):
     """#1443: a journey may be `stage: pilot`: no stored picture needed, not drawn on main; a main journey stops in no pilot place."""
     def setUp(self):

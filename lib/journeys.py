@@ -115,7 +115,16 @@ class Journeys:
         """The node `node` of place `eco`, or None when the place or the node is not there."""
         try: p = json.load(open(os.path.join(self.root, 'data', 'places', eco + '.json'), encoding='utf-8'))
         except (OSError, ValueError, TypeError): return None
-        return next((n for n in p.get('nodes') or [] if isinstance(n, dict) and n.get('id') == node), None)
+        n = next((n for n in p.get('nodes') or [] if isinstance(n, dict) and n.get('id') == node), None)
+        if n is None or n.get('cat') or not n.get('sp'): return n
+        cat = (self._row(n['sp']) or {}).get('cat')   # a place file holds only the row id: what makes a resource node is on the row
+        return dict(n, cat=cat) if cat else n
+
+    def _row(self, sid):
+        for kind in ('species', 'nodes'):
+            try: return json.load(open(os.path.join(self.root, 'data', kind, 'rows', sid[:2], sid + '.json'), encoding='utf-8'))
+            except (OSError, ValueError): pass
+        return None
 
     def _stage_errors(self, j, jid):
         """A journey is main or `stage: pilot` (#1443). Pilot: only bad data is refused (no stored picture needed). Main: no stop in a pilot place, and a stored cover picture once it has left pilot."""
