@@ -1,0 +1,64 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Brazilian nightshade (Solanum seaforthianum): a plant that turns sunlight into food. Recorded 4 times near the park in GBIF.",
+"id": "braziliannight",
+"sp": "kmxtzc7q",
+"xh": 0.858
+},
+{
+"desc": "Talicada nyseus (Talicada nyseus): eats plants or other primary food sources. Recorded 11 times near the park in GBIF.",
+"id": "talicadanyseus",
+"sp": "f5t98gs4",
+"xh": 0.5
+}
+],
+"raw": [
+[
+"braziliannight",
+"spotteddove"
+],
+[
+"largeleaflanta",
+"talicadanyseus"
+],
+[
+"braziliannight",
+"redventedbulbu"
+],
+[
+"braziliannight",
+"redwhiskeredbu"
+],
+[
+"braziliannight",
+"commonmyna"
+],
+[
+"sun",
+"braziliannight",
+"r"
+],
+[
+"rain",
+"braziliannight",
+"r"
+],
+[
+"soil",
+"braziliannight",
+"r"
+],
+[
+"braziliannight",
+"decomp",
+"d"
+],
+[
+"talicadanyseus",
+"decomp",
+"d"
+]
+]
+}

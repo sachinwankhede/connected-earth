@@ -1,0 +1,129 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Tiny Periwinkle (Catharanthus pusillus): a plant that turns sunlight into food. Recorded 4 times near the park in GBIF.",
+"id": "tinyperiwinkle",
+"sp": "4w3hrsrj",
+"xh": 0.285
+},
+{
+"desc": "Marsh para cress (Acmella uliginosa): a plant that turns sunlight into food. Recorded 3 times near the park in GBIF.",
+"id": "marshparacress",
+"sp": "fkr2xkff",
+"xh": 0.572
+},
+{
+"desc": "Scarlet-Fruited Gourd (Coccinia grandis): a plant that turns sunlight into food. Recorded 2 times near the park in GBIF.",
+"id": "scarletfruited",
+"sp": "5ckswg4m",
+"xh": 0.858
+}
+],
+"raw": [
+[
+"tinyperiwinkle",
+"chital"
+],
+[
+"tinyperiwinkle",
+"sambar"
+],
+[
+"marshparacress",
+"gayal"
+],
+[
+"tinyperiwinkle",
+"symphaedra"
+],
+[
+"marshparacress",
+"symphaedra"
+],
+[
+"tinyperiwinkle",
+"checkeredswall"
+],
+[
+"marshparacress",
+"checkeredswall"
+],
+[
+"scarletfruited",
+"checkeredswall"
+],
+[
+"tinyperiwinkle",
+"chocolatepansy"
+],
+[
+"marshparacress",
+"chocolatepansy"
+],
+[
+"marshparacress",
+"commonpierrot"
+],
+[
+"sun",
+"tinyperiwinkle",
+"r"
+],
+[
+"rain",
+"tinyperiwinkle",
+"r"
+],
+[
+"soil",
+"tinyperiwinkle",
+"r"
+],
+[
+"sun",
+"marshparacress",
+"r"
+],
+[
+"rain",
+"marshparacress",
+"r"
+],
+[
+"soil",
+"marshparacress",
+"r"
+],
+[
+"sun",
+"scarletfruited",
+"r"
+],
+[
+"rain",
+"scarletfruited",
+"r"
+],
+[
+"soil",
+"scarletfruited",
+"r"
+],
+[
+"tinyperiwinkle",
+"decomp",
+"d"
+],
+[
+"marshparacress",
+"decomp",
+"d"
+],
+[
+"scarletfruited",
+"decomp",
+"d"
+]
+]
+}
