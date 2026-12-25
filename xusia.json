@@ -1,6 +1,6 @@
 {
- "story": "The Loess Hills are a formation of wind-deposited loess soil located in Iowa, USA. These hills rise 200 feet above the flat plains, forming a narrow band running north-south 200 miles along the Missouri River. They feature oak-hickory hardwood forests and stands of prairie grass.",
- "matters": "The hills provide habitats for native ecosystems and are home to species like big bluestem, little bluestem, and leadplant. They also offer one of the best areas to view raptor migrations on the continent.",
+ "story": "The Loess Hills are a formation of wind-deposited loess soil in the westernmost parts of Iowa and Missouri, and the easternmost parts of Nebraska and Kansas, along the Missouri River. These hills rise 200 feet above the flat plains forming a narrow band running north–south 200 miles along the Missouri River.",
+ "matters": "The Loess Hills have abundant oak-hickory hardwood forests and some of the last remaining stands of prairie grass in the region.",
  "article": "Loess Hills",
  "id": "xusia",
  "name": "Loess Hills",
@@ -8,8 +8,8 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 7353,
-  "candidatesTokenCount": 126,
-  "totalTokenCount": 7479,
+  "candidatesTokenCount": 112,
+  "totalTokenCount": 7465,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -18,5 +18,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-25T01:21:14+00:00"
+ "at": "2026-12-25T01:55:21+00:00"
 }

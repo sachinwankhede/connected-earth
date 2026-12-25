@@ -1,6 +1,6 @@
 {
- "story": "The Syrian Steppe and Palmyra is located in Syria. The region is home to animals such as the long-eared hedgehog, the northern bald ibis, and Bosc's fringe-toed lizard.",
- "matters": "This desert ecosystem is part of the Syrian Desert, which covers parts of West Asia including Syria, Jordan, Saudi Arabia, and Iraq.",
+ "story": "The Syrian Steppe and Palmyra are located in Syria. The region is home to animals such as the long-eared hedgehog, the crested lark, and the long-legged buzzard. Palmyra is an ancient city situated in an oasis surrounded by palms.",
+ "matters": "The region features plants like white wormwood and Stipa barbata, and its desert ecosystem belongs to the Syrian Desert. Small rodents and predators are common in this environment.",
  "article": "Palmyra",
  "id": "xsyria",
  "name": "Syrian Steppe and Palmyra",
@@ -8,8 +8,8 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 7549,
-  "candidatesTokenCount": 78,
-  "totalTokenCount": 7627,
+  "candidatesTokenCount": 100,
+  "totalTokenCount": 7649,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -18,5 +18,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-25T01:20:42+00:00"
+ "at": "2026-12-25T01:55:02+00:00"
 }

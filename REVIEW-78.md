@@ -1,5 +1,17 @@
 # REVIEW-78.md
 
+## Esteros del Iberá (`whibera`)
+
+**Story** (51 words): The Iberá Wetlands are a mix of swamps, bogs, stagnant lakes, lagoons, natural slough, and courses of water in the province of Corrientes, Argentina. With a total area of 15,000–20,000 km2, it is one of the most important freshwater reservoirs in South America and home to a wide variety of fauna.
+
+**Why it matters** (33 words): It is a crucial conservation area that shelters a wide variety of fauna, including the vulnerable marsh deer, and has been the focus of rewilding initiatives to reintroduce native animals like the jaguar.
+
+## Iguazú National Park (`whiguazu`)
+
+**Story** (44 words): Iguazú National Park is located in Misiones, Argentina, and covers an area of 677 square kilometers. Created in 1934, it protects the Iguazu Falls and the surrounding subtropical jungle. Rare species such as the jaguar, South American tapir, and great dusky swift live here.
+
+**Why it matters** (30 words): The park lies within the Alto Paraná Atlantic forests ecoregion, which spans parts of Brazil, Argentina, and Paraguay. Together with its Brazilian counterpart, it forms a UNESCO World Heritage Site.
+
 ## Swiss Alps Jungfrau-Aletsch (`whjungfrau`)
 
 **Story** (51 words): Swiss Alps Jungfrau-Aletsch is located in south-western Switzerland between the cantons of Bern and Valais. The protected site covers an area of 82,388 ha and contains the largest glaciated area in western Eurasia, including the Aletsch Glacier. It is home to animals such as the chamois, alpine ibex, and red deer.
@@ -77,16 +89,4 @@
 **Story** (45 words): The Ogasawara Islands are a Japanese archipelago of over 30 subtropical and tropical islands located in Japan. The group as a whole has a total area of 84 square kilometers. Because of their isolation, many of their animals and plants have undergone unique evolutionary processes.
 
 **Why it matters** (26 words): They were named a Natural World Heritage Site in 2011 and are home to endemic species like the Bonin flying fox, which lives in subtropical forests.
-
-## El Pinacate and Gran Desierto de Altar Biosphere Reserve (`whpinacate`)
-
-**Story** (54 words): El Pinacate and Gran Desierto de Altar Biosphere Reserve covers an area of 2,695.05 square kilometres in the Sonoran Desert in northwest Mexico. It is a UNESCO World Heritage Site featuring a volcanic shield, active dunes, and the highest concentration of Maar craters. NASA sent astronauts to train there for walking on the Moon.
-
-**Why it matters** (34 words): The reserve shelters threatened endemic species including the Sonoran pronghorn, bighorn sheep, gila monster, and desert tortoise. It forms part of a larger desert ecosystem that spans northwest Mexico and the southwestern United States.
-
-## Plitvice Lakes National Park (`whplitvice`)
-
-**Story** (52 words): Plitvice Lakes National Park is one of the oldest and largest national parks in Croatia. Founded in 1949, it covers 296.85 km2 in the mountainous karst area of central Croatia at the border with Bosnia and Herzegovina. The park is famous for its picturesque series of tufa lakes, caves, and connected waterfalls.
-
-**Why it matters** (36 words): The afforested mountain slopes serve as a refuge for many animal species, including the brown bear, grey wolf, and Eurasian lynx. The park is inscribed on the UNESCO World Heritage list for its outstanding natural features.
 

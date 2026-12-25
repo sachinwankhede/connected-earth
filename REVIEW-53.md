@@ -1,5 +1,11 @@
 # REVIEW-53.md
 
+## Nescopeck State Park (`panescopeck`)
+
+**Story** (41 words): Nescopeck State Park is a Pennsylvania state park on 3,550 acres in Butler and Dennison townships, Luzerne County, Pennsylvania. Nescopeck Creek runs through the valley between Mount Yeager and Nescopeck Mountain. It is one of the newest state parks in Pennsylvania.
+
+**Why it matters** (31 words): The park's wetlands, forests, and the banks of Nescopeck Creek provide habitat for over 160 different species of birds, 30 species of reptiles and amphibians and over 600 species of plants.
+
 ## Nockamixon State Park (`panockamixon`)
 
 **Story** (30 words): Nockamixon State Park covers 5,286 acres in northern Bucks County, Pennsylvania. Opened in December 1973, its centerpiece is Lake Nockamixon, an artificial reservoir formed by a dam on Tohickon Creek.
@@ -83,10 +89,4 @@
 **Story** (45 words): Block Island is an island of the Outer Lands coastal archipelago located in Rhode Island, USA. About 40 percent of the island is set aside for conservation. Much of the northwestern tip of the island is an undeveloped natural area and resting stop for birds.
 
 **Why it matters** (27 words): The island serves as a resting stop for birds along the Atlantic flyway. The Nature Conservancy includes Block Island on its list of The Last Great Places.
-
-## Brenton Point State Park (`ribrentonpoint`)
-
-**Story** (53 words): Brenton Point State Park offers wide vistas of the Atlantic Ocean where it meets Narragansett Bay in Newport, Rhode Island. Occupying 89 acres at the southwestern tip of Aquidneck Island, the public recreation area was dedicated as a state park in 1974. Visitors can enjoy hiking paths and the annual Newport Kite Festival.
-
-**Why it matters** (32 words): The park provides a home for various plants and animals, including the Monarch butterfly which eats Seaside goldenrod. It also features a stone observation tower used to view the forest and ocean.
 

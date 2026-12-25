@@ -1,5 +1,17 @@
 # REVIEW-70.md
 
+## Shiawassee National Wildlife Refuge (`usshiawasseenationalwild`)
+
+**Story** (55 words): The Shiawassee National Wildlife Refuge is a National Wildlife Refuge in Saginaw County in the central portion of the lower peninsula of Michigan, established in 1953 to provide habitat for migratory waterfowl. It covers 9,870.35 acres and is known locally as the Shiawassee Flats. Over 265 species of birds have been documented on the refuge.
+
+**Why it matters** (34 words): It lies in the Saginaw Bay watershed, historically one of the largest and most productive wetland ecosystems in Michigan, and is designated as an Important Bird Area for its global significance to migratory waterfowl.
+
+## Silvio O. Conte National Fish And Wildlife Refuge (`ussilvioocontenationalfi`)
+
+**Story** (43 words): Silvio O. Conte National Fish and Wildlife Refuge was established in 1997. The watershed covers large areas of Vermont, New Hampshire, Massachusetts and Connecticut. It contains a great diversity of habitats, including a northern forest and rivers and streams used by migratory fishes.
+
+**Why it matters** (33 words): The refuge was established to conserve, protect and enhance the abundance and diversity of native plant, fish and wildlife species and the ecosystems on which they depend throughout the 7,200,000-acre Connecticut River watershed.
+
 ## Sleeping Bear Dunes National Lakeshore (`ussleepingbeardunesnatio`)
 
 **Story** (46 words): Sleeping Bear Dunes National Lakeshore is located in the northwestern Lower Peninsula of Michigan, within Benzie and Leelanau counties. The park preserves 71,199 acres along a 35-mile stretch of Lake Michigan's eastern coastline. It is known for its dune formations, forests, beaches, and ancient glacial phenomena.
@@ -77,16 +89,4 @@
 **Story** (55 words): The Upper Mississippi River National Wildlife and Fish Refuge is a 240,000-acre, 261-mile-long National Wildlife Refuge located in and along the Upper Mississippi River, running from Wabasha, Minnesota, to Rock Island, Illinois. It features many wooded islands, sloughs, and hardwood forests where wildlife such as the canvasback duck, tundra swan, white-tailed deer, and muskrat live.
 
 **Why it matters** (36 words): The refuge is an important element of the Mississippi Flyway. In its northern portion, it is located in the Driftless Area, a region of North America that remained free from ice during the last ice age.
-
-## Upper Souris National Wildlife Refuge (`usuppersourisnationalwil`)
-
-**Story** (28 words): Upper Souris National Wildlife Refuge is located in North Dakota, USA. Established in 1935, the refuge covers 32,092 acres and straddles 35 miles of the Souris River valley.
-
-**Why it matters** (27 words): The American Bird Conservancy has designated the refuge as a Globally Important Bird Area, and Lake Darling is designated as critical habitat for the endangered piping plover.
-
-## Uwharrie National Forest (`usuwharrienationalforest`)
-
-**Story** (40 words): Uwharrie National Forest sits atop the ancient Uwharrie Mountains in south central North Carolina. Covering an area of 50,645 acres, it is the smallest of the four National Forests in North Carolina. The area includes the 5,025-acre Birkhead Mountains Wilderness.
-
-**Why it matters** (27 words): The forest lies within the Southeastern mixed forests ecoregion and supports mixed forests of pine and oak. Land was first purchased by the Federal government in 1931.
 

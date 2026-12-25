@@ -1,5 +1,17 @@
 # REVIEW-73.md
 
+## Starvation State Park (`utstarvation`)
+
+**Story** (48 words): Fred Hayes State Park at Starvation is a state park in Duchesne County, Utah, United States, featuring the Starvation Reservoir. Established in 1972, it is known for its scenic high-desert landscape and diverse fishery. Animals such as the North American beaver and Gray fox live in the area.
+
+**Why it matters** (23 words): The reservoir is fed by the Strawberry River in the Uinta Basin, and is part of the Central Utah Project – Bonneville Unit.
+
+## Wasatch Mountain State Park (`utwasatchmountain`)
+
+**Story** (52 words): Wasatch Mountain State Park is a state park of Utah, United States, in the northern part of the state within the Wasatch Back area. Established in 1961, the park consists of 21,592 acres and sits at an elevation of 5,900 feet. Wildlife in the park includes deer, elk, wild turkeys, and moose.
+
+**Why it matters** (22 words): The park is named for the Wasatch Mountains and shares a short border with Deer Creek State Park on its southern part.
+
 ## Willard Bay State Park (`utwillardbay`)
 
 **Story** (37 words): Willard Bay State Park is located on the eastern shore of Willard Bay in Utah, USA. The man-made freshwater reservoir was completed in 1964 and covers 9,900 acres. The area features cottonwood and other high desert trees.
@@ -77,16 +89,4 @@
 **Story** (45 words): James River State Park is located along the James River in Buckingham County, Virginia. Opened June 20, 1999, it preserves part of the route of the Kanawha Canal and portions of the river. The park features more than 130 acres of native warm season grasses.
 
 **Why it matters** (32 words): Very few areas of this size with warm season grasses still exist in the Eastern United States. These fields are maintained by periodic prescribed fire to facilitate growth of the native grasses.
-
-## Lake Anna State Park (`valakeanna`)
-
-**Story** (46 words): Lake Anna State Park is a state park located in Spotsylvania County in Virginia. Work to create the park began in 1972 and it opened formally in 1983. The land was initially the site of the Goodwin Gold Mine and later played host to Lake Anna.
-
-**Why it matters** (28 words): Lake Anna is a reservoir created to serve as a coolant for Dominion Power's nearby nuclear power plant. It was created by damming up the North Anna River.
-
-## Natural Bridge State Park (`vanaturalbridge`)
-
-**Story** (49 words): Natural Bridge State Park is situated within a gorge carved from the surrounding mountainous limestone terrain by Cedar Creek in Rockbridge County, Virginia, United States. It features a 215-foot-high natural arch with a span of 90 feet. The site officially opened as a state park on September 24, 2016.
-
-**Why it matters** (30 words): The park includes the bridge, which is the remains of the roof of an ancient underground river. It has been designated a Virginia Historic Landmark and a National Historic Landmark.
 

@@ -1,5 +1,17 @@
 # REVIEW-77.md
 
+## Olallie State Park (`waolallie`)
+
+**Story** (41 words): Olallie State Park is a public recreation area featuring multiple waterfalls located in Washington, USA. The state park spans a 3.5-mile stretch along the South Fork of the Snoqualmie River. The most prominent feature of the park is 135-foot-high Twin Falls.
+
+**Why it matters** (21 words): The park features old-growth forests and five notable waterfalls. Park activities include fishing, hiking, mountain biking, bird watching, and rock climbing.
+
+## Riverside (`wariverside`)
+
+**Story** (41 words): Riverside State Park is a Washington state park located in Washington, USA. The park protects 9,194 acres of Okanagan dry forest along the Spokane and Little Spokane rivers. It came into being with various gifts of land in 1933 and 1934.
+
+**Why it matters** (20 words): The park protects Okanagan dry forest along the Spokane and Little Spokane rivers and serves as a popular recreation area.
+
 ## Squak Mountain (`wasquakmountain`)
 
 **Story** (48 words): Squak Mountain is the second most westerly mountain of the Issaquah Alps mountain chain in Washington state. Squak Mountain State Park was formed in 1972 from an initial land grant of 590 acres, and has since expanded to 1,545 acres. Much of the watershed drains into Lake Sammamish.
@@ -77,16 +89,4 @@
 **Story** (51 words): Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site is located in British Columbia, Canada. It protects an archipelago of 138 islands, covering nearly 5,000 square kilometres from mountain top to ocean depth. The landscapes vary from deep fjords to rugged mountains and coastal temperate rainforest.
 
 **Why it matters** (38 words): The marine reserve is a primary feeding habitat of the North Pacific population of the humpback whale. It is also home to the Haida Gwaii black bear, a keystone species that transports salmon remains into the surrounding forests.
-
-## Esteros del Iberá (`whibera`)
-
-**Story** (51 words): The Iberá Wetlands are a mix of swamps, bogs, stagnant lakes, lagoons, natural slough, and courses of water in the province of Corrientes, Argentina. With a total area of 15,000–20,000 km2, it is one of the most important freshwater reservoirs in South America and home to a wide variety of fauna.
-
-**Why it matters** (33 words): It is a crucial conservation area that shelters a wide variety of fauna, including the vulnerable marsh deer, and has been the focus of rewilding initiatives to reintroduce native animals like the jaguar.
-
-## Iguazú National Park (`whiguazu`)
-
-**Story** (44 words): Iguazú National Park is located in Misiones, Argentina, and covers an area of 677 square kilometers. Created in 1934, it protects the Iguazu Falls and the surrounding subtropical jungle. Rare species such as the jaguar, South American tapir, and great dusky swift live here.
-
-**Why it matters** (30 words): The park lies within the Alto Paraná Atlantic forests ecoregion, which spans parts of Brazil, Argentina, and Paraguay. Together with its Brazilian counterpart, it forms a UNESCO World Heritage Site.
 

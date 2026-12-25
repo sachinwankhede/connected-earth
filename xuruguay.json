@@ -1,0 +1,22 @@
+{
+ "story": "Cabo Polonio National Park sits in Rocha, Uruguay, and covers 25,820 hectares of land, adjacent ocean, and 16 islands. It is notable for its sand dunes, reaching up to 30 metres in height, and is home to a sea lion population that is the largest in Uruguay.",
+ "matters": "The protected area includes land and sea valued for their natural features, and is part of the ecoregion of the sedimentary basin of Laguna Mer&iacute;n and the Atlantic coast.",
+ "article": "Cabo Polonio",
+ "id": "xuruguay",
+ "name": "Cabo Polonio National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 7527,
+  "candidatesTokenCount": 126,
+  "totalTokenCount": 7653,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7527
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T01:56:48+00:00"
+}

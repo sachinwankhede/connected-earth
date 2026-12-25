@@ -1,6 +1,6 @@
 {
- "story": "Defensores del Chaco National Park is the largest protected area in Paraguay, covering an area of 720.000 ha. Created in August 1975, the park covers a vast plain with vegetation that includes white quebracho, palo santo, samu, low forests, thorn bushes, and cactus species.",
- "matters": "The park is an excellent area for large mammals such as jaguars, pumas, various species of armadillos, monkeys, Chacoan peccaries, and South American tapirs. It also includes Cerro Len, a unique geological formation in the Chaco.",
+ "story": "Defensores del Chaco National Park covers an area of 720.000 ha in Paraguay, making it the largest protected area in the country. It was created on 6 August 1975 and covers a vast plain with low forests, thorn bushes, and various cactus species.",
+ "matters": "The park is an excellent area for large mammals such as the jaguar, puma, Chacoan peccary, and South American tapir, and includes Cerro León, which is a unique geological formation in the Chaco.",
  "article": "Gran Chaco",
  "id": "xparaguay",
  "name": "Defensores del Chaco National Park",
@@ -8,8 +8,8 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 6919,
-  "candidatesTokenCount": 144,
-  "totalTokenCount": 7063,
+  "candidatesTokenCount": 123,
+  "totalTokenCount": 7042,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -18,5 +18,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-25T01:20:26+00:00"
+ "at": "2026-12-25T01:54:44+00:00"
 }

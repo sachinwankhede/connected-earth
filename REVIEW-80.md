@@ -1,5 +1,17 @@
 # REVIEW-80.md
 
+## Vatnajökull National Park (`whvatnajokull`)
+
+**Story** (51 words): Vatnajökull National Park in Iceland covers 14,967 km2, making it Europe's second largest national park. Established on June 7, 2008, and inscribed as a World Heritage Site on July 5, 2019, it encompasses the vast Vatnajökull glacier and features a landscape shaped by rivers, glacial ice, and volcanic and geothermal activity.
+
+**Why it matters** (27 words): Areas near the glacier and around Snæfell provide an important habitat for reindeer and pink-footed geese. The park aims to preserve unimpaired natural beauty for future generations.
+
+## Whale Sanctuary of El Vizcaíno (`whvizcaino`)
+
+**Story** (46 words): The Whale Sanctuary of El Vizcaíno is located in Baja California Sur, Mexico, and covers an area of over 24,930 square kilometers. Created in 1988, it is the largest wildlife refuge in Mexico. The sanctuary serves as an important habitat for reproducing and wintering gray whales.
+
+**Why it matters** (40 words): It is an important habitat for reproducing and wintering gray whales, harbor seals, California sea lions, northern elephant seals, blue whales, and four species of endangered marine turtles. It also serves as an important refuge for waterfowl in the winter.
+
 ## Western Caucasus (`whwcaucasus`)
 
 **Story** (51 words): The Western Caucasus is a western region of the North Caucasus in Southern Russia, extending from the Black Sea to Mount Elbrus. It includes a UNESCO World Heritage Site with varied habitats ranging from lowlands to glaciers. The area features large areas of undisturbed mountain forest and tall Nordmann fir trees.
@@ -56,9 +68,9 @@
 
 ## Devil's Lake State Park (`widevilslakestatep`)
 
-**Story** (31 words): Devil's Lake State Park is a state park located in Wisconsin, USA, and is the largest state park in Wisconsin. Encompassing 9,217 acres, it features 500-foot-high quartzite bluffs along Devil's Lake.
+**Story** (39 words): Devil's Lake State Park is a state park located in Wisconsin, United States, in the Baraboo Range. Encompassing 9,217 acres, it is the largest state park in Wisconsin and is known for its 500-foot-high quartzite bluffs along Devil's Lake.
 
-**Why it matters** (33 words): The park contains approximately eleven miles of the 1,200-mile Ice Age Trail and is part of the Baraboo Hills, which are home to one of the largest contiguous hardwood forests in the Midwest.
+**Why it matters** (37 words): The Baraboo Hills surrounding the lake are home to one of the largest contiguous hardwood forests in the Midwest. The Southern portion of the Baraboo Hills was declared a National Natural Landmark by the National Park Service.
 
 ## Governor Dodge State Park (`wigovernordodge`)
 
@@ -72,21 +84,9 @@
 
 **Why it matters** (28 words): Adjacent lands are part of the Peshtigo River State Forest. The park was created in the centennial year of the Wisconsin state park system and opened in 2005.
 
-## Hartman Creek State Park (`wihartmancreek`)
-
-**Story** (39 words): Hartman Creek State Park is a 1,417-acre state park near Waupaca, Wisconsin, in the United States. The park contains several small lakes and features trails for biking, hiking, and riding horses, along with campsites in an old apple orchard.
-
-**Why it matters** (21 words): The park includes a section of the Ice Age National Scenic Trail and provides a home for various plants and animals.
-
 ## Kinnickinnic State Park (`wikinnickinnic`)
 
 **Story** (33 words): Kinnickinnic State Park covers 1,242 acres in Wisconsin, USA, where the Kinnickinnic River joins the St. Croix River. The mouth of the river forms a sandy delta where boaters can picnic and camp.
 
 **Why it matters** (29 words): The park provides a home for various animals including white-tailed deer and bald eagles, and the Kinnickinnic Valley is visited by more than 140 species of birds during migration.
-
-## Menominee River State Park and Recreation Area (`wimenomineeriver`)
-
-**Story** (49 words): Menominee River State Park and Recreation Area is located in northeast Wisconsin, United States, in the towns of Niagara, Pembine, and Beecher in Marinette County. Created in 2010, the 7,652-acre park comprises an undeveloped northern unit and a southern portion with primitive hiking trails and canoe and walk-in campsites.
-
-**Why it matters** (29 words): The park is part of a two-state protected area along the Menominee River that began with donations in 1997 by the Richard King Mellon Foundation and The Conservation Fund.
 

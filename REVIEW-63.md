@@ -1,5 +1,17 @@
 # REVIEW-63.md
 
+## Cumberland Island National Seashore (`uscumberlandislandnation`)
+
+**Story** (36 words): Cumberland Island National Seashore preserves most of Cumberland Island in Camden County, Georgia, the largest of Georgia's Golden Isles. The seashore features beaches and dunes, marshes, and freshwater lakes. It includes the 9,886-acre Cumberland Island Wilderness.
+
+**Why it matters** (29 words): The park contains at least 23 distinct ecological communities, making it the largest and most biodiverse of Georgia's barrier islands with a dense diversity of coastal flora and fauna.
+
+## Curlew National Grassland (`uscurlewnationalgrasslan`)
+
+**Story** (40 words): Curlew National Grassland is a National Grassland located in Oneida and Power counties in the state of Idaho, USA. It has a land area of 47,790 acres, and the land used to make it was purchased between 1934 and 1942.
+
+**Why it matters** (28 words): The primary goal of the grassland was to improve soil and vegetation in the area. It is administered by the Forest Service together with the Caribou-Targhee National Forest.
+
 ## Dale Bumpers White River National Wildlife Refuge (`usdalebumperswhiterivern`)
 
 **Story** (55 words): Dale Bumpers White River National Wildlife Refuge is a wildlife refuge located in Desha, Monroe, Phillips, and Arkansas counties in the U.S. state of Arkansas. Created in 1935, it encompasses 90 miles of the lower 100 miles of the White River and is home to four active bald eagle nests and a black bear population.
@@ -77,16 +89,4 @@
 **Story** (46 words): Fish Springs National Wildlife Refuge is at the southern end of the Great Salt Lake Desert, part of the Great Basin in Juab County, Utah, United States. Serving as an oasis in the Great Basin Desert, it shelters fish, migratory birds, deer, coyotes, pronghorn, and cougars.
 
 **Why it matters** (22 words): The reserve features natural springs that feed wetlands, with fish left over from ancient Lake Bonneville which receded about 14,000 years ago.
-
-## Florissant Fossil Beds National Monument (`usflorissantfossilbedsna`)
-
-**Story** (42 words): Florissant Fossil Beds National Monument is located in Colorado, USA. Established in 1969, the monument preserves a 34 million year old Eocene lake environment. It features an estimated 30 preserved redwood stumps that are among the largest petrified stumps in the world.
-
-**Why it matters** (24 words): The site matters because it protects paper shales holding exceptionally preserved insect and plant fossils, offering a detailed record of ancient geology and history.
-
-## Fort Pulaski National Monument (`usfortpulaskinationalmon`)
-
-**Story** (43 words): Fort Pulaski National Monument is located on Cockspur Island between Savannah and Tybee Island, Georgia. President Calvin Coolidge declared Fort Pulaski a National Monument on October 15, 1924, and the site includes most of Cockspur Island and all of the adjacent McQueens Island.
-
-**Why it matters** (31 words): The national monument preserves Fort Pulaski, where the Union Army successfully tested rifled cannons in 1862, rendering brick fortifications obsolete. It was also made a final destination on the Underground Railroad.
 

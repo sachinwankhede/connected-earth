@@ -1,5 +1,11 @@
 # REVIEW-49.md
 
+## Sterling Forest State Park (`nysterlingforest`)
+
+**Story** (31 words): Sterling Forest State Park covers 22,180 acres in the Ramapo Mountains in Orange County, New York. Established in 1998, the state park features lakes, reservoirs, and an eastern hardwood forest habitat.
+
+**Why it matters** (25 words): The park's forest habitat is important for the survival of several species, including timber rattlesnakes, black bear, fox, raptors, songbirds, and rare invertebrates and plants.
+
 ## Wellesley Island State Park (`nywellesleyisland`)
 
 **Story** (36 words): Wellesley Island State Park is a state park located on Wellesley Island in the St. Lawrence River in New York, USA. It covers 2,636 acres and has the largest camping complex in the Thousand Islands region.
@@ -83,10 +89,4 @@
 **Story** (41 words): Mosquito Lake State Park is a state park located in Trumbull County, Ohio, United States. It covers 6,601.13 acres and surrounds the southern half of Mosquito Creek Lake. Visitors can enjoy picnicking, camping, designated hiking trails, and various water recreation opportunities.
 
 **Why it matters** (28 words): The reservoir provides flood protection for the upper Ohio River, Beaver River and the Mahoning River valley. It was constructed for flood control and the regulation of streamflow.
-
-## Rocky Fork State Park (`ohrockyfork`)
-
-**Story** (41 words): Rocky Fork State Park is a public recreation area located in Highland County, Ohio, United States. Its central feature is 2,080-acre Rocky Fork Lake and its 31 miles of shoreline. The lake was added to the state park system in 1950.
-
-**Why it matters** (25 words): Two significant archaeological sites dating from the Hopewellian period are located in the park, the Rocky Fork Park Group and the Rocky Fork Park Site.
 

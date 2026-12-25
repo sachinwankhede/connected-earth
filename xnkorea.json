@@ -1,0 +1,22 @@
+{
+ "story": "Mount Paektu is an active stratovolcano on the Chinese–North Korean border. At 2,744 m, it is the tallest mountain in North Korea and Northeast China, featuring a caldera that contains a large crater lake called Heaven Lake.",
+ "matters": "The mountain is part of the Changbai Mountains and is a known habitat for Siberian tigers, Asian black bears, Mongolian wolves, and wild boars.",
+ "article": "Mount Paektu",
+ "id": "xnkorea",
+ "name": "Mount Paektu",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 7387,
+  "candidatesTokenCount": 98,
+  "totalTokenCount": 7485,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7387
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T01:56:31+00:00"
+}

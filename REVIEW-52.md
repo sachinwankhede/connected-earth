@@ -1,5 +1,11 @@
 # REVIEW-52.md
 
+## Bald Eagle State Park (`pabaldeagle`)
+
+**Story** (45 words): Bald Eagle State Park covers 5,900 acres in Pennsylvania, USA, and includes the 1,730-acre Foster Joseph Sayers Reservoir. The park sits where the Allegheny Plateau and the Ridge and Valley area meet. It provides homes for animals like white-tailed deer, wild turkeys, and song sparrows.
+
+**Why it matters** (33 words): The park preserves a mix of forest and field habitats that support local wildlife, including game species and various birds. It also protects the ecosystem surrounding the reservoir built along Bald Eagle Creek.
+
 ## Beltzville State Park (`pabeltzville`)
 
 **Story** (40 words): Beltzville State Park is a Pennsylvania state park in Carbon County, Pennsylvania in the United States. Opened in 1972, the 3,002-acre park was developed around Beltzville Dam on Pohopoco Creek. It features Beltzville Lake and 15 miles of hiking trails.
@@ -83,10 +89,4 @@
 **Story** (40 words): Moraine State Park is a Pennsylvania state park located in Butler County, Pennsylvania. Covering 16,725 acres, the park is named for the glacial moraines that cover its land. It includes Lake Arthur, a man-made lake formed by impounding Muddy Creek.
 
 **Why it matters** (28 words): Moraine State Park is part of the Appalachian mixed mesophytic forests ecoregion. The park provides protected space for a rich natural history of moraines and supports local wildlife.
-
-## Nescopeck State Park (`panescopeck`)
-
-**Story** (41 words): Nescopeck State Park is a Pennsylvania state park on 3,550 acres in Butler and Dennison townships, Luzerne County, Pennsylvania. Nescopeck Creek runs through the valley between Mount Yeager and Nescopeck Mountain. It is one of the newest state parks in Pennsylvania.
-
-**Why it matters** (31 words): The park's wetlands, forests, and the banks of Nescopeck Creek provide habitat for over 160 different species of birds, 30 species of reptiles and amphibians and over 600 species of plants.
 

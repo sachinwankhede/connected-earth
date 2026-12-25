@@ -32,9 +32,9 @@
 
 ## Harriman State Park (`nyharriman`)
 
-**Story** (45 words): Harriman State Park is a 48,556-acre state park located in Rockland and Orange counties in the U.S. state of New York. It is the state's second largest state park and features 31 lakes, multiple streams, public camping areas, and over 200 miles of hiking trails.
+**Story** (42 words): Harriman State Park is a state park in the U.S. state of New York, covering 48,556 acres in Rockland and Orange counties. It is the state's second largest state park and features 31 lakes, multiple streams, and over 200 miles of trails.
 
-**Why it matters** (23 words): The park lies within the Northeastern coastal forests ecoregion and borders other protected areas like Bear Mountain State Park and Sterling Forest reserve.
+**Why it matters** (30 words): The park lies within the Northeastern coastal forests ecoregion and connects with contiguous protected forests including Bear Mountain State Park, the United States Military Academy's forest reserve, and Sterling Forest.
 
 ## Heckscher State Park (`nyheckscher`)
 
@@ -72,6 +72,12 @@
 
 **Why it matters** (20 words): Montauk Point is the easternmost point of the South Fork of Long Island, and thus also of New York State.
 
+## Moreau Lake State Park (`nymoreaulake`)
+
+**Story** (33 words): Moreau Lake State Park is a 6,250-acre state park located in Saratoga County, New York, United States. The park has over 20 mi of hiking trails and is situated near the Hudson River.
+
+**Why it matters** (23 words): The park is located near the Hudson River in the southwest part of the town of Moreau on US 9 off Interstate 87.
+
 ## Robert Moses State Park (`nyrobertmoses`)
 
 **Story** (42 words): Robert Moses State Park is a state park in southern Suffolk County, New York, on the western end of Fire Island. Established in 1908, it is the oldest state park on Long Island and is known for its five-mile stretch of beaches.
@@ -83,10 +89,4 @@
 **Story** (41 words): Sampson State Park is a state park located in Seneca County, New York, on the east shore of Seneca Lake. The 2,070-acre state park is situated on the site of the former Sampson Naval Training Station and Sampson Air Force Base.
 
 **Why it matters** (30 words): The park provides a home for wildlife and plant species such as the Virginian Juniper, American beech, and Bur oak, while preserving the history of a former military training site.
-
-## Sterling Forest State Park (`nysterlingforest`)
-
-**Story** (31 words): Sterling Forest State Park covers 22,180 acres in the Ramapo Mountains in Orange County, New York. Established in 1998, the state park features lakes, reservoirs, and an eastern hardwood forest habitat.
-
-**Why it matters** (25 words): The park's forest habitat is important for the survival of several species, including timber rattlesnakes, black bear, fox, raptors, songbirds, and rare invertebrates and plants.
 

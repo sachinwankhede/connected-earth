@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1270 passed, 93 flagged. Read only these; the judge flags or passes and never edits.
+1274 passed, 93 flagged. Read only these; the judge flags or passes and never edits.
 
 ## De Gray State Park (`ardegray`)
 
@@ -574,13 +574,13 @@ Why: The earthworks are preserved for their historic and archaeological signific
 
 ## Natchez Trace State Park (`tnnatcheztrace`)
 
-Problems: The park covers more than 48,000 acres
+Problems: The text claims the park covers more than 48,000 acres, but the source states the park is 10,154 acres.
 
-Judge: The source text explicitly states the park is 10,154 acres, contradicting the claim in the story. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The text contains a factual error regarding the size of the park compared to the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Natchez Trace State Park is a state park located in western Tennessee, in the United States. The park covers more than 48,000 acres and features several wilderness trails, camping, horseback riding, and waterfront activities. It was named for the historic Natchez Trace woodland path.
+Story: Natchez Trace State Park is a state park located in western Tennessee, in the United States. It covers more than 48,000 acres and features woodlands, four lakes, and several wilderness trails. The park was built during the New Deal on land bought from residents who could no longer farm due to erosion.
 
-Why: The park was built during the New Deal on land bought from residents who could no longer farm the land due to erosion. Along with many acres of woodlands, the land included four lakes.
+Why: It was named for the historic Natchez Trace woodland path, an important wilderness trail during the late 18th and early 19th centuries. A western spur of the trace ran through part of the modern-day park.
 
 ## Pickett (`tnpickett`)
 
@@ -722,16 +722,6 @@ Story: The Whale Sanctuary of El Vizcaíno is located in Baja California Sur, Me
 
 Why: It is an important habitat for reproducing and wintering gray whales, harbor seals, California sea lions, northern elephant seals, blue whales, and four species of endangered marine turtles. It also serves as an important refuge for waterfowl in the winter.
 
-## Hartman Creek State Park (`wihartmancreek`)
-
-Problems: The text mentions 'riding horses' while the source specifies 'bridal trails'.
-
-Judge: The term 'bridal trails' is a common misspelling of 'bridle trails' in the source text, and the story text incorrectly interprets this as 'riding horses' without clarifying the activity. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Hartman Creek State Park is a 1,417-acre state park near Waupaca, Wisconsin, in the United States. The park contains several small lakes and features trails for biking, hiking, and riding horses, along with campsites in an old apple orchard.
-
-Why: The park includes a section of the Ice Age National Scenic Trail and provides a home for various plants and animals.
-
 ## Sauk Prairie State Recreation Area (`wisaukprairie`)
 
 Problems: The species names are truncated or incomplete, such as 'downyrattlesna', 'americangoldfi', 'northernamberb', 'commoneasternb', 'asiangypsymoth', 'westernharvest', 'whitetaileddee', 'virginiaopossu', and 'timberrattlesn'.
@@ -862,6 +852,16 @@ Story: Lake Malawi National Park is a national park located at the southern end 
 
 Why: Inscribed as a UNESCO World Heritage Site in 1984, the park is of global importance for biodiversity conservation due to its fish diversity. It shelters over 350 species of cichlid fish that provide an outstanding example of evolution at work.
 
+## Mount Paektu (`xnkorea`)
+
+Problems: The text claims the mountain is a 'known habitat for Siberian tigers' and 'Mongolian wolves'.
+
+Judge: The source text states that Siberian tigers were eradicated from the Korean Peninsula during the period of Japanese rule and currently inhabit the Russian Far East, and there is no mention of Mongolian wolves in the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Mount Paektu is an active stratovolcano on the Chinese–North Korean border. At 2,744 m, it is the tallest mountain in North Korea and Northeast China, featuring a caldera that contains a large crater lake called Heaven Lake.
+
+Why: The mountain is part of the Changbai Mountains and is a known habitat for Siberian tigers, Asian black bears, Mongolian wolves, and wild boars.
+
 ## Al Reem Biosphere Reserve (`xqatar`)
 
 Problems: The claim that the reserve has "dense vegetation" is not supported by the source text.
@@ -922,13 +922,13 @@ Story: Kaçkar Mountains National Park is located in Turkey. The area was declar
 
 Why: The park boasts a wide variety of plants and wildlife such as wolves, bears, boars, feral goats, deer, jackals, and wild chickens.
 
-## Loess Hills (`xusia`)
+## Cabo Polonio National Park (`xuruguay`)
 
-Problems: The text states the hills run 200 miles along the Missouri River, but the source text specifies they run 200 miles (320 km) along the Missouri River and also exist in parts of Missouri, Nebraska, and Kansas.
+Problems: The claim that the sea lion population is the largest in Uruguay is not supported by the source text.
 
-Judge: The text implies the Loess Hills are exclusively in Iowa, whereas the source text clarifies they are a formation spanning multiple states along the Missouri River. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The source text explicitly states that while Uruguay was long considered to have the largest population of South American fur seals, recent data indicates the largest breeding population is in the Falkland Islands, and the text does not confirm the sea lion population status as the largest in Uruguay. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: The Loess Hills are a formation of wind-deposited loess soil located in Iowa, USA. These hills rise 200 feet above the flat plains, forming a narrow band running north-south 200 miles along the Missouri River. They feature oak-hickory hardwood forests and stands of prairie grass.
+Story: Cabo Polonio National Park sits in Rocha, Uruguay, and covers 25,820 hectares of land, adjacent ocean, and 16 islands. It is notable for its sand dunes, reaching up to 30 metres in height, and is home to a sea lion population that is the largest in Uruguay.
 
-Why: The hills provide habitats for native ecosystems and are home to species like big bluestem, little bluestem, and leadplant. They also offer one of the best areas to view raptor migrations on the continent.
+Why: The protected area includes land and sea valued for their natural features, and is part of the ecoregion of the sedimentary basin of Laguna Mer&iacute;n and the Atlantic coast.
 

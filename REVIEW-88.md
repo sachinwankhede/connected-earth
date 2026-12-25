@@ -1,5 +1,11 @@
 # REVIEW-88.md
 
+## Curonian Spit (`xlithuania`)
+
+**Story** (43 words): The Curonian Spit is a 98-kilometre-long, thin, curved sand-dune spit that separates the Curonian Lagoon from the Baltic Sea, shared by Lithuania and Russia. It is home to the highest moving sand dunes in Europe, with some attaining a height of 60 metres.
+
+**Why it matters** (31 words): The location on the East Atlantic Flyway means it is frequently visited by migratory waterfowl, with between 10 and 20 million birds flying over the feature during spring and autumn migrations.
+
 ## Müllerthal and Upper Sûre forests (`xluxembourg`)
 
 **Story** (42 words): The Mullerthal region is located in the east of Luxembourg and is dominated by craggy terrain, thick forests, caves, and small streams. The Upper Sûre Lake is a large reservoir in north-western Luxembourg created by the Esch-sur-Sûre Dam built in the 1950s.
@@ -48,6 +54,12 @@
 
 **Why it matters** (29 words): The park is a biodiversity hotspot and part of the Guinean Forests of West Africa. It is one of the two parts of Nigeria where Xavier's greenbul is found.
 
+## Mount Paektu (`xnkorea`)
+
+**Story** (37 words): Mount Paektu is an active stratovolcano on the Chinese–North Korean border. At 2,744 m, it is the tallest mountain in North Korea and Northeast China, featuring a caldera that contains a large crater lake called Heaven Lake.
+
+**Why it matters** (24 words): The mountain is part of the Changbai Mountains and is a known habitat for Siberian tigers, Asian black bears, Mongolian wolves, and wild boars.
+
 ## Ras al Jinz Turtle Reserve and Arabian Sea coast (`xoman`)
 
 **Story** (52 words): Ras Al Jinz Turtle Reserve is located in Oman on the easternmost peninsula. Designated as a nature reserve on 23 April 1996, it hosts one of the most important populations of green turtles in the Indian Ocean. Throughout the year, these turtles haul their weight from the sea to lay their eggs.
@@ -68,25 +80,13 @@
 
 ## Defensores del Chaco National Park (`xparaguay`)
 
-**Story** (44 words): Defensores del Chaco National Park is the largest protected area in Paraguay, covering an area of 720.000 ha. Created in August 1975, the park covers a vast plain with vegetation that includes white quebracho, palo santo, samu, low forests, thorn bushes, and cactus species.
+**Story** (43 words): Defensores del Chaco National Park covers an area of 720.000 ha in Paraguay, making it the largest protected area in the country. It was created on 6 August 1975 and covers a vast plain with low forests, thorn bushes, and various cactus species.
 
-**Why it matters** (36 words): The park is an excellent area for large mammals such as jaguars, pumas, various species of armadillos, monkeys, Chacoan peccaries, and South American tapirs. It also includes Cerro Len, a unique geological formation in the Chaco.
+**Why it matters** (33 words): The park is an excellent area for large mammals such as the jaguar, puma, Chacoan peccary, and South American tapir, and includes Cerro León, which is a unique geological formation in the Chaco.
 
 ## Varirata National Park and the Owen Stanley foothills (`xpng`)
 
 **Story** (31 words): Varirata National Park and the Owen Stanley foothills are located in Papua New Guinea. This forest area is home to wildlife including the Raggiana bird-of-paradise, hooded pitohui, and spectacled flying fox.
 
 **Why it matters** (25 words): The park provides a habitat for forest species such as the Raggiana bird-of-paradise, which is an important seed disperser of fruiting trees in New Guinea.
-
-## Peneda-Gerês National Park (`xportugal`)
-
-**Story** (45 words): Peneda-Geres National Park covers an area of 695.9 km2 in Norte Region, Portugal. Created in May 1971, it is the oldest protected area and the only national park in the country. Precipitous valleys crossed by high flowing streams host lush temperate broadleaf and mixed forests.
-
-**Why it matters** (36 words): The park is home to around 220 vertebrate species, including native and threatened ones such as the Pyrenean desman and Iberian frog. It protects vital soils, water, flora, fauna, and landscapes in the northwest of Portugal.
-
-## El Yunque National Forest (`xpuertorico`)
-
-**Story** (58 words): El Yunque National Forest is a tropical rainforest in the northeast of the main island of Puerto Rico. Covering 28,516 acres of the Sierra de Luquillo mountain subrange, it is the only tropical rainforest in the U.S. National Forest System. It features multiple peaks and rivers, and provides a protected habitat for over 1,000 tree and plant species.
-
-**Why it matters** (30 words): It operates as an experimental forest providing scientific research on ecology, and it includes the Iguaca Aviary, which is dedicated to the preservation of the critically endangered Puerto Rican parrot.
 

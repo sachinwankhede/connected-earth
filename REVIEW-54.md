@@ -1,10 +1,22 @@
 # REVIEW-54.md
 
+## Brenton Point State Park (`ribrentonpoint`)
+
+**Story** (53 words): Brenton Point State Park offers wide vistas of the Atlantic Ocean where it meets Narragansett Bay in Newport, Rhode Island. Occupying 89 acres at the southwestern tip of Aquidneck Island, the public recreation area was dedicated as a state park in 1974. Visitors can enjoy hiking paths and the annual Newport Kite Festival.
+
+**Why it matters** (32 words): The park provides a home for various plants and animals, including the Monarch butterfly which eats Seaside goldenrod. It also features a stone observation tower used to view the forest and ocean.
+
 ## Burlingame State Park (`riburlingame`)
 
 **Story** (44 words): Burlingame State Park is a public recreation area located in the town of Charlestown, Rhode Island. Covering 3,100 acres, it features Watchaug Pond and opened as a campground in 1934. Mammals observed at the park include deer, rabbits, muskrat, mink, foxes, otters, and weasels.
 
 **Why it matters** (29 words): Up to 80 bird species nest in the park, and many more pass through during migration season. The campground's area abuts the Burlingame Management Area and Kimball Wildlife Sanctuary.
+
+## East Bay Bikepath (`rieastbaybikepath`)
+
+**Story** (46 words): The East Bay Bikepath is a 14.5-mile paved rail trail located in Rhode Island, USA. It runs from Providence to Bristol along the shoreline of Narragansett Bay. The path was constructed between 1987 and 1992 on the former railbed of the Providence, Warren and Bristol Railroad.
+
+**Why it matters** (33 words): The path is part of the East Coast Greenway, which connects the Canada–US border in Maine to Key West. It also provides access to Haines State Park, Brickyard Pond, and Colt State Park.
 
 ## East Beach (`rieastbeach`)
 
@@ -77,16 +89,4 @@
 **Story** (34 words): Baker Creek State Park is located in South Carolina, USA, adjacent to Lake Thurmond near the town of McCormick. The park sits on land leased in 1967 from the US Army Corps of Engineers.
 
 **Why it matters** (20 words): The park is home to a nature trail where wildlife such as deer, waterfowl and wild turkeys can be observed.
-
-## Caesars Head State Park (`sccaesarshead`)
-
-**Story** (39 words): Caesars Head State Park is a park in northern Greenville County, South Carolina, that borders Transylvania County, North Carolina. The park features a high granitic gneiss outcrop on the Blue Ridge Escarpment, offering panoramic views of the mountain country.
-
-**Why it matters** (33 words): The park is part of the Mountain Bridge Wilderness Area and serves as a seasonal home for thousands of migrating hawks each autumn. It also shelters wildlife including the federally endangered green salamander.
-
-## Cheraw State Park (`sccheraw`)
-
-**Story** (52 words): Cheraw State Park is located in the northeast corner of the U.S. state of South Carolina. It is the oldest State Park in the South Carolina Park System and the largest originating from the Civilian Conservation Corps. This large park is best known for its championship 18-hole golf course and Lake Juniper.
-
-**Why it matters** (27 words): The park provides a home for wildlife such as white-tailed deer, fox squirrels, and multiple bird species. Visitors can find catfish, bass, and bream in the lake.
 

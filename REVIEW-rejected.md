@@ -446,7 +446,7 @@ Why: The park supports various species including the black bear and red fox.
 
 ## Hyde Memorial State Park (`nmhydememorial`) - matters has 72 characters (the place check needs 80 to 520)
 
-Story: Hyde Memorial State Park is located in New Mexico, United States, 8 miles northeast of Santa Fe in the Sangre de Cristo Mountains. Summertime activities include hiking and camping, and the park is popular for tubing on the snow-covered hillsides in the winter.
+Story: Hyde Memorial State Park is a state park of New Mexico, United States, located 8 miles northeast of Santa Fe in the Sangre de Cristo Mountains. Summertime activities include hiking and camping, while the park is popular for tubing on the snow-covered hillsides in the winter.
 
 Why: The park was listed on the National Register of Historic Places in 2021.
 
@@ -756,11 +756,11 @@ Story: Governor Thompson State Park is a 2,800-acre state park located in Wiscon
 
 Why: Adjacent lands are part of the Peshtigo River State Forest, and the park itself includes shoreline on the Peshtigo River's Caldron Falls Reservoir. It provides protected habitats for various local species and features recreational areas.
 
-## Hartman Creek State Park (`wihartmancreek`) - matters has 65 characters (the place check needs 80 to 520)
+## Hartman Creek State Park (`wihartmancreek`) - matters has 73 characters (the place check needs 80 to 520)
 
-Story: Hartman Creek State Park is a 1,417-acre Wisconsin state park near Waupaca, Wisconsin, United States. The park contains several small lakes and recreational features including campsites in an old apple orchard.
+Story: Hartman Creek State Park is a 1,417-acre Wisconsin state park near Waupaca, United States. The park contains several small lakes and recreational features including campsites in an old apple orchard.
 
-Why: The park includes a section of the Ice Age National Scenic Trail.
+Why: The hiking trails include a section of the Ice Age National Scenic Trail.
 
 ## Canaan Valley Resort State Park (`wvcanaanvalleyreso`) - matters has 78 characters (the place check needs 80 to 520)
 

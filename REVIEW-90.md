@@ -1,5 +1,17 @@
 # REVIEW-90.md
 
+## Syrian Steppe and Palmyra (`xsyria`)
+
+**Story** (39 words): The Syrian Steppe and Palmyra are located in Syria. The region is home to animals such as the long-eared hedgehog, the crested lark, and the long-legged buzzard. Palmyra is an ancient city situated in an oasis surrounded by palms.
+
+**Why it matters** (28 words): The region features plants like white wormwood and Stipa barbata, and its desert ecosystem belongs to the Syrian Desert. Small rodents and predators are common in this environment.
+
+## Yushan National Park (`xtaiwan`)
+
+**Story** (41 words): Yushan National Park covers a total area of 103,121 hectares in Taiwan. It contains more than thirty peaks over 3,000 metres in elevation, featuring many canyons, cliffs, and valleys. The park is home to a large variety of animals and plants.
+
+**Why it matters** (31 words): The national park is an important nesting ground for the Taiwanese population of the mountain hawk-eagle. It also shelters the Formosan black bear, which is an endangered species endemic to Taiwan.
+
 ## Tajik National Park (Mountains of the Pamirs) (`xtajik`)
 
 **Story** (44 words): Tajik National Park is a national park and nature reserve in eastern Tajikistan that includes parts of the Pamir Mountains. Established in 1992 and expanded in 2001, the park covers 26,116.74 square kilometres. It features a mix of steppe, desert, grassland and alpine regions.
@@ -48,6 +60,12 @@
 
 **Why it matters** (33 words): The park provides a unique alpine semi-tundra moorland habitat that is home to rare plants, birds, and animals, including breeding rock ptarmigan, Eurasian dotterel, snow bunting, golden eagle, ring ouzel, and red grouse.
 
+## Cabo Polonio National Park (`xuruguay`)
+
+**Story** (47 words): Cabo Polonio National Park sits in Rocha, Uruguay, and covers 25,820 hectares of land, adjacent ocean, and 16 islands. It is notable for its sand dunes, reaching up to 30 metres in height, and is home to a sea lion population that is the largest in Uruguay.
+
+**Why it matters** (29 words): The protected area includes land and sea valued for their natural features, and is part of the ecoregion of the sedimentary basin of Laguna Mer&iacute;n and the Atlantic coast.
+
 ## Mobile-Tensaw River Delta (`xusal`)
 
 **Story** (37 words): The Mobile-Tensaw River Delta is the largest river delta and wetland in Alabama, covering roughly 300 sq mi. It is home to American alligators, alligator gars, great blue herons, and ospreys across swamps, marshes, and bottomland forests.
@@ -71,22 +89,4 @@
 **Story** (40 words): The Bombay Hook National Wildlife Refuge is a 15,978-acre National Wildlife Refuge located in Delaware, USA, along Delaware Bay. Established on March 16, 1937, it protects wildlife and serves as a refuge and breeding ground for migratory and wintering waterfowl.
 
 **Why it matters** (33 words): The refuge is a focal point for waterfowl migrating along the Atlantic Flyway and for shorebirds visiting Delaware Bay, which is the second largest staging area for spring migratory shorebirds in North America.
-
-## Okefenokee National Wildlife Refuge (`xusga`)
-
-**Story** (39 words): The Okefenokee National Wildlife Refuge is a 402,000-acre National Wildlife Refuge located in Georgia and Florida, United States. Established in 1937, it protects a majority of the Okefenokee Swamp and is home to an abundance of plants and animals.
-
-**Why it matters** (27 words): The Okefenokee Swamp is one of the world's largest intact freshwater ecosystems and is world renowned for its amphibian populations that serve as bio-indicators of global health.
-
-## Loess Hills (`xusia`)
-
-**Story** (45 words): The Loess Hills are a formation of wind-deposited loess soil located in Iowa, USA. These hills rise 200 feet above the flat plains, forming a narrow band running north-south 200 miles along the Missouri River. They feature oak-hickory hardwood forests and stands of prairie grass.
-
-**Why it matters** (34 words): The hills provide habitats for native ecosystems and are home to species like big bluestem, little bluestem, and leadplant. They also offer one of the best areas to view raptor migrations on the continent.
-
-## Konza Prairie and the Flint Hills (`xusks`)
-
-**Story** (53 words): The Konza Prairie Biological Station is an 8,616-acre protected area of native tallgrass prairie in the Flint Hills of northeastern Kansas. Owned by The Nature Conservancy and Kansas State University, it is located approximately 10 kilometres south of Manhattan, Kansas. A herd of approximately 200 bison graze on 2,400 acres of its hills.
-
-**Why it matters** (32 words): It serves as a natural laboratory for the study of ecological patterns and processes in native tallgrass prairie ecosystems, and is one of 26 sites within the Long Term Ecological Research Network.
 

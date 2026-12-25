@@ -1,28 +1,28 @@
 {
  "verdict": "flag",
  "problems": [
-  "The park covers more than 48,000 acres"
+  "The text claims the park covers more than 48,000 acres, but the source states the park is 10,154 acres."
  ],
- "reason": "The source text explicitly states the park is 10,154 acres, contradicting the claim in the story.",
+ "reason": "The text contains a factual error regarding the size of the park compared to the provided source text.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Natchez Trace State Park is a state park located in western Tennessee, in the United States. The park covers more than 48,000 acres and features several wilderness trails, camping, horseback riding, and waterfront activities. It was named for the historic Natchez Trace woodland path.",
- "matters": "The park was built during the New Deal on land bought from residents who could no longer farm the land due to erosion. Along with many acres of woodlands, the land included four lakes.",
+ "story": "Natchez Trace State Park is a state park located in western Tennessee, in the United States. It covers more than 48,000 acres and features woodlands, four lakes, and several wilderness trails. The park was built during the New Deal on land bought from residents who could no longer farm due to erosion.",
+ "matters": "It was named for the historic Natchez Trace woodland path, an important wilderness trail during the late 18th and early 19th centuries. A western spur of the trace ran through part of the modern-day park.",
  "id": "tnnatcheztrace",
  "name": "Natchez Trace State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 5866,
-  "candidatesTokenCount": 68,
-  "totalTokenCount": 5934,
+  "promptTokenCount": 5882,
+  "candidatesTokenCount": 82,
+  "totalTokenCount": 5964,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 5866
+    "tokenCount": 5882
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-25T01:22:54+00:00",
- "rejected": "The park covers more than 48,000 acres"
+ "at": "2026-12-25T01:58:24+00:00",
+ "rejected": "The text claims the park covers more than 48,000 acres, but the source states the park is 10,154 acres."
 }
