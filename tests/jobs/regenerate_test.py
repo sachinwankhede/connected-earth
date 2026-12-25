@@ -179,6 +179,14 @@ class Radius(unittest.TestCase):
         self.assertEqual(seen[no_outline], (40, False)); self.assertEqual(seen[with_outline], (None, True))
 
 
+class RefusedMove(unittest.TestCase):
+    def test_a_refused_move_keeps_the_new_species_in_pilot(self):   # #2343
+        class W:
+            def update(self, pid, changes, dry=False, area=None): return {'status': 'refused' if changes.get('stage') == 'main' else 'updated'}
+        r, ch, area = T.write_move(W(), 'x', {'stage': 'pilot'}, {'nodes': [1], 'stage': 'main'}, {'nodes': [1]}, {'a': 'b'})
+        self.assertEqual((r['status'], ch, area), ('updated', {'nodes': [1]}, 'search'))
+
+
 if __name__ == '__main__': unittest.main()
 
 
@@ -225,14 +233,6 @@ class Promote(unittest.TestCase):
         self.assertEqual(out['stage'], 'main'); self.assertEqual([n['id'] for n in out['nodes']], ['n1', 'n2']); self.assertEqual(out['raw'], [['n1', 'n2']]); self.assertEqual(out['ev'], {'n1>n2': ['g']})
         out2 = T.promote(W2([]), dict(pl, tip={'id': 'n3'}), {})   # the tip is a pilot species: it cannot be skipped
         self.assertNotIn('stage', out2)
-
-
-class RefusedMove(unittest.TestCase):
-    def test_a_refused_move_keeps_the_new_species_in_pilot(self):   # #2343
-        class W:
-            def update(self, pid, changes, dry=False, area=None): return {'status': 'refused' if changes.get('stage') == 'main' else 'updated'}
-        r, ch, area = T.write_move(W(), 'x', {'stage': 'pilot'}, {'nodes': [1], 'stage': 'main'}, {'nodes': [1]}, {'a': 'b'})
-        self.assertEqual((r['status'], ch, area), ('updated', {'nodes': [1]}, 'search'))
 
 
 class PromoteWithoutChange(unittest.TestCase):
