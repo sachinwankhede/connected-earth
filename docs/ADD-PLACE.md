@@ -101,3 +101,7 @@ Not built yet: the larger picture copy at add time (the picture job makes it aft
 ## After the add: the main check (owner 25 Dec)
 
 A live run of `data-addplaces` runs the regenerate step on the places it just added, in the same pull request. A place that meets every rule of `docs/PROMOTION.md` moves to main; the others stay pilot. The rules live only in the promotion code; the add step does not repeat them.
+
+## Running adds in parallel (owner 25 Dec)
+
+Several live runs may run at once, each with different candidates (one state or list per run); start with 2 or 3. Merge their pull requests one at a time: before the next one, bring it up to date with `data-sync` and merge only on a green `gate` on the updated branch, so the cross-place checks (duplicates, shared files) see the merged places.
