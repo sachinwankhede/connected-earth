@@ -51,3 +51,18 @@ export function summarizeInitialStages(runs, attemptedRuns = runs.length) {
     },
   };
 }
+
+// #2326: the food-web timing opens fixed places; one that has left the main app never loads and each try costs a timeout.
+// Keeps every wanted place that is still on main; replaces any other by the main place closest in size (ties by id).
+export function pickPlaces(wanted, places) {
+  const main = new Map(places.filter((p) => p.stage !== 'pilot').map((p) => [p.id, p]));
+  const taken = new Set(wanted.filter(([id]) => main.has(id)).map(([id]) => id));
+  return wanted.map(([id, size]) => {
+    if (main.has(id)) return id;
+    const next = [...main.values()].filter((p) => !taken.has(p.id))
+      .sort((a, b) => Math.abs(a.nodes - size) - Math.abs(b.nodes - size) || a.id.localeCompare(b.id))[0];
+    if (!next) return null;
+    taken.add(next.id);
+    return next.id;
+  }).filter(Boolean);
+}

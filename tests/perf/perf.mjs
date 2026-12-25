@@ -3,7 +3,7 @@
 //   node tests/perf/perf.mjs --url https://... --runs 5 --history perf-data/history.json --out perf-out.json --md perf-out.md
 import { chromium } from 'playwright';
 import fs from 'node:fs';
-import { INITIAL_STAGE_DEFINITIONS, summarizeInitialStages } from './metrics.mjs';
+import { INITIAL_STAGE_DEFINITIONS, summarizeInitialStages, pickPlaces } from './metrics.mjs';
 
 const arg = (k, d) => { const i = process.argv.indexOf('--' + k); return i > 0 ? process.argv[i + 1] : d; };
 const URL_ = arg('url', '');
@@ -198,7 +198,9 @@ async function navigationScenario(browser, name, kind) {
 }
 
 // #677, measurement only: how long the first layout of a food web blocks the page, per web size. d3 is wrapped as it is assigned so every simulation's tick() is timed; the first web also pays for loading d3, the later ones only the layout. Log lines only (no table row), one set per run.
-const WEB_LAYOUT_PLACES = ['camontaadeoro', 'vasmithmountainlak', 'nhpisgah', 'serengeti'];   // 17, 21, 24 and 34 nodes in the place files
+const PLACE_DIR = new URL('../../data/places/', import.meta.url);
+const WEB_LAYOUT_PLACES = pickPlaces([['camontaadeoro', 17], ['vasmithmountainlak', 21], ['nhpisgah', 24], ['serengeti', 34]],   // wanted food-web sizes; a place no longer on main is replaced (#2326)
+  fs.readdirSync(PLACE_DIR).filter((f) => f.endsWith('.json')).map((f) => JSON.parse(fs.readFileSync(new URL(f, PLACE_DIR), 'utf8'))).filter((p) => p.id && p.nodes).map((p) => ({ id: p.id, stage: p.stage, nodes: p.nodes.length })));
 const WEB_LAYOUT_INIT = () => {
   window.__tk = { n: 0, ms: 0 };
   let real;
