@@ -65,6 +65,13 @@ class Nodes(PT.Base):
         self.assertEqual(raw, [['c', 'a', 'r']]); self.assertEqual(list(ev), ['c>a'])
         self.assertNotIn('name', nodes[0]); self.assertNotIn('wiki', nodes[0])   # a node is its row
 
+    def test_a_node_left_with_no_link_is_left_out_too(self):
+        tab = {'ss00-s': {'sid': 'ss00-s', 'latin': '', 'name': 'Sunlight'}, 'ss00-a': {'sid': 'ss00-a', 'latin': 'Aa bb', 'name': 'A'}, 'ss00-d': {'sid': 'ss00-d', 'latin': '', 'name': 'Fungi'}}
+        place = {'nodes': [{'id': 's', 'name': 'Sunlight', 'latin': '', 'xh': 0.1}, {'id': 'p', 'name': 'P', 'latin': 'No row', 'xh': 0.2}, {'id': 'a', 'name': 'A', 'latin': 'Aa bb', 'xh': 0.3}, {'id': 'd', 'name': 'Fungi', 'latin': '', 'xh': 0.4}],
+                 'raw': [['s', 'p', 'r'], ['a', 'd', 'd']], 'ev': {}}
+        nodes, raw, ev, out = A.resolve_nodes(place, tab)
+        self.assertEqual([n['id'] for n in nodes], ['a', 'd']); self.assertEqual(raw, [['a', 'd', 'd']]); self.assertEqual(out, ['No row'])
+
     def test_an_unknown_state_is_a_missing_step_not_a_crash(self):
         steps, place, commit = A.gather_for(self.d)({'name': 'X Park', 'state': 'ZZ', 'lat': 1, 'lon': 1}, 'zzx')
         self.assertEqual(steps['web']['result'], 'missing'); self.assertIsNone(place)

@@ -103,6 +103,9 @@ def resolve_nodes(place, tab):
         if n.get('desc') and n['desc'] != row.get('desc'): s['desc'] = n['desc']
         slim.append(s)
     raw = [r for r in place['raw'] if r[0] not in gone and r[1] not in gone]
+    used = {x for r in raw for x in r[:2]}
+    gone |= {s['id'] for s in slim if s['id'] not in used}; slim = [s for s in slim if s['id'] in used]   # a node whose links all went with the left-out ones (sunlight and rainfall when no plant has a row) would fail build/validate.py
+    raw = [r for r in raw if r[0] not in gone and r[1] not in gone]
     ev = {k: v for k, v in place.get('ev', {}).items() if not (set(k.split('>')) & gone)}
     return slim, raw, ev, out
 
