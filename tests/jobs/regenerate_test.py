@@ -268,6 +268,7 @@ class Evidence(unittest.TestCase):
         pid = next((i for i in names if os.path.exists(os.path.join(root, 'data/outlines', i + '.json'))), None)
         if not pid: self.skipTest('no place with an outline')
         place = J.load(open(os.path.join(root, 'data/places', pid + '.json'))); rings = J.load(open(os.path.join(root, 'data/outlines', pid + '.json')))['r']
+        shape = mock.patch.object(T, 'search_shape', return_value=('POLYGON((0 0,1 0,1 1,0 0))', 'outline')); shape.start(); self.addCleanup(shape.stop)   # not the geometry of whichever real outline sorts first
         seen = []
         def getj(url):
             k = int(re.search(r'taxonKey=(\d+)', url).group(1)); seen.append(k)
