@@ -1,5 +1,5 @@
 {
- "latin": "Ardenna carneipes",
+ "latin": "Puffinus carneipes",
  "name": "Flesh-footed shearwater",
  "tl": 3,
  "wiki": "Flesh-footed shearwater",
@@ -16,25 +16,6 @@
   "rev": 1392066275,
   "at": "2026-12-18"
  },
- "tax": {
-  "at": "2026-11-04",
-  "class": "Aves",
-  "conf": 100,
-  "family": "Procellariidae",
-  "gname": "Ardenna carneipes (Gould, 1844)",
-  "key": 8601090,
-  "kingdom": "Animalia",
-  "match": "exact",
-  "order": "Procellariiformes",
-  "phylum": "Chordata",
-  "rank": "SPECIES",
-  "src": "gbif"
- },
- "cons": {
-  "c": "NT",
-  "q": "Q27074607",
-  "at": "2026-12-18"
- },
  "nameFrom": {
   "src": "wikipedia-title",
   "at": "2026-12-19"
@@ -45,5 +26,23 @@
  },
  "descFrom": {
   "rule": "legacy"
+ },
+ "tax": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Procellariiformes",
+  "family": "Procellariidae",
+  "rank": "SPECIES",
+  "key": 5229378,
+  "match": "exact",
+  "conf": 100,
+  "gname": "Puffinus carneipes Gould, 1844",
+  "src": "gbif",
+  "at": "2026-12-25"
+ },
+ "cons": {
+  "none": true,
+  "at": "2026-12-25"
  }
 }

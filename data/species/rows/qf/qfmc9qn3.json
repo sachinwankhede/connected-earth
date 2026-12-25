@@ -1,5 +1,5 @@
 {
- "latin": "Pascopyrum",
+ "latin": "Elymus",
  "name": "Pascopyrum",
  "tl": 1,
  "wiki": "Pascopyrum",
@@ -12,24 +12,6 @@
  "src": "legacy",
  "stage": "pilot",
  "was": "pascopyrum",
- "tax": {
-  "at": "2026-12-13",
-  "class": "Liliopsida",
-  "conf": 94,
-  "family": "Poaceae",
-  "gname": "Pascopyrum Á.Löve",
-  "key": 2705771,
-  "kingdom": "Plantae",
-  "match": "exact",
-  "order": "Poales",
-  "phylum": "Tracheophyta",
-  "rank": "GENUS",
-  "src": "gbif"
- },
- "cons": {
-  "none": true,
-  "at": "2026-12-19"
- },
  "nameFrom": {
   "src": "wikipedia-title",
   "at": "2026-12-19"
@@ -48,5 +30,23 @@
  },
  "alsoCalled": [
   "Pascopyrum smithii"
- ]
+ ],
+ "tax": {
+  "kingdom": "Plantae",
+  "phylum": "Tracheophyta",
+  "class": "Liliopsida",
+  "order": "Poales",
+  "family": "Poaceae",
+  "rank": "GENUS",
+  "key": 10465436,
+  "match": "exact",
+  "conf": 92,
+  "gname": "Elymus L.",
+  "src": "gbif",
+  "at": "2026-12-25"
+ },
+ "cons": {
+  "none": true,
+  "at": "2026-12-25"
+ }
 }
