@@ -1,5 +1,23 @@
 # REVIEW-78.md
 
+## Swiss Alps Jungfrau-Aletsch (`whjungfrau`)
+
+**Story** (51 words): Swiss Alps Jungfrau-Aletsch is located in south-western Switzerland between the cantons of Bern and Valais. The protected site covers an area of 82,388 ha and contains the largest glaciated area in western Eurasia, including the Aletsch Glacier. It is home to animals such as the chamois, alpine ibex, and red deer.
+
+**Why it matters** (37 words): The area is the first World Natural Heritage site in the Alps and comprises the largest continuous area of ice in the Alps. It shelters numerous plant and vertebrate species adapted to high altitudes and extreme weather.
+
+## Volcanoes of Kamchatka (`whkamchatka`)
+
+**Story** (54 words): The Volcanoes of Kamchatka are a large group of volcanoes situated on the Kamchatka Peninsula in eastern Russia. Around 160 volcanoes flank the Kamchatka River and central side valley, with 29 of them still active. Twenty-nine active volcanoes are included in the six UNESCO World Heritage List sites in the Volcanoes of Kamchatka group.
+
+**Why it matters** (36 words): The peninsula is home to a relatively large population of Steller's sea eagles, where about 4,000 of these vulnerable birds live. It also hosts the Kamchatka brown bear, which is the biggest brown bear in Eurasia.
+
+## Kruger National Park (`whkruger`)
+
+**Story** (47 words): Kruger National Park is a national park located in South Africa, covering an area of 19,623 km2 in the provinces of Limpopo and Mpumalanga in the country's northeast. Areas of the park were first protected in 1898, and it became South Africa's first national park in 1926.
+
+**Why it matters** (27 words): It is part of Kruger to Canyons Biosphere, an area designated as a biosphere reserve, and is home to growing populations of the endangered African bush elephant.
+
 ## Laponian Area (`whlaponia`)
 
 **Story** (54 words): Sarek National Park is located in the Jokkmokk Municipality, Lapland in northern Sweden, and was established in 1909. The park covers an area of 1,977 square kilometres and is among the oldest national parks in Europe. It is the most mountainous region in Sweden, featuring about 100 glaciers and six peaks over 2,000 metres.
@@ -71,22 +89,4 @@
 **Story** (52 words): Plitvice Lakes National Park is one of the oldest and largest national parks in Croatia. Founded in 1949, it covers 296.85 km2 in the mountainous karst area of central Croatia at the border with Bosnia and Herzegovina. The park is famous for its picturesque series of tufa lakes, caves, and connected waterfalls.
 
 **Why it matters** (36 words): The afforested mountain slopes serve as a refuge for many animal species, including the brown bear, grey wolf, and Eurasian lynx. The park is inscribed on the UNESCO World Heritage list for its outstanding natural features.
-
-## Putorana Plateau (`whputorana`)
-
-**Story** (40 words): The Putorana Plateau is a mountainous area in Russia located in Krasnoyarsk Krai. It is a high-lying plateau crossed by mountain ranges featuring deep lakes and waterfalls. Established in 1988, the Putorana Nature Reserve covers an area of 1,887,251 ha.
-
-**Why it matters** (31 words): The reserve was set up to protect the world's largest herd of wild reindeer as well as snow sheep. It contains complete subarctic and arctic ecosystems in an isolated mountain range.
-
-## Pyrénées - Mont Perdu (`whpyrenees`)
-
-**Story** (43 words): Pyrénées - Mont Perdu is situated in France and Spain. It is a polar and mountain area featuring high mountain topography, limestone formations, and deep canyons carved by repeated glaciations. Animals such as the Pyrenean chamois and alpine marmot live in this region.
-
-**Why it matters** (33 words): The park was included in the cross-border Pyrénées - Mont Perdu World Heritage Site because of its spectacular geologic landforms. It protects high mountain topography and shelters various species of raptors and mammals.
-
-## Shiretoko (`whshiretoko`)
-
-**Story** (40 words): Shiretoko National Park covers most of the Shiretoko Peninsula on the island of Hokkaido, Japan. The 70 kilometres long peninsula is best known as the home of Japan's largest population of brown bears and features temperate and subalpine mixed forests.
-
-**Why it matters** (28 words): In 2005, UNESCO designated the area a World Heritage Site in recognition of the peninsula being the southernmost point where sea ice usually forms in the Northern Hemisphere.
 

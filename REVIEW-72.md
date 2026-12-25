@@ -1,5 +1,11 @@
 # REVIEW-72.md
 
+## Escalante State Park (`utescalante`)
+
+**Story** (46 words): Escalante State Park is a state park in Utah, United States, located 0.8 km north of Escalante. Officially opened to the public as a state park in 1976, it features a high mesa with petrified logs preserved as fossils from 135 to 155 million years ago.
+
+**Why it matters** (38 words): The park environment is dominated by pinyon pine and Utah juniper, hosting wildlife such as pronghorn antelope, coyote, and mule deer. Wide Hollow Reservoir provides a wetland habitat supporting over 100 bird species, including bald eagles and osprey.
+
 ## Fremont Indian State Park and Museum (`utfremontindian`)
 
 **Story** (41 words): Fremont Indian State Park and Museum is a state park located in Sevier County, Utah in the Clear Creek Canyon. The site was discovered during the construction of Interstate 70, and thousands of artifacts have been excavated from the ancient village.
@@ -83,10 +89,4 @@
 **Story** (52 words): Wasatch Mountain State Park is a state park of Utah, United States, in the northern part of the state within the Wasatch Back area. Established in 1961, the park consists of 21,592 acres and sits at an elevation of 5,900 feet. Wildlife in the park includes deer, elk, wild turkeys, and moose.
 
 **Why it matters** (22 words): The park is named for the Wasatch Mountains and shares a short border with Deer Creek State Park on its southern part.
-
-## Willard Bay State Park (`utwillardbay`)
-
-**Story** (37 words): Willard Bay State Park is located on the eastern shore of Willard Bay in Utah, USA. The man-made freshwater reservoir was completed in 1964 and covers 9,900 acres. The area features cottonwood and other high desert trees.
-
-**Why it matters** (30 words): In winter, the area serves as a wildlife area for watching nesting eagles. Fish in Willard Bay include black crappie, walleye, wiper, smallmouth bass, channel catfish, bluegill, and gizzard shad.
 

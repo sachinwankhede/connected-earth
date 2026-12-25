@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text mentions 'chacma baboons' while the source list only includes 'Yellow baboon'."
+ ],
+ "reason": "The STORY text includes a species (chacma baboon) that is not listed in the provided research file's species list for the park.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Lake Malawi National Park is a national park located at the southern end of Lake Malawi in Malawi, Southeast Africa. It covers approximately 95 square kilometers of land and water, including a headland, the foreshore, and several small rocky islands. The park is home to mammals such as chacma baboons and leopards, alongside crocodiles and African fish eagles.",
+ "matters": "Inscribed as a UNESCO World Heritage Site in 1984, the park is of global importance for biodiversity conservation due particularly to its fish diversity, featuring hundreds of endemic cichlid species that provide an outstanding example of evolution at work.",
+ "id": "xmalawi",
+ "name": "Lake Malawi National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7017,
+  "candidatesTokenCount": 81,
+  "totalTokenCount": 7098,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7017
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T00:43:48+00:00",
+ "rejected": "The text mentions 'chacma baboons' while the source list only includes 'Yellow baboon'."
+}

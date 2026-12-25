@@ -1,5 +1,11 @@
 # REVIEW-73.md
 
+## Willard Bay State Park (`utwillardbay`)
+
+**Story** (37 words): Willard Bay State Park is located on the eastern shore of Willard Bay in Utah, USA. The man-made freshwater reservoir was completed in 1964 and covers 9,900 acres. The area features cottonwood and other high desert trees.
+
+**Why it matters** (30 words): In winter, the area serves as a wildlife area for watching nesting eagles. Fish in Willard Bay include black crappie, walleye, wiper, smallmouth bass, channel catfish, bluegill, and gizzard shad.
+
 ## Andy Guest/Shenandoah River State Park (`vaandyguestshenand`)
 
 **Story** (40 words): Shenandoah River State Park covers 1,619 acres along the South Fork Shenandoah River near the town of Bentonville, Virginia, United States. Established in 1994, it was named for Virginia Delegate Andy Guest, who was long a resident of the area.
@@ -80,13 +86,7 @@
 
 ## Natural Bridge State Park (`vanaturalbridge`)
 
-**Story** (47 words): Natural Bridge State Park is located in Rockbridge County, Virginia, United States. It features a geological formation comprising a 215-foot-high natural arch with a span of 90 feet, situated within a gorge carved by Cedar Creek. The bridge is the remaining roof of an ancient underground river.
+**Story** (49 words): Natural Bridge State Park is situated within a gorge carved from the surrounding mountainous limestone terrain by Cedar Creek in Rockbridge County, Virginia, United States. It features a 215-foot-high natural arch with a span of 90 feet. The site officially opened as a state park on September 24, 2016.
 
-**Why it matters** (25 words): Natural Bridge is designated a Virginia Historic Landmark and a National Historic Landmark. It was also a sacred site of the Native American Monacan tribe.
-
-## New River Trail State Park (`vanewrivertrail`)
-
-**Story** (30 words): New River Trail State Park is located in southwest Virginia and spans 1,217 acres alongside a rail trail. Designated a National Recreation Trail, the linear park follows the New River.
-
-**Why it matters** (24 words): The park adjoins Mount Rogers National Recreation Area and features wildlife such as the North American river otter, white-tailed deer, and American black bear.
+**Why it matters** (30 words): The park includes the bridge, which is the remains of the roof of an ancient underground river. It has been designated a Virginia Historic Landmark and a National Historic Landmark.
 

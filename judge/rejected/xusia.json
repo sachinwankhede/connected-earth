@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text states the hills run 200 miles along the Missouri River, but the source text specifies they run 200 miles (320 km) along the Missouri River and also exist in parts of Missouri, Nebraska, and Kansas."
+ ],
+ "reason": "The text implies the Loess Hills are exclusively in Iowa, whereas the source text clarifies they are a formation spanning multiple states along the Missouri River.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The Loess Hills are a formation of wind-deposited loess soil located in Iowa, USA. These hills rise 200 feet above the flat plains, forming a narrow band running north-south 200 miles along the Missouri River. They feature oak-hickory hardwood forests and stands of prairie grass.",
+ "matters": "The hills provide habitats for native ecosystems and are home to species like big bluestem, little bluestem, and leadplant. They also offer one of the best areas to view raptor migrations on the continent.",
+ "id": "xusia",
+ "name": "Loess Hills",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7329,
+  "candidatesTokenCount": 110,
+  "totalTokenCount": 7439,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7329
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T01:26:43+00:00",
+ "rejected": "The text states the hills run 200 miles along the Missouri River, but the source text specifies they run 200 miles (320 km) along the Missouri River and also exist in parts of Missouri, Nebraska, and Kansas."
+}

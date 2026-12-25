@@ -1,6 +1,6 @@
 # Story drafts (Gemini, to read and approve)
 
-1353 accepted by the checks, 139 rejected. Nothing here is in a place file yet. Read one page at a time:
+1363 accepted by the checks, 139 rejected. Nothing here is in a place file yet. Read one page at a time:
 
 - [REVIEW-01.md](REVIEW-01.md): Chilkat State Park to DeSoto State Park
 - [REVIEW-02.md](REVIEW-02.md): Frank Jackson State Park to Cane Creek State Park
@@ -72,25 +72,25 @@
 - [REVIEW-68.md](REVIEW-68.md): Padre Island National Seashore to Salt Plains National Wildlife Refuge
 - [REVIEW-69.md](REVIEW-69.md): Sam D. Hamilton Noxubee National Wildlife Refuge to Silvio O. Conte National Fish And Wildlife Refuge
 - [REVIEW-70.md](REVIEW-70.md): Sleeping Bear Dunes National Lakeshore to Uwharrie National Forest
-- [REVIEW-71.md](REVIEW-71.md): Valentine National Wildlife Refuge to Escalante State Park
-- [REVIEW-72.md](REVIEW-72.md): Fremont Indian State Park and Museum to Willard Bay State Park
-- [REVIEW-73.md](REVIEW-73.md): Andy Guest/Shenandoah River State Park to New River Trail State Park
-- [REVIEW-74.md](REVIEW-74.md): Occoneechee State Park to Camel's Hump State Park
-- [REVIEW-75.md](REVIEW-75.md): Darling State Park to Blake Island
-- [REVIEW-76.md](REVIEW-76.md): Brooks Memorial State Park to Sucia Island
-- [REVIEW-77.md](REVIEW-77.md): Wallace Falls State Park to Kruger National Park
-- [REVIEW-78.md](REVIEW-78.md): Laponian Area to Shiretoko
-- [REVIEW-79.md](REVIEW-79.md): Sian Ka'an Biosphere Reserve to Natural System of Wrangel Island Reserve
-- [REVIEW-80.md](REVIEW-80.md): Yakushima to Peninsula State Park
-- [REVIEW-81.md](REVIEW-81.md): Pine-Popple Wild Rivers to Canaan Valley Resort State Park
-- [REVIEW-82.md](REVIEW-82.md): Cass Scenic Railroad State Park to Buffalo Bill State Park
-- [REVIEW-83.md](REVIEW-83.md): Curt Gowdy State Park to Band-e Amir National Park
-- [REVIEW-84.md](REVIEW-84.md): Karavasta Lagoon (Divjaka-Karavasta National Park) to Troodos Mountains
-- [REVIEW-85.md](REVIEW-85.md): Sumava National Park to Vikos-Aoös National Park
-- [REVIEW-86.md](REVIEW-86.md): Northeast Greenland National Park to Kerguelen Islands (French Southern Lands reserve)
-- [REVIEW-87.md](REVIEW-87.md): Sharr Mountains National Park to Hukaung Valley Tiger Reserve
-- [REVIEW-88.md](REVIEW-88.md): Lagoons of New Caledonia: Reef Diversity and Associated Ecosystems to Gola Rainforest National Park
-- [REVIEW-89.md](REVIEW-89.md): Korean Demilitarized Zone to Marawah Marine Biosphere Reserve
-- [REVIEW-90.md](REVIEW-90.md): Cairngorms National Park to Green Mountain National Forest
-- [REVIEW-91.md](REVIEW-91.md): Nuratau-Kyzylkum Biosphere Reserve to South Luangwa National Park
+- [REVIEW-71.md](REVIEW-71.md): Valentine National Wildlife Refuge to East Canyon State Park
+- [REVIEW-72.md](REVIEW-72.md): Escalante State Park to Wasatch Mountain State Park
+- [REVIEW-73.md](REVIEW-73.md): Willard Bay State Park to Natural Bridge State Park
+- [REVIEW-74.md](REVIEW-74.md): New River Trail State Park to Button Bay State Park
+- [REVIEW-75.md](REVIEW-75.md): Camel's Hump State Park to Sentinel Rock State Park
+- [REVIEW-76.md](REVIEW-76.md): Woodford State Park to Riverside
+- [REVIEW-77.md](REVIEW-77.md): Squak Mountain to Iguazú National Park
+- [REVIEW-78.md](REVIEW-78.md): Swiss Alps Jungfrau-Aletsch to Plitvice Lakes National Park
+- [REVIEW-79.md](REVIEW-79.md): Putorana Plateau to Whale Sanctuary of El Vizcaíno
+- [REVIEW-80.md](REVIEW-80.md): Western Caucasus to Menominee River State Park and Recreation Area
+- [REVIEW-81.md](REVIEW-81.md): Mill Bluff State Park to Blackwater Falls State Park
+- [REVIEW-82.md](REVIEW-82.md): Blennerhassett Island Historical State Park to Stonewall Resort State Park
+- [REVIEW-83.md](REVIEW-83.md): Tygart Lake State Park to Keyhole Reservoir State Park
+- [REVIEW-84.md](REVIEW-84.md): Names Hill to Pirin National Park
+- [REVIEW-85.md](REVIEW-85.md): W National Park and Arly (Burkina Faso) to Colo-i-Suva Forest Reserve
+- [REVIEW-86.md](REVIEW-86.md): Oulanka National Park to Hula Valley (Hula Nature Reserve and Agamon Hula)
+- [REVIEW-87.md](REVIEW-87.md): Gran Paradiso National Park to Curonian Spit
+- [REVIEW-88.md](REVIEW-88.md): Müllerthal and Upper Sûre forests to El Yunque National Forest
+- [REVIEW-89.md](REVIEW-89.md): Al Reem Biosphere Reserve to Yushan National Park
+- [REVIEW-90.md](REVIEW-90.md): Tajik National Park (Mountains of the Pamirs) to Konza Prairie and the Flint Hills
+- [REVIEW-91.md](REVIEW-91.md): Cape Cod National Seashore to Greater Yellowstone
 - [REVIEW-rejected.md](REVIEW-rejected.md): 139 drafts the checks refused

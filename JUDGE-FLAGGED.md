@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1262 passed, 91 flagged. Read only these; the judge flags or passes and never edits.
+1270 passed, 93 flagged. Read only these; the judge flags or passes and never edits.
 
 ## De Gray State Park (`ardegray`)
 
@@ -574,13 +574,13 @@ Why: The earthworks are preserved for their historic and archaeological signific
 
 ## Natchez Trace State Park (`tnnatcheztrace`)
 
-Problems: The text claims the park covers more than 48,000 acres, but the source text states the park is 10,154 acres.
+Problems: The park covers more than 48,000 acres
 
-Judge: The acreage figure provided in the story contradicts the specific size mentioned in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The source text explicitly states the park is 10,154 acres, contradicting the claim in the story. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Natchez Trace State Park is a state park located in western Tennessee, in the United States. It covers more than 48,000 acres and features woodlands, four lakes, and several wilderness trails. The park was named for the historic Natchez Trace woodland path.
+Story: Natchez Trace State Park is a state park located in western Tennessee, in the United States. The park covers more than 48,000 acres and features several wilderness trails, camping, horseback riding, and waterfront activities. It was named for the historic Natchez Trace woodland path.
 
-Why: The park was built during the New Deal on land bought from residents who could no longer farm due to erosion, transforming the area into a protected site with extensive forests and recreational lakes.
+Why: The park was built during the New Deal on land bought from residents who could no longer farm the land due to erosion. Along with many acres of woodlands, the land included four lakes.
 
 ## Pickett (`tnpickett`)
 
@@ -722,6 +722,16 @@ Story: The Whale Sanctuary of El Vizcaíno is located in Baja California Sur, Me
 
 Why: It is an important habitat for reproducing and wintering gray whales, harbor seals, California sea lions, northern elephant seals, blue whales, and four species of endangered marine turtles. It also serves as an important refuge for waterfowl in the winter.
 
+## Hartman Creek State Park (`wihartmancreek`)
+
+Problems: The text mentions 'riding horses' while the source specifies 'bridal trails'.
+
+Judge: The term 'bridal trails' is a common misspelling of 'bridle trails' in the source text, and the story text incorrectly interprets this as 'riding horses' without clarifying the activity. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Hartman Creek State Park is a 1,417-acre state park near Waupaca, Wisconsin, in the United States. The park contains several small lakes and features trails for biking, hiking, and riding horses, along with campsites in an old apple orchard.
+
+Why: The park includes a section of the Ice Age National Scenic Trail and provides a home for various plants and animals.
+
 ## Sauk Prairie State Recreation Area (`wisaukprairie`)
 
 Problems: The species names are truncated or incomplete, such as 'downyrattlesna', 'americangoldfi', 'northernamberb', 'commoneasternb', 'asiangypsymoth', 'westernharvest', 'whitetaileddee', 'virginiaopossu', and 'timberrattlesn'.
@@ -844,13 +854,13 @@ Why: The park is the last of two known habitats of the giant swallowtail butterf
 
 ## Lake Malawi National Park (`xmalawi`)
 
-Problems: The text mentions 'chacma baboons' while the source list only includes 'Yellow baboon'.
+Problems: The text claims the park is home to 'chacma baboons', but the source file lists 'Yellow baboon' (Papio cynocephalus) as the species present.
 
-Judge: The STORY text includes a species (chacma baboon) that is not listed in the provided research file's species list for the park. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The species of baboon mentioned in the text does not match the species listed in the provided research file. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Lake Malawi National Park is a national park located at the southern end of Lake Malawi in Malawi, Southeast Africa. It covers approximately 95 square kilometers of land and water, including a headland, the foreshore, and several small rocky islands. The park is home to mammals such as chacma baboons and leopards, alongside crocodiles and African fish eagles.
+Story: Lake Malawi National Park is a national park located at the southern end of Lake Malawi in Malawi, Southeast Africa. It covers approximately 95 square kilometres of land and water, including a headland, the foreshore, and several small rocky islands. The park is home to mammals such as chacma baboons and leopards, as well as crocodiles and numerous bird species.
 
-Why: Inscribed as a UNESCO World Heritage Site in 1984, the park is of global importance for biodiversity conservation due particularly to its fish diversity, featuring hundreds of endemic cichlid species that provide an outstanding example of evolution at work.
+Why: Inscribed as a UNESCO World Heritage Site in 1984, the park is of global importance for biodiversity conservation due to its fish diversity. It shelters over 350 species of cichlid fish that provide an outstanding example of evolution at work.
 
 ## Al Reem Biosphere Reserve (`xqatar`)
 
@@ -911,4 +921,14 @@ Judge: The term 'wild chickens' is not supported by the source text, which lists
 Story: Kaçkar Mountains National Park is located in Turkey. The area was declared a national park in 1994 and features steep rocky peaks, mountain plateaus, and numerous mountain lakes.
 
 Why: The park boasts a wide variety of plants and wildlife such as wolves, bears, boars, feral goats, deer, jackals, and wild chickens.
+
+## Loess Hills (`xusia`)
+
+Problems: The text states the hills run 200 miles along the Missouri River, but the source text specifies they run 200 miles (320 km) along the Missouri River and also exist in parts of Missouri, Nebraska, and Kansas.
+
+Judge: The text implies the Loess Hills are exclusively in Iowa, whereas the source text clarifies they are a formation spanning multiple states along the Missouri River. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: The Loess Hills are a formation of wind-deposited loess soil located in Iowa, USA. These hills rise 200 feet above the flat plains, forming a narrow band running north-south 200 miles along the Missouri River. They feature oak-hickory hardwood forests and stands of prairie grass.
+
+Why: The hills provide habitats for native ecosystems and are home to species like big bluestem, little bluestem, and leadplant. They also offer one of the best areas to view raptor migrations on the continent.
 

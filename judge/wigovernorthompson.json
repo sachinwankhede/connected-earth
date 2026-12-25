@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Governor Thompson State Park is a 2,800-acre state park in Wisconsin, United States, located northwest of Crivitz. The park contains miles of shoreline on the Caldron Falls Reservoir and two kettles, Woods Lake and Huber Lake. It features hiking trails, campgrounds, a swimming beach, and a boat landing.",
+ "matters": "Adjacent lands are part of the Peshtigo River State Forest. The park was created in the centennial year of the Wisconsin state park system and opened in 2005.",
+ "id": "wigovernorthompson",
+ "name": "Governor Thompson State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3451,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3496,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3451
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T01:25:23+00:00"
+}

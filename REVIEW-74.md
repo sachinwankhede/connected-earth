@@ -1,5 +1,11 @@
 # REVIEW-74.md
 
+## New River Trail State Park (`vanewrivertrail`)
+
+**Story** (30 words): New River Trail State Park is located in southwest Virginia and spans 1,217 acres alongside a rail trail. Designated a National Recreation Trail, the linear park follows the New River.
+
+**Why it matters** (24 words): The park adjoins Mount Rogers National Recreation Area and features wildlife such as the North American river otter, white-tailed deer, and American black bear.
+
 ## Occoneechee State Park (`vaocconeechee`)
 
 **Story** (41 words): Occoneechee State Park is a 2,698-acre state park located in Mecklenburg County near Clarksville, Virginia, along Buggs Island Lake. Its name reflects the Occaneechi Indians, who lived on an island in the Roanoke River near its confluence with the Dan River.
@@ -83,10 +89,4 @@
 **Story** (44 words): Button Bay State Park is a 253-acre state park located in Ferrisburgh, Vermont, United States, on the shore of Button Bay on Lake Champlain. It includes the Button Point Natural Area, which features an 8-acre peninsula with a mature forest stand and Button Island.
 
 **Why it matters** (27 words): The park includes the Button Point Natural Area and provides habitat for wildlife watching, with species such as the Black-capped Chickadee, Mallard, and White Oak recorded nearby.
-
-## Camel's Hump State Park (`vtcamelshump`)
-
-**Story** (37 words): Camel's Hump State Park is a state park in the U.S. state of Vermont, covering 21,224 acres as of 2017. The park straddles the northern Green Mountains and features Camel's Hump, the third highest mountain in Vermont.
-
-**Why it matters** (27 words): The park includes a 7,850-acre protected area in its heart that was established to protect scarce and rare plants, preserve natural habitat, and maintain a wilderness aspect.
 

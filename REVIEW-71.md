@@ -60,6 +60,12 @@
 
 **Why it matters** (20 words): The monument is administered by the National Park Service in close conjunction with the nearby Sunset Crater Volcano National Monument.
 
+## Antelope Island State Park (`utantelopeisland`)
+
+**Story** (44 words): Antelope Island covers 42 square miles in Utah, USA, and is the largest of ten islands located within the Great Salt Lake. It is protected as Antelope Island State Park. The island holds populations of pronghorn, bighorn sheep, American bison, and millions of waterfowl.
+
+**Why it matters** (30 words): The island holds one of the largest and oldest publicly owned American bison herds in the United States, which serves as a valuable genetic pool for bison breeding and conservation.
+
 ## Coral Pink Sand Dunes State Park (`utcoralpinksanddun`)
 
 **Story** (47 words): Coral Pink Sand Dunes State Park is a state park in southwestern Utah, United States. Established as a Utah state park in 1963, the dunes are estimated to be between 10,000 and 15,000 years old. The park features uniquely pink-hued sand dunes located beside red sandstone cliffs.
@@ -83,10 +89,4 @@
 **Story** (39 words): East Canyon State Park is a state park of Utah, United States, featuring a 680-acre reservoir. The park is located northeast of Salt Lake City in Morgan County, Utah, in a narrow-walled canyon at an elevation of 5,700 feet.
 
 **Why it matters** (23 words): The reservoir is fed by East Canyon Creek and is part of the Weber Basin Project. It was constructed between 1964 and 1966.
-
-## Escalante State Park (`utescalante`)
-
-**Story** (46 words): Escalante State Park is a state park in Utah, United States, located 0.8 km north of Escalante. Officially opened to the public as a state park in 1976, it features a high mesa with petrified logs preserved as fossils from 135 to 155 million years ago.
-
-**Why it matters** (38 words): The park environment is dominated by pinyon pine and Utah juniper, hosting wildlife such as pronghorn antelope, coyote, and mule deer. Wide Hollow Reservoir provides a wetland habitat supporting over 100 bird species, including bald eagles and osprey.
 

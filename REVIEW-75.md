@@ -1,5 +1,11 @@
 # REVIEW-75.md
 
+## Camel's Hump State Park (`vtcamelshump`)
+
+**Story** (37 words): Camel's Hump State Park is a state park in the U.S. state of Vermont, covering 21,224 acres as of 2017. The park straddles the northern Green Mountains and features Camel's Hump, the third highest mountain in Vermont.
+
+**Why it matters** (27 words): The park includes a 7,850-acre protected area in its heart that was established to protect scarce and rare plants, preserve natural habitat, and maintain a wilderness aspect.
+
 ## Darling State Park (`vtdarling`)
 
 **Story** (24 words): Darling State Park is located in Vermont, USA. It is home to wildlife species including the American black bear and the American red squirrel.
@@ -36,6 +42,12 @@
 
 **Why it matters** (28 words): The park includes the 211-acre Hamilton Falls Natural Area where Cobb Brook has several waterfalls, including Hamilton Falls which drops 40 to 50 feet into a large pool.
 
+## Lake Carmi State Park (`vtlakecarmi`)
+
+**Story** (51 words): Lake Carmi State Park is a day-use state park located near Enosburg Falls, Vermont, in the United States on Vermont Route 236. The park features over two miles of frontage on the south and east shore of Lake Carmi. The state has designated 140 acres as Lake Carmi Bog Natural Area.
+
+**Why it matters** (20 words): The park provides a natural area and frontage along Lake Carmi, supporting various local wildlife species recorded within the region.
+
 ## Lowell Lake State Park (`vtlowelllake`)
 
 **Story** (53 words): Lowell Lake State Park is a day use state park on 102-acre Lowell Lake in Londonderry, Vermont, United States. Activities include non-motorized boating, shoreline fishing, and picnic facilities. The Lowell Lake Trail is a loop approximately 3.5 miles in length, which encircles the lake and features a Revolutionary War-era cemetery along the way.
@@ -60,6 +72,12 @@
 
 **Why it matters** (20 words): The day-use park is located just off Route 2, about 4 miles from Sand Bar State Park in Milton, Vermont.
 
+## North Hero State Park (`vtnorthhero`)
+
+**Story** (38 words): North Hero State Park is a 399-acre day use state park on Lake Champlain in North Hero, Vermont. It features a concrete boat ramp, picnic area, and a beach area with a portable toilet during the summer season.
+
+**Why it matters** (20 words): The park serves as a stop on the Lake Champlain Paddlers' Trail and provides a habitat for various local species.
+
 ## Perry Holbrook Memorial State Park (`vtperryholbrookmem`)
 
 **Story** (24 words): Perry Holbrook Memorial State Park is located in Vermont, USA. It is home to species such as the Moose, Snowshoe hare, and Black-capped Chickadee.
@@ -71,22 +89,4 @@
 **Story** (31 words): Sentinel Rock State Park covers 356 acres in Westmore, Vermont. Named after a huge glacial boulder called Sentinel Rock, the park features a parking area, interpretative signage, and ADA accessible trails.
 
 **Why it matters** (28 words): The land was donated to the state in 1997 by owner Windsor Wright, and portions of the park continue to be managed as sustainable agricultural and forest land.
-
-## Woodford State Park (`vtwoodford`)
-
-**Story** (40 words): Woodford State Park is a 398-acre state park surrounding Adams Reservoir in Woodford, Vermont. Designated a state park in 1963, it is located at an elevation of 2400 feet in the Green Mountain National Forest along the Molly Stark Byway.
-
-**Why it matters** (28 words): The park is located in the Green Mountain National Forest and provides a habitat for various recorded species including the moose, American black bear, and North American beaver.
-
-## Beacon Rock State Park (`wabeaconrock`)
-
-**Story** (44 words): Beacon Rock State Park is a geologic preserve and public recreation area in Skamania County, Washington, United States. Established in 1935, the park covers 4,464 acres and features an 848-foot basalt volcanic plug named Beacon Rock on the north shore of the Columbia River.
-
-**Why it matters** (28 words): The park includes 9,500 feet of Columbia River shoreline and forested uplands with hiking trails that lead to the summit of Hamilton Mountain and views of Bonneville Dam.
-
-## Blake Island (`wablakeisland`)
-
-**Story** (48 words): Blake Island is a Puget Sound island in Kitsap County, Washington, United States, that is preserved as Blake Island Marine State Park. The park covers 1,127 acres with five miles of shoreline. It is home to a variety of wildlife, including deer that sometimes swim from the mainland.
-
-**Why it matters** (24 words): The island is a state park managed by the Washington State Parks and Recreation Commission. It is reachable by tour boat or private watercraft.
 

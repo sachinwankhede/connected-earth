@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text mentions 'riding horses' while the source specifies 'bridal trails'."
+ ],
+ "reason": "The term 'bridal trails' is a common misspelling of 'bridle trails' in the source text, and the story text incorrectly interprets this as 'riding horses' without clarifying the activity.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Hartman Creek State Park is a 1,417-acre state park near Waupaca, Wisconsin, in the United States. The park contains several small lakes and features trails for biking, hiking, and riding horses, along with campsites in an old apple orchard.",
+ "matters": "The park includes a section of the Ice Age National Scenic Trail and provides a home for various plants and animals.",
+ "id": "wihartmancreek",
+ "name": "Hartman Creek State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2865,
+  "candidatesTokenCount": 84,
+  "totalTokenCount": 2949,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2865
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T01:25:39+00:00",
+ "rejected": "The text mentions 'riding horses' while the source specifies 'bridal trails'."
+}

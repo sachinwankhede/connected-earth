@@ -14,9 +14,9 @@
 
 ## Natchez Trace State Park (`tnnatcheztrace`)
 
-**Story** (42 words): Natchez Trace State Park is a state park located in western Tennessee, in the United States. It covers more than 48,000 acres and features woodlands, four lakes, and several wilderness trails. The park was named for the historic Natchez Trace woodland path.
+**Story** (44 words): Natchez Trace State Park is a state park located in western Tennessee, in the United States. The park covers more than 48,000 acres and features several wilderness trails, camping, horseback riding, and waterfront activities. It was named for the historic Natchez Trace woodland path.
 
-**Why it matters** (34 words): The park was built during the New Deal on land bought from residents who could no longer farm due to erosion, transforming the area into a protected site with extensive forests and recreational lakes.
+**Why it matters** (34 words): The park was built during the New Deal on land bought from residents who could no longer farm the land due to erosion. Along with many acres of woodlands, the land included four lakes.
 
 ## Nathan Bedford Forrest State Park (`tnnathanbedfordfor`)
 

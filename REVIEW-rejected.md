@@ -446,7 +446,7 @@ Why: The park supports various species including the black bear and red fox.
 
 ## Hyde Memorial State Park (`nmhydememorial`) - matters has 72 characters (the place check needs 80 to 520)
 
-Story: Hyde Memorial State Park is a state park located 8 miles northeast of Santa Fe in the Sangre de Cristo Mountains of New Mexico, United States. Visitors enjoy hiking and camping in the summer, and tubing on the snow-covered hillsides in the winter.
+Story: Hyde Memorial State Park is located in New Mexico, United States, 8 miles northeast of Santa Fe in the Sangre de Cristo Mountains. Summertime activities include hiking and camping, and the park is popular for tubing on the snow-covered hillsides in the winter.
 
 Why: The park was listed on the National Register of Historic Places in 2021.
 
@@ -492,11 +492,11 @@ Story: Harriman State Park is a state park in the U.S. state of New York, locate
 
 Why: The park lies within the Northeastern coastal forests ecoregion. On its northeastern edge, it borders Bear Mountain State Park and a forest reserve, and it partly borders the Sterling Forest reserve to the southwest.
 
-## Moreau Lake State Park (`nymoreaulake`) - matters has 36 characters (the place check needs 80 to 520)
+## Moreau Lake State Park (`nymoreaulake`) - matters has 48 characters (the place check needs 80 to 520)
 
-Story: Moreau Lake State Park is a 6,250-acre state park located in Saratoga County, New York, United States. The park is situated in the southwest part of the town of Moreau on US 9 off Interstate 87 and has over 20 mi of hiking trails.
+Story: Moreau Lake State Park is a 6,250-acre state park located in Saratoga County, New York, United States. It is situated in the southwest part of the town of Moreau on US 9 off Interstate 87, and has over 20 mi of hiking trails.
 
-Why: It is located near the Hudson River.
+Why: The state park is located near the Hudson River.
 
 ## Schunnemunk State Park (`nyschunnemunk`) - story has 51 characters (the place check needs 120 to 620)
 
@@ -560,9 +560,9 @@ Why: It hosts species such as the Northern Cardinal, Song Sparrow, and Eastern g
 
 ## East Bay Bikepath (`rieastbaybikepath`) - names not in the research text: Canada-US
 
-Story: The East Bay Bikepath is a 14.5-mile paved rail trail in Rhode Island. It originates in Providence and continues southeast to Bristol along the shoreline of Narragansett Bay.
+Story: The East Bay Bikepath is a 14.5-mile paved rail trail located in Rhode Island, USA. It runs from Providence to Bristol along the shoreline of Narragansett Bay. The path was constructed between 1987 and 1992 on the former railbed of the Providence, Warren and Bristol Railroad.
 
-Why: The path is part of the East Coast Greenway, which connects the Canada-US border in Maine to Key West.
+Why: The path is part of the East Coast Greenway, which connects the Canada-US border in Maine to Key West. It also provides access to Haines State Park, Colt State Park, and the Claire D. McIntosh Wildlife Refuge.
 
 ## Cumberland Trail (`tncumberlandtrail`) - matters has 76 characters (the place check needs 80 to 520)
 
@@ -792,11 +792,11 @@ Story: Lake Malawi National Park is situated at the southern end of Lake Malawi 
 
 Why: Inscribed as a UNESCO World Heritage Site in 1984, the park is of global importance for biodiversity conservation due to its remarkable fish diversity. It shelters hundreds of endemic cichlid fish species that provide an outstanding example of evolution at work.
 
-## Mount Paektu (`xnkorea`) - names not in the research text: Chinese-North
+## Mount Paektu (`xnkorea`) - story has 64 words (limit 60)
 
-Story: Mount Paektu is an active stratovolcano on the Chinese-North Korean border. At 2,744 meters tall, it is the tallest mountain in North Korea and Northeast China, featuring a caldera that contains Heaven Lake.
+Story: Mount Paektu is an active stratovolcano on the Chinese–North Korean border, standing at 2,744 m tall as the highest mountain in North Korea and Northeast China. Its summit features a large caldera containing Heaven Lake, which serves as the source of the Songhua, Tumen, and Yalu rivers. The area is a known habitat for Siberian tigers, Asian black bears, Mongolian wolves, and wild boars.
 
-Why: The mountain is a known habitat for Siberian tigers, Asian black bears, Mongolian wolves, and wild boars, and is part of the Changbai Mountains range.
+Why: The mountain is part of the Changbai Mountains range and includes the Changbaishan Biosphere Reserve, which is important for biodiversity conservation and ecological research.
 
 ## Defensores del Chaco National Park (`xparaguay`) - matters has 43 words (limit 40)
 
@@ -810,11 +810,11 @@ Story: The Syrian steppe and Palmyra lies in Syria, featuring an ancient city an
 
 Why: The Syrian steppe and Palmyra is part of a desert region covering about 500,000 square kilometers of West Asia, including parts of northern Saudi Arabia, eastern Jordan, southern Syria, and western Iraq.
 
-## Cabo Polonio National Park (`xuruguay`) - matters has 42 words (limit 40)
+## Cabo Polonio National Park (`xuruguay`) - names not in the research text: UNESCO's
 
-Story: Cabo Polonio is a hamlet located in the eastern coast of Uruguay in the Rocha Department. It sits on the tip of a peninsula that extends into the Atlantic Ocean and has a population of 128 according to the 2023 census. It is notable for its natural features, including extensive sand dunes.
+Story: Cabo Polonio is a hamlet located on the eastern coast of Uruguay in the Rocha Department. It sits on the tip of a peninsula that extends into the Atlantic Ocean and features an extensive field of mobile sand dunes. Despite continuous exploitation, the area's sea lion population continues to be the largest in Uruguay.
 
-Why: Cabo Polonio and the surrounding area of land and sea are protected due to their natural value, supporting the largest sea lion population in Uruguay. It is part of the ecoregion of the sedimentary basin of Laguna Merin and the Atlantic coast.
+Why: Cabo Polonio and the surrounding area of land and sea are protected due to their natural value, forming part of the SNAP National System of Protected Areas and UNESCO's Bañados del Este Biosphere Reserve.
 
 ## Loess Hills (`xusia`) - story has 76 words (limit 60)
 
@@ -828,9 +828,9 @@ Story: The Pascagoula River is about 80 miles long and is located in southeaster
 
 Why: The river is significant as the only unaffected river with a discharge of over 10 cubic kilometres per year flowing from the United States into the Gulf of Mexico. Its lower course features channels and bayous, including the West Pascagoula River.
 
-## New Jersey Pine Barrens (Pinelands National Reserve) (`xusnj`) - matters has 41 words (limit 40)
+## New Jersey Pine Barrens (Pinelands National Reserve) (`xusnj`) - names not in the research text: Kirkwood-Cohansey
 
-Story: The New Jersey Pine Barrens forest is located in New Jersey, USA. Spanning over seven counties, it forms the largest remaining example of the Atlantic coastal pine barrens ecosystem. This mostly rural area features sandy, acidic soil and supports rare pygmy pitch pines, orchids, and carnivorous plants.
+Story: The Pinelands National Reserve is located in New Jersey, USA. Congress designated 1.1 million acres of the Pine Barrens as the nation's first National Reserve in 1978 to preserve its ecology. The unique ecology supports rare pygmy pitch pines, orchids, and carnivorous plants.
 
-Why: The Pinelands National Reserve protects a rare ecosystem that helps recharge the Kirkwood-Cohansey aquifer, which contains some of the purest water in the United States. Its unique habitats support diverse plant and animal species that depend on frequent fires to reproduce.
+Why: The territory helps recharge the Kirkwood-Cohansey aquifer, which contains some of the purest water in the United States. It also forms the largest remaining example of the Atlantic coastal pine barrens ecosystem.
 

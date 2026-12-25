@@ -1,0 +1,22 @@
+{
+ "story": "The Pascagoula River is about 80 miles long in southeastern Mississippi in the United States. It drains an area of about 8,800 square miles and flows into Mississippi Sound of the Gulf of Mexico. In its lower course the river forms several channels and bayous.",
+ "matters": "It is significant as the only unaffected river with a discharge of over 10 cubic kilometres per year flowing from the United States into the Gulf of Mexico.",
+ "article": "Pascagoula River",
+ "id": "xusms",
+ "name": "Pascagoula River",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 7040,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 7146,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7040
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T01:21:30+00:00"
+}

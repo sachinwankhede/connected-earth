@@ -1,5 +1,23 @@
 # REVIEW-76.md
 
+## Woodford State Park (`vtwoodford`)
+
+**Story** (40 words): Woodford State Park is a 398-acre state park surrounding Adams Reservoir in Woodford, Vermont. Designated a state park in 1963, it is located at an elevation of 2400 feet in the Green Mountain National Forest along the Molly Stark Byway.
+
+**Why it matters** (28 words): The park is located in the Green Mountain National Forest and provides a habitat for various recorded species including the moose, American black bear, and North American beaver.
+
+## Beacon Rock State Park (`wabeaconrock`)
+
+**Story** (44 words): Beacon Rock State Park is a geologic preserve and public recreation area in Skamania County, Washington, United States. Established in 1935, the park covers 4,464 acres and features an 848-foot basalt volcanic plug named Beacon Rock on the north shore of the Columbia River.
+
+**Why it matters** (28 words): The park includes 9,500 feet of Columbia River shoreline and forested uplands with hiking trails that lead to the summit of Hamilton Mountain and views of Bonneville Dam.
+
+## Blake Island (`wablakeisland`)
+
+**Story** (48 words): Blake Island is a Puget Sound island in Kitsap County, Washington, United States, that is preserved as Blake Island Marine State Park. The park covers 1,127 acres with five miles of shoreline. It is home to a variety of wildlife, including deer that sometimes swim from the mainland.
+
+**Why it matters** (24 words): The island is a state park managed by the Washington State Parks and Recreation Commission. It is reachable by tour boat or private watercraft.
+
 ## Brooks Memorial State Park (`wabrooksmemorial`)
 
 **Story** (37 words): Brooks Memorial State Park is located in Washington, USA in the southern Cascade Mountains. Established after the state acquired land between 1944 and 1957, the 682-acre state park features hiking and equestrian trails through ponderosa pine forest.
@@ -8,9 +26,9 @@
 
 ## Columbia Hills State Park (`wacolumbiahills`)
 
-**Story** (37 words): Columbia Hills State Park is a Washington public recreation area located in Washington, USA, occupying 3,338 acres on Horsethief Lake. It was created in 2003 with the merger of Horsethief Lake State Park and Dalles Mountain Ranch.
+**Story** (39 words): Columbia Hills State Park is a Washington public recreation area occupying 3,338 acres on Horsethief Lake, an impoundment of the Columbia River. It was created in 2003 with the merger of Horsethief Lake State Park and Dalles Mountain Ranch.
 
-**Why it matters** (22 words): The park provides a home for wildlife and features several petroglyph panels that were saved from inundation by the nearby Dalles Dam.
+**Why it matters** (19 words): Several petroglyph panels that were saved from inundation by the nearby Dalles Dam have been installed in the park.
 
 ## Deception Pass State Park (`wadeceptionpass`)
 
@@ -71,22 +89,4 @@
 **Story** (41 words): Riverside State Park is a Washington state park located in Washington, USA. The park protects 9,194 acres of Okanagan dry forest along the Spokane and Little Spokane rivers. It came into being with various gifts of land in 1933 and 1934.
 
 **Why it matters** (20 words): The park protects Okanagan dry forest along the Spokane and Little Spokane rivers and serves as a popular recreation area.
-
-## Squak Mountain (`wasquakmountain`)
-
-**Story** (48 words): Squak Mountain is the second most westerly mountain of the Issaquah Alps mountain chain in Washington state. Squak Mountain State Park was formed in 1972 from an initial land grant of 590 acres, and has since expanded to 1,545 acres. Much of the watershed drains into Lake Sammamish.
-
-**Why it matters** (32 words): The mountain has been preserved from development due to the dangers posed by abandoned mines from historical coal mining. Much of it is protected by Squak Mountain State Park and regional corridors.
-
-## Steamboat Rock (`wasteamboatrock`)
-
-**Story** (25 words): Steamboat Rock State Park is located in Grant County, Washington, in the United States. Species found here include the Bull Pine, Squaw currant, and Coyote.
-
-**Why it matters** (19 words): The park provides a habitat for various recorded species, such as the American Goldfinch, House Finch, and Gopher snake.
-
-## Sucia Island (`wasuciaisland`)
-
-**Story** (47 words): Sucia Island is located in the San Juan Islands, San Juan County, Washington, United States, and is the largest of an archipelago of ten islands. The main island measures 2.259 square kilometers. In 2012, paleontologists discovered a fossilized femur bone from a theropod dinosaur on the shore.
-
-**Why it matters** (29 words): The island is part of Washington State Parks as Sucia Island Marine State Park and contains marine fossils brought to the surface by geologic folding of the Earth's crust.
 

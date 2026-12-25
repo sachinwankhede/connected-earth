@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, supported by the source material, and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Yellowstone National Park is a national park of the United States located mainly in the northwest corner of the state of Wyoming, with small portions extending into Montana and Idaho. Established on March 1, 1872, it spans an area of 3,468.4 sq mi and is known for its wildlife and geothermal features.",
+ "matters": "The park is the centerpiece of the Greater Yellowstone Ecosystem, which is the largest remaining nearly intact ecosystem in the Earth's northern temperate zone. It is inhabited by grizzly bears, cougars, wolves, and free-ranging herds of bison and elk.",
+ "id": "yellowstone",
+ "name": "Greater Yellowstone",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7878,
+  "candidatesTokenCount": 44,
+  "totalTokenCount": 7922,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7878
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T01:27:14+00:00"
+}
