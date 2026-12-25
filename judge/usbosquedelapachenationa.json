@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, child-friendly, and fully supported by the provided source material.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Bosque del Apache National Wildlife Refuge is located in southern New Mexico and was founded in 1939. It is a favorite spot to observe sandhill cranes, which spend the fall and winter in the area. The reserve comprises seasonal wetlands, arid grasslands, and foothills.",
+ "matters": "It is home to the last known population of the New Mexico meadow jumping mouse along the Rio Grande and hosts rare bird species listed under the U.S. Endangered Species Act.",
+ "id": "usbosquedelapachenationa",
+ "name": "Bosque Del Apache National Wildlife Refuge",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3400,
+  "candidatesTokenCount": 42,
+  "totalTokenCount": 3442,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3400
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T00:41:00+00:00"
+}

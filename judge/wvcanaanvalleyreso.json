@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate based on the provided source and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Canaan Valley Resort State Park is located within Canaan Valley in Tucker County, West Virginia, in the eastern United States. Situated in the highest valley east of the Mississippi River, it contains the second-largest inland wetland area in the United States.",
+ "matters": "The park preserves a significant wetland area and provides a natural habitat for various local wildlife species found in the region.",
+ "id": "wvcanaanvalleyreso",
+ "name": "Canaan Valley Resort State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4523,
+  "candidatesTokenCount": 34,
+  "totalTokenCount": 4557,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4523
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T00:43:01+00:00"
+}

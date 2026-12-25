@@ -446,7 +446,7 @@ Why: The park supports various species including the black bear and red fox.
 
 ## Hyde Memorial State Park (`nmhydememorial`) - matters has 72 characters (the place check needs 80 to 520)
 
-Story: Hyde Memorial State Park is a state park of New Mexico, United States, located 8 miles northeast of Santa Fe in the Sangre de Cristo Mountains. Summertime activities include hiking and camping, and the park is popular for tubing on the snow-covered hillsides in the winter.
+Story: Hyde Memorial State Park is a state park located 8 miles northeast of Santa Fe in the Sangre de Cristo Mountains of New Mexico, United States. Visitors enjoy hiking and camping in the summer, and tubing on the snow-covered hillsides in the winter.
 
 Why: The park was listed on the National Register of Historic Places in 2021.
 
@@ -492,11 +492,11 @@ Story: Harriman State Park is a state park in the U.S. state of New York, locate
 
 Why: The park lies within the Northeastern coastal forests ecoregion. On its northeastern edge, it borders Bear Mountain State Park and a forest reserve, and it partly borders the Sterling Forest reserve to the southwest.
 
-## Moreau Lake State Park (`nymoreaulake`) - matters has 42 characters (the place check needs 80 to 520)
+## Moreau Lake State Park (`nymoreaulake`) - matters has 36 characters (the place check needs 80 to 520)
 
-Story: Moreau Lake State Park is a 6,250-acre state park located in Saratoga County, New York, United States, in the southwest part of the town of Moreau on US 9 off Interstate 87. It features over 20 mi of hiking trails.
+Story: Moreau Lake State Park is a 6,250-acre state park located in Saratoga County, New York, United States. The park is situated in the southwest part of the town of Moreau on US 9 off Interstate 87 and has over 20 mi of hiking trails.
 
-Why: The park is located near the Hudson River.
+Why: It is located near the Hudson River.
 
 ## Schunnemunk State Park (`nyschunnemunk`) - story has 51 characters (the place check needs 120 to 620)
 
@@ -560,9 +560,9 @@ Why: It hosts species such as the Northern Cardinal, Song Sparrow, and Eastern g
 
 ## East Bay Bikepath (`rieastbaybikepath`) - names not in the research text: Canada-US
 
-Story: The East Bay Bikepath is a 14.5-mile paved rail trail located in Rhode Island, USA. It runs from Providence to Bristol along the shoreline of Narragansett Bay and was constructed between 1987 and 1992 on the former railbed of the Providence, Warren and Bristol Railroad.
+Story: The East Bay Bikepath is a 14.5-mile paved rail trail in Rhode Island. It originates in Providence and continues southeast to Bristol along the shoreline of Narragansett Bay.
 
-Why: The path is part of the East Coast Greenway, a 3,000-mile system of trails connecting the Canada-US border in Maine to Key West, and provides access to Haines State Park and Colt State Park.
+Why: The path is part of the East Coast Greenway, which connects the Canada-US border in Maine to Key West.
 
 ## Cumberland Trail (`tncumberlandtrail`) - matters has 76 characters (the place check needs 80 to 520)
 
@@ -670,7 +670,7 @@ Why: Northern Minnesota has the largest population of gray wolves in the lower 4
 
 Story: Antelope Island, with an area of 42 square miles, is the largest of ten islands located within the Great Salt Lake in Utah. It is protected as Antelope Island State Park and becomes a peninsula when the lake is at extremely low levels. The island holds populations of pronghorn, bighorn sheep, American bison, porcupine, badger, coyote, bobcat, mule deer, and millions of waterfowl.
 
-Why: The Antelope Island bison herd has proven to be a valuable genetic pool for bison breeding and conservation purposes, making it one of the largest and oldest publicly owned American bison herds in the United States.
+Why: The Antelope Island bison herd has proven to be a valuable genetic pool for bison breeding and conservation purposes, numbering between 500 and 700 animals as one of the largest and oldest publicly owned American bison herds in the United States.
 
 ## Quail Creek State Park (`utquailcreek`) - story has 64 words (limit 60)
 
@@ -750,17 +750,17 @@ Story: Devil's Lake State Park is located in the Baraboo Range in eastern Sauk C
 
 Why: The National Park Service declared the southern portion of the Baraboo Hills a National Natural Landmark, and The Nature Conservancy designated it as one of the Last Great Places. Parfrey's Glen, Wisconsin's first state natural area, is managed by Devil's Lake State Park.
 
-## Governor Thompson State Park (`wigovernorthompson`) - matters has 59 characters (the place check needs 80 to 520)
+## Governor Thompson State Park (`wigovernorthompson`) - names not in the research text: River's
 
-Story: Governor Thompson State Park is a 2,800-acre state park in Wisconsin, United States, created in 2000. It contains shoreline on the Caldron Falls Reservoir, Woods Lake, and Huber Lake.
+Story: Governor Thompson State Park is a 2,800-acre state park located in Wisconsin, United States. Created in 2000, it features miles of shoreline on the Caldron Falls Reservoir and two kettles named Woods Lake and Huber Lake. The park is home to wildlife such as the North American beaver and the American black bear.
 
-Why: Adjacent lands are part of the Peshtigo River State Forest.
+Why: Adjacent lands are part of the Peshtigo River State Forest, and the park itself includes shoreline on the Peshtigo River's Caldron Falls Reservoir. It provides protected habitats for various local species and features recreational areas.
 
-## Hartman Creek State Park (`wihartmancreek`) - matters has 73 characters (the place check needs 80 to 520)
+## Hartman Creek State Park (`wihartmancreek`) - matters has 65 characters (the place check needs 80 to 520)
 
-Story: Hartman Creek State Park is a 1,417-acre Wisconsin state park near Waupaca, United States. The park contains several small lakes and features off-road biking trails, hiking trails, bridal trails, a sand beach, and campsites.
+Story: Hartman Creek State Park is a 1,417-acre Wisconsin state park near Waupaca, Wisconsin, United States. The park contains several small lakes and recreational features including campsites in an old apple orchard.
 
-Why: The hiking trails include a section of the Ice Age National Scenic Trail.
+Why: The park includes a section of the Ice Age National Scenic Trail.
 
 ## Canaan Valley Resort State Park (`wvcanaanvalleyreso`) - matters has 78 characters (the place check needs 80 to 520)
 
@@ -794,9 +794,9 @@ Why: Inscribed as a UNESCO World Heritage Site in 1984, the park is of global im
 
 ## Mount Paektu (`xnkorea`) - names not in the research text: Chinese-North
 
-Story: Mount Paektu is an active stratovolcano on the Chinese-North Korean border. At 2,744 m tall, it is the tallest mountain in North Korea and Northeast China, featuring a caldera that contains Heaven Lake. The mountain is covered in snow about eight months of the year.
+Story: Mount Paektu is an active stratovolcano on the Chinese-North Korean border. At 2,744 meters tall, it is the tallest mountain in North Korea and Northeast China, featuring a caldera that contains Heaven Lake.
 
-Why: The mountain range is a known habitat for Siberian tigers, Asian black bears, Mongolian wolves, and wild boars. It supports a population of scaly-sided mergansers and preserves ancient forest characteristics of the Tertiary plant community.
+Why: The mountain is a known habitat for Siberian tigers, Asian black bears, Mongolian wolves, and wild boars, and is part of the Changbai Mountains range.
 
 ## Defensores del Chaco National Park (`xparaguay`) - matters has 43 words (limit 40)
 

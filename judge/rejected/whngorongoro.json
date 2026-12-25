@@ -1,28 +1,28 @@
 {
  "verdict": "flag",
  "problems": [
-  "The text claims the area is home to the Great Migration of millions of animals, but the source text states the Great Migration comprises the NCA, SNP, and Kenya's Maasai Mara game reserve."
+  "The text mentions 'pseudo-penis' and 'lack an external vaginal opening' in the context of the spotted hyena."
  ],
- "reason": "The text incorrectly attributes the Great Migration solely to the Ngorongoro Conservation Area and Serengeti National Park, omitting the Maasai Mara which the source text explicitly includes as part of the area comprising the migration.",
+ "reason": "The description of the spotted hyena's reproductive anatomy is too graphic and inappropriate for a children-friendly nature atlas.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Ngorongoro Conservation Area is a protected area and a UNESCO World Heritage Site located in northeastern Tanzania. The area is named after Ngorongoro Crater, a large volcanic caldera within the area. Various hominid species have occupied the area for at least 1.75 million years.",
- "matters": "The western portion of the park abuts the Serengeti National Park, and the area comprising the two locations is home to the Great Migration of millions of animals.",
+ "story": "Ngorongoro Conservation Area is located in northeastern Tanzania and is named after the Ngorongoro Crater, a large volcanic caldera. Various hominid species have occupied the area for at least 1.75 million years, and today it is home to rich wildlife including the spotted hyena.",
+ "matters": "The area adjoins the Serengeti National Park, and together with Kenya's Maasai Mara game reserve, it forms the home of the Great Migration of millions of animals.",
  "id": "whngorongoro",
  "name": "Ngorongoro Conservation Area",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 7208,
-  "candidatesTokenCount": 110,
-  "totalTokenCount": 7318,
+  "promptTokenCount": 7212,
+  "candidatesTokenCount": 80,
+  "totalTokenCount": 7292,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 7208
+    "tokenCount": 7212
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-25T00:04:51+00:00",
- "rejected": "The text claims the area is home to the Great Migration of millions of animals, but the source text states the Great Migration comprises the NCA, SNP, and Kenya's Maasai Mara game reserve."
+ "at": "2026-12-25T00:42:19+00:00",
+ "rejected": "The text mentions 'pseudo-penis' and 'lack an external vaginal opening' in the context of the spotted hyena."
 }

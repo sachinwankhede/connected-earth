@@ -1,22 +1,23 @@
 {
- "story": "Governor Thompson State Park is a 2,800-acre state park in Wisconsin, United States, created in 2000. It contains shoreline on the Caldron Falls Reservoir, Woods Lake, and Huber Lake.",
- "matters": "Adjacent lands are part of the Peshtigo River State Forest.",
+ "story": "Governor Thompson State Park is a 2,800-acre state park located in Wisconsin, United States. Created in 2000, it features miles of shoreline on the Caldron Falls Reservoir and two kettles named Woods Lake and Huber Lake. The park is home to wildlife such as the North American beaver and the American black bear.",
+ "matters": "Adjacent lands are part of the Peshtigo River State Forest, and the park itself includes shoreline on the Peshtigo River's Caldron Falls Reservoir. It provides protected habitats for various local species and features recreational areas.",
+ "article": "Governor Thompson State Park",
  "id": "wigovernorthompson",
  "name": "Governor Thompson State Park",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 1943,
-  "candidatesTokenCount": 77,
-  "totalTokenCount": 2020,
+  "promptTokenCount": 3476,
+  "candidatesTokenCount": 134,
+  "totalTokenCount": 3610,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1943
+    "tokenCount": 3476
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T00:06:52+00:00",
- "rejected": "matters has 59 characters (the place check needs 80 to 520)"
+ "at": "2026-12-25T00:37:29+00:00",
+ "rejected": "names not in the research text: River's"
 }

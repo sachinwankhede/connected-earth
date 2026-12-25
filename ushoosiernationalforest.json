@@ -1,0 +1,22 @@
+{
+ "story": "Hoosier National Forest is located in the hills of Southern Indiana, covering a total area of 204,303 acres. Much of the forest is over karst, which is responsible for the many caves in southern Indiana.",
+ "matters": "It includes the Charles C. Deam Wilderness Area, the only recognized wilderness area left in Indiana, where mules and horses must be used to maintain hiking trails.",
+ "article": "Hoosier National Forest",
+ "id": "ushoosiernationalforest",
+ "name": "Hoosier National Forest",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4580,
+  "candidatesTokenCount": 90,
+  "totalTokenCount": 4670,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4580
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T00:35:50+00:00"
+}

@@ -1,5 +1,29 @@
 # REVIEW-80.md
 
+## Yakushima (`whyakushima`)
+
+**Story** (52 words): Yakushima is a forest in Kagoshima, Japan, where 42 percent of the island is within the borders of the Yakushima National Park. Established in 1964, the national park covers 325.53 square kilometres and includes mountains and marine areas. It features ancient cedar trees called Yakusugi and is home to the Yakushima macaque.
+
+**Why it matters** (29 words): Yakushima is the largest nesting ground for the endangered loggerhead sea turtle in the North Pacific, and its ancient forest has been a natural World Heritage Site since 1993.
+
+## Yasuní National Park (`whyasuni`)
+
+**Story** (33 words): Yasuní National Park covers roughly 10,000 km2 within Amazonian Ecuador, between the Napo and Curaray Rivers. It is primarily rain forest and home to many animal species, including monkeys, jaguars, and harpy eagles.
+
+**Why it matters** (31 words): The park lies within the Napo moist forests ecoregion and is one of the most biologically diverse spots on Earth, holding exceptionally high richness in trees, amphibians, bats, birds, and mammals.
+
+## Big Bay State Park (`wibigbay`)
+
+**Story** (38 words): Big Bay State Park is a state park of Wisconsin, United States, on Madeline Island, the largest of 22 Apostle Islands in Lake Superior. The 2,350-acre park has picturesque sandstone bluffs and caves and a 1.5-mile-long sand beach.
+
+**Why it matters** (25 words): It encloses unique habitat types including lakeside dunes, sphagnum bogs, and old-growth forest. Bald eagles return annually to the park to nest and rear offspring.
+
+## Buckhorn State Park (`wibuckhorn`)
+
+**Story** (32 words): Buckhorn State Park is a 6,990-acre Wisconsin state park southeast of Necedah. It occupies a peninsula on Castle Rock Lake, a reservoir formed at the confluence of the Wisconsin and Yellow rivers.
+
+**Why it matters** (36 words): A portion of the park is preserved as Buckhorn Barrens, part of the Wisconsin State Natural Areas Program. Land purchases made between 1974 and 2009 aim to allow the land to return to a natural state.
+
 ## Chippewa Moraine State Recreation Area (`wichippewamoraine`)
 
 **Story** (23 words): Chippewa Moraine State Recreation Area is located in northwestern Chippewa County, Wisconsin, United States. It preserves numerous glacial landforms and is largely undeveloped.
@@ -11,6 +35,12 @@
 **Story** (41 words): Copper Falls State Park is a state park in Ashland County, Wisconsin, United States. Created in 1929, it contains a section of the Bad River and its tributary the Tylers Forks, which flow through a gorge and drop over several waterfalls.
 
 **Why it matters** (23 words): The park includes a portion of the North Country National Scenic Trail and offers trout fishing on the Bad River and Tylers Forks.
+
+## Devil's Lake State Park (`widevilslakestatep`)
+
+**Story** (42 words): Devil's Lake State Park is a state park located in the Baraboo Range in eastern Sauk County, Wisconsin, United States. Encompassing 9,217 acres, it is the largest state park in Wisconsin and is known for its 500-foot-high quartzite bluffs along Devil's Lake.
+
+**Why it matters** (32 words): The Baraboo Hills surrounding Devil's Lake are home to one of the largest contiguous hardwood forests in the Midwest, and the southern portion of the Baraboo Hills is a National Natural Landmark.
 
 ## Governor Dodge State Park (`wigovernordodge`)
 
@@ -59,34 +89,4 @@
 **Story** (42 words): Peninsula State Park is a 3,776-acre Wisconsin state park with eight miles of Green Bay shoreline in Door County. Established in 1909, it is the third largest state park in Wisconsin and features 150-foot bluffs, a lighthouse, and an 18-hole golf course.
 
 **Why it matters** (27 words): The park provides a natural monument and an outdoor playground that affords a resting place where visitors can share in the pleasure and benefits of outdoor life.
-
-## Pine-Popple Wild Rivers (`wipinepopplewildri`)
-
-**Story** (21 words): Pine-Popple Wild Rivers is located in Wisconsin, USA. Animals such as the black bear, American beaver, and white-tailed deer live there.
-
-**Why it matters** (17 words): The location is recorded in GBIF with species occurrences within about 3.4 km of the park location.
-
-## Rib Mountain State Park (`wiribmountain`)
-
-**Story** (50 words): Rib Mountain State Park is a state park located in central Marathon County, Wisconsin, United States. The 1,528-acre park sits on Rib Mountain, a 1,942 feet monadnock located southwest of downtown Wausau. The ridge served as a lookout and navigational landmark for both the local Ojibwe and early European explorers.
-
-**Why it matters** (30 words): The park sits on top of a long tall and narrow ridge of quartzite that rises from the relatively flat central Wisconsin plain and dates back to the Penokean orogeny.
-
-## Richard Bong State Recreation Area (`wirichardbong`)
-
-**Story** (45 words): Richard Bong State Recreation Area is a 4,515-acre unit of the state park system located in the town of Brighton, in Kenosha County, Wisconsin, USA. This managed prairie contains a wildlife preserve where great egrets, sandhill cranes, and great blue herons are known to nest.
-
-**Why it matters** (18 words): The Richard Bong State Recreation Area is one of the centerpieces of the proposed Hackmatack National Wildlife Refuge.
-
-## Sauk Prairie State Recreation Area (`wisaukprairie`)
-
-**Story** (33 words): Sauk Prairie State Recreation Area is in Wisconsin, USA. Species found here include squawroot, downyrattlesna, marginalfern, weymouthpine, commonshooting, checkerberry, americangoldfi, songsparrow, northernamberb, commoneasternb, asiangypsymoth, westernharvest, whitetaileddee, americancrow, americanrobin, bluejay, virginiaopossu, redfox, and timberrattlesn.
-
-**Why it matters** (17 words): This location features recorded species occurrences and biotic interaction data within the park location from PAD-US boundary.
-
-## Wildcat Mountain State Park (`wiwildcatmountain`)
-
-**Story** (35 words): Wildcat Mountain State Park covers 3,643 acres of Vernon County in Wisconsin, United States. It sits on the Kickapoo River in the Driftless Area. Sandstone bluffs topped with limestone provide views over the river valley.
-
-**Why it matters** (25 words): The park forms a continuous protected area with the immediately adjacent Kickapoo Valley Reserve. Mount Pisgah is preserved with old-growth white pine and hemlock trees.
 

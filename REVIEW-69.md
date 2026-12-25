@@ -1,5 +1,23 @@
 # REVIEW-69.md
 
+## Sam D. Hamilton Noxubee National Wildlife Refuge (`ussamdhamiltonnoxubeenat`)
+
+**Story** (43 words): Sam D. Hamilton Noxubee National Wildlife Refuge is a National Wildlife Refuge located in the U.S. state of Mississippi, in Noxubee, Oktibbeha, and Winston Counties. Established in 1940, the refuge covers 48,000 acres, with approximately 44,500 acres consisting of bottomland and upland forest.
+
+**Why it matters** (31 words): The refuge serves as a resting and feeding area for migratory birds and as an example of proper land stewardship, providing a safe haven for migratory bird species and other animals.
+
+## San Bernardino National Forest (`ussanbernardinonationalf`)
+
+**Story** (35 words): San Bernardino National Forest is a United States national forest in Southern California. It encompasses 823,816 acres and includes seven wilderness areas. The forest features the two tallest waterfalls in Southern California and Lost Lake.
+
+**Why it matters** (21 words): The reserve was created for the protection of watersheds and water resources. It contains an estimated 87,400 acres of old growth.
+
+## San Juan National Forest (`ussanjuannationalforest`)
+
+**Story** (41 words): The San Juan National Forest covers over 1,878,846 acres in western Colorado. Theodore Roosevelt created the forest by proclamation on June 3, 1905. It contains two alpine wilderness areas, the Weminuche and South San Juan, as well as the Piedra Area.
+
+**Why it matters** (36 words): The forest contains four officially designated wilderness areas that are part of the National Wilderness Preservation System. It also borders the Uncompahgre National Forest to the north and the Rio Grande National Forest to the east.
+
 ## San Luis National Wildlife Refuge (`ussanluisnationalwildlif`)
 
 **Story** (53 words): The San Luis National Wildlife Refuge is located in the San Joaquin Valley of Central California. It is one of the remnants of wintering grounds for migratory waterfowl on the Pacific Flyway, featuring tree-lined channels, oxbows, wetlands, and native grasslands. Thousands of mallard, pintail, green-winged teal, and ring-necked ducks flock into the refuge.
@@ -71,22 +89,4 @@
 **Story** (43 words): Silvio O. Conte National Fish and Wildlife Refuge was established in 1997. The watershed covers large areas of Vermont, New Hampshire, Massachusetts and Connecticut. It contains a great diversity of habitats, including a northern forest and rivers and streams used by migratory fishes.
 
 **Why it matters** (33 words): The refuge was established to conserve, protect and enhance the abundance and diversity of native plant, fish and wildlife species and the ecosystems on which they depend throughout the 7,200,000-acre Connecticut River watershed.
-
-## Sleeping Bear Dunes National Lakeshore (`ussleepingbeardunesnatio`)
-
-**Story** (46 words): Sleeping Bear Dunes National Lakeshore is located in the northwestern Lower Peninsula of Michigan, within Benzie and Leelanau counties. The park preserves 71,199 acres along a 35-mile stretch of Lake Michigan's eastern coastline. It is known for its dune formations, forests, beaches, and ancient glacial phenomena.
-
-**Why it matters** (31 words): The landscape was formed approximately 10,000 to 14,000 years ago during the Wisconsin glaciation. A section of the park was named the Sleeping Bear Dunes Wilderness by the United States Congress.
-
-## Stillwater National Wildlife Refuge (`usstillwaternationalwild`)
-
-**Story** (37 words): Stillwater National Wildlife Refuge is a National Wildlife Refuge of the United States in Nevada. Established in 1949, it encompasses 79,570 acres in the Lahontan Valley. The area is well known for its rich and diverse wetlands.
-
-**Why it matters** (30 words): The Stillwater wetlands are designated a site of international importance because hundreds of thousands of shorebirds pass through during migration. More than 280 species have been sighted in the area.
-
-## Sunkhaze Meadows National Wildlife Refuge (`ussunkhazemeadowsnationa`)
-
-**Story** (29 words): Sunkhaze Meadows National Wildlife Refuge is located in Maine, USA, covering 11,435 acres. Established in 1988, it protects the second-largest peatland in Maine and is bisected by Sunkhaze Stream.
-
-**Why it matters** (30 words): The refuge protects a wetland complex that provides important habitat for many wildlife species, including plants, birds, mollusks, and invertebrates listed as endangered or threatened by the State of Maine.
 

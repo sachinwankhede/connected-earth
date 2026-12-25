@@ -1,0 +1,22 @@
+{
+ "story": "Chief Logan State Park is located on 3,988 acres in West Virginia, United States. It features a wildlife exhibit displaying animals native to West Virginia, including black bears, bobcats, barred owls, red-shouldered hawks, wild boar and native reptiles.",
+ "matters": "The park includes a wildlife exhibit featuring animals native to West Virginia, such as black bears and bobcats.",
+ "article": "Chief Logan State Park",
+ "id": "wvchieflogan",
+ "name": "Chief Logan State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3824,
+  "candidatesTokenCount": 92,
+  "totalTokenCount": 3916,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3824
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T00:38:19+00:00"
+}

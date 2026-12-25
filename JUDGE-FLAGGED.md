@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1255 passed, 89 flagged. Read only these; the judge flags or passes and never edits.
+1262 passed, 91 flagged. Read only these; the judge flags or passes and never edits.
 
 ## De Gray State Park (`ardegray`)
 
@@ -576,11 +576,11 @@ Why: The earthworks are preserved for their historic and archaeological signific
 
 Problems: The text claims the park covers more than 48,000 acres, but the source text states the park is 10,154 acres.
 
-Judge: The acreage figure provided in the story contradicts the specific park size mentioned in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The acreage figure provided in the story contradicts the specific size mentioned in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Natchez Trace State Park is a state park located in western Tennessee, in the United States. It covers more than 48,000 acres and was built during the New Deal on land bought from residents who could no longer farm due to erosion. The park features woodlands, four lakes, and several wilderness trails.
+Story: Natchez Trace State Park is a state park located in western Tennessee, in the United States. It covers more than 48,000 acres and features woodlands, four lakes, and several wilderness trails. The park was named for the historic Natchez Trace woodland path.
 
-Why: The park was named for the historic Natchez Trace woodland path, an important wilderness trail during the late 18th and early 19th centuries. A western spur of the trace ran through part of the modern-day park.
+Why: The park was built during the New Deal on land bought from residents who could no longer farm due to erosion, transforming the area into a protected site with extensive forests and recreational lakes.
 
 ## Pickett (`tnpickett`)
 
@@ -621,6 +621,16 @@ Judge: The texts accurately reflect the information provided in the source text 
 Story: The George Washington Memorial Parkway is a 25-mile-long limited-access parkway located in the District of Columbia, Maryland, and Virginia, United States. Maintained by the National Park Service, it runs along the south bank of the Potomac River from Mount Vernon to McLean, Virginia.
 
 Why: The parkway connects to the Potomac Palisades and serves as an extension of the District of Columbia park system, protecting natural and historic areas along the river.
+
+## Hoosier National Forest (`ushoosiernationalforest`)
+
+Problems: The text states that in the Charles C. Deam Wilderness Area, 'mules and horses must be used to maintain hiking trails'.
+
+Judge: The source text says that no motorized vehicles are allowed in the area, and that mules and horses are used for maintenance, but it does not state that they are the only means allowed or that they 'must' be used, which implies a requirement that is not supported by the source. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Hoosier National Forest is located in the hills of Southern Indiana, covering a total area of 204,303 acres. Much of the forest is over karst, which is responsible for the many caves in southern Indiana.
+
+Why: It includes the Charles C. Deam Wilderness Area, the only recognized wilderness area left in Indiana, where mules and horses must be used to maintain hiking trails.
 
 ## Mojave National Preserve (`usmojavenationalpreserve`)
 
@@ -684,13 +694,13 @@ Why: The park is adjacent to Padjelanta and Stora Sjöfallet national parks, for
 
 ## Ngorongoro Conservation Area (`whngorongoro`)
 
-Problems: The text claims the area is home to the Great Migration of millions of animals, but the source text states the Great Migration comprises the NCA, SNP, and Kenya's Maasai Mara game reserve.
+Problems: The text mentions 'pseudo-penis' and 'lack an external vaginal opening' in the context of the spotted hyena.
 
-Judge: The text incorrectly attributes the Great Migration solely to the Ngorongoro Conservation Area and Serengeti National Park, omitting the Maasai Mara which the source text explicitly includes as part of the area comprising the migration. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The description of the spotted hyena's reproductive anatomy is too graphic and inappropriate for a children-friendly nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Ngorongoro Conservation Area is a protected area and a UNESCO World Heritage Site located in northeastern Tanzania. The area is named after Ngorongoro Crater, a large volcanic caldera within the area. Various hominid species have occupied the area for at least 1.75 million years.
+Story: Ngorongoro Conservation Area is located in northeastern Tanzania and is named after the Ngorongoro Crater, a large volcanic caldera. Various hominid species have occupied the area for at least 1.75 million years, and today it is home to rich wildlife including the spotted hyena.
 
-Why: The western portion of the park abuts the Serengeti National Park, and the area comprising the two locations is home to the Great Migration of millions of animals.
+Why: The area adjoins the Serengeti National Park, and together with Kenya's Maasai Mara game reserve, it forms the home of the Great Migration of millions of animals.
 
 ## Pyrénées - Mont Perdu (`whpyrenees`)
 
@@ -831,6 +841,16 @@ Judge: The claim about the number of remaining habitats is inaccurate based on t
 Story: Blue and John Crow Mountains National Park covers 495.2 square kilometers of Jamaica. It accounts for 4.5% of Jamaica's land surface and was inscribed as a UNESCO World Heritage Site on 3 July 2015. The park is recognized for its biodiversity and derives its name from the Blue Mountains and the turkey vulture.
 
 Why: The park is the last of two known habitats of the giant swallowtail butterfly, the largest butterfly in the Western Hemisphere. It also serves as a refuge for the endangered Jamaican blackbird, the Jamaican boa, and the Jamaican hutia.
+
+## Lake Malawi National Park (`xmalawi`)
+
+Problems: The text mentions 'chacma baboons' while the source list only includes 'Yellow baboon'.
+
+Judge: The STORY text includes a species (chacma baboon) that is not listed in the provided research file's species list for the park. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Lake Malawi National Park is a national park located at the southern end of Lake Malawi in Malawi, Southeast Africa. It covers approximately 95 square kilometers of land and water, including a headland, the foreshore, and several small rocky islands. The park is home to mammals such as chacma baboons and leopards, alongside crocodiles and African fish eagles.
+
+Why: Inscribed as a UNESCO World Heritage Site in 1984, the park is of global importance for biodiversity conservation due particularly to its fish diversity, featuring hundreds of endemic cichlid species that provide an outstanding example of evolution at work.
 
 ## Al Reem Biosphere Reserve (`xqatar`)
 

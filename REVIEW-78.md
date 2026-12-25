@@ -1,5 +1,29 @@
 # REVIEW-78.md
 
+## Laponian Area (`whlaponia`)
+
+**Story** (54 words): Sarek National Park is located in the Jokkmokk Municipality, Lapland in northern Sweden, and was established in 1909. The park covers an area of 1,977 square kilometres and is among the oldest national parks in Europe. It is the most mountainous region in Sweden, featuring about 100 glaciers and six peaks over 2,000 metres.
+
+**Why it matters** (39 words): The park is adjacent to Padjelanta and Stora Sjöfallet national parks, forming a combined protected area of approximately 5,500 square kilometres. It also provides a remote alpine habitat for various arctic and mountain species such as reindeer and wolverines.
+
+## Lord Howe Island Group (`whlordhowe`)
+
+**Story** (57 words): Lord Howe Island is an irregularly crescent-shaped volcanic remnant in the Tasman Sea, part of New South Wales, Australia. The island is about 10 km long with an area of 14.55 square kilometers and is home to forested hills rising to Mount Gower. The Lord Howe Island Group comprises 28 islands, islets, and rocks, including Ball's Pyramid.
+
+**Why it matters** (40 words): The Lord Howe Island Group is a World Heritage Site with untouched forest and the world's southernmost barrier coral reef. It shelters unique plants and animals found nowhere else in the world, including the endangered and flightless Lord Howe woodhen.
+
+## Lorentz National Park (`whlorentz`)
+
+**Story** (39 words): Lorentz National Park is an Indonesian national park located in the southwest of western New Guinea. Covering 25,056 km2, it is the largest national park in Southeast Asia and was declared a World Heritage Site by UNESCO in 1999.
+
+**Why it matters** (28 words): It is one of the most ecologically diverse national parks in the world, containing a full altitudinal array of ecosystems from marine areas and mangroves to equatorial glaciers.
+
+## Mana Pools National Park (`whmanapools`)
+
+**Story** (53 words): Mana Pools National Park is a 2,196-square-kilometre wildlife conservation area and national park in northern Zimbabwe. It is a region of the lower Zambezi where the floodplain turns into a broad expanse of lakes after each rainy season. As the lakes dry up, the region attracts many large animals in search of water.
+
+**Why it matters** (39 words): It has the country's biggest concentration of hippopotami and crocodiles and large dry season mammal populations of the zebra, elephant and Cape buffalo. The area is also home to threatened species including the lion, cheetah, and Cape wild dog.
+
 ## Manú National Park (`whmanu`)
 
 **Story** (43 words): Manú National Park is a national park and biosphere reserve located in the regions of Madre de Dios and Cusco in Peru. Established on 29 May 1973, it covers an area of 1,716,295.22 hectares. It protects lowland rainforests, cloud forests and Andean grasslands.
@@ -20,9 +44,9 @@
 
 ## Ngorongoro Conservation Area (`whngorongoro`)
 
-**Story** (44 words): Ngorongoro Conservation Area is a protected area and a UNESCO World Heritage Site located in northeastern Tanzania. The area is named after Ngorongoro Crater, a large volcanic caldera within the area. Various hominid species have occupied the area for at least 1.75 million years.
+**Story** (44 words): Ngorongoro Conservation Area is located in northeastern Tanzania and is named after the Ngorongoro Crater, a large volcanic caldera. Various hominid species have occupied the area for at least 1.75 million years, and today it is home to rich wildlife including the spotted hyena.
 
-**Why it matters** (28 words): The western portion of the park abuts the Serengeti National Park, and the area comprising the two locations is home to the Great Migration of millions of animals.
+**Why it matters** (27 words): The area adjoins the Serengeti National Park, and together with Kenya's Maasai Mara game reserve, it forms the home of the Great Migration of millions of animals.
 
 ## Fernando de Noronha Archipelago (`whnoronha`)
 
@@ -65,28 +89,4 @@
 **Story** (40 words): Shiretoko National Park covers most of the Shiretoko Peninsula on the island of Hokkaido, Japan. The 70 kilometres long peninsula is best known as the home of Japan's largest population of brown bears and features temperate and subalpine mixed forests.
 
 **Why it matters** (28 words): In 2005, UNESCO designated the area a World Heritage Site in recognition of the peninsula being the southernmost point where sea ice usually forms in the Northern Hemisphere.
-
-## Sian Ka'an Biosphere Reserve (`whsiankaan`)
-
-**Story** (47 words): Sian Ka'an Biosphere Reserve is located in Quintana Roo, Mexico. Established in 1986 and named a UNESCO World Heritage Site in 1987, it covers 5,280 square kilometers. Part of the reserve is on land and part is in the Caribbean Sea, including a section of coral reef.
-
-**Why it matters** (30 words): It is part of the Mesoamerican Barrier Reef System, which is the second-longest reef system in the world. The reserve also supports threatened, endangered, and migratory species through conservation projects.
-
-## Central Sikhote-Alin (`whsikhote`)
-
-**Story** (32 words): Central Sikhote-Alin is a forest region in Primorsky Krai, Russia. Founded on February 10, 1935, the zapovednik covers 401,428 ha. It protects a population of the sable and the endangered Siberian tiger.
-
-**Why it matters** (23 words): The region is placed on the World Heritage List for its importance to the survival of endangered species such as the Amur tiger.
-
-## Socotra Archipelago (`whsocotra`)
-
-**Story** (50 words): Socotra is a Yemeni island in the Indian Ocean situated between the Gulf of Aden, the Guardafui Channel and the Arabian Sea. The island measures 132 km in length and 42 km across at its widest, and it is unusual in hosting a large number of species that are endemic.
-
-**Why it matters** (24 words): About a third of its plant life is found nowhere else on Earth, and the archipelago lies within the Horn of Africa biodiversity hotspot.
-
-## Tasmanian Wilderness World Heritage Area (`whtasmania`)
-
-**Story** (36 words): The Tasmanian Wilderness World Heritage Area is located in Tasmania, Australia. Covering 15,800 km2, it is one of the largest conservation areas in Australia and one of the last expanses of temperate wilderness in the world.
-
-**Why it matters** (22 words): It is home to unique fauna like the Tasmanian devil and includes extensive temperate rainforests, supporting high plant diversity and ancient species.
 

@@ -1,6 +1,6 @@
 {
- "story": "The East Bay Bikepath is a 14.5-mile paved rail trail located in Rhode Island, USA. It runs from Providence to Bristol along the shoreline of Narragansett Bay and was constructed between 1987 and 1992 on the former railbed of the Providence, Warren and Bristol Railroad.",
- "matters": "The path is part of the East Coast Greenway, a 3,000-mile system of trails connecting the Canada-US border in Maine to Key West, and provides access to Haines State Park and Colt State Park.",
+ "story": "The East Bay Bikepath is a 14.5-mile paved rail trail in Rhode Island. It originates in Providence and continues southeast to Bristol along the shoreline of Narragansett Bay.",
+ "matters": "The path is part of the East Coast Greenway, which connects the Canada-US border in Maine to Key West.",
  "article": "East Bay Bike Path",
  "id": "rieastbaybikepath",
  "name": "East Bay Bikepath",
@@ -8,8 +8,8 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 5074,
-  "candidatesTokenCount": 131,
-  "totalTokenCount": 5205,
+  "candidatesTokenCount": 74,
+  "totalTokenCount": 5148,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -18,6 +18,6 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T23:57:02+00:00",
+ "at": "2026-12-25T00:34:30+00:00",
  "rejected": "names not in the research text: Canada-US"
 }

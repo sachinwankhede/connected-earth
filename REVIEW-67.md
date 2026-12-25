@@ -1,5 +1,23 @@
 # REVIEW-67.md
 
+## Monte Vista National Wildlife Refuge (`usmontevistanationalwild`)
+
+**Story** (44 words): Monte Vista National Wildlife Refuge is located in southern Colorado in the San Luis Valley. Established in 1953, it features diverse wetland habitats ranging from shallow wet meadows to open water. Up to 20,000 greater sandhill cranes pass through in the spring and fall.
+
+**Why it matters** (31 words): It provides a habitat for wildlife, particularly waterfowl, and serves as a major stopover for migrating greater sandhill cranes moving between New Mexico and the northern United States and southern Canada.
+
+## Montezuma Castle National Monument (`usmontezumacastlenationa`)
+
+**Story** (37 words): Montezuma Castle National Monument protects a well-preserved cliff dwelling located in Camp Verde, Arizona. Constructed as early as 1125 AD by the Southern Sinagua people, the five-story structure sits up a limestone cliff and features stone-and-mortar masonry.
+
+**Why it matters** (32 words): The national monument encloses 860 acres near the geographic center of Arizona. It preserves important archaeological structures and houses a museum about the Native American communities with cultural connections to the site.
+
+## Montezuma National Wildlife Refuge (`usmontezumanationalwildl`)
+
+**Story** (55 words): Montezuma National Wildlife Refuge is located in the United States, operated by the United States Fish and Wildlife Service, and encompasses part of the Montezuma Swamp at the north end of Cayuga Lake. Opened in 1938, the 10,004-acre preserve is composed of swamps, pools, and channels and serves as a stopping point for migratory birds.
+
+**Why it matters** (37 words): It is the largest contiguous wetland complex in the northeastern United States and comprises a portion of the larger Montezuma Wetlands Complex, playing a crucial role in offering essential migration and nesting grounds for various bird species.
+
 ## Moosehorn National Wildlife Refuge (`usmoosehornnationalwildl`)
 
 **Story** (47 words): Moosehorn National Wildlife Refuge is located in Maine, USA. The Baring Division covers 20,016 acres and the Edmunds Division covers 8,735 acres. The refuge provides important feeding and nesting habitat for many bird species, including waterfowl, wading birds, shorebirds, upland game birds, songbirds, and birds of prey.
@@ -71,22 +89,4 @@
 **Story** (33 words): The Ouachita National Forest is the oldest National Forest in the southern United States, lying in Arkansas and Oklahoma, USA. It encompasses 1,784,457 acres and includes most of the scenic Ouachita Mountain Range.
 
 **Why it matters** (28 words): The endangered and rare maple-leaf oak occurs in the forest, which also contains extensive woodlands and vast unbroken reserves of old-growth forest making up a large virgin forest.
-
-## Padre Island National Seashore (`uspadreislandnationalsea`)
-
-**Story** (47 words): Padre Island National Seashore is the world's longest barrier island, located on Padre Island off the coast of South Texas, USA. Developed 4,500 to 5,000 years ago, it is part of the world's longest natural barrier bar system and hosts pristine beach, dune, and tidal flat environments.
-
-**Why it matters** (28 words): The park provides a nesting beach for endangered Kemp's ridley sea turtles and serves as an important habitat along the Central Flyway, a major migratory route for birds.
-
-## Pee Dee National Wildlife Refuge (`uspeedeenationalwildlife`)
-
-**Story** (41 words): Situated along the Pee Dee River, Pee Dee National Wildlife Refuge contains 8,443 acres in Anson and Richmond Counties, North Carolina. Established in October 1963, it provides wintering habitat for geese and other migratory waterfowl, including mallard, ring-necked and wood ducks.
-
-**Why it matters** (23 words): The refuge supports a small population of wintering Southern James Bay Canada geese and remains an important wintering area for thousands of ducks.
-
-## Pictured Rocks National Lakeshore (`uspicturedrocksnationall`)
-
-**Story** (36 words): Pictured Rocks National Lakeshore is located in the Upper Peninsula of Michigan, United States, extending along Lake Superior. Designated in 1966, it was America's first national lakeshore and features colorful sandstone cliffs, waterfalls, and sand dunes.
-
-**Why it matters** (27 words): The U.S. Congress authorized the lakeshore to preserve a significant portion of the diminishing United States shoreline and its related geographic and scientific features for the public.
 

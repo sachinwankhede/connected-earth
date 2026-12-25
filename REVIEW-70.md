@@ -1,5 +1,29 @@
 # REVIEW-70.md
 
+## Sleeping Bear Dunes National Lakeshore (`ussleepingbeardunesnatio`)
+
+**Story** (46 words): Sleeping Bear Dunes National Lakeshore is located in the northwestern Lower Peninsula of Michigan, within Benzie and Leelanau counties. The park preserves 71,199 acres along a 35-mile stretch of Lake Michigan's eastern coastline. It is known for its dune formations, forests, beaches, and ancient glacial phenomena.
+
+**Why it matters** (31 words): The landscape was formed approximately 10,000 to 14,000 years ago during the Wisconsin glaciation. A section of the park was named the Sleeping Bear Dunes Wilderness by the United States Congress.
+
+## Sonny Bono Salton Sea National Wildlife Refuge (`ussonnybonosaltonseanati`)
+
+**Story** (50 words): The Sonny Bono Salton Sea National Wildlife Refuge is located in the Imperial Valley of California, 40 miles north of the Mexican border. Established in 1930 and expanded to 37,900 acres, it protects an important wetland oasis in the desert that provides sanctuary for hundreds of birds and wetland species.
+
+**Why it matters** (36 words): Situated at the southern end of the Salton Sea, the refuge protects one of the most important nesting sites and stopovers along the Pacific Flyway. It supports thousands of migrating and resident birds, including endangered species.
+
+## Stillwater National Wildlife Refuge (`usstillwaternationalwild`)
+
+**Story** (37 words): Stillwater National Wildlife Refuge is a National Wildlife Refuge of the United States in Nevada. Established in 1949, it encompasses 79,570 acres in the Lahontan Valley. The area is well known for its rich and diverse wetlands.
+
+**Why it matters** (30 words): The Stillwater wetlands are designated a site of international importance because hundreds of thousands of shorebirds pass through during migration. More than 280 species have been sighted in the area.
+
+## Sunkhaze Meadows National Wildlife Refuge (`ussunkhazemeadowsnationa`)
+
+**Story** (29 words): Sunkhaze Meadows National Wildlife Refuge is located in Maine, USA, covering 11,435 acres. Established in 1988, it protects the second-largest peatland in Maine and is bisected by Sunkhaze Stream.
+
+**Why it matters** (30 words): The refuge protects a wetland complex that provides important habitat for many wildlife species, including plants, birds, mollusks, and invertebrates listed as endangered or threatened by the State of Maine.
+
 ## Superior National Forest (`ussuperiornationalforest`)
 
 **Story** (43 words): The Superior National Forest covers over 3,900,000 acres of woods and waters in northeastern Minnesota, between the Canada–United States border and Lake Superior. It is managed by the United States Forest Service and features thousands of lakes and rivers shaped by ancient glaciers.
@@ -65,28 +89,4 @@
 **Story** (40 words): Uwharrie National Forest sits atop the ancient Uwharrie Mountains in south central North Carolina. Covering an area of 50,645 acres, it is the smallest of the four National Forests in North Carolina. The area includes the 5,025-acre Birkhead Mountains Wilderness.
 
 **Why it matters** (27 words): The forest lies within the Southeastern mixed forests ecoregion and supports mixed forests of pine and oak. Land was first purchased by the Federal government in 1931.
-
-## Valentine National Wildlife Refuge (`usvalentinenationalwildl`)
-
-**Story** (48 words): Valentine National Wildlife Refuge is located in the U.S. state of Nebraska and includes 19,131 acres. Numerous lakes and ponds are located on the refuge, fed by underground seeps and springs. Coyote, blanding's turtle, prairie grouse, white-tailed and Mule deer are commonly found by visitors in this refuge.
-
-**Why it matters** (20 words): The refuge protects a portion of the largest remaining area of tall and mid grass prairie in the United States.
-
-## Wenatchee National Forest (`uswenatcheenationalfores`)
-
-**Story** (36 words): Wenatchee National Forest extends about 137 miles along the eastern slopes of the Cascade Range of Washington, USA. It has an area of 1,735,394 acres. The national forest is located in Chelan, Kittitas and Yakima counties.
-
-**Why it matters** (33 words): The national forest includes six officially designated wilderness areas that are part of the National Wilderness Preservation System. It also contains Waptus Lake, which is the largest Alpine lake in the national forest.
-
-## Wheeler National Wildlife Refuge (`uswheelernationalwildlif`)
-
-**Story** (43 words): Wheeler National Wildlife Refuge is a 35,000-acre national wildlife refuge located along the Tennessee River near Decatur, Alabama. Established in 1938 by executive order of President Franklin D. Roosevelt, it was the first national wildlife refuge to be overlain on a multipurpose reservoir.
-
-**Why it matters** (36 words): The area was established to provide a habitat for wintering and migrating birds in the Eastern United States. It provides a home for Alabama's largest duck population and its only significant concentration of wintering Canada geese.
-
-## Whiskeytown-Shasta-Trinity National Recreation Area (`uswhiskeytownshastatrini`)
-
-**Story** (57 words): The Whiskeytown–Shasta–Trinity National Recreation Area is located in northern California and was authorized in 1965 by the United States Congress. It spans a total of 246,087 acres and is divided into the Shasta, Trinity, and Whiskeytown Units, which encompass large reservoirs and surrounding natural features. Plant communities include riparian areas, chaparral, grasslands, woodlands, and mixed evergreen forests.
-
-**Why it matters** (30 words): The recreation area offers wildlife viewing opportunities that include over sixty pairs of osprey, thirty pairs of nesting bald eagles, resident and migrating birds, and populations of deer and bears.
 

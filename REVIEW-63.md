@@ -1,5 +1,17 @@
 # REVIEW-63.md
 
+## Dale Bumpers White River National Wildlife Refuge (`usdalebumperswhiterivern`)
+
+**Story** (55 words): Dale Bumpers White River National Wildlife Refuge is a wildlife refuge located in Desha, Monroe, Phillips, and Arkansas counties in the U.S. state of Arkansas. Created in 1935, it encompasses 90 miles of the lower 100 miles of the White River and is home to four active bald eagle nests and a black bear population.
+
+**Why it matters** (32 words): The refuge lies within the Mississippi lowland forests ecoregion and has the largest concentration of wintering mallard ducks in the Mississippi Flyway. It is also classified as a Wetland of International Importance.
+
+## Delaware Water Gap National Recreation Area (`usdelawarewatergapnation`)
+
+**Story** (49 words): The Delaware Water Gap National Recreation Area is a 70,000-acre national recreation area administered by the National Park Service in northwest New Jersey and northeast Pennsylvania. It features the Delaware Water Gap, a mountain pass where the river cuts between Blue Mountain and Kittatinny Mountain, and includes numerous waterfalls.
+
+**Why it matters** (26 words): The park includes Worthington State Forest and a section of the long-distance Appalachian Trail, and preserves historical sites from early Dutch settlement and the Minisink region.
+
 ## Desoto National Wildlife Refuge (`usdesotonationalwildlife`)
 
 **Story** (48 words): Desoto National Wildlife Refuge is located along the banks of the Missouri River in Iowa and Nebraska. Created in 1958, the 8,362-acre refuge preserves an area that would have been otherwise lost to cultivation. Today, the refuge is home to around 30 mammal species and many bird species.
@@ -77,16 +89,4 @@
 **Story** (43 words): Fort Pulaski National Monument is located on Cockspur Island between Savannah and Tybee Island, Georgia. President Calvin Coolidge declared Fort Pulaski a National Monument on October 15, 1924, and the site includes most of Cockspur Island and all of the adjacent McQueens Island.
 
 **Why it matters** (31 words): The national monument preserves Fort Pulaski, where the Union Army successfully tested rifled cannons in 1862, rendering brick fortifications obsolete. It was also made a final destination on the Underground Railroad.
-
-## Fossil Butte National Monument (`usfossilbuttenationalmon`)
-
-**Story** (46 words): Fossil Butte National Monument is located 15 miles west of Kemmerer, Wyoming, United States, and covers 13 square miles. It was established as a national monument on October 23, 1972, and centers on an assemblage of Eocene Epoch animal and plant fossils associated with Fossil Lake.
-
-**Why it matters** (28 words): It preserves the best paleontological record of Cenozoic aquatic communities in North America and possibly the world within the Green River Formation, which is the ancient lake bed.
-
-## Francis Marion National Forest (`usfrancismarionnationalf`)
-
-**Story** (31 words): The Francis Marion National Forest is located north of Charleston, South Carolina, and covers 263,904 acres. It lies entirely within the Middle Atlantic coastal forests ecoregion and the Subtropical coniferous forest.
-
-**Why it matters** (19 words): The Forest Service administers wilderness areas, experimental forests, timber production, and protection and management of wildlife and the watershed.
 

@@ -1,5 +1,29 @@
 # REVIEW-74.md
 
+## Occoneechee State Park (`vaocconeechee`)
+
+**Story** (41 words): Occoneechee State Park is a 2,698-acre state park located in Mecklenburg County near Clarksville, Virginia, along Buggs Island Lake. Its name reflects the Occaneechi Indians, who lived on an island in the Roanoke River near its confluence with the Dan River.
+
+**Why it matters** (22 words): The island where the Occaneechi Indians lived and traded from was flooded by the creation of the Kerr Lake reservoir in 1952.
+
+## Pocahontas State Park (`vapocahontas`)
+
+**Story** (41 words): Pocahontas State Park is located in Chesterfield County, Virginia, United States, not far from the state capital of Richmond. At 7,919 acres, it is Virginia's largest state park and was laid out by the Civilian Conservation Corps along the Swift Creek.
+
+**Why it matters** (36 words): The park is the site of the Civilian Conservation Corps Museum with exhibits about the work of the Civilian Conservation Corps in Virginia. Visitors can also enjoy mountain biking and fishing in the streams and lakes.
+
+## Powhatan State Park (`vapowhatan`)
+
+**Story** (32 words): Powhatan State Park is a state park located along the James River in Virginia, in Powhatan County. The park is 1,565 acres total with two miles of riverfront and opened in 2013.
+
+**Why it matters** (27 words): The park has five trails open that go through a number of diverse habitats including field edge, upland pine and mature hardwoods, providing opportunities for viewing wildlife.
+
+## Seven Bends State Park (`vasevenbends`)
+
+**Story** (43 words): Seven Bends State Park is located in the U.S. state of Virginia, near the historic Seven Bends region of the North Fork Shenandoah River. Opening to the public in late 2019, it is Virginia's 41st state park and covers 1,066 acres of land.
+
+**Why it matters** (34 words): The park protects the natural resources of the river and surrounding landscape, while its eastern boundary is bounded by Powell Mountain in the Massanutten Mountain range and the George Washington and Jefferson National Forests.
+
 ## Sky Meadows State Park (`vaskymeadows`)
 
 **Story** (39 words): Sky Meadows State Park is a 1,862-acre park in the Virginia state park system. Located in extreme northwest Fauquier County, Virginia in the Blue Ridge Mountains, it features preserved woodland, meadow, and swamp, as well as the Appalachian Trail.
@@ -65,28 +89,4 @@
 **Story** (37 words): Camel's Hump State Park is a state park in the U.S. state of Vermont, covering 21,224 acres as of 2017. The park straddles the northern Green Mountains and features Camel's Hump, the third highest mountain in Vermont.
 
 **Why it matters** (27 words): The park includes a 7,850-acre protected area in its heart that was established to protect scarce and rare plants, preserve natural habitat, and maintain a wilderness aspect.
-
-## Darling State Park (`vtdarling`)
-
-**Story** (24 words): Darling State Park is located in Vermont, USA. It is home to wildlife species including the American black bear and the American red squirrel.
-
-**Why it matters** (19 words): The park supports various living species such as the American black bear, which eats Canadian Bunchberry and Wild Sarsaparilla.
-
-## Elmore State Park (`vtelmore`)
-
-**Story** (43 words): Elmore State Park is a state park located in Elmore, Vermont, United States. The park covers 755 acres, set between Lake Elmore and the summit of 2,608-foot Elmore Mountain. Some of its facilities were developed in the 1930s by the Civilian Conservation Corps.
-
-**Why it matters** (26 words): The park includes Lake Elmore and Elmore Mountain, and features an observation tower at its summit. It has hiking trails, a sandy beach, and a campground.
-
-## Emerald Lake State Park (`vtemeraldlake`)
-
-**Story** (38 words): Emerald Lake State Park is a state park in the town of Dorset, Vermont, United States. It is the home of Emerald Lake, which is named for its emerald color. The state park is 430 acres in size.
-
-**Why it matters** (35 words): The state has designated 4 acres as the Emerald Lake Natural Area on a steep bank at the south end of the park. The old-growth forest here features hemlock, sugar maples and other hardwood species.
-
-## Green River Reservoir State Park (`vtgreenriverreserv`)
-
-**Story** (36 words): Green River Reservoir State Park is an undeveloped 5,500-acre state park located in the towns of Hyde Park and Eden, Vermont. It features 27 remote campsites around the reservoir that can be reached only by boat.
-
-**Why it matters** (22 words): The park allows only low-impact recreational use on and around the reservoir. Activities include wildlife watching, camping, swimming, boating, fishing, and picnicking.
 

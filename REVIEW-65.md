@@ -1,5 +1,23 @@
 # REVIEW-65.md
 
+## Horicon National Wildlife Refuge (`ushoriconnationalwildlif`)
+
+**Story** (52 words): Horicon National Wildlife Refuge is located in Wisconsin, USA, and covers the northern two-thirds of Horicon Marsh. It spans approximately 21,400 acres, or 87 square kilometers, and is managed by the U.S. Fish and Wildlife Service. The refuge provides a habitat for ducks, pelicans, great blue herons, and millions of migrating waterfowl.
+
+**Why it matters** (31 words): Millions of waterfowl, including over 200,000 Canada geese, migrate through the marsh. The area serves as a vital resting and nesting location for migratory birds and is a designated Ramsar site.
+
+## Iroquois National Wildlife Refuge (`usiroquoisnationalwildli`)
+
+**Story** (32 words): The Iroquois National Wildlife Refuge is located in western New York. Created in 1958, it covers 10,828 acres and is a home for white-tailed deer, muskrat, raccoon, beaver, bobcat, and other wildlife.
+
+**Why it matters** (29 words): It matters as a key resting spot and important bird area for waterfowl and other migratory birds. Along with two wildlife management areas, it constitutes the Alabama Swamp Complex.
+
+## J. Clark Salyer National Wildlife Refuge (`usjclarksalyernationalwi`)
+
+**Story** (37 words): J. Clark Salyer National Wildlife Refuge is located along the Souris River in north-central North Dakota. Designated in 1935 as the Lower Souris National Wildlife Refuge, it covers 58,693 acres and extends southward for approximately 45 miles.
+
+**Why it matters** (23 words): The refuge features an extremely flat topography with a high density of temporary wetlands in an area that was once Glacial Lake Souris.
+
 ## Jefferson National Forest (`usjeffersonnationalfores`)
 
 **Story** (45 words): Jefferson National Forest was formed on April 21, 1936, in Virginia, West Virginia, Kentucky, and Tennessee. It was combined with another forest into an administrative entity covering land in the Appalachian Mountains. Animals such as the black bear, bobcat, and white-tailed deer inhabit the forests.
@@ -71,22 +89,4 @@
 **Story** (38 words): The Little Pend Oreille National Wildlife Refuge is located east of Colville, Washington, along the west slope of the Selkirk Mountain Range. It is the only mountainous, mixed-conifer forest refuge outside Alaska and the largest in Washington state.
 
 **Why it matters** (21 words): Wildlife found in the refuge include numerous songbirds, bald eagles, elk, black bears, timber wolves, cougars, moose, beavers, and white-tailed deer.
-
-## Loess Bluffs National Wildlife Refuge (`usloessbluffsnationalwil`)
-
-**Story** (57 words): Loess Bluffs National Wildlife Refuge is located in northwestern Missouri, United States, and covers 7,350 acres along the eastern edge of the Missouri River floodplain. Established in 1935 by President Franklin D. Roosevelt, it features impoundments, dikes, and a trail built by the Civilian Conservation Corps. It serves as a vital refuge and breeding ground for wildlife.
-
-**Why it matters** (36 words): During spring and fall migrations, the refuge acts as a chokepoint for hundreds of thousands of ducks and geese on the Central Flyway. It also shelters hundreds of wintering bald eagles and thousands of trumpeter swans.
-
-## Lolo National Forest (`uslolonationalforest`)
-
-**Story** (57 words): Lolo National Forest is a national forest located in western Montana, United States, with the western boundary being the state of Idaho. Created in 1906, the forest spans 2 million acres and includes four wilderness areas. It features a transitional forest with a high number of different plant and tree species influenced by continental and maritime weather.
-
-**Why it matters** (29 words): The forest shelters 1,500 plant species, 60 species of mammals, 20 varieties of fish, and 300 species of birds, including large mammals like the grizzly, black bear, and cougar.
-
-## Los Padres National Forest (`uslospadresnationalfores`)
-
-**Story** (48 words): Los Padres National Forest is a United States national forest in southern and central California. It is approximately 3,050 square miles in area and includes most of the mountainous land along the California coast from Ventura to Monterey. Many rivers have their points of origin within the forest.
-
-**Why it matters** (36 words): Many threatened and endangered species live within the forest, including the California condor, for whom the United States Forest Service manages sanctuaries. The American peregrine falcon is also entirely dependent on the forest for its survival.
 

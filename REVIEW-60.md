@@ -54,11 +54,23 @@
 
 **Why it matters** (34 words): Where the Chihuahuan Desert meets the Southern Plains, Bitter Lake is one of the most biologically significant wetland areas of the Pecos River basin and was listed as a National Natural Landmark in 1980.
 
+## Black Hills National Forest (`usblackhillsnationalfore`)
+
+**Story** (39 words): Black Hills National Forest is located in southwestern South Dakota and northeastern Wyoming, United States. The national forest covers an area of over 1.25 million acres and encompasses the Black Hills, the Elk Mountains, and the Bear Lodge Mountains.
+
+**Why it matters** (36 words): The forest encompasses most of the mountainous region known as the Black Hills of South Dakota and Wyoming, containing Black Elk Peak, which is the highest peak east of the Rocky Mountains in the United States.
+
 ## Boise National Forest (`usboisenationalforest`)
 
 **Story** (37 words): Boise National Forest covers 2,203,703 acres of the U.S. state of Idaho. Created on July 1, 1908, it is managed by the U.S. Forest Service as five units. The forest features mountain ranges, streams, rivers, and lakes.
 
 **Why it matters** (19 words): Boise National Forest contains 75 percent of the known populations of Sacajawea's bitterroot, a flowering plant endemic to Idaho.
+
+## Bosque Del Apache National Wildlife Refuge (`usbosquedelapachenationa`)
+
+**Story** (44 words): Bosque del Apache National Wildlife Refuge is located in southern New Mexico and was founded in 1939. It is a favorite spot to observe sandhill cranes, which spend the fall and winter in the area. The reserve comprises seasonal wetlands, arid grasslands, and foothills.
+
+**Why it matters** (31 words): It is home to the last known population of the New Mexico meadow jumping mouse along the Rio Grande and hosts rare bird species listed under the U.S. Endangered Species Act.
 
 ## Bowdoin National Wildlife Refuge (`usbowdoinnationalwildlif`)
 
@@ -77,16 +89,4 @@
 **Story** (38 words): Buffalo Lake National Wildlife Refuge is a protected area in Randall County in the Texas Panhandle. It covers 7,664 acres of shortgrass prairies, marshes, woodlands, and canyon walls. The area forms a home for migratory and year-round wildlife.
 
 **Why it matters** (22 words): The refuge forms a habitat for black-tailed prairie dogs and burrowing owls. Its shallow lake provides key roosting habitat for migrating birds.
-
-## Canaveral National Seashore (`uscanaveralnationalseash`)
-
-**Story** (40 words): Canaveral National Seashore is located between New Smyrna Beach and Titusville, Florida, in Volusia and Brevard Counties. Created on January 3, 1975, it occupies 57,662 acres and is the longest expanse of undeveloped land along the East Coast of Florida.
-
-**Why it matters** (29 words): The park is home to more than 1,000 plant species and 310 bird species, and consists of beaches, dunes, mangrove wetlands, and a large portion of the Mosquito Lagoon.
-
-## Cape Hatteras National Seashore (`uscapehatterasnationalse`)
-
-**Story** (42 words): Cape Hatteras National Seashore is the first national seashore, stretching over 70 miles of barrier islands from Bodie Island to Ocracoke Island in North Carolina. Congress authorized the park on August 17, 1937, and it was officially established on January 12, 1953.
-
-**Why it matters** (28 words): The islands provide a variety of habitats and serve as a valuable wintering area for migrating waterfowl. The beaches also provide nesting grounds for shorebirds and sea turtles.
 
