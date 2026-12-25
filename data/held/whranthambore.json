@@ -1,0 +1,27 @@
+{
+"ev": {},
+"nodes": [
+{
+"id": "dhok",
+"sp": "vqp7gc3d",
+"xh": 0.1
+}
+],
+"raw": [
+[
+"sun",
+"dhok",
+"r"
+],
+[
+"monsoon",
+"dhok",
+"r"
+],
+[
+"dhok",
+"decomp",
+"d"
+]
+]
+}

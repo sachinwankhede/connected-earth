@@ -347,12 +347,6 @@
 },
 "status": "none"
 },
-"whranthambore": {
-"attempts": 1,
-"checkedAt": "2026-12-24T20:16:53.702821+00:00",
-"expiresAt": "2026-12-24T22:16:53.702821+00:00",
-"status": "wrong"
-},
 "whroyalmanas": {
 "attempts": 8,
 "checkedAt": "2026-12-24T20:16:53.702821+00:00",
