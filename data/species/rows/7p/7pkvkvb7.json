@@ -1,0 +1,48 @@
+{
+ "about": "Papilio demoleus is a common and widespread swallowtail butterfly. The butterfly is also known as the lemon butterfly and chequered swallowtail.",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1387351966,
+  "title": "Papilio demoleus"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Papilio demoleus",
+ "name": "Lime butterfly",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "7pkvkvb7",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Papilionidae",
+  "gname": "Papilio demoleus Linnaeus, 1758",
+  "key": 1938069,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "order-default"
+ },
+ "wiki": "Papilio demoleus"
+}

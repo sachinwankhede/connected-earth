@@ -1,0 +1,49 @@
+{
+ "about": "Ipomoea cairica is a vining, herbaceous, perennial plant with palmate leaves and large, showy white to lavender flowers.",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1387535634,
+  "title": "Ipomoea cairica"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "c": "LC",
+  "q": "Q311175"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Ipomoea cairica",
+ "name": "Mile a minute vine",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "jjdbjs2q",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Convolvulaceae",
+  "gname": "Ipomoea cairica (L.) Sweet",
+  "key": 2928531,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Solanales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "plant"
+ },
+ "wiki": "Ipomoea cairica"
+}

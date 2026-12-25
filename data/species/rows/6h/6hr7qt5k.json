@@ -1,0 +1,48 @@
+{
+ "about": "Passiflora caerulea, the blue passionflower, bluecrown passionflower or common passion flower, is a species of flowering plant in the family Passifloraceae.",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1382039896,
+  "title": "Passiflora caerulea"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Passiflora caerulea",
+ "name": "Blue passionflower",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "6hr7qt5k",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Passifloraceae",
+  "gname": "Passiflora caerulea L.",
+  "key": 2874199,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "plant"
+ },
+ "wiki": "Passiflora caerulea"
+}

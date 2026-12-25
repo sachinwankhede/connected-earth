@@ -1,0 +1,48 @@
+{
+ "about": "Ixora coccinea is a species of flowering plant in the family Rubiaceae. It is a common flowering shrub native to Southern India, Bangladesh, and Sri Lanka.",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1390888206,
+  "title": "Ixora coccinea"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Ixora coccinea",
+ "name": "Scarlet jungleflame",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "7gt44xbt",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Rubiaceae",
+  "gname": "Ixora coccinea Comm. ex Lam.",
+  "key": 8793122,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Gentianales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "plant"
+ },
+ "wiki": "Ixora coccinea"
+}

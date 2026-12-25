@@ -1,0 +1,48 @@
+{
+ "about": "Rumex patientia, known as patience dock, garden patience, herb patience, or monk's rhubarb, is a herbaceous perennial flowering plant belonging to the family Polygonaceae.",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1371202483,
+  "title": "Rumex patientia"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Rumex patientia",
+ "name": "Patience Dock",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "pm5jxbxc",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Polygonaceae",
+  "gname": "Rumex patientia L.",
+  "key": 2889019,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Caryophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "plant"
+ },
+ "wiki": "Rumex patientia"
+}

@@ -1,0 +1,48 @@
+{
+ "about": "Catharanthus pusillus, commonly known as the tiny periwinkle, is a species of flowering plants in the family Apocynaceae.",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1352663997,
+  "title": "Catharanthus pusillus"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Catharanthus pusillus",
+ "name": "Catharanthus pusillus",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "4w3hrsrj",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Apocynaceae",
+  "gname": "Catharanthus pusillus (Murray) G.Don",
+  "key": 3618565,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Gentianales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "plant"
+ },
+ "wiki": "Catharanthus pusillus"
+}

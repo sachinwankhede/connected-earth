@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-24",
+  "reason": "summary",
+  "steps": {
+   "conservation": {
+    "detail": "EN",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY 3.0, Forest & Kim Starr)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "the summary never names the species (grandis): the page is probably about its genus or a neighbouring species; a person decides",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Tectona grandis L.f.",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (a plant)",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-25"
+ },
+ "key": "Tectona grandis"
+}

@@ -1,0 +1,49 @@
+{
+ "about": "Grewia hirsuta is an Asian species of flowering plant in the mallow family, Malvaceae.",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1139848145,
+  "title": "Grewia hirsuta"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "c": "LC",
+  "q": "Q17812911"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Grewia hirsuta",
+ "name": "Grewia hirsuta",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "3983ch8x",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Malvaceae",
+  "gname": "Grewia hirsuta Vahl",
+  "key": 4259716,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malvales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "plant"
+ },
+ "wiki": "Grewia hirsuta"
+}

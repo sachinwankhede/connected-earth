@@ -1,0 +1,48 @@
+{
+ "about": "Asota caricae, the tropical tiger moth, is a species of noctuoid moth in the family Erebidae. It is found from the Indo-Australian tropics of India and Sri Lanka to Queensland, Malaysia and Vanuatu.",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1385772174,
+  "title": "Asota caricae"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Asota caricae",
+ "name": "Asota caricae",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "6qmvk98f",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Insecta",
+  "conf": 97,
+  "family": "Erebidae",
+  "gname": "Asota caricae (Fabricius, 1775)",
+  "key": 1774654,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "order-default"
+ },
+ "wiki": "Asota caricae"
+}

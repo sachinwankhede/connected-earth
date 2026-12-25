@@ -1,0 +1,48 @@
+{
+ "about": "Campanula latifolia, the giant bellflower, is a species of bellflower in the family Campanulaceae. It is also known as the large campanula and the wide-leaved bellflower.",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1306220729,
+  "title": "Campanula latifolia"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Campanula latifolia",
+ "name": "Giant Bellflower",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "qzxkvsgf",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Campanulaceae",
+  "gname": "Campanula latifolia L.",
+  "key": 5411408,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "plant"
+ },
+ "wiki": "Campanula latifolia"
+}

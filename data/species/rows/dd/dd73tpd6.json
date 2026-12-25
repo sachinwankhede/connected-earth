@@ -1,0 +1,49 @@
+{
+ "about": "Senegalia ferruginea is a species of plant in the family Fabaceae. It is found in India and Sri Lanka.",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1315376705,
+  "title": "Senegalia ferruginea"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "c": "VU",
+  "q": "Q15535363"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Senegalia ferruginea",
+ "name": "Senegalia ferruginea",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "dd73tpd6",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Fabaceae",
+  "gname": "Senegalia ferruginea (DC.) Pedley",
+  "key": 3977486,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "plant"
+ },
+ "wiki": "Senegalia ferruginea"
+}

@@ -1,0 +1,48 @@
+{
+ "about": "Solanum melongena is a plant species in the nightshade family Solanaceae, grown worldwide for its edible fruit, typically used as a vegetable in cooking.",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1384608579,
+  "title": "Solanum melongena"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Solanum melongena",
+ "name": "Eggplant",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "kwvw53pq",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Solanaceae",
+  "gname": "Solanum melongena L.",
+  "key": 2930617,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Solanales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "plant"
+ },
+ "wiki": "Solanum melongena"
+}

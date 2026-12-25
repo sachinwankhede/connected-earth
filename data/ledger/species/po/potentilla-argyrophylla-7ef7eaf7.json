@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-24",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: no Wikidata item for this page (after following redirects); gbif: request failed: too many errors (PermissionError) for https://www.artsobservasjoner.no/MediaLibrary/2026/6/948d2926-f61b-46e1-85fc-e79b52123cda_image.jpg; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Potentilla argyrophylla Wall. ex Lehm.",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (a plant)",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-25"
+ },
+ "key": "Potentilla argyrophylla"
+}

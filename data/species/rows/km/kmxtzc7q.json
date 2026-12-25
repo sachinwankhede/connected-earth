@@ -1,0 +1,48 @@
+{
+ "about": "Solanum seaforthianum, the Brazilian nightshade, is a flowering evergreen vine of the family Solanaceae native to tropical South America and the West Indies.",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1392798145,
+  "title": "Solanum seaforthianum"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Solanum seaforthianum",
+ "name": "Brazilian nightshade",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "kmxtzc7q",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Solanaceae",
+  "gname": "Solanum seaforthianum Andrews",
+  "key": 2932040,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Solanales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "plant"
+ },
+ "wiki": "Solanum seaforthianum"
+}

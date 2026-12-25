@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-24",
+  "reason": "summary",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC0, Simon Tonge)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "the summary never names the species (oiostolus): the page is probably about its genus or a neighbouring species; a person decides",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Lepus oiostolus Hodgson, 1840",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "2 (its order (Lagomorpha) eats plants as a rule)",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-25"
+ },
+ "key": "Lepus oiostolus"
+}

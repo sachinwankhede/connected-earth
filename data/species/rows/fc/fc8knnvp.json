@@ -1,0 +1,48 @@
+{
+ "about": "Solanum virginianum, the Surattense nightshade, yellow-fruit nightshade, yellow-berried nightshade, Indian nightshade, Thai green eggplant, or Thai striped eggplant (from the unripe fruit), is a…",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1369466040,
+  "title": "Solanum virginianum"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Solanum virginianum",
+ "name": "Surattense nightshade",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "fc8knnvp",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Solanaceae",
+  "gname": "Solanum virginianum L.",
+  "key": 2929920,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Solanales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "plant"
+ },
+ "wiki": "Solanum virginianum"
+}

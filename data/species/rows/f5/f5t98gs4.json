@@ -1,0 +1,48 @@
+{
+ "about": "Talicada nyseus, the red Pierrot, is a small but striking butterfly found in the Indian subcontinent and South-East Asia belonging to the lycaenids, or blues family.",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1369561798,
+  "title": "Talicada nyseus"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Talicada nyseus",
+ "name": "Talicada nyseus",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "f5t98gs4",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Insecta",
+  "conf": 97,
+  "family": "Lycaenidae",
+  "gname": "Talicada nyseus (Guérin-Méneville, 1843)",
+  "key": 1933679,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "order-default"
+ },
+ "wiki": "Talicada nyseus"
+}

@@ -1,0 +1,49 @@
+{
+ "about": "Geranium wallichianum is a species of hardy flowering herbaceous perennial plant in the genus Geranium, family Geraniaceae. It is native to the Himalayas.",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1381023520,
+  "title": "Geranium wallichianum"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "c": "LC",
+  "q": "Q5549887"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Geranium wallichianum",
+ "name": "Geranium wallichianum",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "35mp7jsd",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Geraniaceae",
+  "gname": "Geranium wallichianum D.Don ex Sweet",
+  "key": 2890972,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Geraniales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "plant"
+ },
+ "wiki": "Geranium wallichianum"
+}

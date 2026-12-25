@@ -1,0 +1,48 @@
+{
+ "about": "Colias erate, commonly known as the eastern pale clouded yellow, is a species of butterfly in the family Pieridae.",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1391001316,
+  "title": "Colias erate"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Colias erate",
+ "name": "Eastern Pale Clouded Yellow",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "x775t746",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Pieridae",
+  "gname": "Colias erate (Esper, 1805)",
+  "key": 5137578,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "order-default"
+ },
+ "wiki": "Colias erate"
+}

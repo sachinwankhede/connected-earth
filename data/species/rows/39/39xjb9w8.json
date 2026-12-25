@@ -1,0 +1,48 @@
+{
+ "about": "Pieris canidia, the Indian cabbage white, is a butterfly in the family Pieridae found in India, Nepal and Indochina. Pieris rapae is one of the most closely related species in the Pieridae.",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1327830920,
+  "title": "Pieris canidia"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Pieris canidia",
+ "name": "Pieris canidia",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "39xjb9w8",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Insecta",
+  "conf": 98,
+  "family": "Pieridae",
+  "gname": "Pieris canidia (Sparrman, 1768)",
+  "key": 5137891,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "order-default"
+ },
+ "wiki": "Pieris canidia"
+}

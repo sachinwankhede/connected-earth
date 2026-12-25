@@ -1,0 +1,48 @@
+{
+ "about": "Meconopsis aculeata is a blue-flowered thorny species of the genus Meconopsis with a small geographical distribution restricted to specific areas of Pakistan and India, in the west Himalayas.",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1365707175,
+  "title": "Meconopsis aculeata"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Meconopsis aculeata",
+ "name": "Thorny satin poppy",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "3d2kqj59",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Papaveraceae",
+  "gname": "Meconopsis aculeata Royle",
+  "key": 3602346,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ranunculales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "plant"
+ },
+ "wiki": "Meconopsis aculeata"
+}

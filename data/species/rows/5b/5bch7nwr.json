@@ -1,0 +1,48 @@
+{
+ "about": "Persicaria nepalensis is a species of flowering plant in the family Polygonaceae, native to eastern Africa, including Madagascar, and parts of Asia.",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1329483933,
+  "title": "Persicaria nepalensis"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Persicaria nepalensis",
+ "name": "Persicaria nepalensis",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "5bch7nwr",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Polygonaceae",
+  "gname": "Persicaria nepalensis (Meisn.) H.Gross",
+  "key": 4034001,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Caryophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "plant"
+ },
+ "wiki": "Persicaria nepalensis"
+}

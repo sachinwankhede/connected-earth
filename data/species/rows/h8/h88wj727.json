@@ -1,0 +1,49 @@
+{
+ "about": "Phyllanthus emblica, commonly known as emblic, Indian gooseberry, amalaki, amloki, or amla, is a deciduous tree of the family Phyllanthaceae. Its native range is tropical and southern Asia.",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1373827011,
+  "title": "Phyllanthus emblica"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "c": "LC",
+  "q": "Q310050"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Phyllanthus emblica",
+ "name": "Emblic",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "h88wj727",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Phyllanthaceae",
+  "gname": "Phyllanthus emblica L.",
+  "key": 5381660,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "plant"
+ },
+ "wiki": "Phyllanthus emblica"
+}

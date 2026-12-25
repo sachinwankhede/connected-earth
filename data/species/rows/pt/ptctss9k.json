@@ -1,0 +1,48 @@
+{
+ "about": "Danaus melanippus, the black veined tiger, white tiger, common tiger, or eastern common tiger, is a butterfly species found in tropical Asia which belongs to the \"crows and tigers\", that is, the…",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1391198063,
+  "title": "Danaus melanippus"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Danaus melanippus",
+ "name": "Danaus melanippus",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "ptctss9k",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Nymphalidae",
+  "gname": "Danaus melanippus (Cramer)",
+  "key": 6100726,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "order-default"
+ },
+ "wiki": "Danaus melanippus"
+}

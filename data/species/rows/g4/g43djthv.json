@@ -1,0 +1,48 @@
+{
+ "about": "Nyctemera coleta, the marbled white moth or white tiger moth, is a moth found from India to the Philippines, and from Japan to Papua New Guinea.",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1355337477,
+  "title": "Nyctemera coleta"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Nyctemera coleta",
+ "name": "Nyctemera coleta",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "g43djthv",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Erebidae",
+  "gname": "Nyctemera coleta (Stoll, 1781)",
+  "key": 1816065,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "order-default"
+ },
+ "wiki": "Nyctemera coleta"
+}

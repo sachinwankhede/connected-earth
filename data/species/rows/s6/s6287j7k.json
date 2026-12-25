@@ -1,0 +1,48 @@
+{
+ "about": "Sterculia urens is a species of plant in the family Malvaceae. It is native to India and has been introduced into Burma.",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1389557162,
+  "title": "Sterculia urens"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Sterculia urens",
+ "name": "Sterculia urens",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "s6287j7k",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Malvaceae",
+  "gname": "Sterculia urens Roxb.",
+  "key": 5406674,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malvales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "plant"
+ },
+ "wiki": "Sterculia urens"
+}

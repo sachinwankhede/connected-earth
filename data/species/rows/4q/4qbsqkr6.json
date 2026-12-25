@@ -1,0 +1,49 @@
+{
+ "about": "Nymphaea rubra is a species of waterlily native to the region spanning from Sri Lanka and northeastern India to western and central Malesia.",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1392678147,
+  "title": "Nymphaea rubra"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "c": "LC",
+  "q": "Q13059511"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Nymphaea rubra",
+ "name": "Red water lily",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "4qbsqkr6",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Nymphaeaceae",
+  "gname": "Nymphaea rubra Roxb. ex Andr.",
+  "key": 7365664,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Nymphaeales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "plant"
+ },
+ "wiki": "Nymphaea rubra"
+}
