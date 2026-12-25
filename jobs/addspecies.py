@@ -156,7 +156,8 @@ def make_gather(src, root, now=None):
             tax, why = src.taxonomy(cand); steps['taxonomy'] = {'result': 'found', 'detail': '%s %s' % (tax.get('match'), tax.get('gname', ''))} if tax else {'result': 'missing', 'detail': why}
         else: steps['taxonomy'] = {'result': 'skipped', 'detail': 'taxon rows only'}
         text, raw, why = src.summary(cand['wiki'])
-        if text and kind == 'taxon' and not names_species(text, cand.get('latin')): text, why = None, 'the summary never names the species (%s): the page is probably about its genus or a neighbouring species; a person decides' % (cand.get('latin') or '').split(' ')[-1]
+        # checked on the raw extract: cleaning drops "(Latin name)"
+        if text and kind == 'taxon' and not names_species(raw or text, cand.get('latin')): text, why = None, 'the summary never names the species (%s): the page is probably about its genus or a neighbouring species; a person decides' % (cand.get('latin') or '').split(' ')[-1]
         steps['summary'] = {'result': 'found', 'detail': text[:80]} if text else {'result': 'missing', 'detail': why}
         cons = None
         if kind == 'taxon':
