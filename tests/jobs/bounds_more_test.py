@@ -32,6 +32,14 @@ class OutlineForTests(unittest.TestCase):
         self.assertEqual(bm.outline_for(self.E)[1:], ('osm', 'https://osm/x'))
         bm.from_osm = lambda e, q: (None, None)
         self.assertEqual(bm.outline_for(self.E), (None, None, None))
+    def test_the_relation_on_the_wikidata_item_is_used_before_the_name_search(self):   # Kanha
+        f = bm.from_pin
+        try:
+            def wd(e): bm.OSMREL[:] = ['R9']; return ('Q1', None)
+            bm.wikidata = wd; bm.from_pin = lambda ref: ([RING], 'https://osm/' + ref)
+            bm.from_osm = lambda e, q: (_ for _ in ()).throw(AssertionError('not asked'))
+            self.assertEqual(bm.outline_for(self.E)[1:], ('osm', 'https://osm/R9'))
+        finally: bm.from_pin = f; del bm.OSMREL[:]
     def test_a_pinned_object_is_used_before_any_search(self):   # #1617
         p, f = bm.pins, bm.from_pin
         try:
