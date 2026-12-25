@@ -8,7 +8,7 @@ APEX = re.compile(r'\b(apex predator|top predator|largest (?:land )?carnivor\w*)
 OMNI = re.compile(r'\bomnivor\w*\b', re.I)
 HERB = re.compile(r'\b(herbivor\w*|folivor\w*|frugivor\w*|granivor\w*|nectarivor\w*|graminivor\w*|grazers?|browsers?|feeds? (?:mainly |mostly |primarily )?on (?:leaves|seeds|fruits?|nectar|grass(?:es)?|plants|foliage))\b', re.I)
 # Orders whose members are plant eaters as a rule (the master list treats them as level 2)
-HERB_ORDERS = {'Lepidoptera', 'Orthoptera', 'Columbiformes', 'Lagomorpha', 'Rodentia', 'Proboscidea', 'Diprotodontia', 'Hyracoidea', 'Sirenia', 'Artiodactyla', 'Perissodactyla'}
+HERB_ORDERS = {'Psittaciformes', 'Lepidoptera', 'Orthoptera', 'Columbiformes', 'Lagomorpha', 'Rodentia', 'Proboscidea', 'Diprotodontia', 'Hyracoidea', 'Sirenia', 'Artiodactyla', 'Perissodactyla'}
 
 
 # An omnivore's level follows its group (the convention of the master list: primates, fruit bats, boars and Peromyscus are 2; raccoons, foxes and ravens are 3). A group not listed is left to a person; bears (4) are never derived from 'omnivore'.

@@ -18,6 +18,7 @@ class Level(unittest.TestCase):
         self.assertIsNone(T.level('An omnivorous bird.', {'order': 'Passeriformes', 'family': 'Pycnonotidae'})[0])
         self.assertIsNone(T.level('An omnivore.', {'order': 'Carnivora', 'family': 'Ursidae'})[0])
     def test_order_alone_for_a_butterfly(self): self.assertEqual(T.level('Pseudolycaena damo is a butterfly in the family Lycaenidae.', {'order': 'Lepidoptera'})[0], 2)
+    def test_order_alone_for_a_parrot(self): self.assertEqual(T.level('The rose-ringed parakeet is a medium-sized parrot.', {'order': 'Psittaciformes'})[0], 2)   # all 10 parrot rows are 2 (25 Dec)
     def test_unclear_is_none(self):
         tl, why = T.level('A small bird.', {'order': 'Passeriformes'}); self.assertIsNone(tl); self.assertIn('do not settle', why)
 
