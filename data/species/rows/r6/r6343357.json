@@ -1,0 +1,49 @@
+{
+ "about": "The plum-headed parakeet is a species of parakeet in the family Psittacidae. It is endemic to the Indian subcontinent and was once thought to be conspecific with the blossom-headed parakeet (P.",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1387168210,
+  "title": "Psittacula cyanocephala"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "c": "LC",
+  "q": "Q913813"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Psittacula cyanocephala",
+ "name": "Plum-headed parakeet",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "r6343357",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Aves",
+  "conf": 99,
+  "family": "Psittacidae",
+  "gname": "Psittacula cyanocephala (Linnaeus, 1766)",
+  "key": 5229044,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Psittaciformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "order-default"
+ },
+ "wiki": "Psittacula cyanocephala"
+}
