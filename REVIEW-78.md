@@ -1,5 +1,29 @@
 # REVIEW-78.md
 
+## Manú National Park (`whmanu`)
+
+**Story** (43 words): Manú National Park is a national park and biosphere reserve located in the regions of Madre de Dios and Cusco in Peru. Established on 29 May 1973, it covers an area of 1,716,295.22 hectares. It protects lowland rainforests, cloud forests and Andean grasslands.
+
+**Why it matters** (29 words): It protects a diverse number of ecosystems and provides a home for native communities and native peoples living in voluntary isolation, including the Yora, Mashco-Piro, Matsiguenka, Harakmbut and Yine.
+
+## Monarch Butterfly Biosphere Reserve (`whmonarch`)
+
+**Story** (39 words): The Monarch Butterfly Biosphere Reserve is located in Mexico within the Trans-Mexican Volcanic Belt pine-oak forests ecoregion, on the border of Michoacan and State of Mexico. Millions of butterflies arrive in the reserve annually to inhabit oyamel fir forests.
+
+**Why it matters** (30 words): The reserve is a World Heritage Site containing most of the overwintering sites of the eastern population of the monarch butterfly, serving to protect the butterfly species and its habitat.
+
+## Nahanni National Park Reserve (`whnahanni`)
+
+**Story** (43 words): Nahanni National Park Reserve is located in the Northwest Territories, Canada, protecting a portion of the Mackenzie Mountains Natural Region. The park features the South Nahanni River, which flows through four deep canyons, and includes Virginia Falls, where the river plunges 90 m.
+
+**Why it matters** (23 words): The park provides appropriate year-round or seasonal habitat for ten special-concern, threatened, or endangered species, including the grizzly bear, woodland caribou, and wolverine.
+
+## Ngorongoro Conservation Area (`whngorongoro`)
+
+**Story** (44 words): Ngorongoro Conservation Area is a protected area and a UNESCO World Heritage Site located in northeastern Tanzania. The area is named after Ngorongoro Crater, a large volcanic caldera within the area. Various hominid species have occupied the area for at least 1.75 million years.
+
+**Why it matters** (28 words): The western portion of the park abuts the Serengeti National Park, and the area comprising the two locations is home to the Great Migration of millions of animals.
+
 ## Fernando de Noronha Archipelago (`whnoronha`)
 
 **Story** (43 words): Fernando de Noronha is an archipelago of 21 islands and islets extending over 26 square kilometres in the Atlantic Ocean, part of the state of Pernambuco, Brazil. Established in 1988, 70% of its area is a national marine park featuring volcanic rock formations.
@@ -65,28 +89,4 @@
 **Story** (36 words): The Tasmanian Wilderness World Heritage Area is located in Tasmania, Australia. Covering 15,800 km2, it is one of the largest conservation areas in Australia and one of the last expanses of temperate wilderness in the world.
 
 **Why it matters** (22 words): It is home to unique fauna like the Tasmanian devil and includes extensive temperate rainforests, supporting high plant diversity and ancient species.
-
-## Tikal National Park (`whtikal`)
-
-**Story** (48 words): Tikal National Park covers 570 square kilometers of tropical forests, savannas, and wetlands in northern Guatemala. Established in 1955 as Guatemala's first protected area, it features ancient Mayan ruins alongside trees like the gigantic kapok tree. Animals such as Geoffroy's spider monkeys, toucans, and ocellated turkeys live there.
-
-**Why it matters** (32 words): The park is part of the Maya Biosphere Reserve, which protects the largest area of American tropical forest remaining north of the Amazon. It shelters wildlife populations including jaguars, ocelots, and pumas.
-
-## Torres del Paine National Park (`whtorres`)
-
-**Story** (45 words): Torres del Paine National Park is a national park encompassing mountains, glaciers, lakes, and rivers in southern Chilean Patagonia. Established as a national park in 1959, it features the Cordillera del Paine group of mountains and granite peaks that rise 2,500 metres above sea level.
-
-**Why it matters** (26 words): The park lies in a transition area between the Magellanic subpolar forests and the Patagonian Steppes. It is designated as a World Biosphere Reserve by UNESCO.
-
-## Ujung Kulon National Park (`whujungkulon`)
-
-**Story** (47 words): Ujung Kulon National Park covers an area of 1,056.95 square kilometers at the westernmost tip of Java, Indonesia. It encompasses the Ujung Kulon peninsula, surrounding islands, and the Gunung Honje mountain range. The park houses a lowland rainforest ecosystem and provides a home for the Javan rhinoceros.
-
-**Why it matters** (32 words): It is the last known refuge for the critically endangered Javan rhinoceros and has been declared a UNESCO World Heritage Site for containing the largest remaining area of lowland rainforests in Java.
-
-## Eduardo Avaroa Andean Fauna National Reserve (`whuyuni`)
-
-**Story** (33 words): Eduardo Avaroa Andean Fauna National Reserve covers 714,745 hectares of southwestern Bolivia, featuring mountainous, desert-like landscapes and high-altitude lakes. Established in December 1973, it is home to vicuñas, pumas, and three flamingo species.
-
-**Why it matters** (28 words): The reserve protects an extreme environment and species adapted to high altitudes, serving as an important habitat for birds and part of the larger Los Lípez Ramsar site.
 

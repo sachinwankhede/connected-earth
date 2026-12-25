@@ -1,6 +1,6 @@
 {
- "story": "Bosque del Apache National Wildlife Refuge is located in southern New Mexico and was founded in 1939. It is a favorite spot to observe sandhill cranes, which spend the fall and winter in the area. The reserve is open year-round and provides safe harbor for its varied wildlife.",
- "matters": "It hosts rare bird species including the southwestern subspecies of the willow flycatcher and the western distinct population segment of the yellow-billed cuckoo, and it is home to the last known population of the New Mexico meadow jumping mouse along the Rio Grande.",
+ "story": "Bosque del Apache National Wildlife Refuge is located in southern New Mexico and was founded in 1939. It comprises about 3,800 acres of Rio Grande floodplain, 9,100 acres of seasonal wetlands, and thousands of acres of arid grasslands, foothills, and wilderness. The refuge is a favorite spot to observe sandhill cranes, geese, and many other bird species.",
+ "matters": "The refuge is home to rare bird species listed under the U.S. Endangered Species Act, including the southwestern subspecies of the willow flycatcher and the western distinct population segment of the yellow-billed cuckoo. It also hosts the last known population of the New Mexico meadow jumping mouse along the Rio Grande.",
  "article": "Bosque del Apache National Wildlife Refuge",
  "id": "usbosquedelapachenationa",
  "name": "Bosque Del Apache National Wildlife Refuge",
@@ -8,8 +8,8 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 3438,
-  "candidatesTokenCount": 119,
-  "totalTokenCount": 3557,
+  "candidatesTokenCount": 160,
+  "totalTokenCount": 3598,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -18,6 +18,6 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T22:51:15+00:00",
- "rejected": "matters has 43 words (limit 40)"
+ "at": "2026-12-24T23:57:52+00:00",
+ "rejected": "matters has 51 words (limit 40)"
 }

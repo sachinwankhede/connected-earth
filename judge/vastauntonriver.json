@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate to the source material and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Staunton River State Park is an International Dark Sky Park in Virginia. Opening in 1936, it covers 1,776 acres along the Staunton River. Much of its original beauty and rural setting still exist today.",
+ "matters": "The park provides a natural home and habitat for various native plants and animals such as the white-tailed deer, eastern bluebird, and smooth purple-coneflower.",
+ "id": "vastauntonriver",
+ "name": "Staunton River State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3302,
+  "candidatesTokenCount": 41,
+  "totalTokenCount": 3343,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3302
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T00:04:02+00:00"
+}

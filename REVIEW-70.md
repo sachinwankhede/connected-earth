@@ -1,5 +1,11 @@
 # REVIEW-70.md
 
+## Superior National Forest (`ussuperiornationalforest`)
+
+**Story** (43 words): The Superior National Forest covers over 3,900,000 acres of woods and waters in northeastern Minnesota, between the Canada–United States border and Lake Superior. It is managed by the United States Forest Service and features thousands of lakes and rivers shaped by ancient glaciers.
+
+**Why it matters** (38 words): Northern Minnesota has the largest population of gray wolves in the lower 48 states, with approximately 300 to 400 wolves within the boundaries of this forest. It also contains a mixed conifer-hardwood forest known as the North Woods.
+
 ## Talladega National Forest (`ustalladeganationalfores`)
 
 **Story** (47 words): The Talladega National Forest is located in the U.S. state of Alabama and covers 392,567 acres at the southern edge of the Appalachian Mountains. Pine forest regrowth now hosts a diverse ecosystem, and the tiny Cheaha Wilderness preserves a portion of this natural wealth on Talladega Mountain.
@@ -83,10 +89,4 @@
 **Story** (57 words): The Whiskeytown–Shasta–Trinity National Recreation Area is located in northern California and was authorized in 1965 by the United States Congress. It spans a total of 246,087 acres and is divided into the Shasta, Trinity, and Whiskeytown Units, which encompass large reservoirs and surrounding natural features. Plant communities include riparian areas, chaparral, grasslands, woodlands, and mixed evergreen forests.
 
 **Why it matters** (30 words): The recreation area offers wildlife viewing opportunities that include over sixty pairs of osprey, thirty pairs of nesting bald eagles, resident and migrating birds, and populations of deer and bears.
-
-## White River National Forest (`uswhiterivernationalfore`)
-
-**Story** (39 words): White River National Forest is a National Forest in northwest Colorado. It contains 2,285,970 acres and is named after the White River that passes through its northern section. It is the most visited National Forest in the United States.
-
-**Why it matters** (27 words): The forest provides significant habitat for deer, elk, mountain sheep, mountain goat, bear, mountain lion, bobcat, lynx, moose, raptors, waterfowl, trout and many other species of wildlife.
 

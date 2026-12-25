@@ -1,5 +1,17 @@
 # REVIEW-76.md
 
+## Fort Flagler State Park (`wafortflagler`)
+
+**Story** (49 words): Fort Flagler State Park occupies 1,451 acres at the northern end of Marrowstone Island in Washington. Established in 1897 as a Coast Artillery fort, it once guarded Admiralty Inlet alongside Fort Worden and Fort Casey. Today, the public recreation area features hiking and biking trails, campsites, and historical buildings.
+
+**Why it matters** (29 words): The fort was part of a military strategy where three fortresses created a triangle of fire with huge guns to guard Admiralty Inlet, the nautical entrance to Puget Sound.
+
+## Lake Easton State Park (`walakeeaston`)
+
+**Story** (32 words): Lake Easton State Park is a 697-acre Washington public recreation area in Kittitas County. The state park sits in the eastern foothills of the Cascade Range and has shoreline on Lake Easton.
+
+**Why it matters** (22 words): The park provides habitat for wildlife viewing, featuring species such as the American black bear, Snowshoe hare, and various birds and plants.
+
 ## Leadbetter Point State Park (`waleadbetterpoint`)
 
 **Story** (36 words): Leadbetter Point State Park is a nature preserve and public recreation area located sixteen miles north of Long Beach, Washington. It is bounded by the Pacific Ocean to the west and Willapa Bay to the east.
@@ -77,16 +89,4 @@
 **Story** (55 words): Corcovado National Park is located on the Osa Peninsula in southwestern Costa Rica. Established on October 24, 1975, it covers an area of 424 square kilometres and is the largest park in the country. It features the largest primary forest on the American Pacific coastline and is home to Baird's tapir, jaguars, and scarlet macaws.
 
 **Why it matters** (34 words): The park is part of the Osa Conservation Area and houses 2.5% of the world's biodiversity. It preserves a vital lowland tropical forest and supports endangered species such as the Central American squirrel monkey.
-
-## Darién National Park (`whdarien`)
-
-**Story** (41 words): Darién National Park is a World Heritage Site in Panama covering 5,790 square kilometers. It acts as a natural bridge spanning North and South America and features rocky coastlines, mangroves, swamps, and tropical forests. Two native tribes dwell inside the park.
-
-**Why it matters** (30 words): The park is rich in biodiversity and contains numerous threatened species. It is a protected area inhabited by humans and is adjacent to the Los Katíos National Park in Colombia.
-
-## Durmitor National Park (`whdurmitor`)
-
-**Story** (33 words): Durmitor National Park is located in northwestern Montenegro and covers an area of 390 square kilometers. Founded in 1952, it includes the massif of Durmitor and features 18 glacial lakes nicknamed mountain eyes.
-
-**Why it matters** (23 words): Durmitor National Park is the largest protected area in Montenegro and was inscribed on the list of UNESCO World Heritage Sites in 1980.
 

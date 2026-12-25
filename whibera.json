@@ -1,0 +1,22 @@
+{
+ "story": "The Iberá Wetlands are a mix of swamps, bogs, stagnant lakes, lagoons, natural slough, and courses of water in the province of Corrientes, Argentina. With a total area of 15,000–20,000 km2, it is one of the most important freshwater reservoirs in South America and home to a wide variety of fauna.",
+ "matters": "It is a crucial conservation area that shelters a wide variety of fauna, including the vulnerable marsh deer, and has been the focus of rewilding initiatives to reintroduce native animals like the jaguar.",
+ "article": "Iberá Wetlands",
+ "id": "whibera",
+ "name": "Esteros del Iberá",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4303,
+  "candidatesTokenCount": 134,
+  "totalTokenCount": 4437,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4303
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T00:00:48+00:00"
+}

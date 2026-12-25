@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The Superior National Forest covers over 3,900,000 acres of woods and waters in northeastern Minnesota, between the Canada–United States border and Lake Superior. It is managed by the United States Forest Service and features thousands of lakes and rivers shaped by ancient glaciers.",
+ "matters": "Northern Minnesota has the largest population of gray wolves in the lower 48 states, with approximately 300 to 400 wolves within the boundaries of this forest. It also contains a mixed conifer-hardwood forest known as the North Woods.",
+ "id": "ussuperiornationalforest",
+ "name": "Superior National Forest",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3048,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3093,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3048
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T00:02:39+00:00"
+}

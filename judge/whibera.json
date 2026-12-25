@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source material and are written in a tone appropriate for a children's nature atlas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The Iberá Wetlands are a mix of swamps, bogs, stagnant lakes, lagoons, natural slough, and courses of water in the province of Corrientes, Argentina. With a total area of 15,000–20,000 km2, it is one of the most important freshwater reservoirs in South America and home to a wide variety of fauna.",
+ "matters": "It is a crucial conservation area that shelters a wide variety of fauna, including the vulnerable marsh deer, and has been the focus of rewilding initiatives to reintroduce native animals like the jaguar.",
+ "id": "whibera",
+ "name": "Esteros del Iberá",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4292,
+  "candidatesTokenCount": 50,
+  "totalTokenCount": 4342,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4292
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T00:04:35+00:00"
+}

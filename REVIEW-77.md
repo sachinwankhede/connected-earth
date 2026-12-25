@@ -1,5 +1,17 @@
 # REVIEW-77.md
 
+## Darién National Park (`whdarien`)
+
+**Story** (41 words): Darién National Park is a World Heritage Site in Panama covering 5,790 square kilometers. It acts as a natural bridge spanning North and South America and features rocky coastlines, mangroves, swamps, and tropical forests. Two native tribes dwell inside the park.
+
+**Why it matters** (30 words): The park is rich in biodiversity and contains numerous threatened species. It is a protected area inhabited by humans and is adjacent to the Los Katíos National Park in Colombia.
+
+## Durmitor National Park (`whdurmitor`)
+
+**Story** (33 words): Durmitor National Park is located in northwestern Montenegro and covers an area of 390 square kilometers. Founded in 1952, it includes the massif of Durmitor and features 18 glacial lakes nicknamed mountain eyes.
+
+**Why it matters** (23 words): Durmitor National Park is the largest protected area in Montenegro and was inscribed on the list of UNESCO World Heritage Sites in 1980.
+
 ## Etosha National Park (`whetosha`)
 
 **Story** (38 words): Etosha National Park is a national park in northwestern Namibia. It spans an area of 22,270 km2 and was named after the large Etosha pan. The area is home to hundreds of species of mammals, birds and reptiles.
@@ -23,6 +35,12 @@
 **Story** (51 words): Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site is located in British Columbia, Canada. It protects an archipelago of 138 islands, covering nearly 5,000 square kilometres from mountain top to ocean depth. The landscapes vary from deep fjords to rugged mountains and coastal temperate rainforest.
 
 **Why it matters** (38 words): The marine reserve is a primary feeding habitat of the North Pacific population of the humpback whale. It is also home to the Haida Gwaii black bear, a keystone species that transports salmon remains into the surrounding forests.
+
+## Esteros del Iberá (`whibera`)
+
+**Story** (51 words): The Iberá Wetlands are a mix of swamps, bogs, stagnant lakes, lagoons, natural slough, and courses of water in the province of Corrientes, Argentina. With a total area of 15,000–20,000 km2, it is one of the most important freshwater reservoirs in South America and home to a wide variety of fauna.
+
+**Why it matters** (33 words): It is a crucial conservation area that shelters a wide variety of fauna, including the vulnerable marsh deer, and has been the focus of rewilding initiatives to reintroduce native animals like the jaguar.
 
 ## Iguazú National Park (`whiguazu`)
 
@@ -71,22 +89,4 @@
 **Story** (53 words): Mana Pools National Park is a 2,196-square-kilometre wildlife conservation area and national park in northern Zimbabwe. It is a region of the lower Zambezi where the floodplain turns into a broad expanse of lakes after each rainy season. As the lakes dry up, the region attracts many large animals in search of water.
 
 **Why it matters** (39 words): It has the country's biggest concentration of hippopotami and crocodiles and large dry season mammal populations of the zebra, elephant and Cape buffalo. The area is also home to threatened species including the lion, cheetah, and Cape wild dog.
-
-## Manú National Park (`whmanu`)
-
-**Story** (43 words): Manú National Park is a national park and biosphere reserve located in the regions of Madre de Dios and Cusco in Peru. Established on 29 May 1973, it covers an area of 1,716,295.22 hectares. It protects lowland rainforests, cloud forests and Andean grasslands.
-
-**Why it matters** (29 words): It protects a diverse number of ecosystems and provides a home for native communities and native peoples living in voluntary isolation, including the Yora, Mashco-Piro, Matsiguenka, Harakmbut and Yine.
-
-## Monarch Butterfly Biosphere Reserve (`whmonarch`)
-
-**Story** (39 words): The Monarch Butterfly Biosphere Reserve is located in Mexico within the Trans-Mexican Volcanic Belt pine-oak forests ecoregion, on the border of Michoacan and State of Mexico. Millions of butterflies arrive in the reserve annually to inhabit oyamel fir forests.
-
-**Why it matters** (30 words): The reserve is a World Heritage Site containing most of the overwintering sites of the eastern population of the monarch butterfly, serving to protect the butterfly species and its habitat.
-
-## Nahanni National Park Reserve (`whnahanni`)
-
-**Story** (43 words): Nahanni National Park Reserve is located in the Northwest Territories, Canada, protecting a portion of the Mackenzie Mountains Natural Region. The park features the South Nahanni River, which flows through four deep canyons, and includes Virginia Falls, where the river plunges 90 m.
-
-**Why it matters** (23 words): The park provides appropriate year-round or seasonal habitat for ten special-concern, threatened, or endangered species, including the grizzly bear, woodland caribou, and wolverine.
 

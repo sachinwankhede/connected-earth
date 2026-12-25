@@ -34,7 +34,7 @@
 
 **Story** (43 words): Harriman State Park is a state park located in Rockland and Orange counties in the U.S. state of New York. Covering 48,556 acres, it is the state's second largest state park and features 31 lakes, multiple streams, and over 200 miles of trails.
 
-**Why it matters** (24 words): The park lies within the Northeastern coastal forests ecoregion and connects to contiguous protected areas including Bear Mountain State Park and Sterling Forest reserve.
+**Why it matters** (25 words): The park lies within the Northeastern coastal forests ecoregion and connects with other protected lands such as Bear Mountain State Park and Sterling Forest reserve.
 
 ## Heckscher State Park (`nyheckscher`)
 

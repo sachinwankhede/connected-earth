@@ -1,10 +1,22 @@
 # REVIEW-74.md
 
+## Sky Meadows State Park (`vaskymeadows`)
+
+**Story** (39 words): Sky Meadows State Park is a 1,862-acre park in the Virginia state park system. Located in extreme northwest Fauquier County, Virginia in the Blue Ridge Mountains, it features preserved woodland, meadow, and swamp, as well as the Appalachian Trail.
+
+**Why it matters** (26 words): With a combination of meadows, grazed fields, forest, scrub, and streams, it has a wide variety of ecological zones and is a year-round bird watching site.
+
 ## Smith Mountain Lake State Park (`vasmithmountainlak`)
 
 **Story** (33 words): Smith Mountain Lake State Park is a state park along the shores of Smith Mountain Lake in Bedford County, Virginia near Huddleston. It covers 1,148 acres and opened to the public in 1983.
 
 **Why it matters** (25 words): Primarily a recreational area, it offers water-related activities, camping, picnicking, and hiking facilities, along with interpretive ecological activities at its Visitor Center and Discovery Center.
+
+## Staunton River State Park (`vastauntonriver`)
+
+**Story** (34 words): Staunton River State Park is an International Dark Sky Park in Virginia. Opening in 1936, it covers 1,776 acres along the Staunton River. Much of its original beauty and rural setting still exist today.
+
+**Why it matters** (24 words): The park provides a natural home and habitat for various native plants and animals such as the white-tailed deer, eastern bluebird, and smooth purple-coneflower.
 
 ## Westmoreland State Park (`vawestmoreland`)
 
@@ -77,16 +89,4 @@
 **Story** (36 words): Green River Reservoir State Park is an undeveloped 5,500-acre state park located in the towns of Hyde Park and Eden, Vermont. It features 27 remote campsites around the reservoir that can be reached only by boat.
 
 **Why it matters** (22 words): The park allows only low-impact recreational use on and around the reservoir. Activities include wildlife watching, camping, swimming, boating, fishing, and picnicking.
-
-## Hazen's Notch State Park (`vthazensnotch`)
-
-**Story** (37 words): Hazen's Notch State Park is a 307-acre state park located in the town of Westfield, Vermont, United States. It features the height of land of Hazen's Notch, a mountain pass in the northern Green Mountains of Vermont.
-
-**Why it matters** (30 words): The park includes the 273-acre Hazen's Notch Natural Area, which features cliffs of serpentine rock that support rare alpine and serpentine-adapted plant species, and where peregrine falcons have nested historically.
-
-## Jamaica State Park (`vtjamaica`)
-
-**Story** (45 words): Jamaica State Park is a 772-acre state park located on the shore of the West River in Vermont, United States. It features a nature center, the 211-acre Hamilton Falls Natural Area, and a section of the West River Trail leading up to Ball Mountain Dam.
-
-**Why it matters** (28 words): The park includes the 211-acre Hamilton Falls Natural Area where Cobb Brook has several waterfalls, including Hamilton Falls which drops 40 to 50 feet into a large pool.
 

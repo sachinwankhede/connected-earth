@@ -38,9 +38,9 @@
 
 ## Scofield State Park (`utscofield`)
 
-**Story** (30 words): Scofield State Park is located in Carbon County, Utah, in the United States. It is part of the Utah State Parks system and features Scofield Reservoir on the Price River.
+**Story** (40 words): Scofield State Park is located in Utah, USA. It features a 2,815-acre reservoir that sits at an elevation of 7,618 feet on the northern edge of the Wasatch Plateau. The park is a popular outdoor recreation and top fishery spot.
 
-**Why it matters** (23 words): The reservoir and its watershed are used for fishing, hunting, camping, and other recreations while providing water and flood protection for nearby communities.
+**Why it matters** (29 words): The reservoir serves as an important source of water for municipal and industrial sources, provides flood protection, and acts as a popular recreation and fishing area for nearby communities.
 
 ## Snow Canyon State Park (`utsnowcanyon`)
 
@@ -50,9 +50,15 @@
 
 ## Starvation State Park (`utstarvation`)
 
-**Story** (37 words): Fred Hayes State Park at Starvation is a state park in Duchesne County, Utah, United States, featuring the Starvation Reservoir. Established in 1972, the park features a scenic high-desert landscape and is popular for fishing and boating.
+**Story** (48 words): Fred Hayes State Park at Starvation is a state park in Duchesne County, Utah, United States, featuring the Starvation Reservoir. Established in 1972, it is known for its scenic high-desert landscape and diverse fishery. Animals such as the North American beaver and Gray fox live in the area.
 
 **Why it matters** (23 words): The reservoir is fed by the Strawberry River in the Uinta Basin, and is part of the Central Utah Project – Bonneville Unit.
+
+## Wasatch Mountain State Park (`utwasatchmountain`)
+
+**Story** (52 words): Wasatch Mountain State Park is a state park of Utah, United States, in the northern part of the state within the Wasatch Back area. Established in 1961, the park consists of 21,592 acres and sits at an elevation of 5,900 feet. Wildlife in the park includes deer, elk, wild turkeys, and moose.
+
+**Why it matters** (22 words): The park is named for the Wasatch Mountains and shares a short border with Deer Creek State Park on its southern part.
 
 ## Willard Bay State Park (`utwillardbay`)
 
@@ -83,10 +89,4 @@
 **Story** (39 words): Chippokes Plantation State Park is a Virginia state park located in rural Surry County on the south side of the James River. Having passed its 400th anniversary, it is one of the oldest continuously farmed properties in North America.
 
 **Why it matters** (25 words): This park is part of the Captain John Smith Chesapeake National Historic Trail and includes a riverfront exhibiting a large amount of marine fossil deposits.
-
-## Douthat State Park (`vadouthat`)
-
-**Story** (59 words): Douthat State Park is a state park located in the Allegheny Mountains in Virginia. The park is 4,545 acres total with a 50-acre lake, making it the third-largest Virginia state park after Pocahontas State Park and Fairy Stone State Park. It is one of the six original Virginia state parks, built in the 1930s by the Civilian Conservation Corps.
-
-**Why it matters** (39 words): Wilson Creek flows down from the mountains and into Douthat Lake beside Lakeside Campground, and continues downstream of the dam's spillway. The area is home to wildlife such as the North American beaver, white-tailed deer, and American black bear.
 

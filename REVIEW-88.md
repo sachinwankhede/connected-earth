@@ -1,5 +1,35 @@
 # REVIEW-88.md
 
+## Al Reem Biosphere Reserve (`xqatar`)
+
+**Story** (44 words): Al Reem Biosphere Reserve covers 120,000 hectares of northwest Qatar. Established in 2005, this inhabited area includes semi-arid desert landscapes and is home to gazelles and Arabian oryx. Due to its dense vegetation, the reserve is of great importance for the people of Qatar.
+
+**Why it matters** (29 words): The reserve is part of the World Network of Biosphere Reserves in the Arab States and helps protect native desert wildlife such as the Arabian oryx and Arabian gazelle.
+
+## Nyungwe Forest National Park (`xrwanda`)
+
+**Story** (46 words): Nyungwe Forest National Park is located in southwestern Rwanda, covering approximately 1,019 square kilometres of rainforest, bamboo, grassland, swamps, and bogs. Established in 2004, it reaches a maximum altitude of 3,000 metres at Mount Bigugu. It is widely considered the best preserved montane rainforest in Africa.
+
+**Why it matters** (37 words): The park is a priority for conservation in Africa, containing 13 primate species and a high number of restricted-range species found only in the Albertine Rift montane forests ecoregion. It shelters colonies of chimpanzees and Angola colobus.
+
+## Farasan Islands Marine Reserve (`xsaudi`)
+
+**Story** (51 words): The Farasan Islands Marine Reserve spans 1050 km² in the southeastern Red Sea within Saudi Arabia, featuring nearly 200 coral islands and islets. It is home to the Arabian gazelle and hosts migratory birds in winter. Oceanic animals such as dugongs and sea turtles also live in the warm shallow sea.
+
+**Why it matters** (24 words): The reserve shelters vulnerable and endangered species like dugongs and green and hawksbill sea turtles, and protects the Arabian gazelle in its natural habitat.
+
+## Djoudj National Bird Sanctuary (`xsenegal`)
+
+**Story** (42 words): Djoudj National Bird Sanctuary lies on the southeast bank of the Senegal River in Senegal. Covering an area of 16,000 hectares, it is the world's 3rd largest ornithological reserve. It provides wetland habitats for large populations of pelicans, flamingos, crocodiles, and manatees.
+
+**Why it matters** (28 words): It is a World Heritage Site that serves as a very popular wintering site for migrating birds crossing the Sahara, including aquatic warblers and millions of other birds.
+
+## Đerdap National Park (`xserbia`)
+
+**Story** (34 words): Đerdap National Park stretches along the right bank of the Danube River in Serbia. Established in 1974, the forest park spans 63,786.5 hectares and features the long Đerdap gorge, mountainous terrain, caves, and springs.
+
+**Why it matters** (26 words): The heavily forested area is rich in animal life and provides a protected habitat for diverse plant species and rare wildlife such as the Eurasian lynx.
+
 ## Gola Rainforest National Park (`xsierra`)
 
 **Story** (31 words): Gola Rainforest National Park protects Sierra Leone's largest tract of rainforest, covering 71,070 ha in the east of the country. It is home to western chimpanzees, pygmy hippopotamuses, and forest elephants.
@@ -59,34 +89,4 @@
 **Story** (44 words): Tajik National Park is a national park and nature reserve in eastern Tajikistan that includes parts of the Pamir Mountains. Established in 1992 and expanded in 2001, the park covers 26,116.74 square kilometres. It features a mix of steppe, desert, grassland and alpine regions.
 
 **Why it matters** (24 words): Species known to live in the national park include the brown bear, snow leopard, wolves, markhor, Marco Polo sheep, brown-headed gulls and bar-headed geese.
-
-## Nino Konis Santana National Park (`xtimor`)
-
-**Story** (48 words): Nino Konis Santana National Park covers 1,236 square kilometres in Timor-Leste. Established on 15 August 2007, it is Timor-Leste's first national park and includes lowland, tropical, and monsoon forest as well as marine areas. The park is home to rare birds such as the critically endangered yellow-crested cockatoo.
-
-**Why it matters** (37 words): It links important bird areas and includes part of the Coral Triangle, an underwater area containing great diversity of coral and coral reef fish. The park protects both nature and culture as a single unit for conservation.
-
-## Fazao-Malfakassa National Park (`xtogo`)
-
-**Story** (51 words): Fazao-Malfakassa National Park is the largest of three national parks in Togo, situated between the Kara Region and Centrale Region. Established in 1975, the park was formed by the merger of two reserve forests created in 1951, namely Fazao and Malfakassa. The park features rocky hills, savanna woodland, and gallery forest.
-
-**Why it matters** (38 words): The park forms part of the border with Ghana and supports significant bird populations, earning designation as an Important Bird Area. It also serves as one of two sites in Togo for monitoring the illegal killing of elephants.
-
-## Caroni Swamp (`xtrinidad`)
-
-**Story** (52 words): The Caroni Swamp is a 12,000 acre swamp located on the west coast of the island of Trinidad in Trinidad and Tobago. It is the largest mangrove forest and the second largest wetland in the country. The swamp serves as a major home and the largest roosting place for the scarlet ibis.
-
-**Why it matters** (37 words): The Caroni Swamp is protected under the Ramsar Convention as a wetland of international importance. It supports a rich biodiversity of endangered species, provides food and protection, and acts as a nursery for marine and freshwater species.
-
-## Kaçkar Mountains National Park (`xturkey`)
-
-**Story** (28 words): Kaçkar Mountains National Park is located in Turkey. The area was declared a national park in 1994 and features steep rocky peaks, mountain plateaus, and numerous mountain lakes.
-
-**Why it matters** (22 words): The park boasts a wide variety of plants and wildlife such as wolves, bears, boars, feral goats, deer, jackals, and wild chickens.
-
-## Repetek Biosphere Reserve (`xturkmen`)
-
-**Story** (42 words): Repetek Biosphere State Reserve is a desert nature reserve in Turkmenistan, located in Lebap Province, East Karakum Desert. Established in 1928, it covers 346 km2 and features extensive ridged sand dunes. It is known for its desert monitor and black saxaul trees.
-
-**Why it matters** (28 words): The reserve supports the most complete assemblage of bird species typical of the sand desert of the Karakum. It also has an important population of the goitered gazelle.
 

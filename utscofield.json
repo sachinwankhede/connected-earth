@@ -1,22 +1,22 @@
 {
- "story": "Scofield State Park is located in Carbon County, Utah, in the United States. It is part of the Utah State Parks system and features Scofield Reservoir on the Price River.",
- "matters": "The reservoir and its watershed are used for fishing, hunting, camping, and other recreations while providing water and flood protection for nearby communities.",
- "article": "Scofield Reservoir",
+ "story": "Scofield State Park is located in Utah, USA. It features a 2,815-acre reservoir that sits at an elevation of 7,618 feet on the northern edge of the Wasatch Plateau. The park is a popular outdoor recreation and top fishery spot.",
+ "matters": "The reservoir serves as an important source of water for municipal and industrial sources, provides flood protection, and acts as a popular recreation and fishing area for nearby communities.",
+ "article": "Scofield State Park",
  "id": "utscofield",
  "name": "Scofield State Park",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 3952,
-  "candidatesTokenCount": 80,
-  "totalTokenCount": 4032,
+  "promptTokenCount": 4446,
+  "candidatesTokenCount": 100,
+  "totalTokenCount": 4546,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 3952
+    "tokenCount": 4446
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T22:54:38+00:00"
+ "at": "2026-12-24T23:55:25+00:00"
 }

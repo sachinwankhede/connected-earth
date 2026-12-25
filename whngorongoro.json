@@ -1,0 +1,22 @@
+{
+ "story": "Ngorongoro Conservation Area is a protected area and a UNESCO World Heritage Site located in northeastern Tanzania. The area is named after Ngorongoro Crater, a large volcanic caldera within the area. Various hominid species have occupied the area for at least 1.75 million years.",
+ "matters": "The western portion of the park abuts the Serengeti National Park, and the area comprising the two locations is home to the Great Migration of millions of animals.",
+ "article": "Ngorongoro Conservation Area",
+ "id": "whngorongoro",
+ "name": "Ngorongoro Conservation Area",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 7255,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 7361,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7255
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T00:01:04+00:00"
+}

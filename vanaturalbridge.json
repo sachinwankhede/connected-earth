@@ -1,21 +1,22 @@
 {
- "story": "Natural Bridge State Park is located in Virginia, USA. It is home to various species such as the white-tailed deer and the American black bear.",
- "matters": "White-tailed deer eat plants like large white trillium and northern white-cedar in this region.",
+ "story": "Natural Bridge is a geological formation in Rockbridge County, Virginia, United States. It comprises a natural arch with a span of 90 feet and a height of 215 feet, situated within a gorge carved by Cedar Creek.",
+ "matters": "The site includes the bridge and its surroundings managed as Natural Bridge State Park. It is designated as a Virginia Historic Landmark and a National Historic Landmark.",
+ "article": "Natural Bridge (Virginia)",
  "id": "vanaturalbridge",
  "name": "Natural Bridge State Park",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 2243,
-  "candidatesTokenCount": 68,
-  "totalTokenCount": 2311,
+  "promptTokenCount": 3718,
+  "candidatesTokenCount": 87,
+  "totalTokenCount": 3805,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 2243
+    "tokenCount": 3718
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-22T19:26:13+00:00"
+ "at": "2026-12-24T23:55:58+00:00"
 }

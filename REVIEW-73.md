@@ -1,5 +1,11 @@
 # REVIEW-73.md
 
+## Douthat State Park (`vadouthat`)
+
+**Story** (59 words): Douthat State Park is a state park located in the Allegheny Mountains in Virginia. The park is 4,545 acres total with a 50-acre lake, making it the third-largest Virginia state park after Pocahontas State Park and Fairy Stone State Park. It is one of the six original Virginia state parks, built in the 1930s by the Civilian Conservation Corps.
+
+**Why it matters** (39 words): Wilson Creek flows down from the mountains and into Douthat Lake beside Lakeside Campground, and continues downstream of the dam's spillway. The area is home to wildlife such as the North American beaver, white-tailed deer, and American black bear.
+
 ## Fairy Stone State Park (`vafairystone`)
 
 **Story** (38 words): Fairy Stone State Park is located in Patrick County, Virginia. It is 4,741 acres and is named for the cross-shaped fairy stones commonly found in the vicinity. Some of its features were built by the Civilian Conservation Corps.
@@ -50,9 +56,9 @@
 
 ## Natural Bridge State Park (`vanaturalbridge`)
 
-**Story** (25 words): Natural Bridge State Park is located in Virginia, USA. It is home to various species such as the white-tailed deer and the American black bear.
+**Story** (37 words): Natural Bridge is a geological formation in Rockbridge County, Virginia, United States. It comprises a natural arch with a span of 90 feet and a height of 215 feet, situated within a gorge carved by Cedar Creek.
 
-**Why it matters** (14 words): White-tailed deer eat plants like large white trillium and northern white-cedar in this region.
+**Why it matters** (27 words): The site includes the bridge and its surroundings managed as Natural Bridge State Park. It is designated as a Virginia Historic Landmark and a National Historic Landmark.
 
 ## New River Trail State Park (`vanewrivertrail`)
 
@@ -83,10 +89,4 @@
 **Story** (43 words): Seven Bends State Park is located in the U.S. state of Virginia, near the historic Seven Bends region of the North Fork Shenandoah River. Opening to the public in late 2019, it is Virginia's 41st state park and covers 1,066 acres of land.
 
 **Why it matters** (34 words): The park protects the natural resources of the river and surrounding landscape, while its eastern boundary is bounded by Powell Mountain in the Massanutten Mountain range and the George Washington and Jefferson National Forests.
-
-## Sky Meadows State Park (`vaskymeadows`)
-
-**Story** (39 words): Sky Meadows State Park is a 1,862-acre park in the Virginia state park system. Located in extreme northwest Fauquier County, Virginia in the Blue Ridge Mountains, it features preserved woodland, meadow, and swamp, as well as the Appalachian Trail.
-
-**Why it matters** (26 words): With a combination of meadows, grazed fields, forest, scrub, and streams, it has a wide variety of ecological zones and is a year-round bird watching site.
 

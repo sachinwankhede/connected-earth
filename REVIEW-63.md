@@ -1,5 +1,17 @@
 # REVIEW-63.md
 
+## Desoto National Wildlife Refuge (`usdesotonationalwildlife`)
+
+**Story** (48 words): Desoto National Wildlife Refuge is located along the banks of the Missouri River in Iowa and Nebraska. Created in 1958, the 8,362-acre refuge preserves an area that would have been otherwise lost to cultivation. Today, the refuge is home to around 30 mammal species and many bird species.
+
+**Why it matters** (27 words): The refuge is a major stopover on the Central Flyway bird migration route, where the population of migratory birds increases substantially in the spring and fall months.
+
+## Devils Tower National Monument (`usdevilstowernationalmon`)
+
+**Story** (43 words): Devils Tower National Monument is located in northeastern Wyoming, USA, and covers an area of 1,347 acres. Established in 1906, it was the first United States national monument. The massive igneous rock formation rises above the Belle Fourche River in the Black Hills.
+
+**Why it matters** (28 words): The monument protects a unique geological feature surrounded by sedimentary rocks and forests that serve as a habitat for various plants and animals like mule deer and pronghorn.
+
 ## Dinosaur National Monument (`usdinosaurnationalmonume`)
 
 **Story** (42 words): Dinosaur National Monument covers 210,844 acres in Colorado and Utah, encompassing the river canyons of the Green and Yampa. It was proclaimed a national monument in 1915 to protect its famous Dinosaur Quarry and contains over 800 paleontological sites with dinosaur fossils.
@@ -77,16 +89,4 @@
 **Story** (31 words): The Francis Marion National Forest is located north of Charleston, South Carolina, and covers 263,904 acres. It lies entirely within the Middle Atlantic coastal forests ecoregion and the Subtropical coniferous forest.
 
 **Why it matters** (19 words): The Forest Service administers wilderness areas, experimental forests, timber production, and protection and management of wildlife and the watershed.
-
-## Fredericksburg and Spot. National Military Park (`usfredericksburgandspotn`)
-
-**Story** (30 words): Fredericksburg and Spot. National Military Park is a forest located in Virginia, USA. It is home to plants and animals such as mountain laurel, white oak, and the northern cardinal.
-
-**Why it matters** (20 words): The park protects a forest ecosystem that supports various plant and animal species on the official checklist for the park.
-
-## Gateway Arch National Park (`usgatewayarchnationalpar`)
-
-**Story** (55 words): Gateway Arch National Park is a national park of the United States located in St. Louis, Missouri. It is the smallest national park in the United States at 91 acres, and it is maintained by the National Park Service. The park features the Gateway Arch, the Old Courthouse, and the museum at the Gateway Arch.
-
-**Why it matters** (36 words): The park commemorates the Louisiana Purchase and the subsequent westward movement of American explorers and pioneers, the first civil government west of the Mississippi River, and the debate over slavery raised by the Dred Scott case.
 

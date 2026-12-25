@@ -1,5 +1,17 @@
 # REVIEW-64.md
 
+## Fredericksburg and Spot. National Military Park (`usfredericksburgandspotn`)
+
+**Story** (30 words): Fredericksburg and Spot. National Military Park is a forest located in Virginia, USA. It is home to plants and animals such as mountain laurel, white oak, and the northern cardinal.
+
+**Why it matters** (20 words): The park protects a forest ecosystem that supports various plant and animal species on the official checklist for the park.
+
+## Gateway Arch National Park (`usgatewayarchnationalpar`)
+
+**Story** (55 words): Gateway Arch National Park is a national park of the United States located in St. Louis, Missouri. It is the smallest national park in the United States at 91 acres, and it is maintained by the National Park Service. The park features the Gateway Arch, the Old Courthouse, and the museum at the Gateway Arch.
+
+**Why it matters** (36 words): The park commemorates the Louisiana Purchase and the subsequent westward movement of American explorers and pioneers, the first civil government west of the Mississippi River, and the debate over slavery raised by the Dred Scott case.
+
 ## Gateway National Recreation Area (`usgatewaynationalrecreat`)
 
 **Story** (41 words): Gateway National Recreation Area is a 26,607-acre national recreation area located in New York City and Monmouth County, New Jersey. Created in 1972, it provides recreational opportunities like ocean swimming, bird watching, boating, hiking, and camping in a dense urban environment.
@@ -60,12 +72,6 @@
 
 **Why it matters** (36 words): The forest has over 100 miles of shoreline and both units have shoreline on both Lake Superior and Lake Michigan. The east unit also has shoreline on Lake Huron and includes Round Island and its lighthouse.
 
-## Hoosier National Forest (`ushoosiernationalforest`)
-
-**Story** (43 words): Hoosier National Forest is a property managed by the United States Forest Service in the hills of Southern Indiana, covering a total area of 204,303 acres. Much of the forest is over karst, which is responsible for the many caves in southern Indiana.
-
-**Why it matters** (27 words): It includes the Charles C. Deam Wilderness Area, the only recognized wilderness area left in Indiana, where mules and horses must be used to maintain hiking trails.
-
 ## Horicon National Wildlife Refuge (`ushoriconnationalwildlif`)
 
 **Story** (52 words): Horicon National Wildlife Refuge is located in Wisconsin, USA, and covers the northern two-thirds of Horicon Marsh. It spans approximately 21,400 acres, or 87 square kilometers, and is managed by the U.S. Fish and Wildlife Service. The refuge provides a habitat for ducks, pelicans, great blue herons, and millions of migrating waterfowl.
@@ -83,10 +89,4 @@
 **Story** (37 words): J. Clark Salyer National Wildlife Refuge is located along the Souris River in north-central North Dakota. Designated in 1935 as the Lower Souris National Wildlife Refuge, it covers 58,693 acres and extends southward for approximately 45 miles.
 
 **Why it matters** (23 words): The refuge features an extremely flat topography with a high density of temporary wetlands in an area that was once Glacial Lake Souris.
-
-## Jefferson National Forest (`usjeffersonnationalfores`)
-
-**Story** (45 words): Jefferson National Forest was formed on April 21, 1936, in Virginia, West Virginia, Kentucky, and Tennessee. It was combined with another forest into an administrative entity covering land in the Appalachian Mountains. Animals such as the black bear, bobcat, and white-tailed deer inhabit the forests.
-
-**Why it matters** (28 words): The forests contain approximately 230,000 acres of old-growth forests representing all of the major forest communities found within them. The mountainous terrain supports over 50 species of trees.
 

@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1248 passed, 91 flagged. Read only these; the judge flags or passes and never edits.
+1255 passed, 89 flagged. Read only these; the judge flags or passes and never edits.
 
 ## De Gray State Park (`ardegray`)
 
@@ -572,6 +572,16 @@ Story: Fort Pillow State Historic Park is located in western Tennessee in Lauder
 
 Why: The earthworks are preserved for their historic and archaeological significance and were added to the National Register of Historic Places in 1973 before being designated as a National Historic Landmark in 1974.
 
+## Natchez Trace State Park (`tnnatcheztrace`)
+
+Problems: The text claims the park covers more than 48,000 acres, but the source text states the park is 10,154 acres.
+
+Judge: The acreage figure provided in the story contradicts the specific park size mentioned in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Natchez Trace State Park is a state park located in western Tennessee, in the United States. It covers more than 48,000 acres and was built during the New Deal on land bought from residents who could no longer farm due to erosion. The park features woodlands, four lakes, and several wilderness trails.
+
+Why: The park was named for the historic Natchez Trace woodland path, an important wilderness trail during the late 18th and early 19th centuries. A western spur of the trace ran through part of the modern-day park.
+
 ## Pickett (`tnpickett`)
 
 Problems: Pickett is located in Tennessee, USA.
@@ -612,16 +622,6 @@ Story: The George Washington Memorial Parkway is a 25-mile-long limited-access p
 
 Why: The parkway connects to the Potomac Palisades and serves as an extension of the District of Columbia park system, protecting natural and historic areas along the river.
 
-## Hoosier National Forest (`ushoosiernationalforest`)
-
-Problems: The text states that in the Charles C. Deam Wilderness Area, 'mules and horses must be used to maintain hiking trails'.
-
-Judge: The source text says that no motorized vehicles are allowed in the wilderness area, which necessitates the use of mules and horses for maintenance, but the phrasing in the text incorrectly implies that mules and horses are a mandatory requirement for all trail maintenance activities rather than a consequence of the vehicle restriction. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Hoosier National Forest is a property managed by the United States Forest Service in the hills of Southern Indiana, covering a total area of 204,303 acres. Much of the forest is over karst, which is responsible for the many caves in southern Indiana.
-
-Why: It includes the Charles C. Deam Wilderness Area, the only recognized wilderness area left in Indiana, where mules and horses must be used to maintain hiking trails.
-
 ## Mojave National Preserve (`usmojavenationalpreserve`)
 
 Problems: says the preserve is in California and Nevada; the article says San Bernardino County, California (spot check, PR 2247)
@@ -652,16 +652,6 @@ Story: San Bernardino National Forest is a United States national forest in Sout
 
 Why: The reserve was created for the protection of watersheds and water resources. It contains an estimated 87,400 acres of old growth.
 
-## Sonny Bono Salton Sea National Wildlife Refuge (`ussonnybonosaltonseanati`)
-
-Problems: Established in 1930, the refuge has expanded to 37,900 acres today
-
-Judge: The source text states that 32,766 acres were set aside in 1930, not 37,900 acres. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: The Sonny Bono Salton Sea National Wildlife Refuge is located in the Imperial Valley of California, 40 miles north of the Mexican border. Established in 1930, the refuge has expanded to 37,900 acres today and provides sanctuary for hundreds of birds and wetland species.
-
-Why: Situated at the southern end of the Salton Sea, the refuge protects one of the most important nesting sites and stopovers along the Pacific Flyway.
-
 ## Jordan River OHV/ Modelport State Park (`utjordanriverohvmo`)
 
 Problems: The Red fox preys on the North American beaver.
@@ -671,26 +661,6 @@ Judge: While the source data shows a record of a Red fox eating a North American
 Story: Jordan River OHV/ Modelport State Park is located in Utah, USA. It is home to many species such as the North American beaver, Mallard, and Red fox.
 
 Why: The park shelters various animals and plants that interact within the local ecosystem, including the Red fox which preys on the Mallard and North American beaver.
-
-## Scofield State Park (`utscofield`)
-
-Problems: The text mentions 'Red deer' as a species in the park, but the source text lists 'Red deer' (Cervus elaphus) which is not native to Utah and likely an error in the source data or its interpretation.
-
-Judge: The inclusion of Red deer (Cervus elaphus) is biologically inaccurate for a park in Utah, as this species is not native to the region, making the text confusing and factually incorrect regarding the park's wildlife. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Scofield State Park is located in Carbon County, Utah, in the United States. It is part of the Utah State Parks system and features Scofield Reservoir on the Price River.
-
-Why: The reservoir and its watershed are used for fishing, hunting, camping, and other recreations while providing water and flood protection for nearby communities.
-
-## Starvation State Park (`utstarvation`)
-
-Problems: The STORY text refers to the park as 'Starvation State Park' while the source text states it was renamed to 'Fred Hayes State Park at Starvation' in 2019.
-
-Judge: The name used in the STORY is outdated according to the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Fred Hayes State Park at Starvation is a state park in Duchesne County, Utah, United States, featuring the Starvation Reservoir. Established in 1972, the park features a scenic high-desert landscape and is popular for fishing and boating.
-
-Why: The reservoir is fed by the Strawberry River in the Uinta Basin, and is part of the Central Utah Project – Bonneville Unit.
 
 ## Button Bay State Park (`vtbuttonbay`)
 
@@ -711,6 +681,16 @@ Judge: The Laponian Area is a larger UNESCO World Heritage site that includes Sa
 Story: Sarek National Park is located in the Jokkmokk Municipality, Lapland in northern Sweden, and was established in 1909. The park covers an area of 1,977 square kilometres and is among the oldest national parks in Europe. It is the most mountainous region in Sweden, featuring about 100 glaciers and six peaks over 2,000 metres.
 
 Why: The park is adjacent to Padjelanta and Stora Sjöfallet national parks, forming a combined protected area of approximately 5,500 square kilometres. It also provides a remote alpine habitat for various arctic and mountain species such as reindeer and wolverines.
+
+## Ngorongoro Conservation Area (`whngorongoro`)
+
+Problems: The text claims the area is home to the Great Migration of millions of animals, but the source text states the Great Migration comprises the NCA, SNP, and Kenya's Maasai Mara game reserve.
+
+Judge: The text incorrectly attributes the Great Migration solely to the Ngorongoro Conservation Area and Serengeti National Park, omitting the Maasai Mara which the source text explicitly includes as part of the area comprising the migration. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Ngorongoro Conservation Area is a protected area and a UNESCO World Heritage Site located in northeastern Tanzania. The area is named after Ngorongoro Crater, a large volcanic caldera within the area. Various hominid species have occupied the area for at least 1.75 million years.
+
+Why: The western portion of the park abuts the Serengeti National Park, and the area comprising the two locations is home to the Great Migration of millions of animals.
 
 ## Pyrénées - Mont Perdu (`whpyrenees`)
 

@@ -1,5 +1,11 @@
 # REVIEW-69.md
 
+## San Luis National Wildlife Refuge (`ussanluisnationalwildlif`)
+
+**Story** (53 words): The San Luis National Wildlife Refuge is located in the San Joaquin Valley of Central California. It is one of the remnants of wintering grounds for migratory waterfowl on the Pacific Flyway, featuring tree-lined channels, oxbows, wetlands, and native grasslands. Thousands of mallard, pintail, green-winged teal, and ring-necked ducks flock into the refuge.
+
+**Why it matters** (40 words): The refuge holds a herd of reintroduced endangered tule elk, which is the smallest subspecies of all American elks. It also contains the most extensive network of native grasslands, shrubs, and vernal pools that still remain within the Central Valley.
+
 ## Santa Monica Mountains National Recreation Area (`ussantamonicamountainsna`)
 
 **Story** (33 words): The Santa Monica Mountains National Recreation Area is located primarily in Southern California's Santa Monica Mountains in California, USA. It is the largest urban national park in the world and contains 153,075 acres.
@@ -71,12 +77,6 @@
 **Story** (46 words): Sleeping Bear Dunes National Lakeshore is located in the northwestern Lower Peninsula of Michigan, within Benzie and Leelanau counties. The park preserves 71,199 acres along a 35-mile stretch of Lake Michigan's eastern coastline. It is known for its dune formations, forests, beaches, and ancient glacial phenomena.
 
 **Why it matters** (31 words): The landscape was formed approximately 10,000 to 14,000 years ago during the Wisconsin glaciation. A section of the park was named the Sleeping Bear Dunes Wilderness by the United States Congress.
-
-## Sonny Bono Salton Sea National Wildlife Refuge (`ussonnybonosaltonseanati`)
-
-**Story** (44 words): The Sonny Bono Salton Sea National Wildlife Refuge is located in the Imperial Valley of California, 40 miles north of the Mexican border. Established in 1930, the refuge has expanded to 37,900 acres today and provides sanctuary for hundreds of birds and wetland species.
-
-**Why it matters** (25 words): Situated at the southern end of the Salton Sea, the refuge protects one of the most important nesting sites and stopovers along the Pacific Flyway.
 
 ## Stillwater National Wildlife Refuge (`usstillwaternationalwild`)
 

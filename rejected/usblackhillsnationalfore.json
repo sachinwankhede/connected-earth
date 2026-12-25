@@ -1,6 +1,6 @@
 {
- "story": "Black Hills National Forest is located in southwestern South Dakota and northeastern Wyoming, United States. The forest has an area of over 1.25 million acres and encompasses three distinct mountain ranges: the Black Hills, the Elk Mountains, and the Bear Lodge Mountains. It is predominantly ponderosa pine and includes Black Elk Peak, the highest peak east of the Rocky Mountains in the United States.",
- "matters": "The forest contains the mountainous region known as the Black Hills and shelters wildlife such as elk, mule deer, pronghorn, and white-tailed deer. Its habitats also support birds along streams and near water sources.",
+ "story": "Black Hills National Forest is located in southwestern South Dakota and northeastern Wyoming, United States. The forest has an area of over 1.25 million acres and is predominantly ponderosa pine. It encompasses three distinct mountain ranges known as the Black Hills, the Elk Mountains, and the Bear Lodge Mountains.",
+ "matters": "The National Forest System lands encompass most of the mountainous region known as the Black Hills. Within the forest is Black Elk Peak, which is the tallest mountain in South Dakota and the highest peak east of the Rocky Mountains in the United States.",
  "article": "Black Hills National Forest",
  "id": "usblackhillsnationalfore",
  "name": "Black Hills National Forest",
@@ -8,8 +8,8 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 4036,
-  "candidatesTokenCount": 135,
-  "totalTokenCount": 4171,
+  "candidatesTokenCount": 123,
+  "totalTokenCount": 4159,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -18,6 +18,6 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T22:50:59+00:00",
- "rejected": "story has 64 words (limit 60)"
+ "at": "2026-12-24T23:57:35+00:00",
+ "rejected": "matters has 44 words (limit 40)"
 }

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Scofield State Park is located in Utah, USA. It features a 2,815-acre reservoir that sits at an elevation of 7,618 feet on the northern edge of the Wasatch Plateau. The park is a popular outdoor recreation and top fishery spot.",
+ "matters": "The reservoir serves as an important source of water for municipal and industrial sources, provides flood protection, and acts as a popular recreation and fishing area for nearby communities.",
+ "id": "utscofield",
+ "name": "Scofield State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4405,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 4450,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4405
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T00:02:55+00:00"
+}

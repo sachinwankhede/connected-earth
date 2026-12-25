@@ -446,7 +446,7 @@ Why: The park supports various species including the black bear and red fox.
 
 ## Hyde Memorial State Park (`nmhydememorial`) - matters has 72 characters (the place check needs 80 to 520)
 
-Story: Hyde Memorial State Park is located in New Mexico, United States, 8 miles northeast of Santa Fe in the Sangre de Cristo Mountains. Summertime activities include hiking and camping, and the park is popular for tubing on the snow-covered hillsides in the winter.
+Story: Hyde Memorial State Park is a state park of New Mexico, United States, located 8 miles northeast of Santa Fe in the Sangre de Cristo Mountains. Summertime activities include hiking and camping, and the park is popular for tubing on the snow-covered hillsides in the winter.
 
 Why: The park was listed on the National Register of Historic Places in 2021.
 
@@ -492,11 +492,11 @@ Story: Harriman State Park is a state park in the U.S. state of New York, locate
 
 Why: The park lies within the Northeastern coastal forests ecoregion. On its northeastern edge, it borders Bear Mountain State Park and a forest reserve, and it partly borders the Sterling Forest reserve to the southwest.
 
-## Moreau Lake State Park (`nymoreaulake`) - matters has 78 characters (the place check needs 80 to 520)
+## Moreau Lake State Park (`nymoreaulake`) - matters has 42 characters (the place check needs 80 to 520)
 
-Story: Moreau Lake State Park is a 6,250-acre state park in Saratoga County, New York, United States. It is located in the southwest part of the town of Moreau on US 9 off Interstate 87.
+Story: Moreau Lake State Park is a 6,250-acre state park located in Saratoga County, New York, United States, in the southwest part of the town of Moreau on US 9 off Interstate 87. It features over 20 mi of hiking trails.
 
-Why: The park is located near the Hudson River and has over 20 mi of hiking trails.
+Why: The park is located near the Hudson River.
 
 ## Schunnemunk State Park (`nyschunnemunk`) - story has 51 characters (the place check needs 120 to 620)
 
@@ -560,9 +560,9 @@ Why: It hosts species such as the Northern Cardinal, Song Sparrow, and Eastern g
 
 ## East Bay Bikepath (`rieastbaybikepath`) - names not in the research text: Canada-US
 
-Story: The East Bay Bikepath is a 14.5-mile paved rail trail located in Rhode Island, USA. Originally opening in 1855 as a railroad line, the path now runs along the shoreline of Narragansett Bay from Providence to Bristol.
+Story: The East Bay Bikepath is a 14.5-mile paved rail trail located in Rhode Island, USA. It runs from Providence to Bristol along the shoreline of Narragansett Bay and was constructed between 1987 and 1992 on the former railbed of the Providence, Warren and Bristol Railroad.
 
-Why: The path is part of the East Coast Greenway, connecting the Canada-US border in Maine to Key West.
+Why: The path is part of the East Coast Greenway, a 3,000-mile system of trails connecting the Canada-US border in Maine to Key West, and provides access to Haines State Park and Colt State Park.
 
 ## Cumberland Trail (`tncumberlandtrail`) - matters has 76 characters (the place check needs 80 to 520)
 
@@ -594,17 +594,17 @@ Story: Bitter Lake National Wildlife Refuge is located in central Chaves County,
 
 Why: Where the Chihuahuan Desert meets the Southern Plains, Bitter Lake is one of the most biologically significant wetland areas of the Pecos River basin. The Bitter Lake Group of lake and wetlands was listed as a National Natural Landmark in 1980.
 
-## Black Hills National Forest (`usblackhillsnationalfore`) - story has 64 words (limit 60)
+## Black Hills National Forest (`usblackhillsnationalfore`) - matters has 44 words (limit 40)
 
-Story: Black Hills National Forest is located in southwestern South Dakota and northeastern Wyoming, United States. The forest has an area of over 1.25 million acres and encompasses three distinct mountain ranges: the Black Hills, the Elk Mountains, and the Bear Lodge Mountains. It is predominantly ponderosa pine and includes Black Elk Peak, the highest peak east of the Rocky Mountains in the United States.
+Story: Black Hills National Forest is located in southwestern South Dakota and northeastern Wyoming, United States. The forest has an area of over 1.25 million acres and is predominantly ponderosa pine. It encompasses three distinct mountain ranges known as the Black Hills, the Elk Mountains, and the Bear Lodge Mountains.
 
-Why: The forest contains the mountainous region known as the Black Hills and shelters wildlife such as elk, mule deer, pronghorn, and white-tailed deer. Its habitats also support birds along streams and near water sources.
+Why: The National Forest System lands encompass most of the mountainous region known as the Black Hills. Within the forest is Black Elk Peak, which is the tallest mountain in South Dakota and the highest peak east of the Rocky Mountains in the United States.
 
-## Bosque Del Apache National Wildlife Refuge (`usbosquedelapachenationa`) - matters has 43 words (limit 40)
+## Bosque Del Apache National Wildlife Refuge (`usbosquedelapachenationa`) - matters has 51 words (limit 40)
 
-Story: Bosque del Apache National Wildlife Refuge is located in southern New Mexico and was founded in 1939. It is a favorite spot to observe sandhill cranes, which spend the fall and winter in the area. The reserve is open year-round and provides safe harbor for its varied wildlife.
+Story: Bosque del Apache National Wildlife Refuge is located in southern New Mexico and was founded in 1939. It comprises about 3,800 acres of Rio Grande floodplain, 9,100 acres of seasonal wetlands, and thousands of acres of arid grasslands, foothills, and wilderness. The refuge is a favorite spot to observe sandhill cranes, geese, and many other bird species.
 
-Why: It hosts rare bird species including the southwestern subspecies of the willow flycatcher and the western distinct population segment of the yellow-billed cuckoo, and it is home to the last known population of the New Mexico meadow jumping mouse along the Rio Grande.
+Why: The refuge is home to rare bird species listed under the U.S. Endangered Species Act, including the southwestern subspecies of the willow flycatcher and the western distinct population segment of the yellow-billed cuckoo. It also hosts the last known population of the New Mexico meadow jumping mouse along the Rio Grande.
 
 ## Columbia National Wildlife Refuge (`uscolumbianationalwildli`) - matters has 41 words (limit 40)
 
@@ -630,11 +630,11 @@ Story: Fish Springs National Wildlife Refuge is at the southern end of the Great
 
 Why: As an oasis in the Great Basin Desert in western Utah, Fish Springs serves a variety of species including fish, migratory birds, deer, coyotes, pronghorn, cougars and other native species. The fish are left over from ancient Lake Bonneville which receded about 14,000 years ago.
 
-## Hoosier National Forest (`ushoosiernationalforest`) - story has 61 words (limit 60)
+## Hoosier National Forest (`ushoosiernationalforest`) - matters has 41 words (limit 40)
 
-Story: The Hoosier National Forest is a property managed by the United States Forest Service in the hills of Southern Indiana. It has a total area of 204,303 acres and features prominent places such as the Lick Creek Settlement Site and the Jacob Rickenbaugh House. Much of the forest is over karst, which is responsible for the many caves in southern Indiana.
+Story: Hoosier National Forest is a property managed by the United States Forest Service in the hills of Southern Indiana. It has a total area of 204,303 acres and is composed of four separate sections. Much of it is over karst, which is responsible for the many caves in southern Indiana.
 
-Why: The forest includes the Charles C. Deam Wilderness Area, which is the only recognized wilderness area left in Indiana. It also contains the Clover Lick Barrens, where vegetation is more typical of that found on prairies in the Great Plains.
+Why: Included in Hoosier National Forest is the Charles C. Deam Wilderness Area, which is the only recognized wilderness area left in Indiana. It also contains the Clover Lick Barrens, where vegetation more typical of prairies in the Great Plains is found.
 
 ## Little Missouri National Grassland (`uslittlemissourinational`) - matters has 44 words (limit 40)
 
@@ -654,17 +654,23 @@ Story: The Ouachita National Forest is a vast congressionally-designated Nationa
 
 Why: The area shelters rare reserves of moist-hardwood old growth forest and supports high levels of biodiversity. Six locations in the forest have been congressionally-designated as wilderness areas to protect sections with the least amount of human intervention.
 
-## Sonny Bono Salton Sea National Wildlife Refuge (`ussonnybonosaltonseanati`) - story has 63 words (limit 60)
+## Sonny Bono Salton Sea National Wildlife Refuge (`ussonnybonosaltonseanati`) - story has 64 words (limit 60)
 
-Story: The Sonny Bono Salton Sea National Wildlife Refuge is located in the Imperial Valley of California, 40 miles north of the Mexican border. Established in 1930 as the Salton Sea Refuge, it has expanded to 37,900 acres today. Situated at the southern end of the Salton Sea, the refuge protects one of the most important nesting sites and stopovers along the Pacific Flyway.
+Story: The Sonny Bono Salton Sea National Wildlife Refuge is located in the Imperial Valley of California, 40 miles north of the Mexican border. Established in 1930, the refuge covers 37,900 acres at the southern end of the Salton Sea and provides sanctuary for hundreds of birds and wetland species. Despite its location in the Colorado Desert, it contains marine, freshwater, wetland, and agricultural habitats.
 
-Why: It protects one of the most important nesting sites and stopovers along the Pacific Flyway. The refuge contains marine, freshwater, wetland, and agricultural habitats which provide sanctuary for hundreds of birds and wetland species.
+Why: Situated at the southern end of the Salton Sea, the refuge protects one of the most important nesting sites and stopovers along the Pacific Flyway. It provides critical nesting and year-round habitat for species including the endangered Yuma Ridgway's rail.
 
 ## Superior National Forest (`ussuperiornationalforest`) - story has 62 words (limit 60)
 
 Story: The Superior National Forest is located in the Arrowhead Region of the state of Minnesota between the Canada–United States border and the north shore of Lake Superior. Administered by the United States Forest Service, it comprises over 3,900,000 acres of woods and waters. It contains a small slice of true boreal forest and a mixed conifer-hardwood forest known as the North Woods.
 
 Why: Northern Minnesota has the largest population of gray wolves in the lower 48 states, with approximately 300-400 wolves within the boundaries of this forest. The area is part of the greater Boundary Waters region along the border of Minnesota and the Canadian province of Ontario.
+
+## Antelope Island State Park (`utantelopeisland`) - story has 63 words (limit 60)
+
+Story: Antelope Island, with an area of 42 square miles, is the largest of ten islands located within the Great Salt Lake in Utah. It is protected as Antelope Island State Park and becomes a peninsula when the lake is at extremely low levels. The island holds populations of pronghorn, bighorn sheep, American bison, porcupine, badger, coyote, bobcat, mule deer, and millions of waterfowl.
+
+Why: The Antelope Island bison herd has proven to be a valuable genetic pool for bison breeding and conservation purposes, making it one of the largest and oldest publicly owned American bison herds in the United States.
 
 ## Quail Creek State Park (`utquailcreek`) - story has 64 words (limit 60)
 
@@ -696,11 +702,11 @@ Story: Lake Carmi State Park is a day-use state park near Enosburg Falls, Vermon
 
 Why: The state has designated 140 acres as Lake Carmi Bog Natural Area.
 
-## North Hero State Park (`vtnorthhero`) - matters has 57 characters (the place check needs 80 to 520)
+## North Hero State Park (`vtnorthhero`) - matters has 64 characters (the place check needs 80 to 520)
 
-Story: North Hero State Park is a 399-acre day use state park on Lake Champlain in North Hero, Vermont. It features a beach area, concrete boat ramp, and picnic area.
+Story: North Hero State Park is a 399-acre day use state park on Lake Champlain in North Hero, Vermont. It features a concrete boat ramp, picnic area, and a beach area with a portable toilet during the summer season.
 
-Why: The park is a stop on the Lake Champlain Paddlers' Trail.
+Why: The park serves as a stop on the Lake Champlain Paddlers' Trail.
 
 ## Millersylvania Memorial (`wamillersylvaniame`) - names not in the research text: Sparrows
 

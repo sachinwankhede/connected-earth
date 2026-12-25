@@ -1,5 +1,11 @@
 # REVIEW-71.md
 
+## White River National Forest (`uswhiterivernationalfore`)
+
+**Story** (39 words): White River National Forest is a National Forest in northwest Colorado. It contains 2,285,970 acres and is named after the White River that passes through its northern section. It is the most visited National Forest in the United States.
+
+**Why it matters** (27 words): The forest provides significant habitat for deer, elk, mountain sheep, mountain goat, bear, mountain lion, bobcat, lynx, moose, raptors, waterfowl, trout and many other species of wildlife.
+
 ## Wichita Mountains Wildlife Refuge (`uswichitamountainswildli`)
 
 **Story** (47 words): Wichita Mountains Wildlife Refuge is located in southwestern Oklahoma near Lawton. Measuring about 59,020 acres, it has protected unique wildlife habitats since 1901 and is the oldest managed wildlife facility in the United States Fish and Wildlife Service system. The refuge hosts a great diversity of species.
@@ -29,12 +35,6 @@
 **Story** (31 words): Wupatki National Monument is located in north-central Arizona, near Flagstaff. Established in 1924, it spans 35,422 acres and is rich in Native American archaeological sites built by the Ancient Pueblo People.
 
 **Why it matters** (20 words): The monument is administered by the National Park Service in close conjunction with the nearby Sunset Crater Volcano National Monument.
-
-## Antelope Island State Park (`utantelopeisland`)
-
-**Story** (42 words): Antelope Island State Park is located in Utah, USA, and is the largest of ten islands within the Great Salt Lake. It has an area of 42 square miles and holds populations of pronghorn, bighorn sheep, American bison, and millions of waterfowl.
-
-**Why it matters** (32 words): The Antelope Island bison herd is one of the largest and oldest publicly owned American bison herds in the United States, providing a valuable genetic pool for bison breeding and conservation purposes.
 
 ## Coral Pink Sand Dunes State Park (`utcoralpinksanddun`)
 

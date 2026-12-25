@@ -1,5 +1,11 @@
 # REVIEW-58.md
 
+## Brazos Bend State Park (`txbrazosbend`)
+
+**Story** (42 words): Brazos Bend State Park is a 4,897-acre state park located along the Brazos River in Texas, United States. Opened in 1984, the park contains coastal prairie, bottomland forest, and wetlands. It is home to wildlife including a large population of American alligator.
+
+**Why it matters** (27 words): The park's recreational opportunities revolve around enjoyment of its diverse ecosystems and species. It is located along the northern vanguard areas of the Central Flyway migratory route.
+
 ## Caprock Canyons State Park and Trailway (`txcaprockcanyons`)
 
 **Story** (49 words): Caprock Canyons State Park and Trailway covers 17,500 acres along the eastern edge of the Llano Estacado in Briscoe County, Texas, United States. Opened in 1982, the state park features badlands, a rail trail, and the Clarity Railroad Tunnel, which is occupied by a colony of Mexican free-tailed bats.
@@ -83,10 +89,4 @@
 **Story** (55 words): Pedernales Falls State Park is a 5,211.7 acres state park situated along the banks of the Pedernales River in Blanco County, Texas, United States. Opened in 1971, the park occupies an area that was previously a working ranch known as the Circle Bar Ranch. The river limestone at Pedernales Falls is 300 million years old.
 
 **Why it matters** (26 words): Wildlife in the park is typical of the Texas Hill Country. Many types of birds, including the endangered golden-cheeked warbler, can be found in the summer.
-
-## Powderhorn State Park (`txpowderhorn`)
-
-**Story** (24 words): Powderhorn State Park is located in Texas, USA. It is home to species such as the American beauty-berry, Live oak, Northern Cardinal, and Coyote.
-
-**Why it matters** (22 words): The area supports various animals and plants including the Eastern cottontail, which is eaten by predators like the Coyote and Turkey vulture.
 

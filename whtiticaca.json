@@ -1,0 +1,22 @@
+{
+ "story": "Lake Titicaca is a large lake in the Andes mountains on the border of Bolivia and Peru. It is often called the highest navigable lake in the world, with a surface elevation of 3,812 m. The lake is home to more than 530 aquatic species.",
+ "matters": "It supports significant populations of many bird species and was designated as a Ramsar Site on 26 August 1998. Several threatened species such as the Titicaca water frog and the Titicaca grebe are entirely or largely restricted to the lake.",
+ "article": "Lake Titicaca",
+ "id": "whtiticaca",
+ "name": "Lake Titicaca",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 7523,
+  "candidatesTokenCount": 123,
+  "totalTokenCount": 7646,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7523
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T00:01:19+00:00"
+}

@@ -1,6 +1,6 @@
 # Story drafts (Gemini, to read and approve)
 
-1339 accepted by the checks, 138 rejected. Nothing here is in a place file yet. Read one page at a time:
+1344 accepted by the checks, 139 rejected. Nothing here is in a place file yet. Read one page at a time:
 
 - [REVIEW-01.md](REVIEW-01.md): Chilkat State Park to DeSoto State Park
 - [REVIEW-02.md](REVIEW-02.md): Frank Jackson State Park to Cane Creek State Park
@@ -58,38 +58,38 @@
 - [REVIEW-54.md](REVIEW-54.md): Burlingame State Park to Cheraw State Park
 - [REVIEW-55.md](REVIEW-55.md): Croft State Park to Sesquicentennial State Park
 - [REVIEW-56.md](REVIEW-56.md): Waccamaw National Wildlife Refuge to Henry Horton State Park
-- [REVIEW-57.md](REVIEW-57.md): Long Hunter State Park to Brazos Bend State Park
-- [REVIEW-58.md](REVIEW-58.md): Caprock Canyons State Park and Trailway to Powderhorn State Park
-- [REVIEW-59.md](REVIEW-59.md): Ray Roberts Lake State Park to Baca National Wildlife Refuge
-- [REVIEW-60.md](REVIEW-60.md): Bald Knob National Wildlife Refuge to Cape Lookout National Seashore
-- [REVIEW-61.md](REVIEW-61.md): Cape May National Wildlife Refuge to Chiricahua National Monument
-- [REVIEW-62.md](REVIEW-62.md): C. J. Strike Wildlife Management Area to Devils Tower National Monument
-- [REVIEW-63.md](REVIEW-63.md): Dinosaur National Monument to Gateway Arch National Park
-- [REVIEW-64.md](REVIEW-64.md): Gateway National Recreation Area to Jefferson National Forest
-- [REVIEW-65.md](REVIEW-65.md): John Day Fossil Beds National Monument to Lost Trail National Wildlife Refuge
-- [REVIEW-66.md](REVIEW-66.md): Lower Klamath National Wildlife Refuge to Moosehorn National Wildlife Refuge
-- [REVIEW-67.md](REVIEW-67.md): Natural Bridges National Monument to Piedmont National Wildlife Refuge
-- [REVIEW-68.md](REVIEW-68.md): Plumas National Forest to San Luis National Wildlife Refuge
-- [REVIEW-69.md](REVIEW-69.md): Santa Monica Mountains National Recreation Area to Sunkhaze Meadows National Wildlife Refuge
-- [REVIEW-70.md](REVIEW-70.md): Talladega National Forest to White River National Forest
-- [REVIEW-71.md](REVIEW-71.md): Wichita Mountains Wildlife Refuge to Huntington State Park
-- [REVIEW-72.md](REVIEW-72.md): Hyrum State Park to Douthat State Park
-- [REVIEW-73.md](REVIEW-73.md): Fairy Stone State Park to Sky Meadows State Park
-- [REVIEW-74.md](REVIEW-74.md): Smith Mountain Lake State Park to Jamaica State Park
-- [REVIEW-75.md](REVIEW-75.md): Lowell Lake State Park to Lake Easton State Park
-- [REVIEW-76.md](REVIEW-76.md): Leadbetter Point State Park to Durmitor National Park
-- [REVIEW-77.md](REVIEW-77.md): Etosha National Park to Nahanni National Park Reserve
-- [REVIEW-78.md](REVIEW-78.md): Fernando de Noronha Archipelago to Eduardo Avaroa Andean Fauna National Reserve
-- [REVIEW-79.md](REVIEW-79.md): Península Valdés to Menominee River State Park and Recreation Area
-- [REVIEW-80.md](REVIEW-80.md): Mill Bluff State Park to Blackwater Falls State Park
-- [REVIEW-81.md](REVIEW-81.md): Blennerhassett Island Historical State Park to Watoga State Park
-- [REVIEW-82.md](REVIEW-82.md): Bear River State Park to Sinks Canyon State Park
-- [REVIEW-83.md](REVIEW-83.md): South Pass City / Edness K Wilkins to Kibira National Park
-- [REVIEW-84.md](REVIEW-84.md): Tonlé Sap Biosphere Reserve to River Gambia National Park
-- [REVIEW-85.md](REVIEW-85.md): Kolkheti National Park to Blue and John Crow Mountains National Park
-- [REVIEW-86.md](REVIEW-86.md): Dana Biosphere Reserve to Codru Nature Reserve (Codrii)
-- [REVIEW-87.md](REVIEW-87.md): Hukaung Valley Tiger Reserve to Đerdap National Park
-- [REVIEW-88.md](REVIEW-88.md): Gola Rainforest National Park to Repetek Biosphere Reserve
-- [REVIEW-89.md](REVIEW-89.md): Marawah Marine Biosphere Reserve to Narragansett Bay and Block Island
-- [REVIEW-90.md](REVIEW-90.md): Green Mountain National Forest to South Luangwa National Park
-- [REVIEW-rejected.md](REVIEW-rejected.md): 138 drafts the checks refused
+- [REVIEW-57.md](REVIEW-57.md): Long Hunter State Park to Big Bend Ranch State Park
+- [REVIEW-58.md](REVIEW-58.md): Brazos Bend State Park to Pedernales Falls State Park
+- [REVIEW-59.md](REVIEW-59.md): Powderhorn State Park to Assateague Island National Seashore
+- [REVIEW-60.md](REVIEW-60.md): Baca National Wildlife Refuge to Cape Hatteras National Seashore
+- [REVIEW-61.md](REVIEW-61.md): Cape Lookout National Seashore to Chimborazo Park
+- [REVIEW-62.md](REVIEW-62.md): Chiricahua National Monument to Delaware Water Gap National Recreation Area
+- [REVIEW-63.md](REVIEW-63.md): Desoto National Wildlife Refuge to Francis Marion National Forest
+- [REVIEW-64.md](REVIEW-64.md): Fredericksburg and Spot. National Military Park to J. Clark Salyer National Wildlife Refuge
+- [REVIEW-65.md](REVIEW-65.md): Jefferson National Forest to Los Padres National Forest
+- [REVIEW-66.md](REVIEW-66.md): Lost Trail National Wildlife Refuge to Montezuma National Wildlife Refuge
+- [REVIEW-67.md](REVIEW-67.md): Moosehorn National Wildlife Refuge to Pictured Rocks National Lakeshore
+- [REVIEW-68.md](REVIEW-68.md): Piedmont National Wildlife Refuge to San Juan National Forest
+- [REVIEW-69.md](REVIEW-69.md): San Luis National Wildlife Refuge to Sunkhaze Meadows National Wildlife Refuge
+- [REVIEW-70.md](REVIEW-70.md): Superior National Forest to Whiskeytown-Shasta-Trinity National Recreation Area
+- [REVIEW-71.md](REVIEW-71.md): White River National Forest to Huntington State Park
+- [REVIEW-72.md](REVIEW-72.md): Hyrum State Park to Chippokes Plantation State Park
+- [REVIEW-73.md](REVIEW-73.md): Douthat State Park to Seven Bends State Park
+- [REVIEW-74.md](REVIEW-74.md): Sky Meadows State Park to Green River Reservoir State Park
+- [REVIEW-75.md](REVIEW-75.md): Hazen's Notch State Park to Fields Spring State Park
+- [REVIEW-76.md](REVIEW-76.md): Fort Flagler State Park to Corcovado National Park
+- [REVIEW-77.md](REVIEW-77.md): Darién National Park to Mana Pools National Park
+- [REVIEW-78.md](REVIEW-78.md): Manú National Park to Tasmanian Wilderness World Heritage Area
+- [REVIEW-79.md](REVIEW-79.md): Tikal National Park to Buckhorn State Park
+- [REVIEW-80.md](REVIEW-80.md): Chippewa Moraine State Recreation Area to Wildcat Mountain State Park
+- [REVIEW-81.md](REVIEW-81.md): Willow River State Park to Lost River State Park
+- [REVIEW-82.md](REVIEW-82.md): North Bend State Park to Hawk Springs State Recreation Area
+- [REVIEW-83.md](REVIEW-83.md): Hot Springs State Park to Pendjari National Park
+- [REVIEW-84.md](REVIEW-84.md): Sutjeska National Park to Soomaa National Park
+- [REVIEW-85.md](REVIEW-85.md): Hlane Royal National Park to Hyrcanian Forests
+- [REVIEW-86.md](REVIEW-86.md): Ahwar of Southern Iraq (Mesopotamian Marshes) to Sehlabathebe National Park
+- [REVIEW-87.md](REVIEW-87.md): Sapo National Park to El Yunque National Forest
+- [REVIEW-88.md](REVIEW-88.md): Al Reem Biosphere Reserve to Tajik National Park (Mountains of the Pamirs)
+- [REVIEW-89.md](REVIEW-89.md): Nino Konis Santana National Park to Platte River sandhill crane migration (central Platte valley)
+- [REVIEW-90.md](REVIEW-90.md): White Mountain National Forest to South Luangwa National Park
+- [REVIEW-rejected.md](REVIEW-rejected.md): 139 drafts the checks refused
