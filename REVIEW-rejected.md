@@ -446,7 +446,7 @@ Why: The park supports various species including the black bear and red fox.
 
 ## Hyde Memorial State Park (`nmhydememorial`) - matters has 72 characters (the place check needs 80 to 520)
 
-Story: Hyde Memorial State Park is a state park of New Mexico, United States, located 8 miles northeast of Santa Fe in the Sangre de Cristo Mountains. Summertime activities include hiking and camping, while the park is popular for tubing on the snow-covered hillsides in the winter.
+Story: Hyde Memorial State Park is located in New Mexico, United States, 8 miles northeast of Santa Fe in the Sangre de Cristo Mountains. Summertime activities include hiking and camping, while the park is popular for tubing on the snow-covered hillsides in the winter.
 
 Why: The park was listed on the National Register of Historic Places in 2021.
 
@@ -756,11 +756,11 @@ Story: Governor Thompson State Park is a 2,800-acre state park located in Wiscon
 
 Why: Adjacent lands are part of the Peshtigo River State Forest, and the park itself includes shoreline on the Peshtigo River's Caldron Falls Reservoir. It provides protected habitats for various local species and features recreational areas.
 
-## Hartman Creek State Park (`wihartmancreek`) - matters has 73 characters (the place check needs 80 to 520)
+## Hartman Creek State Park (`wihartmancreek`) - matters has 65 characters (the place check needs 80 to 520)
 
-Story: Hartman Creek State Park is a 1,417-acre Wisconsin state park near Waupaca, United States. The park contains several small lakes and recreational features including campsites in an old apple orchard.
+Story: Hartman Creek State Park is a 1,417-acre Wisconsin state park near Waupaca, United States. The park contains several small lakes and features several trails.
 
-Why: The hiking trails include a section of the Ice Age National Scenic Trail.
+Why: The park includes a section of the Ice Age National Scenic Trail.
 
 ## Canaan Valley Resort State Park (`wvcanaanvalleyreso`) - matters has 78 characters (the place check needs 80 to 520)
 
@@ -810,11 +810,11 @@ Story: The Syrian steppe and Palmyra lies in Syria, featuring an ancient city an
 
 Why: The Syrian steppe and Palmyra is part of a desert region covering about 500,000 square kilometers of West Asia, including parts of northern Saudi Arabia, eastern Jordan, southern Syria, and western Iraq.
 
-## Cabo Polonio National Park (`xuruguay`) - names not in the research text: UNESCO's
+## Cabo Polonio National Park (`xuruguay`) - names not in the research text: Uruguay's
 
-Story: Cabo Polonio is a hamlet located on the eastern coast of Uruguay in the Rocha Department. It sits on the tip of a peninsula that extends into the Atlantic Ocean and features an extensive field of mobile sand dunes. Despite continuous exploitation, the area's sea lion population continues to be the largest in Uruguay.
+Story: Cabo Polonio is a hamlet located on the eastern coast of Uruguay in the Rocha Department. It sits on the tip of a peninsula extending into the Atlantic Ocean and is notable for its sand dunes and natural features. Despite continuous exploitation, the sea lion population here continues to be the largest in Uruguay.
 
-Why: Cabo Polonio and the surrounding area of land and sea are protected due to their natural value, forming part of the SNAP National System of Protected Areas and UNESCO's Bañados del Este Biosphere Reserve.
+Why: Cabo Polonio and the surrounding area of land and sea are protected due to their natural value, and have been included in Uruguay's SNAP National System of Protected Areas since 2009. The total protected area covers 25,820 hectares.
 
 ## Loess Hills (`xusia`) - story has 76 words (limit 60)
 
@@ -828,9 +828,9 @@ Story: The Pascagoula River is about 80 miles long and is located in southeaster
 
 Why: The river is significant as the only unaffected river with a discharge of over 10 cubic kilometres per year flowing from the United States into the Gulf of Mexico. Its lower course features channels and bayous, including the West Pascagoula River.
 
-## New Jersey Pine Barrens (Pinelands National Reserve) (`xusnj`) - names not in the research text: Kirkwood-Cohansey
+## New Jersey Pine Barrens (Pinelands National Reserve) (`xusnj`) - story has 66 words (limit 60)
 
-Story: The Pinelands National Reserve is located in New Jersey, USA. Congress designated 1.1 million acres of the Pine Barrens as the nation's first National Reserve in 1978 to preserve its ecology. The unique ecology supports rare pygmy pitch pines, orchids, and carnivorous plants.
+Story: The New Jersey Pine Barrens, also known as the Pinelands, is the largest remaining example of the Atlantic coastal pine barrens ecosystem, stretching across more than seven counties of New Jersey. In 1978, Congress passed legislation to designate 1.1 million acres of the Pine Barrens as the Pinelands National Reserve to preserve its ecology. The name pine barrens refers to the area's sandy, acidic, nutrient-poor soil.
 
-Why: The territory helps recharge the Kirkwood-Cohansey aquifer, which contains some of the purest water in the United States. It also forms the largest remaining example of the Atlantic coastal pine barrens ecosystem.
+Why: The unique ecology of the Pine Barrens supports a diverse spectrum of plant life, including orchids, carnivorous plants, and rare pygmy pitch pines. Additionally, the territory helps recharge the Kirkwood–Cohansey aquifer, containing some of the purest water in the United States.
 

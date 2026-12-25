@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1274 passed, 93 flagged. Read only these; the judge flags or passes and never edits.
+1274 passed, 91 flagged. Read only these; the judge flags or passes and never edits.
 
 ## De Gray State Park (`ardegray`)
 
@@ -574,13 +574,13 @@ Why: The earthworks are preserved for their historic and archaeological signific
 
 ## Natchez Trace State Park (`tnnatcheztrace`)
 
-Problems: The text claims the park covers more than 48,000 acres, but the source states the park is 10,154 acres.
+Problems: The park covers more than 48,000 acres
 
-Judge: The text contains a factual error regarding the size of the park compared to the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The source text explicitly states the park is 10,154 acres, contradicting the 48,000 figure provided in the story. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Natchez Trace State Park is a state park located in western Tennessee, in the United States. It covers more than 48,000 acres and features woodlands, four lakes, and several wilderness trails. The park was built during the New Deal on land bought from residents who could no longer farm due to erosion.
+Story: Natchez Trace State Park is a state park located in western Tennessee, in the United States. The park covers more than 48,000 acres and features several wilderness trails, camping, horseback riding, and waterfront activities. It was named for the historic Natchez Trace woodland path.
 
-Why: It was named for the historic Natchez Trace woodland path, an important wilderness trail during the late 18th and early 19th centuries. A western spur of the trace ran through part of the modern-day park.
+Why: The park was built during the New Deal on land bought from residents who could no longer farm the land due to erosion. It includes many acres of woodlands and four lakes.
 
 ## Pickett (`tnpickett`)
 
@@ -852,16 +852,6 @@ Story: Lake Malawi National Park is a national park located at the southern end 
 
 Why: Inscribed as a UNESCO World Heritage Site in 1984, the park is of global importance for biodiversity conservation due to its fish diversity. It shelters over 350 species of cichlid fish that provide an outstanding example of evolution at work.
 
-## Mount Paektu (`xnkorea`)
-
-Problems: The text claims the mountain is a 'known habitat for Siberian tigers' and 'Mongolian wolves'.
-
-Judge: The source text states that Siberian tigers were eradicated from the Korean Peninsula during the period of Japanese rule and currently inhabit the Russian Far East, and there is no mention of Mongolian wolves in the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Mount Paektu is an active stratovolcano on the Chinese–North Korean border. At 2,744 m, it is the tallest mountain in North Korea and Northeast China, featuring a caldera that contains a large crater lake called Heaven Lake.
-
-Why: The mountain is part of the Changbai Mountains and is a known habitat for Siberian tigers, Asian black bears, Mongolian wolves, and wild boars.
-
 ## Al Reem Biosphere Reserve (`xqatar`)
 
 Problems: The claim that the reserve has "dense vegetation" is not supported by the source text.
@@ -921,14 +911,4 @@ Judge: The term 'wild chickens' is not supported by the source text, which lists
 Story: Kaçkar Mountains National Park is located in Turkey. The area was declared a national park in 1994 and features steep rocky peaks, mountain plateaus, and numerous mountain lakes.
 
 Why: The park boasts a wide variety of plants and wildlife such as wolves, bears, boars, feral goats, deer, jackals, and wild chickens.
-
-## Cabo Polonio National Park (`xuruguay`)
-
-Problems: The claim that the sea lion population is the largest in Uruguay is not supported by the source text.
-
-Judge: The source text explicitly states that while Uruguay was long considered to have the largest population of South American fur seals, recent data indicates the largest breeding population is in the Falkland Islands, and the text does not confirm the sea lion population status as the largest in Uruguay. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Cabo Polonio National Park sits in Rocha, Uruguay, and covers 25,820 hectares of land, adjacent ocean, and 16 islands. It is notable for its sand dunes, reaching up to 30 metres in height, and is home to a sea lion population that is the largest in Uruguay.
-
-Why: The protected area includes land and sea valued for their natural features, and is part of the ecoregion of the sedimentary basin of Laguna Mer&iacute;n and the Atlantic coast.
 

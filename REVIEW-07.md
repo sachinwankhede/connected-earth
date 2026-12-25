@@ -20,9 +20,9 @@
 
 ## Red Rock Canyon State Park (`caredrockcanyon`)
 
-**Story** (37 words): Red Rock Canyon State Park is a state park in California featuring scenic desert cliffs, buttes, and rock formations formed 3 million years ago. It covers approximately 27,000 acres within the Mojave Sector of the Tehachapi District.
+**Story** (41 words): Red Rock Canyon State Park features scenic desert cliffs, buttes, and spectacular rock formations formed 3 million years ago in California, USA. The park covers approximately 27,000 acres and includes vivid colors from alternate layers of white clay and red sandstone.
 
-**Why it matters** (28 words): Three overlapping desert ecosystems provide for wildlife that includes eagles, falcons, roadrunners, hawks, coyotes, kit foxes, bobcats, lizards, mice, and squirrels. The park also protects significant paleontology sites.
+**Why it matters** (32 words): Three overlapping desert ecosystems provide for wildlife that includes eagles, falcons, roadrunners, hawks, coyotes, kit foxes, bobcats, lizards, mice, and squirrels. The park also protects significant paleontology sites and two natural preserves.
 
 ## Silver Strand State Beach (`casilverstrandstat`)
 

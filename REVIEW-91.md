@@ -1,11 +1,5 @@
 # REVIEW-91.md
 
-## Okefenokee National Wildlife Refuge (`xusga`)
-
-**Story** (39 words): The Okefenokee National Wildlife Refuge is a 402,000-acre National Wildlife Refuge located in Georgia and Florida, United States. Established in 1937, it protects a majority of the Okefenokee Swamp and is home to an abundance of plants and animals.
-
-**Why it matters** (27 words): The Okefenokee Swamp is one of the world's largest intact freshwater ecosystems and is world renowned for its amphibian populations that serve as bio-indicators of global health.
-
 ## Loess Hills (`xusia`)
 
 **Story** (51 words): The Loess Hills are a formation of wind-deposited loess soil in the westernmost parts of Iowa and Missouri, and the easternmost parts of Nebraska and Kansas, along the Missouri River. These hills rise 200 feet above the flat plains forming a narrow band running north–south 200 miles along the Missouri River.
@@ -41,12 +35,6 @@
 **Story** (48 words): The White Mountain National Forest covers 750,852 acres in the northeastern United States, mostly in New Hampshire with a small part in Maine. Established in 1918, it features over 1,200 miles of hiking trails and is home to wildlife species such as the moose, black bear, and beaver.
 
 **Why it matters** (22 words): It is protected from logging and commercial industries within six designated Federal Wilderness Areas and provides crucial habitats for numerous forest animals.
-
-## New Jersey Pine Barrens (Pinelands National Reserve) (`xusnj`)
-
-**Story** (51 words): The Pinelands National Reserve is located in New Jersey, USA, stretching across more than seven counties. Designated in 1978 as the nation's first National Reserve, it covers 1.1 million acres to preserve its unique ecology. The area is notable for its sandy, acidic soil and populations of rare pygmy pitch pines.
-
-**Why it matters** (34 words): The reserve helps recharge the Kirkwood–Cohansey aquifer, which contains some of the purest water in the United States. Its unique ecosystem also supports a diverse spectrum of plant life, including orchids and carnivorous plants.
 
 ## Adirondack Park (`xusny`)
 
@@ -89,4 +77,16 @@
 **Story** (31 words): Espiritu Santo Highland Forest is in Vanuatu. The island belongs to the archipelago of Vanuatu in the Pacific region of Melanesia. Vanuatu's highest peak is Mount Tabwemasana in west-central Espiritu Santo.
 
 **Why it matters** (19 words): The island provides habitat for various species including the Pacific imperial pigeon, swamp harrier, and the fawn leaf-nosed bat.
+
+## South Luangwa National Park (`xzambia`)
+
+**Story** (52 words): South Luangwa National Park covers 9,050 square kilometres in eastern Zambia in the valley of the Luangwa River. It was founded as a game reserve in 1938 and became a national park in 1972. The meandering Luangwa River and its lagoons support over 400 bird species and more than 60 mammal species.
+
+**Why it matters** (37 words): The park spans two woodland savannah eco-regions and shares a lion conservation unit status with North Luangwa National Park. Its river and lagoons support abundant wildlife, including hippopotamuses whose dung fertilises the waters to sustain fish populations.
+
+## Greater Yellowstone (`yellowstone`)
+
+**Story** (52 words): Yellowstone National Park is a national park of the United States located mainly in the northwest corner of the state of Wyoming, with small portions extending into Montana and Idaho. Established on March 1, 1872, it spans an area of 3,468.4 sq mi and is known for its wildlife and geothermal features.
+
+**Why it matters** (39 words): The park is the centerpiece of the Greater Yellowstone Ecosystem, which is the largest remaining nearly intact ecosystem in the Earth's northern temperate zone. It is inhabited by grizzly bears, cougars, wolves, and free-ranging herds of bison and elk.
 

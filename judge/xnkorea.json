@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source files regarding the geography, cultural significance, and wildlife of Mount Paektu.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Mount Paektu is an active stratovolcano on the Chinese–North Korean border, standing at 2,744 meters tall. It features a caldera containing Heaven Lake, which serves as the source for several rivers. The mountain holds deep cultural significance as an ancestral homeland and national symbol.",
+ "matters": "The mountain is part of the Changbai Mountains range and provides a vital habitat for species such as the Siberian tiger, wild boar, and brown bear.",
+ "id": "xnkorea",
+ "name": "Mount Paektu",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 7348,
+  "candidatesTokenCount": 50,
+  "totalTokenCount": 7398,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7348
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T02:49:52+00:00"
+}

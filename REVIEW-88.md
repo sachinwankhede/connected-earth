@@ -56,9 +56,9 @@
 
 ## Mount Paektu (`xnkorea`)
 
-**Story** (37 words): Mount Paektu is an active stratovolcano on the Chinese–North Korean border. At 2,744 m, it is the tallest mountain in North Korea and Northeast China, featuring a caldera that contains a large crater lake called Heaven Lake.
+**Story** (44 words): Mount Paektu is an active stratovolcano on the Chinese–North Korean border, standing at 2,744 meters tall. It features a caldera containing Heaven Lake, which serves as the source for several rivers. The mountain holds deep cultural significance as an ancestral homeland and national symbol.
 
-**Why it matters** (24 words): The mountain is part of the Changbai Mountains and is a known habitat for Siberian tigers, Asian black bears, Mongolian wolves, and wild boars.
+**Why it matters** (26 words): The mountain is part of the Changbai Mountains range and provides a vital habitat for species such as the Siberian tiger, wild boar, and brown bear.
 
 ## Ras al Jinz Turtle Reserve and Arabian Sea coast (`xoman`)
 
@@ -80,9 +80,9 @@
 
 ## Defensores del Chaco National Park (`xparaguay`)
 
-**Story** (43 words): Defensores del Chaco National Park covers an area of 720.000 ha in Paraguay, making it the largest protected area in the country. It was created on 6 August 1975 and covers a vast plain with low forests, thorn bushes, and various cactus species.
+**Story** (42 words): Defensores del Chaco National Park is the largest protected area in Paraguay, covering an area of 720.000 ha. The park covers a vast plain, and the vegetation includes white quebracho, palo santo, samuù, low forests, thorn bushes, and various species of cactus.
 
-**Why it matters** (33 words): The park is an excellent area for large mammals such as the jaguar, puma, Chacoan peccary, and South American tapir, and includes Cerro León, which is a unique geological formation in the Chaco.
+**Why it matters** (28 words): It is an excellent area for large mammals such as the cats jaguar, puma, tirika, and jaguarundi, various species of armadillos, monkeys, Chacoan peccary, and South American tapir.
 
 ## Varirata National Park and the Owen Stanley foothills (`xpng`)
 

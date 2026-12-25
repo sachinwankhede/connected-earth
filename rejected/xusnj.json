@@ -1,6 +1,6 @@
 {
- "story": "The Pinelands National Reserve is located in New Jersey, USA. Congress designated 1.1 million acres of the Pine Barrens as the nation's first National Reserve in 1978 to preserve its ecology. The unique ecology supports rare pygmy pitch pines, orchids, and carnivorous plants.",
- "matters": "The territory helps recharge the Kirkwood-Cohansey aquifer, which contains some of the purest water in the United States. It also forms the largest remaining example of the Atlantic coastal pine barrens ecosystem.",
+ "story": "The New Jersey Pine Barrens, also known as the Pinelands, is the largest remaining example of the Atlantic coastal pine barrens ecosystem, stretching across more than seven counties of New Jersey. In 1978, Congress passed legislation to designate 1.1 million acres of the Pine Barrens as the Pinelands National Reserve to preserve its ecology. The name pine barrens refers to the area's sandy, acidic, nutrient-poor soil.",
+ "matters": "The unique ecology of the Pine Barrens supports a diverse spectrum of plant life, including orchids, carnivorous plants, and rare pygmy pitch pines. Additionally, the territory helps recharge the Kirkwood–Cohansey aquifer, containing some of the purest water in the United States.",
  "article": "New Jersey Pine Barrens",
  "id": "xusnj",
  "name": "New Jersey Pine Barrens (Pinelands National Reserve)",
@@ -8,8 +8,8 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 7199,
-  "candidatesTokenCount": 112,
-  "totalTokenCount": 7311,
+  "candidatesTokenCount": 163,
+  "totalTokenCount": 7362,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -18,6 +18,6 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-25T01:21:46+00:00",
- "rejected": "names not in the research text: Kirkwood-Cohansey"
+ "at": "2026-12-25T02:44:07+00:00",
+ "rejected": "story has 66 words (limit 60)"
 }

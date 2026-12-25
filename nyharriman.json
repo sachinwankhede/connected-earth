@@ -1,6 +1,6 @@
 {
- "story": "Harriman State Park is a state park in the U.S. state of New York, covering 48,556 acres in Rockland and Orange counties. It is the state's second largest state park and features 31 lakes, multiple streams, and over 200 miles of trails.",
- "matters": "The park lies within the Northeastern coastal forests ecoregion and connects with contiguous protected forests including Bear Mountain State Park, the United States Military Academy's forest reserve, and Sterling Forest.",
+ "story": "Harriman State Park is a state park in the U.S. state of New York, covering 48,556 acres in Rockland and Orange counties. It features 31 lakes, multiple streams, public camping areas, great vistas, and over 200 miles of trails.",
+ "matters": "The park lies within the Northeastern coastal forests ecoregion. It borders Bear Mountain State Park, the United States Military Academy forest reserve, and the Sterling Forest reserve.",
  "article": "Harriman State Park (New York)",
  "id": "nyharriman",
  "name": "Harriman State Park",
@@ -8,8 +8,8 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 5162,
-  "candidatesTokenCount": 119,
-  "totalTokenCount": 5281,
+  "candidatesTokenCount": 112,
+  "totalTokenCount": 5274,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -18,5 +18,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-25T01:53:03+00:00"
+ "at": "2026-12-25T02:41:39+00:00"
 }

@@ -1,6 +1,6 @@
 # Story drafts (Gemini, to read and approve)
 
-1367 accepted by the checks, 139 rejected. Nothing here is in a place file yet. Read one page at a time:
+1365 accepted by the checks, 139 rejected. Nothing here is in a place file yet. Read one page at a time:
 
 - [REVIEW-01.md](REVIEW-01.md): Chilkat State Park to DeSoto State Park
 - [REVIEW-02.md](REVIEW-02.md): Frank Jackson State Park to Cane Creek State Park
@@ -91,7 +91,6 @@
 - [REVIEW-87.md](REVIEW-87.md): Hula Valley (Hula Nature Reserve and Agamon Hula) to Sapo National Park
 - [REVIEW-88.md](REVIEW-88.md): Curonian Spit to Varirata National Park and the Owen Stanley foothills
 - [REVIEW-89.md](REVIEW-89.md): Peneda-Gerês National Park to Central Suriname Nature Reserve
-- [REVIEW-90.md](REVIEW-90.md): Syrian Steppe and Palmyra to Delaware Bay and Bombay Hook
-- [REVIEW-91.md](REVIEW-91.md): Okefenokee National Wildlife Refuge to Espiritu Santo Highland Forest
-- [REVIEW-92.md](REVIEW-92.md): South Luangwa National Park to Greater Yellowstone
+- [REVIEW-90.md](REVIEW-90.md): Syrian Steppe and Palmyra to Okefenokee National Wildlife Refuge
+- [REVIEW-91.md](REVIEW-91.md): Loess Hills to Greater Yellowstone
 - [REVIEW-rejected.md](REVIEW-rejected.md): 139 drafts the checks refused

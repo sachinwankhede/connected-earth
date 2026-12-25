@@ -1,6 +1,6 @@
 {
- "story": "Cabo Polonio is a hamlet located on the eastern coast of Uruguay in the Rocha Department. It sits on the tip of a peninsula that extends into the Atlantic Ocean and features an extensive field of mobile sand dunes. Despite continuous exploitation, the area's sea lion population continues to be the largest in Uruguay.",
- "matters": "Cabo Polonio and the surrounding area of land and sea are protected due to their natural value, forming part of the SNAP National System of Protected Areas and UNESCO's Bañados del Este Biosphere Reserve.",
+ "story": "Cabo Polonio is a hamlet located on the eastern coast of Uruguay in the Rocha Department. It sits on the tip of a peninsula extending into the Atlantic Ocean and is notable for its sand dunes and natural features. Despite continuous exploitation, the sea lion population here continues to be the largest in Uruguay.",
+ "matters": "Cabo Polonio and the surrounding area of land and sea are protected due to their natural value, and have been included in Uruguay's SNAP National System of Protected Areas since 2009. The total protected area covers 25,820 hectares.",
  "article": "Cabo Polonio",
  "id": "xuruguay",
  "name": "Cabo Polonio National Park",
@@ -8,8 +8,8 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 7527,
-  "candidatesTokenCount": 121,
-  "totalTokenCount": 7648,
+  "candidatesTokenCount": 131,
+  "totalTokenCount": 7658,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -18,6 +18,6 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-25T01:20:58+00:00",
- "rejected": "names not in the research text: UNESCO's"
+ "at": "2026-12-25T02:43:50+00:00",
+ "rejected": "names not in the research text: Uruguay's"
 }
