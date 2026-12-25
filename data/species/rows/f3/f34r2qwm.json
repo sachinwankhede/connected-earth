@@ -1,0 +1,49 @@
+{
+ "about": "The woolly hare is a thick-furred species of hare found in the montane grasslands of western and central China, northern India, and Nepal.",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1384818560,
+  "title": "Lepus oiostolus"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "c": "LC",
+  "q": "Q578083"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Lepus oiostolus",
+ "name": "Woolly hare",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "f34r2qwm",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Leporidae",
+  "gname": "Lepus oiostolus Hodgson, 1840",
+  "key": 2436727,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lagomorpha",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "order-default"
+ },
+ "wiki": "Lepus oiostolus"
+}

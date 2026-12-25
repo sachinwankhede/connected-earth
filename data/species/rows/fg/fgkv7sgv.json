@@ -1,0 +1,49 @@
+{
+ "about": "The Indian palm squirrel or three-striped palm squirrel is a species of rodent in the family Sciuridae found naturally in India (south of the Vindhyas), Pakistan (eastern districts of Karachi),…",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1391192415,
+  "title": "Funambulus palmarum"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "c": "LC",
+  "q": "Q305626"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Funambulus palmarum",
+ "name": "Indian palm squirrel",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "fgkv7sgv",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Sciuridae",
+  "gname": "Funambulus palmarum (Linnaeus, 1766)",
+  "key": 2437246,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "order-default"
+ },
+ "wiki": "Funambulus palmarum"
+}

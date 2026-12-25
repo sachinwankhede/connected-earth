@@ -1,8 +1,8 @@
 {
  "entry": {
-  "attempts": 1,
+  "attempts": 2,
   "hold_until": "2027-01-24",
-  "reason": "summary",
+  "reason": "trophic",
   "steps": {
    "conservation": {
     "detail": "LC",
@@ -17,8 +17,8 @@
     "result": "found"
    },
    "summary": {
-    "detail": "the summary never names the species (caeruleus): the page is probably about its genus or a neighbouring species; a person decides",
-    "result": "missing"
+    "detail": "The Chinese whistling thrush is a bird in the Old World flycatchers family Musci",
+    "result": "found"
    },
    "taxonomy": {
     "detail": "exact Myophonus caeruleus (Scopoli, 1786)",
