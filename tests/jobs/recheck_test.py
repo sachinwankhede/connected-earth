@@ -42,7 +42,6 @@ class Conservation(unittest.TestCase):
         c, _ = rc.recheck_conservation('.', lambda n: [bind('Proteles cristatus', 'Q211005', 'Q1')], '2026-12-18', 0, True, rows, pause=0); self.assertEqual(c['same'], 1)
         self.assertNotIn('at', rows['a1']['cons'])
 
-
 class DropAbout(unittest.TestCase):   # #1968: the combined sentence files go once every sentence and stamp is on its row
     def _tree(self, row_about, stamp_rev, rowrev):
         import rows_test as RT
@@ -65,8 +64,6 @@ class FillTax(unittest.TestCase):
     def test_a_match_that_is_gone_is_cleared_from_the_row(self):   # a group, or a taxon whose entry was dropped
         rows = {'g': {'sid': 'g', 'sk': 'group', 'tax': {'key': 1}}, 'b': {'sid': 'b', 'sk': 'taxon', 'tax': {'key': 1}}, 'c': {'sid': 'c', 'sk': 'group'}}
         self.assertEqual(rc.fill_tax('.', dry=True, rows=rows, tax={}), (2, 1))
-
-
 
 class FillCons(unittest.TestCase):   # #1802 stage 3
     def test_the_status_goes_into_the_row_and_a_gone_one_is_cleared(self):
@@ -304,17 +301,18 @@ class RetireConservation(unittest.TestCase):   # #1802 stage 3b
         d = self._root(None, asked=('abc', 'zzz')); import json as _j; r = os.path.join(d, 'data', 'species', 'rows', 'ab', 'abc.json'); row = _j.load(open(r)); row['sk'] = 'group'; _j.dump(row, open(r, 'w'))
         self.assertEqual(rc.retire_conservation(d, dry=False)[1], [])   # asked about a group row (and an id with no row): nothing to carry, the entry goes with the file
 
-if __name__ == '__main__': unittest.main()
-
-
 class DropAboutCopies(unittest.TestCase):   # #1968: a row that lacks its sentence or stamp gets it from the files before they go
     def test_a_row_short_of_its_sentence_and_source_is_filled_and_the_files_go(self):
         import rows_test as RT, species
         d = tempfile.mkdtemp(); RT.build(d)
-        RT.w(d, 'data/species/rows/a1/a1.json', dict(RT.row('a1', 'Calla', 'Calla', sk='group', latin='Calla')), indent=1)
+        RT.w(d, 'data/species/rows/a1/a1.json', {k: v for k, v in RT.row('a1', 'Calla', 'Calla', sk='group', latin='Calla').items() if k not in ('about', 'aboutFrom')}, indent=1)
         json.dump({'Calla': 'Calla is a genus of flowering plants in the family Araceae.'}, open(os.path.join(d, 'data/species/about.json'), 'w'))
         json.dump({'Calla': {'rev': 77, 'at': '2026-12-18'}}, open(os.path.join(d, 'data/species/about_source.json'), 'w'))
         self.assertEqual(rc.drop_about_files(d, dry=True), (1, ['a1'])); self.assertTrue(os.path.exists(os.path.join(d, 'data/species/about.json')))
         self.assertEqual(rc.drop_about_files(d, dry=False), (1, [])); r = species.table(d)['a1']
         self.assertEqual(r['about'], 'Calla is a genus of flowering plants in the family Araceae.'); self.assertEqual(r['aboutFrom'], {'title': 'Calla', 'rev': 77, 'at': '2026-12-18'})
         self.assertFalse(os.path.exists(os.path.join(d, 'data/species/about.json')))
+
+
+if __name__ == '__main__':
+    unittest.main()

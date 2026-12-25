@@ -128,9 +128,6 @@ class ContractTests(unittest.TestCase):
         with self.assertRaises(ValueError): self.w.miss('aa', 'nophoto', 'commons')
         with self.assertRaises(ValueError): self.w.note_tried('aa', 'commons')
 
-if __name__ == '__main__': unittest.main()
-
-
 class INaturalistTests(unittest.TestCase):
     """The identity check and the candidate filter of the iNaturalist source (pure functions; the network is not touched)."""
     BOX = {'coordinates': [[[-90.2, 44.8], [-89.8, 44.8], [-89.8, 45.2], [-90.2, 45.2], [-90.2, 44.8]]]}
@@ -159,3 +156,7 @@ class INaturalistTests(unittest.TestCase):
                     self.ob(taxon={}), self.ob(obscured=True), self.ob(geoprivacy='obscured'), self.ob(taxon_geoprivacy='obscured')):
             self.assertEqual(ps.inat_candidates([bad]), [], bad)
         self.assertEqual(len(ps.inat_candidates([self.ob(id=i) for i in range(1, 9)])), ps.INAT_TRY, 'at most INAT_TRY candidates')
+
+
+if __name__ == '__main__':
+    unittest.main()
