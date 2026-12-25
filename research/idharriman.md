@@ -77,7 +77,7 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-25. 
 | Silvery lupine -> Coyote | gf | Canis latrans -> Lupinus argenteus | 0 record(s):  |
 | Trumpeter swan -> Coyote | g | Canis latrans -> Cygnus buccinator | 2 record(s): Canis latrans eats Cygnus buccinator; Canis latrans preysOn Cygnus buccinator |
 | Mallard -> Coyote | g | Canis latrans -> Anas platyrhynchos | 3 record(s): Canis latrans eats Anas platyrhynchos; Canis latrans preysOn Anas platyrhynchos; Coyote eats Anas platyrhynchos |
-| Mule deer -> Coyote | g | Canis latrans -> Odocoileus hemionus | 6+ record(s): Canis latrans eats Odocoileus hemionus columbianus; Canis latrans preysOn Odocoileus hemionus columbianus; Canis latrans eats Odocoileus hemionus |
+| Mule deer -> Coyote | g | Canis latrans -> Odocoileus hemionus | 5+ record(s): Canis latrans eats Odocoileus hemionus columbianus; Canis latrans preysOn Odocoileus hemionus columbianus; Canis latrans eats Odocoileus hemionus |
 | American red squirrel -> Coyote | g | Canis latrans -> Tamiasciurus hudsonicus | 3 record(s): Canis latrans eats Tamiasciurus hudsonicus; Coyote eats Tamiasciurus hudsonicus |
 | Moose -> Coyote | g | Canis latrans -> Alces alces | 2 record(s): Canis latrans eats Alces alces |
 | Common raven -> Coyote | g | Canis latrans -> Corvus corax | 1 record(s): Canis latrans eats Corvus corax |
