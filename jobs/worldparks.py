@@ -95,4 +95,7 @@ for ct in want:
     print('%s: %d found, quota %d' % (ct, len(L), quota), file=sys.stderr); time.sleep(1.5)
 os.makedirs(os.path.join(here, 'reports'), exist_ok=True)
 json.dump(out, open(os.path.join(here, 'reports', 'worldparks.json'), 'w'), ensure_ascii=False, indent=1)
+for ct, v in out.items():   # the run summary cannot be read through the API: the log carries the same candidates, one JSON line each
+    for c in v['new']:
+        print('CANDIDATE ' + json.dumps({'name': c['name'], 'country': ct, 'lat': c['lat'], 'lon': c['lon'], 'wiki': urllib.parse.unquote(c['art'].rsplit('/', 1)[-1]).replace('_', ' ')}, ensure_ascii=False), file=sys.stderr)
 print('**%d countries, %d new parks listed.**\n\n' % (len(out), total) + '\n'.join(lines))
