@@ -3,23 +3,23 @@
  "problems": [],
  "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Red Rock Canyon State Park features scenic desert cliffs, buttes, and spectacular rock formations formed 3 million years ago in California, USA. The park covers approximately 27,000 acres and includes vivid colors from alternate layers of white clay and red sandstone.",
- "matters": "Three overlapping desert ecosystems provide for wildlife that includes eagles, falcons, roadrunners, hawks, coyotes, kit foxes, bobcats, lizards, mice, and squirrels. The park also protects significant paleontology sites and two natural preserves.",
+ "story": "Red Rock Canyon State Park features scenic desert cliffs, buttes and spectacular rock formations in California, USA. Formed 3 million years ago, the state park covers approximately 27,000 acres within the Mojave Sector of the Tehachapi District.",
+ "matters": "Three overlapping desert ecosystems provide for the wildlife that includes eagles, falcons, roadrunners, hawks, coyotes, kit foxes, bobcats, lizards, mice and squirrels. The park protects significant paleontology sites and the remains of 1890s-era mining operations.",
  "id": "caredrockcanyon",
  "name": "Red Rock Canyon State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 3592,
-  "candidatesTokenCount": 37,
-  "totalTokenCount": 3629,
+  "promptTokenCount": 3600,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3645,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 3592
+    "tokenCount": 3600
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-25T02:45:11+00:00"
+ "at": "2026-12-25T03:43:11+00:00"
 }

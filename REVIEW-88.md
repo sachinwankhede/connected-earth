@@ -80,9 +80,9 @@
 
 ## Defensores del Chaco National Park (`xparaguay`)
 
-**Story** (42 words): Defensores del Chaco National Park is the largest protected area in Paraguay, covering an area of 720.000 ha. The park covers a vast plain, and the vegetation includes white quebracho, palo santo, samuù, low forests, thorn bushes, and various species of cactus.
+**Story** (38 words): Defensores del Chaco National Park covers 720.000 ha in Paraguay and is the largest protected area in the country. Created on 6 August 1975, the park covers a vast plain with low forests, thorn bushes, and cactus species.
 
-**Why it matters** (28 words): It is an excellent area for large mammals such as the cats jaguar, puma, tirika, and jaguarundi, various species of armadillos, monkeys, Chacoan peccary, and South American tapir.
+**Why it matters** (39 words): The park is an excellent area for large mammals such as jaguars, pumas, Chacoan peccaries, and South American tapirs. It also includes Cerro León, which is a unique geological formation in the Chaco made of a succession of hills.
 
 ## Varirata National Park and the Owen Stanley foothills (`xpng`)
 

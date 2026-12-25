@@ -1,0 +1,22 @@
+{
+ "story": "The Pinelands National Reserve is in New Jersey and covers 1.1 million acres. It is the largest remaining example of the Atlantic coastal pine barrens ecosystem. The area is home to rare pygmy pitch pines and carnivorous plants.",
+ "matters": "This place helps recharge the Kirkwood–Cohansey aquifer, which contains some of the purest water in the United States.",
+ "article": "New Jersey Pine Barrens",
+ "id": "xusnj",
+ "name": "New Jersey Pine Barrens (Pinelands National Reserve)",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 7199,
+  "candidatesTokenCount": 82,
+  "totalTokenCount": 7281,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7199
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T03:43:10+00:00"
+}

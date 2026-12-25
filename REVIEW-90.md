@@ -2,9 +2,9 @@
 
 ## Syrian Steppe and Palmyra (`xsyria`)
 
-**Story** (31 words): The Syrian Steppe and Palmyra is located in Syria. The region includes white wormwood and the long-eared hedgehog. The ancient city of Palmyra is situated in an oasis surrounded by palms.
+**Story** (36 words): The Syrian Steppe and Palmyra is located in Syria and covers an area of desert, semi-desert, and steppe. The ancient city of Palmyra lies in an oasis surrounded by palms and is overlooked by mountain ranges.
 
-**Why it matters** (24 words): This desert ecosystem belongs to the Syrian Desert, which covers parts of West Asia including Syria. The desert is threatened by drought and over-grazing.
+**Why it matters** (23 words): The region is home to climax plants such as white wormwood and Stipa barbata, and provides rangeland for livestock grazed by Bedouin herdsmen.
 
 ## Yushan National Park (`xtaiwan`)
 
@@ -60,6 +60,12 @@
 
 **Why it matters** (33 words): The park provides a unique alpine semi-tundra moorland habitat that is home to rare plants, birds, and animals, including breeding rock ptarmigan, Eurasian dotterel, snow bunting, golden eagle, ring ouzel, and red grouse.
 
+## Cabo Polonio National Park (`xuruguay`)
+
+**Story** (42 words): Cabo Polonio National Park is located on the eastern coast of Uruguay in the Rocha Department. It covers 25,820 hectares of land and Atlantic Ocean. The area is notable for its sand dunes and is home to a large sea lion population.
+
+**Why it matters** (27 words): The area is important for its natural value and is part of the Bañados del Este Biosphere Reserve. It also shelters a large population of sea lions.
+
 ## Mobile-Tensaw River Delta (`xusal`)
 
 **Story** (37 words): The Mobile-Tensaw River Delta is the largest river delta and wetland in Alabama, covering roughly 300 sq mi. It is home to American alligators, alligator gars, great blue herons, and ospreys across swamps, marshes, and bottomland forests.
@@ -83,10 +89,4 @@
 **Story** (40 words): The Bombay Hook National Wildlife Refuge is a 15,978-acre National Wildlife Refuge located in Delaware, USA, along Delaware Bay. Established on March 16, 1937, it protects wildlife and serves as a refuge and breeding ground for migratory and wintering waterfowl.
 
 **Why it matters** (33 words): The refuge is a focal point for waterfowl migrating along the Atlantic Flyway and for shorebirds visiting Delaware Bay, which is the second largest staging area for spring migratory shorebirds in North America.
-
-## Okefenokee National Wildlife Refuge (`xusga`)
-
-**Story** (39 words): The Okefenokee National Wildlife Refuge is a 402,000-acre National Wildlife Refuge located in Georgia and Florida, United States. Established in 1937, it protects a majority of the Okefenokee Swamp and is home to an abundance of plants and animals.
-
-**Why it matters** (27 words): The Okefenokee Swamp is one of the world's largest intact freshwater ecosystems and is world renowned for its amphibian populations that serve as bio-indicators of global health.
 

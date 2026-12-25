@@ -8,9 +8,9 @@
 
 ## Natural Bridge State Park (`vanaturalbridge`)
 
-**Story** (38 words): Natural Bridge State Park is situated in Rockbridge County, Virginia, United States. It features a 215-foot-high natural arch within a gorge carved by Cedar Creek. The site includes the trail along Cedar Creek and the 30-foot-tall Lace Falls.
+**Story** (40 words): Natural Bridge is a geological formation in Rockbridge County, Virginia, United States, featuring a 215-foot-high natural arch. Managed by the Commonwealth of Virginia as Natural Bridge State Park, it includes attractions like the trail along Cedar Creek and Lace Falls.
 
-**Why it matters** (30 words): The park shelters a variety of local species such as the white-tailed deer and American black bear. It is designated as a Virginia Historic Landmark and a National Historic Landmark.
+**Why it matters** (21 words): The park protects a historic limestone arch carved by Cedar Creek, which is the remaining roof of an ancient underground river.
 
 ## New River Trail State Park (`vanewrivertrail`)
 

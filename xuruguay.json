@@ -1,0 +1,22 @@
+{
+ "story": "Cabo Polonio National Park is located on the eastern coast of Uruguay in the Rocha Department. It covers 25,820 hectares of land and Atlantic Ocean. The area is notable for its sand dunes and is home to a large sea lion population.",
+ "matters": "The area is important for its natural value and is part of the Bañados del Este Biosphere Reserve. It also shelters a large population of sea lions.",
+ "article": "Cabo Polonio",
+ "id": "xuruguay",
+ "name": "Cabo Polonio National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 7527,
+  "candidatesTokenCount": 95,
+  "totalTokenCount": 7622,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7527
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T03:42:54+00:00"
+}

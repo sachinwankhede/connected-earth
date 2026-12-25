@@ -1,6 +1,6 @@
 {
- "story": "The Syrian Steppe and Palmyra is located in Syria. The region includes white wormwood and the long-eared hedgehog. The ancient city of Palmyra is situated in an oasis surrounded by palms.",
- "matters": "This desert ecosystem belongs to the Syrian Desert, which covers parts of West Asia including Syria. The desert is threatened by drought and over-grazing.",
+ "story": "The Syrian Steppe and Palmyra is located in Syria and covers an area of desert, semi-desert, and steppe. The ancient city of Palmyra lies in an oasis surrounded by palms and is overlooked by mountain ranges.",
+ "matters": "The region is home to climax plants such as white wormwood and Stipa barbata, and provides rangeland for livestock grazed by Bedouin herdsmen.",
  "article": "Palmyra",
  "id": "xsyria",
  "name": "Syrian Steppe and Palmyra",
@@ -8,8 +8,8 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 7549,
-  "candidatesTokenCount": 84,
-  "totalTokenCount": 7633,
+  "candidatesTokenCount": 91,
+  "totalTokenCount": 7640,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -18,5 +18,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-25T02:43:34+00:00"
+ "at": "2026-12-25T03:42:05+00:00"
 }

@@ -1,6 +1,6 @@
 {
- "story": "Natchez Trace State Park is a state park located in western Tennessee, in the United States. The park covers more than 48,000 acres and features several wilderness trails, camping, horseback riding, and waterfront activities. It was named for the historic Natchez Trace woodland path.",
- "matters": "The park was built during the New Deal on land bought from residents who could no longer farm the land due to erosion. It includes many acres of woodlands and four lakes.",
+ "story": "Natchez Trace State Park is a state park located in western Tennessee, in the United States. It covers more than 48,000 acres and was built during the New Deal on land bought from residents who could no longer farm due to erosion. Named for the historic Natchez Trace woodland path, the park features woodlands, four lakes, and several trails.",
+ "matters": "The park provides a habitat for numerous recorded species such as the white-tailed deer, coyote, and North American beaver. It also preserves a connection to the historic wilderness trail used by Native Americans, explorers, and traders.",
  "article": "Natchez Trace",
  "id": "tnnatcheztrace",
  "name": "Natchez Trace State Park",
@@ -8,8 +8,8 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 5901,
-  "candidatesTokenCount": 109,
-  "totalTokenCount": 6010,
+  "candidatesTokenCount": 134,
+  "totalTokenCount": 6035,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -18,5 +18,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-25T02:41:55+00:00"
+ "at": "2026-12-25T03:40:08+00:00"
 }
