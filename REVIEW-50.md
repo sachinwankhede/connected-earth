@@ -1,5 +1,11 @@
 # REVIEW-50.md
 
+## Mosquito Creek State Park (`ohmosquitocreek`)
+
+**Story** (41 words): Mosquito Lake State Park is a state park located in Trumbull County, Ohio, United States. It covers 6,601.13 acres and surrounds the southern half of Mosquito Creek Lake. Visitors can enjoy picnicking, camping, designated hiking trails, and various water recreation opportunities.
+
+**Why it matters** (28 words): The reservoir provides flood protection for the upper Ohio River, Beaver River and the Mahoning River valley. It was constructed for flood control and the regulation of streamflow.
+
 ## Rocky Fork State Park (`ohrockyfork`)
 
 **Story** (41 words): Rocky Fork State Park is a public recreation area located in Highland County, Ohio, United States. Its central feature is 2,080-acre Rocky Fork Lake and its 31 miles of shoreline. The lake was added to the state park system in 1950.
@@ -83,10 +89,4 @@
 **Story** (52 words): Lake Eufaula State Park is a 2,853-acre Oklahoma state park located in McIntosh County, Oklahoma on Lake Eufaula. Created in 1965, the park was formerly known as Fountainhead State Park before changing its name in 2002. It features a swimming area with a beach, boat ramps, and the Deep Fork Nature Center.
 
 **Why it matters** (23 words): The park provides a home for various local wildlife species recorded within the area, such as the Northern Cardinal and the Tufted Titmouse.
-
-## Lake Murray State Resort Park (`oklakemurraystater`)
-
-**Story** (38 words): Lake Murray State Resort Park is located in Oklahoma, USA. It is home to various plants and animals such as the Virginian Juniper, Blackjack oak, Post Oak, Eastern Persimmon, White-tailed deer, Fox squirrel, North American beaver, and Raccoon.
-
-**Why it matters** (25 words): The area supports diverse species including the Carolina Chickadee, Northern Cardinal, Tufted Titmouse, American Crow, Turkey vulture, Striped skunk, Nine-banded armadillo, and Convergent lady beetle.
 

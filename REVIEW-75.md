@@ -1,5 +1,11 @@
 # REVIEW-75.md
 
+## Bomoseen State Park (`vtbomoseen`)
+
+**Story** (42 words): Bomoseen State Park is a 3,576-acre state park located in the Taconic Mountains on the western shore of Lake Bomoseen, Vermont, USA. Its boundaries surround nearby Glen Lake and forested land comprising the camping area that is Half Moon Pond State Park.
+
+**Why it matters** (30 words): The Glen Lake Trail connects the Bomoseen campground with the Half Moon campground. Park rangers offer interpretive programs including night hikes, campfire programs, amphibian explorations, and nature crafts and games.
+
 ## Burton Island State Park (`vtburtonisland`)
 
 **Story** (30 words): Burton Island State Park is a state park in northwest Vermont, United States. It comprises Burton Island, an island of 253 acres located off St. Albans Point in Lake Champlain.
@@ -83,10 +89,4 @@
 **Story** (36 words): Niquette Bay State Park is a 584 acres state park in Colchester, Vermont, on the shore of Lake Champlain. It features a swimming beach and hiking trails through the forested area leading down to the beach.
 
 **Why it matters** (20 words): The day-use park is located just off Route 2, about 4 miles from Sand Bar State Park in Milton, Vermont.
-
-## North Hero State Park (`vtnorthhero`)
-
-**Story** (38 words): North Hero State Park is a 399-acre day use state park on Lake Champlain in North Hero, Vermont. It features a concrete boat ramp, picnic area, and a beach area with a portable toilet during the summer season.
-
-**Why it matters** (20 words): The park serves as a stop on the Lake Champlain Paddlers' Trail and provides a habitat for various local species.
 

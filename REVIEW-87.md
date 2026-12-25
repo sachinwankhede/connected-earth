@@ -1,5 +1,17 @@
 # REVIEW-87.md
 
+## Ahwar of Southern Iraq (Mesopotamian Marshes) (`xiraq`)
+
+**Story** (60 words): The Mesopotamian Marshes are a wetland area located in southern Iraq and southwestern Iran as well as partially in northern Kuwait. Originally covering an area of 20,000 km2, the marshes form a unique landscape home to the Marsh people, who harvest reeds and rice, fish, and herd water buffalo. The marshes were listed as an UNESCO Heritage Site in 2016.
+
+**Why it matters** (40 words): The marshes constitute a flooded grasslands and savannas ecoregion and are integral to coastal health by filtering out pollutants and waste before they reach the Gulf. They also serve as spawning and nursery sites for coastal fish and shrimp species.
+
+## The Burren (`xireland`)
+
+**Story** (47 words): The Burren is a rocky landscape centered in County Clare on the west coast of Ireland, covering around 530 square kilometres. It features exposed limestone pavement and supports diverse plant growth due to a long growing season. Traditional strongholds for the European pine marten include the Burren.
+
+**Why it matters** (35 words): The region supports rich plant growth such as the mountain avens. It serves as a traditional stronghold for the European pine marten, whose recovering population helps native red squirrels by preying on invasive grey squirrels.
+
 ## Hula Valley (Hula Nature Reserve and Agamon Hula) (`xisrael`)
 
 **Story** (58 words): The Hula Valley is a topographic depression forming a valley and fertile agricultural region in northern Israel with abundant fresh water that used to be part covered by marshland and Lake Hula. It covers an area of 177 square kilometers. A small section of the valley was later reflooded in an attempt to revive a nearly extinct ecosystem.
@@ -77,16 +89,4 @@
 **Story** (49 words): Al Shouf Cedar Nature Reserve is a forest located in the Chouf and Aley districts of Lebanon on the slopes of Jebel Baruk mountain. Covering 550 km2, it is the largest natural reserve in Lebanon. It contains the Lebanon cedar forests of Barouk, Maaser el Shouf and Ain Zhalta-Bmohray.
 
 **Why it matters** (35 words): The reserve forms the last natural limits to the spread of Cedrus libani on the planet. Its forests play a crucial role as a carbon sink and help stabilize and protect soils on steep slopes.
-
-## Sehlabathebe National Park (`xlesotho`)
-
-**Story** (39 words): Sehlabathebe National Park is located in the Maloti Mountains in Qacha's Nek District, Lesotho, at an average elevation of some 2,400 metres above sea level. Established on 8 May 1969, the park features grasslands, cliffs, waterfalls, and rock dwellings.
-
-**Why it matters** (37 words): The park is part of the Maloti-Drakensberg World Heritage Site and its larger ecosystem functions provide freshwater to Lesotho, South Africa, and Namibia. Endangered species such as the Cape vulture and bearded vulture find a home here.
-
-## Sapo National Park (`xliberia`)
-
-**Story** (53 words): Sapo National Park is located in Sinoe County, Liberia, and covers an area of 1,804 square kilometers. It is the country's largest protected area of rainforest and contains the second-largest area of primary tropical rainforest in West Africa. The park is home to wildlife including the African forest elephant and the pygmy hippopotamus.
-
-**Why it matters** (29 words): The park is located in the Upper Guinean forest ecosystem, which is a biodiversity hotspot. This ecosystem contains the highest mammal species diversity of any region in the world.
 

@@ -1,5 +1,11 @@
 # REVIEW-59.md
 
+## Palo Duro Canyon State Park (`txpalodurocanyon`)
+
+**Story** (36 words): Palo Duro Canyon State Park is a state park located in Texas, United States. Opened in 1934, the park covers 28,000 acres. Two threatened species live here: the Palo Duro mouse and the Texas horned lizard.
+
+**Why it matters** (19 words): Two threatened species, the Palo Duro mouse and the Texas horned lizard, live in Palo Duro Canyon State Park.
+
 ## Palo Pinto Mountains State Park (`txpalopintomountai`)
 
 **Story** (35 words): Palo Pinto Mountains State Park is a 4,871-acre state park in Palo Pinto and Stephens County, Texas, near the City of Strawn. It surrounds Tucker Lake and is located in the Western Cross Timbers Ecoregion.
@@ -83,10 +89,4 @@
 **Story** (40 words): The Apostle Islands National Lakeshore consists of 21 islands and shoreline encompassing 69,540 acres in northern Wisconsin, on the shore of Lake Superior. Established in 1970, it is known for its historic lighthouses, sandstone sea caves, and old-growth remnant forests.
 
 **Why it matters** (26 words): The national lakeshore contains natural animal habitats and supports larger wildlife such as white-tailed deer and black bears, alongside smaller mammals and over 800 plant species.
-
-## Arapaho National Wildlife Refuge (`usarapahonationalwildlif`)
-
-**Story** (36 words): Arapaho National Wildlife Refuge is a United States National Wildlife Refuge located in north-central Colorado. Established in 1967, it was created in part to furnish waterfowl with a suitable place to nest and rear their young.
-
-**Why it matters** (27 words): The refuge manages and protects natural resources for future generations and was established to offset losses of nesting habitat in the prairie wetland region of the Midwest.
 

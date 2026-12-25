@@ -1,5 +1,11 @@
 # REVIEW-48.md
 
+## Bear Mountain State Park (`nybearmountain`)
+
+**Story** (41 words): Bear Mountain State Park is a state park located on the west bank of the Hudson River in Rockland and Orange counties, New York. It lies within the Northeastern coastal forests ecoregion and includes Bear Mountain, Dunderberg Mountain, and West Mountain.
+
+**Why it matters** (29 words): The park lies within the Northeastern coastal forests ecoregion and features the Trailside Museums and Zoo, which is home to a wide variety of local injured or rehabilitating animals.
+
 ## Captree/Robert Moses State Park (`nycaptreerobertmos`)
 
 **Story** (39 words): Captree State Park is a 340-acre state park located in New York, United States. It is situated on the easternmost end of Jones Beach Island and overlooks the Fire Island Inlet. The park is home to the Captree Fleet.
@@ -32,9 +38,9 @@
 
 ## Harriman State Park (`nyharriman`)
 
-**Story** (45 words): Harriman State Park is a 48,556-acre state park in the U.S. state of New York, located in Rockland and Orange counties. It is the state's second largest state park and features 31 lakes, multiple streams, public camping areas, and over 200 miles of hiking trails.
+**Story** (41 words): Harriman State Park covers 48,556 acres in the U.S. state of New York, in Rockland and Orange counties. It is the state's second largest state park and features 31 lakes, multiple streams, public camping areas, and over 200 miles of trails.
 
-**Why it matters** (25 words): The park lies within the Northeastern coastal forests ecoregion and borders several other protected areas, including Bear Mountain State Park and the Sterling Forest reserve.
+**Why it matters** (24 words): The park lies within the Northeastern coastal forests ecoregion and connects to other protected forests such as Bear Mountain State Park and Sterling Forest.
 
 ## Heckscher State Park (`nyheckscher`)
 
@@ -83,10 +89,4 @@
 **Story** (42 words): Robert Moses State Park is a state park in southern Suffolk County, New York, on the western end of Fire Island. Established in 1908, it is the oldest state park on Long Island and is known for its five-mile stretch of beaches.
 
 **Why it matters** (23 words): The park facilitates access to the Fire Island National Seashore immediately to the east and is set among native trees and beach vegetation.
-
-## Sampson State Park (`nysampson`)
-
-**Story** (41 words): Sampson State Park is a state park located in Seneca County, New York, on the east shore of Seneca Lake. The 2,070-acre state park is situated on the site of the former Sampson Naval Training Station and Sampson Air Force Base.
-
-**Why it matters** (30 words): The park provides a home for wildlife and plant species such as the Virginian Juniper, American beech, and Bur oak, while preserving the history of a former military training site.
 

@@ -1,5 +1,11 @@
 # REVIEW-92.md
 
+## Espiritu Santo Highland Forest (`xvanuatu`)
+
+**Story** (31 words): Espiritu Santo Highland Forest is in Vanuatu. The island belongs to the archipelago of Vanuatu in the Pacific region of Melanesia. Vanuatu's highest peak is Mount Tabwemasana in west-central Espiritu Santo.
+
+**Why it matters** (19 words): The island provides habitat for various species including the Pacific imperial pigeon, swamp harrier, and the fawn leaf-nosed bat.
+
 ## South Luangwa National Park (`xzambia`)
 
 **Story** (52 words): South Luangwa National Park covers 9,050 square kilometres in eastern Zambia in the valley of the Luangwa River. It was founded as a game reserve in 1938 and became a national park in 1972. The meandering Luangwa River and its lagoons support over 400 bird species and more than 60 mammal species.

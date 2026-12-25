@@ -1,5 +1,11 @@
 # REVIEW-76.md
 
+## North Hero State Park (`vtnorthhero`)
+
+**Story** (38 words): North Hero State Park is a 399-acre day use state park on Lake Champlain in North Hero, Vermont. It features a concrete boat ramp, picnic area, and a beach area with a portable toilet during the summer season.
+
+**Why it matters** (20 words): The park serves as a stop on the Lake Champlain Paddlers' Trail and provides a habitat for various local species.
+
 ## Perry Holbrook Memorial State Park (`vtperryholbrookmem`)
 
 **Story** (24 words): Perry Holbrook Memorial State Park is located in Vermont, USA. It is home to species such as the Moose, Snowshoe hare, and Black-capped Chickadee.
@@ -38,9 +44,9 @@
 
 ## Columbia Hills State Park (`wacolumbiahills`)
 
-**Story** (37 words): Columbia Hills State Park is a Washington public recreation area located in Washington, USA, occupying 3,338 acres on Horsethief Lake. It was created in 2003 with the merger of Horsethief Lake State Park and Dalles Mountain Ranch.
+**Story** (39 words): Columbia Hills State Park is a Washington public recreation area occupying 3,338 acres on Horsethief Lake, an impoundment of the Columbia River. Several petroglyph panels saved from inundation by the nearby Dalles Dam have been installed in the park.
 
-**Why it matters** (19 words): The park provides a home for wildlife and features petroglyph panels saved from inundation by the nearby Dalles Dam.
+**Why it matters** (19 words): The state park offers 12 miles of trails and various outdoor activities such as hiking, rock climbing, and windsurfing.
 
 ## Deception Pass State Park (`wadeceptionpass`)
 
@@ -83,10 +89,4 @@
 **Story** (39 words): Mount Pilchuck State Park is located in Washington, USA, covering 1,903 acres of alpine scenery on the western edges of the Cascade Mountains. It features Mount Pilchuck itself, an old fire lookout on the summit, and a three-mile trail.
 
 **Why it matters** (25 words): The surrounding area includes the Mount Baker-Snoqualmie National Forest and provides a home for wildlife such as the American black bear and the American pika.
-
-## Nisqually State Park (`wanisqually`)
-
-**Story** (33 words): Nisqually State Park covers 1,300 acres of Washington, USA, near Eatonville. It opened in January 2016 and is jointly managed by the Washington State Parks and Recreation Commission and the Nisqually Indian Tribe.
-
-**Why it matters** (37 words): The forested site features rivers that are known to be an important habitat for salmon. As of 2022, the park is surrounded by other protected lands including the UW Pack Experimental Forest and Nisqually Land Trust holdings.
 

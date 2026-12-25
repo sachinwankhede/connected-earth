@@ -1,5 +1,17 @@
 # REVIEW-84.md
 
+## Hot Springs State Park (`wyhotsprings`)
+
+**Story** (50 words): Hot Springs State Park is a public recreation area in Thermopolis, Wyoming, known for its hot springs. A small herd of bison was established in 1916 and maintained at 15 animals. The park features a suspension foot bridge across the Big Horn River and terraces made of naturally forming travertine.
+
+**Why it matters** (30 words): Designated as the State Bison Herd, the bison are maintained according to the carrying capacity of the pasture. The petroglyph site at Legend Rock is also part of the park.
+
+## Independence Rock (`wyindependencerock`)
+
+**Story** (52 words): Independence Rock is a large granite rock approximately 130 feet high, 1,900 feet long, and 850 feet wide, located in southwestern Natrona County, Wyoming, United States. It is an isolated peak at the southeast end of the Granite Mountains in the high plateau region of central Wyoming, adjacent to the Sweetwater River.
+
+**Why it matters** (27 words): During the middle of the 19th century, it formed a prominent and well-known landmark on the Oregon, Mormon, and California emigrant trails where travelers carved their names.
+
 ## Keyhole Reservoir State Park (`wykeyholereservoir`)
 
 **Story** (40 words): Keyhole State Park is a public recreation area surrounding Keyhole Reservoir, located ten miles northeast of Moorcroft in Crook County, Wyoming. Completed in 1952, the reservoir was formed by the Keyhole Dam project of the United States Bureau of Reclamation.
@@ -77,16 +89,4 @@
 **Story** (46 words): Pendjari National Park covers an area of 2,755 km2 in north-western Benin and is known for its wildlife. Named for the Pendjari River, the park is home to elephants, lions, hippos, and various antelopes. Hills and cliffs in the Atakora range are visible from the park.
 
 **Why it matters** (34 words): The park is part of the WAP Complex, a large protected area in Benin, Burkina Faso and Niger. Since 2005, the protected area is considered a Lion Conservation Unit and a potential lion stronghold.
-
-## Sutjeska National Park (`xbosnia`)
-
-**Story** (51 words): Sutjeska National Park is located in Bosnia and Herzegovina and was established in 1962 as the country's oldest national park. It covers an area of about 17,500 hectares and includes the high peak of Maglić as well as Perućica, which is one of the last two remaining primeval forests in Europe.
-
-**Why it matters** (29 words): The park shelters diverse wildlife including the brown bear, wolf, and Balkan chamois. It forms a transboundary protected area connection with the adjoining Durmitor National Park in northwestern Montenegro.
-
-## Ulu Temburong National Park (`xbrunei`)
-
-**Story** (38 words): Ulu Temburong National Park is the first national park to be established in Brunei, protected since 1991. Covering 550 square kilometres in eastern Brunei, the park contains unspoiled jungle and is known as the Green Jewel of Brunei.
-
-**Why it matters** (23 words): It is an important ecotourism centre and part of the Heart of Borneo international conservation agreement, supporting forest habitats and threatened bird species.
 

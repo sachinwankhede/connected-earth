@@ -1,5 +1,11 @@
 # REVIEW-63.md
 
+## Crooked River National Grassland (`uscrookedrivernationalgr`)
+
+**Story** (42 words): Crooked River National Grassland is located in Jefferson County in the north-central part of the U.S. state of Oregon. It has a land area of 173,629 acres. It contains two National Wild and Scenic Rivers, the Deschutes River and the Crooked River.
+
+**Why it matters** (16 words): The grassland is managed together with the Ochoco National Forest from Forest Service offices in Prineville.
+
 ## Cumberland Island National Seashore (`uscumberlandislandnation`)
 
 **Story** (36 words): Cumberland Island National Seashore preserves most of Cumberland Island in Camden County, Georgia, the largest of Georgia's Golden Isles. The seashore features beaches and dunes, marshes, and freshwater lakes. It includes the 9,886-acre Cumberland Island Wilderness.
@@ -83,10 +89,4 @@
 **Story** (37 words): The Finger Lakes National Forest is the only National Forest in New York and encompasses 16,259 acres of Seneca and Schuyler counties. It has over 30 miles of interconnecting trails that traverse gorges, ravines, pastures, and woodlands.
 
 **Why it matters** (20 words): It is an administrative unit of the Green Mountain National Forest and includes the preservation of historic and archaeological sites.
-
-## Fish Springs National Wildlife Refuge (`usfishspringsnationalwil`)
-
-**Story** (46 words): Fish Springs National Wildlife Refuge is at the southern end of the Great Salt Lake Desert, part of the Great Basin in Juab County, Utah, United States. Serving as an oasis in the Great Basin Desert, it shelters fish, migratory birds, deer, coyotes, pronghorn, and cougars.
-
-**Why it matters** (22 words): The reserve features natural springs that feed wetlands, with fish left over from ancient Lake Bonneville which receded about 14,000 years ago.
 

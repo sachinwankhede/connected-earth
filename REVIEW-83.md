@@ -1,5 +1,17 @@
 # REVIEW-83.md
 
+## North Bend State Park (`wvnorthbend`)
+
+**Story** (58 words): North Bend State Park sits on 2,459 acres along the North Fork of the Hughes River in Ritchie County near Harrisville, West Virginia. The park is named after the sharp bend in the river that formed three sides of the original park boundary, and it includes a 72-mile hiking and biking corridor called the North Bend Rail Trail.
+
+**Why it matters** (26 words): A new 305 acre lake was recently added to the park, which also features a handicapped fishing pier and an Extra Mile Trail suitable for wheelchairs.
+
+## Pipestem Resort State Park (`wvpipestemresort`)
+
+**Story** (38 words): Pipestem Resort State Park is a 4,050-acre state park located in southern West Virginia, on the border between Mercer and Summers counties. It sits in the gorge of the Bluestone River and officially opened on Memorial Day 1970.
+
+**Why it matters** (17 words): The park features a nature center with displays of native plants and animals that offers nature programs.
+
 ## Stonewall Resort State Park (`wvstonewallresort`)
 
 **Story** (57 words): Stonewall Jackson Lake State Park is a state park along the shores of Stonewall Jackson Lake in the U.S. state of West Virginia. The original park was completed in 1990 and consisted of a campground, marina, multi-purpose building, and park offices. For marketing purposes, the resort is referred to as Stonewall Resort and Stonewall Resort State Park.
@@ -77,16 +89,4 @@
 **Story** (31 words): Hawk Springs State Recreation Area is a public recreation area on Hawk Springs Reservoir in Goshen County, Wyoming. The state park occupies fifty-nine acres of land on the reservoir's western shore.
 
 **Why it matters** (26 words): The reservoir is home to a great blue heron rookery, accessible by boat. Other area waterfowl include blue-winged and green-winged teals, gadwalls, wood ducks, and pintails.
-
-## Hot Springs State Park (`wyhotsprings`)
-
-**Story** (50 words): Hot Springs State Park is a public recreation area in Thermopolis, Wyoming, known for its hot springs. A small herd of bison was established in 1916 and maintained at 15 animals. The park features a suspension foot bridge across the Big Horn River and terraces made of naturally forming travertine.
-
-**Why it matters** (30 words): Designated as the State Bison Herd, the bison are maintained according to the carrying capacity of the pasture. The petroglyph site at Legend Rock is also part of the park.
-
-## Independence Rock (`wyindependencerock`)
-
-**Story** (52 words): Independence Rock is a large granite rock approximately 130 feet high, 1,900 feet long, and 850 feet wide, located in southwestern Natrona County, Wyoming, United States. It is an isolated peak at the southeast end of the Granite Mountains in the high plateau region of central Wyoming, adjacent to the Sweetwater River.
-
-**Why it matters** (27 words): During the middle of the 19th century, it formed a prominent and well-known landmark on the Oregon, Mormon, and California emigrant trails where travelers carved their names.
 

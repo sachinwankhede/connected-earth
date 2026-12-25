@@ -798,11 +798,11 @@ Story: Mount Paektu is an active stratovolcano on the Chinese–North Korean bor
 
 Why: The mountain is part of the Changbai Mountains range and includes the Changbaishan Biosphere Reserve, which is important for biodiversity conservation and ecological research.
 
-## Defensores del Chaco National Park (`xparaguay`) - matters has 43 words (limit 40)
+## Defensores del Chaco National Park (`xparaguay`) - numbers not in the research text: 720,000
 
-Story: Defensores del Chaco National Park is the largest protected area in Paraguay. Created on 6 August 1975, it covers an area of 720,000 ha over a vast plain. The park is home to white quebracho, palo santo, samuù, low forests, thorn bushes, and various species of cactus.
+Story: Defensores del Chaco National Park is the largest protected area in Paraguay, covering 720,000 ha. Created in 1975, it features a vast plain and Cerro León, a unique geological formation of hills. It is home to animals like jaguars, pumas, tapirs, and Chacoan peccaries.
 
-Why: The park covers a unique geological formation in the Chaco called Cerro León, which is about 40 km in diameter and made of a succession of hills. It provides an excellent area for large mammals such as the jaguar, puma, and Chacoan peccary.
+Why: The park provides a vital habitat for large mammals and diverse plant species, including white quebracho and palo santo, within the Paraguayan Chaco.
 
 ## Syrian Steppe and Palmyra (`xsyria`) - story has 63 words (limit 60)
 

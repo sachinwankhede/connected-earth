@@ -1,5 +1,11 @@
 # REVIEW-68.md
 
+## Ottawa National Forest (`usottawanationalforest`)
+
+**Story** (42 words): The Ottawa National Forest covers 993,010 acres in the Upper Peninsula of the U.S. state of Michigan, reaching its maximum size in 1935. Established in 1931, the national forest is home to several clans of the Ojibwa people and numerous rocky wetlands.
+
+**Why it matters** (22 words): The forested area features a highly characteristic boreal forest ecosystem. It contains three designated U.S. wilderness areas managed by the Forest Service.
+
 ## Ottawa National Wildlife Refuge (`usottawanationalwildlife`)
 
 **Story** (33 words): Ottawa National Wildlife Refuge is located in Ohio, USA. Established in 1961 and covering about 7,000 acres, this refuge provides an ideal habitat for migratory birds, waterfowl, native wildlife, and several bald eagles.
@@ -83,10 +89,4 @@
 **Story** (36 words): The Rocky Mountain Arsenal National Wildlife Refuge is located in Colorado, United States. More than 330 species of wildlife inhabit the refuge, including raptors, deer, raccoons, coyotes, white pelicans, black-footed ferrets, black-tailed prairie dogs, and bison.
 
 **Why it matters** (24 words): The refuge is home to more than 330 species of wildlife, and supports conservation efforts for bison and endangered species like the bald eagle.
-
-## Routt National Forest (`usrouttnationalforest`)
-
-**Story** (39 words): Routt National Forest is located in northwestern Colorado and was established in 1905 by President Theodore Roosevelt. The forest is named after John Routt, the first Governor of Colorado, and contains seven wilderness areas entirely or partially within it.
-
-**Why it matters** (26 words): The Continental Divide divides the forest in half, with the eastern part drained by the North Platte River and the west drained by the Yampa River.
 

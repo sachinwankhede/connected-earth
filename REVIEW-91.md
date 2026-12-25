@@ -1,5 +1,11 @@
 # REVIEW-91.md
 
+## Delaware Bay and Bombay Hook (`xusde`)
+
+**Story** (40 words): The Bombay Hook National Wildlife Refuge is a 15,978-acre National Wildlife Refuge located in Delaware, USA, along Delaware Bay. Established on March 16, 1937, it protects wildlife and serves as a refuge and breeding ground for migratory and wintering waterfowl.
+
+**Why it matters** (33 words): The refuge is a focal point for waterfowl migrating along the Atlantic Flyway and for shorebirds visiting Delaware Bay, which is the second largest staging area for spring migratory shorebirds in North America.
+
 ## Okefenokee National Wildlife Refuge (`xusga`)
 
 **Story** (39 words): The Okefenokee National Wildlife Refuge is a 402,000-acre National Wildlife Refuge located in Georgia and Florida, United States. Established in 1937, it protects a majority of the Okefenokee Swamp and is home to an abundance of plants and animals.
@@ -46,7 +52,7 @@
 
 **Story** (38 words): The Pinelands National Reserve is in New Jersey and covers 1.1 million acres. It is the largest remaining example of the Atlantic coastal pine barrens ecosystem. The area is home to rare pygmy pitch pines and carnivorous plants.
 
-**Why it matters** (18 words): This place helps recharge the Kirkwood–Cohansey aquifer, which contains some of the purest water in the United States.
+**Why it matters** (18 words): The territory helps recharge the Kirkwood–Cohansey aquifer, which contains some of the purest water in the United States.
 
 ## Adirondack Park (`xusny`)
 
@@ -83,10 +89,4 @@
 **Story** (51 words): The Nuratau-Kyzylkum Biosphere Reserve is located in Uzbekistan. It was established to conserve the biodiversity, landscapes, and cultural assets of the Nuratau Mountain Range and the adjacent Kyzylkum Desert. It is said to be the only place in the world where the endangered Severtsov wild sheep still roam in the wild.
 
 **Why it matters** (36 words): The reserve protects the globally important biodiversity of the Nuratau Mountain Range and the adjacent Kyzylkum Desert. It shelters the endangered Severtsov wild sheep and a diverse spread of nut and fruit trees, including rare walnut.
-
-## Espiritu Santo Highland Forest (`xvanuatu`)
-
-**Story** (31 words): Espiritu Santo Highland Forest is in Vanuatu. The island belongs to the archipelago of Vanuatu in the Pacific region of Melanesia. Vanuatu's highest peak is Mount Tabwemasana in west-central Espiritu Santo.
-
-**Why it matters** (19 words): The island provides habitat for various species including the Pacific imperial pigeon, swamp harrier, and the fawn leaf-nosed bat.
 

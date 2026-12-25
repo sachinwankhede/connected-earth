@@ -1,5 +1,11 @@
 # REVIEW-49.md
 
+## Sampson State Park (`nysampson`)
+
+**Story** (41 words): Sampson State Park is a state park located in Seneca County, New York, on the east shore of Seneca Lake. The 2,070-acre state park is situated on the site of the former Sampson Naval Training Station and Sampson Air Force Base.
+
+**Why it matters** (30 words): The park provides a home for wildlife and plant species such as the Virginian Juniper, American beech, and Bur oak, while preserving the history of a former military training site.
+
 ## Sterling Forest State Park (`nysterlingforest`)
 
 **Story** (31 words): Sterling Forest State Park covers 22,180 acres in the Ramapo Mountains in Orange County, New York. Established in 1998, the state park features lakes, reservoirs, and an eastern hardwood forest habitat.
@@ -83,10 +89,4 @@
 **Story** (40 words): Maumee Bay State Park is a public recreation area located in Ohio, United States. It covers 1,336 acres on the shores of Lake Erie. The site was acquired by the state in 1974 and became a state park in 1975.
 
 **Why it matters** (15 words): Major features of the state park include a nature center and a two-mile-long interpretive boardwalk.
-
-## Mosquito Creek State Park (`ohmosquitocreek`)
-
-**Story** (41 words): Mosquito Lake State Park is a state park located in Trumbull County, Ohio, United States. It covers 6,601.13 acres and surrounds the southern half of Mosquito Creek Lake. Visitors can enjoy picnicking, camping, designated hiking trails, and various water recreation opportunities.
-
-**Why it matters** (28 words): The reservoir provides flood protection for the upper Ohio River, Beaver River and the Mahoning River valley. It was constructed for flood control and the regulation of streamflow.
 

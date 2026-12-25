@@ -1,5 +1,11 @@
 # REVIEW-67.md
 
+## Modoc National Forest (`usmodocnationalforest`)
+
+**Story** (50 words): Modoc National Forest is a 1,654,392-acre U.S. national forest located in Northeastern California. Established on November 29, 1904, it protects parts of Modoc, Lassen, and Siskiyou counties, and was named for the Modoc people. Most of the forest was covered by immense lava flows occurring over the last 500,000 years.
+
+**Why it matters** (37 words): The eastern part of the forest contains the Warner Mountains, and the South Warner Wilderness lies within the forest. Due to elevation and precipitation differences, the forest hosts a large number of plant species, including old-growth areas.
+
 ## Mojave National Preserve (`usmojavenationalpreserve`)
 
 **Story** (42 words): Mojave National Preserve is a US National Preserve located in the Mojave Desert of California, Nevada, USA. Established in 1994, it spans 1,542,776 acres and features the Kelso Dunes, volcanic formations, and the largest and densest Joshua tree forest in the world.
@@ -83,10 +89,4 @@
 **Story** (45 words): Organ Pipe Cactus National Monument covers 1,340 km2 in southern Arizona, sharing a border with Mexico. It is one of the few places in the United States where the senita and organ pipe cactus grow wild, alongside many other plants native to the Sonoran Desert.
 
 **Why it matters** (33 words): In 1976 the monument was declared a Biosphere Reserve by UNESCO. It is bordered to the northwest by Cabeza Prieta National Wildlife Refuge and to the east by the Tohono Oʼodham Indian Reservation.
-
-## Ottawa National Forest (`usottawanationalforest`)
-
-**Story** (42 words): The Ottawa National Forest covers 993,010 acres in the Upper Peninsula of the U.S. state of Michigan, reaching its maximum size in 1935. Established in 1931, the national forest is home to several clans of the Ojibwa people and numerous rocky wetlands.
-
-**Why it matters** (22 words): The forested area features a highly characteristic boreal forest ecosystem. It contains three designated U.S. wilderness areas managed by the Forest Service.
 

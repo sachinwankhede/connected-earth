@@ -1,5 +1,17 @@
 # REVIEW-88.md
 
+## Sehlabathebe National Park (`xlesotho`)
+
+**Story** (39 words): Sehlabathebe National Park is located in the Maloti Mountains in Qacha's Nek District, Lesotho, at an average elevation of some 2,400 metres above sea level. Established on 8 May 1969, the park features grasslands, cliffs, waterfalls, and rock dwellings.
+
+**Why it matters** (37 words): The park is part of the Maloti-Drakensberg World Heritage Site and its larger ecosystem functions provide freshwater to Lesotho, South Africa, and Namibia. Endangered species such as the Cape vulture and bearded vulture find a home here.
+
+## Sapo National Park (`xliberia`)
+
+**Story** (53 words): Sapo National Park is located in Sinoe County, Liberia, and covers an area of 1,804 square kilometers. It is the country's largest protected area of rainforest and contains the second-largest area of primary tropical rainforest in West Africa. The park is home to wildlife including the African forest elephant and the pygmy hippopotamus.
+
+**Why it matters** (29 words): The park is located in the Upper Guinean forest ecosystem, which is a biodiversity hotspot. This ecosystem contains the highest mammal species diversity of any region in the world.
+
 ## Curonian Spit (`xlithuania`)
 
 **Story** (43 words): The Curonian Spit is a 98-kilometre-long, thin, curved sand-dune spit that separates the Curonian Lagoon from the Baltic Sea, shared by Lithuania and Russia. It is home to the highest moving sand dunes in Europe, with some attaining a height of 60 metres.
@@ -77,16 +89,4 @@
 **Story** (38 words): The Judean Desert and Wadi Qelt stretch across the West Bank and Israel, descending from the Judean Mountains to the Dead Sea. This dry desert and valley region features deep ravines, perennial springs, and a well-preserved natural environment.
 
 **Why it matters** (37 words): The desert and wadi support a unique variety of flora and fauna, including rock hyraxes and Nubian ibex living on the cliffs. It is also recognized as an Important Bird Area for its populations of wild birds.
-
-## Defensores del Chaco National Park (`xparaguay`)
-
-**Story** (38 words): Defensores del Chaco National Park covers 720.000 ha in Paraguay and is the largest protected area in the country. Created on 6 August 1975, the park covers a vast plain with low forests, thorn bushes, and cactus species.
-
-**Why it matters** (39 words): The park is an excellent area for large mammals such as jaguars, pumas, Chacoan peccaries, and South American tapirs. It also includes Cerro León, which is a unique geological formation in the Chaco made of a succession of hills.
-
-## Varirata National Park and the Owen Stanley foothills (`xpng`)
-
-**Story** (31 words): Varirata National Park and the Owen Stanley foothills are located in Papua New Guinea. This forest area is home to wildlife including the Raggiana bird-of-paradise, hooded pitohui, and spectacled flying fox.
-
-**Why it matters** (25 words): The park provides a habitat for forest species such as the Raggiana bird-of-paradise, which is an important seed disperser of fruiting trees in New Guinea.
 

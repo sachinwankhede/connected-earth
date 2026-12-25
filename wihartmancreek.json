@@ -1,0 +1,22 @@
+{
+ "story": "Hartman Creek State Park is a 1,417-acre Wisconsin state park near Waupaca. It contains several small lakes and features trails for hiking, biking, and horseback riding.",
+ "matters": "The park includes a section of the Ice Age National Scenic Trail, which connects it to other areas.",
+ "article": "Hartman Creek State Park",
+ "id": "wihartmancreek",
+ "name": "Hartman Creek State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2917,
+  "candidatesTokenCount": 70,
+  "totalTokenCount": 2987,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2917
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T06:16:17+00:00"
+}

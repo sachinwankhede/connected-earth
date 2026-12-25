@@ -1,5 +1,11 @@
 # REVIEW-65.md
 
+## Hart Mountain National Antelope Refuge (`ushartmountainnationalan`)
+
+**Story** (37 words): Hart Mountain National Antelope Refuge is a National Wildlife Refuge on Hart Mountain in southeastern Oregon. Created in 1936, it protects more than 422 square miles and spans habitats ranging from high desert to shallow playa lakes.
+
+**Why it matters** (33 words): The refuge protects more than 300 species of wildlife, including pronghorn, bighorn sheep, mule deer, sage grouse, and Great Basin redband trout. It is among the largest wildlife habitats containing no domestic livestock.
+
 ## Hiawatha National Forest (`ushiawathanationalforest`)
 
 **Story** (60 words): Hiawatha National Forest is a 894,836-acre National Forest in the Upper Peninsula of the state of Michigan in the United States. Many wildlife species roam in this forest including Great Lakes wolves, white-tailed deer, golden eagles, black bears, moose, coyotes, bobcats, bald eagles, beavers, red foxes, river otters, Canadian lynxes, hawks, muskrats, weasels, sandhill cranes, minks, cougars, and wild turkeys.
@@ -83,10 +89,4 @@
 **Story** (50 words): Lake Roosevelt National Recreation Area is located in eastern Washington state. Established in 1946, it encompasses the 130-mile long Franklin D. Roosevelt Lake between Grand Coulee Dam and Northport. The recreation area provides opportunities for fishing, swimming, canoeing, boating, hunting, camping, and visiting historic Fort Spokane and St. Paul's Mission.
 
 **Why it matters** (32 words): The recreation area is a unit of the National Park Service and was created by a memorandum of agreement with the Spokane Tribe, Colville Indian Reservation, and United States Bureau of Reclamation.
-
-## Lava Beds National Monument (`uslavabedsnationalmonume`)
-
-**Story** (26 words): Lava Beds National Monument is located in northeastern California. It includes more than 46,000 acres and has the largest concentration of lava tubes in North America.
-
-**Why it matters** (21 words): The monument has lava tubes and a semi-arid desert environment that support a wide diversity of plant life and native wildlife.
 

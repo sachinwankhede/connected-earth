@@ -1,5 +1,11 @@
 # REVIEW-52.md
 
+## Ozark Forest and Streams (`ozarks`)
+
+**Story** (54 words): The Ozark National Scenic Riverways covers 80,000 acres in the Ozarks of southern Missouri in the U.S. Created by an Act of Congress in 1964 and formally dedicated in 1971, the park protects the Current and Jacks Fork rivers. It is home to many caves, resident feral horses, and abundant animal and plant species.
+
+**Why it matters** (34 words): The park protects the Current and Jacks Fork rivers and contains the United States' largest concentration of first magnitude springs in dolomite rock. It provides a protected habitat for abundant animal and plant species.
+
 ## Bald Eagle State Park (`pabaldeagle`)
 
 **Story** (45 words): Bald Eagle State Park covers 5,900 acres in Pennsylvania, USA, and includes the 1,730-acre Foster Joseph Sayers Reservoir. The park sits where the Allegheny Plateau and the Ridge and Valley area meet. It provides homes for animals like white-tailed deer, wild turkeys, and song sparrows.
@@ -83,10 +89,4 @@
 **Story** (48 words): Maurice K. Goddard State Park is a 2,856-acre Pennsylvania state park located in Mercer County, United States. It features wildlife, waterways, and Lake Wilhelm, which was created by a dam built in 1971. Bald eagles, osprey, waterfowl, and many species of fish and amphibians make their home here.
 
 **Why it matters** (26 words): The park provides a vital resource and habitat for people and wildlife, featuring old fields, forests, and a reservoir that supports numerous fish and bird species.
-
-## Moraine State Park (`pamoraine`)
-
-**Story** (40 words): Moraine State Park is a Pennsylvania state park located in Butler County, Pennsylvania. Covering 16,725 acres, the park is named for the glacial moraines that cover its land. It includes Lake Arthur, a man-made lake formed by impounding Muddy Creek.
-
-**Why it matters** (28 words): Moraine State Park is part of the Appalachian mixed mesophytic forests ecoregion. The park provides protected space for a rich natural history of moraines and supports local wildlife.
 

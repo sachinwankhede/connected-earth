@@ -1,5 +1,11 @@
 # REVIEW-60.md
 
+## Arapaho National Wildlife Refuge (`usarapahonationalwildlif`)
+
+**Story** (36 words): Arapaho National Wildlife Refuge is a United States National Wildlife Refuge located in north-central Colorado. Established in 1967, it was created in part to furnish waterfowl with a suitable place to nest and rear their young.
+
+**Why it matters** (27 words): The refuge manages and protects natural resources for future generations and was established to offset losses of nesting habitat in the prairie wetland region of the Midwest.
+
 ## Aroostook National Wildlife Refuge (`usaroostooknationalwildl`)
 
 **Story** (52 words): Aroostook National Wildlife Refuge is located in Aroostook County, Maine, on part of the former Loring Air Force Base. Established in 1998, it covers 5,252 acres and features forested upland, meadows, and wetlands. The vegetated tops of Cold War era concrete bunkers now serve as habitat for a variety of wildlife species.
@@ -83,10 +89,4 @@
 **Story** (44 words): Bosque del Apache National Wildlife Refuge is located in southern New Mexico and was founded in 1939. It is a favorite spot to observe sandhill cranes, which spend the fall and winter in the area. The reserve comprises seasonal wetlands, arid grasslands, and foothills.
 
 **Why it matters** (31 words): It is home to the last known population of the New Mexico meadow jumping mouse along the Rio Grande and hosts rare bird species listed under the U.S. Endangered Species Act.
-
-## Bowdoin National Wildlife Refuge (`usbowdoinnationalwildlif`)
-
-**Story** (39 words): Bowdoin National Wildlife Refuge covers 15,551 acres in the north-central region of Montana. Seasonal floods from spring snow melt created excellent habitat for migratory and nesting waterfowl as well as raptors such as the bald eagle and peregrine falcon.
-
-**Why it matters** (32 words): Lake Bowdoin is on both the Central and Pacific Flyways used by migratory birds and was well known by locals and naturalists as having the largest numbers of migratory birds in Montana.
 

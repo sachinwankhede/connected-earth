@@ -1,5 +1,11 @@
 # REVIEW-74.md
 
+## James River State Park (`vajamesriver`)
+
+**Story** (45 words): James River State Park is located along the James River in Buckingham County, Virginia. Opened June 20, 1999, it preserves part of the route of the Kanawha Canal and portions of the river. The park features more than 130 acres of native warm season grasses.
+
+**Why it matters** (32 words): Very few areas of this size with warm season grasses still exist in the Eastern United States. These fields are maintained by periodic prescribed fire to facilitate growth of the native grasses.
+
 ## Lake Anna State Park (`valakeanna`)
 
 **Story** (46 words): Lake Anna State Park is a state park located in Spotsylvania County in Virginia. Work to create the park began in 1972 and it opened formally in 1983. The land was initially the site of the Goodwin Gold Mine and later played host to Lake Anna.
@@ -8,9 +14,9 @@
 
 ## Natural Bridge State Park (`vanaturalbridge`)
 
-**Story** (40 words): Natural Bridge is a geological formation in Rockbridge County, Virginia, United States, featuring a 215-foot-high natural arch. Managed by the Commonwealth of Virginia as Natural Bridge State Park, it includes attractions like the trail along Cedar Creek and Lace Falls.
+**Story** (39 words): Natural Bridge is a geological formation in Rockbridge County, Virginia, United States. It comprises a 215-foot-high natural arch with a span of 90 feet. Since 2016, the bridge and its surroundings have been managed as Natural Bridge State Park.
 
-**Why it matters** (21 words): The park protects a historic limestone arch carved by Cedar Creek, which is the remaining roof of an ancient underground river.
+**Why it matters** (28 words): Natural Bridge is the remains of the roof of a cave or tunnel through which Cedar Creek once flowed, situated within a gorge carved from mountainous limestone terrain.
 
 ## New River Trail State Park (`vanewrivertrail`)
 
@@ -83,10 +89,4 @@
 **Story** (37 words): Mount Ascutney State Park is a state park in the U.S. state of Vermont, founded in the 1930s. Its most significant feature is Mount Ascutney, which visitors can reach via hiking trails or a paved toll road.
 
 **Why it matters** (25 words): A significant portion of the park is listed on the National Register of Historic Places in recognition of its New Deal-era Civilian Conservation Corps legacy.
-
-## Bomoseen State Park (`vtbomoseen`)
-
-**Story** (42 words): Bomoseen State Park is a 3,576-acre state park located in the Taconic Mountains on the western shore of Lake Bomoseen, Vermont, USA. Its boundaries surround nearby Glen Lake and forested land comprising the camping area that is Half Moon Pond State Park.
-
-**Why it matters** (30 words): The Glen Lake Trail connects the Bomoseen campground with the Half Moon campground. Park rangers offer interpretive programs including night hikes, campfire programs, amphibian explorations, and nature crafts and games.
 

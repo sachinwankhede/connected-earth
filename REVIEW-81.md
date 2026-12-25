@@ -1,5 +1,17 @@
 # REVIEW-81.md
 
+## Hartman Creek State Park (`wihartmancreek`)
+
+**Story** (26 words): Hartman Creek State Park is a 1,417-acre Wisconsin state park near Waupaca. It contains several small lakes and features trails for hiking, biking, and horseback riding.
+
+**Why it matters** (18 words): The park includes a section of the Ice Age National Scenic Trail, which connects it to other areas.
+
+## Kinnickinnic State Park (`wikinnickinnic`)
+
+**Story** (33 words): Kinnickinnic State Park covers 1,242 acres in Wisconsin, USA, where the Kinnickinnic River joins the St. Croix River. The mouth of the river forms a sandy delta where boaters can picnic and camp.
+
+**Why it matters** (29 words): The park provides a home for various animals including white-tailed deer and bald eagles, and the Kinnickinnic Valley is visited by more than 140 species of birds during migration.
+
 ## Menominee River State Park and Recreation Area (`wimenomineeriver`)
 
 **Story** (49 words): Menominee River State Park and Recreation Area is located in northeast Wisconsin, United States, in the towns of Niagara, Pembine, and Beecher in Marinette County. Created in 2010, the 7,652-acre park comprises an undeveloped northern unit and a southern portion with primitive hiking trails and canoe and walk-in campsites.
@@ -77,16 +89,4 @@
 **Story** (45 words): Wyalusing State Park is a 2,628-acre Wisconsin state park established in 1917 at the confluence of the Mississippi and Wisconsin rivers in the village Bagley. High bluffs dotted with prehistoric Native American mounds look out over the river valleys in the Driftless Area of Wisconsin.
 
 **Why it matters** (31 words): The park includes the Wyalusing Hardwood Forest, which is a National Natural Landmark. Over 100 bird species have been observed here, and the area is listed as an Important Bird Area.
-
-## Audra State Park (`wvaudra`)
-
-**Story** (45 words): Audra State Park is a West Virginia state park located on 355 acres in southwestern Barbour County. It is a hilly, secondary forest area bisected by the Middle Fork River and established around the remnants of an early 19th-century gristmill and the community of Audra.
-
-**Why it matters** (38 words): The park serves as the put-in point for a 6.6 mile kayak run along the Middle Fork River and the Tygart Valley River to its confluence with the Buckhannon River, and it is the site of Alum Cave.
-
-## Babcock State Park (`wvbabcock`)
-
-**Story** (48 words): Babcock State Park is a state park located along the New River Gorge on 4,127 acres wooded in Fayette County, West Virginia. It is located approximately 20 miles away from the New River Gorge Bridge. Located near the park headquarters, the Glade Creek Grist Mill is commonly photographed.
-
-**Why it matters** (36 words): The park provides a home for various species including the American black bear, white-tailed deer, and North American beaver. Animals in the park interact with local plants and each other as part of the natural ecosystem.
 

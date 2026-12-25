@@ -1,5 +1,11 @@
 # REVIEW-57.md
 
+## Fort Pillow State Historic Park (`tnfortpillow`)
+
+**Story** (46 words): Fort Pillow State Historic Park is located in western Tennessee in Lauderdale County on the Chickasaw Bluffs overlooking the Mississippi River. The 1,642 acre park preserves the American Civil War site of the Battle of Fort Pillow and features historic earthworks, a museum, and interpretive sites.
+
+**Why it matters** (32 words): The earthworks are preserved for their historic and archaeological significance and were added to the National Register of Historic Places in 1973 before being designated as a National Historic Landmark in 1974.
+
 ## Frozen Head State Park (`tnfrozenhead`)
 
 **Story** (36 words): Frozen Head State Park and Natural Area is located in Morgan County, Tennessee, in the southeastern United States. The park consists of approximately 24,000 acres, and its namesake mountain is the highest peak at 3,324 feet.
@@ -26,9 +32,9 @@
 
 ## Natchez Trace State Park (`tnnatcheztrace`)
 
-**Story** (59 words): Natchez Trace State Park is a state park located in western Tennessee, in the United States. It covers more than 48,000 acres and was built during the New Deal on land bought from residents who could no longer farm due to erosion. Named for the historic Natchez Trace woodland path, the park features woodlands, four lakes, and several trails.
+**Story** (44 words): Natchez Trace State Park is a state park located in western Tennessee, in the United States. The park covers more than 48,000 acres and features several wilderness trails, camping, horseback riding, and waterfront activities. It was named for the historic Natchez Trace woodland path.
 
-**Why it matters** (36 words): The park provides a habitat for numerous recorded species such as the white-tailed deer, coyote, and North American beaver. It also preserves a connection to the historic wilderness trail used by Native Americans, explorers, and traders.
+**Why it matters** (32 words): The park was built during the New Deal on land bought from residents who could no longer farm the land due to erosion. It includes many acres of woodlands and four lakes.
 
 ## Nathan Bedford Forrest State Park (`tnnathanbedfordfor`)
 
@@ -83,10 +89,4 @@
 **Story** (34 words): South Cumberland State Park is a state park located in Tennessee, USA, on the Cumberland Plateau. Established in 1978, the park contains 12,166 acres and features over a dozen large waterfalls, including Foster Falls.
 
 **Why it matters** (20 words): The park protects a series of unique ecosystems on the escarpments and in the ravines of the Southern Cumberland Plateau.
-
-## Tims Ford State Park (`tntimsford`)
-
-**Story** (45 words): Tims Ford State Park is a state park in Franklin County, in the U.S. state of Tennessee, covering 3,546 acres on the north shore of Tims Ford Lake. It opened in 1978 with 478 acres and features steep terrain located in the Highland Rim province.
-
-**Why it matters** (31 words): The park takes its name from Tims Ford Lake, which was formed by a hydroelectric dam over the Elk River. It is managed by the Tennessee Department of Environment and Conservation.
 

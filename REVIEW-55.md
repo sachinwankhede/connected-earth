@@ -1,5 +1,11 @@
 # REVIEW-55.md
 
+## Baker Creek State Park (`scbakercreek`)
+
+**Story** (34 words): Baker Creek State Park is located in South Carolina, USA, adjacent to Lake Thurmond near the town of McCormick. The park sits on land leased in 1967 from the US Army Corps of Engineers.
+
+**Why it matters** (20 words): The park is home to a nature trail where wildlife such as deer, waterfowl and wild turkeys can be observed.
+
 ## Caesars Head State Park (`sccaesarshead`)
 
 **Story** (39 words): Caesars Head State Park is a park in northern Greenville County, South Carolina, that borders Transylvania County, North Carolina. The park features a high granitic gneiss outcrop on the Blue Ridge Escarpment, offering panoramic views of the mountain country.
@@ -83,10 +89,4 @@
 **Story** (40 words): Oconee State Park is located in the Blue Ridge Mountain region of South Carolina. This 1165-acre park was created by the Civilian Conservation Corps in the 1930s. It features cabins, camping, two small lakes, and eight nature and hiking trails.
 
 **Why it matters** (25 words): The southern end of the Foothills Trail and the western end of the Oconee Passage of the Palmetto Trail are located in Oconee State Park.
-
-## Paris Mountain State Park (`scparismountain`)
-
-**Story** (48 words): Paris Mountain State Park is located in the U.S. state of South Carolina, five miles north of Greenville. The mountain is a monadnock that rises over 2,000 feet in the Piedmont region of the United States. Animal life on the mountain consists mostly of possums, foxes, and snakes.
-
-**Why it matters** (25 words): The Piedmont region, which means foot of the mountain, covers a third of South Carolina and contains several other monadnocks in addition to Paris Mountain.
 

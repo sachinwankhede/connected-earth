@@ -36,6 +36,12 @@
 
 **Why it matters** (31 words): The park is located near a reservoir that is part of the San Juan–Chama Project, connecting the San Juan River in Colorado to the Rio Chama and the Rio Grande watershed.
 
+## Hyde Memorial State Park (`nmhydememorial`)
+
+**Story** (39 words): Hyde Memorial State Park is a state park in New Mexico, USA, located 8 miles northeast of Santa Fe in the Sangre de Cristo Mountains. It is a popular place for hiking, camping, and winter tubing on snow-covered hillsides.
+
+**Why it matters** (28 words): The park was listed on the National Register of Historic Places in 2021 and provides a habitat for diverse wildlife including the American black bear and mule deer.
+
 ## Leasburg Dam State Park (`nmleasburgdam`)
 
 **Story** (51 words): Leasburg Dam State Park is a state park of New Mexico, United States, located on the Rio Grande north of Las Cruces. The dam was completed in 1908 to divert water into canals for nearby farms in the Mesilla Valley. It provides opportunities for camping, hiking, picnicking, swimming, and wildlife viewing.
@@ -83,10 +89,4 @@
 **Story** (47 words): Sumner Lake State Park is located in De Baca County, New Mexico, United States, on the eastern plains near Fort Sumner. It features a large reservoir on the Pecos River created in 1939 by the Sumner Dam. One-seed juniper, honey mesquite, and spiny cholla dominate the landscape.
 
 **Why it matters** (35 words): The park is home to the Sandia hairstreak, which is New Mexico's state butterfly. About 50 other species of butterflies have been identified in the park, and the reservoir is home to various fish species.
-
-## Villanueva State Park (`nmvillanueva`)
-
-**Story** (51 words): Villanueva State Park is a state park of New Mexico, United States, located on the banks of the Pecos River. Established in 1967, the park features red and yellow sandstone cliffs, cottonwood trees, and other native plants. The park sits in the shift from The Rocky Mountains and The Great Plains.
-
-**Why it matters** (27 words): The park offers hiking trails with historical markers and camping and picnicking sites. Visitors on the lookout trails of Villanueva State Park can view the Pecos River.
 

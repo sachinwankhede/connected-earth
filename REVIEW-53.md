@@ -1,5 +1,11 @@
 # REVIEW-53.md
 
+## Moraine State Park (`pamoraine`)
+
+**Story** (40 words): Moraine State Park is a Pennsylvania state park located in Butler County, Pennsylvania. Covering 16,725 acres, the park is named for the glacial moraines that cover its land. It includes Lake Arthur, a man-made lake formed by impounding Muddy Creek.
+
+**Why it matters** (28 words): Moraine State Park is part of the Appalachian mixed mesophytic forests ecoregion. The park provides protected space for a rich natural history of moraines and supports local wildlife.
+
 ## Nescopeck State Park (`panescopeck`)
 
 **Story** (41 words): Nescopeck State Park is a Pennsylvania state park on 3,550 acres in Butler and Dennison townships, Luzerne County, Pennsylvania. Nescopeck Creek runs through the valley between Mount Yeager and Nescopeck Mountain. It is one of the newest state parks in Pennsylvania.
@@ -83,10 +89,4 @@
 **Story** (48 words): The Blackstone River in the United States flows through Massachusetts and Rhode Island. It is 48 mi (77 km) long and drains into the Seekonk River at Pawtucket, Rhode Island. The river has a long history of industrial use and was designated an American Heritage River in 1998.
 
 **Why it matters** (28 words): Industrial activities and wastewater discharges have caused significant pollution in the river. Cleanup efforts and the federal Clean Water Act provide a framework for protecting its water quality.
-
-## Block Island (`riblockisland`)
-
-**Story** (45 words): Block Island is an island of the Outer Lands coastal archipelago located in Rhode Island, USA. About 40 percent of the island is set aside for conservation. Much of the northwestern tip of the island is an undeveloped natural area and resting stop for birds.
-
-**Why it matters** (27 words): The island serves as a resting stop for birds along the Atlantic flyway. The Nature Conservancy includes Block Island on its list of The Last Great Places.
 

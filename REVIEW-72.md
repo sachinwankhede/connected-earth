@@ -1,5 +1,11 @@
 # REVIEW-72.md
 
+## Dead Horse Point State Park (`utdeadhorsepoint`)
+
+**Story** (42 words): Dead Horse Point State Park is located in San Juan County, Utah in the United States, featuring a dramatic overlook of the Colorado River and Canyonlands National Park. Opening to the public in 1959, the park covers 5,362 acres of high desert.
+
+**Why it matters** (30 words): The plants and animals of the park have adapted to a land of scarce water and extreme temperatures, growing slowly and featuring small leaves with waxy coatings to reduce evaporation.
+
 ## Deer Creek State Park (`utdeercreek`)
 
 **Story** (44 words): Deer Creek State Park features the large Deer Creek Dam and Reservoir in western Wasatch County, Utah, United States. Established as a state park in 1971, the 3,260-acre park is located near the town of Charleston in the southwest corner of the Heber Valley.
@@ -83,10 +89,4 @@
 **Story** (40 words): Scofield State Park is located in Utah, USA. It features a 2,815-acre reservoir that sits at an elevation of 7,618 feet on the northern edge of the Wasatch Plateau. The park is a popular outdoor recreation and top fishery spot.
 
 **Why it matters** (29 words): The reservoir serves as an important source of water for municipal and industrial sources, provides flood protection, and acts as a popular recreation and fishing area for nearby communities.
-
-## Snow Canyon State Park (`utsnowcanyon`)
-
-**Story** (50 words): Snow Canyon State Park is a state park in Utah located in the Red Cliffs Desert Reserve near the cities of Ivins and St. George in Washington County. Designated a state park in 1958, it features a canyon carved from red and white Navajo sandstone, lava tubes, and sand dunes.
-
-**Why it matters** (33 words): The park provides protection for thirteen sensitive species protected by law, including peregrine falcons, desert tortoises, and gila monsters. It sits at the junction of the Mojave Desert, Great Basin, and Colorado Plateau.
 

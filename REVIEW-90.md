@@ -1,10 +1,16 @@
 # REVIEW-90.md
 
+## Central Suriname Nature Reserve (`xsuriname`)
+
+**Story** (56 words): The Central Suriname Nature Reserve is a conservation unit in Suriname that preserves an area of pristine tropical rainforest. Created in 1998, it covers 16,000 square kilometres of montane and lowland primary forest, including granite domes and sections of the Guyana Highlands. It is known for large mammals like the jaguar and eight species of primates.
+
+**Why it matters** (37 words): It is in the Guianan moist forests ecoregion and protects a pristine tropical rainforest ecosystem with over 5,000 different plants and endemic plant species. The reserve is supported for protected-area planning and management by Conservation International Suriname.
+
 ## Syrian Steppe and Palmyra (`xsyria`)
 
-**Story** (36 words): The Syrian Steppe and Palmyra is located in Syria and covers an area of desert, semi-desert, and steppe. The ancient city of Palmyra lies in an oasis surrounded by palms and is overlooked by mountain ranges.
+**Story** (41 words): The Syrian Steppe is a region of desert, semi-desert, and steppe in Syria. It covers about 55% of the country. The area is home to animals such as the long-eared hedgehog, the Asia Minor ground squirrel, and the Bosc's fringe-toed lizard.
 
-**Why it matters** (23 words): The region is home to climax plants such as white wormwood and Stipa barbata, and provides rangeland for livestock grazed by Bedouin herdsmen.
+**Why it matters** (29 words): This desert ecosystem is part of a larger region covering 500,000 square kilometers across West Asia. It provides essential rangeland for livestock and supports native plants like white wormwood.
 
 ## Yushan National Park (`xtaiwan`)
 
@@ -62,9 +68,9 @@
 
 ## Cabo Polonio National Park (`xuruguay`)
 
-**Story** (42 words): Cabo Polonio National Park is located on the eastern coast of Uruguay in the Rocha Department. It covers 25,820 hectares of land and Atlantic Ocean. The area is notable for its sand dunes and is home to a large sea lion population.
+**Story** (43 words): Cabo Polonio National Park is located on the eastern coast of Uruguay in the Rocha Department. It covers 25,820 hectares of land and Atlantic Ocean. The area is notable for its sand dunes and is home to a large population of sea lions.
 
-**Why it matters** (27 words): The area is important for its natural value and is part of the Bañados del Este Biosphere Reserve. It also shelters a large population of sea lions.
+**Why it matters** (23 words): The area is protected for its natural value and serves as a habitat for South American fur seals and South American sea lions.
 
 ## Mobile-Tensaw River Delta (`xusal`)
 
@@ -83,10 +89,4 @@
 **Story** (50 words): Rock Creek Park is a large urban park that bisects the Northwest quadrant of Washington, D.C. Created by Act of Congress in 1890, the park comprises 1,754 acres generally along Rock Creek, a tributary of the Potomac River. It is the oldest natural urban park in the National Park System.
 
 **Why it matters** (28 words): The parklands follow the course of Rock Creek across the D.C.-Maryland border to connect with Rock Creek Stream Valley Park and Rock Creek Regional Park in Montgomery County.
-
-## Delaware Bay and Bombay Hook (`xusde`)
-
-**Story** (40 words): The Bombay Hook National Wildlife Refuge is a 15,978-acre National Wildlife Refuge located in Delaware, USA, along Delaware Bay. Established on March 16, 1937, it protects wildlife and serves as a refuge and breeding ground for migratory and wintering waterfowl.
-
-**Why it matters** (33 words): The refuge is a focal point for waterfowl migrating along the Atlantic Flyway and for shorebirds visiting Delaware Bay, which is the second largest staging area for spring migratory shorebirds in North America.
 

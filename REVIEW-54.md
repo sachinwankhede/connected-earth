@@ -1,5 +1,11 @@
 # REVIEW-54.md
 
+## Block Island (`riblockisland`)
+
+**Story** (45 words): Block Island is an island of the Outer Lands coastal archipelago located in Rhode Island, USA. About 40 percent of the island is set aside for conservation. Much of the northwestern tip of the island is an undeveloped natural area and resting stop for birds.
+
+**Why it matters** (27 words): The island serves as a resting stop for birds along the Atlantic flyway. The Nature Conservancy includes Block Island on its list of The Last Great Places.
+
 ## Brenton Point State Park (`ribrentonpoint`)
 
 **Story** (53 words): Brenton Point State Park offers wide vistas of the Atlantic Ocean where it meets Narragansett Bay in Newport, Rhode Island. Occupying 89 acres at the southwestern tip of Aquidneck Island, the public recreation area was dedicated as a state park in 1974. Visitors can enjoy hiking paths and the annual Newport Kite Festival.
@@ -83,10 +89,4 @@
 **Story** (41 words): Aiken State Park is a state park located near the town of Windsor in Aiken County, South Carolina. Built in 1934, it is one of the 16 original parks in South Carolina and features a boat ramp on the Edisto River.
 
 **Why it matters** (19 words): The park provides amenities like a boat ramp on the Edisto River and includes a 1.7 mile canoe trail.
-
-## Baker Creek State Park (`scbakercreek`)
-
-**Story** (34 words): Baker Creek State Park is located in South Carolina, USA, adjacent to Lake Thurmond near the town of McCormick. The park sits on land leased in 1967 from the US Army Corps of Engineers.
-
-**Why it matters** (20 words): The park is home to a nature trail where wildlife such as deer, waterfowl and wild turkeys can be observed.
 

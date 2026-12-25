@@ -1,5 +1,11 @@
 # REVIEW-80.md
 
+## Península Valdés (`whvaldes`)
+
+**Story** (43 words): Península Valdés is a peninsula into the Atlantic Ocean in Chubut, Argentina. It is about 3,625 square kilometers in size and is an important nature reserve listed as a World Heritage Site by UNESCO in 1999. The coastline is inhabited by marine mammals.
+
+**Why it matters** (28 words): The adjacent waters contain the most important breeding ground for southern right whales in the world. These whales arrive between May and December for mating and giving birth.
+
 ## Vatnajökull National Park (`whvatnajokull`)
 
 **Story** (51 words): Vatnajökull National Park in Iceland covers 14,967 km2, making it Europe's second largest national park. Established on June 7, 2008, and inscribed as a World Heritage Site on July 5, 2019, it encompasses the vast Vatnajökull glacier and features a landscape shaped by rivers, glacial ice, and volcanic and geothermal activity.
@@ -70,7 +76,7 @@
 
 **Story** (42 words): Devil's Lake State Park is a state park located in the Baraboo Range in eastern Sauk County, Wisconsin, United States. Encompassing 9,217 acres, it is the largest state park in Wisconsin and is known for its 500-foot-high quartzite bluffs along Devil's Lake.
 
-**Why it matters** (31 words): The park contains approximately eleven miles of the 1,200-mile Ice Age Trail and is part of the Baraboo Hills, which feature one of the largest contiguous hardwood forests in the Midwest.
+**Why it matters** (35 words): The park's Baraboo Hills are home to one of the largest contiguous hardwood forests in the Midwest. In 1974, the National Park Service declared the southern portion of the Baraboo Hills a National Natural Landmark.
 
 ## Governor Dodge State Park (`wigovernordodge`)
 
@@ -83,10 +89,4 @@
 **Story** (48 words): Governor Thompson State Park is a 2,800-acre state park in Wisconsin, United States, located northwest of Crivitz. The park contains miles of shoreline on the Caldron Falls Reservoir and two kettles, Woods Lake and Huber Lake. It features hiking trails, campgrounds, a swimming beach, and a boat landing.
 
 **Why it matters** (28 words): Adjacent lands are part of the Peshtigo River State Forest. The park was created in the centennial year of the Wisconsin state park system and opened in 2005.
-
-## Kinnickinnic State Park (`wikinnickinnic`)
-
-**Story** (33 words): Kinnickinnic State Park covers 1,242 acres in Wisconsin, USA, where the Kinnickinnic River joins the St. Croix River. The mouth of the river forms a sandy delta where boaters can picnic and camp.
-
-**Why it matters** (29 words): The park provides a home for various animals including white-tailed deer and bald eagles, and the Kinnickinnic Valley is visited by more than 140 species of birds during migration.
 

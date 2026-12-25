@@ -1,15 +1,15 @@
 {
- "story": "The Syrian Steppe and Palmyra is located in Syria and covers an area of desert, semi-desert, and steppe. The ancient city of Palmyra lies in an oasis surrounded by palms and is overlooked by mountain ranges.",
- "matters": "The region is home to climax plants such as white wormwood and Stipa barbata, and provides rangeland for livestock grazed by Bedouin herdsmen.",
+ "story": "The Syrian Steppe is a region of desert, semi-desert, and steppe in Syria. It covers about 55% of the country. The area is home to animals such as the long-eared hedgehog, the Asia Minor ground squirrel, and the Bosc's fringe-toed lizard.",
+ "matters": "This desert ecosystem is part of a larger region covering 500,000 square kilometers across West Asia. It provides essential rangeland for livestock and supports native plants like white wormwood.",
  "article": "Palmyra",
  "id": "xsyria",
  "name": "Syrian Steppe and Palmyra",
- "model": "gemini-3.5-flash-lite",
+ "model": "gemini-3.1-flash-lite",
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 7549,
-  "candidatesTokenCount": 91,
-  "totalTokenCount": 7640,
+  "candidatesTokenCount": 113,
+  "totalTokenCount": 7662,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -18,5 +18,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-25T03:42:05+00:00"
+ "at": "2026-12-25T06:15:14+00:00"
 }

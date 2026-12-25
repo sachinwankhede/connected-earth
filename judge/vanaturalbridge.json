@@ -1,25 +1,25 @@
 {
  "verdict": "ok",
  "problems": [],
- "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "reason": "The provided texts accurately reflect the information in the source text and are written in a tone appropriate for children.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Natural Bridge is a geological formation in Rockbridge County, Virginia, United States, featuring a 215-foot-high natural arch. Managed by the Commonwealth of Virginia as Natural Bridge State Park, it includes attractions like the trail along Cedar Creek and Lace Falls.",
- "matters": "The park protects a historic limestone arch carved by Cedar Creek, which is the remaining roof of an ancient underground river.",
+ "story": "Natural Bridge is a geological formation in Rockbridge County, Virginia, United States. It comprises a 215-foot-high natural arch with a span of 90 feet. Since 2016, the bridge and its surroundings have been managed as Natural Bridge State Park.",
+ "matters": "Natural Bridge is the remains of the roof of a cave or tunnel through which Cedar Creek once flowed, situated within a gorge carved from mountainous limestone terrain.",
  "id": "vanaturalbridge",
  "name": "Natural Bridge State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 3664,
-  "candidatesTokenCount": 45,
-  "totalTokenCount": 3709,
+  "promptTokenCount": 3676,
+  "candidatesTokenCount": 37,
+  "totalTokenCount": 3713,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 3664
+    "tokenCount": 3676
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-25T03:44:14+00:00"
+ "at": "2026-12-25T06:17:39+00:00"
 }
