@@ -1,5 +1,29 @@
 # REVIEW-23.md
 
+## Prairie Dog State Park (`ksprairiedog`)
+
+**Story** (31 words): Prairie Dog State Park is located in Kansas, United States. Established in 1967, the 1,100-acre park holds a thriving colony of about 300 prairie dogs that were introduced in the 1980s.
+
+**Why it matters** (28 words): The park is named after the creek that feeds into the Keith Sebelius Reservoir and features historical structures including an 1890s adobe house and an 1886 school house.
+
+## Scott State Park (`ksscott`)
+
+**Story** (41 words): Lake Scott State Park is a 1,020-acre Kansas state park in Scott County, United States, established in 1928. The park surrounds Lake Scott, a spring-fed freshwater lake, and features trails where wild animals like deer, beaver, and bobcat can be observed.
+
+**Why it matters** (21 words): The park is home to the only known Indian pueblo in Kansas, El Cuartelejo, which is a designated National Historic Landmark.
+
+## Tuttle Creek State Parks (`kstuttlecreekstate`)
+
+**Story** (23 words): Tuttle Creek State Parks are located in Kansas, USA. Species recorded near the park location include chinkapinoak, fragrantsumac, ozarkheartleaf, butterflymilkw, crownvetch, and indiangrass.
+
+**Why it matters** (21 words): Recorded species at Tuttle Creek State Parks include birds and plants such as the northern cardinal, black-capped chickadee, and tufted titmouse.
+
+## Barren River Lake State Resort Park (`kybarrenriverlakes`)
+
+**Story** (46 words): Barren River Lake State Resort Park covers 1,053 acres in Barren County, Kentucky, and extends into parts of Allen County and Monroe County. Dedicated in 1965, the park features Barren River Lake, an artificial lake created with the building of a 146-foot-high dam begun in 1960.
+
+**Why it matters** (26 words): Fishing is a major attraction at this park, and the lake contains several species of fish including crappie, smallmouth bass, white bass, and big channel catfish.
+
 ## Big Bone Lick State Park (`kybigbonelick`)
 
 **Story** (37 words): Big Bone Lick State Park is located at Big Bone in Boone County, Kentucky. The name of the park comes from the Pleistocene megafauna fossils found there, including mammoths drawn to the location by a salt lick.
@@ -60,33 +84,9 @@
 
 **Why it matters** (22 words): The park provides a public recreation area featuring a convention center, an 18-hole golf course, and a lighted runway for light aircraft.
 
-## Lake Barkley State Resort Park (`kylakebarkleystate`)
+## Kingdom Come State Park (`kykingdomcome`)
 
-**Story** (30 words): Lake Barkley State Resort Park is a public recreation area on the eastern shore of Lake Barkley in Trigg County, Kentucky, United States. It sits five miles west of Cadiz.
+**Story** (34 words): Kingdom Come State Park sits in Kentucky atop Pine Mountain near the city of Cumberland. It features Raven Rock, Log Rock, and a mountain lake. Black bears and multiple bat species inhabit the area.
 
-**Why it matters** (24 words): The state park is one of three Kentucky parks near Land Between the Lakes, which is an isthmus between Kentucky Lake and Lake Barkley.
-
-## Lake Cumberland State Resort Park (`kylakecumberlandst`)
-
-**Story** (23 words): Lake Cumberland State Resort Park is a public recreation area located in Russell County, Kentucky, United States. The state park encompasses 3,117 acres.
-
-**Why it matters** (14 words): The major feature of the park is Lake Cumberland, which covers approximately 50,250 acres.
-
-## Natural Bridge State Resort Park (`kynaturalbridgesta`)
-
-**Story** (43 words): Natural Bridge State Resort Park is a public recreation area located in Kentucky, USA, featuring a natural sandstone arch formed by weathering over millions of years. Founded in 1895, the approximately 2,300-acre state park contains unique sandstone rock formations, including the Balanced Rock.
-
-**Why it matters** (34 words): In 1981, around 1,200 acres of the land was dedicated as a nature preserve to protect ecological communities and rare species habitat, having previously recorded the first federally endangered Virginia big-eared bats in Kentucky.
-
-## Perryville Battlefield State Historic Site (`kyperryvillebattle`)
-
-**Story** (23 words): Perryville Battlefield State Historic Site is a park near Perryville, Kentucky. The site became part of the Kentucky State Park System in 1936.
-
-**Why it matters** (31 words): About 2,500 acres at Perryville were recognized as a National Historic Landmark in 1960. The American Battlefield Trust and its partners have acquired and preserved 1,202 acres at the Perryville battlefield.
-
-## Pine Mountain State Resort Park (`kypinemountainstat`)
-
-**Story** (31 words): Pine Mountain State Resort Park is located in Bell County, southeastern Kentucky, United States, on the Pine Mountain ridge in the Appalachians. Opened in 1924, it is Kentucky's first state park.
-
-**Why it matters** (19 words): A portion of the park is legally dedicated as a nature preserve by the Office of Kentucky Nature Preserves.
+**Why it matters** (32 words): A 225-acre nature preserve within the park protects the federally designated as endangered Indiana bat species. Line Fork Cave serves as the winter roosting site for more than 3,000 of these bats.
 

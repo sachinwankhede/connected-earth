@@ -1,5 +1,23 @@
 # REVIEW-22.md
 
+## Turkey Run State Park (`inturkeyrun`)
+
+**Story** (47 words): Turkey Run State Park is Indiana's second state park, located in Parke County in the west-central part of the state. The first parcel of land was purchased for $40,200 in 1916. The park features a gorge system formed by Sugar Creek cutting down through Mansfield sandstone bedrock.
+
+**Why it matters** (28 words): The park includes Rocky Hollow Falls Canyon Nature Preserve and is located about 5 miles southwest of Shades State Park, sharing the same major drainage along Sugar Creek.
+
+## Versailles State Park (`inversailles`)
+
+**Story** (46 words): Versailles State Park is an Indiana state park near the town of Versailles in Ripley County, Indiana, USA. The land was given by the National Park Service in 1943. It features Versailles Lake, which was formed in 1954 when a dam was built across Laughery Creek.
+
+**Why it matters** (24 words): It is a recreation area with fishing and boating on Versailles Lake and Laughery Creek. A covered bridge, the Busching Bridge, crosses the creek.
+
+## Cedar Bluff State Park (`kscedarbluff`)
+
+**Story** (30 words): Cedar Bluff State Park is located in Kansas, United States, and covers 850 acres. It features juniper-lined limestone bluffs and is divided into two areas straddling the Cedar Bluff Reservoir.
+
+**Why it matters** (20 words): The park includes the Bluffton Area and the Page Creek Area, providing public recreation and natural habitats in Trego County.
+
 ## Cheney State Park (`kscheney`)
 
 **Story** (32 words): Cheney State Park is a state park of Kansas in the United States, completed in 1964. Located in Kingman and Reno counties, it comprises 1,913 acres and straddles the 6,800-acre Cheney Reservoir.
@@ -36,6 +54,12 @@
 
 **Why it matters** (29 words): The reservoir and surrounding land provide habitats for fish species like walleye and channel catfish, game animals such as deer and turkeys, and visiting bald eagles and golden eagles.
 
+## Hillsdale State Park (`kshillsdale`)
+
+**Story** (35 words): Hillsdale State Park is located in Paola, Kansas, United States, on the shore of Hillsdale Lake which was completed in 1982. Established in 1988, the state park features fishing, camping, wildlife viewing, and hiking trails.
+
+**Why it matters** (22 words): The park provides a habitat for various animals and plants such as the white-tailed deer, red fox, eastern cottontail, and northern cardinal.
+
 ## Kanopolis State Park (`kskanopolis`)
 
 **Story** (36 words): Kanopolis State Park is located in the Smoky Hills region of the U.S. state of Kansas. Established in 1958, the park contains a reservoir, desert plants such as yucca, a prairie dog town, and sandstone canyons.
@@ -65,28 +89,4 @@
 **Story** (36 words): Pomona State Park is located on the south shore of Pomona Lake in Osage County, Kansas, United States. Previously called Vassar State Park, it offers facilities for swimming, hiking, and picnicking across a dozen different campgrounds.
 
 **Why it matters** (14 words): The Flint Hills Trail, a 91-mile-long hiking and bicycling trail, passes near the park.
-
-## Prairie Dog State Park (`ksprairiedog`)
-
-**Story** (31 words): Prairie Dog State Park is located in Kansas, United States. Established in 1967, the 1,100-acre park holds a thriving colony of about 300 prairie dogs that were introduced in the 1980s.
-
-**Why it matters** (28 words): The park is named after the creek that feeds into the Keith Sebelius Reservoir and features historical structures including an 1890s adobe house and an 1886 school house.
-
-## Scott State Park (`ksscott`)
-
-**Story** (41 words): Lake Scott State Park is a 1,020-acre Kansas state park in Scott County, United States, established in 1928. The park surrounds Lake Scott, a spring-fed freshwater lake, and features trails where wild animals like deer, beaver, and bobcat can be observed.
-
-**Why it matters** (21 words): The park is home to the only known Indian pueblo in Kansas, El Cuartelejo, which is a designated National Historic Landmark.
-
-## Tuttle Creek State Parks (`kstuttlecreekstate`)
-
-**Story** (23 words): Tuttle Creek State Parks are located in Kansas, USA. Species recorded near the park location include chinkapinoak, fragrantsumac, ozarkheartleaf, butterflymilkw, crownvetch, and indiangrass.
-
-**Why it matters** (21 words): Recorded species at Tuttle Creek State Parks include birds and plants such as the northern cardinal, black-capped chickadee, and tufted titmouse.
-
-## Barren River Lake State Resort Park (`kybarrenriverlakes`)
-
-**Story** (46 words): Barren River Lake State Resort Park covers 1,053 acres in Barren County, Kentucky, and extends into parts of Allen County and Monroe County. Dedicated in 1965, the park features Barren River Lake, an artificial lake created with the building of a 146-foot-high dam begun in 1960.
-
-**Why it matters** (26 words): Fishing is a major attraction at this park, and the lake contains several species of fish including crappie, smallmouth bass, white bass, and big channel catfish.
 

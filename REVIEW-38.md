@@ -1,5 +1,59 @@
 # REVIEW-38.md
 
+## Roosevelt State Park (`msroosevelt`)
+
+**Story** (30 words): Roosevelt State Park is located in Mississippi, USA. Built by the Civilian Conservation Corps in the 1930s, the park surrounds Shadow Lake at the western edge of Bienville National Forest.
+
+**Why it matters** (24 words): The park surrounds 150-acre Shadow Lake at the western edge of Bienville National Forest and features a scenic overlook with views of the forest.
+
+## Shepard State Park (`msshepard`)
+
+**Story** (43 words): Shepard State Park is a public recreation area located in Mississippi, USA, off U.S. Highway 90 on the south side of the city of Gautier. The park features boating and fishing on the Singing River, tent camping, and 8 miles of nature trails.
+
+**Why it matters** (14 words): The city of Gautier has had responsibility for the state park's management since 2013.
+
+## Tishomingo State Park (`mstishomingo`)
+
+**Story** (42 words): Tishomingo State Park is located in Mississippi, USA, within the foothills of the Appalachian Mountains. Opened to the public in May 1939, it features Bear Creek Canyon, massive sandstone outcroppings, and rugged scenery representing the southwestern extremity of the Southern Appalachian Plateau.
+
+**Why it matters** (22 words): The park pays tribute to Chief Tishomingo and features archaeological evidence of Paleo Indians who produced tools from local chert and limestone.
+
+## Tombigbee State Park (`mstombigbee`)
+
+**Story** (41 words): Tombigbee State Park is located in Mississippi, USA. Built in the 1930s by the Civilian Conservation Corps, it was among the first state parks built in Mississippi. The state park surrounds Lake Lee and is named for the nearby Tombigbee River.
+
+**Why it matters** (33 words): The state park features lake fishing, campsites, cabins, a cottage, a picnicking area, and two disc golf courses. The Tombigbee State Park Historic District was named to the National Register of Historic Places.
+
+## Trace State Park (`mstrace`)
+
+**Story** (33 words): Trace State Park is located in Mississippi, USA. It surrounds 565-acre Trace Lake and is named for the nearby Natchez Trace trail. Davy Crockett once lived within the area bounded by the park.
+
+**Why it matters** (21 words): The public recreation area features a nature trail and wildlife such as the tufted titmouse, white-tailed deer, and eastern gray squirrel.
+
+## Wall Doxey State Park (`mswalldoxey`)
+
+**Story** (43 words): Wall Doxey State Park is a public recreation area located in Mississippi, USA. Built in the 1930s by the Civilian Conservation Corps, the state park is centered on Spring Lake. It features cypresses and dense vegetation in the shallows of the spring-fed lake.
+
+**Why it matters** (25 words): The park is one of the original state parks built in Mississippi and provides a public recreation area featuring a nature trail and lake fishing.
+
+## Bannack State Park (`mtbannack`)
+
+**Story** (34 words): Bannack State Park is located in Beaverhead County, Montana, United States, on Grasshopper Creek. Founded in 1862, the site is a ghost town and a National Historic Landmark managed by the state of Montana.
+
+**Why it matters** (26 words): Sixty historic log, brick, and frame structures remain standing at the site, where volunteers work in conjunction with the state to preserve the fabled ghost town.
+
+## Brush Lake State Park (`mtbrushlake`)
+
+**Story** (36 words): Brush Lake State Park is located in Montana, USA. It surrounds three sides of a 280-acre, sixty-foot-deep lake with clear, spring-fed waters that became a popular gathering place in the early years of the twentieth century.
+
+**Why it matters** (17 words): The park surrounds a highly alkaline lake whose high mineral content makes it inhospitable to fish life.
+
+## Cooney State Park (`mtcooney`)
+
+**Story** (29 words): Cooney State Park is a public recreation area located in Carbon County, Montana, USA. It occupies 309 acres on three sides of Cooney Reservoir, which was completed in 1937.
+
+**Why it matters** (21 words): The park borders a 1,078-acre impoundment of Red Lodge Creek and provides public space for boating, fishing, swimming, picnicking, and camping.
+
 ## First Peoples Buffalo Jump State Park (`mtfirstpeoplesbuff`)
 
 **Story** (55 words): First Peoples Buffalo Jump State Park covers 1,481 acres in Cascade County, Montana, in the United States. It contains the Ulm Pishkun, a historic buffalo jump utilized by the Native American tribes of North America. The site features a cliff face that is approximately 1 mile long and was used to drive American bison over.
@@ -35,58 +89,4 @@
 **Story** (41 words): Lewis and Clark Caverns State Park covers 3,000 acres in Jefferson County, Montana. The public recreation and nature preservation area features limestone caverns that were dissolved by slightly acidic groundwater. These caves are home to roosting females of western big-eared bats.
 
 **Why it matters** (26 words): About 50 to 150 female western big-eared bats roost inside the caverns each year to have their pups. These bats eat thousands of insects every day.
-
-## Lone Pine State Park (`mtlonepine`)
-
-**Story** (48 words): Lone Pine State Park is a day-use state park covering 270 acres on the southwest side of Kalispell, Montana, United States. The original 162 acres were donated in 1941 by Ernest and Hazel White. It includes 7.5 miles of trails for hiking, mountain biking, snowshoeing, and horseback riding.
-
-**Why it matters** (21 words): The Whites stipulated that the land be developed for public use and to teach an appreciation for the benefits of conservation.
-
-## Madison Buffalo Jump State Park (`mtmadisonbuffaloju`)
-
-**Story** (48 words): Madison Buffalo Jump State Park is a Montana state park located in the United States, spanning 638 acres. The park preserves a canyon cliff used by Native Americans as a buffalo jump for approximately 2000 years. Main geographic features remain largely unchanged since the days of the jumps.
-
-**Why it matters** (31 words): Archaeologists have found tons of bison bones buried at the base of the cliffs and uncovered the remains of tipi villages. The buffalo jump was used by numerous Native American tribes.
-
-## Makoshika State Park (`mtmakoshika`)
-
-**Story** (41 words): Makoshika State Park is a nature preserve and public recreation area located in Montana, USA. Covering more than 11,000 acres, it is the largest of Montana's state parks and contains badlands with dinosaur fossils and rock from the Hell Creek Formation.
-
-**Why it matters** (21 words): Turkey vultures, prairie falcons, and golden eagles make their home in the park. Dinosaur fossils discovered here include Triceratops and Thescelosaurus.
-
-## Medicine Rocks State Park (`mtmedicinerocks`)
-
-**Story** (39 words): Medicine Rocks State Park is located in Montana, in the United States, and covers 330 acres. It features sandstone pillars similar to hoodoos, which are 60 to 80 feet high and contain holes, tunnels, and Native American rock art.
-
-**Why it matters** (22 words): The site contains numerous medicinal plants and fossil seashells, and features sandstone formations carved by wind, dirt, sand, and rain over millennia.
-
-## Milltown State Park (`mtmilltown`)
-
-**Story** (29 words): Milltown State Park is located in Montana, USA, at the confluence of the Clark Fork River and the Blackfoot River. Opened in 2018, the state park encompasses 635 acres.
-
-**Why it matters** (19 words): The park opened after the removal of the Milltown Dam and the remediation of the Milltown Reservoir Superfund Site.
-
-## Missouri Headwaters State Park (`mtmissouriheadwate`)
-
-**Story** (44 words): Missouri Headwaters State Park is located in Montana, USA, at the site of the official start of the Missouri River. Occupying 535 acres, the park includes the Three Forks of the Missouri National Historic Landmark, where the Lewis and Clark Expedition camped in 1805.
-
-**Why it matters** (29 words): The park marks the convergence of the Jefferson, Madison, and Gallatin rivers to form the Missouri River. It is associated with the historic exploration route of Lewis and Clark.
-
-## Pirogue Island State Park (`mtpirogueisland`)
-
-**Story** (35 words): Pirogue Island State Park is a public recreation area on an island in the Yellowstone River, two miles north of Miles City, Montana, USA. The 269-acre state park features 2.8 miles of designated hiking trails.
-
-**Why it matters** (15 words): Wildlife viewing, fishing for sauger, river floating, and Montana moss agate hunting are popular activities.
-
-## Rosebud Battlefield State Park (`mtrosebudbattlefie`)
-
-**Story** (47 words): Rosebud Battlefield State Park is located in Big Horn County, Montana, preserving a large portion of the battlefield of the Battle of the Rosebud fought on June 17, 1876. The National Historic Landmark sits in a rural setting of rolling prairie and ridges where Rosebud Creek meanders.
-
-**Why it matters** (30 words): The site preserves a turning point in the Great Sioux War of 1876 and is also known by the Northern Cheyenne name The Battle Where the Girl Saved Her Brother.
-
-## Smith River State Park (`mtsmithriver`)
-
-**Story** (50 words): Smith River State Park is a protected river corridor and virtual park located in Montana, in the United States. The site consists of the state-owned Smith River and spans a length of 58.9 miles. It features spectacular mountain scenery and passes between the Big Belt Mountains and Little Belt Mountains.
-
-**Why it matters** (34 words): The park shelters a wild trout fishery and various native species, including the American black bear, coyote, and mule deer. The Smith River is a navigable waterway where water and riverbed are state property.
 

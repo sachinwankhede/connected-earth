@@ -1,5 +1,65 @@
 # REVIEW-48.md
 
+## Kershaw–Ryan State Park (`nvkershawryan`)
+
+**Story** (44 words): Kershaw–Ryan State Park is a public recreation area covering 265 acres at the northern end of Rainbow Canyon in Nevada, United States. Established as one of Nevada's first four state parks, it was settled in 1873 and features trails like the Canyon Overlook Trail.
+
+**Why it matters** (24 words): The park provides a public recreation area and habitat for various recorded species such as mule deer and multiple bird species within Rainbow Canyon.
+
+## Lake Tahoe–Nevada State Park (`nvlaketahoenevada`)
+
+**Story** (42 words): Lake Tahoe–Nevada State Park is a state park covering approximately 14,301 acres on the northeast shores of Lake Tahoe in the U.S. state of Nevada. It comprises multiple management units and public recreation areas, including the Marlette/Hobart backcountry in the Carson Range.
+
+**Why it matters** (38 words): The park encompasses Marlette Lake and Hobart Reservoir, which were created to feed the Marlette Lake Water System during the area's early mining and logging years. This water system is listed on the National Register of Historic Places.
+
+## Spring Mountain Ranch State Park (`nvspringmountainra`)
+
+**Story** (47 words): Spring Mountain Ranch State Park is a public recreation area located within the Red Rock Canyon National Conservation Area in Nevada's Cottonwood Valley. The state park preserves the historic Sandstone Ranch, which was entered into the National Register of Historic Places as a historic district in 1976.
+
+**Why it matters** (25 words): Because of the higher elevation, the ranch offers a diverse opportunity for plant study, representing four plant communities: Desert Scrub, Black brush, Pinon-Juniper, and Riparian.
+
+## Spring Valley State Park (`nvspringvalley`)
+
+**Story** (33 words): Spring Valley State Park is a public recreation area in eastern Nevada near the border with the state of Utah. Designated a state park in 1969, it adjoins the 65-acre Eagle Valley Reservoir.
+
+**Why it matters** (22 words): The Eagle Valley Reservoir was created for agricultural usage after the Eagle Valley Dam was built on Meadow Valley Wash in 1965.
+
+## Valley of Fire State Park (`nvvalleyoffire`)
+
+**Story** (51 words): Valley of Fire State Park features red sandstone formations called the Aztec Sandstone that formed from shifting dunes 150 million years ago. Located in Nevada, USA, within the Mojave Desert, it is Nevada's oldest state park. Prehistoric inhabitants including the Ancestral Puebloans left fine examples of rock art within the park.
+
+**Why it matters** (27 words): The park preserves ancient rock art and unique geological formations, and it abuts the Lake Mead National Recreation Area on the east at the Virgin River confluence.
+
+## Walker Lake State Recreation Area (`nvwalkerlake`)
+
+**Story** (58 words): Walker Lake State Recreation Area was a recreation area of Nevada, United States, located on the south west shore of Walker Lake. The area was previously protected as a Nevada State Park featuring a boat launch and picnic tables. Currently, the Bureau of Land Management manages three campgrounds along the western shore as the Walker Lake Recreation Area.
+
+**Why it matters** (21 words): It is situated within the Great Basin, and located north of the town of Hawthorne, on U.S. Route 95 in Nevada.
+
+## Washoe Lake State Park (`nvwashoelake`)
+
+**Story** (42 words): Washoe Lake State Park occupies over 3,700 acres on the southeast shore of Washoe Lake in Washoe County, Nevada. Opened in 1977, the state park preserves the scenic beauty of the area. Commonly seen wildlife include mule deer, hawk, coyotes, and eagles.
+
+**Why it matters** (26 words): Its protected status ensures that the park will remain in its natural state for years to come despite the encroaching cities of Reno and Carson City.
+
+## Whitewater Park At Rock (`nvwhitewaterparkat`)
+
+**Story** (26 words): Whitewater Park At Rock is located in Nevada, USA. Animals such as the bobcat and coyote live there, alongside mule deer, Canada geese, and house sparrows.
+
+**Why it matters** (21 words): The park provides a habitat for various species, including the mule deer, which is preyed upon by both bobcats and coyotes.
+
+## Alfred E. Smith/Sunken Meadow State Park (`nyalfredesmithsunk`)
+
+**Story** (30 words): Sunken Meadow State Park covers 1,287 acres on the north shore of Long Island in New York, USA. The park contains beaches, hiking trails, a boardwalk, and a nature center.
+
+**Why it matters** (27 words): Following the restoration of tidal flow, native species were reintroduced to the marsh habitat, which now serves as an educational hub for teaching students about native wildlife.
+
+## Allegany State Park (`nyallegany`)
+
+**Story** (42 words): Allegany State Park covers 64,800 acres in western New York State, located in Cattaraugus County just north of the Allegheny National Forest in Pennsylvania. Referred to as the wilderness playground of Western New York, it features lakes, fire towers, and extensive forests.
+
+**Why it matters** (26 words): The park lies within the Allegheny Highlands forests ecoregion and provides a protected home for local wildlife such as the white-tailed deer and American black bear.
+
 ## Bear Mountain State Park (`nybearmountain`)
 
 **Story** (41 words): Bear Mountain State Park is a state park located on the west bank of the Hudson River in Rockland and Orange counties, New York. It lies within the Northeastern coastal forests ecoregion and includes Bear Mountain, Dunderberg Mountain, and West Mountain.
@@ -29,64 +89,4 @@
 **Story** (44 words): Goosepond Mountain State Park is an undeveloped state park covering 1,706-acre in Orange County, New York, within the Town of Chester. It is administered by the Palisades Interstate Park Commission and is available for passive recreation such as hiking, horseback riding, and bird watching.
 
 **Why it matters** (34 words): Part of the area is a wetland used as a bird sanctuary. A small section is accessible to casual hikers via a boardwalk, and there are additional extensive trails for hikers and horseback riders.
-
-## Green Lakes State Park (`nygreenlakes`)
-
-**Story** (52 words): Green Lakes State Park is a New York State Park located east of Syracuse in the town of Manlius. The park is centered on two small meromictic lakes, Green Lake and Round Lake, which have an unusual blue-green color. It preserves the largest stand of old growth forest in Central New York.
-
-**Why it matters** (24 words): The park preserves the largest stand of old growth forest in Central New York and includes an old-growth area within a National Natural Landmark.
-
-## Harriman State Park (`nyharriman`)
-
-**Story** (41 words): Harriman State Park covers 48,556 acres in the U.S. state of New York, in Rockland and Orange counties. It is the state's second largest state park and features 31 lakes, multiple streams, public camping areas, and over 200 miles of trails.
-
-**Why it matters** (24 words): The park lies within the Northeastern coastal forests ecoregion and connects to other protected forests such as Bear Mountain State Park and Sterling Forest.
-
-## Heckscher State Park (`nyheckscher`)
-
-**Story** (37 words): Heckscher State Park is a state park on the shore of the Great South Bay at East Islip in New York, USA. The park covers 1,600 acres and is known as the Home of the White-tailed Deer.
-
-**Why it matters** (31 words): About 280 bird species can be observed in the park. Additionally, the Long Island Greenbelt Trail starts its 31-mile route in Heckscher State Park and ends in Sunken Meadow State Park.
-
-## Highland Lakes State Park (`nyhighlandlakes`)
-
-**Story** (38 words): Highland Lakes State Park is an undeveloped state park covering 3,115 acres in Orange County, New York, United States. It is the largest undeveloped park managed by the Palisades Interstate Park Commission and offers opportunities for passive recreation.
-
-**Why it matters** (24 words): The park provides a natural area in the towns of Wallkill and Crawford where visitors can hike, fish, ride horses, and fly model airplanes.
-
-## Hither Hills State Park (`nyhitherhills`)
-
-**Story** (51 words): Hither Hills State Park is a 7.1-square-kilometre state park located on the eastern end of the South Fork of Long Island near Montauk, New York, opened in August 1924. It includes Walking Dunes Trail, featuring a view of the parabolic, migrating sand dunes, which are rare in the Eastern United States.
-
-**Why it matters** (31 words): The park provides a habitat for various recorded species including the Common Eastern Bumble Bee and the Eastern meadow vole. Three additional state parks are located a few miles farther east.
-
-## Jones Beach State Park (`nyjonesbeach`)
-
-**Story** (42 words): Jones Beach State Park is a state park in the U.S. state of New York, located in southern Nassau County on Jones Beach Island. The park is 6.5 miles in length and is renowned for its beaches facing the open Atlantic Ocean.
-
-**Why it matters** (30 words): The park provides one of the most popular summer recreational locations for the New York metropolitan area and is the most popular and heavily visited beach on the East Coast.
-
-## Letchworth State Park (`nyletchworth`)
-
-**Story** (48 words): Letchworth State Park is a 14,427-acre New York State Park located in Livingston and Wyoming Counties in western Upstate New York. The park is roughly 17 miles long, following the course of the Genesee River as it flows north through a deep gorge and over several large waterfalls.
-
-**Why it matters** (38 words): The park features three large waterfalls on the Genesee River and as many as 50 waterfalls found on tributaries that flow into it. The bedrock exposed in the gorge is Devonian in age and holds many marine fossils.
-
-## Montauk Point State Park (`nymontaukpoint`)
-
-**Story** (39 words): Montauk Point State Park is a 3.49-square-kilometre state park located in New York, USA. It is situated at the eastern tip of Long Island in the Town of East Hampton, Suffolk County, and features the historic Montauk Point Light.
-
-**Why it matters** (20 words): Montauk Point is the easternmost point of the South Fork of Long Island, and thus also of New York State.
-
-## Moreau Lake State Park (`nymoreaulake`)
-
-**Story** (33 words): Moreau Lake State Park is a 6,250-acre state park located in Saratoga County, New York, United States. The park has over 20 mi of hiking trails and is situated near the Hudson River.
-
-**Why it matters** (23 words): The park is located near the Hudson River in the southwest part of the town of Moreau on US 9 off Interstate 87.
-
-## Robert Moses State Park (`nyrobertmoses`)
-
-**Story** (42 words): Robert Moses State Park is a state park in southern Suffolk County, New York, on the western end of Fire Island. Established in 1908, it is the oldest state park on Long Island and is known for its five-mile stretch of beaches.
-
-**Why it matters** (23 words): The park facilitates access to the Fire Island National Seashore immediately to the east and is set among native trees and beach vegetation.
 

@@ -1,5 +1,23 @@
 # REVIEW-10.md
 
+## Kettletown State Park (`ctkettletown`)
+
+**Story** (34 words): Kettletown State Park is a public recreation area on the eastern shore of the Housatonic River's Lake Zoar in the towns of Oxford and Southbury, Connecticut. Park activities include camping, hiking, picnicking, and fishing.
+
+**Why it matters** (14 words): The state park is managed by the Connecticut Department of Energy and Environmental Protection.
+
+## Macedonia Brook State Park (`ctmacedoniabrook`)
+
+**Story** (54 words): Macedonia Brook State Park is a public recreation area covering 2,302 acres in the town of Kent, Connecticut, United States. The park features a 51-site campground and the blue-blazed Macedonia Ridge Trail, which crosses Cobble Mountain and other peaks. Its first 1,552 acres were a gift made in 1918 by the White Memorial Foundation.
+
+**Why it matters** (23 words): The park provides a natural forest area in Connecticut, USA, where visitors can camp, picnic, fish, and hike across peaks like Cobble Mountain.
+
+## Mashamoquet Brook State Park (`ctmashamoquetbrook`)
+
+**Story** (42 words): Mashamoquet Brook State Park is a public recreation area in the town of Pomfret, Connecticut. It covers over 900 acres and includes the Wolf Den national historic site, the Brayton Grist Mill, and the Table Rock and Indian Chair natural stone formations.
+
+**Why it matters** (35 words): The park grew from an 1918 donation of eleven and a half acres of a stream's hemlock-lined gorge and now preserves historic and natural features managed by the Connecticut Department of Energy and Environmental Protection.
+
 ## Mooween State Park (`ctmooween`)
 
 **Story** (56 words): Mooween State Park is a public recreation area covering 577 acres in the town of Lebanon, Connecticut. The park offers hiking and mountain biking plus fishing and boating on 127-acre Red Cedar Lake. The grounds were the home of a summer camp for boys from 1921 through 1960 before the state purchased the site in 1989.
@@ -71,22 +89,4 @@
 **Story** (39 words): Cape Henlopen State Park covers 5,450 acres on Cape Henlopen in Sussex County, Delaware, United States. William Penn made the beaches one of the first public lands in 1682. The park is home to endangered shorebirds and horseshoe crabs.
 
 **Why it matters** (26 words): The park is a stop on Delaware's Coastal Heritage Greenway and serves as the eastern terminus of the American Discovery Trail, connecting it to other regions.
-
-## Cedar Creek Nature Preserve (`decedarcreeknature`)
-
-**Story** (28 words): Cedar Creek Nature Preserve features lakes and wetlands located in Delaware, USA. It is home to various species such as the Bald Eagle, the eastern cottontail, and pickerelweed.
-
-**Why it matters** (23 words): The preserve supports recorded species occurrences including the Bald Eagle, which is sheltered within this region of lakes and wetlands in Delaware, USA.
-
-## Delaware Seashore State Park (`dedelawareseashore`)
-
-**Story** (43 words): Delaware Seashore State Park covers 2,722 acres in Delaware, United States, near Dewey Beach. Created in 1965, it is bounded by the Atlantic Ocean, Rehoboth Bay, and Indian River Bay. It features a nature trail on Burton's Island offering views of salt marshes.
-
-**Why it matters** (36 words): The park provides a habitat for various plants and animals, including loblolly pine, american holly, and white-tailed deer. Its salt marshes and bay islands form a coastal ecosystem connected to the Atlantic Ocean and inland bays.
-
-## Fenwick Island State Park (`defenwickisland`)
-
-**Story** (43 words): Fenwick Island State Park is a 375-acre Delaware state park in the United States, established in 1966 and renamed in 1981. It is located on a narrow strip of land between the Atlantic Ocean and Little Assawoman Bay, and it remains largely undeveloped.
-
-**Why it matters** (23 words): The park borders the Atlantic Ocean and Little Assawoman Bay, featuring shifting dunes and a beach open to swimming, surfing, and surf fishing.
 

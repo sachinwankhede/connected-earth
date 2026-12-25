@@ -1,5 +1,23 @@
 # REVIEW-14.md
 
+## Hard Labor Creek State Park (`gahardlaborcreek`)
+
+**Story** (39 words): Hard Labor Creek State Park is a 5,804 acre Georgia state park located between Bostwick and Rutledge. It features lakes and wetlands, including Lake Rutledge and Lake Brantley, which were built by the Civilian Conservation Corps in the 1930s.
+
+**Why it matters** (31 words): The park is named after Hard Labor Creek, a small stream that cuts through the area, and serves as a public space with a golf course, group camps, and an observatory.
+
+## Jekyll Island State Park (`gajekyllisland`)
+
+**Story** (20 words): Jekyll Island State Park is located in Georgia, USA. It is home to wildlife including the whitetaileddee, bobcat, and raccoon.
+
+**Why it matters** (18 words): The park provides a habitat for various recorded species and supports a local community of animals and plants.
+
+## Kolomoki Mounds State Park (`gakolomokimounds`)
+
+**Story** (47 words): Kolomoki Mounds State Park is located in southwest Georgia, near the Chattahoochee River. Covering approximately three hundred acres, it contains one of the largest and earliest Woodland period earthwork mound complexes in the Southeastern United States. The eight visible mounds were built between 350 and 950 CE.
+
+**Why it matters** (38 words): The park is an important archaeological site preserving ancient Native American burial mounds, a ceremonial plaza, and Georgia's oldest great temple mound. Designated as a National Historic Landmark in 1964, it protects significant pieces of North American history.
+
 ## Little Ocmulgee State Park (`galittleocmulgee`)
 
 **Story** (44 words): Little Ocmulgee State Park is a 1,360-acre Georgia state park located in the USA, north of McRae-Helena. Part of the park was initially built by the Civilian Conservation Corps during the Great Depression around a natural diversion of the Little Ocmulgee into a lake.
@@ -71,22 +89,4 @@
 **Story** (42 words): Gulf Islands National Seashore preserves natural and historic resources along the Gulf of Mexico barrier islands of Florida, Alabama, and Mississippi. The protected regions include mainland areas and parts of seven islands. The barrier islands started forming 4500 to 5400 years ago.
 
 **Why it matters** (23 words): The seashore includes the 4,080 acres Gulf Islands Wilderness, offering special protection to parts of Petit Bois Island and Horn Island in Mississippi.
-
-## Ahupuaʻa O Kahana State Park (`hiahupuaaokahana`)
-
-**Story** (46 words): Ahupuaʻa O Kahana State Park is located on the windward side of Oʻahu between Kaʻaʻawa and Punaluʻu in the state of Hawaii, stretching from the sea to the tip of Puʻu Pauao at 2670 feet. It is Hawaii's only public ahupuaʻa and features a tropical climate.
-
-**Why it matters** (31 words): The park supports a wide variety of birds and fish, including endangered species such as the Hawaiian coot and Hawaiian gallinule. Its main purpose is to embrace and teach Hawaiian culture.
-
-## ʻAkaka Falls State Park (`hiakakafalls`)
-
-**Story** (39 words): Akaka Falls State Park is a state park on Hawaiʻi Island, in the U.S. state of Hawaii, located about 11 miles north of Hilo. It includes its namesake Akaka Falls, which is a 442-foot tall waterfall on Kolekole Stream.
-
-**Why it matters** (30 words): The park is home to the ʻoʻopu ʻalamoʻo, which is an endemic Hawaiian species of goby fish that spawns in the stream above the waterfall, but matures in the sea.
-
-## Ha'ena State Park (`hihaena`)
-
-**Story** (41 words): Ha'ena State Park is a state park on the north shore of the Hawaiian island of Kauaʻi. Covering 230 acres, it provides access to beaches, trails, and ancient Hawaiian sites including sea caves estimated to be more than 4,000 years old.
-
-**Why it matters** (27 words): The park is an environmentally, culturally, or historically unique destination management example for state parks. It connects to Nā Pali Coast State Park via the Kalalau Trail.
 

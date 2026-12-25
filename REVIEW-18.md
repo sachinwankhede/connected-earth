@@ -1,5 +1,23 @@
 # REVIEW-18.md
 
+## Bruneau Dunes State Park (`idbruneaudunes`)
+
+**Story** (42 words): Bruneau Dunes State Park is located in Owyhee County in southwestern Idaho. It encompasses 4,800 acres and features North America's tallest single-structured sand dune, which stands approximately 470 feet high. The basin has acted as a natural trap for over 12,000 years.
+
+**Why it matters** (24 words): The state park includes desert, dune, prairie, lake, and marsh habitat. Desert wildlife, including coyotes, is prominent along with birds of prey and waterfowl.
+
+## Castle Rocks State Park (`idcastlerocks`)
+
+**Story** (51 words): Castle Rocks State Park is a public recreation area encompassing 1,692 acres in Cassia County, Idaho, United States. It is located in Big Cove at the base of Cache Peak in the Albion Mountains. The park is home to moose, cougar, coyote, mule deer, sage grouse, pinyon jay, and Virginia's warbler.
+
+**Why it matters** (24 words): It is next to the Albion Division of Sawtooth National Forest and about 1.5 miles from the border of City of Rocks National Reserve.
+
+## Dworshak State Park (`iddworshak`)
+
+**Story** (38 words): Dworshak State Park is a public recreation area covering 850 acres along the western shore of Dworshak Reservoir in Idaho, United States. The park comprises three units and provides opportunities for boating, fishing, camping, swimming, water-skiing, and hiking.
+
+**Why it matters** (17 words): Animals that inhabit this state park include deer, kokanee, osprey, black crappie, bass, trout, and bald eagles.
+
 ## Eagle Island State Park (`ideagleisland`)
 
 **Story** (30 words): Eagle Island State Park is a public recreation area located in Idaho, USA. It covers 545 acres and is bordered by the north and south channels of the Boise River.
@@ -71,22 +89,4 @@
 **Story** (31 words): Mary Minerva McCroskey State Park covers 5,300 acres in northern Idaho. It occupies the rocky slopes of Skyline Ridge on Mineral Mountain, stretching along a ridge in Latah and Benewah Counties.
 
 **Why it matters** (30 words): The park provides excellent habitat for an assortment of wildlife, including deer, moose, and black bears. It sits in a transitional zone between the Palouse prairie and the Rocky Mountains.
-
-## Massacre Rocks State Park (`idmassacrerocks`)
-
-**Story** (38 words): Massacre Rocks State Park is located along the Snake River and Rock Creek in Idaho, United States. The park features boulders deposited approximately 14,500 years ago during the Bonneville Flood. It is home to wildlife including the coyote.
-
-**Why it matters** (19 words): The park provides a habitat for residential mammals and various birds, and features remnants of the original Oregon Trail.
-
-## Old Mission State Park (`idoldmission`)
-
-**Story** (49 words): Old Mission State Park is located in Idaho, USA, in the western United States. Built in 1850 through 1853, the park preserves the Mission of the Sacred Heart, which is the oldest standing building in Idaho. The surrounding property contains two cemeteries, a nature trail, and a visitors center.
-
-**Why it matters** (28 words): The park preserves a National Historic Landmark in Idaho. The surrounding property features a nature trail that connects visitors to the heritage and natural setting of the area.
-
-## Ponderosa State Park (`idponderosa`)
-
-**Story** (31 words): Ponderosa State Park is a public recreation area occupying a peninsula in Payette Lake in Idaho, United States. The park covers 1,515 acres and includes a second unit called North Beach.
-
-**Why it matters** (20 words): The park provides a home for wildlife watching and is also the location of the University of Idaho Field Campus.
 

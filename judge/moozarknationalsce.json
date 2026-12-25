@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The Ozark National Scenic Riverways is a recreational unit of the National Park Service in the Ozarks of southern Missouri in the U.S. Created by an Act of Congress in 1964 and dedicated in 1971, the 80,000 acres protect the Current and Jacks Fork rivers and contain caves, springs, and resident feral horses.",
+ "matters": "The park contains the United States largest concentration of first magnitude springs in dolomite rock and protects abundant animal and plant species.",
+ "id": "moozarknationalsce",
+ "name": "Ozark National Scenic Riverways",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3208,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3253,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3208
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T08:18:48+00:00"
+}

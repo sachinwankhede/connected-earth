@@ -1,5 +1,17 @@
 # REVIEW-03.md
 
+## Bull Shoals-White River State Park (`arbullshoalswhiter`)
+
+**Story** (57 words): Bull Shoals-White River State Park is a 732-acre Arkansas state park in Baxter and Marion Counties, Arkansas in the United States. It entered the system in 1955 after the United States Army Corps of Engineers built Bull Shoals Dam on the White River. The park runs along the shoreline of Bull Shoals Lake and the White River.
+
+**Why it matters** (30 words): The park contains one of the nation's best trout-fishing streams. Rainbow trout and brown trout of record size have been caught in Bull Shoals Lake, which is Arkansas's largest lake.
+
+## Cane Creek State Park (`arcanecreek`)
+
+**Story** (40 words): Cane Creek State Park is a 2,053-acre Arkansas state park in Lincoln County, Arkansas in the United States. Straddling the Gulf Coastal Plain and the Mississippi Delta, the park includes Cane Creek Lake, a wooded lake which borders Bayou Bartholomew.
+
+**Why it matters** (18 words): The park features several unique geological formations as a result of the Gulf Coast Plain meeting the Delta.
+
 ## Crater of Diamonds State Park (`arcraterofdiamonds`)
 
 **Story** (45 words): Crater of Diamonds State Park is a 911-acre Arkansas state park in Pike County, Arkansas, in the United States. It features a 37.5-acre plowed field which is one of the few diamond-bearing sites accessible to the public. Diamonds have been discovered here continuously since 1906.
@@ -77,16 +89,4 @@
 **Story** (31 words): Millwood State Park is located in Arkansas, USA. It is a public recreation area known for its fishing and wildlife habitats. The site became a state park on April 1, 1976.
 
 **Why it matters** (29 words): The site was chosen because of the important role the various lakes in the Little Red River basin play in controlling flooding on the Red River below Lake Texoma.
-
-## Mount Nebo State Park (`armountnebo`)
-
-**Story** (48 words): Mount Nebo State Park is located near Dardanelle, Arkansas. Developed as a resort area in the late 19th century, it became a state park in 1928 with early development spearheaded by the Civilian Conservation Corps. It offers views of Lake Dardanelle, the Arkansas River, and surrounding mountain ridges.
-
-**Why it matters** (24 words): Rainwater percolating down through the soil builds up in underlying pockets on the mountain bench, resulting in numerous springs found on the Bench Trail.
-
-## Old Davidsonville State Park (`arolddavidsonville`)
-
-**Story** (38 words): Davidsonville Historic State Park is a 163-acre Arkansas state park in Randolph County, United States. Situated on a border between The Ozarks and the Arkansas Delta, the park preserves the remains of the abandoned frontier town of Davidsonville.
-
-**Why it matters** (29 words): The park preserves the remains of the abandoned frontier town of Davidsonville, which was founded in 1815 and served as an important river port town on the Black River.
 

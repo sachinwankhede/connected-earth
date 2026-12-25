@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate based on the provided source and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Fort Cobb State Park is a 1,872-acre Oklahoma state park located in Caddo County, Oklahoma, USA, near the city of Fort Cobb. The park offers recreational activities and features scenic views of the lake.",
+ "matters": "The park is one of 22 state parks that implemented an entrance fee effective June 15, 2020, to help fund a backlog of deferred maintenance and park improvements.",
+ "id": "okfortcobb",
+ "name": "Fort Cobb State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2715,
+  "candidatesTokenCount": 42,
+  "totalTokenCount": 2757,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2715
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T08:20:49+00:00"
+}

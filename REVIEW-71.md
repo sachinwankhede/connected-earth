@@ -1,5 +1,77 @@
 # REVIEW-71.md
 
+## Sleeping Bear Dunes National Lakeshore (`ussleepingbeardunesnatio`)
+
+**Story** (46 words): Sleeping Bear Dunes National Lakeshore is located in the northwestern Lower Peninsula of Michigan, within Benzie and Leelanau counties. The park preserves 71,199 acres along a 35-mile stretch of Lake Michigan's eastern coastline. It is known for its dune formations, forests, beaches, and ancient glacial phenomena.
+
+**Why it matters** (31 words): The landscape was formed approximately 10,000 to 14,000 years ago during the Wisconsin glaciation. A section of the park was named the Sleeping Bear Dunes Wilderness by the United States Congress.
+
+## Sonny Bono Salton Sea National Wildlife Refuge (`ussonnybonosaltonseanati`)
+
+**Story** (50 words): The Sonny Bono Salton Sea National Wildlife Refuge is located in the Imperial Valley of California, 40 miles north of the Mexican border. Established in 1930 and expanded to 37,900 acres, it protects an important wetland oasis in the desert that provides sanctuary for hundreds of birds and wetland species.
+
+**Why it matters** (36 words): Situated at the southern end of the Salton Sea, the refuge protects one of the most important nesting sites and stopovers along the Pacific Flyway. It supports thousands of migrating and resident birds, including endangered species.
+
+## Stillwater National Wildlife Refuge (`usstillwaternationalwild`)
+
+**Story** (37 words): Stillwater National Wildlife Refuge is a National Wildlife Refuge of the United States in Nevada. Established in 1949, it encompasses 79,570 acres in the Lahontan Valley. The area is well known for its rich and diverse wetlands.
+
+**Why it matters** (30 words): The Stillwater wetlands are designated a site of international importance because hundreds of thousands of shorebirds pass through during migration. More than 280 species have been sighted in the area.
+
+## Sunkhaze Meadows National Wildlife Refuge (`ussunkhazemeadowsnationa`)
+
+**Story** (29 words): Sunkhaze Meadows National Wildlife Refuge is located in Maine, USA, covering 11,435 acres. Established in 1988, it protects the second-largest peatland in Maine and is bisected by Sunkhaze Stream.
+
+**Why it matters** (30 words): The refuge protects a wetland complex that provides important habitat for many wildlife species, including plants, birds, mollusks, and invertebrates listed as endangered or threatened by the State of Maine.
+
+## Superior National Forest (`ussuperiornationalforest`)
+
+**Story** (43 words): The Superior National Forest covers over 3,900,000 acres of woods and waters in northeastern Minnesota, between the Canada–United States border and Lake Superior. It is managed by the United States Forest Service and features thousands of lakes and rivers shaped by ancient glaciers.
+
+**Why it matters** (38 words): Northern Minnesota has the largest population of gray wolves in the lower 48 states, with approximately 300 to 400 wolves within the boundaries of this forest. It also contains a mixed conifer-hardwood forest known as the North Woods.
+
+## Talladega National Forest (`ustalladeganationalfores`)
+
+**Story** (47 words): The Talladega National Forest is located in the U.S. state of Alabama and covers 392,567 acres at the southern edge of the Appalachian Mountains. Pine forest regrowth now hosts a diverse ecosystem, and the tiny Cheaha Wilderness preserves a portion of this natural wealth on Talladega Mountain.
+
+**Why it matters** (32 words): This forest is home to several threatened, endangered, and sensitive species including the seepage salamander, eastern spotted skunk, and the red-cockaded woodpecker. The critically endangered American Chestnut has also been found here.
+
+## Tamarac National Wildlife Refuge (`ustamaracnationalwildlif`)
+
+**Story** (45 words): Tamarac National Wildlife Refuge is a National Wildlife Refuge of the United States. It lies in the glacial lake country of northwestern Minnesota in Becker County. Established in 1938, it covers 42,724 acres and features rolling forested hills, lakes, rivers, marshes, bogs, and shrub swamps.
+
+**Why it matters** (40 words): The refuge lies in the heart of one of the most diverse vegetative transition zones in North America, where northern hardwood forests, coniferous forests and the tallgrass prairie converge. This diversity brings a wealth of both woodland and prairie wildlife.
+
+## Tensas River National Wildlife Refuge (`ustensasrivernationalwil`)
+
+**Story** (43 words): The Tensas River National Wildlife Refuge is a protected wildlife area located in northeastern Louisiana, USA, established in 1980 by Congress. It is situated in the upper basin of the Tensas River and features concentrations of ducks, geese, raptors, wading birds, and shorebirds.
+
+**Why it matters** (24 words): The refuge is the last documented home of the ivory-billed woodpecker and has one of the last concentrations of the threatened Louisiana black bear.
+
+## Thunder Basin National Grassland (`usthunderbasinnationalgr`)
+
+**Story** (53 words): Thunder Basin National Grassland is located in northeastern Wyoming in the Powder River Basin between the Big Horn Mountains and the Black Hills. The Grassland ranges in elevation from 3,600 to 5,200 feet and features a semi-arid climate. It is home to over 100 species of birds, large herbivores, small mammals, and predators.
+
+**Why it matters** (37 words): Thunder Basin National Grassland is found along the transition zone between the Great Plains to the east and the sagebrush steppe to the west. Active black-tailed prairie dog colonies support breeding habitat for the imperiled mountain plover.
+
+## Tonto National Forest (`ustontonationalforest`)
+
+**Story** (44 words): The Tonto National Forest is located in Arizona, USA, and encompasses 2,873,200 acres. It is the largest of the six national forests in Arizona and the ninth largest in the United States. Its scenery ranges from the Sonoran Desert to the ponderosa pine forests.
+
+**Why it matters** (22 words): The Tonto National Forest provides a home for many wildlife species, including bald eagles, New Mexico black bears, and American peregrine falcons.
+
+## Tonto National Monument (`ustontonationalmonument`)
+
+**Story** (43 words): Tonto National Monument is located in the Superstition Mountains, in Gila County of central Arizona. It lies on the northeastern edge of the Sonoran Desert ecoregion, featuring well-preserved cliff dwellings occupied by the Salado culture during the 13th, 14th, and early 15th centuries.
+
+**Why it matters** (31 words): The area includes a lush riparian area supported by the Salt River and is surrounded by the Tonto National Forest, serving as a home for native animals and characteristic saguaro cacti.
+
+## Tule Springs Fossil Beds National Monument (`ustulespringsfossilbedsn`)
+
+**Story** (31 words): Tule Springs Fossil Beds National Monument is a United States National Monument near Las Vegas, Clark County, Nevada. Established in 2014, it covers 22,650 acres and protects Ice Age paleontological discoveries.
+
+**Why it matters** (27 words): The monument protects part of the Tule Springs in the Upper Las Vegas Wash area, which also includes several patches of the rare Las Vegas bear poppy.
+
 ## Upper Mississippi River National Wildlife And Fish Refuge (`usuppermississippirivern`)
 
 **Story** (55 words): The Upper Mississippi River National Wildlife and Fish Refuge is a 240,000-acre, 261-mile-long National Wildlife Refuge located in and along the Upper Mississippi River, running from Wabasha, Minnesota, to Rock Island, Illinois. It features many wooded islands, sloughs, and hardwood forests where wildlife such as the canvasback duck, tundra swan, white-tailed deer, and muskrat live.
@@ -17,76 +89,4 @@
 **Story** (40 words): Uwharrie National Forest sits atop the ancient Uwharrie Mountains in south central North Carolina. Covering an area of 50,645 acres, it is the smallest of the four National Forests in North Carolina. The area includes the 5,025-acre Birkhead Mountains Wilderness.
 
 **Why it matters** (27 words): The forest lies within the Southeastern mixed forests ecoregion and supports mixed forests of pine and oak. Land was first purchased by the Federal government in 1931.
-
-## Valentine National Wildlife Refuge (`usvalentinenationalwildl`)
-
-**Story** (48 words): Valentine National Wildlife Refuge is located in the U.S. state of Nebraska and includes 19,131 acres. Numerous lakes and ponds are located on the refuge, fed by underground seeps and springs. Coyote, blanding's turtle, prairie grouse, white-tailed and Mule deer are commonly found by visitors in this refuge.
-
-**Why it matters** (20 words): The refuge protects a portion of the largest remaining area of tall and mid grass prairie in the United States.
-
-## Wenatchee National Forest (`uswenatcheenationalfores`)
-
-**Story** (36 words): Wenatchee National Forest extends about 137 miles along the eastern slopes of the Cascade Range of Washington, USA. It has an area of 1,735,394 acres. The national forest is located in Chelan, Kittitas and Yakima counties.
-
-**Why it matters** (33 words): The national forest includes six officially designated wilderness areas that are part of the National Wilderness Preservation System. It also contains Waptus Lake, which is the largest Alpine lake in the national forest.
-
-## Wheeler National Wildlife Refuge (`uswheelernationalwildlif`)
-
-**Story** (43 words): Wheeler National Wildlife Refuge is a 35,000-acre national wildlife refuge located along the Tennessee River near Decatur, Alabama. Established in 1938 by executive order of President Franklin D. Roosevelt, it was the first national wildlife refuge to be overlain on a multipurpose reservoir.
-
-**Why it matters** (36 words): The area was established to provide a habitat for wintering and migrating birds in the Eastern United States. It provides a home for Alabama's largest duck population and its only significant concentration of wintering Canada geese.
-
-## Whiskeytown-Shasta-Trinity National Recreation Area (`uswhiskeytownshastatrini`)
-
-**Story** (57 words): The Whiskeytown–Shasta–Trinity National Recreation Area is located in northern California and was authorized in 1965 by the United States Congress. It spans a total of 246,087 acres and is divided into the Shasta, Trinity, and Whiskeytown Units, which encompass large reservoirs and surrounding natural features. Plant communities include riparian areas, chaparral, grasslands, woodlands, and mixed evergreen forests.
-
-**Why it matters** (30 words): The recreation area offers wildlife viewing opportunities that include over sixty pairs of osprey, thirty pairs of nesting bald eagles, resident and migrating birds, and populations of deer and bears.
-
-## White River National Forest (`uswhiterivernationalfore`)
-
-**Story** (39 words): White River National Forest is a National Forest in northwest Colorado. It contains 2,285,970 acres and is named after the White River that passes through its northern section. It is the most visited National Forest in the United States.
-
-**Why it matters** (27 words): The forest provides significant habitat for deer, elk, mountain sheep, mountain goat, bear, mountain lion, bobcat, lynx, moose, raptors, waterfowl, trout and many other species of wildlife.
-
-## Wichita Mountains Wildlife Refuge (`uswichitamountainswildli`)
-
-**Story** (47 words): Wichita Mountains Wildlife Refuge is located in southwestern Oklahoma near Lawton. Measuring about 59,020 acres, it has protected unique wildlife habitats since 1901 and is the oldest managed wildlife facility in the United States Fish and Wildlife Service system. The refuge hosts a great diversity of species.
-
-**Why it matters** (23 words): The refuge was important in saving the American buffalo from extinction. It is also one of the remaining homes of the black-capped vireo.
-
-## Willamette National Forest (`uswillamettenationalfore`)
-
-**Story** (55 words): The Willamette National Forest is located in the central portion of the Cascade Range of the U.S. state of Oregon. It comprises 1,678,031 acres and features seven major mountain peaks and old-growth forests. The forest is home to over 300 species of fish and wildlife, including the northern spotted owl, bald eagle, and black bear.
-
-**Why it matters** (34 words): The forest is central to the famous controversy between the logging industry and the endangered species status of the northern spotted owl. It also provides high-quality drinking water to Eugene, Salem, Corvallis, and Albany.
-
-## Willapa National Wildlife Refuge (`uswillapanationalwildlif`)
-
-**Story** (43 words): Willapa National Wildlife Refuge is located on the shores of Willapa Bay in Washington, United States. It comprises 11,000 acres of sand dunes, beaches, mudflats, grasslands, marshes, and coniferous forest. The refuge is home to Roosevelt elk, black bear, shorebirds, and spawning salmon.
-
-**Why it matters** (37 words): The refuge preserves many unique ecosystems including salt marshes, muddy tideflats, rain drenched old growth forests, and coastal dunes. It is home to several threatened and endangered species including the snowy plover, marbled murrelets, and brown pelican.
-
-## William B. Bankhead National Forest (`uswilliambbankheadnation`)
-
-**Story** (45 words): The William B. Bankhead National Forest is located in northwestern Alabama, around the town of Double Springs, and covers 181,230 acres. Known as the land of a thousand waterfalls, this national forest is home to Alabama's only National Wild and Scenic River, the Sipsey Fork.
-
-**Why it matters** (31 words): Within the forest lies the Sipsey Wilderness, which hosts a host of wildlife, swift streams, limestone bluffs, and waterfalls, and the forest also surrounds the western portion of Lewis Smith Lake.
-
-## Wupatki National Monument (`uswupatkinationalmonumen`)
-
-**Story** (31 words): Wupatki National Monument is located in north-central Arizona, near Flagstaff. Established in 1924, it spans 35,422 acres and is rich in Native American archaeological sites built by the Ancient Pueblo People.
-
-**Why it matters** (20 words): The monument is administered by the National Park Service in close conjunction with the nearby Sunset Crater Volcano National Monument.
-
-## Antelope Island State Park (`utantelopeisland`)
-
-**Story** (44 words): Antelope Island covers 42 square miles in Utah, USA, and is the largest of ten islands located within the Great Salt Lake. It is protected as Antelope Island State Park. The island holds populations of pronghorn, bighorn sheep, American bison, and millions of waterfowl.
-
-**Why it matters** (30 words): The island holds one of the largest and oldest publicly owned American bison herds in the United States, which serves as a valuable genetic pool for bison breeding and conservation.
-
-## Coral Pink Sand Dunes State Park (`utcoralpinksanddun`)
-
-**Story** (47 words): Coral Pink Sand Dunes State Park is a state park in southwestern Utah, United States. Established as a Utah state park in 1963, the dunes are estimated to be between 10,000 and 15,000 years old. The park features uniquely pink-hued sand dunes located beside red sandstone cliffs.
-
-**Why it matters** (36 words): The Coral Pink Sand Dunes tiger beetle is endemic to the dunes, being found nowhere else in the world. The park also contains most of the remaining individuals of the rare plant known as Welsh's milkweed.
 

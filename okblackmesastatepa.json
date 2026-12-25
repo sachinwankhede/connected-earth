@@ -1,0 +1,22 @@
+{
+ "story": "Black Mesa State Park is an Oklahoma state park located in Cimarron County, near the western border of the Oklahoma panhandle and New Mexico. The associated nature preserve contains 1,600 acres and is home to 23 rare plants and 8 rare animal species.",
+ "matters": "The park is an official International Dark Sky Park with the darkest sky for any state park site in Oklahoma, making it a big attraction for astronomers to view the night sky.",
+ "article": "Black Mesa State Park",
+ "id": "okblackmesastatepa",
+ "name": "Black Mesa State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2147,
+  "candidatesTokenCount": 107,
+  "totalTokenCount": 2254,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2147
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T08:15:45+00:00"
+}

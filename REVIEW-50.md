@@ -1,5 +1,65 @@
 # REVIEW-50.md
 
+## Burr Oak State Park (`ohburroak`)
+
+**Story** (42 words): Burr Oak State Park is a public recreation area in Ohio, USA, dedicated in 1952. The park covers 2,593 acres and is centered at Burr Oak Lake, which has an area of 664 acres. It is named for the burr oak tree.
+
+**Why it matters** (14 words): The park borders the Wayne National Forest and the Sunday Creek State Wildlife Area.
+
+## Cowan Lake State Park (`ohcowanlake`)
+
+**Story** (36 words): Cowan Lake State Park is a public recreation area in southwestern Ohio. Established in 1968, the park has a surface area of 695 acres. It is known for a variety of birds that attract birdwatching enthusiasts.
+
+**Why it matters** (23 words): The park lies atop limestone that is laden with fossils. Cowan Lake is surrounded by a deciduous forest of beech and maple trees.
+
+## East Fork State Park (`oheastfork`)
+
+**Story** (43 words): East Fork State Park is a public recreation area located in Clermont County, Ohio, in the United States. It covers 4,870 acres around the East Fork of the Little Miami River and features William H. Harsha Lake, a 2,107-acre reservoir created in 1978.
+
+**Why it matters** (30 words): The park maintains the 33-mile Steve Newman World-Walker perimeter trail and offers camping, hiking, swimming, and boating opportunities. Its lake contains fish such as largemouth bass, smallmouth bass, and bluegill.
+
+## East Harbor State Park (`oheastharbor`)
+
+**Story** (28 words): East Harbor State Park is located in Ohio, USA, on the shores of Lake Erie. The public recreation area includes beach, campground, marina, and wetland wildlife preserve areas.
+
+**Why it matters** (23 words): The state park features a thin stretch of sand beach separating Middle Harbor from the lake and offers ten miles of multi-use trails.
+
+## Great Seal State Park (`ohgreatseal`)
+
+**Story** (42 words): Great Seal State Park is a state park located north of Chillicothe in Ross County, Ohio, covering 1,682 acres of hilly, forested terrain in the Scioto River valley. Its landscape inspired the design of the Great Seal of the State of Ohio.
+
+**Why it matters** (30 words): The park includes the COVID-19 Pandemic Memorial Grove, which opened in 2021 as a memorial to both the victims and survivors of the COVID-19 pandemic and features 15 native trees.
+
+## Hocking Hills State Park (`ohhockinghills`)
+
+**Story** (37 words): Hocking Hills State Park is located in Hocking County, Ohio, United States, and adjoins the Hocking State Forest. The park features over 25 miles of hiking trails, rock formations, waterfalls, and recess caves across six main areas.
+
+**Why it matters** (36 words): The park includes areas like Ash Cave, Cantwell Cliffs, Cedar Falls, Old Man's Cave, Rock House, and Whispering Cave. It provides protected habitats for native plants and animals while preserving significant geological formations eroded from sandstone.
+
+## Hueston Woods State Park (`ohhuestonwoods`)
+
+**Story** (41 words): Hueston Woods State Park is a state park located in Ohio, USA, covering nearly 3,000 acres. It features a beech-maple climax forest and a man-made lake called Acton Lake. Mammals such as beaver, white-tail deer, and bobcats call the park home.
+
+**Why it matters** (28 words): The park's beech-maple climax forest has been designated a National Natural Landmark. The limestone and shale bedrock provides evidence of an ancient shallow sea that once covered Ohio.
+
+## Lake Hope State Park (`ohlakehope`)
+
+**Story** (41 words): Lake Hope State Park is a public recreation area located in Vinton County, Ohio, five miles northeast of Zaleski. Established in 1937 as Lake Hope Forest Park, it encompasses 2,983 acres within Zaleski State Forest and is centered on Lake Hope.
+
+**Why it matters** (29 words): The park is named after the former mining village of Hope, Ohio, with one original building still standing and the old town located under the waters of the lake.
+
+## Lake Milton State Park (`ohlakemilton`)
+
+**Story** (36 words): Lake Milton State Park is in Lake Milton, Ohio, and covers 1,700 acres. The state park features a lake formed by a dam and offers boating, swimming, fishing, and a storybook trail that opened in 2022.
+
+**Why it matters** (18 words): The park provides a natural area in Ohio, USA, where visitors can enjoy bird watching and outdoor activities.
+
+## Maumee Bay State Park (`ohmaumeebay`)
+
+**Story** (40 words): Maumee Bay State Park is a public recreation area located in Ohio, United States. It covers 1,336 acres on the shores of Lake Erie. The site was acquired by the state in 1974 and became a state park in 1975.
+
+**Why it matters** (15 words): Major features of the state park include a nature center and a two-mile-long interpretive boardwalk.
+
 ## Mosquito Creek State Park (`ohmosquitocreek`)
 
 **Story** (41 words): Mosquito Lake State Park is a state park located in Trumbull County, Ohio, United States. It covers 6,601.13 acres and surrounds the southern half of Mosquito Creek Lake. Visitors can enjoy picnicking, camping, designated hiking trails, and various water recreation opportunities.
@@ -29,64 +89,4 @@
 **Story** (42 words): Stonelick State Park is located in Wayne Township, Clermont County, Ohio, United States. The state park covers 1,058 acres of land and 200 acres of water. The land for the park was acquired in 1948, and a dam was completed in 1950.
 
 **Why it matters** (24 words): The lake was dredged in the 1990s to restore the contamination levels of the lake to those that are safe for wildlife and swimming.
-
-## Sycamore State Park (`ohsycamore`)
-
-**Story** (46 words): Sycamore State Park is a 2,384-acre protected woodlands and public recreation park located in Ohio, United States. Dedicated as a state park in November 1979, it holds a ceremonial mound built by the Adena Native Americans who resided in Ohio around 800 B.C. to 700 A.D.
-
-**Why it matters** (28 words): The park is situated along Wolf Creek, which is a tributary of the Miami River in Montgomery County, Ohio, and it features fertile soil that attracted early settlers.
-
-## West Branch State Park (`ohwestbranch`)
-
-**Story** (32 words): West Branch State Park is located in Ohio, USA, east of Ravenna on the west branch of the Mahoning River. The public recreation area opened in 1966 and encompasses land and water.
-
-**Why it matters** (18 words): The Michael J. Kirwan Reservoir was developed for recreation, water supply, flood control, and fish and wildlife management.
-
-## Wolf Run State Park (`ohwolfrun`)
-
-**Story** (31 words): Wolf Run State Park is a public recreation area located in Ohio, in the United States. It is a 1,338-acre public recreation area featuring hiking on trails and Wolf Run Lake.
-
-**Why it matters** (24 words): The state park features hiking on trails that include a section of the Buckeye Trail, plus swimming, boating, and fishing on Wolf Run Lake.
-
-## Arrowhead State Park (`okarrowhead`)
-
-**Story** (43 words): Arrowhead State Park is a 2,200-acre Oklahoma state park area located in northern Pittsburg County on a peninsula of Eufaula Lake. Eufaula is one of the largest man-made lakes in the southwest. The park features tent and RV sites, trails, and a marina.
-
-**Why it matters** (21 words): The park is adjacent to Eufaula Lake and shares its region with animal species like the white-tailed deer and Northern cardinal.
-
-## Boiling Springs State Park (`okboilingstatepark`)
-
-**Story** (38 words): Boiling Springs State Park covers 820 acres northeast of Woodward, Oklahoma, USA. Built in the 1930s by the Civilian Conservation Corps, the park was named for its sandy-bottom springs where subsurface water creates the appearance of boiling water.
-
-**Why it matters** (30 words): The park includes a forest that attracts white-tailed deer, wild turkey, raccoon, coyote, bobcat, beaver, badger, skunk, and opossum in a region known for a semi-arid climate and sparse vegetation.
-
-## Foss State Park (`okfoss`)
-
-**Story** (35 words): Foss State Park is a 1,749-acre Oklahoma state park located on Foss Lake, in southwestern Custer County, Oklahoma, near the city of Foss. Recreational activities include hiking, biking, horseback riding, fishing, boating, swimming and camping.
-
-**Why it matters** (26 words): The park offers recreational activities and is one of 22 state parks implementing entrance fees to help fund a backlog of deferred maintenance and park improvements.
-
-## Great Salt Plains State Park (`okgreatsaltplains`)
-
-**Story** (41 words): Great Salt Plains State Park is an 840-acre Oklahoma state park located in Alfalfa County, Oklahoma. The Great Salt Plains cover an area of 11,000 acres and are covered with a layer of salt deposited long ago by an inland sea.
-
-**Why it matters** (28 words): The park sits adjacent to the Great Salt Plains National Wildlife Refuge, which is the only spot in the world where crystal enthusiasts can dig for hourglass selenite.
-
-## Hochatown State Park (`okhochatown`)
-
-**Story** (55 words): Hochatown State Park is located in far-southeastern Oklahoma, north of the city of Broken Bow. It was originally part of Beavers Bend State Park, became its own park in 1966, and was combined back into Beavers Bend State Park in 2017. The area is a popular destination for camping and boating on Broken Bow Lake.
-
-**Why it matters** (21 words): The park provides accommodations, recreation amenities, and facilities focused on meeting the needs of visitors wishing to enjoy Broken Bow Lake.
-
-## Hugo Lake State Park (`okhugolake`)
-
-**Story** (27 words): Hugo Lake State Park is located in Oklahoma, USA, and currently covers 289 acres. The park offers cabins, hiking trails, and a 56-slip marina on Hugo Lake.
-
-**Why it matters** (32 words): Areas at the lake administered by the Oklahoma Department of Wildlife Conservation and managed by the US Army Corps of Engineers are home to white tail deer, waterfowl, mink, fox, and beaver.
-
-## Lake Eufaula State Park (`oklakeeufula`)
-
-**Story** (52 words): Lake Eufaula State Park is a 2,853-acre Oklahoma state park located in McIntosh County, Oklahoma on Lake Eufaula. Created in 1965, the park was formerly known as Fountainhead State Park before changing its name in 2002. It features a swimming area with a beach, boat ramps, and the Deep Fork Nature Center.
-
-**Why it matters** (23 words): The park provides a home for various local wildlife species recorded within the area, such as the Northern Cardinal and the Tufted Titmouse.
 

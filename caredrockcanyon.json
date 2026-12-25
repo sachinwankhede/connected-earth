@@ -1,6 +1,6 @@
 {
- "story": "Red Rock Canyon State Park features scenic desert cliffs, buttes, and spectacular rock formations formed 3 million years ago in the U.S. state of California. The canyon was once home to the Kawaiisu people and features vivid colors due to layers of white clay and red sandstone.",
- "matters": "Three overlapping desert ecosystems provide for the wildlife here, which includes eagles, falcons, roadrunners, hawks, coyotes, kit foxes, bobcats, lizards, mice, and squirrels. The park protects significant paleontology sites and the remains of 1890s-era mining operations.",
+ "story": "Red Rock Canyon State Park is a state park in the U.S. state of California featuring scenic desert cliffs, buttes, and spectacular rock formations formed 3 million years ago. Three overlapping desert ecosystems provide for the wildlife.",
+ "matters": "The park protects significant paleontology sites and the remains of 1890s-era mining operations. It also includes two natural preserves.",
  "article": "Red Rock Canyon State Park (California)",
  "id": "caredrockcanyon",
  "name": "Red Rock Canyon State Park",
@@ -8,8 +8,8 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 3621,
-  "candidatesTokenCount": 128,
-  "totalTokenCount": 3749,
+  "candidatesTokenCount": 85,
+  "totalTokenCount": 3706,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -18,5 +18,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-25T06:13:03+00:00"
+ "at": "2026-12-25T08:09:07+00:00"
 }

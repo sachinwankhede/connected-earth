@@ -1,5 +1,23 @@
 # REVIEW-06.md
 
+## Woodcutter's Canyon Linear Park (`azwoodcutterscanyo`)
+
+**Story** (11 words): Woodcutter's Canyon Linear Park is a forest located in Arizona, USA.
+
+**Why it matters** (12 words): The park records species occurrences including plants and animals within its area.
+
+## Yuma Quartermaster Depot State Historic Park (`azyumaquartermaste`)
+
+**Story** (37 words): Yuma Quartermaster Depot State Historic Park is an Arizona state park in the city of Yuma, Arizona, US. The depot was established by the U.S. Army in 1864 to store and distribute supplies to frontier army posts.
+
+**Why it matters** (31 words): The site was an important quartermaster depot during the 1870s, where goods were shipped up the Colorado River for distribution to the desert frontier forts in the Southwestern United States territories.
+
+## Ahjumawi Lava Springs State Park (`caahjumawilavaspri`)
+
+**Story** (36 words): Ahjumawi Lava Springs State Park preserves a wilderness of freshwater springs and recent lava flows in northeastern Shasta County, California. It is only accessible to the public by boat and features blue bays and tree-studded islets.
+
+**Why it matters** (24 words): The park sits on one of the nation's largest systems of underwater springs, producing billions of gallons of fresh water daily into aboveground waterways.
+
 ## Anza-Borrego Desert State Park (`caanzaborregodeser`)
 
 **Story** (33 words): Anza-Borrego Desert State Park is located within the Colorado Desert of Southern California, United States. Created in 1932, it is the largest state park in California and features badlands, springs, and seasonal wildflowers.
@@ -71,22 +89,4 @@
 **Story** (34 words): Montaña de Oro State Park is located in California, USA, in Central Coastal California. It consists of 8,000 acres of cliffs, shoreline, sandy beaches, dunes, coastal plains, streams, canyons, and hills, including Valencia Peak.
 
 **Why it matters** (20 words): The park features marine protected areas offshore from the Morro Bay area that help conserve ocean wildlife and marine ecosystems.
-
-## Mount Diablo State Park (`camountdiablo`)
-
-**Story** (27 words): Mount Diablo State Park is located in California, USA, within the eastern San Francisco Bay Area. The forest covers about 20,000 acres around an isolated upthrust peak.
-
-**Why it matters** (22 words): The protected land is part of a larger network of public preserves totaling more than 90,000 acres on and around the mountain.
-
-## Mount San Jacinto State Park (`camountsanjacinto`)
-
-**Story** (31 words): Mount San Jacinto State Park is in California, USA, in the San Jacinto Mountains. It encompasses the weathered granite summit of Mount San Jacinto, which reaches 10,834 feet above sea level.
-
-**Why it matters** (30 words): Part of the natural area is old-growth forest recognized by the Old-Growth Forest Network. A majority of the park is within the Santa Rosa and San Jacinto Mountains National Monument.
-
-## Mount Tamalpais State Park (`camounttamalpais`)
-
-**Story** (29 words): Mount Tamalpais State Park is located in Marin County, California, and features the 2,571 feet Mount Tamalpais. The mountain covers around 25,000 acres of mostly redwood and oak forests.
-
-**Why it matters** (31 words): The park has about 60 miles of hiking trails connected to a larger, 200-mile network of trails in neighboring public lands. Muir Woods National Monument is surrounded by the state park.
 

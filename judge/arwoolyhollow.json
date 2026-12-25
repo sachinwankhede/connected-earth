@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Woolly Hollow State Park is a 370-acre Arkansas state park in Faulkner County, near Greenbrier, Arkansas in the United States. The park was built and is based on a dam lake, Bennett Lake, built beginning in 1933. Originally, the land was a homestead by the Woolly family, and a restored cabin is on the property.",
+ "matters": "The area was used by Dr. Hugh Bennett for soil studies in the 1930s and was used for watershed research.",
+ "id": "arwoolyhollow",
+ "name": "Woolly Hollow State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3024,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 3070,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3024
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T08:17:28+00:00"
+}

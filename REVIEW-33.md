@@ -1,5 +1,41 @@
 # REVIEW-33.md
 
+## Mille Lacs Kathio State Park (`mnmillelacskathio`)
+
+**Story** (30 words): Mille Lacs Kathio State Park is a Minnesota state park on Mille Lacs Lake. The park preserves habitation sites and mound groups that document Dakota Indian culture and Ojibwe-Dakota relationships.
+
+**Why it matters** (18 words): The park contains 19 identified archaeological sites, making it one of the most significant archaeological collections in Minnesota.
+
+## Savanna Portage State Park (`mnsavannaportage`)
+
+**Story** (38 words): Savanna Portage State Park is located in Minnesota, USA, and was established in 1961. The park spans 14,000 acres or 15,818 acres and preserves the historic Savanna Portage trail. It features peat bogs, marshes, lakes, and rolling hills.
+
+**Why it matters** (36 words): The park preserves a historic 6-mile canoe portage used for centuries by Native Americans, explorers, and fur traders to connect the Mississippi River and Lake Superior watersheds. Its wetlands and forests shelter land animals and birds.
+
+## Scenic State Park (`mnscenic`)
+
+**Story** (41 words): Scenic State Park is a Minnesota state park near Bigfork in Itasca County. Established in 1921, it encompasses 3,936 acres of virgin pine forests that surround Sandwick Lake and Coon Lake. The Ojibwe tribe had previously used the area for hunting.
+
+**Why it matters** (24 words): The park surrounds Sandwick Lake and Coon Lake, and also includes portions of Lake of the Isles, Tell Lake, Cedar Lake, and Pine Lake.
+
+## Sibley State Park (`mnsibley`)
+
+**Story** (33 words): Sibley State Park is a Minnesota state park near New London on the shores of Andrew Lake. Stone structures in the park were constructed between 1935 and 1938 by the Civilian Conservation Corps.
+
+**Why it matters** (27 words): The park is home to mammalian species including white-tailed deer, red and gray foxes, coyote, raccoon, chipmunk, red and gray squirrels, mink, striped skunk, badger, and woodchuck.
+
+## Split Rock Lighthouse State Park (`mnsplitrocklightho`)
+
+**Story** (33 words): Split Rock Lighthouse State Park is a state park of Minnesota on the North Shore of Lake Superior. It is 2,200-acre and best known for the picturesque Split Rock Lighthouse built in 1910.
+
+**Why it matters** (22 words): The park provides a home for wildlife including white-tailed deer, moose, black bears, and peregrine falcons that nest on the lakeside cliffs.
+
+## Tettegouche State Park (`mntettegouche`)
+
+**Story** (41 words): Tettegouche State Park is a Minnesota state park on the north shore of Lake Superior in the USA. It is 9,346 acres and contains six inland lakes, four waterfalls, and a beach. Peregrine falcons nest in the cliffs along Lake Superior.
+
+**Why it matters** (34 words): The park is bordered to the north by the Finland State Forest and shares the Red Dot motorized trail with it. It provides habitat for wildlife such as white-tail deer, moose, and black bear.
+
 ## Whitewater State Park (`mnwhitewater`)
 
 **Story** (41 words): Whitewater State Park is located in Minnesota, United States, in Winona County in the southeastern blufflands area of the state. The 2,700-acre park preserves a stretch of the Whitewater River surrounded by rocky bluffs. It features scenic overlooks and trout fishing.
@@ -53,40 +89,4 @@
 **Story** (47 words): Castlewood State Park is a public recreation area and Missouri state park occupying 1,818 acres that straddles the Meramec River in St. Louis County, Missouri. Established in 1974, the park offers fishing, boating, and more than 26 miles of trails for hiking, mountain biking, and equestrian use.
 
 **Why it matters** (23 words): The park acreage on the south side of the river is accessed from Lone Elk County Park and includes the World Bird Sanctuary.
-
-## Clarence Cannon National Wildlife Refuge (`moclarencecannon`)
-
-**Story** (28 words): Clarence Cannon National Wildlife Refuge is located in the floodplain of the Mississippi River, adjacent to Pool No. 25 in Pike County, Missouri. The area covers 3,750 acres.
-
-**Why it matters** (29 words): The refuge's diversity of habitats supports waterfowl, wading birds, shorebirds, and songbirds. Although it is protected by a levee, the refuge provides flood storage in periods of high water.
-
-## Crowder State Park (`mocrowder`)
-
-**Story** (34 words): Crowder State Park is a public recreation area of 1,912 acres located in Missouri, USA, near Trenton in Grundy County. It surrounds 18-acre Crowder Lake and is named after Maj. General Enoch H. Crowder.
-
-**Why it matters** (29 words): The area is administered by the Division of State Parks of the Missouri Department of Natural Resources as part of a system managing parks and historic sites across Missouri.
-
-## Cuivre River State Park (`mocuivreriver`)
-
-**Story** (52 words): Cuivre River State Park covers more than 6,400 acres northeast of the city of Troy in the Lincoln Hills region of northeastern Missouri, United States. Its rugged landscapes range from native grasslands and savannas to limestone bluffs overlooking forested hills. The park began as a federal recreation demonstration area in the 1930s.
-
-**Why it matters** (32 words): It encompasses the Lincoln Hills Natural Area and two designated wild areas named Big Sugar Creek and Northwoods. The park offers an extensive system of hiking trails plus swimming and camping facilities.
-
-## Current River State Park (`mocurrentriver`)
-
-**Story** (38 words): Current River State Park is a public recreation area occupying 839 acres along the Current River in Shannon County, Missouri. The park consists of land and buildings originally developed as the Alton Club in the 1930s and 1940s.
-
-**Why it matters** (18 words): Rustic buildings associated with the Alton Club were added to the National Register of Historic Places in 2005.
-
-## Edward "Ted" and Pat Jones-Confluence Point State Park (`moedwardtedandp`)
-
-**Story** (46 words): Edward "Ted" and Pat Jones-Confluence Point State Park encompasses 1,121 acres of shoreline and bottomland on the north side of the Missouri River at its confluence with the Mississippi River in St. Charles County, Missouri. The public recreation area offers short trails, interpretive kiosks, and birdwatching.
-
-**Why it matters** (40 words): The state park is managed by the Missouri Department of Natural Resources, which plans to restore a natural floodplain reminiscent of what Lewis and Clark might have seen along the lower Missouri River. It is part of the Mississippi Greenway.
-
-## Elephant Rocks State Park (`moelephantrocks`)
-
-**Story** (46 words): Elephant Rocks State Park is a geologic reserve in the Saint Francois Mountains in the U.S. state of Missouri. It features large granite boulders formed 1.4 billion years ago that resemble a train of pink circus elephants. The land was donated to the state in 1967.
-
-**Why it matters** (24 words): The park preserves a unique outcropping of Precambrian granite and includes an abandoned quarry. It is managed by the Missouri Department of Natural Resources.
 

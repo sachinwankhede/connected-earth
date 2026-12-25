@@ -1,5 +1,65 @@
 # REVIEW-46.md
 
+## Heron Lake State Park (`nmheronlake`)
+
+**Story** (41 words): Heron Lake State Park is located on the southern shore of Heron Lake in New Mexico, USA. A hiking trail crosses the Rio Chama Gorge via a pedestrian suspension bridge and runs to the grounds of El Vado Lake State Park.
+
+**Why it matters** (31 words): The park is located near a reservoir that is part of the San Juan–Chama Project, connecting the San Juan River in Colorado to the Rio Chama and the Rio Grande watershed.
+
+## Hyde Memorial State Park (`nmhydememorial`)
+
+**Story** (39 words): Hyde Memorial State Park is a state park in New Mexico, USA, located 8 miles northeast of Santa Fe in the Sangre de Cristo Mountains. It is a popular place for hiking, camping, and winter tubing on snow-covered hillsides.
+
+**Why it matters** (28 words): The park was listed on the National Register of Historic Places in 2021 and provides a habitat for diverse wildlife including the American black bear and mule deer.
+
+## Leasburg Dam State Park (`nmleasburgdam`)
+
+**Story** (51 words): Leasburg Dam State Park is a state park of New Mexico, United States, located on the Rio Grande north of Las Cruces. The dam was completed in 1908 to divert water into canals for nearby farms in the Mesilla Valley. It provides opportunities for camping, hiking, picnicking, swimming, and wildlife viewing.
+
+**Why it matters** (25 words): Early settlers used the area as a passage to El Camino Real and the Jornada del Muerto. Nearby is the historic Fort Selden State Monument.
+
+## Lincoln National Forest (`nmlincolnnationalf`)
+
+**Story** (45 words): Lincoln National Forest is located in southern New Mexico, covering 1.1 million acres. Established in 1902 as the Lincoln Forest Reserve, it contains three major mountain ranges: Sacramento, Guadalupe, and Capitan. The area includes environments ranging from desert to heavily forested mountains and sub-alpine grasslands.
+
+**Why it matters** (32 words): The lands of the Lincoln National Forest contribute clean air, water, and soil to the environment. They include important local timber resources, protected wilderness areas, and popular recreation and winter sports areas.
+
+## Living Desert State Park (`nmlivingdesert`)
+
+**Story** (44 words): The Living Desert Zoo and Gardens State Park is located in New Mexico, USA, overlooking the north edge of Carlsbad and the Pecos River. It originated in 1967 with land donations and displays plants and animals of the Chihuahuan Desert in their native habitats.
+
+**Why it matters** (23 words): The zoo and botanical garden displays native animal species and hundreds of cacti and succulents from around the world in their native habitats.
+
+## Navajo Lake State Park (`nmnavajolake`)
+
+**Story** (45 words): Navajo Lake State Park is located in northwestern New Mexico, USA, in San Juan County and Rio Arriba County. The park includes portions of a 15,600-acre reservoir that is over 25 miles long and was formed by the completion of the Navajo Dam in 1962.
+
+**Why it matters** (29 words): The park is part of the Colorado River Storage Project, which manages the upper reaches of the San Juan River and stores and releases water used locally for irrigation.
+
+## Percha Dam State Park (`nmperchadam`)
+
+**Story** (44 words): Percha Dam State Park is a state park of New Mexico, United States, encompassing 80 acres on the Rio Grande south of Truth or Consequences. The dam raises the elevation of the Rio Grande slightly to allow irrigation of the chile pepper crop downstream.
+
+**Why it matters** (19 words): The park is popular for fishing, rafting, kayaking, and bird watching, especially during the spring and autumn migration seasons.
+
+## Santa Rosa Lake State Park (`nmsantarosalake`)
+
+**Story** (32 words): Santa Rosa Lake State Park opened in 1981 in Guadalupe County, New Mexico. It features the large 3,800-acre Santa Rosa Reservoir. Juniper and pinyon are the dominant trees species in the park.
+
+**Why it matters** (21 words): The park features the large Santa Rosa Reservoir that is home to various fish species including largemouth bass, catfish and walleye.
+
+## Sugarite Canyon State Park (`nmsugaritecanyon`)
+
+**Story** (60 words): Sugarite Canyon State Park is a state park of New Mexico, United States, covering 3,600 acres at the border of the Rocky Mountains and the Great Plains. Established in 1985, it features a historic early-20th century coal-mining camp, steep-sided mesas, and two artificial lakes. Wildlife species living in the park include mule deer, black bear, mountain lion, turkeys, and elk.
+
+**Why it matters** (35 words): Adjoining Sugarite Canyon State Park on the north in Colorado are two State Wildlife Areas, Lake Dorothey and James M. John, which provide protected habitats for wildlife and offer opportunities for hunting and butterfly counts.
+
+## Sumner Lake State Park (`nmsumnerlake`)
+
+**Story** (47 words): Sumner Lake State Park is located in De Baca County, New Mexico, United States, on the eastern plains near Fort Sumner. It features a large reservoir on the Pecos River created in 1939 by the Sumner Dam. One-seed juniper, honey mesquite, and spiny cholla dominate the landscape.
+
+**Why it matters** (35 words): The park is home to the Sandia hairstreak, which is New Mexico's state butterfly. About 50 other species of butterflies have been identified in the park, and the reservoir is home to various fish species.
+
 ## Villanueva State Park (`nmvillanueva`)
 
 **Story** (51 words): Villanueva State Park is a state park of New Mexico, United States, located on the banks of the Pecos River. Established in 1967, the park features red and yellow sandstone cliffs, cottonwood trees, and other native plants. The park sits in the shift from The Rocky Mountains and The Great Plains.
@@ -29,64 +89,4 @@
 **Story** (44 words): Denali National Park and Preserve is a United States national park and preserve located in Interior Alaska, centered on Denali, the highest mountain in North America. The park and contiguous preserve encompass 6,045,153 acres. Its landscape features forest, tundra, glaciers, snow, and bare rock.
 
 **Why it matters** (24 words): The park provides a natural home and habitat for diverse wildlife including caribou, moose, Dall sheep, Arctic ground squirrels, snowshoe hares, and Canada lynx.
-
-## Grand Canyon National Park (`npgrandcanyon`)
-
-**Story** (43 words): Grand Canyon National Park is located in northwestern Arizona, USA, and covers 4,926.08 square kilometers. The park's central feature is the Grand Canyon, a gorge of the Colorado River, and it is home to animals like the Kaibab squirrel and the California condor.
-
-**Why it matters** (19 words): The park was an early success of the conservation movement and is designated as a UNESCO World Heritage Site.
-
-## Great Basin National Park (`npgreatbasin`)
-
-**Story** (43 words): Great Basin National Park is a national park located in east-central Nevada, near the Utah border. Established 40 years ago in 1986, the park protects 77,180 acres. It is notable for its groves of ancient bristlecone pines, Lehman Caves, and Wheeler Peak Glacier.
-
-**Why it matters** (30 words): The park lies adjacent to the Highland Ridge Wilderness, and together these two protected areas provide contiguous wildlife habitat and protection to 227.8 square miles of eastern Nevada's basin lands.
-
-## Mesa Verde National Park (`npmesaverde`)
-
-**Story** (43 words): Mesa Verde National Park occupies 52,485 acres in Montezuma County, Colorado, near the Four Corners region of the American Southwest. Established in 1906, it is the largest archaeological preserve in the United States and protects more than 5,000 sites, including 600 cliff dwellings.
-
-**Why it matters** (32 words): The national park protects some of the best-preserved Ancestral Puebloan ancestral sites in the United States. It includes structures such as Cliff Palace, one of the largest cliff dwellings in North America.
-
-## North Cascades National Park (`npnorthcascades`)
-
-**Story** (37 words): North Cascades National Park is a national park of the United States in Washington. At more than 500,000 acres, it features rugged mountain peaks, the most expansive glacial system in the contiguous United States, and vast forests.
-
-**Why it matters** (30 words): The park features the highest degree of flora biodiversity of any American national park and has one of the earliest and longest lasting research programs dedicated to studying climate change.
-
-## Pinnacles National Park (`nppinnacles`)
-
-**Story** (60 words): Pinnacles National Park is a national park of the United States protecting a mountainous area located east of the Salinas Valley in Central California, about five miles east of Soledad and 80 miles southeast of San Jose. Originally established as a national monument in 1908 by President Theodore Roosevelt, it was redesignated as a national park in 2013 by Congress.
-
-**Why it matters** (22 words): Park lands are prime habitat for prairie falcons and are a release site for California condors that have been hatched in captivity.
-
-## Rocky Mountain National Park (`nprockymountain`)
-
-**Story** (44 words): Rocky Mountain National Park is located in north-central Colorado, within the Front Range of the Rocky Mountains. Established on January 26, 1915, the park encompasses 265,461 acres of federal land. It features mountains, alpine lakes, and wildlife ranging from wooded forests to mountain tundra.
-
-**Why it matters** (28 words): The Continental Divide runs directly through the center of the park, and national forest lands surround it on all sides to help protect the region for future generations.
-
-## Saguaro National Park (`npsaguaro`)
-
-**Story** (49 words): Saguaro National Park is a national park in southeastern Arizona consisting of two separate areas. The park covers 92,000 acres and preserves Sonoran Desert landscapes, fauna, and flora. It is home to the giant saguaro cactus, which is native to the Sonoran Desert and does not grow naturally elsewhere.
-
-**Why it matters** (32 words): The park was designated in 1933 to help protect the saguaro cactus and its habitat. The saguaro is a keystone species that provides food and habitat to a large number of species.
-
-## Shenandoah National Park (`npshenandoah`)
-
-**Story** (43 words): Shenandoah National Park encompasses part of the Blue Ridge Mountains in Virginia. Nearly 40 percent of the park's land is protected as part of the National Wilderness Preservation System. It is home to nationally significant natural and cultural resources, scenic beauty, and wildlife.
-
-**Why it matters** (30 words): The park preserves and protects natural resources, scenic beauty, and congressionally designated wilderness within Virginia's northern Blue Ridge Mountains. It also provides opportunities for public enjoyment, recreation, inspiration, and stewardship.
-
-## White Sands National Park (`npwhitesands`)
-
-**Story** (40 words): White Sands National Park is located in New Mexico, USA, within the Tularosa Basin. It covers 145,762 acres and contains the largest gypsum dunefield on Earth. Thousands of species of animals inhabit the park, including at least 45 endemic species.
-
-**Why it matters** (26 words): The park preserves a vast and unique gypsum dunefield ecosystem in the Tularosa Basin that supports numerous endemic species, including 40 moth species found nowhere else.
-
-## Yosemite National Park (`npyosemite`)
-
-**Story** (42 words): Yosemite National Park is a national park of the United States in California. It covers 1,187 mi2 across four counties and is internationally recognized for its granite cliffs, waterfalls, clear streams, groves of giant sequoia, lakes, mountains, meadows, glaciers, and biological diversity.
-
-**Why it matters** (27 words): Almost 95 percent of the park is designated wilderness, and Yosemite is one of the largest and least fragmented habitat blocks in the Sierra Nevada mountain range.
 

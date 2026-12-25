@@ -1,5 +1,17 @@
 # REVIEW-02.md
 
+## Chewacla State Park (`alchewacla`)
+
+**Story** (37 words): Chewacla State Park is a public recreation area occupying 696 acres below Interstate 85 on the far south side of Auburn, Alabama. The central feature is Lake Chewacla, which provides opportunities for fishing, swimming, and non-motorized boating.
+
+**Why it matters** (23 words): The park features a system of trails for hiking and for mountain biking that was designated as a National Recreation Trail in 2011.
+
+## DeSoto State Park (`aldesoto`)
+
+**Story** (38 words): DeSoto State Park is a forest area located in Alabama, USA, covering 3,502 acres of forest, rivers, waterfalls, and mountain terrain on Lookout Mountain. Established in 1935, it features the 104-foot-tall DeSoto Falls and borders the Little River.
+
+**Why it matters** (16 words): The park borders the Little River, which flows into the nearby Little River Canyon National Preserve.
+
 ## Frank Jackson State Park (`alfrankjackson`)
 
 **Story** (30 words): Frank Jackson State Park is a forest area in Alabama, USA, that covers 2,050 acres. It wraps around Lake Frank Jackson in the city of Opp and opened in 1970.
@@ -77,16 +89,4 @@
 **Story** (32 words): Wind Creek State Park is a public recreation area located on the western side of Lake Martin, a reservoir on the Tallapoosa River in Alabama, USA. The state park occupies 1,445 acres.
 
 **Why it matters** (27 words): The park includes Lake Martin, a 41,000-acre reservoir on the Tallapoosa River, and features a trail system that was designated as a National Recreation Trail in 2011.
-
-## Bull Shoals-White River State Park (`arbullshoalswhiter`)
-
-**Story** (57 words): Bull Shoals-White River State Park is a 732-acre Arkansas state park in Baxter and Marion Counties, Arkansas in the United States. It entered the system in 1955 after the United States Army Corps of Engineers built Bull Shoals Dam on the White River. The park runs along the shoreline of Bull Shoals Lake and the White River.
-
-**Why it matters** (30 words): The park contains one of the nation's best trout-fishing streams. Rainbow trout and brown trout of record size have been caught in Bull Shoals Lake, which is Arkansas's largest lake.
-
-## Cane Creek State Park (`arcanecreek`)
-
-**Story** (40 words): Cane Creek State Park is a 2,053-acre Arkansas state park in Lincoln County, Arkansas in the United States. Straddling the Gulf Coastal Plain and the Mississippi Delta, the park includes Cane Creek Lake, a wooded lake which borders Bayou Bartholomew.
-
-**Why it matters** (18 words): The park features several unique geological formations as a result of the Gulf Coast Plain meeting the Delta.
 

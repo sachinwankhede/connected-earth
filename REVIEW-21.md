@@ -1,5 +1,23 @@
 # REVIEW-21.md
 
+## Brown County State Park (`inbrowncounty`)
+
+**Story** (57 words): Brown County State Park is located in the United States in the center of the southern half of the state of Indiana. Occupying 15,776 acres, it is by far the largest of 24 state parks in Indiana. The park is known for its scenic views of the hills of southern Indiana and a wide variety of trees.
+
+**Why it matters** (36 words): The area includes portions designated as nature preserves that provide additional protection from development, such as Ogle Hollow Nature Preserve and Ten O'Clock Line Nature Preserve. These preserves contain rare yellowwood trees and deep forest species.
+
+## Charlestown State Park (`incharlestown`)
+
+**Story** (35 words): Charlestown State Park covers 5,100 acres in Clark County, Indiana, in the United States. Opened in 1996, it is the third largest state park in Indiana and sits on the banks of the Ohio River.
+
+**Why it matters** (24 words): The park features scenic trails overlooking Fourteen Mile Creek, which is noted for being one of the oldest unglaciated stream valleys in the state.
+
+## Clifty Falls State Park (`incliftyfalls`)
+
+**Story** (34 words): Clifty Falls State Park is named for the waterfalls on Clifty Creek in Indiana, United States. It covers 1,416 acres in Jefferson County and features a canyon where the sun only shines during midday.
+
+**Why it matters** (21 words): The park features Clifty Creek, Little Clifty Creek, and a canyon with waterfalls including Big Clifty Falls and Little Clifty Falls.
+
 ## Fort Benjamin Harrison State Park (`infortbenjaminharr`)
 
 **Story** (39 words): Fort Benjamin Harrison State Park is located in Lawrence, Indiana, United States, and features one of the largest hardwood forests in central Indiana. Fall Creek runs inside the park. Wildlife such as deer and turtles can be seen there.
@@ -71,22 +89,4 @@
 **Story** (30 words): Summit Lake State Park is located near New Castle in east-central Indiana, USA. The park covers 2,680 acres, including an 800-acre lake, and became Indiana's 19th state park in 1988.
 
 **Why it matters** (30 words): The park is a mix of woodlands, old fields, wetlands, and prairie restoration areas that provide a wide range of flora and fauna, including more than 100 species of birds.
-
-## Turkey Run State Park (`inturkeyrun`)
-
-**Story** (47 words): Turkey Run State Park is Indiana's second state park, located in Parke County in the west-central part of the state. The first parcel of land was purchased for $40,200 in 1916. The park features a gorge system formed by Sugar Creek cutting down through Mansfield sandstone bedrock.
-
-**Why it matters** (28 words): The park includes Rocky Hollow Falls Canyon Nature Preserve and is located about 5 miles southwest of Shades State Park, sharing the same major drainage along Sugar Creek.
-
-## Versailles State Park (`inversailles`)
-
-**Story** (46 words): Versailles State Park is an Indiana state park near the town of Versailles in Ripley County, Indiana, USA. The land was given by the National Park Service in 1943. It features Versailles Lake, which was formed in 1954 when a dam was built across Laughery Creek.
-
-**Why it matters** (24 words): It is a recreation area with fishing and boating on Versailles Lake and Laughery Creek. A covered bridge, the Busching Bridge, crosses the creek.
-
-## Cedar Bluff State Park (`kscedarbluff`)
-
-**Story** (30 words): Cedar Bluff State Park is located in Kansas, United States, and covers 850 acres. It features juniper-lined limestone bluffs and is divided into two areas straddling the Cedar Bluff Reservoir.
-
-**Why it matters** (20 words): The park includes the Bluffton Area and the Page Creek Area, providing public recreation and natural habitats in Trego County.
 

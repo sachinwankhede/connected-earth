@@ -1,0 +1,22 @@
+{
+ "story": "Florewood State Park, also known as Florewood River Plantation State Park, is a public recreation area in Mississippi, USA. Originating in 1973, it is located off U.S. Highway 82 on the western edge of Greenwood.",
+ "matters": "The state park features Florewood River Plantation Lake, which was re-opened to the public for fishing in 2021 after being stocked with blue gill in 2018.",
+ "article": "Florewood State Park",
+ "id": "msflorewoodriverpl",
+ "name": "Florewood State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1685,
+  "candidatesTokenCount": 102,
+  "totalTokenCount": 1787,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1685
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T08:14:40+00:00"
+}

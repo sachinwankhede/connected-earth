@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate based on the provided source material and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Hillsdale State Park is located in Paola, Kansas, United States, on the shore of Hillsdale Lake which was completed in 1982. Established in 1988, the state park features fishing, camping, wildlife viewing, and hiking trails.",
+ "matters": "The park provides a habitat for various animals and plants such as the white-tailed deer, red fox, eastern cottontail, and northern cardinal.",
+ "id": "kshillsdale",
+ "name": "Hillsdale State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2754,
+  "candidatesTokenCount": 44,
+  "totalTokenCount": 2798,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2754
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T08:18:00+00:00"
+}

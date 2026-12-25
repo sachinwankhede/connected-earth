@@ -1,5 +1,35 @@
 # REVIEW-27.md
 
+## Mount Tom State Reservation (`mamounttomstateres`)
+
+**Story** (40 words): Mount Tom State Reservation is located in the Connecticut River Valley region of Massachusetts, just north of the city of Springfield. It encompasses the Mount Tom Range. The reservation is noted for its high cliffs, rugged scenery, and biological diversity.
+
+**Why it matters** (20 words): The 180 km Metacomet-Monadnock Trail passes through the reservation. It is also a popular place to observe seasonal raptor migrations.
+
+## Nickerson State Park (`manickerson`)
+
+**Story** (38 words): Nickerson State Park is a public recreation area of more than 1,900 acres located on Cape Cod in Massachusetts, United States. Its sandy soil and scrub pines surround many kettle ponds. It became the Commonwealth's first state park.
+
+**Why it matters** (18 words): The bicycle trails bring riders to white pine stands, spruce stands, a cedar swamp, pond views, and woodlands.
+
+## Salisbury Beach State Reservation (`masalisburybeachst`)
+
+**Story** (40 words): Salisbury Beach State Reservation is a public recreation area on the Atlantic Ocean in the town of Salisbury, Massachusetts. The land was acquired for use as a state park in 1931. It features a 3.8-mile-long beach on the Atlantic Ocean.
+
+**Why it matters** (21 words): Notable wildlife includes harbor seals, which are often found on Badgers Rocks in the Merrimack River in the fall and winter.
+
+## Stony Brook Reservation (`mastonybrookreserv`)
+
+**Story** (41 words): Stony Brook Reservation is a woodland park in Boston and Dedham, Massachusetts. Established in 1894, it is part of the state park system of Massachusetts and contains the headwaters of Stony Brook. Park elevations range from Mother Brook to Bellevue Hill.
+
+**Why it matters** (27 words): The park is a unit of the Metropolitan Park System of Greater Boston and was one of the five original reservations created by the Metropolitan Park Commission.
+
+## Taconic Trail State Park (`mataconictrail`)
+
+**Story** (26 words): Taconic Trail State Park is located in Massachusetts, USA. It is home to many species such as the American black bear, Red Spruce, and Eastern hemlock.
+
+**Why it matters** (22 words): The park provides a natural habitat recorded in the region for wildlife like the white-footed mouse, Eastern chipmunk, and various bird species.
+
 ## Wachusett Mountain State Reservation (`mawachusettmountai`)
 
 **Story** (28 words): Wachusett Mountain State Reservation is a protected area encompassing 3,000 acres around the summit of Mount Wachusett in Massachusetts. Views from the top include Mount Monadnock and Boston.
@@ -17,6 +47,12 @@
 **Story** (34 words): Wompatuck State Park is located in Massachusetts, in the United States. It is a public recreation area of about 3,500 acres in size and is noted for free spring water at Mt. Blue Spring.
 
 **Why it matters** (21 words): The park is managed by the Massachusetts Department of Conservation and Recreation which protects forests of the northeastern coastal forests ecoregion.
+
+## Blackwater National Wildlife Refuge (`mdblackwaternation`)
+
+**Story** (43 words): Established in 1933, Blackwater National Wildlife Refuge is located on Maryland's Eastern Shore in Dorchester County. It covers over 28,000 acres of wetlands, open fields, and mixed evergreen and deciduous forests, and is fed by the Blackwater River and the Little Blackwater River.
+
+**Why it matters** (30 words): The refuge serves as a waterfowl sanctuary for birds migrating along the Atlantic Flyway and hosts the largest breeding population of bald eagles on the East Coast north of Florida.
 
 ## Calvert Cliffs State Park (`mdcalvertcliffssp`)
 
@@ -53,40 +89,4 @@
 **Story** (47 words): Hart-Miller Island State Park covers a 244-acre public recreation area located at the mouth of Back River in Essex, Maryland. The state park consists of Hart-Miller Island, a man-made landfill linking two natural Chesapeake Bay islands, Hart and Miller, and also includes Hawk Cove and Pleasure Island.
 
 **Why it matters** (30 words): The state park includes a total land surface of 1,100 acres acquired by the state in the late 1970s, featuring a dike built joining Hart and Miller islands in 1983.
-
-## Kings Landing Nrma (`mdkingslandingnrma`)
-
-**Story** (20 words): Kings Landing Nrma is located in Maryland, USA. It features recorded species such as american holly, sweetgum, and flowering dogwood.
-
-**Why it matters** (13 words): Species recorded in the area include northern cardinal, tufted titmouse, and whitetailed deer.
-
-## North Point State Park (`mdnorthpoint`)
-
-**Story** (48 words): North Point State Park is a Maryland state park located on the Chesapeake Bay in Edgemere, Baltimore County, Maryland. The area was first occupied by humans 9000 years ago, and members of the Susquehannock inhabited the area. The park includes the site of the former Bay Shore Park.
-
-**Why it matters** (27 words): Black Marsh, a 667-acre state wildlands area, makes up half the park's area. The park provides beach access and features restored remnants of the old amusement park.
-
-## Patapsco Valley State Park (`mdpatapscovalleysp`)
-
-**Story** (42 words): Patapsco Valley State Park is a Maryland state park extending along 32 miles of the Patapsco River south and west of the city of Baltimore, Maryland. Established in 1907, it encompasses over 14,000 acres of land, making it Maryland's largest state park.
-
-**Why it matters** (28 words): The park was established to protect the valley's forest and water resources. Civilian Conservation Corps workers performed tree plantings for erosion control and silt management around the dam.
-
-## Point Lookout State Park (`mdpointlookoutsp`)
-
-**Story** (57 words): Point Lookout State Park is a Maryland state park occupying the southernmost tip of a peninsula formed by the confluence of the Chesapeake Bay and the Potomac River in St. Mary's County, Maryland. The park preserves the Point Lookout Light, which was built in 1830, and the site of an American Civil War prisoner of war camp.
-
-**Why it matters** (24 words): The park preserves historical remains from the American Civil War, including a mass grave of Confederate prisoners of war and the Point Lookout Light.
-
-## Rocks Sp (`mdrockssp`)
-
-**Story** (38 words): Rocks State Park is a Maryland state park located in and around Deer Creek Valley near Pylesville, Harford County, Maryland. The park covers 1,060 acres and preserves the King and Queen's Seat rock formation along with other features.
-
-**Why it matters** (17 words): The Falling Branch area is home to Kilgore Falls, which is the second highest waterfall in Maryland.
-
-## Rocky Gap Sp (`mdrockygapsp`)
-
-**Story** (30 words): Rocky Gap Sp is located in Maryland, USA. Species recorded within about 1.7 km of the park location include the chestnutoak, hickorypine, floweringdogwo, weymouthpine, whiteoak, canadagoose, mallard, songsparrow, and americanbeaver.
-
-**Why it matters** (17 words): The species are the most often recorded in GBIF within about 1.7 km of the park location.
 

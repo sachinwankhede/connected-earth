@@ -1,5 +1,35 @@
 # REVIEW-26.md
 
+## Blue Hills Reservation (`mabluehillsreserva`)
+
+**Story** (48 words): Blue Hills Reservation is a 7,000-acre state park located in Norfolk County, Massachusetts, United States. It sits approximately ten miles south of downtown Boston and features diverse ecology including marshes, swamps, and an Atlantic white cedar bog. Sailors named the area for the bluish hue of its mountains.
+
+**Why it matters** (34 words): The reservation shelters endangered species in Massachusetts, such as the timber rattlesnake and copperhead snake. It also serves as one of the largest parcels of undeveloped conservation land within the Greater Boston metropolitan area.
+
+## Boston Harbor Islands National and State Park (`mabostonharborisla`)
+
+**Story** (48 words): Boston Harbor Islands National and State Park is situated among the islands of Boston Harbor, Massachusetts. Established on November 12, 1996, the park is made up of 34 islands and peninsulas. It contains an extensive array of habitats, including intertidal and subtidal zones, rocky beaches, and coastal bluffs.
+
+**Why it matters** (33 words): Because of the park's abundance of healthy habitat for shorebirds, the park was designated a Massachusetts Important Bird Area. The park surveys bird species as indicators for the ecological health of the park.
+
+## Callahan State Park (`macallahan`)
+
+**Story** (33 words): Callahan State Park is a public recreation area covering 958 acres mostly in Framingham and Marlborough, Massachusetts. The park opened in 1970 and is home to a wide variety of trees and wildlife.
+
+**Why it matters** (23 words): The Bay Circuit Trail crosses through the park, which has 7 miles of trails for hiking, mountain biking, cross-country skiing, and horseback riding.
+
+## Charles River Reservation (`macharlesriverrese`)
+
+**Story** (43 words): Charles River Reservation is a 17-mile-long urban preserve and public recreation area located along the banks of the Charles River in Boston, Cambridge, Watertown, and Newton, Massachusetts. The reservation features the Charles River Dam, the Charles River Basin, and John F. Kennedy Park.
+
+**Why it matters** (35 words): The Charles River Basin is a wildlife habitat for hundreds of animal and plant species that play a role in the ecology of the region. The middle basin forms a critical oasis for migrating birds.
+
+## Cochituate State Park (`macochituate`)
+
+**Story** (33 words): Cochituate State Park is a Massachusetts day-use state park located on Lake Cochituate in the town of Natick. The park encompasses three sections of Lake Cochituate called the North, Middle and South lakes.
+
+**Why it matters** (18 words): The park offers activities and amenities such as motor boating, sailing, canoeing, kayaking, windsurfing, fishing, picnicking, and swimming.
+
 ## Connecticut River Greenway State Park (`maconnecticutriver`)
 
 **Story** (46 words): Connecticut River Greenway State Park consists of separate state land holdings along the Connecticut River in the Pioneer Valley of western Massachusetts. Most of the parcels were acquired over a period of 20 years beginning around 1986. The state park includes 12 miles of protected shoreline.
@@ -59,34 +89,4 @@
 **Story** (40 words): Mount Holyoke Range State Park is a state-owned, public recreation area in the Pioneer Valley region of Massachusetts. The state park encompasses the eastern half of the Holyoke Range. The state had been acquiring land in the area since 1940.
 
 **Why it matters** (37 words): The state park grew out of a long-standing desire by the public and the Commonwealth to protect the range, and the state made focused efforts starting in 1975 to acquire land or easements to create the park.
-
-## Mount Tom State Reservation (`mamounttomstateres`)
-
-**Story** (40 words): Mount Tom State Reservation is located in the Connecticut River Valley region of Massachusetts, just north of the city of Springfield. It encompasses the Mount Tom Range. The reservation is noted for its high cliffs, rugged scenery, and biological diversity.
-
-**Why it matters** (20 words): The 180 km Metacomet-Monadnock Trail passes through the reservation. It is also a popular place to observe seasonal raptor migrations.
-
-## Nickerson State Park (`manickerson`)
-
-**Story** (38 words): Nickerson State Park is a public recreation area of more than 1,900 acres located on Cape Cod in Massachusetts, United States. Its sandy soil and scrub pines surround many kettle ponds. It became the Commonwealth's first state park.
-
-**Why it matters** (18 words): The bicycle trails bring riders to white pine stands, spruce stands, a cedar swamp, pond views, and woodlands.
-
-## Salisbury Beach State Reservation (`masalisburybeachst`)
-
-**Story** (40 words): Salisbury Beach State Reservation is a public recreation area on the Atlantic Ocean in the town of Salisbury, Massachusetts. The land was acquired for use as a state park in 1931. It features a 3.8-mile-long beach on the Atlantic Ocean.
-
-**Why it matters** (21 words): Notable wildlife includes harbor seals, which are often found on Badgers Rocks in the Merrimack River in the fall and winter.
-
-## Stony Brook Reservation (`mastonybrookreserv`)
-
-**Story** (41 words): Stony Brook Reservation is a woodland park in Boston and Dedham, Massachusetts. Established in 1894, it is part of the state park system of Massachusetts and contains the headwaters of Stony Brook. Park elevations range from Mother Brook to Bellevue Hill.
-
-**Why it matters** (27 words): The park is a unit of the Metropolitan Park System of Greater Boston and was one of the five original reservations created by the Metropolitan Park Commission.
-
-## Taconic Trail State Park (`mataconictrail`)
-
-**Story** (26 words): Taconic Trail State Park is located in Massachusetts, USA. It is home to many species such as the American black bear, Red Spruce, and Eastern hemlock.
-
-**Why it matters** (22 words): The park provides a natural habitat recorded in the region for wildlife like the white-footed mouse, Eastern chipmunk, and various bird species.
 

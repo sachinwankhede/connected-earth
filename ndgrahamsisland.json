@@ -1,0 +1,22 @@
+{
+ "story": "Grahams Island State Park is a public recreation area in North Dakota occupying 959 acres on the eastern flank of Grahams Island in Devils Lake. Established in 1988, it remains in operation after rising lake waters caused the closure of other recreational units on the lake.",
+ "matters": "The park provides a habitat for various recorded species such as the American robin, gray catbird, and mourning dove.",
+ "article": "Grahams Island State Park",
+ "id": "ndgrahamsisland",
+ "name": "Grahams Island State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2058,
+  "candidatesTokenCount": 99,
+  "totalTokenCount": 2157,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2058
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T08:15:14+00:00"
+}

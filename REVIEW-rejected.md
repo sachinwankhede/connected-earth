@@ -12,6 +12,12 @@ Story: Bucks Pocket State Park is a public recreation area occupying 2000 acres 
 
 Why: The park preserves a canyon along South Sauty Creek and provides a natural habitat for wildlife including whitetailed deer.
 
+## Chickasaw State Park (`alchickasaw`) - matters has 65 characters (the place check needs 80 to 520)
+
+Story: Chickasaw State Park is a state park located in Alabama, USA. It covers 520 acres and was developed in the 1930s by the Civilian Conservation Corps.
+
+Why: The state park is a stop on the Alabama Black Belt Birding Trail.
+
 ## Old Davidsonville State Park (`arolddavidsonville`) - matters has 44 words (limit 40)
 
 Story: Old Davidsonville State Park is a 163-acre Arkansas state park located in Randolph County, Arkansas in the United States. Situated on a border between The Ozarks and the Arkansas Delta, the park preserves the remains of the abandoned frontier town of Davidsonville, which was founded in 1815.
@@ -510,6 +516,18 @@ Story: Buck Creek State Park is a 4,016-acre public recreation area in Clark Cou
 
 Why: The park provides a home for rare and unusual plant species like the round-leaved sundew, the endangered spotted turtle in Ohio, and many migrating waterfowl and rare songbirds. More than 4,000 acres of land are protected here, with ongoing prairie restoration efforts.
 
+## Muskingum River State Park (`ohmuskingumriver`) - names not in the research text: Coyotes
+
+Story: The Muskingum River State Park or the Muskingum River Parkway is a 112-mile-long state park in Ohio. It spans across Coshocton, Morgan, Muskingum, and Washington counties.
+
+Why: Wildlife such as the Coyote, Raccoon, and Ruffed Grouse live in the area, with Coyotes preying on animals like the Raccoon and Eastern cottontail.
+
+## Gloss Mountain State Park (`okglassmountains`) - names not in the research text: States, United
+
+Story: Gloss Mountain State Park is located in Major County, Oklahoma, near the city of Fairview, Oklahoma, in the United States. Spanning 640 acres along U.S. Highway 412, it is a recreational-educational park featuring land geography, geological formations, Selenite gypsum, scenery, and wildlife.
+
+Why: Points of interest in the park include geological formations, Selenite gypsum, scenery, and wildlife such as white-tailed deer and turkey vultures.
+
 ## North Santiam River State Park (`ornorthsantiamrive`) - matters has 70 characters (the place check needs 80 to 520)
 
 Story: Detroit Lake State Park is along the northern shore of Detroit Lake in Oregon, United States. The lake is formed by Detroit Dam impounding the North Santiam River in the mountains west of Detroit.
@@ -810,11 +828,11 @@ Story: The Syrian steppe and Palmyra lies in Syria, featuring an ancient city an
 
 Why: The Syrian steppe and Palmyra is part of a desert region covering about 500,000 square kilometers of West Asia, including parts of northern Saudi Arabia, eastern Jordan, southern Syria, and western Iraq.
 
-## Cabo Polonio National Park (`xuruguay`) - names not in the research text: Uruguay's
+## Cabo Polonio National Park (`xuruguay`) - story has 68 words (limit 60)
 
-Story: Cabo Polonio is a hamlet located on the eastern coast of Uruguay in the Rocha Department. It sits on the tip of a peninsula extending into the Atlantic Ocean and is notable for its sand dunes and natural features. Despite continuous exploitation, the sea lion population here continues to be the largest in Uruguay.
+Story: Cabo Polonio National Park sits on the eastern coast of Uruguay in the Rocha Department, covering 25,820 hectares of land and the adjacent Atlantic Ocean. It features an extensive field of mobile sand dunes reaching up to 30 metres in height and includes 16 islands. The area is notable for its natural features, sand dunes, and a sea lion population that continues to be the largest in Uruguay.
 
-Why: Cabo Polonio and the surrounding area of land and sea are protected due to their natural value, and have been included in Uruguay's SNAP National System of Protected Areas since 2009. The total protected area covers 25,820 hectares.
+Why: The area and surrounding land and sea are protected due to their natural value, forming part of the Bañados del Este Biosphere Reserve and designated as a Ramsar site alongside nearby lagoons.
 
 ## Loess Hills (`xusia`) - story has 76 words (limit 60)
 
@@ -828,9 +846,9 @@ Story: The Pascagoula River is about 80 miles long and is located in southeaster
 
 Why: The river is significant as the only unaffected river with a discharge of over 10 cubic kilometres per year flowing from the United States into the Gulf of Mexico. Its lower course features channels and bayous, including the West Pascagoula River.
 
-## New Jersey Pine Barrens (Pinelands National Reserve) (`xusnj`) - story has 66 words (limit 60)
+## New Jersey Pine Barrens (Pinelands National Reserve) (`xusnj`) - names not in the research text: Kirkwood-Cohansey
 
-Story: The New Jersey Pine Barrens, also known as the Pinelands, is the largest remaining example of the Atlantic coastal pine barrens ecosystem, stretching across more than seven counties of New Jersey. In 1978, Congress passed legislation to designate 1.1 million acres of the Pine Barrens as the Pinelands National Reserve to preserve its ecology. The name pine barrens refers to the area's sandy, acidic, nutrient-poor soil.
+Story: The New Jersey Pine Barrens is the largest remaining example of the Atlantic coastal pine barrens ecosystem, stretching across more than seven counties of New Jersey. Designated as the nation's first National Reserve in 1978, the area supports a diverse spectrum of plant life including orchids, carnivorous plants, and rare pygmy pitch pines.
 
-Why: The unique ecology of the Pine Barrens supports a diverse spectrum of plant life, including orchids, carnivorous plants, and rare pygmy pitch pines. Additionally, the territory helps recharge the Kirkwood–Cohansey aquifer, containing some of the purest water in the United States.
+Why: The territory helps recharge the Kirkwood-Cohansey aquifer, which contains some of the purest water in the United States. Its unique ecology also provides vital habitat for rare plant species that depend on frequent fires to reproduce.
 

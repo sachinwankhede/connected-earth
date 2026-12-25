@@ -1,5 +1,23 @@
 # REVIEW-07.md
 
+## Mount Diablo State Park (`camountdiablo`)
+
+**Story** (27 words): Mount Diablo State Park is located in California, USA, within the eastern San Francisco Bay Area. The forest covers about 20,000 acres around an isolated upthrust peak.
+
+**Why it matters** (22 words): The protected land is part of a larger network of public preserves totaling more than 90,000 acres on and around the mountain.
+
+## Mount San Jacinto State Park (`camountsanjacinto`)
+
+**Story** (31 words): Mount San Jacinto State Park is in California, USA, in the San Jacinto Mountains. It encompasses the weathered granite summit of Mount San Jacinto, which reaches 10,834 feet above sea level.
+
+**Why it matters** (30 words): Part of the natural area is old-growth forest recognized by the Old-Growth Forest Network. A majority of the park is within the Santa Rosa and San Jacinto Mountains National Monument.
+
+## Mount Tamalpais State Park (`camounttamalpais`)
+
+**Story** (29 words): Mount Tamalpais State Park is located in Marin County, California, and features the 2,571 feet Mount Tamalpais. The mountain covers around 25,000 acres of mostly redwood and oak forests.
+
+**Why it matters** (31 words): The park has about 60 miles of hiking trails connected to a larger, 200-mile network of trails in neighboring public lands. Muir Woods National Monument is surrounded by the state park.
+
 ## Pacheco State Park (`capacheco`)
 
 **Story** (40 words): Pacheco State Park is a California State Park located in California, USA, containing 6,890 acres. Created in 1997, the park is known for its vistas of the Central Valley and the Santa Clara Valley, and displays colorful wildflowers in spring.
@@ -20,9 +38,9 @@
 
 ## Red Rock Canyon State Park (`caredrockcanyon`)
 
-**Story** (47 words): Red Rock Canyon State Park features scenic desert cliffs, buttes, and spectacular rock formations formed 3 million years ago in the U.S. state of California. The canyon was once home to the Kawaiisu people and features vivid colors due to layers of white clay and red sandstone.
+**Story** (37 words): Red Rock Canyon State Park is a state park in the U.S. state of California featuring scenic desert cliffs, buttes, and spectacular rock formations formed 3 million years ago. Three overlapping desert ecosystems provide for the wildlife.
 
-**Why it matters** (36 words): Three overlapping desert ecosystems provide for the wildlife here, which includes eagles, falcons, roadrunners, hawks, coyotes, kit foxes, bobcats, lizards, mice, and squirrels. The park protects significant paleontology sites and the remains of 1890s-era mining operations.
+**Why it matters** (19 words): The park protects significant paleontology sites and the remains of 1890s-era mining operations. It also includes two natural preserves.
 
 ## Silver Strand State Beach (`casilverstrandstat`)
 
@@ -71,22 +89,4 @@
 **Story** (37 words): Castlewood Canyon State Park is a Colorado state park near Franktown, encompassing 2,136 acres within the northernmost extension of the Black Forest. It contains the remains of the historic Castlewood Canyon Dam and the Cherry Creek Bridge.
 
 **Why it matters** (25 words): The park is on the edge of the Palmer Divide, where more moisture falls to water the Black Forest and support a nature preservation area.
-
-## Chatfield State Park (`cochatfield`)
-
-**Story** (41 words): Chatfield State Park is located in Douglas and Jefferson counties of Colorado, United States. The park centers on Chatfield Reservoir, which has a 1,423 acre surface area lake. Over three hundred bird species and a variety of mammals roam the park.
-
-**Why it matters** (35 words): The park hosts over three hundred bird species, both migrant and resident, that frequent the area. The Audubon Society of Greater Denver operates a nature education center here with an emphasis on children and families.
-
-## Cherry Creek State Park (`cocherrycreek`)
-
-**Story** (26 words): Cherry Creek State Park is located in Colorado, United States. It consists of a natural prairie and wetland environment with an 880-acre reservoir at its center.
-
-**Why it matters** (14 words): More than 40 mammal species roam through the park, including white-tailed deer and coyote.
-
-## Eleven Mile State Park (`coelevenmile`)
-
-**Story** (44 words): Eleven Mile State Park is located in Park County, Colorado, USA, and was established in 1970. The 7,662-acre park surrounds the Eleven Mile Canyon Reservoir and features trails for hikers and bicyclists. Animals such as coyotes and pronghorn can be seen in the park.
-
-**Why it matters** (29 words): The park and reservoir are located within the South Park National Heritage Area and impound the South Platte River. The reservoir is famous for its thriving Kokanee salmon population.
 

@@ -1,5 +1,23 @@
 # REVIEW-05.md
 
+## Lake Havasu State Park (`azlakehavasu`)
+
+**Story** (32 words): Lake Havasu State Park is a public recreation area located on Lake Havasu in Mohave County, Arizona, United States. The state park provides outdoor recreation opportunities such as camping, boating, and fishing.
+
+**Why it matters** (16 words): The Arroyo-Camino Interpretive Garden displays local desert flora, while Windsor Beach includes picnic tables and grills.
+
+## Lyman Lake State Park (`azlymanlake`)
+
+**Story** (42 words): Lyman Lake State Park is located in Arizona, USA. It was officially dedicated on July 1, 1961, making it Arizona's first recreational State Park. The park contains Lyman Reservoir, which is the largest lake in the region and consists of 1,400 acres.
+
+**Why it matters** (27 words): The park is fed by run-offs from Mount Baldy and Escudilla Mountain. The warm water reservoir contains largemouth bass, channel catfish, crappie, carp and a few walleye.
+
+## McFarland State Historic Park (`azmcfarlandstatehi`)
+
+**Story** (33 words): McFarland State Historic Park is located in downtown Florence, Arizona. The park consists of a preserved courthouse and other buildings dating to the Arizona Territory period, with the original structure built in 1878.
+
+**Why it matters** (21 words): It commemorates Ernest McFarland, who was successively a US Senator, Governor of Arizona, and Chief Justice of the Arizona Supreme Court.
+
 ## Oracle State Park (`azoracle`)
 
 **Story** (45 words): Oracle State Park preserves 3,948 acres in Arizona, United States, in the northeastern foothills of the Santa Catalina Mountains. It serves as a wildlife refuge and features more than 15 miles of hiking trails. Animals such as ringtails, cougars, and mule deer inhabit the park.
@@ -71,22 +89,4 @@
 **Story** (44 words): Verde River Greenway State Natural Area encompasses 480 acres in Arizona, USA. It is part of the Arizona State Parks system and protects a critical reach of the Verde River and its associated riparian zone between Clarkdale and the Bridgeport State Route 89A Bridge.
 
 **Why it matters** (23 words): The area protects a vital river stretch and its associated riparian zone identified by the state of Arizona as a critical natural resource.
-
-## Woodcutter's Canyon Linear Park (`azwoodcutterscanyo`)
-
-**Story** (11 words): Woodcutter's Canyon Linear Park is a forest located in Arizona, USA.
-
-**Why it matters** (12 words): The park records species occurrences including plants and animals within its area.
-
-## Yuma Quartermaster Depot State Historic Park (`azyumaquartermaste`)
-
-**Story** (37 words): Yuma Quartermaster Depot State Historic Park is an Arizona state park in the city of Yuma, Arizona, US. The depot was established by the U.S. Army in 1864 to store and distribute supplies to frontier army posts.
-
-**Why it matters** (31 words): The site was an important quartermaster depot during the 1870s, where goods were shipped up the Colorado River for distribution to the desert frontier forts in the Southwestern United States territories.
-
-## Ahjumawi Lava Springs State Park (`caahjumawilavaspri`)
-
-**Story** (36 words): Ahjumawi Lava Springs State Park preserves a wilderness of freshwater springs and recent lava flows in northeastern Shasta County, California. It is only accessible to the public by boat and features blue bays and tree-studded islets.
-
-**Why it matters** (24 words): The park sits on one of the nation's largest systems of underwater springs, producing billions of gallons of fresh water daily into aboveground waterways.
 

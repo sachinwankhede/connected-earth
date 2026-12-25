@@ -1,0 +1,22 @@
+{
+ "story": "Shuyak Island State Park is an approximately 47,000 acre Alaska state park on most of Shuyak Island in the Kodiak Archipelago. The park includes a coastal forest of Sitka spruce, coastline, beaches, and waterways.",
+ "matters": "The park contains four cabins for recreational use and is only accessible via air or water.",
+ "article": "Shuyak Island State Park",
+ "id": "akshuyakisland",
+ "name": "Shuyak Island State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1553,
+  "candidatesTokenCount": 84,
+  "totalTokenCount": 1637,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1553
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T08:12:29+00:00"
+}

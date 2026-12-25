@@ -1,5 +1,77 @@
 # REVIEW-72.md
 
+## Valentine National Wildlife Refuge (`usvalentinenationalwildl`)
+
+**Story** (48 words): Valentine National Wildlife Refuge is located in the U.S. state of Nebraska and includes 19,131 acres. Numerous lakes and ponds are located on the refuge, fed by underground seeps and springs. Coyote, blanding's turtle, prairie grouse, white-tailed and Mule deer are commonly found by visitors in this refuge.
+
+**Why it matters** (20 words): The refuge protects a portion of the largest remaining area of tall and mid grass prairie in the United States.
+
+## Wenatchee National Forest (`uswenatcheenationalfores`)
+
+**Story** (36 words): Wenatchee National Forest extends about 137 miles along the eastern slopes of the Cascade Range of Washington, USA. It has an area of 1,735,394 acres. The national forest is located in Chelan, Kittitas and Yakima counties.
+
+**Why it matters** (33 words): The national forest includes six officially designated wilderness areas that are part of the National Wilderness Preservation System. It also contains Waptus Lake, which is the largest Alpine lake in the national forest.
+
+## Wheeler National Wildlife Refuge (`uswheelernationalwildlif`)
+
+**Story** (43 words): Wheeler National Wildlife Refuge is a 35,000-acre national wildlife refuge located along the Tennessee River near Decatur, Alabama. Established in 1938 by executive order of President Franklin D. Roosevelt, it was the first national wildlife refuge to be overlain on a multipurpose reservoir.
+
+**Why it matters** (36 words): The area was established to provide a habitat for wintering and migrating birds in the Eastern United States. It provides a home for Alabama's largest duck population and its only significant concentration of wintering Canada geese.
+
+## Whiskeytown-Shasta-Trinity National Recreation Area (`uswhiskeytownshastatrini`)
+
+**Story** (57 words): The Whiskeytown–Shasta–Trinity National Recreation Area is located in northern California and was authorized in 1965 by the United States Congress. It spans a total of 246,087 acres and is divided into the Shasta, Trinity, and Whiskeytown Units, which encompass large reservoirs and surrounding natural features. Plant communities include riparian areas, chaparral, grasslands, woodlands, and mixed evergreen forests.
+
+**Why it matters** (30 words): The recreation area offers wildlife viewing opportunities that include over sixty pairs of osprey, thirty pairs of nesting bald eagles, resident and migrating birds, and populations of deer and bears.
+
+## White River National Forest (`uswhiterivernationalfore`)
+
+**Story** (39 words): White River National Forest is a National Forest in northwest Colorado. It contains 2,285,970 acres and is named after the White River that passes through its northern section. It is the most visited National Forest in the United States.
+
+**Why it matters** (27 words): The forest provides significant habitat for deer, elk, mountain sheep, mountain goat, bear, mountain lion, bobcat, lynx, moose, raptors, waterfowl, trout and many other species of wildlife.
+
+## Wichita Mountains Wildlife Refuge (`uswichitamountainswildli`)
+
+**Story** (47 words): Wichita Mountains Wildlife Refuge is located in southwestern Oklahoma near Lawton. Measuring about 59,020 acres, it has protected unique wildlife habitats since 1901 and is the oldest managed wildlife facility in the United States Fish and Wildlife Service system. The refuge hosts a great diversity of species.
+
+**Why it matters** (23 words): The refuge was important in saving the American buffalo from extinction. It is also one of the remaining homes of the black-capped vireo.
+
+## Willamette National Forest (`uswillamettenationalfore`)
+
+**Story** (55 words): The Willamette National Forest is located in the central portion of the Cascade Range of the U.S. state of Oregon. It comprises 1,678,031 acres and features seven major mountain peaks and old-growth forests. The forest is home to over 300 species of fish and wildlife, including the northern spotted owl, bald eagle, and black bear.
+
+**Why it matters** (34 words): The forest is central to the famous controversy between the logging industry and the endangered species status of the northern spotted owl. It also provides high-quality drinking water to Eugene, Salem, Corvallis, and Albany.
+
+## Willapa National Wildlife Refuge (`uswillapanationalwildlif`)
+
+**Story** (43 words): Willapa National Wildlife Refuge is located on the shores of Willapa Bay in Washington, United States. It comprises 11,000 acres of sand dunes, beaches, mudflats, grasslands, marshes, and coniferous forest. The refuge is home to Roosevelt elk, black bear, shorebirds, and spawning salmon.
+
+**Why it matters** (37 words): The refuge preserves many unique ecosystems including salt marshes, muddy tideflats, rain drenched old growth forests, and coastal dunes. It is home to several threatened and endangered species including the snowy plover, marbled murrelets, and brown pelican.
+
+## William B. Bankhead National Forest (`uswilliambbankheadnation`)
+
+**Story** (45 words): The William B. Bankhead National Forest is located in northwestern Alabama, around the town of Double Springs, and covers 181,230 acres. Known as the land of a thousand waterfalls, this national forest is home to Alabama's only National Wild and Scenic River, the Sipsey Fork.
+
+**Why it matters** (31 words): Within the forest lies the Sipsey Wilderness, which hosts a host of wildlife, swift streams, limestone bluffs, and waterfalls, and the forest also surrounds the western portion of Lewis Smith Lake.
+
+## Wupatki National Monument (`uswupatkinationalmonumen`)
+
+**Story** (31 words): Wupatki National Monument is located in north-central Arizona, near Flagstaff. Established in 1924, it spans 35,422 acres and is rich in Native American archaeological sites built by the Ancient Pueblo People.
+
+**Why it matters** (20 words): The monument is administered by the National Park Service in close conjunction with the nearby Sunset Crater Volcano National Monument.
+
+## Antelope Island State Park (`utantelopeisland`)
+
+**Story** (44 words): Antelope Island covers 42 square miles in Utah, USA, and is the largest of ten islands located within the Great Salt Lake. It is protected as Antelope Island State Park. The island holds populations of pronghorn, bighorn sheep, American bison, and millions of waterfowl.
+
+**Why it matters** (30 words): The island holds one of the largest and oldest publicly owned American bison herds in the United States, which serves as a valuable genetic pool for bison breeding and conservation.
+
+## Coral Pink Sand Dunes State Park (`utcoralpinksanddun`)
+
+**Story** (47 words): Coral Pink Sand Dunes State Park is a state park in southwestern Utah, United States. Established as a Utah state park in 1963, the dunes are estimated to be between 10,000 and 15,000 years old. The park features uniquely pink-hued sand dunes located beside red sandstone cliffs.
+
+**Why it matters** (36 words): The Coral Pink Sand Dunes tiger beetle is endemic to the dunes, being found nowhere else in the world. The park also contains most of the remaining individuals of the rare plant known as Welsh's milkweed.
+
 ## Dead Horse Point State Park (`utdeadhorsepoint`)
 
 **Story** (42 words): Dead Horse Point State Park is located in San Juan County, Utah in the United States, featuring a dramatic overlook of the Colorado River and Canyonlands National Park. Opening to the public in 1959, the park covers 5,362 acres of high desert.
@@ -17,76 +89,4 @@
 **Story** (39 words): East Canyon State Park is a state park of Utah, United States, featuring a 680-acre reservoir. The park is located northeast of Salt Lake City in Morgan County, Utah, in a narrow-walled canyon at an elevation of 5,700 feet.
 
 **Why it matters** (23 words): The reservoir is fed by East Canyon Creek and is part of the Weber Basin Project. It was constructed between 1964 and 1966.
-
-## Escalante State Park (`utescalante`)
-
-**Story** (46 words): Escalante State Park is a state park in Utah, United States, located 0.8 km north of Escalante. Officially opened to the public as a state park in 1976, it features a high mesa with petrified logs preserved as fossils from 135 to 155 million years ago.
-
-**Why it matters** (38 words): The park environment is dominated by pinyon pine and Utah juniper, hosting wildlife such as pronghorn antelope, coyote, and mule deer. Wide Hollow Reservoir provides a wetland habitat supporting over 100 bird species, including bald eagles and osprey.
-
-## Fremont Indian State Park and Museum (`utfremontindian`)
-
-**Story** (41 words): Fremont Indian State Park and Museum is a state park located in Sevier County, Utah in the Clear Creek Canyon. The site was discovered during the construction of Interstate 70, and thousands of artifacts have been excavated from the ancient village.
-
-**Why it matters** (21 words): The park interprets archaeological remains of the Fremont culture. The Fremont Indians were agriculturalists who lived from about 400 to 1300.
-
-## Goblin Valley State Park (`utgoblinvalley`)
-
-**Story** (47 words): Goblin Valley State Park is a state park in Emery County, Utah in the United States. The park is known for its thousands of hoodoos, referred to locally as goblins. The distinct shapes of these rocks result from an erosion-resistant layer of rock atop relatively softer sandstone.
-
-**Why it matters** (35 words): Goblin Valley State Park and nearby Bryce Canyon National Park contain some of the largest occurrences of hoodoos in the world. The unique stone formations in Goblin Valley result from the weathering of Entrada sandstone.
-
-## Gunlock State Park (`utgunlock`)
-
-**Story** (46 words): Gunlock State Park is a state park of Utah, United States, adjoining the 266-acre Gunlock Reservoir that impounds the Santa Clara River. The park is located approximately 15 miles northwest of St George. The reservoir dam was constructed in 1970 for irrigation water and flood control.
-
-**Why it matters** (24 words): The park and reservoir are named after the nearby community of Gunlock. The town was named after William Gunlock Will Hamblin, its first settler.
-
-## Huntington State Park (`uthuntington`)
-
-**Story** (27 words): Huntington State Park is a state park of Utah, United States, featuring a warm-water reservoir completed in 1966. The park is located near the town of Huntington.
-
-**Why it matters** (17 words): The warm-water reservoir supports largemouth bass, bluegill, and many migratory birds, specifically waterfowl sighted in this area.
-
-## Hyrum State Park (`uthyrum`)
-
-**Story** (32 words): Hyrum State Park is a state park and reservoir in the northeastern part of Utah, United States. It consists of 265 acres surrounding a 450-acre reservoir and was named for Hyrum Smith.
-
-**Why it matters** (15 words): Fish in the reservoir include yellow perch, channel catfish, rainbow trout, largemouth bass, and bluegill.
-
-## Jordanelle State Park (`utjordanelle`)
-
-**Story** (37 words): Jordanelle State Park opened in Utah on June 29, 1995. A large area at the foot of the dam was converted into an artificial wetland because conservationists wanted to maintain the natural state of the Provo River.
-
-**Why it matters** (21 words): The park is fed and drained primarily by the Provo River and features an artificial wetland created to preserve natural conditions.
-
-## Jordan River OHV/ Modelport State Park (`utjordanriverohvmo`)
-
-**Story** (27 words): Jordan River OHV/ Modelport State Park is located in Utah, USA. It is home to many species such as the North American beaver, Mallard, and Red fox.
-
-**Why it matters** (26 words): The park shelters various animals and plants that interact within the local ecosystem, including the Red fox which preys on the Mallard and North American beaver.
-
-## Kodachrome Basin State Park (`utkodachromebasin`)
-
-**Story** (53 words): Kodachrome Basin is a state park of Utah, United States, situated 5,800 feet above sea level. Designated a state park in 1962, the area features rare sandstone spires and columns called sand pipes. Native Americans were the first to wander through the area, and cattlemen later used the basin as a winter pasture.
-
-**Why it matters** (27 words): The geologic interests of the park include sandstone spires that are rarely found elsewhere. Visitors can enjoy photography, wildlife watching, camping, and hiking the park's several trails.
-
-## Quail Creek State Park (`utquailcreek`)
-
-**Story** (44 words): Quail Creek State Park is located in Utah, United States, within Hurricane. Completed in 1985, it features a 600-acre reservoir with a maximum depth reaching up to 120 feet. Two dams form the reservoir, which is fed by water diverted from the Virgin River.
-
-**Why it matters** (25 words): The reservoir is cold enough to sustain stocked rainbow trout, bullhead catfish, and crappie, while largemouth bass and bluegill thrive in the warmer, upper layers.
-
-## Sand Hollow State Park (`utsandhollow`)
-
-**Story** (35 words): Sand Hollow State Park is located in Utah, United States, near the town of Hurricane. Dedicated in April 2003, it features a 1,322-acre reservoir and an extensive off highway vehicle recreation area on Sand Mountain.
-
-**Why it matters** (24 words): The park surrounds the Sand Hollow Reservoir and quickly became a popular site for camping, fishing, boating, and ATV riding on nearby sand dunes.
-
-## Scofield State Park (`utscofield`)
-
-**Story** (40 words): Scofield State Park is located in Utah, USA. It features a 2,815-acre reservoir that sits at an elevation of 7,618 feet on the northern edge of the Wasatch Plateau. The park is a popular outdoor recreation and top fishery spot.
-
-**Why it matters** (29 words): The reservoir serves as an important source of water for municipal and industrial sources, provides flood protection, and acts as a popular recreation and fishing area for nearby communities.
 

@@ -1,5 +1,41 @@
 # REVIEW-30.md
 
+## Reid State Park (`mereid`)
+
+**Story** (41 words): Reid State Park is a public recreation area located on Georgetown Island in Sagadahoc County, Maine, United States. The park covers 770 acres overlooking the Atlantic Ocean and features sandy beaches, sand dunes, rocky tidepools, salt marshes, and a tidal lagoon.
+
+**Why it matters** (13 words): The beaches provide essential nesting areas for endangered least terns and piping plovers.
+
+## Sebago Lake State Park (`mesebagolake`)
+
+**Story** (39 words): Sebago Lake State Park covers 1,342 acres on the north shore of Sebago Lake in Cumberland County, Maine, USA. It opened in 1938 as one of Maine's original five state parks. The park is divided by the Songo River.
+
+**Why it matters** (16 words): It is a public recreation area managed by the Maine Department of Agriculture, Conservation and Forestry.
+
+## Trout Pond (`metroutpond`)
+
+**Story** (34 words): Trout Pond is located near Wardensville in Hardy County, West Virginia, USA, and is the state's only natural lake. It is situated in the Trout Pond Recreation Area of the George Washington National Forest.
+
+**Why it matters** (21 words): Trout Pond was created by a sinkhole that filled with water from a series of mountain streams running off Long Mountain.
+
+## Algonac State Park (`mialgonac`)
+
+**Story** (27 words): Algonac State Park is located in Michigan, USA. Established in 1937, it covers 1,550 acres along the St. Clair River and features lake plain prairies and savannas.
+
+**Why it matters** (23 words): The park is home to 22 species of plants, birds and butterflies classified by the state as endangered, threatened, or of special concern.
+
+## Cheboygan State Park (`micheboygan`)
+
+**Story** (36 words): Cheboygan State Park is a 1,250-acre public recreation area in Michigan, United States, on Lake Huron. Officially created in 1960, the state park features nearly four miles of shoreline, forest trails, and views of historic lighthouses.
+
+**Why it matters** (24 words): The park provides habitat and food sources for various wildlife species, including the snowshoe hare, which eats local plants like balsam fir and tamarack.
+
+## Craig Lake State Park (`micraiglake`)
+
+**Story** (39 words): Craig Lake State Park is a remote public recreation area covering 9,732 acres in Baraga County in the Upper Peninsula of the state of Michigan. The state park features several lakes that are accessible only by foot or paddling.
+
+**Why it matters** (21 words): Nearby protected areas include McCormick Wilderness and two areas owned by The Nature Conservancy: Wilderness Lakes Reserve and Slate River Timberlands.
+
 ## Fisherman's Island State Park (`mifishermansisland`)
 
 **Story** (37 words): Fisherman's Island State Park is a public recreation area of 2,678 acres sitting on six miles of Lake Michigan shoreline southwest of Charlevoix, Michigan. It is named for Fisherman Island, located some 900 feet from the mainland.
@@ -53,40 +89,4 @@
 **Story** (36 words): Negwegon State Park is an undeveloped public recreation area in Michigan, USA, covering 4,118 acres. The park includes lowland areas with small ridges, mature pine forest, open meadows, and a long sand beach on Lake Huron.
 
 **Why it matters** (20 words): In 2016, Negwegon State Park, Thompson's Harbor State Park, and Rockport State Park were designated as Michigan dark sky preserves.
-
-## Porcupine Mountains Wilderness State Park (`miporcupinemountai`)
-
-**Story** (44 words): The Porcupine Mountains span the northwestern Upper Peninsula of Michigan, near Lake Superior. At two billion years old, they are part of one of the oldest mountain chains in the world. The area is home to white-tailed deer, black bears, moose, and gray wolves.
-
-**Why it matters** (38 words): Porcupine Mountains Wilderness State Park was established in 1945 to protect the area's large stand of old-growth forest. It contains the most extensive stand of old growth northern hardwood forest in North America west of the Adirondack Mountains.
-
-## River Bend Township Park (`miriverbendtownshi`)
-
-**Story** (22 words): River Bend Township Park is located in Michigan, USA. Species such as the whitetaileddee and americanbeaver are recorded near the park location.
-
-**Why it matters** (17 words): The species are the most often recorded in GBIF within about 1.5 km of the park location.
-
-## Saugatuck Dunes State Park (`misaugatuckdunes`)
-
-**Story** (36 words): Saugatuck Dunes State Park covers 1,000 acres in Michigan, USA, on the shore of Lake Michigan between Saugatuck and Holland. It features 200-foot-high sand dunes covered with trees and grass, and 14 miles of hiking trails.
-
-**Why it matters** (27 words): The site was once part of the estate of inventor Dorr E. Felt and includes the Felt Mansion, which was built in 1928 and is undergoing restoration.
-
-## Seven Lakes State Park (`misevenlakes`)
-
-**Story** (33 words): Seven Lakes State Park is a public recreation area covering 1,434 acres in Oakland County, Michigan. It features six named lakes containing 230 acres of water, including Big Seven Lake and Dickinson Lake.
-
-**Why it matters** (30 words): The park includes a dam built on Swartz Creek in the Flint River watershed, which created a body of water from seven small lakes before the state purchased the site.
-
-## Silver Lake State Park (`misilverlake`)
-
-**Story** (25 words): Silver Lake State Park is a state park located in Michigan, USA. It is one of several parks of that name in the United States.
-
-**Why it matters** (18 words): The park is associated with species such as the American beaver, the white-tailed deer, and the monarch butterfly.
-
-## Sleepy Hollow State Park (`misleepyhollow`)
-
-**Story** (32 words): Sleepy Hollow State Park is a public recreation area covering 2,678 acres in Clinton County, Michigan. Created in the late 1960s and opened in 1976, the park centers on man-made Lake Ovid.
-
-**Why it matters** (21 words): More than 228 bird species have been recorded in the park. Migrating waterfowl, shorebirds and passerines are drawn to Lake Ovid.
 

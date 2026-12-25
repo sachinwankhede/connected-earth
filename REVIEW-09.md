@@ -1,5 +1,23 @@
 # REVIEW-09.md
 
+## Staunton State Park (`costaunton`)
+
+**Story** (41 words): Staunton State Park features dramatic rock outcroppings, several streams and a waterfall in Colorado, USA. Opened on May 18, 2013, the 3,908-acre park was created out of a gift by Frances H. Staunton to be preserved as a natural wilderness-type park.
+
+**Why it matters** (23 words): The park preserves Colorado's beautiful mountain forest and meadow region for public benefit and is listed on the National Register of Historic Places.
+
+## Trinidad Lake State Park (`cotrinidadlake`)
+
+**Story** (37 words): Trinidad Lake State Park is a state park located in Colorado, USA, protecting Trinidad Lake, a dammed reservoir. The park features hiking trails, camping and boating opportunities, and historical attractions such as coal mining ruins at Cokedale.
+
+**Why it matters** (28 words): A portion of the mountain route of the Santa Fe Trail runs through the park, and an exposure of the Cretaceous–Paleogene boundary is visible in the southern part.
+
+## Vega State Park (`covega`)
+
+**Story** (44 words): Vega State Park is an 1,823-acre Colorado state park located in Mesa County. Established in 1967, it features Vega Reservoir and is situated at the northeast edge of Grand Mesa National Forest in Western Colorado. The park supports mule deer, elk, marmots, and trout.
+
+**Why it matters** (34 words): The park sits on the northeastern edge of Grand Mesa and provides a wetland and lake habitat that supports numerous species of trout, birds, and mammals. Uphill areas include aspen forests and mountain shrublands.
+
 ## Air Line State Park Trail (`ctairlinestatepark`)
 
 **Story** (45 words): Air Line State Park Trail is a linear state park and rail trail located in Connecticut. The trail includes sections designated South, North, and Thompson, along with an addition in Thompson reaching the Massachusetts state line. Features include the Rapallo Viaduct and the Lyman Viaduct.
@@ -71,22 +89,4 @@
 **Story** (43 words): Kent Falls State Park is located in the town of Kent, Connecticut, within the Litchfield Hills region of the southern Berkshires. Established as a state park in 1919, it is home to a series of waterfalls on Falls Brook that drop 250 feet.
 
 **Why it matters** (21 words): The park features a tributary of the Housatonic River and encompasses 200 acres of land given by philanthropist Alain C. White.
-
-## Kettletown State Park (`ctkettletown`)
-
-**Story** (34 words): Kettletown State Park is a public recreation area on the eastern shore of the Housatonic River's Lake Zoar in the towns of Oxford and Southbury, Connecticut. Park activities include camping, hiking, picnicking, and fishing.
-
-**Why it matters** (14 words): The state park is managed by the Connecticut Department of Energy and Environmental Protection.
-
-## Macedonia Brook State Park (`ctmacedoniabrook`)
-
-**Story** (54 words): Macedonia Brook State Park is a public recreation area covering 2,302 acres in the town of Kent, Connecticut, United States. The park features a 51-site campground and the blue-blazed Macedonia Ridge Trail, which crosses Cobble Mountain and other peaks. Its first 1,552 acres were a gift made in 1918 by the White Memorial Foundation.
-
-**Why it matters** (23 words): The park provides a natural forest area in Connecticut, USA, where visitors can camp, picnic, fish, and hike across peaks like Cobble Mountain.
-
-## Mashamoquet Brook State Park (`ctmashamoquetbrook`)
-
-**Story** (42 words): Mashamoquet Brook State Park is a public recreation area in the town of Pomfret, Connecticut. It covers over 900 acres and includes the Wolf Den national historic site, the Brayton Grist Mill, and the Table Rock and Indian Chair natural stone formations.
-
-**Why it matters** (35 words): The park grew from an 1918 donation of eleven and a half acres of a stream's hemlock-lined gorge and now preserves historic and natural features managed by the Connecticut Department of Energy and Environmental Protection.
 

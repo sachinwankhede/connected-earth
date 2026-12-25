@@ -1,0 +1,22 @@
+{
+ "story": "Kingdom Come State Park sits in Kentucky atop Pine Mountain near the city of Cumberland. It features Raven Rock, Log Rock, and a mountain lake. Black bears and multiple bat species inhabit the area.",
+ "matters": "A 225-acre nature preserve within the park protects the federally designated as endangered Indiana bat species. Line Fork Cave serves as the winter roosting site for more than 3,000 of these bats.",
+ "article": "Kingdom Come State Park",
+ "id": "kykingdomcome",
+ "name": "Kingdom Come State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2887,
+  "candidatesTokenCount": 100,
+  "totalTokenCount": 2987,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2887
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T08:13:51+00:00"
+}

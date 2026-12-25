@@ -1,5 +1,65 @@
 # REVIEW-44.md
 
+## Buck Mountain (`njbuckmountain`)
+
+**Story** (26 words): Buck Mountain is located in New Jersey, USA. It is home to species such as the Northern Cardinal, Tufted Titmouse, Baltimore Oriole, Groundhog, and Yellow ratsnake.
+
+**Why it matters** (23 words): The park hosts recorded interactions between species, such as the Northern Cardinal eating Tulip-tree and the Yellow ratsnake preying on the Northern Cardinal.
+
+## Cheesequake State Park (`njcheesequake`)
+
+**Story** (57 words): Cheesequake State Park is a 1,610-acre state park located in Old Bridge, Middlesex County, New Jersey, in the United States. Opened in June 1940, the park features lowlands of freshwater and saltwater marsh, a tidal estuary, hills of Northeastern hardwood forest, open fields, a white cedar swamp, and an isolated section of the New Jersey Pine Barrens.
+
+**Why it matters** (29 words): The park is part of the New Jersey Coastal Heritage Trail Route. It includes a small parcel of Atlantic coastal pine barrens consisting of pine forest in sandy soil.
+
+## Delaware and Raritan Canal State Park (`njdelawareandrarit`)
+
+**Story** (44 words): Delaware and Raritan Canal State Park is a New Jersey state park along the Delaware and Raritan Canal. In 1974, most of the canal system was declared a New Jersey state park. It features a graded natural-surface trail along the side of the canal.
+
+**Why it matters** (35 words): It is a greenway through one of the most heavily populated parts of the world, connecting with the trails in Pennsylvania's Delaware Canal State Park by way of five bridges that cross the Delaware River.
+
+## Double Trouble State Park, New Jersey (`njdoubletrouble`)
+
+**Story** (47 words): Double Trouble State Park is located in Berkeley and Lacey Townships in Ocean County, in the U.S. state of New Jersey. The park was once a company town that grew around a cranberry farm and packing plant. It features fourteen restored historic structures and a wilderness area.
+
+**Why it matters** (32 words): The park's wilderness is part of the Pine Barrens ecosystem. Cedar Creek runs through the area, providing the water needed for cranberry culture and serving as a source of water for wildlife.
+
+## Hacklebarney State Park (`njhacklebarney`)
+
+**Story** (42 words): Hacklebarney State Park is located in the U.S. state of New Jersey. The park has 978 acres and features the Black River running through the middle of it. Wildlife living within the park includes the black bear, fox, woodchuck, deer, and squirrels.
+
+**Why it matters** (34 words): The park shelters many endangered plants including the American ginseng, leatherwood, and Virginia pennywort. Other parks in the Black River region include the Black River Wildlife Management Area and the Black River County Park.
+
+## High Point State Park (`njhighpoint`)
+
+**Story** (57 words): High Point State Park sits in the Skylands Region of northwestern New Jersey, United States, covering 15,413 acres. The highest point in the state of New Jersey sits in the northern reaches of the park at elevation 1,803 feet. Dedicated as a park in 1923, the land was donated by Colonel Anthony R. and Susie Dryden Kuser.
+
+**Why it matters** (39 words): The Appalachian Trail follows a rocky ridge through the park to the south and drops off the ridge through hemlock gorges to the north. Visitors can use trails for hiking and cross-country skiing and areas for camping and fishing.
+
+## Island Beach State Park (`njislandbeach`)
+
+**Story** (49 words): Island Beach State Park is a New Jersey state park located on the Barnegat Peninsula in Ocean County, United States. It is the largest reserve of undeveloped barrier island in New Jersey. The park features a primary dune, a narrow maritime forest, tidal marshes, creeks, ponds, and open water.
+
+**Why it matters** (31 words): The park includes the Sedge Island Marine Conservation Zone, which is home to blue crabs, herons, and other marine birds. It also provides osprey nests and bird blinds for bird watching.
+
+## Kittatinny Valley State Park (`njkittatinnyvalley`)
+
+**Story** (53 words): Kittatinny Valley State Park is located in New Jersey, USA, and features glacial lakes, limestone outcroppings, former railroads, and a small airport. Lake Aeroflex and Gardner's Pond form part of the headwaters of the Pequest River. The park is home to wildlife such as whitetail deer, wild turkeys, songbirds, beavers, muskrats, and squirrels.
+
+**Why it matters** (29 words): The park includes Lake Aeroflex and Gardner's Pond, which form part of the headwaters of the Pequest River. The Sussex Branch Trail also crosses through Allamuchy Mountain State Park.
+
+## Liberty State Park (`njliberty`)
+
+**Story** (45 words): Liberty State Park is a 1,212 acres state park in the U.S. state of New Jersey, located on Upper New York Bay in Jersey City opposite Liberty Island and Ellis Island. The park opened in 1976 and is the largest urban park in the state.
+
+**Why it matters** (27 words): Communipaw Cove is part of the state nature preserve in the park and is one of the few remaining tidal salt marshes along the Hudson River estuary.
+
+## Long Pond Ironworks State Park (`njlongpondironwork`)
+
+**Story** (53 words): Long Pond Ironworks State Park is located in the community of Hewitt, in West Milford, New Jersey, United States, covering an area of 145 acres. The park is known for its old stone walls, furnaces, and other remnants of a once industrious ironworking community that sits next to the swiftly flowing Wanaque River.
+
+**Why it matters** (32 words): The ironworks were founded in 1766 by Peter Hasenclever and produced iron for the Continental Army, the American forces in the War of 1812, and the Union Army during the Civil War.
+
 ## Monmouth Battlefield State Park (`njmonmouthbattlefi`)
 
 **Story** (45 words): Monmouth Battlefield State Park is an 1,818-acre New Jersey state park on the border of Manalapan and Freehold Township in Monmouth County, United States. It preserves the ground on which the Battle of Monmouth of the American Revolutionary War was fought on June 28, 1778.
@@ -29,64 +89,4 @@
 **Story** (46 words): Ringwood State Park is a 4,444 acres state park in Passaic County in northeastern New Jersey, USA. Located in the heart of the Ramapo Mountains in Ringwood, it contains the historic Ringwood Manor, the Shepherd Lake Recreation Area, and the New Jersey Botanical Garden at Skylands.
 
 **Why it matters** (20 words): Its forests are part of the Northeastern coastal forests ecoregion and provide habitats for various trees, evergreens, shrubs, and wildlife.
-
-## Six Mile Run Reservoir Site (`njsixmilerunreserv`)
-
-**Story** (41 words): The Six Mile Run Reservoir Site is located in Franklin Township, Somerset County, New Jersey, United States, and is part of the Delaware and Raritan Canal State Park. It covers 3,037 acres and is adjacent to the Delaware and Raritan Canal.
-
-**Why it matters** (25 words): Because part of the land was taken out of cultivation, old field succession has yielded trees and foliage that are unique among state park lands.
-
-## Swartswood State Park (`njswartswood`)
-
-**Story** (42 words): Swartswood State Park is a protected area located in Sussex County, New Jersey, in the United States. Established in 1915, it is the first state park established by the state of New Jersey. Its main feature is Swartswood Lake, a glacial lake.
-
-**Why it matters** (35 words): The park and its bodies of water are located within the watershed of the Paulins Kill, a tributary of the Delaware River. Recent purchases have connected the park with the Trout Brook Wildlife Management Area.
-
-## Troy Meadows State Park (`njtroymeadows`)
-
-**Story** (43 words): Troy Meadows is a 3,100-acre nature preserve located in Parsippany, Morris County, New Jersey. Designated a National Natural Landmark in 1967, it is the largest freshwater marsh in New Jersey. The Whippany River goes through the swamp before connecting with the Rockaway River.
-
-**Why it matters** (24 words): It is part of the Northeastern coastal forests ecoregion and, along with the Great Swamp, is one of the remnants of Glacial Lake Passaic.
-
-## Voorhees State Park (`njvoorhees`)
-
-**Story** (43 words): Voorhees State Park is located in Lebanon Township in the U.S. state of New Jersey and covers 1,400 acres. It began in 1929 when a former governor donated his farm, and it later served as a Civilian Conservation Corps camp in the 1930s.
-
-**Why it matters** (24 words): The state park offers views of Spruce Run Reservoir and Round Valley Reservoir and features the Paul Robinson Observatory, which provides public sky-watch programs.
-
-## Washington Crossing State Park (`njwashingtoncrossi`)
-
-**Story** (35 words): Washington Crossing State Park covers 3,575 acres in New Jersey, USA. Its natural area consists of 140 acres of mixed hardwood forests and fields that offer locations for hiking, picnics, nature walks and cross-country skiing.
-
-**Why it matters** (20 words): The park area, together with Washington Crossing Historic Park on the Pennsylvania side, comprise the Washington's Crossing National Historic Landmark.
-
-## Wawayanda State Park (`njwawayanda`)
-
-**Story** (36 words): Wawayanda State Park is a 34,350-acre state park located in northern New Jersey. It features 60 miles of hiking trails, including a 20 miles stretch of the Appalachian Trail, and includes Wawayanda Mountain and Wawayanda Lake.
-
-**Why it matters** (25 words): The park is part of the Northeastern coastal forests ecoregion and is home to the red-shouldered hawk, the barred owl and the great blue heron.
-
-## Bluewater Lake State Park (`nmbluewaterlake`)
-
-**Story** (42 words): Bluewater Lake State Park is located in Prewitt, New Mexico, United States, in the Zuni Mountains. The state park encompasses approximately 3,000 acres, and the lake has a surface area of approximately 1,200 acres. It is popular for fishing and bird watching.
-
-**Why it matters** (29 words): The park is home or a migration stop for 68 different species of birds, and the lake is stocked with rainbow trout, cutthroat trout, tiger muskie and channel catfish.
-
-## Bottomless Lakes State Park (`nmbottomlesslakes`)
-
-**Story** (41 words): Bottomless Lakes State Park is a state park in New Mexico, established in 1933 as the first state park in New Mexico. It takes its name from nine small, deep lakes located along the eastern escarpment of the Pecos River valley.
-
-**Why it matters** (24 words): Four endangered species can be found in the park, including the Pecos pupfish, the Rainwater killifish, the cricket frog, and the Eastern Barking Frog.
-
-## Brantley Lake State Park (`nmbrantleylake`)
-
-**Story** (41 words): Brantley Lake State Park is a state park of New Mexico, United States, located north of Carlsbad. The park takes its name from Brantley Lake, a man-made reservoir created when Brantley Dam was built across the Pecos River in the 1980s.
-
-**Why it matters** (29 words): The lake is the southernmost lake in New Mexico and has a surface area that varies due to the inconsistent flow of the Pecos River and the arid climate.
-
-## Caballo Lake State Park (`nmcaballolake`)
-
-**Story** (35 words): Caballo Lake State Park is a state park of New Mexico, United States, located on the Rio Grande. Caballo Lake was created in the 1930s when the Caballo Dam was built across the Rio Grande.
-
-**Why it matters** (15 words): The primary attraction of the lake is fishing, with bass and walleye fishing most popular.
 

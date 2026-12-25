@@ -1,5 +1,23 @@
 # REVIEW-20.md
 
+## Edward R. Madigan State Fish and Wildlife Area (`iledwardrmadigan`)
+
+**Story** (49 words): The Edward R. Madigan State Fish and Wildlife Area is a 974-acre conservation area located in the U.S. state of Illinois, south of Lincoln. Founded in 1971 as Railsplitter State Park, it was renamed in 1995. A herd of 100 to 150 deer graze the trees and brush here.
+
+**Why it matters** (30 words): The conservation area is a principal pheasant hatchery for the Illinois Department of Natural Resources, producing 80,000 to 100,000 hatchlings annually, and contains one of Illinois's largest American sycamore trees.
+
+## Fox Ridge State Park (`ilfoxridge`)
+
+**Story** (32 words): Fox Ridge State Park is an Illinois state park covering 2,064 acres in Coles County, Illinois, United States. The State of Illinois took over ownership of the park sometime in the 1930s.
+
+**Why it matters** (17 words): Wildlife recorded near the park includes animals such as the white-tailed deer, raccoon, and eastern gray squirrel.
+
+## Frank Holten State Recreation Area (`ilfrankholten`)
+
+**Story** (43 words): Frank Holten State Recreation Area is an urban Illinois state park covering 1,080 acres in unincorporated Centreville Township, United States. It contains two lakes, Whispering Willow Lake and Grand Marais Lake, totaling more than 200 acres of water and 5 miles of shoreline.
+
+**Why it matters** (18 words): The park preserves the historic name Grand Marais, which translates from French as large swamp or great marsh.
+
 ## Horseshoe Lake State Park (`ilhorshoelake`)
 
 **Story** (35 words): Horseshoe Lake State Park is located in Madison County, Illinois, United States. It covers approximately 2,960 acres and surrounds a large horseshoe-shaped lake called Horseshoe Lake, which is the second largest natural lake in Illinois.
@@ -71,22 +89,4 @@
 **Story** (48 words): Silver Springs State Fish and Wildlife Area is an Illinois state park on 1,350 acres in Kendall County, Illinois, United States. Established in the late 1960s, the park is named for the natural spring within its boundaries and features four distinct bodies of water including the Fox River.
 
 **Why it matters** (23 words): The park includes areas of native prairie restoration and deciduous forests and wetlands that are populated with species of mammals, birds, and insects.
-
-## Brown County State Park (`inbrowncounty`)
-
-**Story** (57 words): Brown County State Park is located in the United States in the center of the southern half of the state of Indiana. Occupying 15,776 acres, it is by far the largest of 24 state parks in Indiana. The park is known for its scenic views of the hills of southern Indiana and a wide variety of trees.
-
-**Why it matters** (36 words): The area includes portions designated as nature preserves that provide additional protection from development, such as Ogle Hollow Nature Preserve and Ten O'Clock Line Nature Preserve. These preserves contain rare yellowwood trees and deep forest species.
-
-## Charlestown State Park (`incharlestown`)
-
-**Story** (35 words): Charlestown State Park covers 5,100 acres in Clark County, Indiana, in the United States. Opened in 1996, it is the third largest state park in Indiana and sits on the banks of the Ohio River.
-
-**Why it matters** (24 words): The park features scenic trails overlooking Fourteen Mile Creek, which is noted for being one of the oldest unglaciated stream valleys in the state.
-
-## Clifty Falls State Park (`incliftyfalls`)
-
-**Story** (34 words): Clifty Falls State Park is named for the waterfalls on Clifty Creek in Indiana, United States. It covers 1,416 acres in Jefferson County and features a canyon where the sun only shines during midday.
-
-**Why it matters** (21 words): The park features Clifty Creek, Little Clifty Creek, and a canyon with waterfalls including Big Clifty Falls and Little Clifty Falls.
 

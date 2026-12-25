@@ -1,5 +1,41 @@
 # REVIEW-35.md
 
+## Knob Noster State Park (`moknobnoster`)
+
+**Story** (35 words): Pin Oak Slough Natural Area is a 4-acre section in Knob Noster State Park in the United States. It is a wet-mesic forest and shrub swamp located in a former oxbow slough of Clearfork Creek.
+
+**Why it matters** (25 words): The rare pale green orchid can be found in the natural area, which also features pin oak, swamp white oak, bur oak, and silver maple.
+
+## Lake of The Ozarks State Park (`molakeoftheozarks`)
+
+**Story** (40 words): Lake of The Ozarks State Park is the largest state park in Missouri, USA. It features 85 miles of shoreline on the Grand Glaize Arm of the Lake of the Ozarks, along with swimming beaches, trails, and the Ozark Caverns.
+
+**Why it matters** (25 words): The park was established in 1934 to convert sub-marginal farm lands to recreational purposes as part of a national project by the National Park Service.
+
+## Lake Wappappello State Park (`molakewappappello`)
+
+**Story** (30 words): Lake Wappapello State Park is a public recreation area covering 1,854 acres bordering Lake Wappapello in Wayne County, Missouri. The state began leasing land for the state park in 1956.
+
+**Why it matters** (21 words): The park provides swimming, fishing, and boating on the lake, alongside two campgrounds and trails for hikers, bikers, backpackers, and equestrians.
+
+## Lewis and Clark State Park (`molewisandclark`)
+
+**Story** (23 words): Lewis and Clark State Park is located in Missouri, USA. It is part of the state parks and state historic sites in Missouri.
+
+**Why it matters** (20 words): The parks system in Missouri is administered by the Division of State Parks of the Missouri Department of Natural Resources.
+
+## Long Branch State Park (`molongbranch`)
+
+**Story** (53 words): Long Branch State Park occupies 1,828 acres adjacent to the Long Branch Reservoir in Macon County, Missouri. Created in 1983, the public recreation area consists of three units located some two miles west of Macon. The large public acreage surrounding the lake provides opportunities for viewing white-tailed deer, wild turkey, and migratory waterfowl.
+
+**Why it matters** (19 words): The park provides opportunities for viewing white-tailed deer, wild turkey, and migratory waterfowl in the U.S. state of Missouri.
+
+## Meramec State Park (`momeramec`)
+
+**Story** (37 words): Meramec State Park is a public recreation area located near Sullivan, Missouri, along the Meramec River. Acquired by the state in 1927, the park features diverse ecosystems such as hardwood forests and glades, alongside over 40 caves.
+
+**Why it matters** (33 words): The park borders the Meramec Conservation Area. It was once threatened by a dam project that would have permanently flooded much of the area and imperiled many species, including the endangered Indiana bat.
+
 ## Middle Mississippi River National Wildlife Refuge (`momiddlemississippi`)
 
 **Story** (38 words): The Middle Mississippi River National Wildlife Refuge is located on the Mississippi River downstream from St. Louis, Missouri, and was established in May 2000. It consists of three parcels of Mississippi River bottomland, nearly all of it wetland.
@@ -24,6 +60,12 @@
 
 **Why it matters** (19 words): The refuge is home to the endangered Ozark cavefish, and Turnback Cave provides habitat for the endangered gray bat.
 
+## Ozark National Scenic Riverways (`moozarknationalsce`)
+
+**Story** (53 words): The Ozark National Scenic Riverways is a recreational unit of the National Park Service in the Ozarks of southern Missouri in the U.S. Created by an Act of Congress in 1964 and dedicated in 1971, the 80,000 acres protect the Current and Jacks Fork rivers and contain caves, springs, and resident feral horses.
+
+**Why it matters** (22 words): The park contains the United States largest concentration of first magnitude springs in dolomite rock and protects abundant animal and plant species.
+
 ## Pershing State Park (`mopershing`)
 
 **Story** (48 words): Pershing State Park is a public recreation area covering more than 5,000 acres in Linn County, Missouri, USA. The state park features meandering Locust Creek with its wet prairie, marshes, and bottomland forests, and it includes two burial mounds estimated to be between 1,000 and 2,000 years old.
@@ -47,46 +89,4 @@
 **Story** (37 words): Prairie State Park is located in Barton County, Missouri, encompassing nearly 4,000 acres of grasslands and woodlands. Captive wild bison and elk roam the park, with the bison herd containing about 100 individuals as of spring 2021.
 
 **Why it matters** (32 words): The state park preserves much of the few remaining acres of tallgrass prairie in the state. It is in the central forest-grasslands transition ecoregion of the temperate grasslands, savannas and shrublands biome.
-
-## Roaring River State Park (`moroaringriver`)
-
-**Story** (36 words): Roaring River State Park is a public recreation area covering 4,294 acres in Barry County, Missouri. The original park was acquired in 1923 after Thomas Mark "Doc" Sayman purchased and turned over land to the state.
-
-**Why it matters** (23 words): The state park offers trout fishing on the Roaring River, hiking on seven different trails, and the seasonally open Ozark Chinquapin Nature Center.
-
-## Robertsville State Park (`morobertsville`)
-
-**Story** (37 words): Robertsville State Park is a public recreation area bordering the Meramec River in unincorporated Robertsville in Franklin County, Missouri. The state park covers 1,225 acres and includes a boat launch, campground, playground, picnic shelters, and hiking trails.
-
-**Why it matters** (19 words): The land was once owned by Edward James Roberts, who moved to the area at age 14 in 1831.
-
-## Rock Bridge Memorial State Park (`morockbridgememori`)
-
-**Story** (44 words): Rock Bridge Memorial State Park is a geological preserve and public recreation area located in Boone County, Missouri. Opened in 1967, the 2,273-acre state park is home to 12 caves and features karst landforms including sinkholes, an underground stream, and a natural rock bridge.
-
-**Why it matters** (18 words): The park is the only known home of Kenkia glandulosa, a flatworm commonly known as the pink planarian.
-
-## Route 66 State Park (`moroute66`)
-
-**Story** (48 words): Route 66 State Park is a public recreation area encompassing 424 acres on the Meramec River at the site of the former town of Times Beach, Missouri. Fields of wild grass and brush now grow where homes of evacuated residents formerly stood, and deserted streets line the park.
-
-**Why it matters** (33 words): In the U.S. state of Missouri, state parks are administered by the Division of State Parks of the Missouri Department of Natural Resources, which manages a total of 93 parks and historic sites.
-
-## Saint Francois State Park (`mosaintfrancois`)
-
-**Story** (53 words): St. Francois State Park is a public recreation area occupying 2,735 acres in Missouri, USA, five miles north of Bonne Terre in St. Francois County. It features a campground, trails for hiking and horseback riding, and fishing on the Big River. The 49-acre Coonville Creek Natural Area is found within the park's boundaries.
-
-**Why it matters** (27 words): The state park features fishing on the Big River and contains the Coonville Creek Natural Area, which is made up of Coonville Creek and its narrow valley.
-
-## Saint Joe State Park (`mosaintjoe`)
-
-**Story** (24 words): Saint Joe State Park is located in Missouri, USA. Species found in the park include the Lesser Yellow Lady's Slipper, Elk, and White-tailed deer.
-
-**Why it matters** (23 words): The park is administered by the Division of State Parks of the Missouri Department of Natural Resources within the U.S. state of Missouri.
-
-## Sam A. Baker State Park (`mosamabaker`)
-
-**Story** (50 words): Sam A. Baker State Park is a public recreation area encompassing 5,323 acres in the Saint Francois Mountains region of the Missouri Ozarks. Acquired in 1926, the state park is named for Missouri governor Sam Aaron Baker. It offers fishing, canoeing, swimming, camping, and trails for hiking and horseback riding.
-
-**Why it matters** (29 words): The park provides views of the 4,420-acre Mudlick Mountain Wild Area and the 1,370-acre Mudlick Natural Area. It also offers access to the St. Francis River and Big Creek.
 

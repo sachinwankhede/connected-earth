@@ -1,5 +1,77 @@
 # REVIEW-63.md
 
+## Chickasaw National Wildlife Refuge (`uschickasawnationalwildl`)
+
+**Story** (38 words): Chickasaw National Wildlife Refuge is a 25,006-acre National Wildlife Refuge located along the Mississippi River in West Tennessee. Established in 1985, the area is noted for a diversity of wildlife, notably white-tailed deer, wild turkey, beaver, and waterfowl.
+
+**Why it matters** (17 words): The refuge protects a diverse range of animals and habitats along the Mississippi River in West Tennessee.
+
+## Chimborazo Park (`uschimborazopark`)
+
+**Story** (54 words): Chimborazo Park is a park and historic land site in Richmond, Virginia, United States. Created in 1874, the park was the site of Chimborazo Hospital, one of the world's largest military hospitals. The site is now owned by the National Park Service and is used as a visitor center for Richmond National Battlefield Park.
+
+**Why it matters** (27 words): The site is owned by the National Park Service and serves as a visitor center for Richmond National Battlefield Park, helping preserve the history of the area.
+
+## Chiricahua National Monument (`uschiricahuanationalmonu`)
+
+**Story** (44 words): Chiricahua National Park is located in the Chiricahua Mountains of southeastern Arizona. Originally established as Chiricahua National Monument on April 18, 1924, it preserves extensive hoodoos, balancing rocks, and the Faraway Ranch. Just over 85% of the park is protected as the Chiricahua Wilderness.
+
+**Why it matters** (36 words): The park preserves the remains of an immense volcanic eruption that shook the region about 27 million years ago. It protects towering rock spires and balanced rocks while featuring ecosystems of meadows, forests, and rock formations.
+
+## C. J. Strike Wildlife Management Area (`uscjstrikewildlifemanage`)
+
+**Story** (25 words): C. J. Strike Wildlife Management Area is located in Idaho, USA. It provides a home for various animals including the pronghorn, mule deer, and coyote.
+
+**Why it matters** (21 words): The area supports diverse wildlife species such as the brown-belted bumble bee and mountain cottontail, which interact within the local ecosystem.
+
+## Coconino National Forest (`uscoconinonationalforest`)
+
+**Story** (54 words): The Coconino National Forest is a 1.856-million acre United States National Forest located in northern Arizona in the vicinity of Flagstaff. Originally established in 1898, the area was designated a U.S. National Forest on July 2, 1908. It contains diverse landscapes, including deserts, ponderosa pine forests, flatlands, mesas, alpine tundra, and ancient volcanic peaks.
+
+**Why it matters** (32 words): The forest contains all or parts of nine designated wilderness areas, including the Kachina Peaks Wilderness, and is located in the midst of the largest contiguous ponderosa pine forest in North America.
+
+## Colorado National Monument (`uscoloradonationalmonume`)
+
+**Story** (31 words): Colorado National Monument is a National Park Service unit near Grand Junction, Colorado, covering 20,500 acres. Sheer-walled canyons cut deep into sandstone and granite-gneiss-schist rock formations in this high desert area.
+
+**Why it matters** (24 words): The park sits on a large area of high desert in Western Colorado and hosts a wide range of wildlife, including desert bighorn sheep.
+
+## Columbia National Wildlife Refuge (`uscolumbianationalwildli`)
+
+**Story** (43 words): Columbia National Wildlife Refuge is a scenic mixture of rugged cliffs, canyons, lakes, and sagebrush grasslands located in central Washington. It lies in the middle of the Drumheller Channeled Scablands and features the most spectacularly eroded area of its size in the world.
+
+**Why it matters** (28 words): The park attracts large numbers of migrating and wintering mallard ducks, Canada geese, trumpeter swans and tundra swans due to its favorable mixture of lakes and irrigated croplands.
+
+## Comanche National Grassland (`uscomanchenationalgrassl`)
+
+**Story** (25 words): Comanche National Grassland is located in southeastern Colorado, United States, and covers 463,373 acres. Established in 1960, it contains prairie grasslands, canyons, and ancient petroglyphs.
+
+**Why it matters** (15 words): The area provides a habitat for wildlife such as pronghorn and the lesser prairie chicken.
+
+## Crab Orchard National Wildlife Refuge (`uscraborchardnationalwil`)
+
+**Story** (37 words): Crab Orchard National Wildlife Refuge covers 43,890 acres in southern Illinois, primarily in Williamson County. It centers on Crab Orchard Lake and includes hardwood forest, wetlands, and lakes. Wintering numbers of Canada geese can peak at 200,000.
+
+**Why it matters** (33 words): The refuge provides significant resting areas for migratory birds utilizing the Mississippi Flyway. Its primary wildlife management objective is to satisfy the food and resting needs of wintering Canada geese and other wildlife.
+
+## Craters of the Moon National Monument (`uscratersofthemoonnation`)
+
+**Story** (41 words): Craters of the Moon National Monument and Preserve is located in central Idaho in the USA. It features three major lava fields and about 400 square miles of sagebrush steppe grasslands. The area includes volcanic cones, lava tubes, and basaltic lava.
+
+**Why it matters** (32 words): The monument is part of the Snake River Plain volcanic province and the Lava Beds of Idaho. It belongs to a landscape where older lava fields support drought-resistant plants such as sagebrush.
+
+## Crescent Lake National Wildlife Refuge (`uscrescentlakenationalwi`)
+
+**Story** (33 words): Crescent Lake National Wildlife Refuge is located in the U.S. state of Nebraska and includes 45,818 acres. It contains the largest protected continuous sand dunes in the U.S. and a dozen small lakes.
+
+**Why it matters** (24 words): The refuge was protected in 1931 to ensure wetlands would continue to be protected, providing migratory bird species and other animals a safe haven.
+
+## Croatan National Forest (`uscroatannationalforest`)
+
+**Story** (49 words): The Croatan National Forest is located on the Atlantic coast of North Carolina and was established on July 29, 1936. It covers 159,885 acres of coastal land with pine forests, salt estuaries, bogs, and pocosins. The area is home to wildlife including black bears, bobcats, alligators, and carnivorous plants.
+
+**Why it matters** (36 words): The forest lies completely within the Middle Atlantic coastal forests ecoregion and provides vital habitats for the red-cockaded woodpecker. It also contains four officially designated wilderness areas that are part of the National Wilderness Preservation System.
+
 ## Crooked River National Grassland (`uscrookedrivernationalgr`)
 
 **Story** (42 words): Crooked River National Grassland is located in Jefferson County in the north-central part of the U.S. state of Oregon. It has a land area of 173,629 acres. It contains two National Wild and Scenic Rivers, the Deschutes River and the Crooked River.
@@ -17,76 +89,4 @@
 **Story** (40 words): Curlew National Grassland is a National Grassland located in Oneida and Power counties in the state of Idaho, USA. It has a land area of 47,790 acres, and the land used to make it was purchased between 1934 and 1942.
 
 **Why it matters** (28 words): The primary goal of the grassland was to improve soil and vegetation in the area. It is administered by the Forest Service together with the Caribou-Targhee National Forest.
-
-## Dale Bumpers White River National Wildlife Refuge (`usdalebumperswhiterivern`)
-
-**Story** (55 words): Dale Bumpers White River National Wildlife Refuge is a wildlife refuge located in Desha, Monroe, Phillips, and Arkansas counties in the U.S. state of Arkansas. Created in 1935, it encompasses 90 miles of the lower 100 miles of the White River and is home to four active bald eagle nests and a black bear population.
-
-**Why it matters** (32 words): The refuge lies within the Mississippi lowland forests ecoregion and has the largest concentration of wintering mallard ducks in the Mississippi Flyway. It is also classified as a Wetland of International Importance.
-
-## Delaware Water Gap National Recreation Area (`usdelawarewatergapnation`)
-
-**Story** (49 words): The Delaware Water Gap National Recreation Area is a 70,000-acre national recreation area administered by the National Park Service in northwest New Jersey and northeast Pennsylvania. It features the Delaware Water Gap, a mountain pass where the river cuts between Blue Mountain and Kittatinny Mountain, and includes numerous waterfalls.
-
-**Why it matters** (26 words): The park includes Worthington State Forest and a section of the long-distance Appalachian Trail, and preserves historical sites from early Dutch settlement and the Minisink region.
-
-## Desoto National Wildlife Refuge (`usdesotonationalwildlife`)
-
-**Story** (48 words): Desoto National Wildlife Refuge is located along the banks of the Missouri River in Iowa and Nebraska. Created in 1958, the 8,362-acre refuge preserves an area that would have been otherwise lost to cultivation. Today, the refuge is home to around 30 mammal species and many bird species.
-
-**Why it matters** (27 words): The refuge is a major stopover on the Central Flyway bird migration route, where the population of migratory birds increases substantially in the spring and fall months.
-
-## Devils Tower National Monument (`usdevilstowernationalmon`)
-
-**Story** (43 words): Devils Tower National Monument is located in northeastern Wyoming, USA, and covers an area of 1,347 acres. Established in 1906, it was the first United States national monument. The massive igneous rock formation rises above the Belle Fourche River in the Black Hills.
-
-**Why it matters** (28 words): The monument protects a unique geological feature surrounded by sedimentary rocks and forests that serve as a habitat for various plants and animals like mule deer and pronghorn.
-
-## Dinosaur National Monument (`usdinosaurnationalmonume`)
-
-**Story** (42 words): Dinosaur National Monument covers 210,844 acres in Colorado and Utah, encompassing the river canyons of the Green and Yampa. It was proclaimed a national monument in 1915 to protect its famous Dinosaur Quarry and contains over 800 paleontological sites with dinosaur fossils.
-
-**Why it matters** (27 words): The park preserves a wealth of natural history, including rock layers from the Jurassic Period containing ancient animal remains and sites used by the prehistoric Fremont culture.
-
-## Dixie National Forest (`usdixienationalforest`)
-
-**Story** (39 words): Dixie National Forest covers almost two million acres and stretches for about 170 miles across southern Utah. Established on September 25, 1905, it is the largest national forest in Utah and features high altitude forests, plateaus, and colorful canyons.
-
-**Why it matters** (30 words): It straddles the divide between the Great Basin and the Colorado River, providing habitats that range from sparse desert plants at lower elevations to aspen and conifers at higher elevations.
-
-## Don Edwards San Francisco Bay National Wildlife Refuge (`usdonedwardssanfrancisco`)
-
-**Story** (50 words): Don Edwards San Francisco Bay National Wildlife Refuge is located in California, USA, in the southern part of San Francisco Bay. Founded in 1974, it spans 30,000 acres of open bay, salt pond, salt marsh, mudflat, upland, and vernal pool habitats. It hosts over 280 species of birds each year.
-
-**Why it matters** (38 words): The refuge is located along the Pacific Flyway, where millions of shorebirds and waterfowl stop to refuel during migration. It also provides critical habitat to resident species like the endangered California clapper rail and salt marsh harvest mouse.
-
-## Ebey's Landing National Historical Reserve (`usebeyslandingnationalhi`)
-
-**Story** (47 words): Ebey's Landing National Historical Reserve is a rural historic district on Whidbey Island in the Puget Sound, Washington, United States. Authorized on November 10, 1978, it spans 209.06 acres of federally owned property. The reserve preserves historic farms still under cultivation in the prairies of Whidbey Island.
-
-**Why it matters** (35 words): The reserve is part of the National Park Service and includes the Admiralty Inlet Natural Area Preserve, Fort Casey State Park, Fort Ebey State Park, and a section of the Pacific Northwest National Scenic Trail.
-
-## Edwin B. Forsythe National Wildlife Refuge (`usedwinbforsythenational`)
-
-**Story** (37 words): The Edwin B. Forsythe National Wildlife Refuge is located in southern and south-central New Jersey along the Atlantic coast. Created in 1984, it protects more than 40,000 acres of southern New Jersey coastal habitats and tidal wetlands.
-
-**Why it matters** (24 words): The refuge is located along most active flight paths of the Atlantic Flyway and provides vital habitat for migratory water birds and beach-nesting birds.
-
-## Effigy Mounds National Monument (`useffigymoundsnationalmo`)
-
-**Story** (32 words): Effigy Mounds National Monument covers 2,526 acres in northeastern Iowa. It preserves more than 200 prehistoric mounds built by pre-Columbian Mound Builder cultures. Some of these effigy mounds are shaped like animals.
-
-**Why it matters** (28 words): The monument is located in the Driftless Area, a region that escaped glaciation during the last ice age. It is adjacent to several wildlife refuges and state forests.
-
-## El Malpais National Monument (`uselmalpaisnationalmonum`)
-
-**Story** (42 words): El Malpais National Monument is located in western New Mexico, in the Southwestern United States. It became a National Monument in 1987. The park features an extremely barren and dramatic volcanic field with lava flows, cinder cones, lava tubes, and ice caves.
-
-**Why it matters** (36 words): The lava flows and associated lava-tubes provide a unique and critical roosting habitat for bats. These underground structures offer stable temperatures, protection, and proximity to limited water resources, making them essential hibernacula for diverse bat species.
-
-## Finger Lakes National Forest (`usfingerlakesnationalfor`)
-
-**Story** (37 words): The Finger Lakes National Forest is the only National Forest in New York and encompasses 16,259 acres of Seneca and Schuyler counties. It has over 30 miles of interconnecting trails that traverse gorges, ravines, pastures, and woodlands.
-
-**Why it matters** (20 words): It is an administrative unit of the Green Mountain National Forest and includes the preservation of historic and archaeological sites.
 

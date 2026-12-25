@@ -1,0 +1,22 @@
+{
+ "story": "Established in 1933, Blackwater National Wildlife Refuge is located on Maryland's Eastern Shore in Dorchester County. It covers over 28,000 acres of wetlands, open fields, and mixed evergreen and deciduous forests, and is fed by the Blackwater River and the Little Blackwater River.",
+ "matters": "The refuge serves as a waterfowl sanctuary for birds migrating along the Atlantic Flyway and hosts the largest breeding population of bald eagles on the East Coast north of Florida.",
+ "article": "Blackwater National Wildlife Refuge",
+ "id": "mdblackwaternation",
+ "name": "Blackwater National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4452,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 4558,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4452
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T08:14:07+00:00"
+}

@@ -1,0 +1,22 @@
+{
+ "story": "Wood-Tikchik State Park is a state park in the U.S. state of Alaska north of Dillingham. Covering over 1,600,000 acres, it is the largest state park in the nation and is deliberately mostly undeveloped wilderness.",
+ "matters": "A primary reason for the park exists is to preserve salmon spawning areas, as all five major salmon species breed here. It is also considered a critical habitat for a variety of wildlife.",
+ "article": "Wood-Tikchik State Park",
+ "id": "akwoodtikchik",
+ "name": "Wood-Tikchik State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2542,
+  "candidatesTokenCount": 107,
+  "totalTokenCount": 2649,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2542
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T08:12:45+00:00"
+}

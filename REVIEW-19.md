@@ -1,5 +1,23 @@
 # REVIEW-19.md
 
+## Massacre Rocks State Park (`idmassacrerocks`)
+
+**Story** (38 words): Massacre Rocks State Park is located along the Snake River and Rock Creek in Idaho, United States. The park features boulders deposited approximately 14,500 years ago during the Bonneville Flood. It is home to wildlife including the coyote.
+
+**Why it matters** (19 words): The park provides a habitat for residential mammals and various birds, and features remnants of the original Oregon Trail.
+
+## Old Mission State Park (`idoldmission`)
+
+**Story** (49 words): Old Mission State Park is located in Idaho, USA, in the western United States. Built in 1850 through 1853, the park preserves the Mission of the Sacred Heart, which is the oldest standing building in Idaho. The surrounding property contains two cemeteries, a nature trail, and a visitors center.
+
+**Why it matters** (28 words): The park preserves a National Historic Landmark in Idaho. The surrounding property features a nature trail that connects visitors to the heritage and natural setting of the area.
+
+## Ponderosa State Park (`idponderosa`)
+
+**Story** (31 words): Ponderosa State Park is a public recreation area occupying a peninsula in Payette Lake in Idaho, United States. The park covers 1,515 acres and includes a second unit called North Beach.
+
+**Why it matters** (20 words): The park provides a home for wildlife watching and is also the location of the University of Idaho Field Campus.
+
 ## Priest Lake State Park (`idpriestlake`)
 
 **Story** (48 words): Priest Lake State Park is a public recreation area in Bonner County, Idaho, United States. It covers 755 acres in the Selkirk Mountains about 30 miles from the Canada–United States border. The state park consists of three units near the southern, eastern and northern shores of Priest Lake.
@@ -71,22 +89,4 @@
 **Story** (36 words): Delabar State Park is an Illinois state park on 89 acres in Henderson County, United States. Opened in 1960, the park was named after two brothers, Roy and Jack Delabar, who donated the site in 1959.
 
 **Why it matters** (17 words): The site was donated by two brothers, Roy and Jack Delabar, in 1959 to establish the park.
-
-## Edward R. Madigan State Fish and Wildlife Area (`iledwardrmadigan`)
-
-**Story** (49 words): The Edward R. Madigan State Fish and Wildlife Area is a 974-acre conservation area located in the U.S. state of Illinois, south of Lincoln. Founded in 1971 as Railsplitter State Park, it was renamed in 1995. A herd of 100 to 150 deer graze the trees and brush here.
-
-**Why it matters** (30 words): The conservation area is a principal pheasant hatchery for the Illinois Department of Natural Resources, producing 80,000 to 100,000 hatchlings annually, and contains one of Illinois's largest American sycamore trees.
-
-## Fox Ridge State Park (`ilfoxridge`)
-
-**Story** (32 words): Fox Ridge State Park is an Illinois state park covering 2,064 acres in Coles County, Illinois, United States. The State of Illinois took over ownership of the park sometime in the 1930s.
-
-**Why it matters** (17 words): Wildlife recorded near the park includes animals such as the white-tailed deer, raccoon, and eastern gray squirrel.
-
-## Frank Holten State Recreation Area (`ilfrankholten`)
-
-**Story** (43 words): Frank Holten State Recreation Area is an urban Illinois state park covering 1,080 acres in unincorporated Centreville Township, United States. It contains two lakes, Whispering Willow Lake and Grand Marais Lake, totaling more than 200 acres of water and 5 miles of shoreline.
-
-**Why it matters** (18 words): The park preserves the historic name Grand Marais, which translates from French as large swamp or great marsh.
 

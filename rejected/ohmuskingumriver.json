@@ -1,0 +1,23 @@
+{
+ "story": "The Muskingum River State Park or the Muskingum River Parkway is a 112-mile-long state park in Ohio. It spans across Coshocton, Morgan, Muskingum, and Washington counties.",
+ "matters": "Wildlife such as the Coyote, Raccoon, and Ruffed Grouse live in the area, with Coyotes preying on animals like the Raccoon and Eastern cottontail.",
+ "article": "Muskingum River State Park",
+ "id": "ohmuskingumriver",
+ "name": "Muskingum River State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3410,
+  "candidatesTokenCount": 98,
+  "totalTokenCount": 3508,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3410
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T08:15:30+00:00",
+ "rejected": "names not in the research text: Coyotes"
+}

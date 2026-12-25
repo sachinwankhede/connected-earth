@@ -1,0 +1,23 @@
+{
+ "story": "Chickasaw State Park is a state park located in Alabama, USA. It covers 520 acres and was developed in the 1930s by the Civilian Conservation Corps.",
+ "matters": "The state park is a stop on the Alabama Black Belt Birding Trail.",
+ "article": "Chickasaw State Park",
+ "id": "alchickasaw",
+ "name": "Chickasaw State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1338,
+  "candidatesTokenCount": 70,
+  "totalTokenCount": 1408,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1338
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T08:13:01+00:00",
+ "rejected": "matters has 65 characters (the place check needs 80 to 520)"
+}

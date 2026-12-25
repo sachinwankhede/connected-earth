@@ -1,5 +1,23 @@
 # REVIEW-08.md
 
+## Chatfield State Park (`cochatfield`)
+
+**Story** (41 words): Chatfield State Park is located in Douglas and Jefferson counties of Colorado, United States. The park centers on Chatfield Reservoir, which has a 1,423 acre surface area lake. Over three hundred bird species and a variety of mammals roam the park.
+
+**Why it matters** (35 words): The park hosts over three hundred bird species, both migrant and resident, that frequent the area. The Audubon Society of Greater Denver operates a nature education center here with an emphasis on children and families.
+
+## Cherry Creek State Park (`cocherrycreek`)
+
+**Story** (26 words): Cherry Creek State Park is located in Colorado, United States. It consists of a natural prairie and wetland environment with an 880-acre reservoir at its center.
+
+**Why it matters** (14 words): More than 40 mammal species roam through the park, including white-tailed deer and coyote.
+
+## Eleven Mile State Park (`coelevenmile`)
+
+**Story** (44 words): Eleven Mile State Park is located in Park County, Colorado, USA, and was established in 1970. The 7,662-acre park surrounds the Eleven Mile Canyon Reservoir and features trails for hikers and bicyclists. Animals such as coyotes and pronghorn can be seen in the park.
+
+**Why it matters** (29 words): The park and reservoir are located within the South Park National Heritage Area and impound the South Platte River. The reservoir is famous for its thriving Kokanee salmon population.
+
 ## Elkhead State Park (`coelkhead`)
 
 **Story** (40 words): Elkhead State Park is located in Moffat and Routt counties in northwest Colorado, near Craig. Constructed in 1974, the park surrounds and includes the 900 surface acre Elkhead Reservoir, which dams Elkhead Creek draining the Elkhead Mountains to the north.
@@ -71,22 +89,4 @@
 **Story** (34 words): State Forest State Park is located in Jackson and Larimer counties in Colorado, USA. Established in 1970 in the Medicine Bow Range, the 70,838-acre park features wildlife such as moose, elk, and bighorn sheep.
 
 **Why it matters** (18 words): North Park is considered the moose viewing capital of Colorado, with over 600 moose to be observed year-round.
-
-## Staunton State Park (`costaunton`)
-
-**Story** (41 words): Staunton State Park features dramatic rock outcroppings, several streams and a waterfall in Colorado, USA. Opened on May 18, 2013, the 3,908-acre park was created out of a gift by Frances H. Staunton to be preserved as a natural wilderness-type park.
-
-**Why it matters** (23 words): The park preserves Colorado's beautiful mountain forest and meadow region for public benefit and is listed on the National Register of Historic Places.
-
-## Trinidad Lake State Park (`cotrinidadlake`)
-
-**Story** (37 words): Trinidad Lake State Park is a state park located in Colorado, USA, protecting Trinidad Lake, a dammed reservoir. The park features hiking trails, camping and boating opportunities, and historical attractions such as coal mining ruins at Cokedale.
-
-**Why it matters** (28 words): A portion of the mountain route of the Santa Fe Trail runs through the park, and an exposure of the Cretaceous–Paleogene boundary is visible in the southern part.
-
-## Vega State Park (`covega`)
-
-**Story** (44 words): Vega State Park is an 1,823-acre Colorado state park located in Mesa County. Established in 1967, it features Vega Reservoir and is situated at the northeast edge of Grand Mesa National Forest in Western Colorado. The park supports mule deer, elk, marmots, and trout.
-
-**Why it matters** (34 words): The park sits on the northeastern edge of Grand Mesa and provides a wetland and lake habitat that supports numerous species of trout, birds, and mammals. Uphill areas include aspen forests and mountain shrublands.
 

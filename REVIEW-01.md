@@ -36,11 +36,23 @@
 
 **Why it matters** (17 words): The park shelters various native species in Alaska, USA, including the bald eagle and the humpback whale.
 
+## Shuyak Island State Park (`akshuyakisland`)
+
+**Story** (34 words): Shuyak Island State Park is an approximately 47,000 acre Alaska state park on most of Shuyak Island in the Kodiak Archipelago. The park includes a coastal forest of Sitka spruce, coastline, beaches, and waterways.
+
+**Why it matters** (16 words): The park contains four cabins for recreational use and is only accessible via air or water.
+
 ## Totem Bight State Historical Park (`aktotembightstateh`)
 
 **Story** (48 words): Totem Bight State Historical Park is a 33-acre state park located north of Ketchikan in the U.S. state of Alaska. It is a forest on the former site of a traditional Native campground and contains a collection of totem poles and a replica of a traditional chieftain's house.
 
 **Why it matters** (39 words): The historic site comprises 8.5 acres of the park and was added to the National Register of Historic Places on October 27, 1970. The Civilian Conservation Corps project placed 15 totem poles, most of them replicas of 19th-century poles.
+
+## Wood-Tikchik State Park (`akwoodtikchik`)
+
+**Story** (35 words): Wood-Tikchik State Park is a state park in the U.S. state of Alaska north of Dillingham. Covering over 1,600,000 acres, it is the largest state park in the nation and is deliberately mostly undeveloped wilderness.
+
+**Why it matters** (33 words): A primary reason for the park exists is to preserve salmon spawning areas, as all five major salmon species breed here. It is also considered a critical habitat for a variety of wildlife.
 
 ## Battleship Memorial Park (`albattleshipmemori`)
 
@@ -77,16 +89,4 @@
 **Story** (44 words): Cheaha State Park is a forest located in Alabama, USA, spanning 2,799 acres in Clay and Cleburne counties. It is Alabama's oldest continuously operating state park and includes Cheaha Mountain, the highest point in the state. The park opened to the public in 1933.
 
 **Why it matters** (29 words): The park adjoins Talladega National Forest and features the Cheaha Trailhead of the Pinhoti Trail system, which weaves through the Talladega National Forest and connects to the Appalachian Trail.
-
-## Chewacla State Park (`alchewacla`)
-
-**Story** (37 words): Chewacla State Park is a public recreation area occupying 696 acres below Interstate 85 on the far south side of Auburn, Alabama. The central feature is Lake Chewacla, which provides opportunities for fishing, swimming, and non-motorized boating.
-
-**Why it matters** (23 words): The park features a system of trails for hiking and for mountain biking that was designated as a National Recreation Trail in 2011.
-
-## DeSoto State Park (`aldesoto`)
-
-**Story** (38 words): DeSoto State Park is a forest area located in Alabama, USA, covering 3,502 acres of forest, rivers, waterfalls, and mountain terrain on Lookout Mountain. Established in 1935, it features the 104-foot-tall DeSoto Falls and borders the Little River.
-
-**Why it matters** (16 words): The park borders the Little River, which flows into the nearby Little River Canyon National Preserve.
 

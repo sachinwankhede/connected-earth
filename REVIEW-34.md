@@ -1,5 +1,41 @@
 # REVIEW-34.md
 
+## Clarence Cannon National Wildlife Refuge (`moclarencecannon`)
+
+**Story** (28 words): Clarence Cannon National Wildlife Refuge is located in the floodplain of the Mississippi River, adjacent to Pool No. 25 in Pike County, Missouri. The area covers 3,750 acres.
+
+**Why it matters** (29 words): The refuge's diversity of habitats supports waterfowl, wading birds, shorebirds, and songbirds. Although it is protected by a levee, the refuge provides flood storage in periods of high water.
+
+## Crowder State Park (`mocrowder`)
+
+**Story** (34 words): Crowder State Park is a public recreation area of 1,912 acres located in Missouri, USA, near Trenton in Grundy County. It surrounds 18-acre Crowder Lake and is named after Maj. General Enoch H. Crowder.
+
+**Why it matters** (29 words): The area is administered by the Division of State Parks of the Missouri Department of Natural Resources as part of a system managing parks and historic sites across Missouri.
+
+## Cuivre River State Park (`mocuivreriver`)
+
+**Story** (52 words): Cuivre River State Park covers more than 6,400 acres northeast of the city of Troy in the Lincoln Hills region of northeastern Missouri, United States. Its rugged landscapes range from native grasslands and savannas to limestone bluffs overlooking forested hills. The park began as a federal recreation demonstration area in the 1930s.
+
+**Why it matters** (32 words): It encompasses the Lincoln Hills Natural Area and two designated wild areas named Big Sugar Creek and Northwoods. The park offers an extensive system of hiking trails plus swimming and camping facilities.
+
+## Current River State Park (`mocurrentriver`)
+
+**Story** (38 words): Current River State Park is a public recreation area occupying 839 acres along the Current River in Shannon County, Missouri. The park consists of land and buildings originally developed as the Alton Club in the 1930s and 1940s.
+
+**Why it matters** (18 words): Rustic buildings associated with the Alton Club were added to the National Register of Historic Places in 2005.
+
+## Edward "Ted" and Pat Jones-Confluence Point State Park (`moedwardtedandp`)
+
+**Story** (46 words): Edward "Ted" and Pat Jones-Confluence Point State Park encompasses 1,121 acres of shoreline and bottomland on the north side of the Missouri River at its confluence with the Mississippi River in St. Charles County, Missouri. The public recreation area offers short trails, interpretive kiosks, and birdwatching.
+
+**Why it matters** (40 words): The state park is managed by the Missouri Department of Natural Resources, which plans to restore a natural floodplain reminiscent of what Lewis and Clark might have seen along the lower Missouri River. It is part of the Mississippi Greenway.
+
+## Elephant Rocks State Park (`moelephantrocks`)
+
+**Story** (46 words): Elephant Rocks State Park is a geologic reserve in the Saint Francois Mountains in the U.S. state of Missouri. It features large granite boulders formed 1.4 billion years ago that resemble a train of pink circus elephants. The land was donated to the state in 1967.
+
+**Why it matters** (24 words): The park preserves a unique outcropping of Precambrian granite and includes an abandoned quarry. It is managed by the Missouri Department of Natural Resources.
+
 ## Finger Lakes State Park (`mofingerlakes`)
 
 **Story** (59 words): Finger Lakes State Park is an unusual public recreation area in Boone County near the city of Columbia, Missouri, because the site was reclaimed after having been strip mined for coal. It consists of 1,138 acres and is adjacent to the Rocky Fork Lakes Conservation Area. The park features many hills and gullies crossed by trails for off-road vehicles.
@@ -53,40 +89,4 @@
 **Story** (35 words): Johnson's Shut-Ins State Park covers 9,432 acres on the East Fork Black River in Reynolds County, Missouri. The state park features shut-ins where the river cascades over smooth-worn igneous rock, creating a natural water park.
 
 **Why it matters** (32 words): The park is jointly administered with adjoining Taum Sauk Mountain State Park. Together, the two parks cover more than sixteen thousand acres in the St. Francois Mountains region of the Missouri Ozarks.
-
-## Knob Noster State Park (`moknobnoster`)
-
-**Story** (35 words): Pin Oak Slough Natural Area is a 4-acre section in Knob Noster State Park in the United States. It is a wet-mesic forest and shrub swamp located in a former oxbow slough of Clearfork Creek.
-
-**Why it matters** (25 words): The rare pale green orchid can be found in the natural area, which also features pin oak, swamp white oak, bur oak, and silver maple.
-
-## Lake of The Ozarks State Park (`molakeoftheozarks`)
-
-**Story** (40 words): Lake of The Ozarks State Park is the largest state park in Missouri, USA. It features 85 miles of shoreline on the Grand Glaize Arm of the Lake of the Ozarks, along with swimming beaches, trails, and the Ozark Caverns.
-
-**Why it matters** (25 words): The park was established in 1934 to convert sub-marginal farm lands to recreational purposes as part of a national project by the National Park Service.
-
-## Lake Wappappello State Park (`molakewappappello`)
-
-**Story** (30 words): Lake Wappapello State Park is a public recreation area covering 1,854 acres bordering Lake Wappapello in Wayne County, Missouri. The state began leasing land for the state park in 1956.
-
-**Why it matters** (21 words): The park provides swimming, fishing, and boating on the lake, alongside two campgrounds and trails for hikers, bikers, backpackers, and equestrians.
-
-## Lewis and Clark State Park (`molewisandclark`)
-
-**Story** (23 words): Lewis and Clark State Park is located in Missouri, USA. It is part of the state parks and state historic sites in Missouri.
-
-**Why it matters** (20 words): The parks system in Missouri is administered by the Division of State Parks of the Missouri Department of Natural Resources.
-
-## Long Branch State Park (`molongbranch`)
-
-**Story** (53 words): Long Branch State Park occupies 1,828 acres adjacent to the Long Branch Reservoir in Macon County, Missouri. Created in 1983, the public recreation area consists of three units located some two miles west of Macon. The large public acreage surrounding the lake provides opportunities for viewing white-tailed deer, wild turkey, and migratory waterfowl.
-
-**Why it matters** (19 words): The park provides opportunities for viewing white-tailed deer, wild turkey, and migratory waterfowl in the U.S. state of Missouri.
-
-## Meramec State Park (`momeramec`)
-
-**Story** (37 words): Meramec State Park is a public recreation area located near Sullivan, Missouri, along the Meramec River. Acquired by the state in 1927, the park features diverse ecosystems such as hardwood forests and glades, alongside over 40 caves.
-
-**Why it matters** (33 words): The park borders the Meramec Conservation Area. It was once threatened by a dam project that would have permanently flooded much of the area and imperiled many species, including the endangered Indiana bat.
 

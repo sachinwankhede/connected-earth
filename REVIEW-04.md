@@ -1,5 +1,17 @@
 # REVIEW-04.md
 
+## Mount Nebo State Park (`armountnebo`)
+
+**Story** (48 words): Mount Nebo State Park is located near Dardanelle, Arkansas. Developed as a resort area in the late 19th century, it became a state park in 1928 with early development spearheaded by the Civilian Conservation Corps. It offers views of Lake Dardanelle, the Arkansas River, and surrounding mountain ridges.
+
+**Why it matters** (24 words): Rainwater percolating down through the soil builds up in underlying pockets on the mountain bench, resulting in numerous springs found on the Bench Trail.
+
+## Old Davidsonville State Park (`arolddavidsonville`)
+
+**Story** (38 words): Davidsonville Historic State Park is a 163-acre Arkansas state park in Randolph County, United States. Situated on a border between The Ozarks and the Arkansas Delta, the park preserves the remains of the abandoned frontier town of Davidsonville.
+
+**Why it matters** (29 words): The park preserves the remains of the abandoned frontier town of Davidsonville, which was founded in 1815 and served as an important river port town on the Black River.
+
 ## Petit Jean State Park (`arpetitjean`)
 
 **Story** (49 words): Petit Jean State Park is a 3,471-acre park located in Conway County, Arkansas, on top of Petit Jean Mountain next to the Arkansas River. The park features a deep forested canyon with a 95-foot waterfall created by Cedar Creek, alongside historic log and stone structures built during the 1930s.
@@ -36,6 +48,12 @@
 
 **Why it matters** (18 words): It is located in Arkansas, USA, and serves as a public recreation area featuring campgrounds and hiking trails.
 
+## Woolly Hollow State Park (`arwoolyhollow`)
+
+**Story** (55 words): Woolly Hollow State Park is a 370-acre Arkansas state park in Faulkner County, near Greenbrier, Arkansas in the United States. The park was built and is based on a dam lake, Bennett Lake, built beginning in 1933. Originally, the land was a homestead by the Woolly family, and a restored cabin is on the property.
+
+**Why it matters** (20 words): The area was used by Dr. Hugh Bennett for soil studies in the 1930s and was used for watershed research.
+
 ## Cattail Cove State Park (`azcattailcove`)
 
 **Story** (32 words): Cattail Cove State Park is a state park of Arizona, United States, on the shore of Lake Havasu. The park is located on Arizona State Route 95 in far southern Mohave County.
@@ -71,22 +89,4 @@
 **Story** (34 words): Kartchner Caverns State Park in Arizona, United States, features a show cave with passages filled with spectacular speleothems growing for 50,000 years or longer. Discovered in 1974, the caverns are carved out of limestone.
 
 **Why it matters** (18 words): The Big Room serves as a nursery roost for cave bats during the summer months, protecting these animals.
-
-## Lake Havasu State Park (`azlakehavasu`)
-
-**Story** (32 words): Lake Havasu State Park is a public recreation area located on Lake Havasu in Mohave County, Arizona, United States. The state park provides outdoor recreation opportunities such as camping, boating, and fishing.
-
-**Why it matters** (16 words): The Arroyo-Camino Interpretive Garden displays local desert flora, while Windsor Beach includes picnic tables and grills.
-
-## Lyman Lake State Park (`azlymanlake`)
-
-**Story** (42 words): Lyman Lake State Park is located in Arizona, USA. It was officially dedicated on July 1, 1961, making it Arizona's first recreational State Park. The park contains Lyman Reservoir, which is the largest lake in the region and consists of 1,400 acres.
-
-**Why it matters** (27 words): The park is fed by run-offs from Mount Baldy and Escudilla Mountain. The warm water reservoir contains largemouth bass, channel catfish, crappie, carp and a few walleye.
-
-## McFarland State Historic Park (`azmcfarlandstatehi`)
-
-**Story** (33 words): McFarland State Historic Park is located in downtown Florence, Arizona. The park consists of a preserved courthouse and other buildings dating to the Arizona Territory period, with the original structure built in 1878.
-
-**Why it matters** (21 words): It commemorates Ernest McFarland, who was successively a US Senator, Governor of Arizona, and Chief Justice of the Arizona Supreme Court.
 

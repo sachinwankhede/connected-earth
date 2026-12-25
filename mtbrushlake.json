@@ -1,0 +1,22 @@
+{
+ "story": "Brush Lake State Park is located in Montana, USA. It surrounds three sides of a 280-acre, sixty-foot-deep lake with clear, spring-fed waters that became a popular gathering place in the early years of the twentieth century.",
+ "matters": "The park surrounds a highly alkaline lake whose high mineral content makes it inhospitable to fish life.",
+ "article": "Brush Lake State Park",
+ "id": "mtbrushlake",
+ "name": "Brush Lake State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2055,
+  "candidatesTokenCount": 88,
+  "totalTokenCount": 2143,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2055
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T08:14:57+00:00"
+}

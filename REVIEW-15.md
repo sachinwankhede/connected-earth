@@ -1,5 +1,23 @@
 # REVIEW-15.md
 
+## Ahupuaʻa O Kahana State Park (`hiahupuaaokahana`)
+
+**Story** (46 words): Ahupuaʻa O Kahana State Park is located on the windward side of Oʻahu between Kaʻaʻawa and Punaluʻu in the state of Hawaii, stretching from the sea to the tip of Puʻu Pauao at 2670 feet. It is Hawaii's only public ahupuaʻa and features a tropical climate.
+
+**Why it matters** (31 words): The park supports a wide variety of birds and fish, including endangered species such as the Hawaiian coot and Hawaiian gallinule. Its main purpose is to embrace and teach Hawaiian culture.
+
+## ʻAkaka Falls State Park (`hiakakafalls`)
+
+**Story** (39 words): Akaka Falls State Park is a state park on Hawaiʻi Island, in the U.S. state of Hawaii, located about 11 miles north of Hilo. It includes its namesake Akaka Falls, which is a 442-foot tall waterfall on Kolekole Stream.
+
+**Why it matters** (30 words): The park is home to the ʻoʻopu ʻalamoʻo, which is an endemic Hawaiian species of goby fish that spawns in the stream above the waterfall, but matures in the sea.
+
+## Ha'ena State Park (`hihaena`)
+
+**Story** (41 words): Ha'ena State Park is a state park on the north shore of the Hawaiian island of Kauaʻi. Covering 230 acres, it provides access to beaches, trails, and ancient Hawaiian sites including sea caves estimated to be more than 4,000 years old.
+
+**Why it matters** (27 words): The park is an environmentally, culturally, or historically unique destination management example for state parks. It connects to Nā Pali Coast State Park via the Kalalau Trail.
+
 ## Heeia Kea Valley Nature Park (undevel) (`hiheeiakeavalleyna`)
 
 **Story** (12 words): Heeia Kea Valley Nature Park is a forest located in Hawaii, USA.
@@ -71,22 +89,4 @@
 **Story** (39 words): Polihale State Park is a remote wild beach on the western side of the Hawaiian island of Kauaʻi. It is the most western publicly accessible area in Hawaii. A sea lettuce called pahapaha grows in the waters near Polihale.
 
 **Why it matters** (24 words): A wreath made from pahapaha from Polihale can fade and dry out, but when soaked in water, it will revive to its original freshness.
-
-## Sacred Falls State Park (`hisacredfalls`)
-
-**Story** (34 words): Sacred Falls State Park is located in Hauʻula on the North Shore of the Hawaiian island of Oʻahu. Traditionally named Kaliuwaʻa, the closed state park encompasses Kaluanui gulch and the waterfalls at its end.
-
-**Why it matters** (29 words): The park is associated with much Hawaiian lore, including the story of the demigod Kamapuaʻa. The steep and narrow canyon environment and weathered volcanic rock create long-term landslide hazards.
-
-## Sand Island State Recreation Area (`hisandisland`)
-
-**Story** (30 words): Sand Island State Recreation Area is a small island located in Honolulu, Hawaii, USA. The land area of the island is 203.78 ha, lying at the entrance to Honolulu Harbor.
-
-**Why it matters** (23 words): The island features lakes and wetlands and is home to a state recreation area alongside a U.S. Coast Guard base and industrial facilities.
-
-## Waahila Ridge State Recreation Area (`hiwaahilaridge`)
-
-**Story** (29 words): Waahila Ridge State Recreation Area is a forest located in Hawaii, USA. It is home to various species such as the strawberry guava, zebra dove, and western honey bee.
-
-**Why it matters** (21 words): The area supports diverse interactions among species, including the zebra dove eating strawberry guava and the western honey bee visiting plants.
 

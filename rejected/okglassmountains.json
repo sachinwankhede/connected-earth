@@ -1,0 +1,23 @@
+{
+ "story": "Gloss Mountain State Park is located in Major County, Oklahoma, near the city of Fairview, Oklahoma, in the United States. Spanning 640 acres along U.S. Highway 412, it is a recreational-educational park featuring land geography, geological formations, Selenite gypsum, scenery, and wildlife.",
+ "matters": "Points of interest in the park include geological formations, Selenite gypsum, scenery, and wildlife such as white-tailed deer and turkey vultures.",
+ "article": "Gloss Mountain State Park",
+ "id": "okglassmountains",
+ "name": "Gloss Mountain State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1811,
+  "candidatesTokenCount": 110,
+  "totalTokenCount": 1921,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1811
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T08:16:17+00:00",
+ "rejected": "names not in the research text: States, United"
+}

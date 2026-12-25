@@ -1,5 +1,41 @@
 # REVIEW-32.md
 
+## Bear Head Lake State Park (`mnbearheadlake`)
+
+**Story** (47 words): Bear Head Lake State Park is a state park of Minnesota, United States, established in 1961 in Saint Louis County. It covers about 5,540 acres and entirely surrounds Bear Head Lake and three other fishing lakes, providing ready access to outdoor recreation in the Boundary Waters region.
+
+**Why it matters** (31 words): Surrounded by lightly populated forestland, the park supports a fuller range of species than many parks ringed by human development, including large mammals such as moose, black bears, and timber wolves.
+
+## Cascade River State Park (`mncascaderiver`)
+
+**Story** (46 words): Cascade River State Park is a state park located near the northeastern tip of Minnesota, US. It sits in a rocky and rugged location where the Cascade River descends to meet Lake Superior, and it features many different types of wildlife including various birds and mammals.
+
+**Why it matters** (27 words): The site is connected to the Superior Hiking Trail and was originally named Cascade River State Wayside before being listed on the National Register of Historic Places.
+
+## Crow Wing State Park (`mncrowwing`)
+
+**Story** (47 words): Crow Wing State Park is a state park of Minnesota, United States, located at the confluence of the Mississippi and Crow Wing Rivers. Authorized in 1959, the area lies on an outwash plain and features oak forest, red, white, and jack pine, aspen, prairie, and wetland openings.
+
+**Why it matters** (30 words): The park is home to wildlife species such as coyote, white-tailed deer, eagle, beaver, hawk, muskrat, waterfowl, fox, and various songbirds. It also interprets the site of Old Crow Wing.
+
+## Forestville Mystery Cave State Park (`mnforestvillemyste`)
+
+**Story** (45 words): Forestville Mystery Cave State Park is a state park in Minnesota. It occupies approximately 3,170 acres and contains Mystery Cave, which has over 13 miles of passages in two rock layers. The park also contains a range of wildlife and the restored village of Forestville.
+
+**Why it matters** (40 words): The park is in the Driftless Area, which is noted for its karst topography including sinkholes and caves. It provides habitat for a range of wildlife from relatively rare species such as glacial snails and timber rattlesnakes to common species.
+
+## Fort Snelling State Park (`mnfortsnelling`)
+
+**Story** (53 words): Fort Snelling State Park is a state park in Minnesota, USA, located at the confluence of the Mississippi and Minnesota rivers. Opened in 1962, the bulk of the park preserves the bottomland forest, rivers, and backwater lakes below the river bluffs. Abundant wildlife includes white-tailed deer, fox, woodchuck, badger, skunk, turkey, and coyote.
+
+**Why it matters** (40 words): Both the state park and historic fort structure are part of the Mississippi National River and Recreation Area, a National Park Service site. Trails connect the park to the Minnesota Valley National Wildlife Refuge, Minnehaha Park, and regional trail systems.
+
+## Frontenac State Park (`mnfrontenac`)
+
+**Story** (41 words): Frontenac State Park is a state park of Minnesota, United States, on the Mississippi River. The centerpiece of the park is a steep limestone bluff overlooking Lake Pepin. The park is notable both for its history and for its birdwatching opportunities.
+
+**Why it matters** (21 words): The park is located on the Mississippi Flyway and has been known for birdwatching since 1900, with 260 bird species sighted.
+
 ## George H. Crosby Manitou State Park (`mngeorgehcrosbyman`)
 
 **Story** (38 words): George H. Crosby Manitou State Park is located in Minnesota, US. It covers 3,320 acres of land donated by George H. Crosby in 1955. The park is situated on the Manitou River and was intentionally left largely undeveloped.
@@ -53,40 +89,4 @@
 **Story** (41 words): Maplewood State Park is a state park in Minnesota, United States, located in Otter Tail County in the Leaf Mountains. Established in 1965, the park encompasses 9,250 acres and is known for its hardwood trees providing a display of fall colors.
 
 **Why it matters** (20 words): The state park preserves a pre-contact habitation site occupied in two different periods within a forest and prairie transition zone.
-
-## Mille Lacs Kathio State Park (`mnmillelacskathio`)
-
-**Story** (30 words): Mille Lacs Kathio State Park is a Minnesota state park on Mille Lacs Lake. The park preserves habitation sites and mound groups that document Dakota Indian culture and Ojibwe-Dakota relationships.
-
-**Why it matters** (18 words): The park contains 19 identified archaeological sites, making it one of the most significant archaeological collections in Minnesota.
-
-## Savanna Portage State Park (`mnsavannaportage`)
-
-**Story** (38 words): Savanna Portage State Park is located in Minnesota, USA, and was established in 1961. The park spans 14,000 acres or 15,818 acres and preserves the historic Savanna Portage trail. It features peat bogs, marshes, lakes, and rolling hills.
-
-**Why it matters** (36 words): The park preserves a historic 6-mile canoe portage used for centuries by Native Americans, explorers, and fur traders to connect the Mississippi River and Lake Superior watersheds. Its wetlands and forests shelter land animals and birds.
-
-## Scenic State Park (`mnscenic`)
-
-**Story** (41 words): Scenic State Park is a Minnesota state park near Bigfork in Itasca County. Established in 1921, it encompasses 3,936 acres of virgin pine forests that surround Sandwick Lake and Coon Lake. The Ojibwe tribe had previously used the area for hunting.
-
-**Why it matters** (24 words): The park surrounds Sandwick Lake and Coon Lake, and also includes portions of Lake of the Isles, Tell Lake, Cedar Lake, and Pine Lake.
-
-## Sibley State Park (`mnsibley`)
-
-**Story** (33 words): Sibley State Park is a Minnesota state park near New London on the shores of Andrew Lake. Stone structures in the park were constructed between 1935 and 1938 by the Civilian Conservation Corps.
-
-**Why it matters** (27 words): The park is home to mammalian species including white-tailed deer, red and gray foxes, coyote, raccoon, chipmunk, red and gray squirrels, mink, striped skunk, badger, and woodchuck.
-
-## Split Rock Lighthouse State Park (`mnsplitrocklightho`)
-
-**Story** (33 words): Split Rock Lighthouse State Park is a state park of Minnesota on the North Shore of Lake Superior. It is 2,200-acre and best known for the picturesque Split Rock Lighthouse built in 1910.
-
-**Why it matters** (22 words): The park provides a home for wildlife including white-tailed deer, moose, black bears, and peregrine falcons that nest on the lakeside cliffs.
-
-## Tettegouche State Park (`mntettegouche`)
-
-**Story** (41 words): Tettegouche State Park is a Minnesota state park on the north shore of Lake Superior in the USA. It is 9,346 acres and contains six inland lakes, four waterfalls, and a beach. Peregrine falcons nest in the cliffs along Lake Superior.
-
-**Why it matters** (34 words): The park is bordered to the north by the Finland State Forest and shares the Red Dot motorized trail with it. It provides habitat for wildlife such as white-tail deer, moose, and black bear.
 

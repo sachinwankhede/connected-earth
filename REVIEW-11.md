@@ -1,5 +1,23 @@
 # REVIEW-11.md
 
+## Cedar Creek Nature Preserve (`decedarcreeknature`)
+
+**Story** (28 words): Cedar Creek Nature Preserve features lakes and wetlands located in Delaware, USA. It is home to various species such as the Bald Eagle, the eastern cottontail, and pickerelweed.
+
+**Why it matters** (23 words): The preserve supports recorded species occurrences including the Bald Eagle, which is sheltered within this region of lakes and wetlands in Delaware, USA.
+
+## Delaware Seashore State Park (`dedelawareseashore`)
+
+**Story** (43 words): Delaware Seashore State Park covers 2,722 acres in Delaware, United States, near Dewey Beach. Created in 1965, it is bounded by the Atlantic Ocean, Rehoboth Bay, and Indian River Bay. It features a nature trail on Burton's Island offering views of salt marshes.
+
+**Why it matters** (36 words): The park provides a habitat for various plants and animals, including loblolly pine, american holly, and white-tailed deer. Its salt marshes and bay islands form a coastal ecosystem connected to the Atlantic Ocean and inland bays.
+
+## Fenwick Island State Park (`defenwickisland`)
+
+**Story** (43 words): Fenwick Island State Park is a 375-acre Delaware state park in the United States, established in 1966 and renamed in 1981. It is located on a narrow strip of land between the Atlantic Ocean and Little Assawoman Bay, and it remains largely undeveloped.
+
+**Why it matters** (23 words): The park borders the Atlantic Ocean and Little Assawoman Bay, featuring shifting dunes and a beach open to swimming, surfing, and surf fishing.
+
 ## Fork Branch Nature Preserve (`deforkbranchnature`)
 
 **Story** (21 words): Fork Branch Nature Preserve is located in Delaware, USA. It is home to living species such as the americanbeaver and whitetaileddee.
@@ -71,22 +89,4 @@
 **Story** (46 words): Blue Spring State Park is a Florida state park located west of Orange City, Florida, in the United States. The spring in the park is the largest on the St. Johns River. Due to its warm temperature, the spring attracts many Florida manatees during the winter.
 
 **Why it matters** (21 words): The park provides a winter refuge for Florida manatees, whose protection was aided by the Florida Manatee Sanctuary Act of 1978.
-
-## Bulow Creek State Park (`flbulowcreek`)
-
-**Story** (42 words): Bulow Creek State Park is a Florida State Park located in the USA, next to the Atlantic Ocean. It contains the Fairchild Oak, which is over four centuries old and is among the largest of its kind in the southern United States.
-
-**Why it matters** (28 words): The park contains one of the largest stands of southern live oak remaining on the east coast of Florida. Its wildlife includes white-tailed deer, barred owls, and raccoons.
-
-## Colt Creek State Park (`flcoltcreek`)
-
-**Story** (41 words): Colt Creek State Park is a Florida State Park in Central Florida, covering 5,067 acres. It opened to the public on January 20, 2007, and is home to animal species including the American bald eagle, Southern fox squirrel, and gopher tortoise.
-
-**Why it matters** (36 words): The park is part of the Green Swamp Wilderness Area, which is a major recharge area for the Floridan Aquifer. Water that flows off the property eventually makes its way to four of Florida's major rivers.
-
-## Dunns Creek State Park (`fldunnscreek`)
-
-**Story** (36 words): Dunns Creek State Park is a Florida State Park in Florida, USA, covering a 6,302-acre property. It provides outflow from Crescent Lake to the St Johns River and features a history of Native American burial mounds.
-
-**Why it matters** (22 words): Together with the Dunns Creek Conservation Area, it provides large floodplain areas and water storage to protect the shoreline on Dunns Creek.
 
