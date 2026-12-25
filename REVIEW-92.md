@@ -1,5 +1,53 @@
 # REVIEW-92.md
 
+## Cairngorms National Park (`xuk`)
+
+**Story** (50 words): Cairngorms National Park covers 4,528 square kilometres in northeast Scotland. Established in 2003, it is the largest national park in the United Kingdom. It features an arctic-alpine mountain environment with tundra-like characteristics, ancient woodland known as the Caledonian Forest, and the only herd of semi-domesticated reindeer in the British Isles.
+
+**Why it matters** (33 words): The park provides a unique alpine semi-tundra moorland habitat that is home to rare plants, birds, and animals, including breeding rock ptarmigan, Eurasian dotterel, snow bunting, golden eagle, ring ouzel, and red grouse.
+
+## Mobile-Tensaw River Delta (`xusal`)
+
+**Story** (37 words): The Mobile-Tensaw River Delta is the largest river delta and wetland in Alabama, covering roughly 300 sq mi. It is home to American alligators, alligator gars, great blue herons, and ospreys across swamps, marshes, and bottomland forests.
+
+**Why it matters** (27 words): This delta and the adjacent Mobile estuary make up one of the largest wetland ecosystems in the United States, supporting immense biodiversity that conservators prioritize for protection.
+
+## Connecticut River Estuary (`xusct`)
+
+**Story** (42 words): The Connecticut River Estuary is located in the United States in Connecticut, where the Connecticut River discharges into Long Island Sound between Old Saybrook and Old Lyme. It is home to diverse species such as the American shad, osprey, and smooth cordgrass.
+
+**Why it matters** (25 words): The estuary features smooth cordgrass, which acts as an environmental engineer by accumulating sediment and building up land at the seaward edge of salt marshes.
+
+## Rock Creek Park (`xusdc`)
+
+**Story** (50 words): Rock Creek Park is a large urban park that bisects the Northwest quadrant of Washington, D.C. Created by Act of Congress in 1890, the park comprises 1,754 acres generally along Rock Creek, a tributary of the Potomac River. It is the oldest natural urban park in the National Park System.
+
+**Why it matters** (28 words): The parklands follow the course of Rock Creek across the D.C.-Maryland border to connect with Rock Creek Stream Valley Park and Rock Creek Regional Park in Montgomery County.
+
+## Delaware Bay and Bombay Hook (`xusde`)
+
+**Story** (40 words): The Bombay Hook National Wildlife Refuge is a 15,978-acre National Wildlife Refuge located in Delaware, USA, along Delaware Bay. Established on March 16, 1937, it protects wildlife and serves as a refuge and breeding ground for migratory and wintering waterfowl.
+
+**Why it matters** (33 words): The refuge is a focal point for waterfowl migrating along the Atlantic Flyway and for shorebirds visiting Delaware Bay, which is the second largest staging area for spring migratory shorebirds in North America.
+
+## Okefenokee National Wildlife Refuge (`xusga`)
+
+**Story** (39 words): The Okefenokee National Wildlife Refuge is a 402,000-acre National Wildlife Refuge located in Georgia and Florida, United States. Established in 1937, it protects a majority of the Okefenokee Swamp and is home to an abundance of plants and animals.
+
+**Why it matters** (27 words): The Okefenokee Swamp is one of the world's largest intact freshwater ecosystems and is world renowned for its amphibian populations that serve as bio-indicators of global health.
+
+## Loess Hills (`xusia`)
+
+**Story** (51 words): The Loess Hills are a formation of wind-deposited loess soil in the westernmost parts of Iowa and Missouri, and the easternmost parts of Nebraska and Kansas, along the Missouri River. These hills rise 200 feet above the flat plains forming a narrow band running north–south 200 miles along the Missouri River.
+
+**Why it matters** (21 words): The Loess Hills have abundant oak-hickory hardwood forests and some of the last remaining stands of prairie grass in the region.
+
+## Konza Prairie and the Flint Hills (`xusks`)
+
+**Story** (53 words): The Konza Prairie Biological Station is an 8,616-acre protected area of native tallgrass prairie in the Flint Hills of northeastern Kansas. Owned by The Nature Conservancy and Kansas State University, it is located approximately 10 kilometres south of Manhattan, Kansas. A herd of approximately 200 bison graze on 2,400 acres of its hills.
+
+**Why it matters** (32 words): It serves as a natural laboratory for the study of ecological patterns and processes in native tallgrass prairie ecosystems, and is one of 26 sites within the Long Term Ecological Research Network.
+
 ## Cape Cod National Seashore (`xusma`)
 
 **Story** (41 words): Cape Cod National Seashore is a US national seashore on Cape Cod in Massachusetts. Created on August 7, 1961, by President John F. Kennedy, it spans 43,607 acres. It includes ponds, woods, and beachfront of the Atlantic coastal pine barrens ecoregion.
@@ -41,40 +89,4 @@
 **Story** (37 words): The Allegheny National Forest is a National Forest in Northwestern Pennsylvania, about 100 miles northeast of Pittsburgh. The forest covers 513,175 acres of land. Today the Allegheny Plateau is known for black cherry, maple and other hardwoods.
 
 **Why it matters** (37 words): The National Forest set a goal using the motto Land of Many Uses to have a healthy, vigorous forest that provides wood products, watershed protection, a variety of wildlife habitats and recreational opportunities in a sustainable manner.
-
-## Narragansett Bay and Block Island (`xusri`)
-
-**Story** (44 words): Narragansett Bay and Block Island are located in Rhode Island, USA. Narragansett Bay covers 147 square miles and forms New England's largest estuary. Block Island lies less than 20 miles southwest of its opening and is an island of the Outer Lands coastal archipelago.
-
-**Why it matters** (31 words): About 40 percent of Block Island is set aside for conservation, and much of its northwestern tip is an undeveloped natural area and resting stop for birds along the Atlantic flyway.
-
-## Green Mountain National Forest (`xusvt`)
-
-**Story** (34 words): Green Mountain National Forest is a national forest located in Vermont. Established in 1932, the forest supports a variety of wildlife, including beaver, moose, coyote, black bear, white-tailed deer, wild turkey, and ruffed grouse.
-
-**Why it matters** (28 words): The forest is a temperate broadleaf and mixed forest typical of the New England/Acadian forests ecoregion and is one of only two national forest areas in New England.
-
-## Nuratau-Kyzylkum Biosphere Reserve (`xuzb`)
-
-**Story** (51 words): The Nuratau-Kyzylkum Biosphere Reserve is located in Uzbekistan. It was established to conserve the biodiversity, landscapes, and cultural assets of the Nuratau Mountain Range and the adjacent Kyzylkum Desert. It is said to be the only place in the world where the endangered Severtsov wild sheep still roam in the wild.
-
-**Why it matters** (36 words): The reserve protects the globally important biodiversity of the Nuratau Mountain Range and the adjacent Kyzylkum Desert. It shelters the endangered Severtsov wild sheep and a diverse spread of nut and fruit trees, including rare walnut.
-
-## Espiritu Santo Highland Forest (`xvanuatu`)
-
-**Story** (31 words): Espiritu Santo Highland Forest is in Vanuatu. The island belongs to the archipelago of Vanuatu in the Pacific region of Melanesia. Vanuatu's highest peak is Mount Tabwemasana in west-central Espiritu Santo.
-
-**Why it matters** (19 words): The island provides habitat for various species including the Pacific imperial pigeon, swamp harrier, and the fawn leaf-nosed bat.
-
-## South Luangwa National Park (`xzambia`)
-
-**Story** (52 words): South Luangwa National Park covers 9,050 square kilometres in eastern Zambia in the valley of the Luangwa River. It was founded as a game reserve in 1938 and became a national park in 1972. The meandering Luangwa River and its lagoons support over 400 bird species and more than 60 mammal species.
-
-**Why it matters** (37 words): The park spans two woodland savannah eco-regions and shares a lion conservation unit status with North Luangwa National Park. Its river and lagoons support abundant wildlife, including hippopotamuses whose dung fertilises the waters to sustain fish populations.
-
-## Greater Yellowstone (`yellowstone`)
-
-**Story** (52 words): Yellowstone National Park is a national park of the United States located mainly in the northwest corner of the state of Wyoming, with small portions extending into Montana and Idaho. Established on March 1, 1872, it spans an area of 3,468.4 sq mi and is known for its wildlife and geothermal features.
-
-**Why it matters** (39 words): The park is the centerpiece of the Greater Yellowstone Ecosystem, which is the largest remaining nearly intact ecosystem in the Earth's northern temperate zone. It is inhabited by grizzly bears, cougars, wolves, and free-ranging herds of bison and elk.
 

@@ -6,6 +6,12 @@
 
 **Why it matters** (20 words): The refuge protects a portion of the largest remaining area of tall and mid grass prairie in the United States.
 
+## Volta Wildlife Area (`usvoltawildlifearea`)
+
+**Story** (45 words): Volta Wildlife Area is a protected wetland wildlife reserve located in Merced County, California. Covering approximately 3,800 acres, it has been maintained as a seasonally inundated wetland since 1952. The site supports early-migrating northern pintail populations and provides habitat for the threatened giant garter snake.
+
+**Why it matters** (37 words): It is part of a network of engineered wetlands in California's Central Valley that provide habitat for migratory waterfowl and other wildlife species. These managed wetlands play a significant role in supporting large populations of migratory waterfowl.
+
 ## Wenatchee National Forest (`uswenatcheenationalfores`)
 
 **Story** (36 words): Wenatchee National Forest extends about 137 miles along the eastern slopes of the Cascade Range of Washington, USA. It has an area of 1,735,394 acres. The national forest is located in Chelan, Kittitas and Yakima counties.
@@ -83,10 +89,4 @@
 **Story** (44 words): Deer Creek State Park features the large Deer Creek Dam and Reservoir in western Wasatch County, Utah, United States. Established as a state park in 1971, the 3,260-acre park is located near the town of Charleston in the southwest corner of the Heber Valley.
 
 **Why it matters** (27 words): Deer Creek Reservoir became a significant part of the Provo River Project after being approved by the United States Congress in 1935 to help alleviate water shortages.
-
-## East Canyon State Park (`uteastcanyon`)
-
-**Story** (39 words): East Canyon State Park is a state park of Utah, United States, featuring a 680-acre reservoir. The park is located northeast of Salt Lake City in Morgan County, Utah, in a narrow-walled canyon at an elevation of 5,700 feet.
-
-**Why it matters** (23 words): The reservoir is fed by East Canyon Creek and is part of the Weber Basin Project. It was constructed between 1964 and 1966.
 

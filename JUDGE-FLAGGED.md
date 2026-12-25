@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1287 passed, 91 flagged. Read only these; the judge flags or passes and never edits.
+1295 passed, 92 flagged. Read only these; the judge flags or passes and never edits.
 
 ## De Gray State Park (`ardegray`)
 
@@ -851,6 +851,16 @@ Judge: The species of baboon mentioned in the text does not match the species li
 Story: Lake Malawi National Park is a national park located at the southern end of Lake Malawi in Malawi, Southeast Africa. It covers approximately 95 square kilometres of land and water, including a headland, the foreshore, and several small rocky islands. The park is home to mammals such as chacma baboons and leopards, as well as crocodiles and numerous bird species.
 
 Why: Inscribed as a UNESCO World Heritage Site in 1984, the park is of global importance for biodiversity conservation due to its fish diversity. It shelters over 350 species of cichlid fish that provide an outstanding example of evolution at work.
+
+## Manas National Park (`xmanasnational`)
+
+Problems: The text claims the park covers 500 square kilometres, but the source states it is 950 square kilometres.
+
+Judge: The area size mentioned in the text contradicts the current size provided in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Manas National Park is located in the Himalayan foothills in Assam, India, and covers 500 square kilometres. It is known for rare and endangered endemic wildlife such as the Assam roofed turtle, hispid hare, golden langur and pygmy hog.
+
+Why: Manas National Park is a biosphere reserve and a UNESCO World Heritage Site known for its exceptional biodiversity, scenery, and variety of habitats.
 
 ## Al Reem Biosphere Reserve (`xqatar`)
 

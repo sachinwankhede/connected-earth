@@ -1,0 +1,22 @@
+{
+ "story": "Manas National Park is located in the Himalayan foothills in Assam, India, and covers 500 square kilometres. It is known for rare and endangered endemic wildlife such as the Assam roofed turtle, hispid hare, golden langur and pygmy hog.",
+ "matters": "Manas National Park is a biosphere reserve and a UNESCO World Heritage Site known for its exceptional biodiversity, scenery, and variety of habitats.",
+ "article": "Manas National Park",
+ "id": "xmanasnational",
+ "name": "Manas National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4864,
+  "candidatesTokenCount": 90,
+  "totalTokenCount": 4954,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4864
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T08:34:32+00:00"
+}

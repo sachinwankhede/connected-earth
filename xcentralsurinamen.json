@@ -1,0 +1,22 @@
+{
+ "story": "The Central Suriname Nature Reserve is a conservation unit in Suriname created in 1998 from three existing nature reserves. It contains 16,000 square kilometres of tropical rainforest, including granite domes and the highest mountain in Suriname. Over 5,000 different plants have been identified, alongside large mammals and birds.",
+ "matters": "It preserves a pristine tropical rainforest ecosystem in the Guianan moist forests ecoregion. The reserve was designated a UNESCO World Heritage Site in 2000.",
+ "article": "Central Suriname Nature Reserve",
+ "id": "xcentralsurinamen",
+ "name": "Central Suriname Nature Reserve",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1743,
+  "candidatesTokenCount": 119,
+  "totalTokenCount": 1862,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1743
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T08:34:13+00:00"
+}

@@ -1,5 +1,11 @@
 # REVIEW-75.md
 
+## Natural Bridge State Park (`vanaturalbridge`)
+
+**Story** (38 words): Natural Bridge State Park is located in Rockbridge County, Virginia, United States. It features a 215-foot-high natural arch situated within a gorge carved by Cedar Creek. The site officially opened as a state park on September 24, 2016.
+
+**Why it matters** (34 words): The park is managed by the Commonwealth of Virginia to protect the landmark and prevent piecemeal development of the surrounding land. It was designated an Affiliated Area by the National Park Service in 2016.
+
 ## New River Trail State Park (`vanewrivertrail`)
 
 **Story** (30 words): New River Trail State Park is located in southwest Virginia and spans 1,217 acres alongside a rail trail. Designated a National Recreation Trail, the linear park follows the New River.
@@ -83,10 +89,4 @@
 **Story** (30 words): Burton Island State Park is a state park in northwest Vermont, United States. It comprises Burton Island, an island of 253 acres located off St. Albans Point in Lake Champlain.
 
 **Why it matters** (23 words): The park is near other islands of Lake Champlain that are state parks, including Woods Island State Park and Knight Island State Park.
-
-## Button Bay State Park (`vtbuttonbay`)
-
-**Story** (44 words): Button Bay State Park is a 253-acre state park located in Ferrisburgh, Vermont, United States, on the shore of Button Bay on Lake Champlain. It includes the Button Point Natural Area, which features an 8-acre peninsula with a mature forest stand and Button Island.
-
-**Why it matters** (27 words): The park includes the Button Point Natural Area and provides habitat for wildlife watching, with species such as the Black-capped Chickadee, Mallard, and White Oak recorded nearby.
 

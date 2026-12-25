@@ -1,10 +1,28 @@
 # REVIEW-85.md
 
+## Independence Rock (`wyindependencerock`)
+
+**Story** (52 words): Independence Rock is a large granite rock approximately 130 feet high, 1,900 feet long, and 850 feet wide, located in southwestern Natrona County, Wyoming, United States. It is an isolated peak at the southeast end of the Granite Mountains in the high plateau region of central Wyoming, adjacent to the Sweetwater River.
+
+**Why it matters** (27 words): During the middle of the 19th century, it formed a prominent and well-known landmark on the Oregon, Mormon, and California emigrant trails where travelers carved their names.
+
+## Keyhole Reservoir State Park (`wykeyholereservoir`)
+
+**Story** (40 words): Keyhole State Park is a public recreation area surrounding Keyhole Reservoir, located ten miles northeast of Moorcroft in Crook County, Wyoming. Completed in 1952, the reservoir was formed by the Keyhole Dam project of the United States Bureau of Reclamation.
+
+**Why it matters** (32 words): The reservoir provides storage for fish and wildlife conservation, irrigation, flood control, and recreation. Its waters are allocated by compact to go ninety percent to South Dakota and ten percent to Wyoming.
+
 ## Names Hill (`wynameshill`)
 
 **Story** (47 words): Names Hill is a bluff located on the bank of the Green River in the U.S. state of Wyoming. Travelers on the Oregon and California trails carved their names into the rock. The site was listed on the National Register of Historic Places on April 16, 1969.
 
 **Why it matters** (21 words): It is one of three notable recording areas along the emigrant trails in Wyoming along with Register Cliff and Independence Rock.
+
+## Seminoe State Park (`wyseminoereservoir`)
+
+**Story** (39 words): Seminoe State Park is located in Wyoming, USA, encompassing 1,639 acres of land at the base of the Seminoe Mountains. Created in 1965, the state park features local wildlife such as bobcats, mule deer, moose, elk, and bighorn sheep.
+
+**Why it matters** (23 words): The state park shelters local wildlife including bighorn sheep, mountain lions, bald eagles, and pronghorn, and it is situated near the Seminoe Reservoir.
 
 ## Sinks Canyon State Park (`wysinkscanyon`)
 
@@ -60,33 +78,15 @@
 
 **Why it matters** (28 words): All fishing is prohibited within the boundaries of the park, making it a protected replenishment zone. This helps marine species reach adulthood and restock areas outside the park.
 
+## Bandhavgarh National Park (`xbandhavgarhnatio`)
+
+**Story** (46 words): Bandhavgarh National Park is a national park of India, located in the Umaria district of Madhya Pradesh. It spreads over an area of 105 km2 and was declared a national park in 1968. It is known for the abundance of forest and wild animals, especially tigers.
+
+**Why it matters** (28 words): Bandhavgarh National Park and Panpatha Wildlife Sanctuary form the core area of Bandhavgarh tiger reserve. It is home to a variety of wild animals including the Bengal tiger.
+
 ## Hautes Fagnes (High Fens) (`xbelgium`)
 
 **Story** (42 words): The High Fens, declared a nature reserve in 1957, cover an area of 4,501.2 ha in Liège Province in the east of Belgium. The plateau features alpine sphagnum raised bogs that are over 10,000 years old, alongside moorland, forest, and low hills.
 
 **Why it matters** (33 words): The bogs and heathers of the reserve maintain biodiversity for rare and threatened flora and fauna, and part of the reserve remains closed during the spring breeding season of the endangered black grouse.
-
-## Pendjari National Park (`xbenin`)
-
-**Story** (46 words): Pendjari National Park covers an area of 2,755 km2 in north-western Benin and is known for its wildlife. Named for the Pendjari River, the park is home to elephants, lions, hippos, and various antelopes. Hills and cliffs in the Atakora range are visible from the park.
-
-**Why it matters** (34 words): The park is part of the WAP Complex, a large protected area in Benin, Burkina Faso and Niger. Since 2005, the protected area is considered a Lion Conservation Unit and a potential lion stronghold.
-
-## Sutjeska National Park (`xbosnia`)
-
-**Story** (51 words): Sutjeska National Park is located in Bosnia and Herzegovina and was established in 1962 as the country's oldest national park. It covers an area of about 17,500 hectares and includes the high peak of Maglić as well as Perućica, which is one of the last two remaining primeval forests in Europe.
-
-**Why it matters** (29 words): The park shelters diverse wildlife including the brown bear, wolf, and Balkan chamois. It forms a transboundary protected area connection with the adjoining Durmitor National Park in northwestern Montenegro.
-
-## Ulu Temburong National Park (`xbrunei`)
-
-**Story** (38 words): Ulu Temburong National Park is the first national park to be established in Brunei, protected since 1991. Covering 550 square kilometres in eastern Brunei, the park contains unspoiled jungle and is known as the Green Jewel of Brunei.
-
-**Why it matters** (23 words): It is an important ecotourism centre and part of the Heart of Borneo international conservation agreement, supporting forest habitats and threatened bird species.
-
-## Pirin National Park (`xbulgaria`)
-
-**Story** (43 words): Pirin National Park spans the Pirin Mountains in southwestern Bulgaria, covering an area of 403.56 square kilometers. Established in 1962, it features 118 glacial lakes and includes Vihren, Bulgaria's second highest summit. The park is home to diverse wildlife and ancient coniferous forests.
-
-**Why it matters** (31 words): The park protects functioning ecosystems and natural landscapes within the Rodope montane mixed forests ecoregion. Its entire territory is part of the European Union network of nature protection areas Natura 2000.
 

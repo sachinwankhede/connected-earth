@@ -1,11 +1,5 @@
 # REVIEW-54.md
 
-## Ohiopyle State Park (`paohiopyle`)
-
-**Story** (52 words): Ohiopyle State Park is a Pennsylvania state park situated on 20,500 acres between Chestnut Ridge and Laurel Hill in Fayette County, United States. The focal point is the more than 14 miles of the Youghiogheny River gorge that passes through the park. Opened to the public in 1965, it features several waterfalls.
-
-**Why it matters** (23 words): The park lies in the Appalachian mixed mesophytic forests ecoregion. It contains Ferncliff Peninsula, which is a 100-acre peninsula in the Youghiogheny River.
-
 ## Oil Creek State Park (`paoilcreek`)
 
 **Story** (41 words): Oil Creek State Park is a Pennsylvania state park on 6,250 acres in Venango County, Pennsylvania in the United States. It follows Oil Creek between Titusville and Oil City, and contains cold water fishery creeks and a diverse second growth forest.
@@ -89,4 +83,10 @@
 **Story** (44 words): Burlingame State Park is a public recreation area located in the town of Charlestown, Rhode Island. Covering 3,100 acres, it features Watchaug Pond and opened as a campground in 1934. Mammals observed at the park include deer, rabbits, muskrat, mink, foxes, otters, and weasels.
 
 **Why it matters** (29 words): Up to 80 bird species nest in the park, and many more pass through during migration season. The campground's area abuts the Burlingame Management Area and Kimball Wildlife Sanctuary.
+
+## East Bay Bikepath (`rieastbaybikepath`)
+
+**Story** (46 words): The East Bay Bikepath is a 14.5-mile paved rail trail located in Rhode Island, USA. It runs from Providence to Bristol along the shoreline of Narragansett Bay. The path was constructed between 1987 and 1992 on the former railbed of the Providence, Warren and Bristol Railroad.
+
+**Why it matters** (33 words): The path is part of the East Coast Greenway, which connects the Canada–US border in Maine to Key West. It also provides access to Haines State Park, Brickyard Pond, and Colt State Park.
 

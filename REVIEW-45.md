@@ -1,11 +1,5 @@
 # REVIEW-45.md
 
-## Six Mile Run Reservoir Site (`njsixmilerunreserv`)
-
-**Story** (41 words): The Six Mile Run Reservoir Site is located in Franklin Township, Somerset County, New Jersey, United States, and is part of the Delaware and Raritan Canal State Park. It covers 3,037 acres and is adjacent to the Delaware and Raritan Canal.
-
-**Why it matters** (25 words): Because part of the land was taken out of cultivation, old field succession has yielded trees and foliage that are unique among state park lands.
-
 ## Swartswood State Park (`njswartswood`)
 
 **Story** (42 words): Swartswood State Park is a protected area located in Sussex County, New Jersey, in the United States. Established in 1915, it is the first state park established by the state of New Jersey. Its main feature is Swartswood Lake, a glacial lake.
@@ -89,4 +83,10 @@
 **Story** (52 words): Elephant Butte Lake State Park is a state park of New Mexico, United States, located along the shore of Elephant Butte Reservoir in Sierra County. The park is the largest state park in New Mexico and surrounds the state's largest reservoir. A stegomastodon fossil was discovered at the park in June 2014.
 
 **Why it matters** (26 words): The 36,000-acre reservoir was created in 1916 across the Rio Grande and the dam serves as a way to ease flooding, control irrigation and provide electricity.
+
+## Heron Lake State Park (`nmheronlake`)
+
+**Story** (41 words): Heron Lake State Park is located on the southern shore of Heron Lake in New Mexico, USA. A hiking trail crosses the Rio Chama Gorge via a pedestrian suspension bridge and runs to the grounds of El Vado Lake State Park.
+
+**Why it matters** (31 words): The park is located near a reservoir that is part of the San Juan–Chama Project, connecting the San Juan River in Colorado to the Rio Chama and the Rio Grande watershed.
 

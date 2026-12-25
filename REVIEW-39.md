@@ -1,11 +1,5 @@
 # REVIEW-39.md
 
-## Lone Pine State Park (`mtlonepine`)
-
-**Story** (48 words): Lone Pine State Park is a day-use state park covering 270 acres on the southwest side of Kalispell, Montana, United States. The original 162 acres were donated in 1941 by Ernest and Hazel White. It includes 7.5 miles of trails for hiking, mountain biking, snowshoeing, and horseback riding.
-
-**Why it matters** (21 words): The Whites stipulated that the land be developed for public use and to teach an appreciation for the benefits of conservation.
-
 ## Madison Buffalo Jump State Park (`mtmadisonbuffaloju`)
 
 **Story** (48 words): Madison Buffalo Jump State Park is a Montana state park located in the United States, spanning 638 acres. The park preserves a canyon cliff used by Native Americans as a buffalo jump for approximately 2000 years. Main geographic features remain largely unchanged since the days of the jumps.
@@ -89,4 +83,10 @@
 **Story** (46 words): Elk Knob State Park covers 4,423 acres in Watauga County, North Carolina, in the United States. Opened in 2003, it protects Elk Knob, the third highest peak in Watauga County. The park provides a habitat for the American black bear, bobcat, white-tailed deer, and wild turkeys.
 
 **Why it matters** (38 words): It is home to the headwaters of the North Fork New River, a tributary of the New River, one of the oldest rivers in the world. The location atop an amphibolite peak supports rare plants and diverse species.
+
+## Eno River State Park (`ncenoriver`)
+
+**Story** (40 words): Eno River State Park covers 4,319 acres of Durham and Orange Counties in North Carolina, USA. Together with an adjoining city park, it preserves over 14 miles of the Eno River. It features hiking trails, canoe launches, and historic structures.
+
+**Why it matters** (29 words): Efforts to protect the area started after a reservoir was proposed in the river valley. The state approved the park in 1973 to preserve the river and surrounding lands.
 

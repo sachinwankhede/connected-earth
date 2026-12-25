@@ -1,0 +1,22 @@
+{
+ "story": "Johnsonville State Historic Park is a state park in Humphreys County in Tennessee, USA. Covering 1,075 acres, it commemorates the Battle of Johnsonville and the historic town site inundated by Kentucky Lake in the 1940s.",
+ "matters": "The Tennessee River's impoundment of Kentucky Lake provides fishing opportunities. A wooded trail in the park allows visitors to see several species of birds.",
+ "article": "Johnsonville State Historic Park",
+ "id": "tnjohnsonville",
+ "name": "Johnsonville State Historic Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2708,
+  "candidatesTokenCount": 97,
+  "totalTokenCount": 2805,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2708
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T08:32:52+00:00"
+}

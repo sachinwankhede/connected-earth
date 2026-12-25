@@ -1,11 +1,5 @@
 # REVIEW-43.md
 
-## Manchester-Portsmouth RR Bed (`nhmanchesterportsm`)
-
-**Story** (25 words): Manchester-Portsmouth RR Bed is located in New Hampshire, USA. It is a place where species like the Cardinalflower, Common Milkweed, and Black-capped Chickadee are found.
-
-**Why it matters** (19 words): It matters because it hosts recorded species interactions, such as the Common Eastern Bumble Bee eating the Narrow-leaf Mountain-mint.
-
 ## Miller State Park (`nhmiller`)
 
 **Story** (26 words): Miller State Park is the oldest state-run park in New Hampshire, USA. Established in 1891, the 533-acre park is centered on Pack Monadnock, a 2,290-foot mountain.
@@ -89,4 +83,10 @@
 **Story** (48 words): Allamuchy Mountain State Park is located in Allamuchy Township and Byram Township in the Allamuchy Mountain region of New Jersey. The 2,440 acres of mixed oak and hardwood forests and maintained fields of this natural area display various stages of succession and are situated on the Musconetcong River.
 
 **Why it matters** (33 words): The park is in the Northeastern coastal forests ecoregion. It contains parts of the Rutherfurd-Stuyvesant Estate and Waterloo Village, which has exhibits from a 400-year-old Lenape Native American village to the Morris Canal.
+
+## Buck Mountain (`njbuckmountain`)
+
+**Story** (26 words): Buck Mountain is located in New Jersey, USA. It is home to species such as the Northern Cardinal, Tufted Titmouse, Baltimore Oriole, Groundhog, and Yellow ratsnake.
+
+**Why it matters** (23 words): The park hosts recorded interactions between species, such as the Northern Cardinal eating Tulip-tree and the Yellow ratsnake preying on the Northern Cardinal.
 

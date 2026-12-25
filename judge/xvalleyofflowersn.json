@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Valley of Flowers National Park is an Indian national park which was established in 1982. Located in Chamoli in the state of Uttarakhand, it stretches over 87.50 km2 and is known for its meadows of endemic alpine flowers and the variety of flora.",
+ "matters": "This richly diverse area is home to rare and endangered animals, including the Asiatic black bear, snow leopard, musk deer, brown bear, red fox and blue sheep. It represents the Western Himalayan alpine shrub and meadows ecoregion.",
+ "id": "xvalleyofflowersn",
+ "name": "Valley of Flowers National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3233,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3278,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3233
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T08:38:28+00:00"
+}

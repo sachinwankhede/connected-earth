@@ -1,5 +1,17 @@
 # REVIEW-83.md
 
+## Babcock State Park (`wvbabcock`)
+
+**Story** (48 words): Babcock State Park is a state park located along the New River Gorge on 4,127 acres wooded in Fayette County, West Virginia. It is located approximately 20 miles away from the New River Gorge Bridge. Located near the park headquarters, the Glade Creek Grist Mill is commonly photographed.
+
+**Why it matters** (36 words): The park provides a home for various species including the American black bear, white-tailed deer, and North American beaver. Animals in the park interact with local plants and each other as part of the natural ecosystem.
+
+## Blackwater Falls State Park (`wvblackwaterfalls`)
+
+**Story** (48 words): Blackwater Falls State Park is located in the Allegheny Mountains of Tucker County, West Virginia, US. The centerpiece of the park is Blackwater Falls, a 62-foot cascade where the Blackwater River leaves Canaan Valley and enters Blackwater Canyon. It protects upland forest featuring red spruce and eastern hemlock.
+
+**Why it matters** (33 words): The park protects upland forest and provides habitat for various species including white-tailed deer and American black bears. Visitors can access the area through hiking trails and view the falls from scenic overlooks.
+
 ## Blennerhassett Island Historical State Park (`wvblennerhassettis`)
 
 **Story** (49 words): Blennerhassett Island Historical State Park is located on Blennerhassett Island, a small island in the Ohio River in Wood County, West Virginia, USA. The property was the site of a Palladian mansion owned by Harman Blennerhassett and his wife Margaret Agnew, and a detailed replica can now be toured.
@@ -77,16 +89,4 @@
 **Story** (58 words): North Bend State Park sits on 2,459 acres along the North Fork of the Hughes River in Ritchie County near Harrisville, West Virginia. The park is named after the sharp bend in the river that formed three sides of the original park boundary, and it includes a 72-mile hiking and biking corridor called the North Bend Rail Trail.
 
 **Why it matters** (26 words): A new 305 acre lake was recently added to the park, which also features a handicapped fishing pier and an Extra Mile Trail suitable for wheelchairs.
-
-## Pipestem Resort State Park (`wvpipestemresort`)
-
-**Story** (38 words): Pipestem Resort State Park is a 4,050-acre state park located in southern West Virginia, on the border between Mercer and Summers counties. It sits in the gorge of the Bluestone River and officially opened on Memorial Day 1970.
-
-**Why it matters** (17 words): The park features a nature center with displays of native plants and animals that offers nature programs.
-
-## Stonewall Resort State Park (`wvstonewallresort`)
-
-**Story** (57 words): Stonewall Jackson Lake State Park is a state park along the shores of Stonewall Jackson Lake in the U.S. state of West Virginia. The original park was completed in 1990 and consisted of a campground, marina, multi-purpose building, and park offices. For marketing purposes, the resort is referred to as Stonewall Resort and Stonewall Resort State Park.
-
-**Why it matters** (19 words): The park provides fishing and boating in Stonewall Jackson Lake, which is an impoundment on the West Fork River.
 

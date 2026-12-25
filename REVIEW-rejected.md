@@ -360,6 +360,12 @@ Story: Saint Joe State Park is located in Missouri, USA. Species such as the Elk
 
 Why: It belongs to the state parks system in Missouri, which is administered by the Division of State Parks of the Missouri Department of Natural Resources.
 
+## Table Rock State Park (`motablerock`) - names not in the research text: States, United
+
+Story: Table Rock State Park is a public recreation area in the U.S. state of Missouri consisting of 356 acres located in Taney County and Stone County on Table Rock Lake along the southern side of the city of Branson. The state park features facilities such as a marina, campgrounds, and trails for hiking and bicycling.
+
+Why: The park provides habitat and records for various species including the Carolina Chickadee, Eastern gray squirrel, white-tailed deer, and red fox in the region of the United States.
+
 ## Clarkco State Park (`msclarkco`) - names not in the research text: States, United
 
 Story: Clarkco State Park is a public recreation area located in the United States state of Mississippi. It features a sixty five acre lake and offers boating, waterskiing, fishing, and nature trails.

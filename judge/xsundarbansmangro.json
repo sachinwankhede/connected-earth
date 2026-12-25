@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts are accurate, supported by the source material, and written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The Sundarbans is a mangrove forest area in the Ganges Delta formed in the Bay of Bengal, spanning from India to Bangladesh. Spread across 10,277 km2, it is the world's largest mangrove forest. It is known for the Bengal tiger and numerous fauna including birds, chital, crocodiles, and snakes.",
+ "matters": "The mangrove species of the Sundarbans serve a vital ecological role, forming a natural barrier that shields residents from cyclone-induced flooding, tsunamis, and soil erosion.",
+ "id": "xsundarbansmangro",
+ "name": "Sundarbans",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3219,
+  "candidatesTokenCount": 44,
+  "totalTokenCount": 3263,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3219
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T08:38:12+00:00"
+}

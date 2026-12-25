@@ -54,12 +54,6 @@
 
 **Why it matters** (30 words): The primary purpose of the refuge is to provide nesting, resting, and feeding areas for waterfowl, primarily ducks, and it is still considered a primary wintering area for Canada geese.
 
-## Table Rock State Park (`motablerock`)
-
-**Story** (51 words): Table Rock State Park is a public recreation area in the U.S. state of Missouri consisting of 356 acres located in Taney County and Stone County on Table Rock Lake along the southern side of the city of Branson. Its facilities include a marina, campgrounds, and trails for hiking and bicycling.
-
-**Why it matters** (26 words): The park provides a habitat for various recorded species including the Eastern gray squirrel, White-tailed deer, and Carolina Chickadee, with interactions tracked through global biotic databases.
-
 ## Thousand Hills State Park (`mothousandhills`)
 
 **Story** (31 words): Thousand Hills State Park is a public recreation area covering over 3,000 acres in Missouri, USA. The state park features Native American petroglyphs and a lake with fishing, swimming and boating.
@@ -89,4 +83,10 @@
 **Story** (44 words): Weston Bend State Park is a public recreation area covering 1,133 acres on the east bank of the Missouri River in Platte County, Missouri. The topography of the entire park is hilly and forested, featuring scenic river views, trails, picnicking facilities, and a campground.
 
 **Why it matters** (29 words): The park preserves a portion of the Missouri River landscape where historical tobacco farming once took place, leaving behind a surviving tobacco barn that is now an enclosed shelter.
+
+## Clarkco State Park (`msclarkco`)
+
+**Story** (23 words): Clarkco State Park is a public recreation area in Mississippi, USA. It is located off Mississippi Highway 145, five miles north of Quitman.
+
+**Why it matters** (13 words): The state park features a sixty-five-acre lake that offers boating, waterskiing, and fishing.
 

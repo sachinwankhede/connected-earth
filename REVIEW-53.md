@@ -1,11 +1,5 @@
 # REVIEW-53.md
 
-## Blue Knob State Park (`pablueknob`)
-
-**Story** (44 words): Blue Knob State Park is a 6,128-acre Pennsylvania state park in Bedford County, Pennsylvania. It is named for Blue Knob, the second highest mountain in Pennsylvania. The park features hiking trails, wildlife, and the Mountain View Trail where scrub oak and striped maple grow.
-
-**Why it matters** (32 words): Hunting is permitted on about 5,000 acres of the park, and the park is next to Pennsylvania State Game Land 26. The most common game species are turkey, squirrels and white-tailed deer.
-
 ## Bucktail State Park Natural Area (`pabucktail`)
 
 **Story** (45 words): Bucktail State Park Natural Area is a 16,433-acre Pennsylvania state park in Cameron and Clinton Counties in the United States. Officially designated in 1933, the park runs along Sinnemahoning Creek and the West Branch Susquehanna River and is primarily dedicated to wildlife viewing, especially elk.
@@ -89,4 +83,10 @@
 **Story** (30 words): Nockamixon State Park covers 5,286 acres in northern Bucks County, Pennsylvania. Opened in December 1973, its centerpiece is Lake Nockamixon, an artificial reservoir formed by a dam on Tohickon Creek.
 
 **Why it matters** (20 words): The park's name means place of soft soil in the Lenape language and it contains several historic Native American sites.
+
+## Ohiopyle State Park (`paohiopyle`)
+
+**Story** (52 words): Ohiopyle State Park is a Pennsylvania state park situated on 20,500 acres between Chestnut Ridge and Laurel Hill in Fayette County, United States. The focal point is the more than 14 miles of the Youghiogheny River gorge that passes through the park. Opened to the public in 1965, it features several waterfalls.
+
+**Why it matters** (23 words): The park lies in the Appalachian mixed mesophytic forests ecoregion. It contains Ferncliff Peninsula, which is a 100-acre peninsula in the Youghiogheny River.
 

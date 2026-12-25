@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Volta Wildlife Area is a protected wetland wildlife reserve located in Merced County, California. Covering approximately 3,800 acres, it has been maintained as a seasonally inundated wetland since 1952. The site supports early-migrating northern pintail populations and provides habitat for the threatened giant garter snake.",
+ "matters": "It is part of a network of engineered wetlands in California's Central Valley that provide habitat for migratory waterfowl and other wildlife species. These managed wetlands play a significant role in supporting large populations of migratory waterfowl.",
+ "id": "usvoltawildlifearea",
+ "name": "Volta Wildlife Area",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3286,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 3331,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3286
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T08:35:38+00:00"
+}

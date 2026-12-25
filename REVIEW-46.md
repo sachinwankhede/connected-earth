@@ -1,11 +1,5 @@
 # REVIEW-46.md
 
-## Heron Lake State Park (`nmheronlake`)
-
-**Story** (41 words): Heron Lake State Park is located on the southern shore of Heron Lake in New Mexico, USA. A hiking trail crosses the Rio Chama Gorge via a pedestrian suspension bridge and runs to the grounds of El Vado Lake State Park.
-
-**Why it matters** (31 words): The park is located near a reservoir that is part of the San Juan–Chama Project, connecting the San Juan River in Colorado to the Rio Chama and the Rio Grande watershed.
-
 ## Hyde Memorial State Park (`nmhydememorial`)
 
 **Story** (39 words): Hyde Memorial State Park is a state park in New Mexico, USA, located 8 miles northeast of Santa Fe in the Sangre de Cristo Mountains. It is a popular place for hiking, camping, and winter tubing on snow-covered hillsides.
@@ -89,4 +83,10 @@
 **Story** (44 words): Denali National Park and Preserve is a United States national park and preserve located in Interior Alaska, centered on Denali, the highest mountain in North America. The park and contiguous preserve encompass 6,045,153 acres. Its landscape features forest, tundra, glaciers, snow, and bare rock.
 
 **Why it matters** (24 words): The park provides a natural home and habitat for diverse wildlife including caribou, moose, Dall sheep, Arctic ground squirrels, snowshoe hares, and Canada lynx.
+
+## Grand Canyon National Park (`npgrandcanyon`)
+
+**Story** (43 words): Grand Canyon National Park is located in northwestern Arizona, USA, and covers 4,926.08 square kilometers. The park's central feature is the Grand Canyon, a gorge of the Colorado River, and it is home to animals like the Kaibab squirrel and the California condor.
+
+**Why it matters** (19 words): The park was an early success of the conservation movement and is designated as a UNESCO World Heritage Site.
 

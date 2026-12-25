@@ -1,11 +1,5 @@
 # REVIEW-44.md
 
-## Buck Mountain (`njbuckmountain`)
-
-**Story** (26 words): Buck Mountain is located in New Jersey, USA. It is home to species such as the Northern Cardinal, Tufted Titmouse, Baltimore Oriole, Groundhog, and Yellow ratsnake.
-
-**Why it matters** (23 words): The park hosts recorded interactions between species, such as the Northern Cardinal eating Tulip-tree and the Yellow ratsnake preying on the Northern Cardinal.
-
 ## Cheesequake State Park (`njcheesequake`)
 
 **Story** (57 words): Cheesequake State Park is a 1,610-acre state park located in Old Bridge, Middlesex County, New Jersey, in the United States. Opened in June 1940, the park features lowlands of freshwater and saltwater marsh, a tidal estuary, hills of Northeastern hardwood forest, open fields, a white cedar swamp, and an isolated section of the New Jersey Pine Barrens.
@@ -89,4 +83,10 @@
 **Story** (46 words): Ringwood State Park is a 4,444 acres state park in Passaic County in northeastern New Jersey, USA. Located in the heart of the Ramapo Mountains in Ringwood, it contains the historic Ringwood Manor, the Shepherd Lake Recreation Area, and the New Jersey Botanical Garden at Skylands.
 
 **Why it matters** (20 words): Its forests are part of the Northeastern coastal forests ecoregion and provide habitats for various trees, evergreens, shrubs, and wildlife.
+
+## Six Mile Run Reservoir Site (`njsixmilerunreserv`)
+
+**Story** (41 words): The Six Mile Run Reservoir Site is located in Franklin Township, Somerset County, New Jersey, United States, and is part of the Delaware and Raritan Canal State Park. It covers 3,037 acres and is adjacent to the Delaware and Raritan Canal.
+
+**Why it matters** (25 words): Because part of the land was taken out of cultivation, old field succession has yielded trees and foliage that are unique among state park lands.
 

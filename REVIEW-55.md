@@ -1,11 +1,5 @@
 # REVIEW-55.md
 
-## East Bay Bikepath (`rieastbaybikepath`)
-
-**Story** (46 words): The East Bay Bikepath is a 14.5-mile paved rail trail located in Rhode Island, USA. It runs from Providence to Bristol along the shoreline of Narragansett Bay. The path was constructed between 1987 and 1992 on the former railbed of the Providence, Warren and Bristol Railroad.
-
-**Why it matters** (33 words): The path is part of the East Coast Greenway, which connects the Canada–US border in Maine to Key West. It also provides access to Haines State Park, Brickyard Pond, and Colt State Park.
-
 ## East Beach (`rieastbeach`)
 
 **Story** (39 words): East Beach or East State Beach is a seaside public recreation area on Quonochontaug Neck in the town of Charlestown, Rhode Island, United States. Established as East Beach State Park in 1967, the area encompasses three miles of oceanfront.
@@ -89,4 +83,10 @@
 **Story** (52 words): Cheraw State Park is located in the northeast corner of the U.S. state of South Carolina. It is the oldest State Park in the South Carolina Park System and the largest originating from the Civilian Conservation Corps. This large park is best known for its championship 18-hole golf course and Lake Juniper.
 
 **Why it matters** (27 words): The park provides a home for wildlife such as white-tailed deer, fox squirrels, and multiple bird species. Visitors can find catfish, bass, and bream in the lake.
+
+## Croft State Park (`sccroft`)
+
+**Story** (53 words): Croft State Park is a state park in Spartanburg County, South Carolina, located on land used during World War II as Camp Croft. The land was farmed from the late 18th century before the government sold 7,000 of its 19,000 acres to the state for use as a park that opened in 1949.
+
+**Why it matters** (30 words): The park provides a home for various wildlife species including the white-tailed deer, Northern cardinal, and Eastern gray squirrel. Visitors can fish on two lakes, including the 165-acre Lake Craig.
 

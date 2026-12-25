@@ -1,11 +1,5 @@
 # REVIEW-57.md
 
-## Waccamaw National Wildlife Refuge (`scwaccamawnational`)
-
-**Story** (38 words): Waccamaw National Wildlife Refuge is located in South Carolina, USA, and contains lands adjacent to the Pee Dee River, the Little Pee Dee River, and the Waccamaw River near their confluence. Established in 1997, it covers 22,931 acres.
-
-**Why it matters** (24 words): It preserves valuable undeveloped coastal wetland and adjacent uplands that provide habitats for wildlife. Among the species protected there is the endangered red-cockaded woodpecker.
-
 ## Woods Bay State Park (`scwoodsbay`)
 
 **Story** (40 words): Woods Bay State Park is located near the town of Olanta in Florence County, South Carolina. The state park contains some of the last remaining large Carolina Bays, which are relict thermokarst lakes that formed several thousands of years ago.
@@ -89,4 +83,10 @@
 **Story** (49 words): Henry Horton State Park is a state park located near Chapel Hill, Tennessee, on the Duck River. Covering approximately 1000 acres, it was constructed in the 1960s on the estate of the former Governor of Tennessee Henry Horton. The park offers outdoor recreational activities and features four hiking trails.
 
 **Why it matters** (28 words): The park includes hiking trails that traverse habitats ranging from oak-hickory forest to cedar glades. It also features trails that follow the Duck River among second growth woods.
+
+## Johnsonville State Historic Park (`tnjohnsonville`)
+
+**Story** (35 words): Johnsonville State Historic Park is a state park in Humphreys County in Tennessee, USA. Covering 1,075 acres, it commemorates the Battle of Johnsonville and the historic town site inundated by Kentucky Lake in the 1940s.
+
+**Why it matters** (24 words): The Tennessee River's impoundment of Kentucky Lake provides fishing opportunities. A wooded trail in the park allows visitors to see several species of birds.
 

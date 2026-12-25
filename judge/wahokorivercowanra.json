@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "The Hoko River runs for 24.9 miles through the northern Olympic Peninsula of Washington, USA, flowing from the foothills of the Olympic Mountains into the Strait of Juan de Fuca. Various salmonids spawn in the Hoko and its tributaries.",
+ "matters": "Various salmonids spawn in the Hoko and its tributaries, and the river has been used for fishing by indigenous peoples for at least 3,000 years.",
+ "id": "wahokorivercowanra",
+ "name": "Hoko River / Cowan Ranch",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 5036,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 5081,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5036
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T08:36:38+00:00"
+}

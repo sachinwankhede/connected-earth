@@ -1,11 +1,5 @@
 # REVIEW-51.md
 
-## Sycamore State Park (`ohsycamore`)
-
-**Story** (46 words): Sycamore State Park is a 2,384-acre protected woodlands and public recreation park located in Ohio, United States. Dedicated as a state park in November 1979, it holds a ceremonial mound built by the Adena Native Americans who resided in Ohio around 800 B.C. to 700 A.D.
-
-**Why it matters** (28 words): The park is situated along Wolf Creek, which is a tributary of the Miami River in Montgomery County, Ohio, and it features fertile soil that attracted early settlers.
-
 ## West Branch State Park (`ohwestbranch`)
 
 **Story** (32 words): West Branch State Park is located in Ohio, USA, east of Ravenna on the west branch of the Mahoning River. The public recreation area opened in 1966 and encompasses land and water.
@@ -89,4 +83,10 @@
 **Story** (47 words): Little Sahara State Park is located in northwest Oklahoma, south of Waynoka. Also called Waynoka Dunes, it was founded in the early 1950s and offers over 1,600 acres of rideable sand dunes. The vast dunes formed over time from terrace deposits, which are remnants of prehistoric times.
 
 **Why it matters** (15 words): The dunes formed from terrace deposits when the Cimarron River flowed over the entire area.
+
+## McGee Creek State Park (`okmcgeecreek`)
+
+**Story** (34 words): McGee Creek State Park is a state park in southern Oklahoma on the south side of McGee Creek Reservoir. The park is approximately 2,600 acres and features bear and deer among the animals present.
+
+**Why it matters** (25 words): McGee Creek Natural Scenic Recreation Area is connected to McGee Creek State Park, and both are a part of the McGee Creek Wildlife Management Area.
 

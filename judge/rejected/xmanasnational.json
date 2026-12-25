@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the park covers 500 square kilometres, but the source states it is 950 square kilometres."
+ ],
+ "reason": "The area size mentioned in the text contradicts the current size provided in the source text.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Manas National Park is located in the Himalayan foothills in Assam, India, and covers 500 square kilometres. It is known for rare and endangered endemic wildlife such as the Assam roofed turtle, hispid hare, golden langur and pygmy hog.",
+ "matters": "Manas National Park is a biosphere reserve and a UNESCO World Heritage Site known for its exceptional biodiversity, scenery, and variety of habitats.",
+ "id": "xmanasnational",
+ "name": "Manas National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4813,
+  "candidatesTokenCount": 73,
+  "totalTokenCount": 4886,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4813
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T08:37:41+00:00",
+ "rejected": "The text claims the park covers 500 square kilometres, but the source states it is 950 square kilometres."
+}

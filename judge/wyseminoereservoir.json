@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The information provided in the texts is supported by the Wikipedia section of the source text and is appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Seminoe State Park is located in Wyoming, USA, encompassing 1,639 acres of land at the base of the Seminoe Mountains. Created in 1965, the state park features local wildlife such as bobcats, mule deer, moose, elk, and bighorn sheep.",
+ "matters": "The state park shelters local wildlife including bighorn sheep, mountain lions, bald eagles, and pronghorn, and it is situated near the Seminoe Reservoir.",
+ "id": "wyseminoereservoir",
+ "name": "Seminoe State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1301,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 1347,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1301
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T08:36:53+00:00"
+}

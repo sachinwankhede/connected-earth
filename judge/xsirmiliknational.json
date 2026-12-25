@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Sirmilik National Park is located in the Qikiqtaaluk Region, Nunavut, Canada. The national park was first established as a bird sanctuary in 1965 and officially became a national park in 2001. In Inuktitut, the name means place of glaciers.",
+ "matters": "The park serves as an important bird sanctuary and contains polar bears. Its north shore faces Lancaster Sound, which is a polar bear maternity den area and is noted for its high concentrations of marine wildlife.",
+ "id": "xsirmiliknational",
+ "name": "Sirmilik National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3060,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 3106,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3060
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T08:37:56+00:00"
+}

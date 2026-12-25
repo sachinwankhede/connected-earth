@@ -1,11 +1,5 @@
 # REVIEW-47.md
 
-## Grand Canyon National Park (`npgrandcanyon`)
-
-**Story** (43 words): Grand Canyon National Park is located in northwestern Arizona, USA, and covers 4,926.08 square kilometers. The park's central feature is the Grand Canyon, a gorge of the Colorado River, and it is home to animals like the Kaibab squirrel and the California condor.
-
-**Why it matters** (19 words): The park was an early success of the conservation movement and is designated as a UNESCO World Heritage Site.
-
 ## Great Basin National Park (`npgreatbasin`)
 
 **Story** (43 words): Great Basin National Park is a national park located in east-central Nevada, near the Utah border. Established 40 years ago in 1986, the park protects 77,180 acres. It is notable for its groves of ancient bristlecone pines, Lehman Caves, and Wheeler Peak Glacier.
@@ -89,4 +83,10 @@
 **Story** (31 words): Echo Canyon State Park is located in Nevada, United States, and surrounds the seventy-acre Echo Canyon Reservoir. The park was established after the building in 1969-1970 of the Echo Canyon Dam.
 
 **Why it matters** (20 words): It is a historical site along the Mormon trail and surrounds the Echo Canyon Reservoir in the Meadow Valley Wash.
+
+## Kershaw–Ryan State Park (`nvkershawryan`)
+
+**Story** (44 words): Kershaw–Ryan State Park is a public recreation area covering 265 acres at the northern end of Rainbow Canyon in Nevada, United States. Established as one of Nevada's first four state parks, it was settled in 1873 and features trails like the Canyon Overlook Trail.
+
+**Why it matters** (24 words): The park provides a public recreation area and habitat for various recorded species such as mule deer and multiple bird species within Rainbow Canyon.
 

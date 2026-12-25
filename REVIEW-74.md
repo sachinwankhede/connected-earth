@@ -1,5 +1,11 @@
 # REVIEW-74.md
 
+## Wasatch Mountain State Park (`utwasatchmountain`)
+
+**Story** (52 words): Wasatch Mountain State Park is a state park of Utah, United States, in the northern part of the state within the Wasatch Back area. Established in 1961, the park consists of 21,592 acres and sits at an elevation of 5,900 feet. Wildlife in the park includes deer, elk, wild turkeys, and moose.
+
+**Why it matters** (22 words): The park is named for the Wasatch Mountains and shares a short border with Deer Creek State Park on its southern part.
+
 ## Willard Bay State Park (`utwillardbay`)
 
 **Story** (37 words): Willard Bay State Park is located on the eastern shore of Willard Bay in Utah, USA. The man-made freshwater reservoir was completed in 1964 and covers 9,900 acres. The area features cottonwood and other high desert trees.
@@ -83,10 +89,4 @@
 **Story** (46 words): Lake Anna State Park is a state park located in Spotsylvania County in Virginia. Work to create the park began in 1972 and it opened formally in 1983. The land was initially the site of the Goodwin Gold Mine and later played host to Lake Anna.
 
 **Why it matters** (28 words): Lake Anna is a reservoir created to serve as a coolant for Dominion Power's nearby nuclear power plant. It was created by damming up the North Anna River.
-
-## Natural Bridge State Park (`vanaturalbridge`)
-
-**Story** (46 words): Natural Bridge is a geological formation in Rockbridge County, Virginia, United States, comprising a 215-foot-high natural arch with a span of 90 feet. It is situated within a gorge carved from the surrounding mountainous limestone terrain by Cedar Creek, a small tributary of the James River.
-
-**Why it matters** (33 words): Natural Bridge is the remains of the roof of a cave or tunnel through which Cedar Creek once flowed, and the bridge and its surroundings have been managed as Natural Bridge State Park.
 
