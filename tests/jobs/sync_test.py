@@ -59,6 +59,15 @@ class SyncTests(unittest.TestCase):
         out = self.r.sync(); self.assertEqual(out.returncode, 0, out.stdout + out.stderr)
         e = self.r.get('data/places/p.json'); self.assertEqual([x['title'] for x in e['sources']], ['Wikipedia: P', 'GBIF']); self.assertEqual(e['sources'][1]['at'], '2026-12-22'); self.assertEqual(e['imgwiki'], 'P State Park')
 
+    def test_two_add_runs_record_picture_attempts(self):
+        f = 'photos/places_tried.json'
+        self.start({f: {'a': {'commons': '2026-12-01'}, 'done': {'nearby': '2026-12-01'}}})
+        self.r.checkout('feature'); self.r.put(f, {'a': {'commons': '2026-12-20'}, 'done': {'nearby': '2026-12-01'}, 'new1': {'commons': '2026-12-25'}}); self.r.commit('one')
+        self.r.checkout('main'); self.r.put(f, {'a': {'commons': '2026-12-01', 'nearby': '2026-12-21'}, 'new2': {'commons': '2026-12-25'}}); self.r.commit('two')
+        self.r.checkout('feature'); self.assertNotEqual(self.r.merge_main().returncode, 0)
+        out = self.r.sync(); self.assertEqual(out.returncode, 0, out.stdout + out.stderr)
+        self.assertEqual(self.r.get(f), {'a': {'commons': '2026-12-20', 'nearby': '2026-12-21'}, 'new1': {'commons': '2026-12-25'}, 'new2': {'commons': '2026-12-25'}})
+
     def test_two_branches_add_prey_to_the_same_consumer(self):
         f = 'data/diets/wo/wolf.json'
         self.start({f: {'sid': 'wolf', 'prey': {'deer': {'ev': ['g'], 'k': 'e'}}}})

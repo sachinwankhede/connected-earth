@@ -2,6 +2,7 @@
 """syncmain.py: finish a merge of main into a data branch when the only clashes are the shared files that every data job edits.
   (data/species/rows/ needs nothing here: each species is its own file, so two branches only meet on a species both added, and then git merges identical files and a person looks at different ones)
   data/places/<id>.json  (pilot places too: they carry stage "pilot" until promoted) merged key by key: the branch keeps its food web (nodes, raw, ev, tip) when it rebuilt it, otherwise main's; main keeps everything else
+  photos/places_tried.json   per place id, both sides' attempts
   data/diets/<xx>/<sid>.json  (the eating-link table, #256) the prey of both sides; main wins on a prey both have
   jobs/names.json  every latin name from both sides; a real common name beats null, main's wins a tie
   jobs/state_queue.txt  the states both sides still list (each side removed the ones it finished), in main's order
@@ -43,6 +44,21 @@ def merge_diets(path):
     json.dump({'sid': (theirs or mine)['sid'], 'prey': dict(sorted(prey.items()))}, open(path, 'w'), ensure_ascii=False, separators=(',', ':')); git('add', path); return True
 diets_taken = [c for c in conf if c.startswith('data/diets/') and c.endswith('.json') and merge_diets(c)]
 conf = [c for c in conf if c not in diets_taken]
+def merge_tried(path):
+    """photos/places_tried.json {place id: {source: day}}: one shared line, so two picture-adding jobs always clash. Per place, the side that changed it wins; both changed: every source, the later day. An entry one side removed (a picture was found) stays removed."""
+    base, mine, theirs = show(1, path) or {}, show(2, path), show(3, path)
+    if mine is None or theirs is None: return False
+    out = {}
+    for k in sorted(set(mine) | set(theirs)):
+        m, b, t = mine.get(k, GONE), base.get(k, GONE), theirs.get(k, GONE)
+        if m == b: v = t
+        elif t == b: v = m
+        elif m is GONE or t is GONE: v = GONE
+        else: v = {x: max(m.get(x, ''), t.get(x, '')) for x in sorted(set(m) | set(t))}
+        if v is not GONE: out[k] = v
+    json.dump(out, open(path, 'w'), ensure_ascii=False, sort_keys=True); git('add', path); return True
+tried_taken = [c for c in conf if c == 'photos/places_tried.json' and merge_tried(c)]
+conf = [c for c in conf if c not in tried_taken]
 SHARED = ('jobs/names.json', 'jobs/state_queue.txt')
 other = [c for c in conf if c not in SHARED]
 if other: print('Conflicts that need a person:', ', '.join(other)); sys.exit(1)
@@ -56,4 +72,5 @@ if 'jobs/state_queue.txt' in conf:
     open('jobs/state_queue.txt', 'w').write(''.join(x + '\n' for x in theirs.split() if x in keep))
 print('resolved:', ', '.join(conf) or 'nothing to resolve')
 if taken: print('merged key by key (branch food web, main for the rest):', ', '.join(taken))
+if tried_taken: print('merged picture attempts (photos/places_tried.json)')
 if diets_taken: print('merged prey lists (eating-link table):', ', '.join(diets_taken))
