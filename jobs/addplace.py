@@ -103,11 +103,33 @@ def resolve_nodes(place, tab):
         if n.get('desc') and n['desc'] != row.get('desc'): s['desc'] = n['desc']
         slim.append(s)
     raw = [r for r in place['raw'] if r[0] not in gone and r[1] not in gone]
-    used = {x for r in raw for x in r[:2]}
-    gone |= {s['id'] for s in slim if s['id'] not in used}; slim = [s for s in slim if s['id'] in used]   # a node whose links all went with the left-out ones (sunlight and rainfall when no plant has a row) would fail build/validate.py
-    raw = [r for r in raw if r[0] not in gone and r[1] not in gone]
-    ev = {k: v for k, v in place.get('ev', {}).items() if not (set(k.split('>')) & gone)}
+    slim, raw, ev = without(slim, raw, place.get('ev', {}), gone)
     return slim, raw, ev, out
+
+
+def without(nodes, raw, ev, gone):
+    """(nodes, raw, ev) without the node ids `gone`, their links, and any node left with no link (sunlight and rainfall when no plant stays; build/validate.py refuses such a node)."""
+    gone = set(gone)
+    raw = [r for r in raw if r[0] not in gone and r[1] not in gone]
+    used = {x for r in raw for x in r[:2]}
+    gone |= {n['id'] for n in nodes if n['id'] not in used}
+    nodes = [n for n in nodes if n['id'] not in gone]
+    raw = [r for r in raw if r[0] not in gone and r[1] not in gone]
+    return nodes, raw, {k: v for k, v in ev.items() if not (set(k.split('>')) & gone)}
+
+
+def keep_recorded(place, rings, root, evidence=None):
+    """Leave out the species with no GBIF record inside the outline (#2343: the main list needs a record for every species). Changes `place`; -> ({species row: record}, [Latin names left out]). A lookup that failed leaves the species in."""
+    if evidence is None:
+        import regenerate
+        evidence = regenerate.gbif_evidence
+    found, none = evidence(place, rings, root)
+    if none:
+        tab = species.table(root); names = set(none)
+        gone = {n['id'] for n in place['nodes'] if (tab.get(n['sp']) or {}).get('latin') in names}
+        place['nodes'], place['raw'], place['ev'] = without(place['nodes'], place['raw'], place.get('ev', {}), gone)
+        if (place.get('tip') or {}).get('id') not in {n['id'] for n in place['nodes']}: place.pop('tip', None)
+    return found, none
 
 
 def article_step(place, full, wiki=None):
@@ -208,12 +230,20 @@ def gather_for(root, key='', dry=False):
                 except Exception as ex: o = None; nowhy = str(ex)[:120]
                 else: nowhy = 'no boundary on Wikidata or OpenStreetMap matches the name near the point'
             steps['outline'] = {'result': 'found', 'detail': '%s, %d rings (%s)' % (o[0], len(o[1]), osrc)} if o else {'result': 'missing', 'detail': nowhy}
+            area = {}
+            if o:
+                try:
+                    place['id'] = pid
+                    area, none = keep_recorded(place, o[1], root)
+                except Exception as ex: print('area records not checked for %s: %s' % (pid, str(ex)[:120]), file=sys.stderr)
+                else:
+                    if none: steps['species'] = {'result': 'found' if len(place['nodes']) >= contracts.PLACE_PILOT_MIN_NODES else 'missing', 'detail': steps['species']['detail'] + '; no record inside the outline: ' + ', '.join(none)}
             entry, jpg, pwhy = picture_step(place, scratch)
             steps['picture'] = {'result': 'found', 'detail': '%s | %s' % (entry.get('l', ''), entry.get('a', ''))} if entry else {'result': 'missing', 'detail': pwhy}
             if all(steps[k]['result'] == 'found' for k in ('species', 'article', 'outline', 'picture')): sty, rtext, steps['story'] = story_step(place, tab, key, dry, pid)
             else: sty, rtext = None, None; steps['story'] = {'result': 'skipped', 'detail': 'an earlier step failed (no paid call is made for a place that is refused anyway)'}
             if sty: place.update(story=sty['story'], matters=sty['matters'])
-            held = {'entry': entry, 'jpg': jpg, 'outline': o, 'story_by': (sty['writer'], sty['judge']) if sty else None, 'story_title': sty.get('title') if sty else None, 'osrc': osrc, 'opage': opage}
+            held = {'area': area, 'entry': entry, 'jpg': jpg, 'outline': o, 'story_by': (sty['writer'], sty['judge']) if sty else None, 'story_title': sty.get('title') if sty else None, 'osrc': osrc, 'opage': opage}
 
             def commit():
                 import place_photos as pp, outline_records as orc, journeydata
@@ -225,6 +255,8 @@ def gather_for(root, key='', dry=False):
                     rec = orc.OutlineRecords(root); rec.record(pid, held['osrc'], page=orc.padus_page(held['outline'][0]) if held['osrc'] == 'padus' else held['opage'], inputs=orc.outline_inputs(place)); rec.commit()
                 if held['story_by']:
                     import place_inputs; pi = place_inputs.PlaceInputs(root); pi.set_story(pid, *held['story_by'], title=held.get('story_title') or place.get('imgwiki')); pi.commit()   # which models wrote and passed the story; the research text is not kept (#1301)
+                if held['area']:
+                    import place_inputs; pi = place_inputs.PlaceInputs(root); pi.add_area(pid, held['area']); pi.commit()
                 journeydata.add_segment(root, [pid], 'addplace')
             return steps, place, commit
         finally:
