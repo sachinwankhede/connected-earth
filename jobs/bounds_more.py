@@ -53,13 +53,14 @@ def pack(rings):
         if sum(len(f) // 2 for f in out) <= MAXPTS or tol > 0.05: return out
         tol *= 1.6
 WHC = []   # the UNESCO World Heritage ids of the place's Wikidata item (property P757): OpenStreetMap maps a site's boundary under ref:whc, which a name search can miss (#1873)
+OSMREL = []   # the OpenStreetMap relation the place's Wikidata item names (property P402): the same object, found by id when the name search misses it (Kanha)
 OTHER = []   # other names of the place from its Wikidata item (native label, official name, English aliases): OpenStreetMap often names a park in the local language (#1617)
 def other_names(ent):
     out = [v['mainsnak']['datavalue']['value'].get('text', '') for p in ('P1705', 'P1448') for v in ent.get('claims', {}).get(p, []) if 'datavalue' in v.get('mainsnak', {})]
     out += [ent.get('labels', {}).get('en', {}).get('value', '')] + [a.get('value', '') for a in ent.get('aliases', {}).get('en', [])]
     return list(dict.fromkeys(n for n in out if n))
 def wikidata(e):
-    del OTHER[:]; del WHC[:]
+    del OTHER[:]; del WHC[:]; del OSMREL[:]
     t = None
     for s in e.get('sources', []):
         m = re.match(r'https://en\.wikipedia\.org/wiki/([^#?]+)', s.get('url', ''))
@@ -70,6 +71,7 @@ def wikidata(e):
         if not q.startswith('Q'): continue
         OTHER.extend(other_names(ent))
         WHC.extend(str(v['mainsnak']['datavalue']['value']) for v in ent.get('claims', {}).get('P757', []) if 'datavalue' in v.get('mainsnak', {}))
+        OSMREL.extend('R' + str(v['mainsnak']['datavalue']['value']) for v in ent.get('claims', {}).get('P402', []) if 'datavalue' in v.get('mainsnak', {}))
         v = ent.get('claims', {}).get('P3896')
         return q, (v[0]['mainsnak']['datavalue']['value'] if v and 'datavalue' in v[0]['mainsnak'] else None)
     return None, None
@@ -196,6 +198,8 @@ def outline_for(e):
             OTHER[:0] = ref[5:].split('|')
         if shape:
             rings = from_commons(shape); src = 'wikidata'; page = 'https://www.wikidata.org/wiki/' + qid
+        if not rings and OSMREL:
+            rings, page = from_pin(OSMREL[0]); src = 'osm'
         if not rings:
             rings, page = from_osm(e, qid); src = 'osm'
         if not rings and WHC:
