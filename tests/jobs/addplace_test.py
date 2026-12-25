@@ -170,6 +170,17 @@ class Recorded(PT.Base):
         self.assertEqual((place['nodes'], place['raw'], place['ev'], none), ([], [], {}, [tab[sid]['latin']])); self.assertNotIn('tip', place)
 
 
+class Sizes(unittest.TestCase):
+    def test_the_large_copy_is_stored_with_the_small_one(self):   # #2353
+        calls = []
+        class W:
+            def put(self, pid, entry, jpg): calls.append(('put', pid, sorted(entry), jpg))
+            def put_large(self, pid, webp): calls.append(('large', pid, webp))
+            def commit(self): calls.append(('commit',))
+        A.put_picture(W(), 'x', {'a': 'b', 'large': b'L'}, b'S')
+        self.assertEqual(calls, [('put', 'x', ['a'], b'S'), ('large', 'x', b'L'), ('commit',)])
+
+
 class PromoteAddedTests(unittest.TestCase):
     RES = [{'id': 'a', 'status': 'added'}, {'id': None, 'status': 'refused'}, {'id': 'b', 'status': 'added'}]
 

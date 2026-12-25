@@ -151,15 +151,25 @@ def cite_article(place, page, today, rev=None):
         else: s.pop('rev', None)
 
 
+def put_picture(w, pid, entry, jpg):
+    """Store the picture and, when there is one, its larger copy, in one commit."""
+    entry = dict(entry); big = entry.pop('large', None)
+    w.put(pid, entry, jpg)
+    if big: w.put_large(pid, big)
+    w.commit()
+
+
 def picture_step(place, scratch):
-    """Look for a licensed picture in a scratch folder; returns (entry, jpg bytes, why)."""
+    """Look for a licensed picture in a scratch folder; returns (entry, jpg bytes, why). The larger copy is made at the same time and travels in entry['large'] (WebP bytes; owner 25 Dec: every size at once, #2353)."""
     import place_photos as pp, placepictures as pic
     w = pp.PlacePhotos(scratch)
     unit = dict(id=place['id'], title=place['imgwiki'], name=place['name'], short=place.get('short') or '', lat=place['lat'], lon=place['lon'], place=place.get('place') or '', region=place.get('place') or '', country='')
-    pic.acquire(w, [unit], dry=False, large=None, log=lambda *a, **k: None)
+    pic.acquire(w, [unit], dry=False, large=pic.make_large, log=lambda *a, **k: None)
     if not w.has(place['id']): return None, None, 'no source had a licensed picture with a named author'
     entry = w.pics[place['id']]
-    return entry, open(os.path.join(scratch, 'photos', 'places', entry['f']), 'rb').read(), None
+    lg = os.path.join(scratch, 'photos', 'places-lg', place['id'] + '.webp')
+    big = open(lg, 'rb').read() if os.path.exists(lg) else None
+    return dict(entry, large=big) if big else entry, open(os.path.join(scratch, 'photos', 'places', entry['f']), 'rb').read(), None
 
 
 MAX_LIVE = 25   # a live run adds at most this many places (a batch the owner can read in one sitting; also the cap on Gemini calls: two per place, 15 s apart)
@@ -248,7 +258,7 @@ def gather_for(root, key='', dry=False):
             def commit():
                 import place_photos as pp, outline_records as orc, journeydata
                 if held['entry']:
-                    w = pp.PlacePhotos(root); w.put(pid, held['entry'], held['jpg']); w.commit()
+                    put_picture(pp.PlacePhotos(root), pid, held['entry'], held['jpg'])
                 if held['outline']:
                     f = os.path.join(root, 'data', 'outlines', pid + '.json'); os.makedirs(os.path.dirname(f), exist_ok=True)
                     json.dump(dict({'n': held['outline'][0], 'r': held['outline'][1]}, **({} if held['osrc'] == 'padus' else {'s': held['osrc']})), open(f, 'w'), separators=(',', ':'), ensure_ascii=False)
