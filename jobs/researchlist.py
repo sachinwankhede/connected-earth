@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """researchlist.py <spec>: research several places in one job (research.py does each one).
   spec = id1,id2,...        those places
-  spec = next:N[:prefix]    the next N places in data/ that have no story yet and no research file on the `research` branch,
+  spec = next:N[:prefix]    the next N places (main first, then pilot) in data/ that have no story yet and no research file on the `research` branch,
                             optionally only ids starting with a prefix (wh = World Heritage, np = national parks)
 Prints the ids it did. Needs the web (run by the data-gemini-stories workflow (research job))."""
 import json, os, subprocess, sys
@@ -33,7 +33,8 @@ def pick(spec):
     a = spec.split(':'); n = int(a[1]); pre = a[2] if len(a) > 2 else ''
     done = have(); out = [i for i in stale() if i.startswith(pre)][:n]
     sys.path.insert(0, os.path.join(ROOT, 'build')); import journeydata
-    order = journeydata.order()[0]
+    main_ids, pilot_ids = journeydata.order()
+    order = list(main_ids) + list(pilot_ids)   # main first; a pilot park needs a story to reach main (#1478)
     for i in order:
         if len(out) >= n: break
         p = os.path.join(ROOT, 'data', 'places', i + '.json')

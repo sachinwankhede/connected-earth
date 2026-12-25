@@ -14,4 +14,16 @@ class Empty(unittest.TestCase):
         self.assertEqual(RL.read_at('no-such-place'), 0)
 
 
+class Pilot(unittest.TestCase):
+    def test_pilot_places_are_researched_after_main_ones(self):   # #1478
+        import json
+        from unittest import mock
+        d = tempfile.mkdtemp(); os.makedirs(os.path.join(d, 'data', 'places'))
+        for i in ('m1', 'p1'): json.dump({}, open(os.path.join(d, 'data', 'places', i + '.json'), 'w'))
+        sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))), 'build'))
+        import journeydata
+        with mock.patch.object(RL, 'ROOT', d), mock.patch.object(RL, 'have', set), mock.patch.object(RL, 'stale', list), mock.patch.object(journeydata, 'order', lambda root=None: (['m1'], ['p1'])):
+            self.assertEqual(RL.pick('next:5'), ['m1', 'p1'])
+
+
 if __name__ == '__main__': unittest.main()
