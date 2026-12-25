@@ -1,8 +1,8 @@
 {
  "entry": {
-  "attempts": 1,
+  "attempts": 2,
   "hold_until": "2027-01-24",
-  "reason": "summary",
+  "reason": "trophic",
   "steps": {
    "conservation": {
     "detail": "LC",
@@ -17,8 +17,8 @@
     "result": "found"
    },
    "summary": {
-    "detail": "the summary never names the species (krameri): the page is probably about its genus or a neighbouring species; a person decides",
-    "result": "missing"
+    "detail": "The rose-ringed parakeet, also known as the ring-necked parakeet, or colloquiall",
+    "result": "found"
    },
    "taxonomy": {
     "detail": "exact Psittacula krameri (Scopoli, 1769)",

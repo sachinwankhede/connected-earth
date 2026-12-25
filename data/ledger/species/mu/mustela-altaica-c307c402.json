@@ -1,8 +1,8 @@
 {
  "entry": {
-  "attempts": 1,
+  "attempts": 2,
   "hold_until": "2027-01-24",
-  "reason": "summary",
+  "reason": "trophic",
   "steps": {
    "conservation": {
     "detail": "NT",
@@ -17,8 +17,8 @@
     "result": "found"
    },
    "summary": {
-    "detail": "the summary never names the species (altaica): the page is probably about its genus or a neighbouring species; a person decides",
-    "result": "missing"
+    "detail": "The mountain weasel, also known as the pale weasel, Altai weasel or solongoi, pr",
+    "result": "found"
    },
    "taxonomy": {
     "detail": "exact Mustela altaica Pallas, 1811",

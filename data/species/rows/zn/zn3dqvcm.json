@@ -1,0 +1,49 @@
+{
+ "about": "The Oriental turtle dove or rufous turtle dove is a member of the bird family Columbidae. The species has a wide native distribution range from Central Asia east across Asia to Japan.",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1389577667,
+  "title": "Streptopelia orientalis"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "c": "LC",
+  "q": "Q704987"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Streptopelia orientalis",
+ "name": "Oriental turtle dove",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "zn3dqvcm",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Aves",
+  "conf": 99,
+  "family": "Columbidae",
+  "gname": "Streptopelia orientalis (Latham, 1790)",
+  "key": 2495681,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Columbiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "order-default"
+ },
+ "wiki": "Streptopelia orientalis"
+}

@@ -1,0 +1,48 @@
+{
+ "about": "The jackfruit or jakfruit is a fruit tree in the mulberry family of Moraceae.",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1391131463,
+  "title": "Artocarpus heterophyllus"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Artocarpus heterophyllus",
+ "name": "Jackfruit",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "3z2pgvgf",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Moraceae",
+  "gname": "Artocarpus heterophyllus Lam.",
+  "key": 2984565,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "plant"
+ },
+ "wiki": "Artocarpus heterophyllus"
+}
