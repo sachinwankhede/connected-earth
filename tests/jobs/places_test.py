@@ -377,7 +377,12 @@ class Admission(Base):
         RT.w(self.d, 'photos/places/places.json', {'p4': {'f': 'p4.jpg'}}); RT.w(self.d, 'data/place_inputs/p4.json', {'area': {'ss%02d-x' % i: 'gbif:%d:outline:%d' % (i + 1, i + 7) for i in range(10)}}); self.pl = P.Places(self.d)   # every species has its area record (owner 17 Dec, #1599)
         r = self.pl.update('p4', {'stage': None}, dry=True); self.assertEqual((r['status'], r['reason']), ('refused', 'outline'))   # #1617
         RT.w(self.d, 'data/outlines/p4.json', {'n': 'x', 'r': []}); self.pl = P.Places(self.d)
-        self.assertEqual(self.pl.update('p4', {'stage': None}, dry=True)['status'], 'updated')
+        r = self.pl.update('p4', {'stage': None}, dry=True); self.assertEqual((r['status'], r['reason']), ('refused', 'admission'))   # owner 22 Dec, #2122: the writer also refuses an unsourced move
+        self.assertTrue(all(e.startswith('not sourced: ') for e in r['errors']), r['errors'])
+        RT.w(self.d, 'photos/place-records/p4/p4.json', {'pic': {'f': 'p4.jpg', 'a': 'A. Author', 'l': 'CC BY 4.0', 'p': 'https://commons.wikimedia.org/wiki/File:X.jpg'}})
+        RT.w(self.d, 'data/outline-records/p4.json', {'source': 'OSM', 'licence': 'ODbL', 'licence link': 'https://opendatacommons.org/licenses/odbl/'})
+        sourced = {'stage': None, 'sources': [{'title': 'Wikipedia', 'url': 'https://en.wikipedia.org/wiki/X', 'at': '2026-12-25'}], 'textFrom': {'rule': 'written', 'at': '2026-12-25'}}
+        r = self.pl.update('p4', sourced, dry=True); self.assertEqual(r['status'], 'updated', r)
 
     def test_unsupported_listings_are_held_not_thrown_away(self):   # owner 14 Dec, #1601
         import place_inputs
