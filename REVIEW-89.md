@@ -50,9 +50,9 @@
 
 ## Manas National Park (`xmanasnational`)
 
-**Story** (39 words): Manas National Park is located in the Himalayan foothills in Assam, India, and covers 500 square kilometres. It is known for rare and endangered endemic wildlife such as the Assam roofed turtle, hispid hare, golden langur and pygmy hog.
+**Story** (43 words): Manas National Park covers 500 square kilometres in Assam, India, in the Himalayan foothills. It borders the Royal Manas National Park in Bhutan and is famous for rare and endangered wildlife like the pygmy hog, golden langur, hispid hare, and Assam roofed turtle.
 
-**Why it matters** (23 words): Manas National Park is a biosphere reserve and a UNESCO World Heritage Site known for its exceptional biodiversity, scenery, and variety of habitats.
+**Why it matters** (34 words): The park is a biosphere reserve and a UNESCO World Heritage Site known for its exceptional biodiversity, scenery, and variety of habitats. It hosts the only known population of pygmy hogs in the world.
 
 ## Codru Nature Reserve (Codrii) (`xmoldova`)
 

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text regarding the park's location, size, and wildlife, and the language is appropriate for a children's atlas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Manas National Park covers 500 square kilometres in Assam, India, in the Himalayan foothills. It borders the Royal Manas National Park in Bhutan and is famous for rare and endangered wildlife like the pygmy hog, golden langur, hispid hare, and Assam roofed turtle.",
+ "matters": "The park is a biosphere reserve and a UNESCO World Heritage Site known for its exceptional biodiversity, scenery, and variety of habitats. It hosts the only known population of pygmy hogs in the world.",
+ "id": "xmanasnational",
+ "name": "Manas National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 4831,
+  "candidatesTokenCount": 59,
+  "totalTokenCount": 4890,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4831
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-25T08:55:29+00:00"
+}
