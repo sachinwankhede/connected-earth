@@ -1,4 +1,5 @@
 import os, sys, unittest
+from unittest import mock
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'jobs'))
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'lib')); sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'build'))
 import regenerate as T
@@ -12,7 +13,6 @@ def gen(**kw):
     g = {'nodes': [{'id': 'sun', 'name': 'Sunlight', 'xh': .1}, {'id': 'oak', 'name': 'Oak', 'xh': .3}, {'id': 'deer', 'name': 'Deer', 'xh': .6}, {'id': 'wolf', 'name': 'Wolf', 'xh': .8}, {'id': 'moss', 'name': 'Moss', 'xh': .2}],
          'raw': [['sun', 'moss', 'r'], ['moss', 'deer'], ['deer', 'wolf']], 'ev': {'moss>deer': ['g', 'a', 'b'], 'deer>wolf': ['w', 'c', 'd']}}
     g.update(kw); return g
-
 
 class StampSources(unittest.TestCase):   # #1959: a source is dated only when it was really read
     SRC = [{'title': 'Wikipedia: X', 'url': 'u', 'at': '2026-12-01', 'rev': 3}, {'title': 'GBIF: species occurrence records', 'url': 'g', 'at': 'unknown'}, {'title': 'GloBI: Global Biotic Interactions', 'url': 'b', 'at': 'unknown'}]
@@ -34,7 +34,6 @@ class StampSources(unittest.TestCase):   # #1959: a source is dated only when it
         import tempfile
         r = T.evidence_only(place, None, tempfile.mkdtemp(), dry=True, evidence=lambda *a, **k: ({}, []), w=w, today='2026-12-21')
         self.assertTrue(r.get('gbif_dated')); self.assertEqual(calls[0][1]['sources'][1]['at'], '2026-12-21'); self.assertEqual(calls[0][1]['sources'][2]['at'], 'unknown')
-
 
 class StampRead(unittest.TestCase):   # #1544: GBIF and GloBI are dated only when the draft step read them without a failed request
     SRC = StampSources.SRC
@@ -59,7 +58,6 @@ class StampRead(unittest.TestCase):   # #1544: GBIF and GloBI are dated only whe
         self.assertIsNone(T.stamp_read({'sources': [{'title': 'GBIF: x', 'at': '2026-12-02'}, {'title': 'GloBI: y', 'at': '2026-12-02'}]}, '2026-12-21'))
         self.assertIsNone(T.stamp_read({}, '2026-12-21'))
 
-
 class Missing(unittest.TestCase):
     def test_a_species_with_a_sourced_link_and_no_row_is_reported(self):
         rows = {k: v for k, v in ROWS.items() if k != 'wolf'}
@@ -72,7 +70,6 @@ class Missing(unittest.TestCase):
         self.assertNotIn('tl', m['Rabbit'])
 
     def test_nothing_is_reported_when_every_species_has_a_row(self): self.assertEqual(T.missing(PLACE, gen(), ROWS), [])
-
 
 class BaseNodes(unittest.TestCase):   # #1544: regenerate adds the sunlight node a place lacks
     TAB = {'sunlight': {'sk': 'resource', 'cat': 'abiotic'}, 'quercus': {'sk': 'taxon', 'tl': 1}, 'bryum': {'sk': 'taxon', 'tl': 1}, 'cervus': {'sk': 'taxon', 'tl': 2}}
@@ -102,7 +99,6 @@ class BaseNodes(unittest.TestCase):   # #1544: regenerate adds the sunlight node
     def test_the_id_does_not_clash_with_a_node_of_the_place(self):
         p = self.place(); p['nodes'].append({'id': 'sun', 'sp': 'cervus', 'xh': .9})
         self.assertEqual(T.base_nodes(p, self.TAB)[0][0]['id'], 'sun2')
-
 
 class Merge(unittest.TestCase):
     def test_adds_a_species_with_a_sourced_link_and_its_sun_link(self):
@@ -138,14 +134,12 @@ class Merge(unittest.TestCase):
         self.assertIn('rain', ids); self.assertIn(['rain', 'moss', 'r'], r)
         self.assertTrue(all(e[0] in ids and e[1] in ids for e in r), 'every link names a node the place has')
 
-
 class Where(unittest.TestCase):
     def test_a_state_code_becomes_its_name_and_an_unknown_place_is_refused(self):
         sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'lib')); sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'build'))
         self.assertEqual(T.where({'states': ['02']}), ({'state': 'Alaska'}, 'Alaska'))
         self.assertEqual(T.where({'country': '450'})[1], 'Madagascar')
         self.assertEqual(T.where({}), (None, None))
-
 
 class Cap(unittest.TestCase):
     def test_a_live_run_takes_up_to_the_cap_and_refuses_more(self):
@@ -154,7 +148,6 @@ class Cap(unittest.TestCase):
             buf = io.StringIO()
             with contextlib.redirect_stdout(buf): rc = T.main(['--ids', '|'.join('p%d' % i for i in range(n))])
             self.assertEqual(rc, code); self.assertIn('give 1 to %d place ids' % T.MAX_LIVE, buf.getvalue())
-
 
 class Radius(unittest.TestCase):
     def _main(self, ids):
@@ -178,17 +171,12 @@ class Radius(unittest.TestCase):
         T.run(root, [no_outline, with_outline], dry=True, build=build, radii={no_outline: 40, with_outline: 40}, evidence=lambda *a, **k: ({}, []), cd_pairs={})
         self.assertEqual(seen[no_outline], (40, False)); self.assertEqual(seen[with_outline], (None, True))
 
-
 class RefusedMove(unittest.TestCase):
     def test_a_refused_move_keeps_the_new_species_in_pilot(self):   # #2343
         class W:
             def update(self, pid, changes, dry=False, area=None): return {'status': 'refused' if changes.get('stage') == 'main' else 'updated'}
         r, ch, area = T.write_move(W(), 'x', {'stage': 'pilot'}, {'nodes': [1], 'stage': 'main'}, {'nodes': [1]}, {'a': 'b'})
         self.assertEqual((r['status'], ch, area), ('updated', {'nodes': [1]}, 'search'))
-
-
-if __name__ == '__main__': unittest.main()
-
 
 class AreaRadius(unittest.TestCase):
     def test_radius_from_area(self):
@@ -213,14 +201,20 @@ class AreaRadius(unittest.TestCase):
         res = T.run(root, [no_outline], dry=True, build=build, radii={no_outline: 'auto'}, evidence=lambda *a, **k: ({}, []), cd_pairs={}, area_of=lambda p: 90000.0)
         self.assertEqual(res[0]['status'], 'refused'); self.assertIn('radius', res[0]['reason'])
 
-
 class Promote(unittest.TestCase):
     class W:
+        root = '.'
         def __init__(self, bad): self.bad = bad
         def admission(self, p): return self.bad if p.get('stage') == 'main' else []
+    def setUp(self):   # what a place records about its sources has its own test below
+        for p in (mock.patch('admission.unsourced', return_value=[]), mock.patch.object(T, 'base_nodes', return_value=([], []))):
+            p.start(); self.addCleanup(p.stop)
+    def test_a_place_with_something_unsourced_stays_in_pilot(self):   # owner 22 Dec (#2122)
+        with mock.patch('admission.unsourced', return_value=['outline without its credit']):
+            self.assertEqual(T.promote(self.W([]), {'stage': 'pilot'}, {'nodes': [1]}), {'nodes': [1]})
     def test_a_pilot_place_that_now_has_everything_moves_to_main_and_one_that_does_not_stays(self):
-        ch = {'nodes': [1]}
-        self.assertEqual(T.promote(self.W([]), {'stage': 'pilot'}, ch), {'nodes': [1], 'stage': 'main'})
+        ch = {'blurb': 'x'}
+        self.assertEqual(T.promote(self.W([]), {'stage': 'pilot'}, ch), {'blurb': 'x', 'stage': 'main'})
         self.assertEqual(T.promote(self.W(['species 5<12']), {'stage': 'pilot'}, ch), ch)
         self.assertEqual(T.promote(self.W([]), {}, ch), ch)          # a main place stays as it is
 
@@ -234,7 +228,6 @@ class Promote(unittest.TestCase):
         out2 = T.promote(W2([]), dict(pl, tip={'id': 'n3'}), {})   # the tip is a pilot species: it cannot be skipped
         self.assertNotIn('stage', out2)
 
-
 class PromoteWithoutChange(unittest.TestCase):
     def test_a_ready_pilot_place_moves_to_main_even_when_regenerate_finds_nothing_new(self):   # owner 9 Dec
         import json as J, sys
@@ -243,9 +236,9 @@ class PromoteWithoutChange(unittest.TestCase):
         import places as PL
         w = PL.Places(root); pid = next((i for i, e in w.places.items() if e.get('stage') == 'pilot' and not w.admission(dict(e, stage='main')) and e.get('nodes')), None)
         if not pid: self.skipTest('no ready pilot place')
-        out = T.run(root, [pid], dry=True, build=lambda *a, **k: ({'nodes': [], 'raw': [], 'ev': {}}, None), evidence=lambda *a, **k: ({}, []), cd_pairs={})
+        with mock.patch('admission.unsourced', return_value=[]):
+            out = T.run(root, [pid], dry=True, build=lambda *a, **k: ({'nodes': [], 'raw': [], 'ev': {}}, None), evidence=lambda *a, **k: ({}, []), cd_pairs={})
         self.assertEqual((out[0]['status'], out[0].get('promoted')), ('updated', True), out[0])
-
 
 class DatedWhenRead(unittest.TestCase):   # #1544: a full regenerate dates GBIF and GloBI only after a clean read
     def _run(self, failed):
@@ -267,7 +260,6 @@ class DatedWhenRead(unittest.TestCase):   # #1544: a full regenerate dates GBIF 
     def test_a_read_with_a_failed_request_dates_nothing(self):
         r = self._run(True); self.assertEqual(r['status'], 'unchanged', r)
 
-
 class Evidence(unittest.TestCase):
     def test_gbif_evidence_records_an_occurrence_and_lists_species_without_one(self):   # #1456
         import json as J, re
@@ -276,6 +268,7 @@ class Evidence(unittest.TestCase):
         pid = next((i for i in names if os.path.exists(os.path.join(root, 'data/outlines', i + '.json'))), None)
         if not pid: self.skipTest('no place with an outline')
         place = J.load(open(os.path.join(root, 'data/places', pid + '.json'))); rings = J.load(open(os.path.join(root, 'data/outlines', pid + '.json')))['r']
+        shape = mock.patch.object(T, 'search_shape', return_value=('POLYGON((0 0,1 0,1 1,0 0))', 'outline')); shape.start(); self.addCleanup(shape.stop)   # not the geometry of whichever real outline sorts first
         seen = []
         def getj(url):
             k = int(re.search(r'taxonKey=(\d+)', url).group(1)); seen.append(k)
@@ -287,7 +280,6 @@ class Evidence(unittest.TestCase):
 
     def test_a_place_without_an_outline_uses_a_circle(self):
         w, how = T.search_shape({'lat': 10.0, 'lon': 20.0}, None, 6.0); self.assertEqual(how, 'circle6'); self.assertTrue(w.startswith('POLYGON((')); self.assertEqual(w.split(',')[0].split('((')[1].count(' '), 1)
-
 
 class Rule1(unittest.TestCase):
     def test_check_lists_species_with_no_sighting_in_the_area(self):
@@ -339,3 +331,7 @@ class Rule1(unittest.TestCase):
         keys, trunc, ok = T.species_keys_in_area('POLYGON((0 0,1 0,1 1,0 0))', getj=lambda u: {'facets': [{'counts': [{'name': '5', 'count': 2}, {'name': '9', 'count': 1}]}]}, limit=2000)
         self.assertEqual((keys, trunc, ok), ({5, 9}, False, True))
         self.assertEqual(T.species_keys_in_area('x', getj=lambda u: None)[2], False)
+
+
+if __name__ == '__main__':
+    unittest.main()

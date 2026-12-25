@@ -21,8 +21,6 @@ class BudgetTest(unittest.TestCase):
         out = regenerate.run(R, ['nope1', 'nope2', 'nope3'], dry=True, left=left, cd_pairs={})
         self.assertEqual(len(out), 3); self.assertEqual(left, [])
 
-if __name__ == '__main__': unittest.main()
-
 class CapTest(unittest.TestCase):
     def test_a_place_never_goes_past_34_species(self):
         place = {'nodes': [{'id': 'p%d' % i, 'sp': 'sp%d' % i, 'xh': 1} for i in range(33)], 'raw': [], 'ev': {}}
@@ -31,3 +29,7 @@ class CapTest(unittest.TestCase):
                'raw': [['p0', 'a%d' % i] for i in range(4)], 'ev': {'p0>a%d' % i: ['g'] for i in range(4)}}
         nodes, raw, ev, added = regenerate.merge(place, gen, rows)
         self.assertEqual(len(nodes), 34); self.assertEqual(len(added), 1)
+
+
+if __name__ == '__main__':
+    unittest.main()
