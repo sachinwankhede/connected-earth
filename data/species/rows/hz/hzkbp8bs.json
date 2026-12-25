@@ -1,0 +1,48 @@
+{
+ "about": "Diospyros melanoxylon, the Coromandel ebony or East Indian ebony, is a species of flowering tree in the family Ebenaceae native to India and Sri Lanka; it has a hard, dry bark.",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1360219277,
+  "title": "Diospyros melanoxylon"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Diospyros melanoxylon",
+ "name": "Diospyros melanoxylon",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "hzkbp8bs",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Ebenaceae",
+  "gname": "Diospyros melanoxylon Roxb.",
+  "key": 7715874,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ericales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "plant"
+ },
+ "wiki": "Diospyros melanoxylon"
+}

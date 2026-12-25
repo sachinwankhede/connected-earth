@@ -1,0 +1,48 @@
+{
+ "about": "Graphium nomius, the spot swordtail, is a butterfly found in South and Southeast Asia that belongs to the swallowtail family.",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1301047857,
+  "title": "Graphium nomius"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Graphium nomius",
+ "name": "Graphium nomius",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "rtchhd5f",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Papilionidae",
+  "gname": "Graphium nomius (Esper, 1798)",
+  "key": 5141242,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "order-default"
+ },
+ "wiki": "Graphium nomius"
+}

@@ -1,0 +1,48 @@
+{
+ "about": "Castalius rosimon, the common Pierrot, is a small butterfly found in South and Southeast Asia that belongs to the lycaenids, or blues family.",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1388657200,
+  "title": "Castalius rosimon"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Castalius rosimon",
+ "name": "Castalius rosimon",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "cg32wphh",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Lycaenidae",
+  "gname": "Castalius rosimon (Fabricius, 1775)",
+  "key": 1932607,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "order-default"
+ },
+ "wiki": "Castalius rosimon"
+}

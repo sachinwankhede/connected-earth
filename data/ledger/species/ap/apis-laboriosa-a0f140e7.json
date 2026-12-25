@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-24",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 3.0, L. Shyamal)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "Apis laboriosa or Himalayan giant honey bee, is the world's largest honey bee; s",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Apis laboriosa Smith, 1871",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-25"
+ },
+ "key": "Apis laboriosa"
+}

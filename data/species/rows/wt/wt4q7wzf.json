@@ -1,0 +1,48 @@
+{
+ "about": "Junonia iphita, the chocolate pansy or chocolate soldier, is a butterfly found in Asia.",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1385027425,
+  "title": "Junonia iphita"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Junonia iphita",
+ "name": "Chocolate pansy",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "wt4q7wzf",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Nymphalidae",
+  "gname": "Junonia iphita (Cramer, 1782)",
+  "key": 5130444,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "order-default"
+ },
+ "wiki": "Junonia iphita"
+}

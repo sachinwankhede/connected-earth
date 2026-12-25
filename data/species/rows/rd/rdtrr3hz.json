@@ -1,0 +1,48 @@
+{
+ "about": "Santalum album is a small tropical tree, and the traditional source of sandalwood oil. It is native to Indonesia, the Philippines, and Western Australia.",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1365075216,
+  "title": "Santalum album"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Santalum album",
+ "name": "Sandalwood",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "rdtrr3hz",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Santalaceae",
+  "gname": "Santalum album L.",
+  "key": 2889785,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Santalales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "plant"
+ },
+ "wiki": "Santalum album"
+}

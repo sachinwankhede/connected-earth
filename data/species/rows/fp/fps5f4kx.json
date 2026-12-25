@@ -1,0 +1,48 @@
+{
+ "about": "Syzygium laetum , commonly known as manjachamba, is a species of flowering plant in the family Myrtaceae.",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1386633683,
+  "title": "Syzygium laetum"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Syzygium laetum",
+ "name": "Syzygium laetum",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "fps5f4kx",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Myrtaceae",
+  "gname": "Syzygium laetum (Ham.) Gandhi",
+  "key": 3184698,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Myrtales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "plant"
+ },
+ "wiki": "Syzygium laetum"
+}

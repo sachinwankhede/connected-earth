@@ -1,0 +1,48 @@
+{
+ "about": "Jatropha podagrica is a species of flowering, caudiciform succulent plant in the spurge family, Euphorbiaceae, aligning it closely with related genera such as Croton, Euphorbia and Ricinus (castor…",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1388601241,
+  "title": "Jatropha podagrica"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Jatropha podagrica",
+ "name": "Goutystalk nettlespurge",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "77kqshc7",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Euphorbiaceae",
+  "gname": "Jatropha podagrica Hook.",
+  "key": 3073016,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "plant"
+ },
+ "wiki": "Jatropha podagrica"
+}

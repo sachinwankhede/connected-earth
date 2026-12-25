@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-24",
+  "reason": "summary",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 4.0, J. Patrick Fischer)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "the summary never names the species (orientalis): the page is probably about its genus or a neighbouring species; a person decides",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Streptopelia orientalis (Latham, 1790)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "2 (its order (Columbiformes) eats plants as a rule)",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-25"
+ },
+ "key": "Streptopelia orientalis"
+}

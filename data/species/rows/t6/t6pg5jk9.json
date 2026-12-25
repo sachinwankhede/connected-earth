@@ -1,0 +1,48 @@
+{
+ "about": "Phoenix acaulis (acaulis, Latin, trunkless) the dwarf date palm or stemless date palm, is a species of flowering plant in the palm family, native to northern India, Bhutan and Nepal.",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1385639974,
+  "title": "Phoenix acaulis"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Phoenix acaulis",
+ "name": "Phoenix acaulis",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "t6pg5jk9",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Arecaceae",
+  "gname": "Phoenix acaulis Roxb.",
+  "key": 5293117,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Arecales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "plant"
+ },
+ "wiki": "Phoenix acaulis"
+}

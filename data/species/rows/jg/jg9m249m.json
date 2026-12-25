@@ -1,0 +1,49 @@
+{
+ "about": "Senegalia catechu, previously known as Acacia catechu, is a deciduous, thorny tree which grows up to 15 m (50 ft) in height.",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1388649856,
+  "title": "Senegalia catechu"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "c": "LC",
+  "q": "Q935632"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Senegalia catechu",
+ "name": "Black cutch",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "jg9m249m",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Fabaceae",
+  "gname": "Senegalia catechu (L.f.) P.J.H.Hurter & Mabb.",
+  "key": 3796190,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "plant"
+ },
+ "wiki": "Senegalia catechu"
+}

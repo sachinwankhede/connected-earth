@@ -1,0 +1,49 @@
+{
+ "about": "Alternanthera sessilis is a flowering plant known by several common names, including sissoo spinach, Brazilian spinach, sessile joyweed, dwarf copperleaf. It is cultivated as a vegetable worldwide.",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1316875144,
+  "title": "Alternanthera sessilis"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "c": "LC",
+  "q": "Q3534965"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Alternanthera sessilis",
+ "name": "Sessile joyweed",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "t7z4vbpb",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Amaranthaceae",
+  "gname": "Alternanthera sessilis (L.) R.Br. ex DC.",
+  "key": 3084939,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Caryophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "plant"
+ },
+ "wiki": "Alternanthera sessilis"
+}

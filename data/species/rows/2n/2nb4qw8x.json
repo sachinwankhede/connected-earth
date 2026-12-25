@@ -1,0 +1,48 @@
+{
+ "about": "Senna hirsuta, commonly known as woolly senna, is a species of flowering plant in the family Fabaceae and is native to Central and South America, but is naturalised in many other countries.",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1306463687,
+  "title": "Senna hirsuta"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Senna hirsuta",
+ "name": "Woolly senna",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "2nb4qw8x",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Fabaceae",
+  "gname": "Senna hirsuta (L.) H.S.Irwin & Barneby",
+  "key": 2958100,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "plant"
+ },
+ "wiki": "Senna hirsuta"
+}

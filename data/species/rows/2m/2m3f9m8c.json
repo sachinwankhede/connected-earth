@@ -1,0 +1,48 @@
+{
+ "about": "Pluchea indica is a species of flowering plant in the aster family, Asteraceae. Its common names include Indian camphorweed, Indian fleabane, and Indian pluchea.",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1355057407,
+  "title": "Pluchea indica"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Pluchea indica",
+ "name": "Indian camphorweed",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "2m3f9m8c",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Asteraceae",
+  "gname": "Pluchea indica (L.) Less.",
+  "key": 3132728,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "plant"
+ },
+ "wiki": "Pluchea indica"
+}

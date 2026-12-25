@@ -1,0 +1,49 @@
+{
+ "about": "Ficus religiosa or sacred fig is a species of fig native to the Indian subcontinent and Indochina that belongs to the fig and mulberry family Moraceae.",
+ "aboutFrom": {
+  "at": "2026-12-25",
+  "rev": 1385172388,
+  "title": "Ficus religiosa"
+ },
+ "at": "2026-12-25",
+ "cons": {
+  "at": "2026-12-25",
+  "c": "LC",
+  "q": "Q3071706"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-25",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Ficus religiosa",
+ "name": "Peepul Tree",
+ "nameFrom": {
+  "at": "2026-12-25",
+  "src": "wikipedia-title"
+ },
+ "sid": "cm76w6mt",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-25",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Moraceae",
+  "gname": "Ficus religiosa L.",
+  "key": 5361935,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-25",
+  "rule": "plant"
+ },
+ "wiki": "Ficus religiosa"
+}

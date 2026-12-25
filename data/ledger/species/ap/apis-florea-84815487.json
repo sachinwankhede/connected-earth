@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-24",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY 3.0, Gideon Pisanty (Gidip) גדעון פיזנטי)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "The dwarf honey bee (or red dwarf honey bee), Apis florea, is one of two species",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Apis florea Fabricius, 1787",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-25"
+ },
+ "key": "Apis florea"
+}
