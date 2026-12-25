@@ -1,0 +1,115 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Aubergine (Solanum melongena): a plant that turns sunlight into food. Recorded 1 times near the park in GBIF.",
+"id": "aubergine",
+"sp": "kwvw53pq",
+"xh": 0.572
+},
+{
+"desc": "Scarlet Jungleflame (Ixora coccinea): a plant that turns sunlight into food. Recorded 1 times near the park in GBIF.",
+"id": "scarletjunglef",
+"sp": "7gt44xbt",
+"xh": 0.715
+}
+],
+"raw": [
+[
+"aubergine",
+"spotteddove"
+],
+[
+"scarletjunglef",
+"spotteddove"
+],
+[
+"scarletjunglef",
+"chital"
+],
+[
+"scarletjunglef",
+"sambar"
+],
+[
+"aubergine",
+"feralpig"
+],
+[
+"scarletjunglef",
+"feralpig"
+],
+[
+"aubergine",
+"commoncrow"
+],
+[
+"scarletjunglef",
+"commoncrow"
+],
+[
+"aubergine",
+"symphaedra"
+],
+[
+"scarletjunglef",
+"symphaedra"
+],
+[
+"aubergine",
+"checkeredswall"
+],
+[
+"scarletjunglef",
+"checkeredswall"
+],
+[
+"aubergine",
+"redventedbulbu"
+],
+[
+"scarletjunglef",
+"redventedbulbu"
+],
+[
+"sun",
+"aubergine",
+"r"
+],
+[
+"rain",
+"aubergine",
+"r"
+],
+[
+"soil",
+"aubergine",
+"r"
+],
+[
+"sun",
+"scarletjunglef",
+"r"
+],
+[
+"rain",
+"scarletjunglef",
+"r"
+],
+[
+"soil",
+"scarletjunglef",
+"r"
+],
+[
+"aubergine",
+"decomp",
+"d"
+],
+[
+"scarletjunglef",
+"decomp",
+"d"
+]
+]
+}
