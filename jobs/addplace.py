@@ -234,6 +234,20 @@ def run_all(root, items, dry=False, gather=None, key=None):
     return [w.ensure(dict(c, wiki=c.get('wiki'), prefix=c.get('prefix', str(c['state']).lower() if c.get('state') else 'x')), gather, ledger, dry=dry) for c in items]
 
 
+def promote_added(root, res, run=None, budget=None):
+    """Right after a live add, the places just added get the regenerate run: it gathers what they lack and moves to main those that meet every rule; the rest stay pilot (owner 25 Dec).
+    One result per added place, or a note: a failure here never loses the add."""
+    ids = [r['id'] for r in res if r.get('status') == 'added' and r.get('id')]
+    if not ids: return []
+    try:
+        if run is None:
+            import regenerate, runbudget
+            run = regenerate.run; budget = budget or runbudget.Budget(90)
+        return run(root, ids, budget=budget)
+    except Exception as ex:
+        return [{'id': '|'.join(ids), 'status': 'not checked', 'reason': 'the main check failed, run data-regenerateplaces on these: %s' % str(ex)[:200]}]
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(); ap.add_argument('--candidates'); ap.add_argument('--file'); ap.add_argument('--dry', action='store_true'); ap.add_argument('--out')
     a = ap.parse_args(argv)
@@ -242,6 +256,10 @@ def main(argv=None):
     if not a.dry and len(items) > MAX_LIVE: print('input error: a live run adds at most %d places (got %d)' % (MAX_LIVE, len(items))); return 1
     res = run_all('.', items, a.dry)
     for r in res: print(json.dumps(r, ensure_ascii=False))
+    if not a.dry:
+        checked = promote_added('.', res)
+        for r in checked: print(json.dumps(r, ensure_ascii=False))
+        if checked: print('moved to main: %s' % (', '.join(r['id'] for r in checked if r.get('promoted')) or 'none'))
     n = {}; [n.__setitem__(r['status'], n.get(r['status'], 0) + 1) for r in res]
     print('summary: %s%s' % (', '.join('%d %s' % (v, k) for k, v in sorted(n.items())), ' (dry run: nothing written)' if a.dry else ''))
     refused = {}; [refused.__setitem__(r['reason'], refused.get(r['reason'], 0) + 1) for r in res if r['status'] == 'refused']

@@ -155,4 +155,18 @@ class CiteArticleTests(unittest.TestCase):
         self.assertEqual(place['sources'][1], {'title': 'GBIF: x', 'at': '2026-01-01'})
 
 
+class PromoteAddedTests(unittest.TestCase):
+    RES = [{'id': 'a', 'status': 'added'}, {'id': None, 'status': 'refused'}, {'id': 'b', 'status': 'added'}]
+
+    def test_only_the_added_places_are_checked_for_main(self):
+        seen = []
+        out = A.promote_added('.', self.RES, run=lambda root, ids, budget=None: seen.extend(ids) or [{'id': 'a', 'promoted': True}])
+        self.assertEqual(seen, ['a', 'b']); self.assertEqual(out, [{'id': 'a', 'promoted': True}])
+
+    def test_nothing_added_checks_nothing_and_a_failure_keeps_the_add(self):
+        def boom(*a, **k): raise RuntimeError('GBIF down')
+        self.assertEqual(A.promote_added('.', [{'id': None, 'status': 'refused'}], run=boom), [])
+        self.assertEqual(A.promote_added('.', self.RES, run=boom)[0]['status'], 'not checked')
+
+
 if __name__ == '__main__': unittest.main()
