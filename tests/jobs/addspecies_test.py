@@ -119,6 +119,11 @@ class Job(unittest.TestCase):
         self.assertIn('not about', A.summary_of('Coyote may refer to: the animal, a film and a town in many places.')[2])
         self.assertIn('too short', A.summary_of('A small one.')[2]); self.assertIn('no text', A.summary_of('')[2])
 
+    def test_a_latin_name_only_in_brackets_still_names_the_species(self):   # cleaning drops the brackets
+        class Bracket(Fake):
+            def summary(self, title): return A.summary_of('The eastern coyote (Canis latrans var) is a canine that lives across much of North America.')
+        self.assertEqual(A.run([TAXON], Bracket(), tree(), dry=False, now=DAY, log=lambda *a: None)[0][0]['status'], 'added')
+
 class Report(unittest.TestCase):
     def test_report_lists_added_refused_and_known(self):
         d = tree(); A.run([TAXON], Fake(), d, dry=False, now=DAY, log=lambda *a: None)
