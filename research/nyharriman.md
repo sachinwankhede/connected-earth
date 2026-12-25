@@ -1,6 +1,6 @@
 # Research file: Harriman State Park (nyharriman)
 
-Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-25. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 New York, USA. Coordinates 41.2305, -74.093. Kind: Forest.
@@ -19,7 +19,7 @@ Sassafras (Sassafras albidum), Japanese Wineberry (Rubus phoenicolasius), Japane
 
 ## 4. Wikipedia text
 ### Harriman State Park (New York)
-Source: <https://en.wikipedia.org/wiki/Harriman_State_Park_%28New_York%29> (CC BY-SA), retrieved 2026-12-24. Revision 1382393318.
+Source: <https://en.wikipedia.org/wiki/Harriman_State_Park_%28New_York%29> (CC BY-SA), retrieved 2026-12-25. Revision 1382393318.
 
 Harriman State Park is a 48,556-acre (196.50 km2) state park in the U.S. state of New York. Located in Rockland and Orange counties 30 miles (48 km) north of New York City, it is the state's second largest, and features 31 lakes, multiple streams, public camping area, and great vistas. Its over 200 miles (320 km) of trails, maintained by volunteers from the New York–New Jersey Trail Conference, are a haven for hikers.
 On its northeastern edge, Harriman State Park borders the 5,000-acre (20 km2) Bear Mountain State Park and the United States Military Academy's 16,000-acre (65 km2) forest reserve. To the southwest, it partly borders the state-owned 22,000-acre (89 km2) Sterling Forest reserve. Together with the state's 1,900-acre (7.7 km2) Storm King, these contiguous protected forests are almost as large as Harriman alone.
@@ -73,7 +73,7 @@ Arden Valley Road
 Orange-Rockland CR 106
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-25. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|

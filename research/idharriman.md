@@ -1,6 +1,6 @@
 # Research file: Harriman State Park (idharriman)
 
-Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-25. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Idaho, USA. Coordinates 44.361, -111.4837. Kind: Forest.
@@ -19,7 +19,7 @@ Northwest Territory sedge (Carex utriculata), Needle Spike-rush (Eleocharis acic
 
 ## 4. Wikipedia text
 ### Harriman State Park (Idaho)
-Source: <https://en.wikipedia.org/wiki/Harriman_State_Park_%28Idaho%29> (CC BY-SA), retrieved 2026-12-24. Revision 1362602238.
+Source: <https://en.wikipedia.org/wiki/Harriman_State_Park_%28Idaho%29> (CC BY-SA), retrieved 2026-12-25. Revision 1362602238.
 
 Harriman State Park is a public recreation area situated on the 11,000-acre (4,500 ha) Harriman Wildlife Refuge in Fremont County, located three miles (4.8 km) south of Island Park in eastern Idaho, United States. The state park is located within the Henry's Fork Caldera, which is part of the Greater Yellowstone Ecosystem. It serves as a habitat for various wildlife, including elk, moose, sandhill cranes, trumpeter swans, and the occasional black or grizzly bear. Two-thirds of the trumpeter swans that winter in the contiguous United States spend the season in Harriman State Park.
 
@@ -33,7 +33,7 @@ Friends of Harriman State Park, Inc., a 501(c)(3) organization, was established 
 Henrys Fork, a fly-fishing stream of note, winds through park meadows for eight miles. The park offers trails for hiking, biking, and horseback riding. In winter, roads and trails are groomed for cross-country skiing.
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-25. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|

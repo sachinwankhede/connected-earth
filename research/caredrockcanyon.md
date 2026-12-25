@@ -1,6 +1,6 @@
 # Research file: Red Rock Canyon State Park (caredrockcanyon)
 
-Retrieved 2026-12-24. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-25. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 California, USA. Coordinates 35.3815, -117.9793. Kind: Forest.
@@ -19,7 +19,7 @@ Yellow pepperwort (Lepidium flavum), Desert evening primrose (Oenothera primiver
 
 ## 4. Wikipedia text
 ### Red Rock Canyon State Park (California)
-Source: <https://en.wikipedia.org/wiki/Red_Rock_Canyon_State_Park_%28California%29> (CC BY-SA), retrieved 2026-12-24. Revision 1365423588.
+Source: <https://en.wikipedia.org/wiki/Red_Rock_Canyon_State_Park_%28California%29> (CC BY-SA), retrieved 2026-12-25. Revision 1365423588.
 
 Red Rock Canyon State Park is a state park in the U.S. state of California which features scenic desert cliffs, buttes and spectacular rock formations. The park consists of approximately 27,000 acres (110 km2) within the Mojave Sector of the Tehachapi District of the California State Park System, and is located along State Highway 14 in Kern County, about 80 miles (129 km) east of Bakersfield and 25 miles (40 km) north of Mojave, where the southernmost tip of the Sierra Nevada converges with the El Paso Mountains.
 Each tributary canyon is unique, with vivid colors due to alternate layers of white clay and red sandstone, further accented by pink volcanic rocks and brown lava formations. The canyon was formed 3 million years ago. After wet winters, the park's floral displays are notable. Three overlapping desert ecosystems provide for the wildlife that includes eagles, falcons, roadrunners, hawks, coyotes, kit foxes, bobcats, lizards, mice and squirrels. Red Rock Canyon provides magnificent views of the pristine desert landscape, includes two natural preserves, and offers, among other recreational activities, camping, sightseeing, equestrian activities, hiking, and opportunities for solitude.
@@ -46,7 +46,7 @@ Red Rock Canyon is one of the darkest skies within a two hour driving distance o
 == Gallery ==
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-24. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-25. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
