@@ -162,6 +162,14 @@ class CiteArticleTests(unittest.TestCase):
         self.assertEqual(place['sources'][1], {'title': 'GBIF: x', 'at': '2026-01-01'})
 
 
+class Recorded(PT.Base):
+    def test_a_species_with_no_record_inside_the_outline_is_left_out(self):
+        tab = species.table(self.d); sid = 'ss00-x'
+        place = {'nodes': [{'id': 'a', 'sp': sid}, {'id': 'c', 'sp': 'none'}], 'raw': [['c', 'a', 'r']], 'ev': {'c>a': ['g']}, 'tip': {'id': 'a'}}
+        found, none = A.keep_recorded(place, [], self.d, evidence=lambda p, r, root: ({}, [tab[sid]['latin']]))
+        self.assertEqual((place['nodes'], place['raw'], place['ev'], none), ([], [], {}, [tab[sid]['latin']])); self.assertNotIn('tip', place)
+
+
 class PromoteAddedTests(unittest.TestCase):
     RES = [{'id': 'a', 'status': 'added'}, {'id': None, 'status': 'refused'}, {'id': 'b', 'status': 'added'}]
 

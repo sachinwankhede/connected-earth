@@ -227,6 +227,14 @@ class Promote(unittest.TestCase):
         self.assertNotIn('stage', out2)
 
 
+class RefusedMove(unittest.TestCase):
+    def test_a_refused_move_keeps_the_new_species_in_pilot(self):   # #2343
+        class W:
+            def update(self, pid, changes, dry=False, area=None): return {'status': 'refused' if changes.get('stage') == 'main' else 'updated'}
+        r, ch, area = T.write_move(W(), 'x', {'stage': 'pilot'}, {'nodes': [1], 'stage': 'main'}, {'nodes': [1]}, {'a': 'b'})
+        self.assertEqual((r['status'], ch, area), ('updated', {'nodes': [1]}, 'search'))
+
+
 class PromoteWithoutChange(unittest.TestCase):
     def test_a_ready_pilot_place_moves_to_main_even_when_regenerate_finds_nothing_new(self):   # owner 9 Dec
         import json as J, sys

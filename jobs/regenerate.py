@@ -396,6 +396,15 @@ def evidence_only(place, rings, root, dry=False, evidence=None, km=6.0, w=None, 
     return {'id': place['id'], 'status': 'recorded', 'recorded': len(ge), 'replaced': sum(1 for k in ge if have.get(k) in ('search', 'gbif')), 'no_record': none, **({'gbif_dated': True} if dated else {})}
 
 
+def write_move(w, pid, place, changes, unpromoted, area, dry=False):
+    """Write `changes`; when they move a pilot place to main and the writer refuses, keep what was found, in pilot (#2343). -> (result, changes written, area)."""
+    r = w.update(pid, changes, dry=dry, area=area)
+    if r['status'] != 'updated' and not dry and place.get('stage') == 'pilot' and changes.get('stage') == 'main':
+        changes, area = unpromoted, 'search'
+        r = w.update(pid, changes, dry=dry, area=area)
+    return r, changes, area
+
+
 def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None, evidence=None, cd_pairs=None, budget=None, left=None):
     """One result per id from the place writer: the place with the sourced species and links it lacked, or why nothing was added. `build(cand, pid, full, work, outline)` is addplace.build_web unless a test passes another. `radii` maps a place id to a search radius in km, or to 'auto' (the radius of the circle with the place's area, `radius_from_area`; `area_of(place)` gives the km2, Wikidata by default), used only when the place has no outline (the circle is the fallback of rule 1; a place with an outline is searched by its outline)."""
     import sys, tempfile, shutil
@@ -479,7 +488,7 @@ def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None, 
                 except Exception as ex: evs.setdefault(pid, {})['upgrade_error'] = str(ex)
                 if new <= set(got): area = {s: got[s] for s in new}
                 else: changes = unpromoted   # a new species has no record: the place stays in pilot, with every node
-        r = w.update(pid, changes, dry=dry, area=area)
+        r, changes, area = write_move(w, pid, p, changes, unpromoted, area, dry)
         if r['status'] == 'updated' and added and not dry and area == 'search':   # the species just added carry `search`: give them a GBIF record now (a species with none keeps `search` and is listed)
             try: evs.setdefault(pid, {})['upgraded'] = evidence_only(dict(p, nodes=nodes), rings, root, dry, evidence)['recorded']
             except Exception as ex: evs.setdefault(pid, {})['upgrade_error'] = str(ex)
