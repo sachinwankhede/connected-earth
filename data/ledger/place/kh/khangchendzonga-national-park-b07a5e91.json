@@ -1,0 +1,43 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-25",
+  "reason": "species",
+  "steps": {
+   "article": {
+    "detail": "Khangchendzonga National Park",
+    "result": "found"
+   },
+   "id": {
+    "detail": "xkhangchendzongan",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "outline": {
+    "detail": "Khangchendzonga National Park, 1 rings (osm)",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "CC BY-SA 3.0 | Ashinpt at enwiki",
+    "result": "found"
+   },
+   "species": {
+    "detail": "3 nodes have a row; left out (no row, add with data-addspecies): Meconopsis discigera, Prunus cerasoides, Primula muscoides, Sitobolium zeylanicum, Odontosoria chinensis, Calanthe biloba, Saxicola ferreus",
+    "result": "missing"
+   },
+   "story": {
+    "detail": "an earlier step failed (no paid call is made for a place that is refused anyway)",
+    "result": "skipped"
+   },
+   "web": {
+    "detail": "12 nodes built",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-26"
+ },
+ "key": "Khangchendzonga National Park"
+}

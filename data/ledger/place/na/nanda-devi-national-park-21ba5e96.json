@@ -1,0 +1,47 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-25",
+  "reason": "place",
+  "steps": {
+   "article": {
+    "detail": "Nanda Devi National Park",
+    "result": "found"
+   },
+   "id": {
+    "detail": "xnandadevinationa",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "outline": {
+    "detail": "Nanda Devi National Park, 1 rings (osm)",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "CC BY-SA 2.0 | Michael Scalet from India",
+    "result": "found"
+   },
+   "place": {
+    "detail": "link bharal -> himalayangriff: w7hjdvpx is an obligate scavenger, so the link is scavenged (kind s), not eaten (D6)",
+    "result": "missing"
+   },
+   "species": {
+    "detail": "10 nodes have a row; left out (no row, add with data-addspecies): Saussurea graminifolia, Impatiens glandulifera, Leontopodium jacotianum, Aglais caschmirensis, Tirumala septentrionis",
+    "result": "found"
+   },
+   "story": {
+    "detail": "story by gemini-3.5-flash-lite, passed by gemini-3.1-flash-lite | story: Nanda Devi National Park is situated around the peak of Nanda Devi in northern India. Established in 1982, the entire park lies at an elevation of more than 3,500 m above mean sea level. Within the park lies the Nanda Devi Sanctuary, a glacial basin surrounded by a ring of high peaks. | why: The national park is embedded in the Nanda Devi Biosphere Reserve and was inscribed a World Heritage Site by UNESCO. It is home to a wide variety of flora and fauna, including snow leopards and Himalayan tahr.",
+    "result": "found"
+   },
+   "web": {
+    "detail": "15 nodes built",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-26"
+ },
+ "key": "Nanda Devi National Park"
+}

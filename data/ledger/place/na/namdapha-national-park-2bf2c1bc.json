@@ -1,0 +1,43 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-25",
+  "reason": "outline",
+  "steps": {
+   "article": {
+    "detail": "Namdapha National Park",
+    "result": "found"
+   },
+   "id": {
+    "detail": "xnamdaphanational",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "outline": {
+    "detail": "no boundary on Wikidata or OpenStreetMap matches the name near the point",
+    "result": "missing"
+   },
+   "picture": {
+    "detail": "CC BY-SA 4.0 | Rohit Naniwadekar",
+    "result": "found"
+   },
+   "species": {
+    "detail": "8 nodes have a row; left out (no row, add with data-addspecies): Nicotiana tabacum, Clitoria ternatea, Codiaeum variegatum, Hibiscus rosa-sinensis, Scoparia dulcis, Ratufa bicolor, Copsychus saularis, Viverricula indica",
+    "result": "found"
+   },
+   "story": {
+    "detail": "an earlier step failed (no paid call is made for a place that is refused anyway)",
+    "result": "skipped"
+   },
+   "web": {
+    "detail": "16 nodes built",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-26"
+ },
+ "key": "Namdapha National Park"
+}

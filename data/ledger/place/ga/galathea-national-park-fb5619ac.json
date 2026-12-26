@@ -1,0 +1,43 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-25",
+  "reason": "species",
+  "steps": {
+   "article": {
+    "detail": "Galathea National Park",
+    "result": "found"
+   },
+   "id": {
+    "detail": "xgalatheanational",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "outline": {
+    "detail": "Galathea National Park, 1 rings (osm)",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no source had a licensed picture with a named author",
+    "result": "missing"
+   },
+   "species": {
+    "detail": "8 nodes have a row; left out (no row, add with data-addspecies): Clerodendrum paniculatum, Leea indica, Clerodendrum chinense, Solanum torvum, Ducula bicolor, Aplonis panayensis, Eudynamys scolopaceus; no record inside the outline: Junonia atlites, Artocarpus heterophyllus, Sus scrofa, Lantana camara",
+    "result": "missing"
+   },
+   "story": {
+    "detail": "an earlier step failed (no paid call is made for a place that is refused anyway)",
+    "result": "skipped"
+   },
+   "web": {
+    "detail": "15 nodes built",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-26"
+ },
+ "key": "Galathea National Park"
+}

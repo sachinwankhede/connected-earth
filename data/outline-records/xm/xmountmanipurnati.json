@@ -1,0 +1,13 @@
+{
+ "built": "2026-12-26T00:23:01.582415+00:00",
+ "checkedAt": "2026-12-26T00:23:01.582415+00:00",
+ "inputs": {
+  "lat": 11.8074,
+  "lon": 92.7571,
+  "name": "Mount Harriet National Park"
+ },
+ "licence": "ODbL 1.0",
+ "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=9282503",
+ "source": "osm"
+}
