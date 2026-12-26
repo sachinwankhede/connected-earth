@@ -405,6 +405,29 @@ def write_move(w, pid, place, changes, unpromoted, area, dry=False):
     return r, changes, area
 
 
+def move(w, root, p, point, full, extra, tab, dry, build, evidence):
+    """`id:move=lat,lon,source address` (#2390): the map point moves and the species, links and tip are drawn again at the new point, in one write. Only species with a record there stay."""
+    import datetime, shutil, tempfile, addplace
+    lat, lon, src = point; pid = p['id']
+    if os.path.exists(os.path.join(root, 'data', 'outlines', pid + '.json')): return {'id': pid, 'status': 'refused', 'reason': 'the outline belongs to the old point'}
+    at = dict(p, lat=lat, lon=lon)
+    work = tempfile.mkdtemp(prefix='regenerate-')
+    try: gen, why = build(dict(name=p['name'], lat=lat, lon=lon, kind=p.get('kind'), **extra), pid, full, work, None)
+    finally: shutil.rmtree(work, ignore_errors=True)
+    if not gen: return {'id': pid, 'status': 'refused', 'reason': 'web: %s' % why}
+    nodes, raw, ev, _ = addplace.resolve_nodes(gen, tab)
+    import place_inputs
+    got = evidence(dict(at, nodes=nodes), None, root, km=6.0, have=set())[0]
+    none = {n['id'] for n in nodes if n['sp'] in set(place_inputs.species_of(dict(at, nodes=nodes), tab)) - set(got)}
+    nodes, raw, ev = addplace.without(nodes, raw, ev, none)
+    tip = gen.get('tip') if (gen.get('tip') or {}).get('id') in {n['id'] for n in nodes} else None
+    if not tip: return {'id': pid, 'status': 'refused', 'reason': 'the new web has no tip'}
+    kept = set(place_inputs.species_of(dict(at, nodes=nodes), tab))
+    changes = {'lat': lat, 'lon': lon, 'pinsrc': src, 'nodes': nodes, 'raw': raw, 'ev': ev, 'tip': tip, 'stage': 'pilot', 'textFrom': dict(p.get('textFrom') or {'rule': 'autogen-v1'}, at=datetime.date.today().isoformat())}
+    r = w.update(pid, changes, dry=dry, area={s: got[s] for s in kept})
+    return {'id': pid, 'status': r['status'], 'species': len(kept), 'reason': r.get('reason'), 'errors': r.get('errors')}
+
+
 def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None, evidence=None, cd_pairs=None, budget=None, left=None):
     """One result per id from the place writer: the place with the sourced species and links it lacked, or why nothing was added. `build(cand, pid, full, work, outline)` is addplace.build_web unless a test passes another. `radii` maps a place id to a search radius in km, or to 'auto' (the radius of the circle with the place's area, `radius_from_area`; `area_of(place)` gives the km2, Wikidata by default), used only when the place has no outline (the circle is the fallback of rule 1; a place with an outline is searched by its outline)."""
     import sys, tempfile, shutil
@@ -422,6 +445,9 @@ def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None, 
         if not p: out.append({'id': pid, 'status': 'refused', 'reason': 'no such place'}); continue
         extra, full = where(p)
         if not full: out.append({'id': pid, 'status': 'refused', 'reason': 'unknown state or country'}); continue
+        point = (radii or {}).get(pid)
+        if isinstance(point, tuple) and point[0] == 'move':
+            out.append(move(w, root, p, point[1], full, extra, species.table(root), dry, build, evidence or gbif_evidence)); continue
         if not isinstance((radii or {}).get(pid), (str, tuple)) or (radii or {}).get(pid) == 'auto':   # a build run also puts back held resource rows that now have a picture (#1544)
             back = restore_held(w, pid, tab, dry=dry)
             if back: restored[pid] = back; p = w.places[pid]
@@ -507,6 +533,9 @@ def main(argv=None):
     for t in [i for i in a.ids.split('|') if i]:   # `id` or `id:km`
         i, _, km = t.partition(':'); ids.append(i)
         if km in ('auto', 'check', 'evidence', 'base', 'genus'): radii[i] = km; continue
+        if km.startswith('move='):
+            try: y, x, src = km[5:].split(',', 2); radii[i] = ('move', (float(y), float(x), src.strip())); continue
+            except ValueError: print('input error: give %s:move=lat,lon,source address' % i); return 1
         if km.startswith('wiki='): radii[i] = ('wiki', [x.strip() for x in km[5:].split(',') if x.strip()]); continue
         if km:
             try: radii[i] = float(km)
