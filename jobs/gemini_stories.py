@@ -120,7 +120,8 @@ def todo(research_dir, out_dir, again, data_dir=None):
         f_draft = os.path.join(out_dir, pid + '.json')
         done = os.path.exists(f_draft) and not old_draft(f_draft, e)
         if done and not os.path.exists(os.path.join(out_dir, 'redrafted', pid + '.json')):   # a draft the batch would leave out is written once more (#2370)
-            done = not refused(json.load(open(f_draft, encoding='utf-8')), text, e)
+            with open(f_draft, encoding='utf-8') as h: d = json.load(h)
+            done = 'story' not in d or not refused(d, text, e)   # the batch reads only drafts with a story
         rej = os.path.exists(os.path.join(out_dir, 'rejected', pid + '.json'))
         flagged = os.path.exists(os.path.join(out_dir, 'judge', 'rejected', pid + '.json')) and not os.path.exists(os.path.join(out_dir, 'judge', 'retried', pid + '.json'))
         if not flagged and (done or (rej and not again)): continue   # a draft the judge flagged is drafted once more (ai_task.Stories.replace)
