@@ -31,10 +31,15 @@ def main(argv):
     print('%d mismatches: %s' % (len(res), ', '.join('%s %d' % (k, n) for k, n in sorted(by.items()))))
     pl = ident.get('places') or {}
     print('%d places cite a Wikipedia page not shown to be about them' % len(pl))
+    # the pull request body has a size limit, so counts, and by name only the pages that are far away (the full list is in identity.json)
     for stage in ('main', 'pilot'):
-        for pid, bad in sorted(pl.items()):
-            for page, used, why, st in bad:
-                if st == stage: print('  %s %s: "%s" (%s): %s' % (stage, pid, page, used, why))
+        rows = [(pid, page, used, why) for pid, bad in sorted(pl.items()) for page, used, why, st in bad if st == stage]
+        n = {}
+        for r in rows: k = 'far away' if r[3].endswith('km away') else r[3]; n[k] = n.get(k, 0) + 1
+        print('  %s: %s' % (stage, ', '.join('%s %d' % (k, v) for k, v in sorted(n.items())) or 'none'))
+        far = [r for r in rows if r[3].endswith('km away')]
+        for r in far[:40]: print('    %s: "%s" (%s): %s' % r)
+        if len(far) > 40: print('    and %d more' % (len(far) - 40))
     if '--json' in argv:
         out = argv[argv.index('--json') + 1]
         with open(out, 'w', encoding='utf-8') as h: json.dump({'asOf': datetime.date.today().isoformat(), 'identityAsOf': ident.get('asOf'), 'rows': res}, h, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
