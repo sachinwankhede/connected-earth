@@ -552,9 +552,9 @@
 "status": "nophoto"
 },
 "kselkcity": {
-"attempts": 2,
-"checkedAt": "2026-11-25T21:39:14.402715+00:00",
-"expiresAt": "2026-12-25T21:39:14.402715+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-26T09:48:52.634862+00:00",
+"expiresAt": "2027-01-25T09:48:52.634862+00:00",
 "inputs": {
 "lat": 37.2512,
 "lon": -95.7762,
@@ -752,30 +752,6 @@
 "lon": -71.3391,
 "name": "Medfield Charles River State Reservation",
 "title": "Medfield Charles River State Reservation"
-},
-"status": "nophoto"
-},
-"mddeepcreeklakenrm": {
-"attempts": 2,
-"checkedAt": "2026-11-17T16:09:01.580796+00:00",
-"expiresAt": "2027-05-16T16:09:01.580796+00:00",
-"inputs": {
-"lat": 39.5014,
-"lon": -79.3249,
-"name": "Deep Creek Lake Nrma",
-"title": "Deep Creek Lake Nrma"
-},
-"status": "nophoto"
-},
-"mdelknecksp": {
-"attempts": 2,
-"checkedAt": "2026-11-17T16:09:03.577929+00:00",
-"expiresAt": "2027-05-16T16:09:03.577929+00:00",
-"inputs": {
-"lat": 39.4811,
-"lon": -75.9863,
-"name": "Elk Neck Sp",
-"title": "Elk Neck Sp"
 },
 "status": "nophoto"
 },
@@ -1212,9 +1188,9 @@
 "status": "nophoto"
 },
 "nvechocanyon": {
-"attempts": 2,
-"checkedAt": "2026-11-25T21:40:18.356774+00:00",
-"expiresAt": "2026-12-25T21:40:18.356774+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-26T09:49:16.659006+00:00",
+"expiresAt": "2027-01-25T09:49:16.659006+00:00",
 "inputs": {
 "lat": 37.9085,
 "lon": -114.2648,
@@ -1487,12 +1463,6 @@
 },
 "status": "nophoto"
 },
-"rifishermans": {
-"attempts": 1,
-"checkedAt": "2026-12-23T12:53:19.227694+00:00",
-"expiresAt": "2027-01-22T12:53:19.227694+00:00",
-"status": "wrongpage"
-},
 "rijohnlcurranfishi": {
 "attempts": 2,
 "checkedAt": "2026-11-17T16:12:01.974116+00:00",
@@ -1554,9 +1524,9 @@
 "status": "nophoto"
 },
 "schamiltonbranch": {
-"attempts": 2,
-"checkedAt": "2026-11-25T21:40:34.349069+00:00",
-"expiresAt": "2026-12-25T21:40:34.349069+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-26T09:49:26.653600+00:00",
+"expiresAt": "2027-01-25T09:49:26.653600+00:00",
 "inputs": {
 "lat": 33.7494,
 "lon": -82.223,
@@ -1830,14 +1800,14 @@
 "status": "nophoto"
 },
 "wahokorivercowanra": {
-"attempts": 2,
-"checkedAt": "2026-11-17T16:13:19.871233+00:00",
-"expiresAt": "2027-05-16T16:13:19.871233+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-26T09:49:28.596866+00:00",
+"expiresAt": "2027-01-25T09:49:28.596866+00:00",
 "inputs": {
-"lat": 48.2569,
-"lon": -124.3549,
+"lat": 48.2565,
+"lon": -124.3539,
 "name": "Hoko River / Cowan Ranch",
-"title": "Hoko River / Cowan Ranch"
+"title": "Hoko River"
 },
 "status": "nophoto"
 },
@@ -1866,9 +1836,9 @@
 "status": "nophoto"
 },
 "whvaldes": {
-"attempts": 2,
-"checkedAt": "2026-11-25T21:41:32.354998+00:00",
-"expiresAt": "2026-12-25T21:41:32.354998+00:00",
+"attempts": 3,
+"checkedAt": "2026-12-26T09:49:36.672096+00:00",
+"expiresAt": "2027-01-25T09:49:36.672096+00:00",
 "inputs": {
 "lat": -42.5,
 "lon": -63.9,
@@ -1922,18 +1892,6 @@
 "lon": -106.9489,
 "name": "Fort Fred Steele State Historic Site",
 "title": "Fort Fred Steele"
-},
-"status": "nophoto"
-},
-"wysouthpasscityedn": {
-"attempts": 2,
-"checkedAt": "2026-11-17T16:14:00.134001+00:00",
-"expiresAt": "2027-05-16T16:14:00.134001+00:00",
-"inputs": {
-"lat": 42.8528,
-"lon": -106.1726,
-"name": "South Pass City / Edness K Wilkins",
-"title": "South Pass City / Edness K Wilkins"
 },
 "status": "nophoto"
 },
