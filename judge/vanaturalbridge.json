@@ -3,23 +3,23 @@
  "problems": [],
  "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Natural Bridge State Park is located in Rockbridge County, Virginia, United States. It features a 215-foot-high natural arch situated within a gorge carved by Cedar Creek.",
- "matters": "The park was designated a Virginia Historic Landmark and a National Historic Landmark. It preserves a unique geological formation that is the remains of an ancient underground river tunnel.",
+ "story": "Natural Bridge State Park is situated in Rockbridge County, Virginia, United States. Managed by the Commonwealth of Virginia since 2016, it features a 215-foot-high natural arch and the 30-foot-tall Lace Falls. The park includes a gorge carved by Cedar Creek.",
+ "matters": "The park protects a historical geological formation that is the remains of an ancient underground river tunnel. It is designated a Virginia Historic Landmark and a National Historic Landmark.",
  "id": "vanaturalbridge",
  "name": "Natural Bridge State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 3656,
+  "promptTokenCount": 3682,
   "candidatesTokenCount": 45,
-  "totalTokenCount": 3701,
+  "totalTokenCount": 3727,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 3656
+    "tokenCount": 3682
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-25T21:09:08+00:00"
+ "at": "2026-12-26T00:32:42+00:00"
 }
