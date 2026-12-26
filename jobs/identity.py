@@ -4,10 +4,11 @@
 item's taxon rank (P105, as an item id) and taxon name (P225) when it is a taxon. Writes data/audit/identity.json = {asOf, ranks:{id:label}, rows:{sid:[qid, rank id, taxon name, kind, why]}}.
 It changes no row. Needs the web (en.wikipedia.org, www.wikidata.org, through lib/wm.py), so it runs in a GitHub job.
   python3 jobs/identity.py --json data/audit/identity.json [--max N]"""
-import json, os, re, sys, urllib.parse
+import glob, json, os, re, sys, urllib.parse
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(ROOT, 'build')); sys.path.insert(0, os.path.join(ROOT, 'lib')); sys.path.insert(0, os.path.join(ROOT, 'jobs'))
 import species
+import sameplace
 import rowtitles as RT
 WDR = 'https://www.wikidata.org/w/api.php?action=wbgetentities&format=json&props=claims&ids='
 
@@ -116,8 +117,32 @@ def shared_items(res):
         if v[0]: by.setdefault(v[0], []).append(sid)
     return {q: sorted(s) for q, s in by.items() if len(s) > 1}
 
-def to_json(res, labels, today, gbif=None, single=None):
+def place_pages(root):
+    """{place id: (place, outline or None, {page title: what cites it})}: the Wikipedia pages a place's sources and picture come from."""
+    out = {}
+    for f in sorted(glob.glob(os.path.join(root, 'data', 'places', '*.json'))):
+        if os.path.basename(f) in ('order.json', 'links.json'): continue
+        p = json.load(open(f, encoding='utf-8')); pid = os.path.basename(f)[:-5]; use = {}
+        for x in p.get('sources') or []:
+            if sameplace.title_of(x.get('url')): use.setdefault(sameplace.title_of(x.get('url')), 'source')
+        for g in glob.glob(os.path.join(root, 'photos', 'place-records', '*', pid + '.json')):
+            t = sameplace.title_of((json.load(open(g, encoding='utf-8')).get('pic') or {}).get('w'))
+            if t: use[t] = use[t] + ' and picture' if t in use else 'picture'
+        o = os.path.join(root, 'data', 'outlines', pid + '.json')
+        if use: out[pid] = (p, json.load(open(o, encoding='utf-8')) if os.path.exists(o) else None, use)
+    return out
+
+def decide_places(found, get):
+    """{place id: [[page, what cites it, why it is not shown to be about the place, stage]]}, only for places with such a page (lib/sameplace.py). A report: nothing is removed or blocked."""
+    info = sameplace.pages([t for _, _, use in found.values() for t in use], get); out = {}
+    for pid, (p, outline, use) in found.items():
+        bad = [[t, use[t], sameplace.why_not(p, info[t], outline), p.get('stage') or 'main'] for t in sorted(use) if t in info and sameplace.why_not(p, info[t], outline)]
+        if bad: out[pid] = bad
+    return out
+
+def to_json(res, labels, today, gbif=None, single=None, places=None):
     d = {'asOf': today, 'ranks': labels, 'rows': res}
+    if places is not None: d['places'] = places   # {place id: [[page, used by, why, stage]]}
     if single: d['single'] = single
     if gbif: d['gbif'] = gbif   # {sid: [accepted name, status, accepted key]}, from GBIF today (#1760)
     return d
@@ -163,6 +188,6 @@ def main(argv):
         sh = shared_items(res)
         print('%d Wikidata items held by more than one row%s' % (len(sh), ''.join('\n  %s: %s' % (q, ' '.join(v)) for q, v in sorted(sh.items())[:30])))
         os.makedirs(os.path.dirname(os.path.abspath(out)), exist_ok=True)
-        with open(out, 'w', encoding='utf-8') as h: json.dump(to_json(res, labels, datetime.date.today().isoformat(), gb, single_species(rows, res, labels, wm.get)), h, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
+        with open(out, 'w', encoding='utf-8') as h: json.dump(to_json(res, labels, datetime.date.today().isoformat(), gb, single_species(rows, res, labels, wm.get), decide_places(place_pages(ROOT), wm.get)), h, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
 
 if __name__ == '__main__': main(sys.argv[1:])

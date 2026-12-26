@@ -29,6 +29,12 @@ def main(argv):
     by = {}
     for v in res.values(): by[v[0]] = by.get(v[0], 0) + 1
     print('%d mismatches: %s' % (len(res), ', '.join('%s %d' % (k, n) for k, n in sorted(by.items()))))
+    pl = ident.get('places') or {}
+    print('%d places cite a Wikipedia page not shown to be about them' % len(pl))
+    for stage in ('main', 'pilot'):
+        for pid, bad in sorted(pl.items()):
+            for page, used, why, st in bad:
+                if st == stage: print('  %s %s: "%s" (%s): %s' % (stage, pid, page, used, why))
     if '--json' in argv:
         out = argv[argv.index('--json') + 1]
         with open(out, 'w', encoding='utf-8') as h: json.dump({'asOf': datetime.date.today().isoformat(), 'identityAsOf': ident.get('asOf'), 'rows': res}, h, ensure_ascii=False, separators=(',', ':'), sort_keys=True)
