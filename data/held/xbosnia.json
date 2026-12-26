@@ -1,0 +1,42 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "A large raptor reported in Perućica. It eats mostly small mammals, medium-sized birds and reptiles, and also uses carrion.",
+"id": "eagle",
+"sp": "sbhfbjqk",
+"xh": 0.8
+}
+],
+"raw": [
+[
+"chamois",
+"eagle"
+],
+[
+"viper",
+"eagle"
+],
+[
+"pigeon",
+"eagle"
+],
+[
+"chamois",
+"eagle",
+"s"
+],
+[
+"boar",
+"eagle"
+],
+[
+"raven",
+"eagle"
+],
+[
+"buzzard",
+"eagle"
+]
+]
+}

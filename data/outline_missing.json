@@ -12,9 +12,9 @@
 "status": "none"
 },
 "boreal": {
-"attempts": 5,
-"checkedAt": "2026-12-24T20:16:53.702821+00:00",
-"expiresAt": "2026-12-26T04:16:53.702821+00:00",
+"attempts": 6,
+"checkedAt": "2026-12-26T00:35:09.645288+00:00",
+"expiresAt": "2026-12-28T16:35:09.645288+00:00",
 "inputs": {
 "lat": 54.0,
 "lon": -100.0,
@@ -48,9 +48,9 @@
 "status": "none"
 },
 "ctsunnybrook": {
-"attempts": 8,
-"checkedAt": "2026-12-24T20:16:53.702821+00:00",
-"expiresAt": "2026-12-31T20:16:53.702821+00:00",
+"attempts": 9,
+"checkedAt": "2026-12-26T00:35:09.645288+00:00",
+"expiresAt": "2027-01-02T00:35:09.645288+00:00",
 "inputs": {
 "lat": 41.8458,
 "lon": -73.1282,
@@ -156,9 +156,9 @@
 "status": "none"
 },
 "miwhitepinetrail": {
-"attempts": 8,
-"checkedAt": "2026-12-24T20:16:53.702821+00:00",
-"expiresAt": "2026-12-31T20:16:53.702821+00:00",
+"attempts": 9,
+"checkedAt": "2026-12-26T00:35:09.645288+00:00",
+"expiresAt": "2027-01-02T00:35:09.645288+00:00",
 "inputs": {
 "lat": 43.5217,
 "lon": -85.5273,
@@ -168,9 +168,9 @@
 "status": "none"
 },
 "nyrobertmoses": {
-"attempts": 8,
-"checkedAt": "2026-12-24T20:16:53.702821+00:00",
-"expiresAt": "2026-12-31T20:16:53.702821+00:00",
+"attempts": 9,
+"checkedAt": "2026-12-26T00:35:09.645288+00:00",
+"expiresAt": "2027-01-02T00:35:09.645288+00:00",
 "inputs": {
 "lat": 42.817,
 "lon": -74.0485,
@@ -192,9 +192,9 @@
 "status": "none"
 },
 "prairie": {
-"attempts": 4,
-"checkedAt": "2026-12-24T20:16:53.702821+00:00",
-"expiresAt": "2026-12-25T12:16:53.702821+00:00",
+"attempts": 5,
+"checkedAt": "2026-12-26T00:35:09.645288+00:00",
+"expiresAt": "2026-12-27T08:35:09.645288+00:00",
 "inputs": {
 "lat": 37.5,
 "lon": -94.6,
@@ -264,9 +264,9 @@
 "status": "none"
 },
 "whbanff": {
-"attempts": 8,
-"checkedAt": "2026-12-24T20:16:53.702821+00:00",
-"expiresAt": "2026-12-31T20:16:53.702821+00:00",
+"attempts": 9,
+"checkedAt": "2026-12-26T00:35:09.645288+00:00",
+"expiresAt": "2027-01-02T00:35:09.645288+00:00",
 "inputs": {
 "lat": 51.5,
 "lon": -116.5,
@@ -283,8 +283,8 @@
 },
 "whcapefloral": {
 "attempts": 1,
-"checkedAt": "2026-12-24T20:16:53.702821+00:00",
-"expiresAt": "2026-12-24T22:16:53.702821+00:00",
+"checkedAt": "2026-12-26T00:35:09.645288+00:00",
+"expiresAt": "2026-12-26T02:35:09.645288+00:00",
 "status": "wrong"
 },
 "whcarpathian": {
@@ -312,9 +312,9 @@
 "status": "wrong"
 },
 "whjungfrau": {
-"attempts": 7,
-"checkedAt": "2026-12-23T12:06:30.294170+00:00",
-"expiresAt": "2026-12-28T20:06:30.294170+00:00",
+"attempts": 8,
+"checkedAt": "2026-12-26T00:35:09.645288+00:00",
+"expiresAt": "2027-01-02T00:35:09.645288+00:00",
 "inputs": {
 "lat": 46.5,
 "lon": 8.0,
@@ -348,9 +348,9 @@
 "status": "none"
 },
 "whroyalmanas": {
-"attempts": 8,
-"checkedAt": "2026-12-24T20:16:53.702821+00:00",
-"expiresAt": "2026-12-31T20:16:53.702821+00:00",
+"attempts": 9,
+"checkedAt": "2026-12-26T00:35:09.645288+00:00",
+"expiresAt": "2027-01-02T00:35:09.645288+00:00",
 "inputs": {
 "lat": 26.8,
 "lon": 90.9,
@@ -360,9 +360,9 @@
 "status": "none"
 },
 "whtasmania": {
-"attempts": 8,
-"checkedAt": "2026-12-24T20:16:53.702821+00:00",
-"expiresAt": "2026-12-31T20:16:53.702821+00:00",
+"attempts": 9,
+"checkedAt": "2026-12-26T00:35:09.645288+00:00",
+"expiresAt": "2027-01-02T00:35:09.645288+00:00",
 "inputs": {
 "lat": -42.8,
 "lon": 146.2,
@@ -396,9 +396,9 @@
 "status": "none"
 },
 "whwcaucasus": {
-"attempts": 8,
-"checkedAt": "2026-12-24T20:16:53.702821+00:00",
-"expiresAt": "2026-12-31T20:16:53.702821+00:00",
+"attempts": 9,
+"checkedAt": "2026-12-26T00:35:09.645288+00:00",
+"expiresAt": "2027-01-02T00:35:09.645288+00:00",
 "inputs": {
 "lat": 43.8,
 "lon": 40.2,
@@ -408,9 +408,9 @@
 "status": "none"
 },
 "whwesternghats": {
-"attempts": 8,
-"checkedAt": "2026-12-24T20:16:53.702821+00:00",
-"expiresAt": "2026-12-31T20:16:53.702821+00:00",
+"attempts": 9,
+"checkedAt": "2026-12-26T00:35:09.645288+00:00",
+"expiresAt": "2027-01-02T00:35:09.645288+00:00",
 "inputs": {
 "lat": 11.5,
 "lon": 76.5,
@@ -420,9 +420,9 @@
 "status": "none"
 },
 "whwettropics": {
-"attempts": 8,
-"checkedAt": "2026-12-24T20:16:53.702821+00:00",
-"expiresAt": "2026-12-31T20:16:53.702821+00:00",
+"attempts": 9,
+"checkedAt": "2026-12-26T00:35:09.645288+00:00",
+"expiresAt": "2027-01-02T00:35:09.645288+00:00",
 "inputs": {
 "lat": -16.2,
 "lon": 145.4,
@@ -444,9 +444,9 @@
 "status": "none"
 },
 "xazer": {
-"attempts": 8,
-"checkedAt": "2026-12-24T20:16:53.702821+00:00",
-"expiresAt": "2026-12-31T20:16:53.702821+00:00",
+"attempts": 9,
+"checkedAt": "2026-12-26T00:35:09.645288+00:00",
+"expiresAt": "2027-01-02T00:35:09.645288+00:00",
 "inputs": {
 "lat": 38.63,
 "lon": 48.71,
@@ -456,26 +456,14 @@
 "status": "none"
 },
 "xbelgium": {
-"attempts": 8,
-"checkedAt": "2026-12-24T20:16:53.702821+00:00",
-"expiresAt": "2026-12-31T20:16:53.702821+00:00",
+"attempts": 9,
+"checkedAt": "2026-12-26T00:35:09.645288+00:00",
+"expiresAt": "2027-01-02T00:35:09.645288+00:00",
 "inputs": {
 "lat": 50.5,
 "lon": 6.1,
 "name": "Hautes Fagnes (High Fens)",
 "title": "Hautes Fagnes"
-},
-"status": "none"
-},
-"xbosnia": {
-"attempts": 8,
-"checkedAt": "2026-12-24T20:16:53.702821+00:00",
-"expiresAt": "2026-12-31T20:16:53.702821+00:00",
-"inputs": {
-"lat": 43.3,
-"lon": 18.7,
-"name": "Sutjeska National Park",
-"title": "Sutjeska National Park"
 },
 "status": "none"
 },
@@ -492,9 +480,9 @@
 "status": "none"
 },
 "xburkina": {
-"attempts": 8,
-"checkedAt": "2026-12-24T20:16:53.702821+00:00",
-"expiresAt": "2026-12-31T20:16:53.702821+00:00",
+"attempts": 9,
+"checkedAt": "2026-12-26T00:35:09.645288+00:00",
+"expiresAt": "2027-01-02T00:35:09.645288+00:00",
 "inputs": {
 "lat": 11.9,
 "lon": 2.0,
@@ -504,9 +492,9 @@
 "status": "none"
 },
 "xcyprus": {
-"attempts": 8,
-"checkedAt": "2026-12-24T20:16:53.702821+00:00",
-"expiresAt": "2026-12-31T20:16:53.702821+00:00",
+"attempts": 9,
+"checkedAt": "2026-12-26T00:35:09.645288+00:00",
+"expiresAt": "2027-01-02T00:35:09.645288+00:00",
 "inputs": {
 "lat": 34.95,
 "lon": 32.85,
@@ -540,9 +528,9 @@
 "status": "none"
 },
 "xireland": {
-"attempts": 8,
-"checkedAt": "2026-12-24T20:16:53.702821+00:00",
-"expiresAt": "2026-12-31T20:16:53.702821+00:00",
+"attempts": 9,
+"checkedAt": "2026-12-26T00:35:09.645288+00:00",
+"expiresAt": "2027-01-02T00:35:09.645288+00:00",
 "inputs": {
 "lat": 53.0,
 "lon": -9.0,
@@ -553,14 +541,8 @@
 },
 "xisrael": {
 "attempts": 1,
-"checkedAt": "2026-12-24T20:16:53.702821+00:00",
-"expiresAt": "2026-12-24T22:16:53.702821+00:00",
-"status": "wrong"
-},
-"xkosovo": {
-"attempts": 1,
-"checkedAt": "2026-12-23T12:06:30.294170+00:00",
-"expiresAt": "2026-12-23T14:06:30.294170+00:00",
+"checkedAt": "2026-12-26T00:35:09.645288+00:00",
+"expiresAt": "2026-12-26T02:35:09.645288+00:00",
 "status": "wrong"
 },
 "xkuwait": {
@@ -569,22 +551,10 @@
 "expiresAt": "2026-12-23T14:06:30.294170+00:00",
 "status": "wrong"
 },
-"xluxembourg": {
-"attempts": 7,
-"checkedAt": "2026-12-23T12:06:30.294170+00:00",
-"expiresAt": "2026-12-28T20:06:30.294170+00:00",
-"inputs": {
-"lat": 49.9,
-"lon": 5.9,
-"name": "Müllerthal and Upper Sûre forests",
-"title": "Upper Sûre Lake"
-},
-"status": "none"
-},
 "xmoldova": {
-"attempts": 8,
-"checkedAt": "2026-12-24T20:16:53.702821+00:00",
-"expiresAt": "2026-12-31T20:16:53.702821+00:00",
+"attempts": 9,
+"checkedAt": "2026-12-26T00:35:09.645288+00:00",
+"expiresAt": "2027-01-02T00:35:09.645288+00:00",
 "inputs": {
 "lat": 47.1,
 "lon": 28.4,
@@ -618,9 +588,9 @@
 "status": "none"
 },
 "xnkorea": {
-"attempts": 8,
-"checkedAt": "2026-12-24T20:16:53.702821+00:00",
-"expiresAt": "2026-12-31T20:16:53.702821+00:00",
+"attempts": 9,
+"checkedAt": "2026-12-26T00:35:09.645288+00:00",
+"expiresAt": "2027-01-02T00:35:09.645288+00:00",
 "inputs": {
 "lat": 41.99,
 "lon": 128.08,
@@ -642,9 +612,9 @@
 "status": "none"
 },
 "xpalestine": {
-"attempts": 7,
-"checkedAt": "2026-12-23T12:06:30.294170+00:00",
-"expiresAt": "2026-12-28T20:06:30.294170+00:00",
+"attempts": 8,
+"checkedAt": "2026-12-26T00:35:09.645288+00:00",
+"expiresAt": "2027-01-02T00:35:09.645288+00:00",
 "inputs": {
 "lat": 31.8,
 "lon": 35.4,
@@ -678,9 +648,9 @@
 "status": "none"
 },
 "xsierra": {
-"attempts": 8,
-"checkedAt": "2026-12-24T20:16:53.702821+00:00",
-"expiresAt": "2026-12-31T20:16:53.702821+00:00",
+"attempts": 9,
+"checkedAt": "2026-12-26T00:35:09.645288+00:00",
+"expiresAt": "2027-01-02T00:35:09.645288+00:00",
 "inputs": {
 "lat": 7.6,
 "lon": -11.1,
@@ -726,9 +696,9 @@
 "status": "none"
 },
 "xsyria": {
-"attempts": 8,
-"checkedAt": "2026-12-24T20:16:53.702821+00:00",
-"expiresAt": "2026-12-31T20:16:53.702821+00:00",
+"attempts": 9,
+"checkedAt": "2026-12-26T00:35:09.645288+00:00",
+"expiresAt": "2027-01-02T00:35:09.645288+00:00",
 "inputs": {
 "lat": 34.5,
 "lon": 38.3,
@@ -744,9 +714,9 @@
 "status": "wrong"
 },
 "xusia": {
-"attempts": 8,
-"checkedAt": "2026-12-24T20:16:53.702821+00:00",
-"expiresAt": "2026-12-31T20:16:53.702821+00:00",
+"attempts": 9,
+"checkedAt": "2026-12-26T00:35:09.645288+00:00",
+"expiresAt": "2027-01-02T00:35:09.645288+00:00",
 "inputs": {
 "lat": 41.8,
 "lon": -95.8,
@@ -756,9 +726,9 @@
 "status": "none"
 },
 "xusne": {
-"attempts": 8,
-"checkedAt": "2026-12-24T20:16:53.702821+00:00",
-"expiresAt": "2026-12-31T20:16:53.702821+00:00",
+"attempts": 9,
+"checkedAt": "2026-12-26T00:35:09.645288+00:00",
+"expiresAt": "2027-01-02T00:35:09.645288+00:00",
 "inputs": {
 "lat": 40.7,
 "lon": -98.5,
@@ -769,8 +739,8 @@
 },
 "xusnj": {
 "attempts": 1,
-"checkedAt": "2026-12-24T20:16:53.702821+00:00",
-"expiresAt": "2026-12-24T22:16:53.702821+00:00",
+"checkedAt": "2026-12-26T00:35:09.645288+00:00",
+"expiresAt": "2026-12-26T02:35:09.645288+00:00",
 "status": "wrong"
 },
 "xuzb": {
