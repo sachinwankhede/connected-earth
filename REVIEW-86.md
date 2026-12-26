@@ -1,11 +1,5 @@
 # REVIEW-86.md
 
-## Exuma Cays Land and Sea Park (`xbahamas`)
-
-**Story** (41 words): The Exuma Cays Land and Sea Park is a protected area in the Exuma Cays of the Bahamas. Established in 1958, it extends from Shroud Cay in the north to Bell Cay in the south. Its headquarters are on Warderick Wells.
-
-**Why it matters** (28 words): All fishing is prohibited within the boundaries of the park, making it a protected replenishment zone. This helps marine species reach adulthood and restock areas outside the park.
-
 ## Bandhavgarh National Park (`xbandhavgarhnatio`)
 
 **Story** (46 words): Bandhavgarh National Park is a national park of India, located in the Umaria district of Madhya Pradesh. It spreads over an area of 105 km2 and was declared a national park in 1968. It is known for the abundance of forest and wild animals, especially tigers.
@@ -89,4 +83,10 @@
 **Story** (37 words): Lake Abbe is a salt lake lying on the Ethiopia-Djibouti border. It is the ultimate destination of the Awash River, at the center of the Afar Depression, and is known for its flamingos and steam-spewing limestone chimneys.
 
 **Why it matters** (26 words): The lake is part of a chain of six connected lakes and belongs to the wetland ecosystem of Djibouti, which includes large lakes and salt pans.
+
+## Los Haitises National Park (`xdomrep`)
+
+**Story** (38 words): Los Haitises National Park is located on the remote northeast coast of the Dominican Republic and was established in 1976. It features a limestone karst plateau with conical hills, sinkholes, caverns, and a large area of mangrove forest.
+
+**Why it matters** (30 words): The park contains a great diversity of mammals and birds, including rare species endemic to the island. It holds the largest population in the world of the endemic Ridgway's hawk.
 

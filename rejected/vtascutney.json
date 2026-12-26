@@ -1,0 +1,23 @@
+{
+ "story": "Mount Ascutney State Park is located in Vermont, USA, near Windsor in Windsor County. Founded in the 1930s, the state acquired more than 1,000 acres in 1933 and a Civilian Conservation Corps crew developed it for recreational use. Its most significant feature is Mount Ascutney, which features hiking trails and a paved toll road.",
+ "matters": "In 2016, the state designated the 203-acre Cascade Falls Natural Area in the southwest corner of the park. Additionally, 1,500 acres of the park were listed on the National Register of Historic Places in 2002.",
+ "article": "Ascutney State Park",
+ "id": "vtascutney",
+ "name": "Ascutney State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4013,
+  "candidatesTokenCount": 152,
+  "totalTokenCount": 4165,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4013
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-26T02:26:05+00:00",
+ "rejected": "numbers not in the research text: 1,500"
+}

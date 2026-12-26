@@ -1,21 +1,22 @@
 {
- "story": "Camp Creek State Park is located in Mercer County, West Virginia, USA, and was created in 1987 by dividing a 550-acre area from Camp Creek State Forest. It features three campgrounds, picnic areas, and opportunities for fishing, hunting, and horseback riding.",
- "matters": "The park shelters various species recorded nearby, including the white-tailed deer, Eastern Tiger Swallowtail, and plants such as coneflower and partridgeberry.",
+ "story": "Camp Creek State Park is located in Mercer County, West Virginia. Created in 1987, the 550-acre area was divided from Camp Creek State Forest. It features campgrounds, picnic areas, and trails.",
+ "matters": "The park was created by dividing a 550-acre area from Camp Creek State Forest in 1987. It is located in Mercer County, West Virginia.",
+ "article": "Camp Creek State Park",
  "id": "wvcampcreek",
  "name": "Camp Creek State Park",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 1937,
-  "candidatesTokenCount": 107,
-  "totalTokenCount": 2044,
+  "promptTokenCount": 2749,
+  "candidatesTokenCount": 93,
+  "totalTokenCount": 2842,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1937
+    "tokenCount": 2749
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T00:13:34+00:00"
+ "at": "2026-12-26T02:27:10+00:00"
 }

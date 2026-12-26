@@ -1,28 +1,28 @@
 {
  "verdict": "flag",
  "problems": [
-  "The text states the park contains 2,000 ha (5,000 acres) of pine flatwoods, but the source text says the park covers 3,377 acres in total."
+  "The text states the park covers 3,377 acres, while the ecology section of the source text mentions 5,000 acres."
  ],
- "reason": "The acreage mentioned in the 'Why it matters' section contradicts the total park size provided in the source text.",
+ "reason": "The acreage provided in the story contradicts the acreage mentioned in the ecology section of the source text.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Econfina River State Park is a Florida State Park covering 3,377 acres located on the Gulf of Mexico at the mouth of the Econfina River in the United States.",
- "matters": "The park contains pine flatwoods, oak and palm forests, and broad expanses of salt marsh dotted with pine islands.",
+ "story": "Econfina River State Park is a Florida State Park, covering 3,377 acres located on the Gulf of Mexico at the mouth of the Econfina River in Florida, USA. The park contains pine flatwoods, oak/palm forests, and broad expanses of salt marsh dotted with pine islands.",
+ "matters": "The park provides habitats for species such as the cabbagepalm, yaupon, coralbean, and various birds and animals, while offering recreational activities like birding and hiking.",
  "id": "fleconfinariver",
  "name": "Econfina River State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 1434,
-  "candidatesTokenCount": 97,
-  "totalTokenCount": 1531,
+  "promptTokenCount": 1470,
+  "candidatesTokenCount": 80,
+  "totalTokenCount": 1550,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1434
+    "tokenCount": 1470
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-04T02:22:10+00:00",
- "rejected": "The text states the park contains 2,000 ha (5,000 acres) of pine flatwoods, but the source text says the park covers 3,377 acres in total."
+ "at": "2026-12-23T18:29:23+00:00",
+ "rejected": "The text states the park covers 3,377 acres, while the ecology section of the source text mentions 5,000 acres."
 }

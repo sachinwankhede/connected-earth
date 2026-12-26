@@ -1,11 +1,5 @@
 # REVIEW-77.md
 
-## Niquette Bay State Park (`vtniquettebay`)
-
-**Story** (36 words): Niquette Bay State Park is a 584 acres state park in Colchester, Vermont, on the shore of Lake Champlain. It features a swimming beach and hiking trails through the forested area leading down to the beach.
-
-**Why it matters** (20 words): The day-use park is located just off Route 2, about 4 miles from Sand Bar State Park in Milton, Vermont.
-
 ## North Hero State Park (`vtnorthhero`)
 
 **Story** (38 words): North Hero State Park is a 399-acre day use state park on Lake Champlain in North Hero, Vermont. It features a concrete boat ramp, picnic area, and a beach area with a portable toilet during the summer season.
@@ -50,9 +44,9 @@
 
 ## Columbia Hills State Park (`wacolumbiahills`)
 
-**Story** (39 words): Columbia Hills State Park is a Washington public recreation area occupying 3,338 acres on Horsethief Lake, an impoundment of the Columbia River. It was created in 2003 with the merger of Horsethief Lake State Park and Dalles Mountain Ranch.
+**Story** (46 words): Columbia Hills State Park is a Washington public recreation area occupying 3,338 acres on Horsethief Lake, an impoundment of the Columbia River. It was created in 2003 with the merger of Horsethief Lake State Park and Dalles Mountain Ranch, and features petroglyph panels saved from inundation.
 
-**Why it matters** (19 words): Several petroglyph panels that were saved from inundation by the nearby Dalles Dam have been installed in the park.
+**Why it matters** (29 words): The park provides habitat and trails where visitors can experience nature, while also protecting cultural petroglyph panels installed in the area after being saved from the nearby Dalles Dam.
 
 ## Deception Pass State Park (`wadeceptionpass`)
 
@@ -74,7 +68,7 @@
 
 ## Hoko River / Cowan Ranch (`wahokorivercowanra`)
 
-**Story** (39 words): The Hoko River runs for 24.9 miles through the northern Olympic Peninsula of Washington, USA, flowing from the foothills of the Olympic Mountains into the Strait of Juan de Fuca. Various salmonids spawn in the Hoko and its tributaries.
+**Story** (39 words): The Hoko River runs for 24.9 miles through the northern Olympic Peninsula of Washington, USA, flowing from the foothills of the Olympic Mountains into the Strait of Juan de Fuca. Various salmonids spawn in the river and its tributaries.
 
 **Why it matters** (25 words): Various salmonids spawn in the Hoko and its tributaries, and the river has been used for fishing by indigenous peoples for at least 3,000 years.
 
@@ -89,4 +83,10 @@
 **Story** (36 words): Leadbetter Point State Park is a nature preserve and public recreation area located sixteen miles north of Long Beach, Washington. It is bounded by the Pacific Ocean to the west and Willapa Bay to the east.
 
 **Why it matters** (20 words): The state park shares a border with the Willapa National Wildlife Refuge. Hines Marsh holds wintering grounds for trumpeter swans.
+
+## Miller Peninsula (`wamillerpeninsula`)
+
+**Story** (44 words): Miller Peninsula State Park is located on the north side of the Miller Peninsula in Washington, USA. It features 2,884 acres of public land that is mostly undeveloped. The peninsula is surrounded by Discovery Bay, the Strait of Juan de Fuca, and Sequim Bay.
+
+**Why it matters** (19 words): The park provides a home for various recorded species including the bald eagle and the yellow head bumble bee.
 

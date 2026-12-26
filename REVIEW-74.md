@@ -14,9 +14,9 @@
 
 ## Starvation State Park (`utstarvation`)
 
-**Story** (48 words): Fred Hayes State Park at Starvation is a state park in Duchesne County, Utah, United States, featuring the Starvation Reservoir. Established in 1972, it is known for its scenic high-desert landscape and diverse fishery. Animals such as the North American beaver and Gray fox live in the area.
+**Story** (54 words): Fred Hayes State Park at Starvation is a state park located in Duchesne County, Utah, United States. Established in 1972, the park features the 3,495-acre Starvation Reservoir and is known for its scenic high-desert landscape and diverse fishery. Animals such as the North American beaver and the Golden-mantled ground squirrel live in the area.
 
-**Why it matters** (23 words): The reservoir is fed by the Strawberry River in the Uinta Basin, and is part of the Central Utah Project – Bonneville Unit.
+**Why it matters** (37 words): The reservoir is fed by the Strawberry River in the Uinta Basin and is part of the Central Utah Project, Bonneville Unit. Anglers are drawn to its waters for a chance to catch a variety of species.
 
 ## Wasatch Mountain State Park (`utwasatchmountain`)
 
@@ -32,9 +32,9 @@
 
 ## Andy Guest/Shenandoah River State Park (`vaandyguestshenand`)
 
-**Story** (40 words): Shenandoah River State Park covers 1,619 acres along the South Fork Shenandoah River near the town of Bentonville, Virginia, United States. Established in 1994, it was named for Virginia Delegate Andy Guest, who was long a resident of the area.
+**Story** (38 words): Shenandoah River State Park is a state park near the town of Bentonville, Virginia, United States. Established in 1994, the park covers 1,619 acres along the South Fork Shenandoah River and was named for Virginia Delegate Andy Guest.
 
-**Why it matters** (23 words): The park provides a natural habitat where animals such as the American black bear, white-tailed deer, and milk snake interact within the region.
+**Why it matters** (19 words): The park provides a habitat for various recorded species including the American black bear, white-tailed deer, and milk snake.
 
 ## Breaks Interstate Park (`vabreaksinterstate`)
 

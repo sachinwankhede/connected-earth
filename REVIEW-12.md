@@ -26,9 +26,9 @@
 
 ## Econfina River State Park (`fleconfinariver`)
 
-**Story** (45 words): Econfina River State Park is a Florida State Park, covering 3,377 acres located on the Gulf of Mexico at the mouth of the Econfina River in Florida, USA. The park contains pine flatwoods, oak/palm forests, and broad expanses of salt marsh dotted with pine islands.
+**Story** (44 words): Econfina River State Park is a Florida State Park covering 3,377 acres located on the Gulf of Mexico at the mouth of the Econfina River in Florida, USA. It features pine flatwoods, oak/palm forests, and broad expanses of salt marsh dotted with pine islands.
 
-**Why it matters** (25 words): The park provides habitats for species such as the cabbagepalm, yaupon, coralbean, and various birds and animals, while offering recreational activities like birding and hiking.
+**Why it matters** (26 words): The park provides habitats for native species such as the Northern Cardinal, gray fox, and White-tailed deer, while offering amenities for wildlife viewing and outdoor recreation.
 
 ## Edward Ball Wakulla Springs State Park (`fledwardballwakull`)
 

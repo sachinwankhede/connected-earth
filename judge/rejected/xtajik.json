@@ -1,28 +1,28 @@
 {
  "verdict": "flag",
  "problems": [
-  "The text claims 'markhor', 'brown-headed gulls' and 'bar-headed geese' live in the park, but these species are not listed in the provided research file's species list or Wikipedia text."
+  "The text claims the park is part of the Fedchenko Glacier, Uzoi Dam, and Karakul Lake."
  ],
- "reason": "The WHY IT MATTERS text includes species that are not supported by the provided source text.",
+ "reason": "The source text states the park contains these features, but it is geographically incorrect to say the park is 'part of' them; rather, they are features located within the park.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Tajik National Park is a national park and nature reserve in eastern Tajikistan that includes parts of the Pamir Mountains. Established in 1992 and expanded in 2001, the park covers 26,116.74 square kilometres. It features a mix of steppe, desert, grassland and alpine regions.",
- "matters": "Species known to live in the national park include the brown bear, snow leopard, wolves, markhor, Marco Polo sheep, brown-headed gulls and bar-headed geese.",
+ "story": "Tajik National Park is a national park and nature reserve in eastern Tajikistan. It covers 26,116.74 square kilometres or a little over 18 percent of Tajikistan's total area, including parts of the Pamir Mountains. The area features a mix of steppe, desert, grassland and alpine regions.",
+ "matters": "The park is home to species such as the snow leopard and Marco Polo sheep. It is also part of the Fedchenko Glacier, Uzoi Dam, and Karakul Lake.",
  "id": "xtajik",
  "name": "Tajik National Park (Mountains of the Pamirs)",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 6156,
-  "candidatesTokenCount": 93,
-  "totalTokenCount": 6249,
+  "promptTokenCount": 6192,
+  "candidatesTokenCount": 89,
+  "totalTokenCount": 6281,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 6156
+    "tokenCount": 6192
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-24T10:04:27+00:00",
- "rejected": "The text claims 'markhor', 'brown-headed gulls' and 'bar-headed geese' live in the park, but these species are not listed in the provided research file's species list or Wikipedia text."
+ "at": "2026-12-26T02:38:43+00:00",
+ "rejected": "The text claims the park is part of the Fedchenko Glacier, Uzoi Dam, and Karakul Lake."
 }

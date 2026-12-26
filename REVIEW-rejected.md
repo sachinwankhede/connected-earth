@@ -720,6 +720,12 @@ Story: Staunton River State Park is a state park in Virginia located along the S
 
 Why: The park is named for the Staunton River, which forms part of its boundary. These rivers form the Roanoke River basin, and the section of land starting at the park and continuing downstream beside the Roanoke River was known as the Roanoke River valley.
 
+## Ascutney State Park (`vtascutney`) - numbers not in the research text: 1,500
+
+Story: Mount Ascutney State Park is located in Vermont, USA, near Windsor in Windsor County. Founded in the 1930s, the state acquired more than 1,000 acres in 1933 and a Civilian Conservation Corps crew developed it for recreational use. Its most significant feature is Mount Ascutney, which features hiking trails and a paved toll road.
+
+Why: In 2016, the state designated the 203-acre Cascade Falls Natural Area in the southwest corner of the park. Additionally, 1,500 acres of the park were listed on the National Register of Historic Places in 2002.
+
 ## Lake Carmi State Park (`vtlakecarmi`) - matters has 66 characters (the place check needs 80 to 520)
 
 Story: Lake Carmi State Park is a day-use state park near Enosburg Falls, Vermont in the United States. Located on Vermont Route 236, the park includes over two miles of frontage on the south and east shore of Lake Carmi.

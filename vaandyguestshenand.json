@@ -1,6 +1,6 @@
 {
- "story": "Shenandoah River State Park covers 1,619 acres along the South Fork Shenandoah River near the town of Bentonville, Virginia, United States. Established in 1994, it was named for Virginia Delegate Andy Guest, who was long a resident of the area.",
- "matters": "The park provides a natural habitat where animals such as the American black bear, white-tailed deer, and milk snake interact within the region.",
+ "story": "Shenandoah River State Park is a state park near the town of Bentonville, Virginia, United States. Established in 1994, the park covers 1,619 acres along the South Fork Shenandoah River and was named for Virginia Delegate Andy Guest.",
+ "matters": "The park provides a habitat for various recorded species including the American black bear, white-tailed deer, and milk snake.",
  "article": "Shenandoah River Raymond R. \"Andy\" Guest Jr. State Park",
  "id": "vaandyguestshenand",
  "name": "Andy Guest/Shenandoah River State Park",
@@ -8,8 +8,8 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 2558,
-  "candidatesTokenCount": 97,
-  "totalTokenCount": 2655,
+  "candidatesTokenCount": 95,
+  "totalTokenCount": 2653,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -18,5 +18,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T22:34:39+00:00"
+ "at": "2026-12-26T02:25:01+00:00"
 }

@@ -1,11 +1,5 @@
 # REVIEW-76.md
 
-## Ascutney State Park (`vtascutney`)
-
-**Story** (37 words): Mount Ascutney State Park is a state park in the U.S. state of Vermont, founded in the 1930s. Its most significant feature is Mount Ascutney, which visitors can reach via hiking trails or a paved toll road.
-
-**Why it matters** (25 words): A significant portion of the park is listed on the National Register of Historic Places in recognition of its New Deal-era Civilian Conservation Corps legacy.
-
 ## Bomoseen State Park (`vtbomoseen`)
 
 **Story** (42 words): Bomoseen State Park is a 3,576-acre state park located in the Taconic Mountains on the western shore of Lake Bomoseen, Vermont, USA. Its boundaries surround nearby Glen Lake and forested land comprising the camping area that is Half Moon Pond State Park.
@@ -89,4 +83,10 @@
 **Story** (31 words): Mount Philo State Park is a state park located in Charlotte, Vermont. The 237-acre park protects the area around Mount Philo and was established in 1924 as Vermont's first state park.
 
 **Why it matters** (18 words): From September to November, Mount Philo is an excellent viewpoint for migrating raptors, including falcons, accipiters, and buteos.
+
+## Niquette Bay State Park (`vtniquettebay`)
+
+**Story** (36 words): Niquette Bay State Park is a 584 acres state park in Colchester, Vermont, on the shore of Lake Champlain. It features a swimming beach and hiking trails through the forested area leading down to the beach.
+
+**Why it matters** (20 words): The day-use park is located just off Route 2, about 4 miles from Sand Bar State Park in Milton, Vermont.
 

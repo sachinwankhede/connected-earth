@@ -1,11 +1,5 @@
 # REVIEW-93.md
 
-## Cape Cod National Seashore (`xusma`)
-
-**Story** (41 words): Cape Cod National Seashore is a US national seashore on Cape Cod in Massachusetts. Created on August 7, 1961, by President John F. Kennedy, it spans 43,607 acres. It includes ponds, woods, and beachfront of the Atlantic coastal pine barrens ecoregion.
-
-**Why it matters** (30 words): It encompasses habitats like shifting sand dunes and shores that support wildlife such as piping plovers and grey seals. Conservation efforts here include the restoration of the Herring River estuary.
-
 ## Pascagoula River (`xusms`)
 
 **Story** (45 words): The Pascagoula River is about 80 miles long in southeastern Mississippi in the United States. It drains an area of about 8,800 square miles and flows into Mississippi Sound of the Gulf of Mexico. In its lower course the river forms several channels and bayous.

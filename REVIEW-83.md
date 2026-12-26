@@ -1,11 +1,5 @@
 # REVIEW-83.md
 
-## Willow River State Park (`wiwillowriver`)
-
-**Story** (48 words): Willow River State Park is a 2,891-acre Wisconsin state park located five miles north of Hudson. Its centerpiece is Willow Falls, a powerful cascade in a 200-foot deep gorge. Trilobite fossils found in the lower layers of the gorge indicate the rock is around 600 million years old.
-
-**Why it matters** (24 words): The land is still being restored from damming and farming, and some of the dams were removed to improve the scenery and trout fishery.
-
 ## Wyalusing State Park (`wiwyalusing`)
 
 **Story** (45 words): Wyalusing State Park is a 2,628-acre Wisconsin state park established in 1917 at the confluence of the Mississippi and Wisconsin rivers in the village Bagley. High bluffs dotted with prehistoric Native American mounds look out over the river valleys in the Driftless Area of Wisconsin.
@@ -44,15 +38,15 @@
 
 ## Cacapon Resort State Park (`wvcacaponresort`)
 
-**Story** (33 words): Opened in 1933, the 6,115-acre Cacapon Resort State Park is located on the eastern slopes of Cacapon Mountain in Morgan County, West Virginia, USA. Panorama Overlook is the highest point in the park.
+**Story** (40 words): Cacapon Resort State Park is located on the eastern slopes of Cacapon Mountain in Morgan County, West Virginia, USA. Opened in 1933, the 6,115-acre park features Panorama Overlook, which is the highest point in the park and in Morgan County.
 
-**Why it matters** (25 words): The park features New Deal Resources added to the National Register of Historic Places as the New Deal Resources in Cacapon State Park Historic District.
+**Why it matters** (26 words): In 2019, the New Deal Resources were added to the National Register of Historic Places as the New Deal Resources in Cacapon State Park Historic District.
 
 ## Camp Creek State Park (`wvcampcreek`)
 
-**Story** (41 words): Camp Creek State Park is located in Mercer County, West Virginia, USA, and was created in 1987 by dividing a 550-acre area from Camp Creek State Forest. It features three campgrounds, picnic areas, and opportunities for fishing, hunting, and horseback riding.
+**Story** (31 words): Camp Creek State Park is located in Mercer County, West Virginia. Created in 1987, the 550-acre area was divided from Camp Creek State Forest. It features campgrounds, picnic areas, and trails.
 
-**Why it matters** (21 words): The park shelters various species recorded nearby, including the white-tailed deer, Eastern Tiger Swallowtail, and plants such as coneflower and partridgeberry.
+**Why it matters** (24 words): The park was created by dividing a 550-acre area from Camp Creek State Forest in 1987. It is located in Mercer County, West Virginia.
 
 ## Canaan Valley Resort State Park (`wvcanaanvalleyreso`)
 
@@ -89,4 +83,10 @@
 **Story** (48 words): Holly River State Park is a state park located in Webster County, West Virginia. Situated on the Left Fork of the Holly River near the town of Hacker Valley, it is the second largest park in the West Virginia state park system with a total of 8,294 acres.
 
 **Why it matters** (30 words): The park provides a natural habitat for species such as the white-tailed deer and large white trillium, and it connects with other local streams and forest areas in West Virginia.
+
+## Little Beaver State Park (`wvlittlebeaver`)
+
+**Story** (47 words): Little Beaver State Park is a state park in Raleigh County, West Virginia, located near Beckley and sitting on the shores of 18-acre Little Beaver Lake. The park includes a historic dam built between 1938 and 1942 that is listed on the National Register of Historic Places.
+
+**Why it matters** (23 words): The park features a historic dam that was built as a federally supported project of the Works Progress Administration and Civilian Conservation Corps.
 

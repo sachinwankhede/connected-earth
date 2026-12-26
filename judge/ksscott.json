@@ -1,25 +1,25 @@
 {
  "verdict": "ok",
  "problems": [],
- "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "reason": "The texts are accurate based on the provided source and written in a tone appropriate for children.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Lake Scott State Park is a 1,020-acre Kansas state park in Scott County, United States, established in 1928. The park surrounds Lake Scott, a spring-fed freshwater lake, and features trails where wild animals like deer, beaver, and bobcat can be observed.",
- "matters": "The park is home to the only known Indian pueblo in Kansas, El Cuartelejo, which is a designated National Historic Landmark.",
+ "story": "Lake Scott State Park is a 1,020-acre Kansas state park in Scott County, United States, established in 1928 following a land donation by the Herbert Steele family. The park surrounds Lake Scott, which is a spring-fed freshwater lake.",
+ "matters": "Lake Scott State Park is home to the only known Indian pueblo in Kansas, El Cuartelejo, which is a National Historic Landmark.",
  "id": "ksscott",
  "name": "Scott State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 2197,
-  "candidatesTokenCount": 45,
-  "totalTokenCount": 2242,
+  "promptTokenCount": 3310,
+  "candidatesTokenCount": 34,
+  "totalTokenCount": 3344,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 2197
+    "tokenCount": 3310
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T18:52:05+00:00"
+ "at": "2026-12-26T02:29:22+00:00"
 }

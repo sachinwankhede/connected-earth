@@ -1,22 +1,22 @@
 {
- "story": "Scarborough Beach is located in Rhode Island, United States. It is a place that includes species such as the Rugosa Rose, Song Sparrow, and Harp seal.",
- "matters": "The location shelters various living species including the Eastern cottontail, Groundhog, White-tailed deer, and American herring gull.",
- "article": "Scarborough Beach",
+ "story": "Scarborough State Beach is a public recreation area fronting the Atlantic Ocean in the town of Narragansett, Rhode Island. The state park comprises two units featuring saltwater bathing, picnicking, an observation tower, and a boardwalk, and was first developed with a pavilion in 1937.",
+ "matters": "The State Government purchased the stone ruins of part of the Windswept Estate mansion located by the beach in an effort to preserve them and save them from demolition.",
+ "article": "Scarborough Beach (Rhode Island)",
  "id": "riscarboroughbeach",
  "name": "Scarborough Beach",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 1869,
-  "candidatesTokenCount": 69,
-  "totalTokenCount": 1938,
+  "promptTokenCount": 3302,
+  "candidatesTokenCount": 110,
+  "totalTokenCount": 3412,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1869
+    "tokenCount": 3302
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T21:58:47+00:00"
+ "at": "2026-12-26T02:24:12+00:00"
 }

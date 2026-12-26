@@ -1,11 +1,5 @@
 # REVIEW-82.md
 
-## Governor Dodge State Park (`wigovernordodge`)
-
-**Story** (41 words): Governor Dodge State Park covers 5,270 acres in Wisconsin, USA, outside Dodgeville in Iowa County. Named after Henry Dodge, the park contains geologic features indicative of the Driftless Area. It features oak and hickory forest, sandstone bluff outcroppings, and Stephen's Falls.
-
-**Why it matters** (31 words): The park contains geologic features indicative of the Driftless Area and provides habitat for a large variety of fauna, such as white-tailed deer, beaver, and more than 150 species of birds.
-
 ## Governor Thompson State Park (`wigovernorthompson`)
 
 **Story** (48 words): Governor Thompson State Park is a 2,800-acre state park in Wisconsin, United States, located northwest of Crivitz. The park contains miles of shoreline on the Caldron Falls Reservoir and two kettles, Woods Lake and Huber Lake. It features hiking trails, campgrounds, a swimming beach, and a boat landing.
@@ -89,4 +83,10 @@
 **Story** (35 words): Wildcat Mountain State Park covers 3,643 acres of Vernon County in Wisconsin, United States. It sits on the Kickapoo River in the Driftless Area. Sandstone bluffs topped with limestone provide views over the river valley.
 
 **Why it matters** (25 words): The park forms a continuous protected area with the immediately adjacent Kickapoo Valley Reserve. Mount Pisgah is preserved with old-growth white pine and hemlock trees.
+
+## Willow River State Park (`wiwillowriver`)
+
+**Story** (48 words): Willow River State Park is a 2,891-acre Wisconsin state park located five miles north of Hudson. Its centerpiece is Willow Falls, a powerful cascade in a 200-foot deep gorge. Trilobite fossils found in the lower layers of the gorge indicate the rock is around 600 million years old.
+
+**Why it matters** (24 words): The land is still being restored from damming and farming, and some of the dams were removed to improve the scenery and trout fishery.
 

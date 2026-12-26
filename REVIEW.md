@@ -1,6 +1,6 @@
 # Story drafts (Gemini, to read and approve)
 
-1395 accepted by the checks, 143 rejected. Nothing here is in a place file yet. Read one page at a time:
+1394 accepted by the checks, 144 rejected. Nothing here is in a place file yet. Read one page at a time:
 
 - [REVIEW-01.md](REVIEW-01.md): Chilkat State Park to Cheaha State Park
 - [REVIEW-02.md](REVIEW-02.md): Chewacla State Park to Shell Mound Park
@@ -77,22 +77,22 @@
 - [REVIEW-73.md](REVIEW-73.md): Coral Pink Sand Dunes State Park to Sand Hollow State Park
 - [REVIEW-74.md](REVIEW-74.md): Scofield State Park to High Bridge Trail State Park
 - [REVIEW-75.md](REVIEW-75.md): Hungry Mother State Park to Allis State Park
-- [REVIEW-76.md](REVIEW-76.md): Ascutney State Park to Mt. Philo State Park
-- [REVIEW-77.md](REVIEW-77.md): Niquette Bay State Park to Leadbetter Point State Park
-- [REVIEW-78.md](REVIEW-78.md): Miller Peninsula to Etosha National Park
-- [REVIEW-79.md](REVIEW-79.md): Los Glaciares National Park to Nahanni National Park Reserve
-- [REVIEW-80.md](REVIEW-80.md): Ngorongoro Conservation Area to Torres del Paine National Park
-- [REVIEW-81.md](REVIEW-81.md): Ujung Kulon National Park to Devil's Lake State Park
-- [REVIEW-82.md](REVIEW-82.md): Governor Dodge State Park to Wildcat Mountain State Park
-- [REVIEW-83.md](REVIEW-83.md): Willow River State Park to Holly River State Park
-- [REVIEW-84.md](REVIEW-84.md): Little Beaver State Park to Glendo Reservoir State Park
-- [REVIEW-85.md](REVIEW-85.md): Guernsey Reservoir State Park to Hirkan National Park
-- [REVIEW-86.md](REVIEW-86.md): Exuma Cays Land and Sea Park to Lake Abbe
-- [REVIEW-87.md](REVIEW-87.md): Los Haitises National Park to Mount Nimba Strict Nature Reserve
-- [REVIEW-88.md](REVIEW-88.md): Bijagós Archipelago Biosphere Reserve to Sharr Mountains National Park
-- [REVIEW-89.md](REVIEW-89.md): Bubiyan Island and Kuwait Bay to Mount Harriet National Park
-- [REVIEW-90.md](REVIEW-90.md): Hukaung Valley Tiger Reserve to Farasan Islands Marine Reserve
-- [REVIEW-91.md](REVIEW-91.md): Djoudj National Bird Sanctuary to Tajik National Park (Mountains of the Pamirs)
-- [REVIEW-92.md](REVIEW-92.md): Nino Konis Santana National Park to Konza Prairie and the Flint Hills
-- [REVIEW-93.md](REVIEW-93.md): Cape Cod National Seashore to Greater Yellowstone
-- [REVIEW-rejected.md](REVIEW-rejected.md): 143 drafts the checks refused
+- [REVIEW-76.md](REVIEW-76.md): Bomoseen State Park to Niquette Bay State Park
+- [REVIEW-77.md](REVIEW-77.md): North Hero State Park to Miller Peninsula
+- [REVIEW-78.md](REVIEW-78.md): Mount Pilchuck State Park to Los Glaciares National Park
+- [REVIEW-79.md](REVIEW-79.md): Gros Morne National Park to Ngorongoro Conservation Area
+- [REVIEW-80.md](REVIEW-80.md): Fernando de Noronha Archipelago to Ujung Kulon National Park
+- [REVIEW-81.md](REVIEW-81.md): Eduardo Avaroa Andean Fauna National Reserve to Governor Dodge State Park
+- [REVIEW-82.md](REVIEW-82.md): Governor Thompson State Park to Willow River State Park
+- [REVIEW-83.md](REVIEW-83.md): Wyalusing State Park to Little Beaver State Park
+- [REVIEW-84.md](REVIEW-84.md): Lost River State Park to Guernsey Reservoir State Park
+- [REVIEW-85.md](REVIEW-85.md): Hawk Springs State Recreation Area to Exuma Cays Land and Sea Park
+- [REVIEW-86.md](REVIEW-86.md): Bandhavgarh National Park to Los Haitises National Park
+- [REVIEW-87.md](REVIEW-87.md): El Imposible National Park to Bijagós Archipelago Biosphere Reserve
+- [REVIEW-88.md](REVIEW-88.md): Iwokrama Forest to Bubiyan Island and Kuwait Bay
+- [REVIEW-89.md](REVIEW-89.md): Issyk-Kul Biosphere Reserve to Hukaung Valley Tiger Reserve
+- [REVIEW-90.md](REVIEW-90.md): Lagoons of New Caledonia: Reef Diversity and Associated Ecosystems to Djoudj National Bird Sanctuary
+- [REVIEW-91.md](REVIEW-91.md): Đerdap National Park to Nino Konis Santana National Park
+- [REVIEW-92.md](REVIEW-92.md): Fazao-Malfakassa National Park to Cape Cod National Seashore
+- [REVIEW-93.md](REVIEW-93.md): Pascagoula River to Greater Yellowstone
+- [REVIEW-rejected.md](REVIEW-rejected.md): 144 drafts the checks refused

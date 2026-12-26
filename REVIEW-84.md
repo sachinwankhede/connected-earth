@@ -1,11 +1,5 @@
 # REVIEW-84.md
 
-## Little Beaver State Park (`wvlittlebeaver`)
-
-**Story** (47 words): Little Beaver State Park is a state park in Raleigh County, West Virginia, located near Beckley and sitting on the shores of 18-acre Little Beaver Lake. The park includes a historic dam built between 1938 and 1942 that is listed on the National Register of Historic Places.
-
-**Why it matters** (23 words): The park features a historic dam that was built as a federally supported project of the Works Progress Administration and Civilian Conservation Corps.
-
 ## Lost River State Park (`wvlostriver`)
 
 **Story** (39 words): Lost River State Park is a state park located in Hardy County, West Virginia near the community of Mathias. The park encompasses 3,712 acres and features a selection of twenty-six vacation cabins, hiking trails, horses, and a swimming pool.
@@ -86,7 +80,13 @@
 
 ## Glendo Reservoir State Park (`wyglendoreservoir`)
 
-**Story** (40 words): Glendo State Park is a public recreation area surrounding Glendo Reservoir on the North Platte River in Platte and Converse counties in Wyoming in the United States. The Glendo dam, power plant and reservoir were constructed between 1954 and 1958.
+**Story** (49 words): Glendo State Park is a public recreation area surrounding Glendo Reservoir on the North Platte River in Platte and Converse counties in Wyoming in the United States. Constructed between 1954 and 1958, the area offers mountain bike trails and camping areas, and the reservoir produces several state record-size fish.
 
-**Why it matters** (26 words): The state park offers 45 miles of mountain bike trails, multiple camping areas, and fishing and water activities with the reservoir producing several state record-size fish.
+**Why it matters** (31 words): The park provides a habitat for various wildlife species including the mule deer, pronghorn, and American goldfinch. A total solar eclipse also passed directly over the park on August 21, 2017.
+
+## Guernsey Reservoir State Park (`wyguernseyreservoi`)
+
+**Story** (24 words): Guernsey Reservoir State Park is located in Wyoming, USA. It is home to various species such as the common sunflower, American goldfinch, and coyote.
+
+**Why it matters** (23 words): The park provides a habitat for recorded species where animals like the American goldfinch eat common sunflowers and coyotes prey on gopher snakes.
 

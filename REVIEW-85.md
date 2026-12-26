@@ -1,11 +1,5 @@
 # REVIEW-85.md
 
-## Guernsey Reservoir State Park (`wyguernseyreservoi`)
-
-**Story** (24 words): Guernsey Reservoir State Park is located in Wyoming, USA. It is home to various species such as the common sunflower, American goldfinch, and coyote.
-
-**Why it matters** (23 words): The park provides a habitat for recorded species where animals like the American goldfinch eat common sunflowers and coyotes prey on gopher snakes.
-
 ## Hawk Springs State Recreation Area (`wyhawksprings`)
 
 **Story** (31 words): Hawk Springs State Recreation Area is a public recreation area on Hawk Springs Reservoir in Goshen County, Wyoming. The state park occupies fifty-nine acres of land on the reservoir's western shore.
@@ -26,9 +20,9 @@
 
 ## Keyhole Reservoir State Park (`wykeyholereservoir`)
 
-**Story** (40 words): Keyhole State Park is a public recreation area surrounding Keyhole Reservoir, located ten miles northeast of Moorcroft in Crook County, Wyoming. Completed in 1952, the reservoir was formed by the Keyhole Dam project of the United States Bureau of Reclamation.
+**Story** (32 words): Keyhole State Park is a public recreation area surrounding Keyhole Reservoir, ten miles northeast of Moorcroft in Crook County, Wyoming. Completed in 1952, the reservoir has a water surface of 13,700 acres.
 
-**Why it matters** (32 words): The reservoir provides storage for fish and wildlife conservation, irrigation, flood control, and recreation. Its waters are allocated by compact to go ninety percent to South Dakota and ten percent to Wyoming.
+**Why it matters** (13 words): The reservoir provides storage for fish and wildlife conservation, irrigation, and flood control.
 
 ## Names Hill (`wynameshill`)
 
@@ -89,4 +83,10 @@
 **Story** (37 words): Hirkan National Park covers 40,358 hectares in the Talysh region of Azerbaijan. Established in 2004 and enlarged in 2008, the park is 99% covered by forests in a mountainous region and protects humid subtropical and temperate forests.
 
 **Why it matters** (22 words): The park belongs to the Caspian Hyrcanian mixed forests ecoregion and shelters many endemic plant and animal species, including the Caucasian leopard.
+
+## Exuma Cays Land and Sea Park (`xbahamas`)
+
+**Story** (41 words): The Exuma Cays Land and Sea Park is a protected area in the Exuma Cays of the Bahamas. Established in 1958, it extends from Shroud Cay in the north to Bell Cay in the south. Its headquarters are on Warderick Wells.
+
+**Why it matters** (28 words): All fishing is prohibited within the boundaries of the park, making it a protected replenishment zone. This helps marine species reach adulthood and restock areas outside the park.
 

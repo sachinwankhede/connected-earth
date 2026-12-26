@@ -1,11 +1,5 @@
 # REVIEW-78.md
 
-## Miller Peninsula (`wamillerpeninsula`)
-
-**Story** (44 words): Miller Peninsula State Park is located on the north side of the Miller Peninsula in Washington, USA. It features 2,884 acres of public land that is mostly undeveloped. The peninsula is surrounded by Discovery Bay, the Strait of Juan de Fuca, and Sequim Bay.
-
-**Why it matters** (19 words): The park provides a home for various recorded species including the bald eagle and the yellow head bumble bee.
-
 ## Mount Pilchuck State Park (`wamountpilchuck`)
 
 **Story** (39 words): Mount Pilchuck State Park is located in Washington, USA, covering 1,903 acres of alpine scenery on the western edges of the Cascade Mountains. It features Mount Pilchuck itself, an old fire lookout on the summit, and a three-mile trail.
@@ -89,4 +83,10 @@
 **Story** (38 words): Etosha National Park is a national park in northwestern Namibia. It spans an area of 22,270 km2 and was named after the large Etosha pan. The area is home to hundreds of species of mammals, birds and reptiles.
 
 **Why it matters** (13 words): The park shelters several threatened and endangered species such as the black rhinoceros.
+
+## Los Glaciares National Park (`whglaciares`)
+
+**Story** (54 words): Los Glaciares National Park is a federal protected area in Santa Cruz Province, Argentina. Established on 11 May 1937, it covers an area of 726,927 ha and borders Torres del Paine National Park to the south in Chilean territory. The park hosts a representative sample of Magellanic subpolar forest and west Patagonian steppe biodiversity.
+
+**Why it matters** (34 words): In 1981, the area was declared a World Heritage Site by UNESCO. It features the largest ice cap outside of Antarctica, Greenland, and Iceland, feeding 47 large glaciers such as the Perito Moreno Glacier.
 

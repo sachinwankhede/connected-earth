@@ -1,5 +1,5 @@
 {
- "story": "The Hoko River runs for 24.9 miles through the northern Olympic Peninsula of Washington, USA, flowing from the foothills of the Olympic Mountains into the Strait of Juan de Fuca. Various salmonids spawn in the Hoko and its tributaries.",
+ "story": "The Hoko River runs for 24.9 miles through the northern Olympic Peninsula of Washington, USA, flowing from the foothills of the Olympic Mountains into the Strait of Juan de Fuca. Various salmonids spawn in the river and its tributaries.",
  "matters": "Various salmonids spawn in the Hoko and its tributaries, and the river has been used for fishing by indigenous peoples for at least 3,000 years.",
  "article": "Hoko River",
  "id": "wahokorivercowanra",
@@ -8,8 +8,8 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 5080,
-  "candidatesTokenCount": 95,
-  "totalTokenCount": 5175,
+  "candidatesTokenCount": 94,
+  "totalTokenCount": 5174,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -18,5 +18,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-25T08:33:25+00:00"
+ "at": "2026-12-26T02:26:38+00:00"
 }

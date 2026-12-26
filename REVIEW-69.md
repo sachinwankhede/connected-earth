@@ -26,9 +26,9 @@
 
 ## Pee Dee National Wildlife Refuge (`uspeedeenationalwildlife`)
 
-**Story** (41 words): Situated along the Pee Dee River, Pee Dee National Wildlife Refuge contains 8,443 acres in Anson and Richmond Counties, North Carolina. Established in October 1963, it provides wintering habitat for geese and other migratory waterfowl, including mallard, ring-necked and wood ducks.
+**Story** (37 words): Pee Dee National Wildlife Refuge is situated along the Pee Dee River in Anson and Richmond Counties, North Carolina. Established in October 1963, it covers 8,443 acres and provides wintering habitat for geese and other migratory waterfowl.
 
-**Why it matters** (23 words): The refuge supports a small population of wintering Southern James Bay Canada geese and remains an important wintering area for thousands of ducks.
+**Why it matters** (39 words): The refuge serves as an important wintering area for thousands of ducks and the remaining migratory geese. Its diversity of habitat and management supports more than 168 bird species, 49 reptiles and amphibians, 28 mammals, and 20 fish species.
 
 ## Pictured Rocks National Lakeshore (`uspicturedrocksnationall`)
 

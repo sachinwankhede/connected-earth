@@ -20,7 +20,7 @@
 
 ## Okmulgee/dripping State Park (`okokmulgeedripping`)
 
-**Story** (41 words): Dripping Springs Park is located in Okmulgee County, Oklahoma, near the city of Okmulgee. The park features Dripping Springs Lake, which has a surface area of 1,100 acres and a shoreline of 18 miles. Construction of the lake began in 1976.
+**Story** (48 words): Dripping Springs Park is located in Okmulgee County, Oklahoma, near the city of Okmulgee. The park features Dripping Springs Lake, which has a surface area of 1,100 acres and a shoreline of 18 miles. Construction of the lake began in 1976 and it was completely filled by 1979.
 
 **Why it matters** (21 words): Dripping Springs Lake was designated as Oklahoma's first trophy bass lake. The park is adjacent to Okmulgee Park and Okmulgee Lake.
 
@@ -86,7 +86,7 @@
 
 ## Ozark Forest and Streams (`ozarks`)
 
-**Story** (54 words): The Ozark National Scenic Riverways covers 80,000 acres in the Ozarks of southern Missouri in the U.S. Created by an Act of Congress in 1964 and formally dedicated in 1971, the park protects the Current and Jacks Fork rivers. It is home to many caves, resident feral horses, and abundant animal and plant species.
+**Story** (58 words): The Ozark National Scenic Riverways is located in the Ozarks of southern Missouri in the U.S. Created by an Act of Congress in 1964 and dedicated in 1971, it covers 80,000 acres to protect the Current and Jacks Fork rivers. The area features many caves and the United States' largest concentration of first magnitude springs in dolomite rock.
 
-**Why it matters** (34 words): The park protects the Current and Jacks Fork rivers and contains the United States' largest concentration of first magnitude springs in dolomite rock. It provides a protected habitat for abundant animal and plant species.
+**Why it matters** (30 words): The park protects abundant animal and plant species, including the Current and Jacks Fork rivers. It also contains the United States' largest concentration of first magnitude springs in dolomite rock.
 

@@ -1,11 +1,5 @@
 # REVIEW-92.md
 
-## Nino Konis Santana National Park (`xtimor`)
-
-**Story** (48 words): Nino Konis Santana National Park covers 1,236 square kilometres in Timor-Leste. Established on 15 August 2007, it is Timor-Leste's first national park and includes lowland, tropical, and monsoon forest as well as marine areas. The park is home to rare birds such as the critically endangered yellow-crested cockatoo.
-
-**Why it matters** (37 words): It links important bird areas and includes part of the Coral Triangle, an underwater area containing great diversity of coral and coral reef fish. The park protects both nature and culture as a single unit for conservation.
-
 ## Fazao-Malfakassa National Park (`xtogo`)
 
 **Story** (51 words): Fazao-Malfakassa National Park is the largest of three national parks in Togo, situated between the Kara Region and Centrale Region. Established in 1975, the park was formed by the merger of two reserve forests created in 1951, namely Fazao and Malfakassa. The park features rocky hills, savanna woodland, and gallery forest.
@@ -68,9 +62,9 @@
 
 ## Delaware Bay and Bombay Hook (`xusde`)
 
-**Story** (40 words): The Bombay Hook National Wildlife Refuge is a 15,978-acre National Wildlife Refuge located in Delaware, USA, along Delaware Bay. Established on March 16, 1937, it protects wildlife and serves as a refuge and breeding ground for migratory and wintering waterfowl.
+**Story** (38 words): Delaware Bay and Bombay Hook is located in Delaware, USA. Established in 1937, it covers 15,978 acres of tidal salt marsh along Delaware Bay. It protects wildlife of all kinds, including waterfowl, shorebirds, and the threatened bald eagle.
 
-**Why it matters** (33 words): The refuge is a focal point for waterfowl migrating along the Atlantic Flyway and for shorebirds visiting Delaware Bay, which is the second largest staging area for spring migratory shorebirds in North America.
+**Why it matters** (33 words): The area is a key stopover site and the second largest staging area for spring migratory shorebirds in North America. Red knots use the bay to feed on the eggs of horseshoe crabs.
 
 ## Okefenokee National Wildlife Refuge (`xusga`)
 
@@ -89,4 +83,10 @@
 **Story** (53 words): The Konza Prairie Biological Station is an 8,616-acre protected area of native tallgrass prairie in the Flint Hills of northeastern Kansas. Owned by The Nature Conservancy and Kansas State University, it is located approximately 10 kilometres south of Manhattan, Kansas. A herd of approximately 200 bison graze on 2,400 acres of its hills.
 
 **Why it matters** (32 words): It serves as a natural laboratory for the study of ecological patterns and processes in native tallgrass prairie ecosystems, and is one of 26 sites within the Long Term Ecological Research Network.
+
+## Cape Cod National Seashore (`xusma`)
+
+**Story** (41 words): Cape Cod National Seashore is a US national seashore on Cape Cod in Massachusetts. Created on August 7, 1961, by President John F. Kennedy, it spans 43,607 acres. It includes ponds, woods, and beachfront of the Atlantic coastal pine barrens ecoregion.
+
+**Why it matters** (30 words): It encompasses habitats like shifting sand dunes and shores that support wildlife such as piping plovers and grey seals. Conservation efforts here include the restoration of the Herring River estuary.
 

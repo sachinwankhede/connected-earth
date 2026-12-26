@@ -1,21 +1,22 @@
 {
- "story": "Jekyll Island State Park is located in Georgia, USA. It is home to wildlife including the whitetaileddee, bobcat, and raccoon.",
- "matters": "The park provides a habitat for various recorded species and supports a local community of animals and plants.",
+ "story": "Jekyll Island State Park is an island located in Glynn County, Georgia, United States. It is one of the Golden Isles of Georgia barrier islands, measuring about 7 miles long by 1.5 miles wide. The island features wildlife consisting of mammals, reptiles, and birds living and breeding in inland salt marshes.",
+ "matters": "The island is full of wildlife consisting of many different mammals, reptiles, and birds living and breeding in the island's inland salt marshes.",
+ "article": "Jekyll Island",
  "id": "gajekyllisland",
  "name": "Jekyll Island State Park",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 1642,
-  "candidatesTokenCount": 64,
-  "totalTokenCount": 1706,
+  "promptTokenCount": 4790,
+  "candidatesTokenCount": 103,
+  "totalTokenCount": 4893,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1642
+    "tokenCount": 4790
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T18:19:44+00:00"
+ "at": "2026-12-26T02:22:03+00:00"
 }

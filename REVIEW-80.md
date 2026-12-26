@@ -1,11 +1,5 @@
 # REVIEW-80.md
 
-## Ngorongoro Conservation Area (`whngorongoro`)
-
-**Story** (44 words): Ngorongoro Conservation Area is located in northeastern Tanzania and is named after the Ngorongoro Crater, a large volcanic caldera. Various hominid species have occupied the area for at least 1.75 million years, and today it is home to rich wildlife including the spotted hyena.
-
-**Why it matters** (27 words): The area adjoins the Serengeti National Park, and together with Kenya's Maasai Mara game reserve, it forms the home of the Great Migration of millions of animals.
-
 ## Fernando de Noronha Archipelago (`whnoronha`)
 
 **Story** (43 words): Fernando de Noronha is an archipelago of 21 islands and islets extending over 26 square kilometres in the Atlantic Ocean, part of the state of Pernambuco, Brazil. Established in 1988, 70% of its area is a national marine park featuring volcanic rock formations.
@@ -89,4 +83,10 @@
 **Story** (45 words): Torres del Paine National Park is a national park encompassing mountains, glaciers, lakes, and rivers in southern Chilean Patagonia. Established as a national park in 1959, it features the Cordillera del Paine group of mountains and granite peaks that rise 2,500 metres above sea level.
 
 **Why it matters** (26 words): The park lies in a transition area between the Magellanic subpolar forests and the Patagonian Steppes. It is designated as a World Biosphere Reserve by UNESCO.
+
+## Ujung Kulon National Park (`whujungkulon`)
+
+**Story** (47 words): Ujung Kulon National Park covers an area of 1,056.95 square kilometers at the westernmost tip of Java, Indonesia. It encompasses the Ujung Kulon peninsula, surrounding islands, and the Gunung Honje mountain range. The park houses a lowland rainforest ecosystem and provides a home for the Javan rhinoceros.
+
+**Why it matters** (32 words): It is the last known refuge for the critically endangered Javan rhinoceros and has been declared a UNESCO World Heritage Site for containing the largest remaining area of lowland rainforests in Java.
 

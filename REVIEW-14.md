@@ -14,9 +14,9 @@
 
 ## Jekyll Island State Park (`gajekyllisland`)
 
-**Story** (20 words): Jekyll Island State Park is located in Georgia, USA. It is home to wildlife including the whitetaileddee, bobcat, and raccoon.
+**Story** (51 words): Jekyll Island State Park is an island located in Glynn County, Georgia, United States. It is one of the Golden Isles of Georgia barrier islands, measuring about 7 miles long by 1.5 miles wide. The island features wildlife consisting of mammals, reptiles, and birds living and breeding in inland salt marshes.
 
-**Why it matters** (18 words): The park provides a habitat for various recorded species and supports a local community of animals and plants.
+**Why it matters** (23 words): The island is full of wildlife consisting of many different mammals, reptiles, and birds living and breeding in the island's inland salt marshes.
 
 ## Kolomoki Mounds State Park (`gakolomokimounds`)
 

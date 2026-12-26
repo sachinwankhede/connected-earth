@@ -1,11 +1,5 @@
 # REVIEW-89.md
 
-## Bubiyan Island and Kuwait Bay (`xkuwait`)
-
-**Story** (38 words): Bubiyan Island and Kuwait Bay are located in Kuwait. Bubiyan Island is the largest island in the Kuwaiti coastal island chain with an area of 863 square kilometers and is mainly flat, with salt marshes covering some coasts.
-
-**Why it matters** (30 words): The Mubarak al-Kabeer reserve on Bubiyan Island is a Wetland of International Importance that serves as a stop-over for migrating birds and supports the world's largest breeding colony of crab-plover.
-
 ## Issyk-Kul Biosphere Reserve (`xkyrgyz`)
 
 **Story** (43 words): Issyk-Kul Biosphere Reserve is located in eastern Kyrgyzstan and features Issyk-Kul Lake, an endorheic saline lake in the western Tian Shan mountains. Established in 1948 and covering the Issyk-Kul Region, the lake is fed by about 118 rivers, hot springs, and snow melt.
@@ -86,7 +80,13 @@
 
 ## Mount Harriet National Park (`xmountmanipurnati`)
 
-**Story** (44 words): Mount Harriet National Park is a national park located in the Andaman and Nicobar Islands union territory of India. Established in 1969, the park covers about 4.62 km2. It is a butterfly hotspot and features Andaman wild pigs, saltwater crocodiles, turtles, and robber crabs.
+**Story** (38 words): Mount Harriet National Park is a national park located in India. Established in 1969, the park covers about 4.62 km2. It is home to Andaman wild pigs, saltwater crocodiles, turtles, and robber crabs, and is a butterfly hotspot.
 
-**Why it matters** (26 words): The park shelters endangered Andaman wild pigs and serves as a natural habitat for various endemic animal and plant species within the Andaman and Nicobar archipelago.
+**Why it matters** (21 words): The park shelters endangered Andaman wild pigs and features a likely extension to include the marine ecosystem on the eastern coast.
+
+## Hukaung Valley Tiger Reserve (`xmyanmar`)
+
+**Story** (33 words): Hukaung Valley Tiger Reserve is a protected area in northern Myanmar, covering 17,373.57 square kilometers in the Hukawng Valley. Established in 2004 and extended in 2010, it harbours evergreen and mixed deciduous forests.
+
+**Why it matters** (24 words): The valley is known as a habitat of tigers and the extremely rare leaf muntjac, also called the phet-gyi, dwarf deer or leaf deer.
 

@@ -1,0 +1,21 @@
+{
+ "story": "Situated along the Pee Dee River, Pee Dee National Wildlife Refuge contains 8,443 acres in Anson and Richmond Counties, North Carolina. Established in October 1963, it provides wintering habitat for geese and other migratory waterfowl, including mallard, ring-necked and wood ducks.",
+ "matters": "The refuge supports a small population of wintering Southern James Bay Canada geese and remains an important wintering area for thousands of ducks.",
+ "id": "uspeedeenationalwildlife",
+ "name": "Pee Dee National Wildlife Refuge",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3229,
+  "candidatesTokenCount": 104,
+  "totalTokenCount": 3333,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3229
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-22T14:11:43+00:00"
+}

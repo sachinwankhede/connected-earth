@@ -56,9 +56,9 @@
 
 ## Sunapee State Park (`nhsunapee`)
 
-**Story** (29 words): Mount Sunapee State Park is a public recreation area in Newbury, New Hampshire. The nearly 3,000 acres include most of Mount Sunapee and a beach area on Lake Sunapee.
+**Story** (40 words): Mount Sunapee State Park is a public recreation area in Newbury, New Hampshire. The nearly 3,000 acres include most of Mount Sunapee and a beach area on Lake Sunapee. Visitors enjoy swimming, hiking, camping, skiing, fishing, picnicking, and non-motorized boating.
 
-**Why it matters** (25 words): The park is linked to southern New Hampshire by the Monadnock-Sunapee Greenway and connects to several other state parks and forests via the Sunapee-Ragged-Kearsarge Greenway.
+**Why it matters** (30 words): The park is linked to southern New Hampshire by the Monadnock-Sunapee Greenway and connects to several other state parks, state forests, and a wildlife management area via the Sunapee-Ragged-Kearsarge Greenway.
 
 ## Umbagog National Wildlife Refuge (`nhumbagog`)
 

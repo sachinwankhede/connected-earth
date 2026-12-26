@@ -1,11 +1,5 @@
 # REVIEW-81.md
 
-## Ujung Kulon National Park (`whujungkulon`)
-
-**Story** (47 words): Ujung Kulon National Park covers an area of 1,056.95 square kilometers at the westernmost tip of Java, Indonesia. It encompasses the Ujung Kulon peninsula, surrounding islands, and the Gunung Honje mountain range. The park houses a lowland rainforest ecosystem and provides a home for the Javan rhinoceros.
-
-**Why it matters** (32 words): It is the last known refuge for the critically endangered Javan rhinoceros and has been declared a UNESCO World Heritage Site for containing the largest remaining area of lowland rainforests in Java.
-
 ## Eduardo Avaroa Andean Fauna National Reserve (`whuyuni`)
 
 **Story** (33 words): Eduardo Avaroa Andean Fauna National Reserve covers 714,745 hectares of southwestern Bolivia, featuring mountainous, desert-like landscapes and high-altitude lakes. Established in December 1973, it is home to vicuñas, pumas, and three flamingo species.
@@ -89,4 +83,10 @@
 **Story** (39 words): Devil's Lake State Park is a state park located in the Baraboo Range in eastern Sauk County, Wisconsin, United States. Encompassing 9,217 acres, it is the largest state park in Wisconsin and features 500-foot-high quartzite bluffs along Devil's Lake.
 
 **Why it matters** (26 words): The lake is surrounded by a mixed conifer-deciduous forest, and the Baraboo Hills are home to one of the largest contiguous hardwood forests in the Midwest.
+
+## Governor Dodge State Park (`wigovernordodge`)
+
+**Story** (41 words): Governor Dodge State Park covers 5,270 acres in Wisconsin, USA, outside Dodgeville in Iowa County. Named after Henry Dodge, the park contains geologic features indicative of the Driftless Area. It features oak and hickory forest, sandstone bluff outcroppings, and Stephen's Falls.
+
+**Why it matters** (31 words): The park contains geologic features indicative of the Driftless Area and provides habitat for a large variety of fauna, such as white-tailed deer, beaver, and more than 150 species of birds.
 

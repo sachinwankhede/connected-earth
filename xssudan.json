@@ -1,22 +1,22 @@
 {
- "story": "The Sudd is a vast swamp in South Sudan, formed by the White Nile's Baḥr al-Jabal section. Designated as a Ramsar Wetland of International Importance in 2006, it covers an area of 57,000 square kilometres.",
- "matters": "It is one of the world's largest wetlands and the largest freshwater wetland in the Nile Basin, playing an important role in storing floodwaters and trapping sediments.",
+ "story": "The Sudd is a vast swamp in South Sudan, formed by the White Nile's Baḥr al-Jabal section. Designated as a Ramsar Wetland of International Importance in 2006, an area of 57,000 square kilometres was designated. The shallow and flat inland delta covers an area varying from over 30,000 square kilometres to over 130,000 square kilometres during the wet season.",
+ "matters": "Hydrologically the Sudd plays an important role in storing floodwaters and trapping sediments from the Bahr al Jabal.",
  "article": "Sudd",
  "id": "xssudan",
  "name": "The Sudd (Ramsar wetland)",
  "model": "gemini-3.5-flash-lite",
  "prompt": "stories-4",
  "tokens": {
-  "promptTokenCount": 3345,
-  "candidatesTokenCount": 106,
-  "totalTokenCount": 3451,
+  "promptTokenCount": 2936,
+  "candidatesTokenCount": 136,
+  "totalTokenCount": 3072,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 3345
+    "tokenCount": 2936
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T23:04:03+00:00"
+ "at": "2026-12-26T02:28:16+00:00"
 }

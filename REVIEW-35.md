@@ -8,9 +8,9 @@
 
 ## Knob Noster State Park (`moknobnoster`)
 
-**Story** (35 words): Pin Oak Slough Natural Area is a 4-acre section in Knob Noster State Park in the United States. It is a wet-mesic forest and shrub swamp located in a former oxbow slough of Clearfork Creek.
+**Story** (38 words): Knob Noster State Park covers 3,934 acres in Johnson County, Missouri, in the United States. Created in the 1930s and constructed by the Civilian Conservation Corps and the Works Progress Administration, it offers year-round camping, hiking, and fishing.
 
-**Why it matters** (25 words): The rare pale green orchid can be found in the natural area, which also features pin oak, swamp white oak, bur oak, and silver maple.
+**Why it matters** (33 words): A 4-acre section of the park is a protected natural area known as Pin Oak Slough Natural Area, which features a wet-mesic forest, shrub swamp, vernal pools, and the rare pale green orchid.
 
 ## Lake of The Ozarks State Park (`molakeoftheozarks`)
 

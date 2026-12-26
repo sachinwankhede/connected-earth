@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1303 passed, 92 flagged. Read only these; the judge flags or passes and never edits.
+1302 passed, 92 flagged. Read only these; the judge flags or passes and never edits.
 
 ## De Gray State Park (`ardegray`)
 
@@ -81,16 +81,6 @@ Judge: The inclusion of specific details about human burials is inappropriate fo
 Story: Bald Point State Park is a Florida State Park in northwestern Florida, covering approximately 4,860 acres. As of 1999, the state purchased the first land primarily along the shore of Apalachee Bay, and a major expansion occurred in 2002.
 
 Why: The park supports a closed maritime hammock and contains thirty-one archaeological sites within the Bald Point Tract, including the Tucker site, which is a shell midden.
-
-## Econfina River State Park (`fleconfinariver`)
-
-Problems: The text states the park covers 3,377 acres, while the ecology section of the source text mentions 5,000 acres.
-
-Judge: The acreage provided in the story contradicts the acreage mentioned in the ecology section of the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Econfina River State Park is a Florida State Park, covering 3,377 acres located on the Gulf of Mexico at the mouth of the Econfina River in Florida, USA. The park contains pine flatwoods, oak/palm forests, and broad expanses of salt marsh dotted with pine islands.
-
-Why: The park provides habitats for species such as the cabbagepalm, yaupon, coralbean, and various birds and animals, while offering recreational activities like birding and hiking.
 
 ## Fort Yargo State Park (`gafortyargo`)
 
@@ -672,6 +662,16 @@ Story: Jordan River OHV/ Modelport State Park is located in Utah, USA. It is hom
 
 Why: The park shelters various animals and plants that interact within the local ecosystem, including the Red fox which preys on the Mallard and North American beaver.
 
+## Starvation State Park (`utstarvation`)
+
+Problems: The text refers to the park as 'Starvation State Park' instead of its current official name, 'Fred Hayes State Park at Starvation'.
+
+Judge: The source text explicitly states the park was renamed in 2019, and using the outdated name is confusing and inaccurate. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Fred Hayes State Park at Starvation is a state park located in Duchesne County, Utah, United States. Established in 1972, the park features the 3,495-acre Starvation Reservoir and is known for its scenic high-desert landscape and diverse fishery. Animals such as the North American beaver and the Golden-mantled ground squirrel live in the area.
+
+Why: The reservoir is fed by the Strawberry River in the Uinta Basin and is part of the Central Utah Project, Bonneville Unit. Anglers are drawn to its waters for a chance to catch a variety of species.
+
 ## Button Bay State Park (`vtbuttonbay`)
 
 Problems: The text states the Button Point Natural Area is a 14-acre site, but the story claims it is an 8-acre peninsula.
@@ -854,13 +854,13 @@ Why: Inscribed as a UNESCO World Heritage Site in 1984, the park is of global im
 
 ## Mount Harriet National Park (`xmountmanipurnati`)
 
-Problems: The text states the park was established in 1969, but the source text says it was converted into a national park in 1979.; The text states the park covers about 4.62 km2, but the source text says it encompasses 4,662 hectares (which is 46.62 km2).
+Problems: The text states the park was established in 1969, but the source says it was converted into a national park in 1979.; The text states the park covers about 4.62 km2, but the source says it encompasses 4,662 hectares (which is 46.62 km2).
 
 Judge: The texts contain factual errors regarding the establishment date and the total area of the park when compared to the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Mount Harriet National Park is a national park located in the Andaman and Nicobar Islands union territory of India. Established in 1969, the park covers about 4.62 km2. It is a butterfly hotspot and features Andaman wild pigs, saltwater crocodiles, turtles, and robber crabs.
+Story: Mount Harriet National Park is a national park located in India. Established in 1969, the park covers about 4.62 km2. It is home to Andaman wild pigs, saltwater crocodiles, turtles, and robber crabs, and is a butterfly hotspot.
 
-Why: The park shelters endangered Andaman wild pigs and serves as a natural habitat for various endemic animal and plant species within the Andaman and Nicobar archipelago.
+Why: The park shelters endangered Andaman wild pigs and features a likely extension to include the marine ecosystem on the eastern coast.
 
 ## Al Reem Biosphere Reserve (`xqatar`)
 
@@ -904,13 +904,13 @@ Why: A population of the long-tailed goral exists in the Korean Demilitarized Zo
 
 ## Tajik National Park (Mountains of the Pamirs) (`xtajik`)
 
-Problems: The text claims 'markhor', 'brown-headed gulls' and 'bar-headed geese' live in the park, but these species are not listed in the provided research file's species list or Wikipedia text.
+Problems: The text claims the park is part of the Fedchenko Glacier, Uzoi Dam, and Karakul Lake.
 
-Judge: The WHY IT MATTERS text includes species that are not supported by the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The source text states the park contains these features, but it is geographically incorrect to say the park is 'part of' them; rather, they are features located within the park. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Tajik National Park is a national park and nature reserve in eastern Tajikistan that includes parts of the Pamir Mountains. Established in 1992 and expanded in 2001, the park covers 26,116.74 square kilometres. It features a mix of steppe, desert, grassland and alpine regions.
+Story: Tajik National Park is a national park and nature reserve in eastern Tajikistan. It covers 26,116.74 square kilometres or a little over 18 percent of Tajikistan's total area, including parts of the Pamir Mountains. The area features a mix of steppe, desert, grassland and alpine regions.
 
-Why: Species known to live in the national park include the brown bear, snow leopard, wolves, markhor, Marco Polo sheep, brown-headed gulls and bar-headed geese.
+Why: The park is home to species such as the snow leopard and Marco Polo sheep. It is also part of the Fedchenko Glacier, Uzoi Dam, and Karakul Lake.
 
 ## Kaçkar Mountains National Park (`xturkey`)
 

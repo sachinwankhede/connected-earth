@@ -14,9 +14,9 @@
 
 ## Scott State Park (`ksscott`)
 
-**Story** (41 words): Lake Scott State Park is a 1,020-acre Kansas state park in Scott County, United States, established in 1928. The park surrounds Lake Scott, a spring-fed freshwater lake, and features trails where wild animals like deer, beaver, and bobcat can be observed.
+**Story** (38 words): Lake Scott State Park is a 1,020-acre Kansas state park in Scott County, United States, established in 1928 following a land donation by the Herbert Steele family. The park surrounds Lake Scott, which is a spring-fed freshwater lake.
 
-**Why it matters** (21 words): The park is home to the only known Indian pueblo in Kansas, El Cuartelejo, which is a designated National Historic Landmark.
+**Why it matters** (22 words): Lake Scott State Park is home to the only known Indian pueblo in Kansas, El Cuartelejo, which is a National Historic Landmark.
 
 ## Tuttle Creek State Parks (`kstuttlecreekstate`)
 

@@ -1,6 +1,6 @@
 {
- "story": "Glendo State Park is a public recreation area surrounding Glendo Reservoir on the North Platte River in Platte and Converse counties in Wyoming in the United States. The Glendo dam, power plant and reservoir were constructed between 1954 and 1958.",
- "matters": "The state park offers 45 miles of mountain bike trails, multiple camping areas, and fishing and water activities with the reservoir producing several state record-size fish.",
+ "story": "Glendo State Park is a public recreation area surrounding Glendo Reservoir on the North Platte River in Platte and Converse counties in Wyoming in the United States. Constructed between 1954 and 1958, the area offers mountain bike trails and camping areas, and the reservoir produces several state record-size fish.",
+ "matters": "The park provides a habitat for various wildlife species including the mule deer, pronghorn, and American goldfinch. A total solar eclipse also passed directly over the park on August 21, 2017.",
  "article": "Glendo State Park",
  "id": "wyglendoreservoir",
  "name": "Glendo Reservoir State Park",
@@ -8,8 +8,8 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 2622,
-  "candidatesTokenCount": 103,
-  "totalTokenCount": 2725,
+  "candidatesTokenCount": 120,
+  "totalTokenCount": 2742,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -18,5 +18,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-23T22:36:51+00:00"
+ "at": "2026-12-26T02:27:26+00:00"
 }

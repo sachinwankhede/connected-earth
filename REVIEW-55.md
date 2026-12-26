@@ -26,9 +26,9 @@
 
 ## Fisherman's (`rifishermans`)
 
-**Story** (50 words): Marconi, formerly called Fisherman's, is an unincorporated community located on the northeast shore of Tomales Bay in Marin County, California, United States. In 1913, the Marconi Wireless Company bought this site, which was later taken over by the federal government and then the California State Parks system in the 1980s.
+**Story** (42 words): Marconi, formerly called Fisherman's, is an unincorporated community in Marin County, California, United States. Located on the northeast shore of Tomales Bay, the site of an old Native American settlement later housed a wireless telegraph station before becoming a state historic park.
 
-**Why it matters** (29 words): The site is operated as the Marconi Conference Center State Historic Park. The inhabitants of an old Native American settlement called Fisherman's once shipped seafood from here via railroad.
+**Why it matters** (23 words): The California State Parks system took over the site in the 1980s and operates it as the Marconi Conference Center State Historic Park.
 
 ## John L. Curran Fishing Area (`rijohnlcurranfishi`)
 
@@ -62,9 +62,9 @@
 
 ## Scarborough Beach (`riscarboroughbeach`)
 
-**Story** (26 words): Scarborough Beach is located in Rhode Island, United States. It is a place that includes species such as the Rugosa Rose, Song Sparrow, and Harp seal.
+**Story** (44 words): Scarborough State Beach is a public recreation area fronting the Atlantic Ocean in the town of Narragansett, Rhode Island. The state park comprises two units featuring saltwater bathing, picnicking, an observation tower, and a boardwalk, and was first developed with a pavilion in 1937.
 
-**Why it matters** (17 words): The location shelters various living species including the Eastern cottontail, Groundhog, White-tailed deer, and American herring gull.
+**Why it matters** (29 words): The State Government purchased the stone ruins of part of the Windswept Estate mansion located by the beach in an effort to preserve them and save them from demolition.
 
 ## Snake Den State Park (`risnakeden`)
 
