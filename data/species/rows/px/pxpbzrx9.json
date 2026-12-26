@@ -1,0 +1,48 @@
+{
+ "about": "Jamides celeno, the common cerulean, is a small butterfly found in Indomalayan realm belonging to the lycaenids or blues family. The species was first described by Pieter Cramer in 1775.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1087337313,
+  "title": "Jamides celeno"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Jamides celeno",
+ "name": "Jamides celeno",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "pxpbzrx9",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Lycaenidae",
+  "gname": "Jamides celeno (Cramer, 1775)",
+  "key": 1928915,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "order-default"
+ },
+ "wiki": "Jamides celeno"
+}

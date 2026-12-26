@@ -1,0 +1,48 @@
+{
+ "about": "Prosopis cineraria, also known as Persian mesquite or ghaf, chaunkro (Braj Bhakha : चौंक्रो) , jand or khejri (Rajasthani: खेजड़ी), is a species of flowering tree in the pea family, Fabaceae.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1387741402,
+  "title": "Prosopis cineraria"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Prosopis cineraria",
+ "name": "Jand",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "zmd3hp72",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Fabaceae",
+  "gname": "Prosopis cineraria (L.) Druce",
+  "key": 5358521,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "plant"
+ },
+ "wiki": "Prosopis cineraria"
+}

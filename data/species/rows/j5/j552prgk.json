@@ -1,0 +1,48 @@
+{
+ "about": "Neopithecops zalmora, the Quaker, is a small butterfly found in South Asia and Southeast Asia that belongs to the lycaenids or blues family.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1228534529,
+  "title": "Neopithecops zalmora"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Neopithecops zalmora",
+ "name": "Neopithecops zalmora",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "j552prgk",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Lycaenidae",
+  "gname": "Neopithecops zalmora Butler, 1870",
+  "key": 1926800,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "order-default"
+ },
+ "wiki": "Neopithecops zalmora"
+}

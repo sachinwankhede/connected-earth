@@ -1,0 +1,49 @@
+{
+ "about": "Leea indica is a large shrub in the family Vitaceae which may grow up to 5 m (16 ft) tall.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1314541600,
+  "title": "Leea indica"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "c": "LC",
+  "q": "Q3228956"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Leea indica",
+ "name": "Leea indica",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "qfm9vs9f",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Vitaceae",
+  "gname": "Leea indica (Burm.fil.) Merr.",
+  "key": 4160336,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Vitales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "plant"
+ },
+ "wiki": "Leea indica"
+}

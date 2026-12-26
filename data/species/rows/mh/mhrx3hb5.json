@@ -1,0 +1,48 @@
+{
+ "about": "Clerodendrum indicum, commonly known as Turk's turban, is a species of flowering plant in the mint family (Lamiaceae).",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1390076360,
+  "title": "Clerodendrum indicum"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Clerodendrum indicum",
+ "name": "Turk's turbin",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "mhrx3hb5",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Lamiaceae",
+  "gname": "Clerodendrum indicum (L.) Kuntze",
+  "key": 2925349,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "plant"
+ },
+ "wiki": "Clerodendrum indicum"
+}

@@ -1,0 +1,49 @@
+{
+ "about": "Mangifera andamanica is a species of flowering plant in the family Anacardiaceae. It is endemic to the Andaman Islands in the Bay of Bengal.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1364940796,
+  "title": "Mangifera andamanica"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "c": "NT",
+  "q": "Q1334164"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Mangifera andamanica",
+ "name": "Mangifera andamanica",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "dhddqhxf",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Anacardiaceae",
+  "gname": "Mangifera andamanica King",
+  "key": 3659725,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Sapindales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "plant"
+ },
+ "wiki": "Mangifera andamanica"
+}

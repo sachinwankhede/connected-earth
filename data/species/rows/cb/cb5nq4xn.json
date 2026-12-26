@@ -1,0 +1,49 @@
+{
+ "about": "Capparis decidua, commonly known as karira/kair (Rajasthani: कैर), karīr or karil (Braj Bhasha: करील) is a useful plant in its marginal habitat.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1386048679,
+  "title": "Capparis decidua"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "c": "LC",
+  "q": "Q3242136"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Capparis decidua",
+ "name": "Capparis decidua",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "cb5nq4xn",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Capparaceae",
+  "gname": "Capparis decidua (Forssk.) Edgew.",
+  "key": 7782352,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Brassicales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "plant"
+ },
+ "wiki": "Capparis decidua"
+}

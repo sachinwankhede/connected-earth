@@ -1,0 +1,48 @@
+{
+ "about": "Launaea nudicaulis, commonly known as the bold-leaf launaea, is a species of plant native to an area from Spain in the west through North Africa, the Arabian Peninsula and western Asia to India in…",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1236054299,
+  "title": "Launaea nudicaulis"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Launaea nudicaulis",
+ "name": "Launaea nudicaulis",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "rb66zfq2",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Asteraceae",
+  "gname": "Launaea nudicaulis (L.) Hook.fil.",
+  "key": 3144742,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "plant"
+ },
+ "wiki": "Launaea nudicaulis"
+}

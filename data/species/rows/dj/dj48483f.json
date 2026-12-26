@@ -1,0 +1,48 @@
+{
+ "about": "Okra (US: , UK: ), Abelmoschus esculentus, known in some English-speaking countries as lady's fingers, is a flowering plant in the mallow family native to Northern and Eastern Sudan where it was…",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1393283567,
+  "title": "Abelmoschus esculentus"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Abelmoschus esculentus",
+ "name": "Okra",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "dj48483f",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Malvaceae",
+  "gname": "Abelmoschus esculentus (L.) Moench",
+  "key": 3152707,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malvales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "plant"
+ },
+ "wiki": "Abelmoschus esculentus"
+}

@@ -1,0 +1,48 @@
+{
+ "about": "Memecylon umbellatum, commonly known as ironwood, anjani (Marathi) or alli (Telugu), is a small tree found in India, the Andaman and Nicobar Islands, the coastal region of the Deccan in southern…",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1389683117,
+  "title": "Memecylon umbellatum"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Memecylon umbellatum",
+ "name": "Memecylon umbellatum",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "p3tckrds",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Melastomataceae",
+  "gname": "Memecylon umbellatum Burm.fil.",
+  "key": 3863519,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Myrtales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "plant"
+ },
+ "wiki": "Memecylon umbellatum"
+}

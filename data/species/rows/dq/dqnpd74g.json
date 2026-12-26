@@ -1,0 +1,48 @@
+{
+ "about": "Licuala spinosa, also known as the mangrove fan palm, is a species of palm in the genus Licuala. The plant is native to the wet places of fresh and salt water of Southeast Asia.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1314289101,
+  "title": "Licuala spinosa"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Licuala spinosa",
+ "name": "Licuala spinosa",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "dqnpd74g",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Liliopsida",
+  "conf": 98,
+  "family": "Arecaceae",
+  "gname": "Licuala spinosa Wurmb",
+  "key": 2736405,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Arecales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "plant"
+ },
+ "wiki": "Licuala spinosa"
+}

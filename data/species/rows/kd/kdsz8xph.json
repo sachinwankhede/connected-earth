@@ -1,0 +1,48 @@
+{
+ "about": "Aglais caschmirensis, the Indian tortoiseshell, is a species of nymphalid butterfly found in the northern regions of the Indian subcontinent, primarily in the Himalayas.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1285308591,
+  "title": "Aglais caschmirensis"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Aglais caschmirensis",
+ "name": "Aglais caschmirensis",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "kdsz8xph",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Nymphalidae",
+  "gname": "Aglais caschmirensis",
+  "key": 10639484,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "order-default"
+ },
+ "wiki": "Aglais caschmirensis"
+}

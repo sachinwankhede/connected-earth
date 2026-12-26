@@ -1,0 +1,48 @@
+{
+ "about": "Solanum torvum, also known as pendejera, turkey berry, devil's fig, pea eggplant, platebrush or susumber, is a bushy, erect and spiny perennial plant used horticulturally as a rootstock for eggplant.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1386067242,
+  "title": "Solanum torvum"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Solanum torvum",
+ "name": "Turkey berry",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "cqqmvhtj",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Solanaceae",
+  "gname": "Solanum torvum Sw.",
+  "key": 2932389,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Solanales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "plant"
+ },
+ "wiki": "Solanum torvum"
+}

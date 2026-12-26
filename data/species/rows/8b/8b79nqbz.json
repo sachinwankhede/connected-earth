@@ -1,0 +1,48 @@
+{
+ "about": "Clitoria ternatea, commonly known as Shankhupushpam (conch-shaped flower), Asian pigeonwings, bluebellvine, blue pea, butterfly pea, Cordofan pea, or Darwin pea, is a plant in the family Fabaceae.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1392340002,
+  "title": "Clitoria ternatea"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Clitoria ternatea",
+ "name": "Asian pigeonwings",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "8b79nqbz",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Fabaceae",
+  "gname": "Clitoria ternatea L.",
+  "key": 2946519,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "plant"
+ },
+ "wiki": "Clitoria ternatea"
+}

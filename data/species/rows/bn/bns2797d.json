@@ -1,0 +1,49 @@
+{
+ "about": "Codiaeum variegatum, commonly known as croton or variegated croton amongst many other names, is a species of plant in the Euphorbiaceae family.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1378153673,
+  "title": "Codiaeum variegatum"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "c": "LC",
+  "q": "Q1345646"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Codiaeum variegatum",
+ "name": "Garden croton",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "bns2797d",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Euphorbiaceae",
+  "gname": "Codiaeum variegatum (L.) Rumph. ex A.Juss.",
+  "key": 3071476,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "plant"
+ },
+ "wiki": "Codiaeum variegatum"
+}

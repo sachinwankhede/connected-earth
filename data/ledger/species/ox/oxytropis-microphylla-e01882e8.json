@@ -1,7 +1,7 @@
 {
  "entry": {
-  "attempts": 1,
-  "hold_until": "2027-01-24",
+  "attempts": 2,
+  "hold_until": "2027-01-25",
   "reason": "picture",
   "steps": {
    "conservation": {
@@ -29,7 +29,7 @@
     "result": "found"
    }
   },
-  "tried": "2026-12-25"
+  "tried": "2026-12-26"
  },
  "key": "Oxytropis microphylla"
 }

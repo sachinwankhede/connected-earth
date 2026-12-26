@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-25",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 4.0, Shantanu Kuveskar)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "The cinereous tit or Asian tit is a species of bird in the tit family Paridae. T",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Parus cinereus Vieillot, 1818",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-26"
+ },
+ "key": "Parus cinereus"
+}

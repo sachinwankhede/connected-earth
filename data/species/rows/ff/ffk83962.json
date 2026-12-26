@@ -1,0 +1,49 @@
+{
+ "about": "Cajanus scarabaeoides is a flowering plant in the genus Cajanus. Of the 32 different species within the genus Cajanus, only one, C. cajan (pigeonpea), is cultivated.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1326585084,
+  "title": "Cajanus scarabaeoides"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "c": "LC",
+  "q": "Q15237994"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Cajanus scarabaeoides",
+ "name": "Showy pigeonpea",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "ffk83962",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Fabaceae",
+  "gname": "Cajanus scarabaeoides (L.) Thouars",
+  "key": 2960284,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "plant"
+ },
+ "wiki": "Cajanus scarabaeoides"
+}

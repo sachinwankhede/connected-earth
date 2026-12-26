@@ -1,0 +1,49 @@
+{
+ "about": "Chisocheton cumingianus is a tree in the family Meliaceae. The tree is named for the English naturalist Hugh Cuming.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1314240197,
+  "title": "Chisocheton cumingianus"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "c": "LC",
+  "q": "Q15543261"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Chisocheton cumingianus",
+ "name": "Chisocheton cumingianus",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "3qdb6292",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Meliaceae",
+  "gname": "Chisocheton cumingianus (C.DC.) Harms",
+  "key": 7271242,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Sapindales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "plant"
+ },
+ "wiki": "Chisocheton cumingianus"
+}

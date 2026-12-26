@@ -1,0 +1,48 @@
+{
+ "about": "Caleta decidia, the angled Pierrot, is a species of blue butterfly found in south Asia and southeast Asia.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1345110751,
+  "title": "Caleta decidia"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Caleta decidia",
+ "name": "Angled Pierrot",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "gkpsfzgc",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Lycaenidae",
+  "gname": "Caleta decidia",
+  "key": 10707501,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "order-default"
+ },
+ "wiki": "Caleta decidia"
+}

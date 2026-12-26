@@ -1,0 +1,48 @@
+{
+ "about": "Tirumala septentrionis, the dark blue tiger, is a danaid butterfly found in the Indian subcontinent and Southeast Asia.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1380965407,
+  "title": "Tirumala septentrionis"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Tirumala septentrionis",
+ "name": "Dark Blue Tiger",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "dwthxnjt",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Nymphalidae",
+  "gname": "Tirumala septentrionis (Butler, 1874)",
+  "key": 8978362,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "order-default"
+ },
+ "wiki": "Tirumala septentrionis"
+}

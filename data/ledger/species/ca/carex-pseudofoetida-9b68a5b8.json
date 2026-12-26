@@ -1,7 +1,7 @@
 {
  "entry": {
-  "attempts": 1,
-  "hold_until": "2027-01-07",
+  "attempts": 2,
+  "hold_until": "2027-01-25",
   "reason": "picture",
   "steps": {
    "conservation": {
@@ -25,11 +25,11 @@
     "result": "found"
    },
    "trophic": {
-    "detail": "1 (given)",
+    "detail": "1 (a plant)",
     "result": "found"
    }
   },
-  "tried": "2026-12-08"
+  "tried": "2026-12-26"
  },
  "key": "Carex pseudofoetida"
 }

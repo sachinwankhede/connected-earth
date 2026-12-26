@@ -1,0 +1,48 @@
+{
+ "about": "Prunus cerasoides, commonly known as the wild Himalayan cherry, sour cherry or pahhiya is a species of deciduous cherry tree in the family Rosaceae.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1393027300,
+  "title": "Prunus cerasoides"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Prunus cerasoides",
+ "name": "Wild Himalayan Cherry",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "hd2ct296",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Rosaceae",
+  "gname": "Prunus cerasoides Buch.-Ham. ex D.Don",
+  "key": 3021409,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "plant"
+ },
+ "wiki": "Prunus cerasoides"
+}

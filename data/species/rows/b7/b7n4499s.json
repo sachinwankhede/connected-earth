@@ -1,0 +1,48 @@
+{
+ "about": "Manilkara hexandra, the milk tree or Ceylon ironwood, is a tree species in the tribe Sapoteae, in the family Sapotaceae.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1347538039,
+  "title": "Manilkara hexandra"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Manilkara hexandra",
+ "name": "Manilkara hexandra",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "b7n4499s",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Sapotaceae",
+  "gname": "Manilkara hexandra (Roxb.) Dubard",
+  "key": 2885079,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ericales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "plant"
+ },
+ "wiki": "Manilkara hexandra"
+}

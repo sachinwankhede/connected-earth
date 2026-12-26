@@ -1,0 +1,48 @@
+{
+ "about": "Heliophorus epicles, commonly known as the purple sapphire, is a species of lycaenid or blue butterfly found in Asia. The species was first described by Jean Baptiste Godart in 1823.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1346844980,
+  "title": "Heliophorus epicles"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Heliophorus epicles",
+ "name": "Heliophorus epicles",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "drbh8nfr",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Lycaenidae",
+  "gname": "Heliophorus epicles (Godart, 1823)",
+  "key": 1923651,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "order-default"
+ },
+ "wiki": "Heliophorus epicles"
+}

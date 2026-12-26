@@ -1,0 +1,49 @@
+{
+ "about": "Senna alata is an important Neotropical medicinal tree, as well as an ornamental flowering plant in the subfamily Caesalpinioideae.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1389285286,
+  "title": "Senna alata"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "c": "LC",
+  "q": "Q41504"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Senna alata",
+ "name": "Emperor's candlesticks",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "zfnvz89x",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Fabaceae",
+  "gname": "Senna alata (L.) Roxb.",
+  "key": 2956947,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "plant"
+ },
+ "wiki": "Senna alata"
+}

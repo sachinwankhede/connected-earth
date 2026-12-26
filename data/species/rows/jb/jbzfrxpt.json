@@ -1,0 +1,48 @@
+{
+ "about": "Senna italica, the Port Royal senna, Italian senna, or Senegal senna is a legume tree in the genus Senna. It is recognized by many other common names based on the regions it grows in.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1342856416,
+  "title": "Senna italica"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Senna italica",
+ "name": "Port Royal senna",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "jbzfrxpt",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Fabaceae",
+  "gname": "Senna italica Mill.",
+  "key": 2957095,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "plant"
+ },
+ "wiki": "Senna italica"
+}

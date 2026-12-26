@@ -1,0 +1,49 @@
+{
+ "about": "Triticum turgidum (with its various subspecies being known as pasta wheat, macaroni wheat and durum wheat) is a species of wheat.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1383507726,
+  "title": "Triticum turgidum"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "c": "LC",
+  "q": "Q1939841"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Triticum turgidum",
+ "name": "Rivet wheat",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "6t7xqxgq",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Poaceae",
+  "gname": "Triticum turgidum L.",
+  "key": 2706406,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "plant"
+ },
+ "wiki": "Triticum turgidum"
+}

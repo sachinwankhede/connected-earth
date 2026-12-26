@@ -1,0 +1,49 @@
+{
+ "about": "Pongamia pinnata is a species of tree in the pea family Fabaceae, native to eastern and tropical Asia, Australia, and the Pacific islands. It is often known by the synonym Millettia pinnata.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1390537447,
+  "title": "Pongamia pinnata"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "c": "LC",
+  "q": "Q24852568"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Pongamia pinnata",
+ "name": "Indian beech",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "p4cr7qhb",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Fabaceae",
+  "gname": "Pongamia pinnata (L.) Pierre",
+  "key": 2965911,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "plant"
+ },
+ "wiki": "Pongamia pinnata"
+}

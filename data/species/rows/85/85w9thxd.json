@@ -1,0 +1,48 @@
+{
+ "about": "Crateva magna is a species of flowering plant in the family Capparaceae.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1298656006,
+  "title": "Crateva magna"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Crateva magna",
+ "name": "Crateva magna",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "85w9thxd",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Capparaceae",
+  "gname": "Crateva magna (Lour.) DC.",
+  "key": 3871487,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Brassicales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "plant"
+ },
+ "wiki": "Crateva magna"
+}

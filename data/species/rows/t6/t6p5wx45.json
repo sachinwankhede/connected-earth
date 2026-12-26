@@ -1,0 +1,48 @@
+{
+ "about": "Ficus punctata of the Mulberry Family (Moraceae) is a lesser-known climbing liana or groundcover reported from Myanmar, the Andaman-Nicobar Archipelago, Thailand, Indochina, Malaysia, and Indonesia…",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1353012613,
+  "title": "Ficus punctata"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Ficus punctata",
+ "name": "Ficus punctata",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "t6p5wx45",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Moraceae",
+  "gname": "Ficus punctata Thunb.",
+  "key": 7673670,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "plant"
+ },
+ "wiki": "Ficus punctata"
+}

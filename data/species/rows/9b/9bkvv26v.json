@@ -1,0 +1,49 @@
+{
+ "about": "The Indian giant flying squirrel, also called the large brown flying squirrel or the common giant flying squirrel, is a species of rodent in the family Sciuridae.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1373678267,
+  "title": "Petaurista philippensis"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "c": "LC",
+  "q": "Q1767097"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Petaurista philippensis",
+ "name": "Indian giant flying squirrel",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "9bkvv26v",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Sciuridae",
+  "gname": "Petaurista philippensis (Elliot, 1839)",
+  "key": 5219697,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "order-default"
+ },
+ "wiki": "Petaurista philippensis"
+}

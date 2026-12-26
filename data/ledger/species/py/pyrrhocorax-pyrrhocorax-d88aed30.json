@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-25",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 4.0, Alun Williams333)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "The red-billed chough, Cornish chough or simply chough is a bird in the crow fam",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Pyrrhocorax pyrrhocorax (Linnaeus, 1758)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-26"
+ },
+ "key": "Pyrrhocorax pyrrhocorax"
+}

@@ -1,0 +1,48 @@
+{
+ "about": "The papaya (, US: ) is the plant species Carica papaya, one of the 3 accepted species in the genus Carica of the family Caricaceae.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1392380948,
+  "title": "Carica papaya"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Carica papaya",
+ "name": "Papaya",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "gn84cq3t",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Caricaceae",
+  "gname": "Carica papaya L.",
+  "key": 2874484,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Brassicales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "plant"
+ },
+ "wiki": "Carica papaya"
+}
