@@ -1,6 +1,6 @@
 {
- "story": "Columbia Hills State Park is a Washington public recreation area occupying 3,338 acres on Horsethief Lake, an impoundment of the Columbia River. It was created in 2003 with the merger of Horsethief Lake State Park and Dalles Mountain Ranch, and features petroglyph panels saved from inundation.",
- "matters": "The park provides habitat and trails where visitors can experience nature, while also protecting cultural petroglyph panels installed in the area after being saved from the nearby Dalles Dam.",
+ "story": "Columbia Hills State Park is a Washington public recreation area occupying 3,338 acres on Horsethief Lake, an impoundment of the Columbia River. It was created in 2003 with the merger of Horsethief Lake State Park and Dalles Mountain Ranch.",
+ "matters": "Several petroglyph panels that were saved from inundation by the nearby Dalles Dam have been installed in the park.",
  "article": "Columbia Hills",
  "id": "wacolumbiahills",
  "name": "Columbia Hills State Park",
@@ -8,8 +8,8 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 3903,
-  "candidatesTokenCount": 121,
-  "totalTokenCount": 4024,
+  "candidatesTokenCount": 99,
+  "totalTokenCount": 4002,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -18,5 +18,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-26T02:26:21+00:00"
+ "at": "2026-12-26T03:25:09+00:00"
 }
