@@ -1,0 +1,22 @@
+{
+ "story": "Kanger Valley National Park is located in the Bastar region of Chhattisgarh state in India. It came into existence in July 1982 and covers an area of approximately 200 square kilometres. It is one of India's densest national parks and is known for its biodiversity, landscape, waterfalls, and subterranean geomorphologic limestone caves.",
+ "matters": "The whole national park is the catchment of Godavari River, and the Kanger River is a lifeline with hills as its recharging reservoir. The park harbours habitats for diverse flora and fauna including the Bastar hill myna.",
+ "article": "Kanger Valley National Park",
+ "id": "xkangerghatinatio",
+ "name": "Kanger Valley National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3325,
+  "candidatesTokenCount": 132,
+  "totalTokenCount": 3457,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3325
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-26T02:02:31+00:00"
+}

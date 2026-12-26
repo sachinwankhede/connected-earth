@@ -1,6 +1,6 @@
 # Story drafts (Gemini, to read and approve)
 
-1393 accepted by the checks, 143 rejected. Nothing here is in a place file yet. Read one page at a time:
+1395 accepted by the checks, 143 rejected. Nothing here is in a place file yet. Read one page at a time:
 
 - [REVIEW-01.md](REVIEW-01.md): Chilkat State Park to Cheaha State Park
 - [REVIEW-02.md](REVIEW-02.md): Chewacla State Park to Shell Mound Park
@@ -89,10 +89,10 @@
 - [REVIEW-85.md](REVIEW-85.md): Guernsey Reservoir State Park to Hirkan National Park
 - [REVIEW-86.md](REVIEW-86.md): Exuma Cays Land and Sea Park to Lake Abbe
 - [REVIEW-87.md](REVIEW-87.md): Los Haitises National Park to Mount Nimba Strict Nature Reserve
-- [REVIEW-88.md](REVIEW-88.md): Bijagós Archipelago Biosphere Reserve to Bubiyan Island and Kuwait Bay
-- [REVIEW-89.md](REVIEW-89.md): Issyk-Kul Biosphere Reserve to Lagoons of New Caledonia: Reef Diversity and Associated Ecosystems
-- [REVIEW-90.md](REVIEW-90.md): Indio Maiz Biological Reserve to Đerdap National Park
-- [REVIEW-91.md](REVIEW-91.md): Gola Rainforest National Park to Fazao-Malfakassa National Park
-- [REVIEW-92.md](REVIEW-92.md): Caroni Swamp to Pascagoula River
-- [REVIEW-93.md](REVIEW-93.md): Platte River sandhill crane migration (central Platte valley) to Greater Yellowstone
+- [REVIEW-88.md](REVIEW-88.md): Bijagós Archipelago Biosphere Reserve to Sharr Mountains National Park
+- [REVIEW-89.md](REVIEW-89.md): Bubiyan Island and Kuwait Bay to Mount Harriet National Park
+- [REVIEW-90.md](REVIEW-90.md): Hukaung Valley Tiger Reserve to Farasan Islands Marine Reserve
+- [REVIEW-91.md](REVIEW-91.md): Djoudj National Bird Sanctuary to Tajik National Park (Mountains of the Pamirs)
+- [REVIEW-92.md](REVIEW-92.md): Nino Konis Santana National Park to Konza Prairie and the Flint Hills
+- [REVIEW-93.md](REVIEW-93.md): Cape Cod National Seashore to Greater Yellowstone
 - [REVIEW-rejected.md](REVIEW-rejected.md): 143 drafts the checks refused

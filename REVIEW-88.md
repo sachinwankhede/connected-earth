@@ -66,6 +66,12 @@
 
 **Why it matters** (25 words): It shelters threatened species like the Nubian ibex and caracal. The diverse environment is the southernmost area in the world to host the Mediterranean cypress.
 
+## Kanger Valley National Park (`xkangerghatinatio`)
+
+**Story** (52 words): Kanger Valley National Park is located in the Bastar region of Chhattisgarh state in India. It came into existence in July 1982 and covers an area of approximately 200 square kilometres. It is one of India's densest national parks and is known for its biodiversity, landscape, waterfalls, and subterranean geomorphologic limestone caves.
+
+**Why it matters** (37 words): The whole national park is the catchment of Godavari River, and the Kanger River is a lifeline with hills as its recharging reservoir. The park harbours habitats for diverse flora and fauna including the Bastar hill myna.
+
 ## Korgalzhyn State Nature Reserve (Tengiz-Korgalzhyn Lakes) (`xkaz`)
 
 **Story** (56 words): Korgalzhyn State Nature Reserve covers an area of 543,171 hectares in the Aqmola and Karaganda regions of Kazakhstan, located west of the city of Astana. It includes numerous salt and fresh water bodies, such as Lake Tengiz. The protected reserve territory is home to wolves, saiga antelopes, bobak marmots, and the northernmost population of greater flamingos.
@@ -83,10 +89,4 @@
 **Story** (42 words): Sharr Mountains National Park covers 532.72 km2 of southern Kosovo on the northern Sharr Mountains. Declared in 1986 and re-established in 2012, it contains glacial lakes, alpine and periglacial landscapes, and numerous species of plants, mammals, birds, reptiles, amphibia, fish, and butterflies.
 
 **Why it matters** (32 words): The park falls entirely within the Balkan mixed forests terrestrial ecoregion of the Palearctic temperate broadleaf and mixed forests biome. It provides a home and habitat for diverse native wildlife and vegetation.
-
-## Bubiyan Island and Kuwait Bay (`xkuwait`)
-
-**Story** (38 words): Bubiyan Island and Kuwait Bay are located in Kuwait. Bubiyan Island is the largest island in the Kuwaiti coastal island chain with an area of 863 square kilometers and is mainly flat, with salt marshes covering some coasts.
-
-**Why it matters** (30 words): The Mubarak al-Kabeer reserve on Bubiyan Island is a Wetland of International Importance that serves as a stop-over for migrating birds and supports the world's largest breeding colony of crab-plover.
 

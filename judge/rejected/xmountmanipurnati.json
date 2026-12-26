@@ -1,0 +1,29 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text states the park was established in 1969, but the source text says it was converted into a national park in 1979.",
+  "The text states the park covers about 4.62 km2, but the source text says it encompasses 4,662 hectares (which is 46.62 km2)."
+ ],
+ "reason": "The texts contain factual errors regarding the establishment date and the total area of the park when compared to the provided source text.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Mount Harriet National Park is a national park located in the Andaman and Nicobar Islands union territory of India. Established in 1969, the park covers about 4.62 km2. It is a butterfly hotspot and features Andaman wild pigs, saltwater crocodiles, turtles, and robber crabs.",
+ "matters": "The park shelters endangered Andaman wild pigs and serves as a natural habitat for various endemic animal and plant species within the Andaman and Nicobar archipelago.",
+ "id": "xmountmanipurnati",
+ "name": "Mount Harriet National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2101,
+  "candidatesTokenCount": 131,
+  "totalTokenCount": 2232,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2101
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-26T02:03:35+00:00",
+ "rejected": "The text states the park was established in 1969, but the source text says it was converted into a national park in 1979.; The text states the park covers about 4.62 km2, but the source text says it encompasses 4,662 hectares (which is 46.62 km2)."
+}

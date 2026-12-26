@@ -1,0 +1,22 @@
+{
+ "story": "Mount Harriet National Park is a national park located in the Andaman and Nicobar Islands union territory of India. Established in 1969, the park covers about 4.62 km2. It is a butterfly hotspot and features Andaman wild pigs, saltwater crocodiles, turtles, and robber crabs.",
+ "matters": "The park shelters endangered Andaman wild pigs and serves as a natural habitat for various endemic animal and plant species within the Andaman and Nicobar archipelago.",
+ "article": "Mount Harriet National Park",
+ "id": "xmountmanipurnati",
+ "name": "Mount Harriet National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2143,
+  "candidatesTokenCount": 99,
+  "totalTokenCount": 2242,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2143
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-26T02:02:47+00:00"
+}

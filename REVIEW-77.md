@@ -50,7 +50,7 @@
 
 ## Columbia Hills State Park (`wacolumbiahills`)
 
-**Story** (46 words): Columbia Hills State Park is a Washington public recreation area located in Klickitat County. It occupies 3,338 acres on Horsethief Lake, an impoundment of the Columbia River. The state park was created in 2003 with the merger of Horsethief Lake State Park and Dalles Mountain Ranch.
+**Story** (39 words): Columbia Hills State Park is a Washington public recreation area occupying 3,338 acres on Horsethief Lake, an impoundment of the Columbia River. It was created in 2003 with the merger of Horsethief Lake State Park and Dalles Mountain Ranch.
 
 **Why it matters** (19 words): Several petroglyph panels that were saved from inundation by the nearby Dalles Dam have been installed in the park.
 

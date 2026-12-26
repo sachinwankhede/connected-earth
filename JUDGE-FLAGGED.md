@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1302 passed, 91 flagged. Read only these; the judge flags or passes and never edits.
+1303 passed, 92 flagged. Read only these; the judge flags or passes and never edits.
 
 ## De Gray State Park (`ardegray`)
 
@@ -851,6 +851,16 @@ Judge: The species of baboon mentioned in the text does not match the species li
 Story: Lake Malawi National Park is a national park located at the southern end of Lake Malawi in Malawi, Southeast Africa. It covers approximately 95 square kilometres of land and water, including a headland, the foreshore, and several small rocky islands. The park is home to mammals such as chacma baboons and leopards, as well as crocodiles and numerous bird species.
 
 Why: Inscribed as a UNESCO World Heritage Site in 1984, the park is of global importance for biodiversity conservation due to its fish diversity. It shelters over 350 species of cichlid fish that provide an outstanding example of evolution at work.
+
+## Mount Harriet National Park (`xmountmanipurnati`)
+
+Problems: The text states the park was established in 1969, but the source text says it was converted into a national park in 1979.; The text states the park covers about 4.62 km2, but the source text says it encompasses 4,662 hectares (which is 46.62 km2).
+
+Judge: The texts contain factual errors regarding the establishment date and the total area of the park when compared to the provided source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Mount Harriet National Park is a national park located in the Andaman and Nicobar Islands union territory of India. Established in 1969, the park covers about 4.62 km2. It is a butterfly hotspot and features Andaman wild pigs, saltwater crocodiles, turtles, and robber crabs.
+
+Why: The park shelters endangered Andaman wild pigs and serves as a natural habitat for various endemic animal and plant species within the Andaman and Nicobar archipelago.
 
 ## Al Reem Biosphere Reserve (`xqatar`)
 
