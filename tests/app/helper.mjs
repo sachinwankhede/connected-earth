@@ -152,6 +152,11 @@ export const noted = async (label, promise, t0 = Date.now()) => {
   const ms = Date.now() - t0;
   if (!out || ms > 15000) console.error('[helper] %s %s after %d ms', label, out ? 'was slow:' : 'RAN OUT', ms);
 };
+// #1821: noted() speaks only once a wait has ended, so a step that never ends (an evaluate or a close on a stuck page has no limit of its own) left no line. step() says which one is still waiting; the result and errors pass through unchanged.
+export async function step(label, promise, ms = 45000) {
+  const timer = setTimeout(() => console.error('[helper] still waiting after %d ms: %s', ms, label), ms);
+  try { return await promise; } finally { clearTimeout(timer); }
+}
 export async function open(browser, file, size, { hash = '', geo = null, extraCss = '', fixtures = false } = {}) {
   const ctx = await browser.newContext({
     viewport: size,
