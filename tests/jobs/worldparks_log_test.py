@@ -7,5 +7,7 @@ class LogTests(unittest.TestCase):
         self.assertIn("print('CANDIDATE ' + json.dumps(", SRC)
         self.assertIn('file=sys.stderr)', SRC.split("print('CANDIDATE '")[1].split('\n')[0])
         self.assertIn('urllib.parse', SRC.split('def ', 1)[0])
+    def test_each_candidate_says_where_its_map_point_came_from(self):   # data-addplaces refuses a candidate without pinsrc
+        self.assertIn("'pinsrc': 'https://www.wikidata.org/wiki/' + c['item']", SRC.split("print('CANDIDATE '")[1].split('\n')[0])
 
 if __name__ == '__main__': unittest.main()
