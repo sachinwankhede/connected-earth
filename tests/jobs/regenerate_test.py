@@ -333,5 +333,22 @@ class Rule1(unittest.TestCase):
         self.assertEqual(T.species_keys_in_area('x', getj=lambda u: None)[2], False)
 
 
+class MovePoint(unittest.TestCase):   # #2390: id:move=lat,lon,source draws the web again at the new point, in one write
+    def test_the_new_web_replaces_the_old_and_only_recorded_species_stay(self):
+        import places_test as PT
+        b = PT.Base('setUp'); b.setUp()
+        gen = {'nodes': [{'id': 'm%d' % i, 'latin': 'Specius n%d' % (i % 5), 'name': 'x', 'xh': 0.5} for i in range(5)], 'raw': [['m0', 'm1'], ['m1', 'm2'], ['m3', 'm4']],
+               'ev': {'m0>m1': ['gs'], 'm1>m2': ['gs'], 'm3>m4': ['gs']}, 'tip': {'id': 'm0', 'title': 't', 'text': 'x'}}
+        seen = {}
+        class W:
+            def update(self, pid, ch, dry=False, area=None): seen.update(ch=ch, area=area); return {'status': 'updated'}
+        import species
+        found = lambda pl, rings, root, km=6.0, have=None: ({'ss%02d-x' % i: 'gbif:1:circle6:%d' % i for i in range(3)}, [])
+        r = T.move(W(), b.d, b.pl.places['p1'], (45.0, -90.0, 'https://example.org/a'), 'X', {}, species.table(b.d), False, lambda *a: (gen, None), found)
+        self.assertEqual((r['status'], r['species']), ('updated', 3), r)
+        self.assertEqual(sorted(n['id'] for n in seen['ch']['nodes']), ['m0', 'm1', 'm2'])
+        self.assertEqual((seen['ch']['lat'], seen['ch']['stage'], sorted(seen['area'])), (45.0, 'pilot', ['ss00-x', 'ss01-x', 'ss02-x']))
+
+
 if __name__ == '__main__':
     unittest.main()

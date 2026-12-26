@@ -489,5 +489,30 @@ class MainNeedsAreaEvidence(Base):   # owner 17 Dec (#1599): a place enters main
         r = self.pl.update('p1', {'name': 'Park One Renamed'}); self.assertNotIn('area evidence', ' '.join(r.get('errors') or []))
 
 
+class FarPinMove(Base):   # #2390: a point moved far is another place on the ground
+    def setUp(self):
+        super().setUp()
+        p = json.load(open(os.path.join(self.d, 'data/places/p1.json'))); p['stage'] = 'pilot'; RT.w(self.d, 'data/places/p1.json', p, indent=1)
+        import place_inputs; pi = place_inputs.PlaceInputs(self.d); pi.add_area('p1', {'ss00-x': 'gbif:1:circle6:1'}); pi.commit()
+        self.pl = P.Places(self.d); self.move = {'lat': 45.0, 'lon': -90.0, 'pinsrc': 'https://en.wikipedia.org/wiki/Park_One'}
+
+    def test_old_records_do_not_count_after_a_far_move(self):
+        r = self.pl.update('p1', dict(self.move), area='search'); self.assertEqual((r['status'], r['reason']), ('refused', 'area'))
+        self.assertEqual(json.load(open(os.path.join(self.d, 'data/places/p1.json')))['lat'], 41.0)
+
+    def test_a_far_move_with_new_records_replaces_the_old_ones(self):
+        import place_inputs
+        sp = sorted(set(place_inputs.species_of(self.pl.places['p1'], self.pl.tab)))
+        r = self.pl.update('p1', dict(self.move), area={s: 'gbif:2:circle6:9' for s in sp}); self.assertEqual(r['status'], 'updated', r)
+        self.assertEqual(set(place_inputs.PlaceInputs(self.d).recs['p1']['area'].values()), {'gbif:2:circle6:9'})
+
+    def test_a_small_move_keeps_them(self):
+        r = self.pl.update('p1', dict(self.move, lat=41.01)); self.assertEqual(r['status'], 'updated', r)
+
+    def test_a_main_place_goes_to_pilot_when_moved_far(self):
+        p = json.load(open(os.path.join(self.d, 'data/places/p1.json'))); del p['stage']; RT.w(self.d, 'data/places/p1.json', p, indent=1)
+        r = P.Places(self.d).update('p1', dict(self.move), area='search'); self.assertEqual((r['status'], r['reason']), ('refused', 'pin'))
+
+
 if __name__ == '__main__':
     unittest.main()

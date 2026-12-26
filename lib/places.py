@@ -32,6 +32,11 @@ LISTS = (('photos', 'places', 'places.json'), ('photos', 'places', 'missing.json
 EDITABLE = ('name', 'short', 'place', 'lat', 'lon', 'side', 'country', 'states', 'kind', 'blurb', 'tip', 'sources', 'notes', 'imgwiki', 'icon', 'tier', 'stage', 'park', 'level', 'nodes', 'raw', 'ev', 'textFrom', 'summary')   # not `id`
 
 
+FAR_KM = 25   # #2390: a map point moved further than this is another place on the ground, so nothing recorded for the old one counts
+def _km(a, b):
+    import math
+    y1, x1, y2, x2 = map(math.radians, (a.get('lat'), a.get('lon'), b.get('lat'), b.get('lon')))
+    return 12742 * math.asin(math.sqrt(math.sin((y2 - y1) / 2) ** 2 + math.cos(y1) * math.cos(y2) * math.sin((x2 - x1) / 2) ** 2))
 def _norm(t): return re.sub(r'[\s_]+', ' ', str(t or '')).strip().lower()
 def toks(name): return {w for w in re.findall(r'[a-z]+', str(name or '').lower().replace("'s", 's')) if w not in STOP and len(w) > 2}
 def slug(name): return re.sub(r'[^a-z0-9]', '', re.sub(r' (State )?(Park|Recreation Area|Historic Site|Natural Area)$', '', name or '', flags=re.I).lower())[:16]
@@ -357,6 +362,8 @@ class Places:
         if dropstory: new.pop('story', None); new.pop('matters', None)
         moved = (new.get('lat'), new.get('lon')) != (self.places[pid].get('lat'), self.places[pid].get('lon'))
         if moved and not pinsrc: return _res('update', 'refused', pid, dry, reason='pin', errors=['a moved map point needs its source (pinsrc)'])
+        far = moved and _km(self.places[pid], new) > FAR_KM
+        if far and new.get('stage') != 'pilot': return _res('update', 'refused', pid, dry, reason='pin', errors=['a map point moved over %d km takes the place to pilot (stage)' % FAR_KM])
         if storysrc and not new.get('story'): return _res('update', 'refused', pid, dry, reason='story', errors=['the place has no story to give a source'])
         if new == self.places[pid] and not pinsrc and not storysrc and not nosrc: return _res('update', 'unchanged', pid, dry)
         errs = self.check_place(new)
@@ -368,7 +375,9 @@ class Places:
         if other: errs.append('the article %r is already the article of %s' % (new.get('imgwiki'), ', '.join(other)))
         if errs: return _res('update', 'refused', pid, dry, reason='place', errors=errs)
         import place_inputs; old_sp = set(place_inputs.species_of(self.places[pid], self.tab))
-        errs = self._area_problems(self.places[pid], new, area)
+        base = dict(self.places[pid], nodes=[]) if far else self.places[pid]   # far: every species needs a record from the new area (#2390)
+        if far and old_sp and set(place_inputs.species_of(new, self.tab)) and area == 'search': area = None
+        errs = self._area_problems(base, new, area)
         if errs: return _res('update', 'refused', pid, dry, reason='area', errors=errs)
         un = 0
         if self.places[pid].get('stage') == 'pilot' and new.get('stage') != 'pilot':   # a place enters main only when every one of its species has a record that it occurs in the area (owner 17 Dec, #1599; a genus row with none is one of them)
@@ -379,7 +388,7 @@ class Places:
             kind = lambda w: 'unsourced' if w.endswith('without evidence') else w.split(' ')[0]
             seen = {kind(w) for w in before} | {'links', 'species', 'plants'}; worse = [w for w in worse if kind(w) not in seen]
         if un: worse.append('%d species without area evidence' % un)
-        if worse: return _res('update', 'refused', pid, dry, reason='admission', errors=worse)
+        if worse and not far: return _res('update', 'refused', pid, dry, reason='admission', errors=worse)   # far: the old web's floors were met with another area's species
         if self.places[pid].get('stage') == 'pilot' and new.get('stage') != 'pilot' and not os.path.exists(os.path.join(self.root, 'data', 'outlines', pid + '.json')):   # a species is verified against the outline, so a place enters main only with one (#1617)
             return _res('update', 'refused', pid, dry, reason='outline', errors=['a place needs an outline to enter main'])
         if self.places[pid].get('stage') == 'pilot' and new.get('stage') != 'pilot':   # sourced before it moves (owner 22 Dec, #2122), held here too and not only by the callers (owner 25 Dec); places already on main are not re-judged on edits
@@ -389,7 +398,10 @@ class Places:
             js = self.journeys_ending_in(pid, main_only=True)
             if js: return _res('update', 'refused', pid, dry, reason='journey', errors=['main journeys stop in this place: %s (change them first)' % ', '.join(js)])
         if not dry:
-            self._promote_used(new); self._write(pid, new); self._record_area(self.places[pid], area, old_sp)
+            if far:
+                pi = place_inputs.PlaceInputs(self.root)
+                if pi.recs.get(pid, {}).pop('area', None) is not None: pi.commit()
+            self._promote_used(new); self._write(pid, new); self._record_area(self.places[pid], area, set() if far else old_sp)
             if pinsrc:
                 import place_inputs; pi = place_inputs.PlaceInputs(self.root); pi.set_pin(pid, pinsrc, new.get('lat'), new.get('lon')); pi.commit()
             if dropstory and 'story' not in new:
