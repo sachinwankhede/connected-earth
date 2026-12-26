@@ -7,7 +7,7 @@ stays busy), at least GAP seconds between requests, checks each answer with the 
 So a stop or a failure loses nothing and the next run resumes. `limit` items per run (default 15; 0 = every item left; never more than MAX_ROWS). When every model is out the run stops cleanly (exit 0).
 Models come from GEMINI_MODEL (a comma list, the provider's allowlist applies) and the key from GEMINI_API_KEY (sent only in a header by lib/gemini_api.py, never printed or written). The drafts are drafts: no place file is changed.
 A new task: write a Task (name, system prompt, schema, prompt_version, items(), check(), review()) in this file or its own module and add it to TASKS; the runner, the workflow and the model chain need no change."""
-import sys, os, re, glob, json, time, datetime
+import shutil, sys, os, re, glob, json, time, datetime
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 sys.path.insert(0, os.path.join(ROOT, 'lib')); sys.path.insert(0, HERE)
 import llm
@@ -76,6 +76,8 @@ class Stories(Task):
         flag = os.path.join(out_dir, 'judge', 'rejected', pid + '.json')
         if os.path.exists(flag):
             os.makedirs(os.path.join(out_dir, 'judge', 'retried'), exist_ok=True); os.replace(flag, os.path.join(out_dir, 'judge', 'retried', pid + '.json'))
+        elif os.path.exists(os.path.join(out_dir, pid + '.json')):   # written again though the judge did not flag it: once (#2370)
+            os.makedirs(os.path.join(out_dir, 'redrafted'), exist_ok=True); shutil.copyfile(os.path.join(out_dir, pid + '.json'), os.path.join(out_dir, 'redrafted', pid + '.json'))
         for f in (os.path.join(out_dir, pid + '.json'), os.path.join(out_dir, 'judge', pid + '.json')):
             if os.path.exists(f): os.remove(f)
 

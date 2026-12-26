@@ -98,6 +98,14 @@ def old_draft(draft_file, place):
     at = str(d.get('at') or '')[:10]
     return bool(at) and any(str(s.get('at') or '')[:10] >= at for s in src)
 
+def refused(draft, text, place):
+    """Why a saved draft cannot ship under the current rules (the research `text` it is checked against, the `place` it is for), or ''. The one list both the batch and the drafting queue use (#2370)."""
+    st, why = draft.get('story') or '', draft.get('matters') or ''
+    if not (STORY_CHARS[0] <= len(st) <= STORY_CHARS[1] and WHY_CHARS[0] <= len(why) <= WHY_CHARS[1]): return 'too short or too long'
+    bad = check(draft, text, place.get('kind', ''), [n.get('id', '') for n in place.get('nodes') or []])
+    if not bad and place.get('name') and not names_the_place(st, place['name']): bad = 'the story does not start with the place itself (%s)' % place['name']   # #2108
+    return bad or ''
+
 def todo(research_dir, out_dir, again, data_dir=None):
     """Place ids to draft, in id order."""
     data_dir = data_dir or os.path.join(ROOT, 'data', 'places'); ids = []
@@ -106,8 +114,14 @@ def todo(research_dir, out_dir, again, data_dir=None):
         e = json.load(open(f)); pid = e['id']
         if e.get('story') or e.get('matters'): continue
         rf = os.path.join(research_dir, 'research', pid + '.md')
-        if not os.path.exists(rf) or not article_read(open(rf, encoding='utf-8').read()): continue   # no article, no story (owner 23 Dec)
-        done = os.path.exists(os.path.join(out_dir, pid + '.json')) and not old_draft(os.path.join(out_dir, pid + '.json'), e)
+        if not os.path.exists(rf): continue
+        text = open(rf, encoding='utf-8').read()
+        if not article_read(text): continue   # no article, no story (owner 23 Dec)
+        f_draft = os.path.join(out_dir, pid + '.json')
+        done = os.path.exists(f_draft) and not old_draft(f_draft, e)
+        if done and not os.path.exists(os.path.join(out_dir, 'redrafted', pid + '.json')):   # a draft the batch would leave out is written once more (#2370)
+            with open(f_draft, encoding='utf-8') as h: d = json.load(h)
+            done = 'story' not in d or not refused(d, text, e)   # the batch reads only drafts with a story
         rej = os.path.exists(os.path.join(out_dir, 'rejected', pid + '.json'))
         flagged = os.path.exists(os.path.join(out_dir, 'judge', 'rejected', pid + '.json')) and not os.path.exists(os.path.join(out_dir, 'judge', 'retried', pid + '.json'))
         if not flagged and (done or (rej and not again)): continue   # a draft the judge flagged is drafted once more (ai_task.Stories.replace)
