@@ -1,5 +1,23 @@
 # REVIEW-76.md
 
+## Ascutney State Park (`vtascutney`)
+
+**Story** (37 words): Mount Ascutney State Park is a state park in the U.S. state of Vermont, founded in the 1930s. Its most significant feature is Mount Ascutney, which visitors can reach via hiking trails or a paved toll road.
+
+**Why it matters** (25 words): A significant portion of the park is listed on the National Register of Historic Places in recognition of its New Deal-era Civilian Conservation Corps legacy.
+
+## Bomoseen State Park (`vtbomoseen`)
+
+**Story** (42 words): Bomoseen State Park is a 3,576-acre state park located in the Taconic Mountains on the western shore of Lake Bomoseen, Vermont, USA. Its boundaries surround nearby Glen Lake and forested land comprising the camping area that is Half Moon Pond State Park.
+
+**Why it matters** (30 words): The Glen Lake Trail connects the Bomoseen campground with the Half Moon campground. Park rangers offer interpretive programs including night hikes, campfire programs, amphibian explorations, and nature crafts and games.
+
+## Burton Island State Park (`vtburtonisland`)
+
+**Story** (30 words): Burton Island State Park is a state park in northwest Vermont, United States. It comprises Burton Island, an island of 253 acres located off St. Albans Point in Lake Champlain.
+
+**Why it matters** (23 words): The park is near other islands of Lake Champlain that are state parks, including Woods Island State Park and Knight Island State Park.
+
 ## Button Bay State Park (`vtbuttonbay`)
 
 **Story** (44 words): Button Bay State Park is a 253-acre state park located in Ferrisburgh, Vermont, United States, on the shore of Button Bay on Lake Champlain. It includes the Button Point Natural Area, which features an 8-acre peninsula with a mature forest stand and Button Island.
@@ -71,22 +89,4 @@
 **Story** (31 words): Mount Philo State Park is a state park located in Charlotte, Vermont. The 237-acre park protects the area around Mount Philo and was established in 1924 as Vermont's first state park.
 
 **Why it matters** (18 words): From September to November, Mount Philo is an excellent viewpoint for migrating raptors, including falcons, accipiters, and buteos.
-
-## Niquette Bay State Park (`vtniquettebay`)
-
-**Story** (36 words): Niquette Bay State Park is a 584 acres state park in Colchester, Vermont, on the shore of Lake Champlain. It features a swimming beach and hiking trails through the forested area leading down to the beach.
-
-**Why it matters** (20 words): The day-use park is located just off Route 2, about 4 miles from Sand Bar State Park in Milton, Vermont.
-
-## North Hero State Park (`vtnorthhero`)
-
-**Story** (38 words): North Hero State Park is a 399-acre day use state park on Lake Champlain in North Hero, Vermont. It features a concrete boat ramp, picnic area, and a beach area with a portable toilet during the summer season.
-
-**Why it matters** (20 words): The park serves as a stop on the Lake Champlain Paddlers' Trail and provides a habitat for various local species.
-
-## Perry Holbrook Memorial State Park (`vtperryholbrookmem`)
-
-**Story** (24 words): Perry Holbrook Memorial State Park is located in Vermont, USA. It is home to species such as the Moose, Snowshoe hare, and Black-capped Chickadee.
-
-**Why it matters** (20 words): Wildlife interactions recorded here include the Moose eating Striped maple and the Snowshoe hare eating Canada Yew and Canadian Bunchberry.
 

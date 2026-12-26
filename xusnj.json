@@ -1,0 +1,22 @@
+{
+ "story": "The Pinelands National Reserve is located in New Jersey, USA, and was designated as the nation's first National Reserve in 1978. It covers 1.1 million acres and features sandy, acidic, nutrient-poor soil. The unique ecology supports plant life including rare pygmy pitch pines, orchids, and carnivorous plants.",
+ "matters": "The reserve is the largest remaining example of the Atlantic coastal pine barrens ecosystem. Its territory helps recharge the Kirkwood–Cohansey aquifer, which contains some of the purest water in the United States.",
+ "article": "New Jersey Pine Barrens",
+ "id": "xusnj",
+ "name": "New Jersey Pine Barrens (Pinelands National Reserve)",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 7199,
+  "candidatesTokenCount": 126,
+  "totalTokenCount": 7325,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7199
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-26T00:59:16+00:00"
+}

@@ -1,0 +1,22 @@
+{
+ "story": "Cabo Polonio is a hamlet located on the eastern coast of Uruguay in the Rocha Department. The area covers 25,820 hectares in total, including land and adjacent portions of the Atlantic Ocean. It is notable for its natural features, including an extensive field of mobile sand dunes.",
+ "matters": "Cabo Polonio and the surrounding area of land and sea are protected due to their natural value. The region is part of the Bañados del Este Biosphere Reserve and forms part of the National System of Protected Areas.",
+ "article": "Cabo Polonio",
+ "id": "xuruguay",
+ "name": "Cabo Polonio National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 7527,
+  "candidatesTokenCount": 121,
+  "totalTokenCount": 7648,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 7527
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-26T00:59:00+00:00"
+}

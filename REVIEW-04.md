@@ -1,5 +1,11 @@
 # REVIEW-04.md
 
+## Millwood State Park (`armillwood`)
+
+**Story** (31 words): Millwood State Park is located in Arkansas, USA. It is a public recreation area known for its fishing and wildlife habitats. The site became a state park on April 1, 1976.
+
+**Why it matters** (29 words): The site was chosen because of the important role the various lakes in the Little Red River basin play in controlling flooding on the Red River below Lake Texoma.
+
 ## Mount Nebo State Park (`armountnebo`)
 
 **Story** (48 words): Mount Nebo State Park is located near Dardanelle, Arkansas. Developed as a resort area in the late 19th century, it became a state park in 1928 with early development spearheaded by the Civilian Conservation Corps. It offers views of Lake Dardanelle, the Arkansas River, and surrounding mountain ridges.
@@ -83,10 +89,4 @@
 **Story** (44 words): Jerome State Historic Park is a state park of Arizona, United States, located in Jerome, a mining region in the northeast of the Black Hills, east Yavapai County. The park features the Douglas Mansion, built in 1916 by a family of influential mining entrepreneurs.
 
 **Why it matters** (21 words): The park's mission is to interpret the history of the Douglas family and the history of Jerome in the mining era.
-
-## Kartchner Caverns State Park (`azkartchnercaverns`)
-
-**Story** (34 words): Kartchner Caverns State Park in Arizona, United States, features a show cave with passages filled with spectacular speleothems growing for 50,000 years or longer. Discovered in 1974, the caverns are carved out of limestone.
-
-**Why it matters** (18 words): The Big Room serves as a nursery roost for cave bats during the summer months, protecting these animals.
 

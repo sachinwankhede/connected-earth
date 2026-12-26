@@ -1,5 +1,11 @@
 # REVIEW-21.md
 
+## Silver Springs State Fish and Wildlife Area (`ilsilversprings`)
+
+**Story** (48 words): Silver Springs State Fish and Wildlife Area is an Illinois state park on 1,350 acres in Kendall County, Illinois, United States. Established in the late 1960s, the park is named for the natural spring within its boundaries and features four distinct bodies of water including the Fox River.
+
+**Why it matters** (23 words): The park includes areas of native prairie restoration and deciduous forests and wetlands that are populated with species of mammals, birds, and insects.
+
 ## Brown County State Park (`inbrowncounty`)
 
 **Story** (57 words): Brown County State Park is located in the United States in the center of the southern half of the state of Indiana. Occupying 15,776 acres, it is by far the largest of 24 state parks in Indiana. The park is known for its scenic views of the hills of southern Indiana and a wide variety of trees.
@@ -83,10 +89,4 @@
 **Story** (44 words): Shades State Park is located in Indiana, United States, and features steep sandstone cliffs formed when Indiana was covered by ocean hundreds of millions of years ago. Sugar Creek runs through the park. Visitors can canoe and view the small, convex Silver Cascade waterfall.
 
 **Why it matters** (36 words): The park shares similar features with Turkey Run State Park, including steep ravines, slate and sandstone valleys, and small waterfalls. It also includes the Pine Hills Nature Preserve, which protects deep canyons formed by Indian Creek.
-
-## Summit Lake State Park (`insummitlake`)
-
-**Story** (30 words): Summit Lake State Park is located near New Castle in east-central Indiana, USA. The park covers 2,680 acres, including an 800-acre lake, and became Indiana's 19th state park in 1988.
-
-**Why it matters** (30 words): The park is a mix of woodlands, old fields, wetlands, and prairie restoration areas that provide a wide range of flora and fauna, including more than 100 species of birds.
 

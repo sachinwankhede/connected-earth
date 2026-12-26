@@ -1,5 +1,11 @@
 # REVIEW-30.md
 
+## Range Ponds State Park (`merangeponds`)
+
+**Story** (50 words): Range Ponds State Park is a public recreation area wrapping around the eastern end of Lower Range Pond in the town of Poland in Androscoggin County, Maine. Created in 1965 after the State Park and Recreation Commission acquired over 500 acres of land, it features mature pine and hardwood forests.
+
+**Why it matters** (33 words): The three Range Ponds are connected by narrow necks and flow into Range Brook, eventually reaching the Little Androscoggin River. The ponds support native populations of chain pickerel, white perch, and smallmouth bass.
+
 ## Reid State Park (`mereid`)
 
 **Story** (41 words): Reid State Park is a public recreation area located on Georgetown Island in Sagadahoc County, Maine, United States. The park covers 770 acres overlooking the Atlantic Ocean and features sandy beaches, sand dunes, rocky tidepools, salt marshes, and a tidal lagoon.
@@ -83,10 +89,4 @@
 **Story** (37 words): Mackinac National Park was a United States national park located on Mackinac Island in northern Michigan that existed from 1875 to 1895. It was the second U.S. national park after Yellowstone National Park and covered 1,044 acres.
 
 **Why it matters** (30 words): The park was created in response to the growing popularity of the island as a summer resort and later became Mackinac Island State Park, the first state park in Michigan.
-
-## Negwegon State Park (`minegwegon`)
-
-**Story** (36 words): Negwegon State Park is an undeveloped public recreation area in Michigan, USA, covering 4,118 acres. The park includes lowland areas with small ridges, mature pine forest, open meadows, and a long sand beach on Lake Huron.
-
-**Why it matters** (20 words): In 2016, Negwegon State Park, Thompson's Harbor State Park, and Rockport State Park were designated as Michigan dark sky preserves.
 

@@ -1,5 +1,23 @@
 # REVIEW-67.md
 
+## Lava Beds National Monument (`uslavabedsnationalmonume`)
+
+**Story** (26 words): Lava Beds National Monument is located in northeastern California. It includes more than 46,000 acres and has the largest concentration of lava tubes in North America.
+
+**Why it matters** (21 words): The monument has lava tubes and a semi-arid desert environment that support a wide diversity of plant life and native wildlife.
+
+## Little Missouri National Grassland (`uslittlemissourinational`)
+
+**Story** (37 words): Little Missouri National Grassland is a National Grassland located in western North Dakota, United States. At 1,028,051 acres, it is the largest grassland in the country. A predominant feature of the grassland is colorful and beautiful badlands.
+
+**Why it matters** (25 words): The grassland includes threatened and endangered species that face potential long term negative impacts from oil and gas exploration, extraction, and distribution in the region.
+
+## Little Pend Oreille National Wildlife Refuge (`uslittlependoreillenatio`)
+
+**Story** (38 words): The Little Pend Oreille National Wildlife Refuge is located east of Colville, Washington, along the west slope of the Selkirk Mountain Range. It is the only mountainous, mixed-conifer forest refuge outside Alaska and the largest in Washington state.
+
+**Why it matters** (21 words): Wildlife found in the refuge include numerous songbirds, bald eagles, elk, black bears, timber wolves, cougars, moose, beavers, and white-tailed deer.
+
 ## Loess Bluffs National Wildlife Refuge (`usloessbluffsnationalwil`)
 
 **Story** (57 words): Loess Bluffs National Wildlife Refuge is located in northwestern Missouri, United States, and covers 7,350 acres along the eastern edge of the Missouri River floodplain. Established in 1935 by President Franklin D. Roosevelt, it features impoundments, dikes, and a trail built by the Civilian Conservation Corps. It serves as a vital refuge and breeding ground for wildlife.
@@ -71,22 +89,4 @@
 **Story** (44 words): The Mingo National Wildlife Refuge is a National Wildlife Refuge located in northwestern Stoddard and southeastern Wayne counties in Missouri. Established in 1945, it covers 21,676 acres. It is home to a wide variety of lowland swamp species and upland forest and field species.
 
 **Why it matters** (32 words): The refuge provides critical habitat for migratory waterfowl in the Mississippi Flyway and protects the only remaining large tract of bottomland forest from the original native forest of the bootheel of Missouri.
-
-## Modoc National Forest (`usmodocnationalforest`)
-
-**Story** (50 words): Modoc National Forest is a 1,654,392-acre U.S. national forest located in Northeastern California. Established on November 29, 1904, it protects parts of Modoc, Lassen, and Siskiyou counties, and was named for the Modoc people. Most of the forest was covered by immense lava flows occurring over the last 500,000 years.
-
-**Why it matters** (37 words): The eastern part of the forest contains the Warner Mountains, and the South Warner Wilderness lies within the forest. Due to elevation and precipitation differences, the forest hosts a large number of plant species, including old-growth areas.
-
-## Mojave National Preserve (`usmojavenationalpreserve`)
-
-**Story** (42 words): Mojave National Preserve is a US National Preserve located in the Mojave Desert of California, Nevada, USA. Established in 1994, it spans 1,542,776 acres and features the Kelso Dunes, volcanic formations, and the largest and densest Joshua tree forest in the world.
-
-**Why it matters** (28 words): The endangered desert tortoise population faces a significant threat within the preserve. Additionally, the prairie falcon and the bighorn sheep are both at a risk within the preserve.
-
-## Monomoy National Wildlife Refuge (`usmonomoynationalwildlif`)
-
-**Story** (53 words): Monomoy National Wildlife Refuge is a federal national wildlife refuge in the United States consisting of 3 offshore barrier islands and a parcel of land on the mainland called the Morris Island unit. Established in 1944, it covers 7,604 acres with varied habitats of oceans, salt and freshwater marshes, dunes, and freshwater ponds.
-
-**Why it matters** (24 words): The refuge's goal is to provide habitat for migratory birds. The offshore islands contain sensitive ecosystems and provide critically important habitat for threatened shorebirds.
 

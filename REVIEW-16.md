@@ -1,5 +1,11 @@
 # REVIEW-16.md
 
+## Polihale State Park (`hipolihale`)
+
+**Story** (39 words): Polihale State Park is a remote wild beach on the western side of the Hawaiian island of Kauaʻi. It is the most western publicly accessible area in Hawaii. A sea lettuce called pahapaha grows in the waters near Polihale.
+
+**Why it matters** (24 words): A wreath made from pahapaha from Polihale can fade and dry out, but when soaked in water, it will revive to its original freshness.
+
 ## Sacred Falls State Park (`hisacredfalls`)
 
 **Story** (34 words): Sacred Falls State Park is located in Hauʻula on the North Shore of the Hawaiian island of Oʻahu. Traditionally named Kaliuwaʻa, the closed state park encompasses Kaluanui gulch and the waterfalls at its end.
@@ -83,10 +89,4 @@
 **Story** (42 words): The Honey Creek Area at Grand Lake State Park, previously Honey Creek State Park, is a 30-acre Oklahoma state park located on Grand Lake near the city of Grove in Delaware County. It provides access to Grand Lake for fishing and boating.
 
 **Why it matters** (19 words): The park provides access to Grand Lake and features various facilities like a lighted boat ramp and fishing docks.
-
-## Lacey-Keosauqua State Park (`ialaceykeosauqua`)
-
-**Story** (47 words): Lacey-Keosauqua State Park is a 1,653-acre public recreation area located along the Des Moines River in Van Buren County, Iowa, United States. The land was acquired in 1920 and dedicated as a park the following year. It features a 30-acre lake, historic sites, and nineteen burial mounds.
-
-**Why it matters** (23 words): Part of Shimek State Forest is adjacent to the park. The area includes river bluffs and valleys with hiking trails and natural features.
 

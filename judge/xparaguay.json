@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Defensores del Chaco National Park is the largest protected area in Paraguay, covering an area of 720.000 ha. Created on 6 August 1975, the park covers a vast plain with low forests, thorn bushes, and various species of cactus.",
+ "matters": "The park is an excellent area for large mammals such as the jaguar, puma, Chacoan peccary, and South American tapir, and includes Cerro León, a unique geological formation in the Chaco.",
+ "id": "xparaguay",
+ "name": "Defensores del Chaco National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6890,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 6936,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6890
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-26T01:01:44+00:00"
+}

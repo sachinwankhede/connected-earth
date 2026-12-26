@@ -1,5 +1,29 @@
 # REVIEW-91.md
 
+## Gola Rainforest National Park (`xsierra`)
+
+**Story** (31 words): Gola Rainforest National Park protects Sierra Leone's largest tract of rainforest, covering 71,070 ha in the east of the country. It is home to western chimpanzees, pygmy hippopotamuses, and forest elephants.
+
+**Why it matters** (32 words): The park forms part of the Upper Guinea Forest, a biodiversity hotspot that stretches from Guinea to Togo. It is designated as a World Heritage Site as part of the Gola-Tiwai complex.
+
+## Sirmilik National Park (`xsirmiliknational`)
+
+**Story** (39 words): Sirmilik National Park is located in the Qikiqtaaluk Region, Nunavut, Canada. The national park was first established as a bird sanctuary in 1965 and officially became a national park in 2001. In Inuktitut, the name means place of glaciers.
+
+**Why it matters** (36 words): The park serves as an important bird sanctuary and contains polar bears. Its north shore faces Lancaster Sound, which is a polar bear maternity den area and is noted for its high concentrations of marine wildlife.
+
+## Korean Demilitarized Zone (`xskorea`)
+
+**Story** (40 words): The Korean Demilitarized Zone is a strip of land running across the Korean Peninsula in South Korea. It is 250 kilometers long and about 4 kilometers wide. It serves as a border barrier that divides the peninsula roughly in half.
+
+**Why it matters** (22 words): A population of the long-tailed goral exists in the Korean Demilitarized Zone. The long-tailed goral is classified as endangered in South Korea.
+
+## Triglav National Park (`xslovenia`)
+
+**Story** (53 words): Triglav National Park is the only national park in Slovenia, located in the northwestern part of the country. Established in its modern form in 1981, it covers an area of 880 km². Mount Triglav stands almost in the middle of the park, and the area is home to over 700 species of animals.
+
+**Why it matters** (26 words): The park spans two major watersheds, the Sava River watershed and the Soča River watershed. It also protects diverse wildlife, including Alpine chamois and Alpine ibex.
+
 ## Marovo Lagoon (`xsolomon`)
 
 **Story** (50 words): Marovo Lagoon is the largest double-barrier enclosed lagoon in the world, covering 700 square kilometres in the Western Province of the Solomon Islands between Vangunu and Nggatokae islands. It is protected by a double barrier reef system and includes many islands where some people live and speak the Marovo language.
@@ -38,9 +62,9 @@
 
 ## Syrian Steppe and Palmyra (`xsyria`)
 
-**Story** (25 words): The Syrian Steppe and Palmyra is located in Syria. The region includes an ancient city in central Syria located in an oasis surrounded by palms.
+**Story** (32 words): The Syrian Steppe and Palmyra is located in Syria and is associated with the ancient city of Palmyra. The region is an open, rocky or gravelly desert pavement cut with occasional wadis.
 
-**Why it matters** (15 words): The Syrian Desert ecosystem is under threat from drought, over-grazing, hunting, and other human activities.
+**Why it matters** (24 words): The Syrian Desert is the origin of the golden hamster and provides habitat for visitors to seasonal lakes such as storks, herons, and cranes.
 
 ## Yushan National Park (`xtaiwan`)
 
@@ -65,28 +89,4 @@
 **Story** (51 words): Fazao-Malfakassa National Park is the largest of three national parks in Togo, situated between the Kara Region and Centrale Region. Established in 1975, the park was formed by the merger of two reserve forests created in 1951, namely Fazao and Malfakassa. The park features rocky hills, savanna woodland, and gallery forest.
 
 **Why it matters** (38 words): The park forms part of the border with Ghana and supports significant bird populations, earning designation as an Important Bird Area. It also serves as one of two sites in Togo for monitoring the illegal killing of elephants.
-
-## Caroni Swamp (`xtrinidad`)
-
-**Story** (52 words): The Caroni Swamp is a 12,000 acre swamp located on the west coast of the island of Trinidad in Trinidad and Tobago. It is the largest mangrove forest and the second largest wetland in the country. The swamp serves as a major home and the largest roosting place for the scarlet ibis.
-
-**Why it matters** (37 words): The Caroni Swamp is protected under the Ramsar Convention as a wetland of international importance. It supports a rich biodiversity of endangered species, provides food and protection, and acts as a nursery for marine and freshwater species.
-
-## Kaçkar Mountains National Park (`xturkey`)
-
-**Story** (28 words): Kaçkar Mountains National Park is located in Turkey. The area was declared a national park in 1994 and features steep rocky peaks, mountain plateaus, and numerous mountain lakes.
-
-**Why it matters** (22 words): The park boasts a wide variety of plants and wildlife such as wolves, bears, boars, feral goats, deer, jackals, and wild chickens.
-
-## Repetek Biosphere Reserve (`xturkmen`)
-
-**Story** (42 words): Repetek Biosphere State Reserve is a desert nature reserve in Turkmenistan, located in Lebap Province, East Karakum Desert. Established in 1928, it covers 346 km2 and features extensive ridged sand dunes. It is known for its desert monitor and black saxaul trees.
-
-**Why it matters** (28 words): The reserve supports the most complete assemblage of bird species typical of the sand desert of the Karakum. It also has an important population of the goitered gazelle.
-
-## Marawah Marine Biosphere Reserve (`xuae`)
-
-**Story** (31 words): Marawah Marine Biosphere Reserve is located in Abu Dhabi, United Arab Emirates. It is the United Arab Emirates first biosphere reserve. The area features coast and ocean habitats supporting marine life.
-
-**Why it matters** (23 words): The reserve is part of the Zayed Network of Protected Areas and includes Marawah Island, which supports populations of waders and other wildlife.
 

@@ -1,5 +1,11 @@
 # REVIEW-32.md
 
+## Banning State Park (`mnbanning`)
+
+**Story** (43 words): Banning State Park is a state park in Pine County, Minnesota, United States, stretched along 10 miles of the Kettle River. The park features 1.5 miles of churning rapids, dramatic sandstone rock formations, large potholes carved by the river, and Robinson Ice Cave.
+
+**Why it matters** (22 words): Robinson Ice Cave is gated to protect the little brown bats, big brown bats, and Keen's myotis bats that hibernate in it.
+
 ## Bear Head Lake State Park (`mnbearheadlake`)
 
 **Story** (47 words): Bear Head Lake State Park is a state park of Minnesota, United States, established in 1961 in Saint Louis County. It covers about 5,540 acres and entirely surrounds Bear Head Lake and three other fishing lakes, providing ready access to outdoor recreation in the Boundary Waters region.
@@ -83,10 +89,4 @@
 **Story** (45 words): Lake Vermilion-Soudan Underground Mine State Park is located in Minnesota, USA, on the south shore of Lake Vermilion in the Vermilion Range. It sits at the site of Minnesota's oldest, deepest, and richest iron mine, which was donated to the State of Minnesota in 1965.
 
 **Why it matters** (18 words): The site has been designated a U.S. National Historic Landmark and includes the Stuntz Bay Boathouse Historic District.
-
-## Maplewood State Park (`mnmaplewood`)
-
-**Story** (41 words): Maplewood State Park is a state park in Minnesota, United States, located in Otter Tail County in the Leaf Mountains. Established in 1965, the park encompasses 9,250 acres and is known for its hardwood trees providing a display of fall colors.
-
-**Why it matters** (20 words): The state park preserves a pre-contact habitation site occupied in two different periods within a forest and prairie transition zone.
 

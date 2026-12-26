@@ -1,5 +1,11 @@
 # REVIEW-12.md
 
+## Blue Spring State Park (`flbluespring`)
+
+**Story** (46 words): Blue Spring State Park is a Florida state park located west of Orange City, Florida, in the United States. The spring in the park is the largest on the St. Johns River. Due to its warm temperature, the spring attracts many Florida manatees during the winter.
+
+**Why it matters** (21 words): The park provides a winter refuge for Florida manatees, whose protection was aided by the Florida Manatee Sanctuary Act of 1978.
+
 ## Bulow Creek State Park (`flbulowcreek`)
 
 **Story** (42 words): Bulow Creek State Park is a Florida State Park located in the USA, next to the Atlantic Ocean. It contains the Fairchild Oak, which is over four centuries old and is among the largest of its kind in the southern United States.
@@ -83,10 +89,4 @@
 **Story** (53 words): Manatee Springs State Park is a Florida State Park located in Florida, USA, featuring swamps, hardwood wetlands, sinkhole ponds, and a first magnitude spring that flows into the Suwannee River. Life here dates back at least 9,000 years, beginning with the Timucuan Indians, and the area includes extensive mapped caves and cypress trees.
 
 **Why it matters** (29 words): The park provides a warm haven for West Indian Manatees, offering a clear spring with a constant temperature where they can feed, rest, calve, and shelter during the winter.
-
-## Myakka River State Park (`flmyakkariver`)
-
-**Story** (48 words): Myakka River State Park is one of the state's largest and oldest parks, located in Florida, USA. It consists of 37,000 acres and is named after the Myakka River, Florida's first Wild and Scenic River. The park is noted for its wildlife, including rare birds and American alligators.
-
-**Why it matters** (34 words): The park is in the southeastern conifer forests ecoregion and features diverse plant communities, wetlands, marshes, and floodplains. It supports a wide variety of native flora and fauna, including fish, amphibians, reptiles, and mammals.
 

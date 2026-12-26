@@ -1,5 +1,23 @@
 # REVIEW-74.md
 
+## Scofield State Park (`utscofield`)
+
+**Story** (40 words): Scofield State Park is located in Utah, USA. It features a 2,815-acre reservoir that sits at an elevation of 7,618 feet on the northern edge of the Wasatch Plateau. The park is a popular outdoor recreation and top fishery spot.
+
+**Why it matters** (29 words): The reservoir serves as an important source of water for municipal and industrial sources, provides flood protection, and acts as a popular recreation and fishing area for nearby communities.
+
+## Snow Canyon State Park (`utsnowcanyon`)
+
+**Story** (50 words): Snow Canyon State Park is a state park in Utah located in the Red Cliffs Desert Reserve near the cities of Ivins and St. George in Washington County. Designated a state park in 1958, it features a canyon carved from red and white Navajo sandstone, lava tubes, and sand dunes.
+
+**Why it matters** (33 words): The park provides protection for thirteen sensitive species protected by law, including peregrine falcons, desert tortoises, and gila monsters. It sits at the junction of the Mojave Desert, Great Basin, and Colorado Plateau.
+
+## Starvation State Park (`utstarvation`)
+
+**Story** (48 words): Fred Hayes State Park at Starvation is a state park in Duchesne County, Utah, United States, featuring the Starvation Reservoir. Established in 1972, it is known for its scenic high-desert landscape and diverse fishery. Animals such as the North American beaver and Gray fox live in the area.
+
+**Why it matters** (23 words): The reservoir is fed by the Strawberry River in the Uinta Basin, and is part of the Central Utah Project – Bonneville Unit.
+
 ## Wasatch Mountain State Park (`utwasatchmountain`)
 
 **Story** (52 words): Wasatch Mountain State Park is a state park of Utah, United States, in the northern part of the state within the Wasatch Back area. Established in 1961, the park consists of 21,592 acres and sits at an elevation of 5,900 feet. Wildlife in the park includes deer, elk, wild turkeys, and moose.
@@ -71,22 +89,4 @@
 **Story** (45 words): High Bridge Trail State Park is a rail trail more than thirty miles long located in Southside Virginia. Converted from a rail line, the park includes a restored crossing at the Appomattox River over the historic High Bridge. Large oak trees grow along the corridor.
 
 **Why it matters** (18 words): The shared-use path preserves and protects trail resources while creating an educational resource for local and national history.
-
-## Hungry Mother State Park (`vahungrymother`)
-
-**Story** (40 words): Hungry Mother State Park is a state park located in southwestern Virginia in Smyth County on Hungry Mother Creek. Opened in June 1936, it features a 108-acre lake with a sandy beach and was built by the Civilian Conservation Corps.
-
-**Why it matters** (28 words): The park was added to the National Register of Historic Places in 2007. It is one of the six original Virginia state parks built in the early-mid 1930s.
-
-## James River State Park (`vajamesriver`)
-
-**Story** (45 words): James River State Park is located along the James River in Buckingham County, Virginia. Opened June 20, 1999, it preserves part of the route of the Kanawha Canal and portions of the river. The park features more than 130 acres of native warm season grasses.
-
-**Why it matters** (32 words): Very few areas of this size with warm season grasses still exist in the Eastern United States. These fields are maintained by periodic prescribed fire to facilitate growth of the native grasses.
-
-## Lake Anna State Park (`valakeanna`)
-
-**Story** (46 words): Lake Anna State Park is a state park located in Spotsylvania County in Virginia. Work to create the park began in 1972 and it opened formally in 1983. The land was initially the site of the Goodwin Gold Mine and later played host to Lake Anna.
-
-**Why it matters** (28 words): Lake Anna is a reservoir created to serve as a coolant for Dominion Power's nearby nuclear power plant. It was created by damming up the North Anna River.
 

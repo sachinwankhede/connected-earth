@@ -1,5 +1,11 @@
 # REVIEW-14.md
 
+## Georgia Veterans State Park (`gageorgiaveterans`)
+
+**Story** (43 words): Georgia Veterans State Park is located in Georgia, USA, on Lake Blackshear in Crisp County, west of Cordele. Established on December 4, 1946, as a memorial to U.S. Veterans, the 1,308-acre park features a museum with aircraft, vehicles, weapons, uniforms, and other memorabilia.
+
+**Why it matters** (20 words): The park provides a campground and nature trail, and the fish in Lake Blackshear include bass, crappie, catfish, and bream.
+
 ## Hard Labor Creek State Park (`gahardlaborcreek`)
 
 **Story** (39 words): Hard Labor Creek State Park is a 5,804 acre Georgia state park located between Bostwick and Rutledge. It features lakes and wetlands, including Lake Rutledge and Lake Brantley, which were built by the Civilian Conservation Corps in the 1930s.
@@ -83,10 +89,4 @@
 **Story** (47 words): Watson Mill Bridge State Park is a 1,018-acre Georgia state park located in Georgia, USA, near Comer and Carlton on the South Fork of the Broad River. It is named for the Watson Mill Bridge, built in 1885, which is the longest original-site covered bridge in Georgia.
 
 **Why it matters** (21 words): The site is listed on the National Register of Historic Places as the Watson Mill Covered Bridge and Mill Historic District.
-
-## Northern Gulf of Mexico (`gulf`)
-
-**Story** (42 words): Gulf Islands National Seashore preserves natural and historic resources along the Gulf of Mexico barrier islands of Florida, Alabama, and Mississippi. The protected regions include mainland areas and parts of seven islands. The barrier islands started forming 4500 to 5400 years ago.
-
-**Why it matters** (23 words): The seashore includes the 4,080 acres Gulf Islands Wilderness, offering special protection to parts of Petit Bois Island and Horn Island in Mississippi.
 

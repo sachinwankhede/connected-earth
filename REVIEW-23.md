@@ -1,5 +1,11 @@
 # REVIEW-23.md
 
+## Pomona State Park (`kspomona`)
+
+**Story** (36 words): Pomona State Park is located on the south shore of Pomona Lake in Osage County, Kansas, United States. Previously called Vassar State Park, it offers facilities for swimming, hiking, and picnicking across a dozen different campgrounds.
+
+**Why it matters** (14 words): The Flint Hills Trail, a 91-mile-long hiking and bicycling trail, passes near the park.
+
 ## Prairie Dog State Park (`ksprairiedog`)
 
 **Story** (31 words): Prairie Dog State Park is located in Kansas, United States. Established in 1967, the 1,100-acre park holds a thriving colony of about 300 prairie dogs that were introduced in the 1980s.
@@ -83,10 +89,4 @@
 **Story** (41 words): Kentucky Dam Village State Resort Park is a public recreation area located on the northern shore of Kentucky Lake in Marshall County, Kentucky, United States. The state park features a convention center, 18-hole golf course, and lighted runway for light aircraft.
 
 **Why it matters** (22 words): The park provides a public recreation area featuring a convention center, an 18-hole golf course, and a lighted runway for light aircraft.
-
-## Kingdom Come State Park (`kykingdomcome`)
-
-**Story** (34 words): Kingdom Come State Park sits in Kentucky atop Pine Mountain near the city of Cumberland. It features Raven Rock, Log Rock, and a mountain lake. Black bears and multiple bat species inhabit the area.
-
-**Why it matters** (32 words): A 225-acre nature preserve within the park protects the federally designated as endangered Indiana bat species. Line Fork Cave serves as the winter roosting site for more than 3,000 of these bats.
 

@@ -1,5 +1,23 @@
 # REVIEW-84.md
 
+## Little Beaver State Park (`wvlittlebeaver`)
+
+**Story** (47 words): Little Beaver State Park is a state park in Raleigh County, West Virginia, located near Beckley and sitting on the shores of 18-acre Little Beaver Lake. The park includes a historic dam built between 1938 and 1942 that is listed on the National Register of Historic Places.
+
+**Why it matters** (23 words): The park features a historic dam that was built as a federally supported project of the Works Progress Administration and Civilian Conservation Corps.
+
+## Lost River State Park (`wvlostriver`)
+
+**Story** (39 words): Lost River State Park is a state park located in Hardy County, West Virginia near the community of Mathias. The park encompasses 3,712 acres and features a selection of twenty-six vacation cabins, hiking trails, horses, and a swimming pool.
+
+**Why it matters** (22 words): The park includes the historic Lighthorse Harry Lee Cabin built around 1800, which is listed on the National Register of Historic Places.
+
+## North Bend State Park (`wvnorthbend`)
+
+**Story** (58 words): North Bend State Park sits on 2,459 acres along the North Fork of the Hughes River in Ritchie County near Harrisville, West Virginia. The park is named after the sharp bend in the river that formed three sides of the original park boundary, and it includes a 72-mile hiking and biking corridor called the North Bend Rail Trail.
+
+**Why it matters** (26 words): A new 305 acre lake was recently added to the park, which also features a handicapped fishing pier and an Extra Mile Trail suitable for wheelchairs.
+
 ## Pipestem Resort State Park (`wvpipestemresort`)
 
 **Story** (38 words): Pipestem Resort State Park is a 4,050-acre state park located in southern West Virginia, on the border between Mercer and Summers counties. It sits in the gorge of the Bluestone River and officially opened on Memorial Day 1970.
@@ -71,22 +89,4 @@
 **Story** (40 words): Glendo State Park is a public recreation area surrounding Glendo Reservoir on the North Platte River in Platte and Converse counties in Wyoming in the United States. The Glendo dam, power plant and reservoir were constructed between 1954 and 1958.
 
 **Why it matters** (26 words): The state park offers 45 miles of mountain bike trails, multiple camping areas, and fishing and water activities with the reservoir producing several state record-size fish.
-
-## Guernsey Reservoir State Park (`wyguernseyreservoi`)
-
-**Story** (24 words): Guernsey Reservoir State Park is located in Wyoming, USA. It is home to various species such as the common sunflower, American goldfinch, and coyote.
-
-**Why it matters** (23 words): The park provides a habitat for recorded species where animals like the American goldfinch eat common sunflowers and coyotes prey on gopher snakes.
-
-## Hawk Springs State Recreation Area (`wyhawksprings`)
-
-**Story** (31 words): Hawk Springs State Recreation Area is a public recreation area on Hawk Springs Reservoir in Goshen County, Wyoming. The state park occupies fifty-nine acres of land on the reservoir's western shore.
-
-**Why it matters** (26 words): The reservoir is home to a great blue heron rookery, accessible by boat. Other area waterfowl include blue-winged and green-winged teals, gadwalls, wood ducks, and pintails.
-
-## Hot Springs State Park (`wyhotsprings`)
-
-**Story** (50 words): Hot Springs State Park is a public recreation area in Thermopolis, Wyoming, known for its hot springs. A small herd of bison was established in 1916 and maintained at 15 animals. The park features a suspension foot bridge across the Big Horn River and terraces made of naturally forming travertine.
-
-**Why it matters** (30 words): Designated as the State Bison Herd, the bison are maintained according to the carrying capacity of the pasture. The petroglyph site at Legend Rock is also part of the park.
 

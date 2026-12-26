@@ -522,11 +522,11 @@ Story: Buck Creek State Park is a 4,016-acre public recreation area in Clark Cou
 
 Why: The park provides a home for rare and unusual plant species like the round-leaved sundew, the endangered spotted turtle in Ohio, and many migrating waterfowl and rare songbirds. More than 4,000 acres of land are protected here, with ongoing prairie restoration efforts.
 
-## Muskingum River State Park (`ohmuskingumriver`) - names not in the research text: Coyotes
+## Muskingum River State Park (`ohmuskingumriver`) - matters has 77 characters (the place check needs 80 to 520)
 
-Story: The Muskingum River State Park or the Muskingum River Parkway is a 112-mile-long state park in Ohio. It spans across Coshocton, Morgan, Muskingum, and Washington counties.
+Story: The Muskingum River State Park or the Muskingum River Parkway is a 112-mile-long state park in Ohio. It is located in Ohio's Coshocton, Morgan, Muskingum, and Washington counties.
 
-Why: Wildlife such as the Coyote, Raccoon, and Ruffed Grouse live in the area, with Coyotes preying on animals like the Raccoon and Eastern cottontail.
+Why: Wildlife recorded in the park includes the Coyote and the Eastern cottontail.
 
 ## Gloss Mountain State Park (`okglassmountains`) - names not in the research text: States, United
 

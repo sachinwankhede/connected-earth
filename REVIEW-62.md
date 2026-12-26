@@ -1,5 +1,23 @@
 # REVIEW-62.md
 
+## Bowdoin National Wildlife Refuge (`usbowdoinnationalwildlif`)
+
+**Story** (39 words): Bowdoin National Wildlife Refuge covers 15,551 acres in the north-central region of Montana. Seasonal floods from spring snow melt created excellent habitat for migratory and nesting waterfowl as well as raptors such as the bald eagle and peregrine falcon.
+
+**Why it matters** (32 words): Lake Bowdoin is on both the Central and Pacific Flyways used by migratory birds and was well known by locals and naturalists as having the largest numbers of migratory birds in Montana.
+
+## Buffalo Gap National Grassland (`usbuffalogapnationalgras`)
+
+**Story** (40 words): Buffalo Gap National Grassland is located primarily in southwestern South Dakota, United States, and is the second largest National Grassland. Its characteristics include mixed prairie and chalky badlands, and it surrounds Badlands National Park and Minuteman Missile National Historic Site.
+
+**Why it matters** (27 words): In the Conata Basin region of the grassland, a federal reintroduction program has established a small but sustainable population of black-footed ferrets, which were previously extirpated mammals.
+
+## Buffalo Lake National Wildlife Refuge (`usbuffalolakenationalwil`)
+
+**Story** (38 words): Buffalo Lake National Wildlife Refuge is a protected area in Randall County in the Texas Panhandle. It covers 7,664 acres of shortgrass prairies, marshes, woodlands, and canyon walls. The area forms a home for migratory and year-round wildlife.
+
+**Why it matters** (22 words): The refuge forms a habitat for black-tailed prairie dogs and burrowing owls. Its shallow lake provides key roosting habitat for migrating birds.
+
 ## Canaveral National Seashore (`uscanaveralnationalseash`)
 
 **Story** (40 words): Canaveral National Seashore is located between New Smyrna Beach and Titusville, Florida, in Volusia and Brevard Counties. Created on January 3, 1975, it occupies 57,662 acres and is the longest expanse of undeveloped land along the East Coast of Florida.
@@ -71,22 +89,4 @@
 **Story** (50 words): The Chautauqua National Wildlife Refuge is located on the Illinois River in Mason County northeast of Havana, Illinois. It consists of 4,388 acres of Illinois River bottomland, nearly all of it wetland. In the winter of 2005 to 06, a nesting pair of bald eagles was observed in the refuge.
 
 **Why it matters** (34 words): The federal government acquired the parcel and began to manage it for wildlife refuge and flood control purposes. Continued agricultural runoff and siltation of the Illinois River have made much of Chautauqua Lake shallower.
-
-## Chequamegon National Forest (`uschequamegonnationalfor`)
-
-**Story** (34 words): Chequamegon National Forest is a U.S. National Forest in northern Wisconsin. Established in 1933, the area comprises three units totaling 865,825 acres. The land, trees and vegetation are part of the North Woods ecoregion.
-
-**Why it matters** (30 words): The forest is part of the upper Great Lakes region and includes the Moquah Barrens Research Natural Area, along with officially designated wilderness areas of the National Wilderness Preservation System.
-
-## Cherokee National Forest (`uscherokeenationalforest`)
-
-**Story** (52 words): The Cherokee National Forest is located in the U.S. states of Tennessee and North Carolina. Created on June 14, 1920, it covers an estimated area of 655,598 acres. The forest is home to mammalian species such as black bear, raccoon, coyote, skunk, opossum, beaver, bobcat, chipmunk, river otter, woodchuck, and white-tailed deer.
-
-**Why it matters** (29 words): The forest is part of the National Wilderness Preservation System through eleven official wilderness areas. It contains notable sites including the Appalachian Trail and supports diverse recreation and wildlife.
-
-## Chickasaw National Recreation Area (`uschickasawnationalrecre`)
-
-**Story** (40 words): Chickasaw National Recreation Area is located in south-central Oklahoma in the foothills of the Arbuckle Mountains near Sulphur in Murray County. It covers 9,888.83 acres, with water covering 2,409 acres. The park preserves partially forested hills, springs, streams, and lakes.
-
-**Why it matters** (22 words): The park preserves natural fresh and mineral springs that were originally protected to prevent developers from turning them into a private resort.
 

@@ -6,6 +6,12 @@
 
 **Why it matters** (23 words): The park features a system of trails for hiking and for mountain biking that was designated as a National Recreation Trail in 2011.
 
+## Chickasaw State Park (`alchickasaw`)
+
+**Story** (37 words): Chickasaw State Park is a state park located in Alabama, USA, covering 520 acres in Marengo County. Developed in the 1930s by the Civilian Conservation Corps, it is a stop on the Alabama Black Belt Birding Trail.
+
+**Why it matters** (24 words): It is a stop on the Alabama Black Belt Birding Trail and provides habitats for species such as the Northern Cardinal and Red-bellied Woodpecker.
+
 ## DeSoto State Park (`aldesoto`)
 
 **Story** (38 words): DeSoto State Park is a forest area located in Alabama, USA, covering 3,502 acres of forest, rivers, waterfalls, and mountain terrain on Lookout Mountain. Established in 1935, it features the 104-foot-tall DeSoto Falls and borders the Little River.
@@ -83,10 +89,4 @@
 **Story** (24 words): Shell Mound Park is located in Alabama, USA. It is home to species such as the yaupon, live oak, northern cardinal, and American beaver.
 
 **Why it matters** (15 words): The park provides a habitat for various animals and plants recorded within the location boundary.
-
-## Wind Creek State Park (`alwindcreek`)
-
-**Story** (32 words): Wind Creek State Park is a public recreation area located on the western side of Lake Martin, a reservoir on the Tallapoosa River in Alabama, USA. The state park occupies 1,445 acres.
-
-**Why it matters** (27 words): The park includes Lake Martin, a 41,000-acre reservoir on the Tallapoosa River, and features a trail system that was designated as a National Recreation Trail in 2011.
 

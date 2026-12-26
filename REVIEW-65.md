@@ -1,5 +1,23 @@
 # REVIEW-65.md
 
+## Fish Springs National Wildlife Refuge (`usfishspringsnationalwil`)
+
+**Story** (46 words): Fish Springs National Wildlife Refuge is at the southern end of the Great Salt Lake Desert, part of the Great Basin in Juab County, Utah, United States. Serving as an oasis in the Great Basin Desert, it shelters fish, migratory birds, deer, coyotes, pronghorn, and cougars.
+
+**Why it matters** (22 words): The reserve features natural springs that feed wetlands, with fish left over from ancient Lake Bonneville which receded about 14,000 years ago.
+
+## Florissant Fossil Beds National Monument (`usflorissantfossilbedsna`)
+
+**Story** (42 words): Florissant Fossil Beds National Monument is located in Colorado, USA. Established in 1969, the monument preserves a 34 million year old Eocene lake environment. It features an estimated 30 preserved redwood stumps that are among the largest petrified stumps in the world.
+
+**Why it matters** (24 words): The site matters because it protects paper shales holding exceptionally preserved insect and plant fossils, offering a detailed record of ancient geology and history.
+
+## Fort Pulaski National Monument (`usfortpulaskinationalmon`)
+
+**Story** (43 words): Fort Pulaski National Monument is located on Cockspur Island between Savannah and Tybee Island, Georgia. President Calvin Coolidge declared Fort Pulaski a National Monument on October 15, 1924, and the site includes most of Cockspur Island and all of the adjacent McQueens Island.
+
+**Why it matters** (31 words): The national monument preserves Fort Pulaski, where the Union Army successfully tested rifled cannons in 1862, rendering brick fortifications obsolete. It was also made a final destination on the Underground Railroad.
+
 ## Fossil Butte National Monument (`usfossilbuttenationalmon`)
 
 **Story** (46 words): Fossil Butte National Monument is located 15 miles west of Kemmerer, Wyoming, United States, and covers 13 square miles. It was established as a national monument on October 23, 1972, and centers on an assemblage of Eocene Epoch animal and plant fossils associated with Fossil Lake.
@@ -71,22 +89,4 @@
 **Story** (47 words): Hagerman Fossil Beds National Monument is a 4,351-acre Pliocene-age site located in Idaho, USA, near Hagerman. It is internationally significant for protecting one of the richest known fossil deposits from the Blancan North American Land Mammal Age, including the largest known concentration of the fossil Hagerman horse.
 
 **Why it matters** (27 words): The monument protects fossils dating from 3.07 million to at least 4 million years ago that represent at least 200 species, such as Camelops and Lontra weiri.
-
-## Hart Mountain National Antelope Refuge (`ushartmountainnationalan`)
-
-**Story** (37 words): Hart Mountain National Antelope Refuge is a National Wildlife Refuge on Hart Mountain in southeastern Oregon. Created in 1936, it protects more than 422 square miles and spans habitats ranging from high desert to shallow playa lakes.
-
-**Why it matters** (33 words): The refuge protects more than 300 species of wildlife, including pronghorn, bighorn sheep, mule deer, sage grouse, and Great Basin redband trout. It is among the largest wildlife habitats containing no domestic livestock.
-
-## Hiawatha National Forest (`ushiawathanationalforest`)
-
-**Story** (60 words): Hiawatha National Forest is a 894,836-acre National Forest in the Upper Peninsula of the state of Michigan in the United States. Many wildlife species roam in this forest including Great Lakes wolves, white-tailed deer, golden eagles, black bears, moose, coyotes, bobcats, bald eagles, beavers, red foxes, river otters, Canadian lynxes, hawks, muskrats, weasels, sandhill cranes, minks, cougars, and wild turkeys.
-
-**Why it matters** (36 words): The forest has over 100 miles of shoreline and both units have shoreline on both Lake Superior and Lake Michigan. The east unit also has shoreline on Lake Huron and includes Round Island and its lighthouse.
-
-## Hoosier National Forest (`ushoosiernationalforest`)
-
-**Story** (35 words): Hoosier National Forest is located in the hills of Southern Indiana, covering a total area of 204,303 acres. Much of the forest is over karst, which is responsible for the many caves in southern Indiana.
-
-**Why it matters** (27 words): It includes the Charles C. Deam Wilderness Area, the only recognized wilderness area left in Indiana, where mules and horses must be used to maintain hiking trails.
 

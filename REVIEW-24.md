@@ -1,5 +1,11 @@
 # REVIEW-24.md
 
+## Kingdom Come State Park (`kykingdomcome`)
+
+**Story** (34 words): Kingdom Come State Park sits in Kentucky atop Pine Mountain near the city of Cumberland. It features Raven Rock, Log Rock, and a mountain lake. Black bears and multiple bat species inhabit the area.
+
+**Why it matters** (32 words): A 225-acre nature preserve within the park protects the federally designated as endangered Indiana bat species. Line Fork Cave serves as the winter roosting site for more than 3,000 of these bats.
+
 ## Lake Barkley State Resort Park (`kylakebarkleystate`)
 
 **Story** (30 words): Lake Barkley State Resort Park is a public recreation area on the eastern shore of Lake Barkley in Trigg County, Kentucky, United States. It sits five miles west of Cadiz.
@@ -83,10 +89,4 @@
 **Story** (37 words): Fairview-Riverside State Park is located in Louisiana, United States, 2 miles east of Madisonville. Its 99 acres are set along the banks of the Tchefuncte River. Within the park is the Otis House Museum, built in 1885.
 
 **Why it matters** (32 words): The park provides 100 campsites, a short nature trail, and a boardwalk that reveals forested wetlands along the Tchefuncte River. Visitors go to Fairview-Riverside to camp and for water sports and fishing.
-
-## Fontainebleau State Park (`lafontainebleausta`)
-
-**Story** (52 words): Fontainebleau State Park is located in St. Tammany Parish, Louisiana, on the north shore of Lake Pontchartrain. The park is 2,800 acres in size and was once the site of a sugar cane plantation and brickyard. It has a multitude of habitats for birds and is surrounded on three sides by water.
-
-**Why it matters** (27 words): The park was added to the National Register of Historic Places in 1999. The visitor center highlights the history of the land owned by Bernard de Marigny.
 

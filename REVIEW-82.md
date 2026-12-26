@@ -1,5 +1,23 @@
 # REVIEW-82.md
 
+## Governor Dodge State Park (`wigovernordodge`)
+
+**Story** (41 words): Governor Dodge State Park covers 5,270 acres in Wisconsin, USA, outside Dodgeville in Iowa County. Named after Henry Dodge, the park contains geologic features indicative of the Driftless Area. It features oak and hickory forest, sandstone bluff outcroppings, and Stephen's Falls.
+
+**Why it matters** (31 words): The park contains geologic features indicative of the Driftless Area and provides habitat for a large variety of fauna, such as white-tailed deer, beaver, and more than 150 species of birds.
+
+## Governor Thompson State Park (`wigovernorthompson`)
+
+**Story** (48 words): Governor Thompson State Park is a 2,800-acre state park in Wisconsin, United States, located northwest of Crivitz. The park contains miles of shoreline on the Caldron Falls Reservoir and two kettles, Woods Lake and Huber Lake. It features hiking trails, campgrounds, a swimming beach, and a boat landing.
+
+**Why it matters** (28 words): Adjacent lands are part of the Peshtigo River State Forest. The park was created in the centennial year of the Wisconsin state park system and opened in 2005.
+
+## Hartman Creek State Park (`wihartmancreek`)
+
+**Story** (26 words): Hartman Creek State Park is a 1,417-acre Wisconsin state park near Waupaca. It contains several small lakes and features trails for hiking, biking, and horseback riding.
+
+**Why it matters** (18 words): The park includes a section of the Ice Age National Scenic Trail, which connects it to other areas.
+
 ## Kinnickinnic State Park (`wikinnickinnic`)
 
 **Story** (33 words): Kinnickinnic State Park covers 1,242 acres in Wisconsin, USA, where the Kinnickinnic River joins the St. Croix River. The mouth of the river forms a sandy delta where boaters can picnic and camp.
@@ -71,22 +89,4 @@
 **Story** (35 words): Wildcat Mountain State Park covers 3,643 acres of Vernon County in Wisconsin, United States. It sits on the Kickapoo River in the Driftless Area. Sandstone bluffs topped with limestone provide views over the river valley.
 
 **Why it matters** (25 words): The park forms a continuous protected area with the immediately adjacent Kickapoo Valley Reserve. Mount Pisgah is preserved with old-growth white pine and hemlock trees.
-
-## Willow River State Park (`wiwillowriver`)
-
-**Story** (48 words): Willow River State Park is a 2,891-acre Wisconsin state park located five miles north of Hudson. Its centerpiece is Willow Falls, a powerful cascade in a 200-foot deep gorge. Trilobite fossils found in the lower layers of the gorge indicate the rock is around 600 million years old.
-
-**Why it matters** (24 words): The land is still being restored from damming and farming, and some of the dams were removed to improve the scenery and trout fishery.
-
-## Wyalusing State Park (`wiwyalusing`)
-
-**Story** (45 words): Wyalusing State Park is a 2,628-acre Wisconsin state park established in 1917 at the confluence of the Mississippi and Wisconsin rivers in the village Bagley. High bluffs dotted with prehistoric Native American mounds look out over the river valleys in the Driftless Area of Wisconsin.
-
-**Why it matters** (31 words): The park includes the Wyalusing Hardwood Forest, which is a National Natural Landmark. Over 100 bird species have been observed here, and the area is listed as an Important Bird Area.
-
-## Audra State Park (`wvaudra`)
-
-**Story** (45 words): Audra State Park is a West Virginia state park located on 355 acres in southwestern Barbour County. It is a hilly, secondary forest area bisected by the Middle Fork River and established around the remnants of an early 19th-century gristmill and the community of Audra.
-
-**Why it matters** (38 words): The park serves as the put-in point for a 6.6 mile kayak run along the Middle Fork River and the Tygart Valley River to its confluence with the Buckhannon River, and it is the site of Alum Cave.
 

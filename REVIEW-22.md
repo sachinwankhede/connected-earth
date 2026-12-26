@@ -1,5 +1,11 @@
 # REVIEW-22.md
 
+## Summit Lake State Park (`insummitlake`)
+
+**Story** (30 words): Summit Lake State Park is located near New Castle in east-central Indiana, USA. The park covers 2,680 acres, including an 800-acre lake, and became Indiana's 19th state park in 1988.
+
+**Why it matters** (30 words): The park is a mix of woodlands, old fields, wetlands, and prairie restoration areas that provide a wide range of flora and fauna, including more than 100 species of birds.
+
 ## Turkey Run State Park (`inturkeyrun`)
 
 **Story** (47 words): Turkey Run State Park is Indiana's second state park, located in Parke County in the west-central part of the state. The first parcel of land was purchased for $40,200 in 1916. The park features a gorge system formed by Sugar Creek cutting down through Mansfield sandstone bedrock.
@@ -83,10 +89,4 @@
 **Story** (35 words): Perry State Park is a state park located in Jefferson County, near Ozawkie, Kansas, United States. Authorized by the state legislature in 1967, it features camping, a beach, hiking, and a fishing and boating area.
 
 **Why it matters** (32 words): The park is located 20 miles northeast of Topeka and was brought to fruition in 1968 through an agreement between the Kansas Parks and Resources and the U.S. Army Corps of Engineers.
-
-## Pomona State Park (`kspomona`)
-
-**Story** (36 words): Pomona State Park is located on the south shore of Pomona Lake in Osage County, Kansas, United States. Previously called Vassar State Park, it offers facilities for swimming, hiking, and picnicking across a dozen different campgrounds.
-
-**Why it matters** (14 words): The Flint Hills Trail, a 91-mile-long hiking and bicycling trail, passes near the park.
 

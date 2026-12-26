@@ -3,23 +3,23 @@
  "problems": [],
  "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Red Rock Canyon State Park is a state park in the U.S. state of California featuring scenic desert cliffs, buttes, and spectacular rock formations formed 3 million years ago. Three overlapping desert ecosystems provide for the wildlife.",
- "matters": "The park protects significant paleontology sites and the remains of 1890s-era mining operations. It also includes two natural preserves.",
+ "story": "Red Rock Canyon State Park is a state park located in California, USA, along State Highway 14 in Kern County. Formed 3 million years ago, the park features scenic desert cliffs, buttes, and spectacular rock formations with vivid colors.",
+ "matters": "Three overlapping desert ecosystems provide for the wildlife here, which includes eagles, falcons, roadrunners, hawks, coyotes, kit foxes, bobcats, lizards, mice, and squirrels. The park also protects significant paleontology sites.",
  "id": "caredrockcanyon",
  "name": "Red Rock Canyon State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 3565,
-  "candidatesTokenCount": 45,
-  "totalTokenCount": 3610,
+  "promptTokenCount": 3588,
+  "candidatesTokenCount": 37,
+  "totalTokenCount": 3625,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 3565
+    "tokenCount": 3588
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-25T08:17:44+00:00"
+ "at": "2026-12-26T00:59:32+00:00"
 }

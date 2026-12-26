@@ -1,5 +1,41 @@
 # REVIEW-93.md
 
+## Platte River sandhill crane migration (central Platte valley) (`xusne`)
+
+**Story** (45 words): The Platte River sandhill crane migration takes place in the central Platte valley in Nebraska, USA. Fossil evidence in the river valley indicates this crane stopover has been active for over 10 million years. Up to 450,000 lesser sandhill cranes migrate through the area annually.
+
+**Why it matters** (29 words): The central Platte River valley is an important stopover for migratory water birds, such as the whooping crane and sandhill crane, in their yearly traversal of the Central Flyway.
+
+## White Mountain National Forest (`xusnh`)
+
+**Story** (48 words): The White Mountain National Forest covers 750,852 acres in the northeastern United States, mostly in New Hampshire with a small part in Maine. Established in 1918, it features over 1,200 miles of hiking trails and is home to wildlife species such as the moose, black bear, and beaver.
+
+**Why it matters** (22 words): It is protected from logging and commercial industries within six designated Federal Wilderness Areas and provides crucial habitats for numerous forest animals.
+
+## New Jersey Pine Barrens (Pinelands National Reserve) (`xusnj`)
+
+**Story** (47 words): The Pinelands National Reserve is located in New Jersey, USA, and was designated as the nation's first National Reserve in 1978. It covers 1.1 million acres and features sandy, acidic, nutrient-poor soil. The unique ecology supports plant life including rare pygmy pitch pines, orchids, and carnivorous plants.
+
+**Why it matters** (32 words): The reserve is the largest remaining example of the Atlantic coastal pine barrens ecosystem. Its territory helps recharge the Kirkwood–Cohansey aquifer, which contains some of the purest water in the United States.
+
+## Adirondack Park (`xusny`)
+
+**Story** (47 words): The Adirondack Park is a large area of northeastern New York centered on the Adirondack Mountains. Established in 1892, it is the largest park in the contiguous United States at 6.1 million acres and contains the 46 High Peaks, thousands of lakes and ponds, and old-growth forests.
+
+**Why it matters** (34 words): The park's legal protections and decades of defense laid the foundation for the U.S. National Wilderness Act of 1964, and its inclusion of human communities is considered a successful experiment in conserving developed lands.
+
+## Joseph H. Williams Tallgrass Prairie Preserve (`xusok`)
+
+**Story** (51 words): The Joseph H. Williams Tallgrass Prairie Preserve is located in Osage County, Oklahoma near Pawhuska, Oklahoma. Managed by The Nature Conservancy, it contains 39,650 acres owned by the Conservancy and another 6,000 acres leased. It is the largest protected tract of tallgrass prairie in the world and is home to bison.
+
+**Why it matters** (32 words): The preserve protects part of the original tallgrass region of the Great Plains that stretched from Texas to Manitoba. It provides habitat for threatened greater prairie-chickens and the endangered American burying beetle.
+
+## Allegheny National Forest (`xuspa`)
+
+**Story** (37 words): The Allegheny National Forest is a National Forest in Northwestern Pennsylvania, about 100 miles northeast of Pittsburgh. The forest covers 513,175 acres of land. Today the Allegheny Plateau is known for black cherry, maple and other hardwoods.
+
+**Why it matters** (37 words): The National Forest set a goal using the motto Land of Many Uses to have a healthy, vigorous forest that provides wood products, watershed protection, a variety of wildlife habitats and recreational opportunities in a sustainable manner.
+
 ## Narragansett Bay and Block Island (`xusri`)
 
 **Story** (44 words): Narragansett Bay and Block Island are located in Rhode Island, USA. Narragansett Bay covers 147 square miles and forms New England's largest estuary. Block Island lies less than 20 miles southwest of its opening and is an island of the Outer Lands coastal archipelago.

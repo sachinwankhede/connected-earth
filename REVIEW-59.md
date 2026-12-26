@@ -1,5 +1,23 @@
 # REVIEW-59.md
 
+## Tims Ford State Park (`tntimsford`)
+
+**Story** (45 words): Tims Ford State Park is a state park in Franklin County, in the U.S. state of Tennessee, covering 3,546 acres on the north shore of Tims Ford Lake. It opened in 1978 with 478 acres and features steep terrain located in the Highland Rim province.
+
+**Why it matters** (31 words): The park takes its name from Tims Ford Lake, which was formed by a hydroelectric dam over the Elk River. It is managed by the Tennessee Department of Environment and Conservation.
+
+## Bastrop State Park (`txbastrop`)
+
+**Story** (33 words): Bastrop State Park is a state park located in Bastrop County, Texas, United States. Established in 1933, it covers 2,054 acres and is notable for its stands of loblolly pines and historic buildings.
+
+**Why it matters** (23 words): The park preserves stands of loblolly pines and is a certified site of the El Camino Real de los Tejas National Historic Trail.
+
+## Big Bend Ranch State Park (`txbigbendranch`)
+
+**Story** (58 words): Big Bend Ranch State Park is located on the Rio Grande in Brewster and Presidio counties, Texas, United States. It is a 311,000-acre state park and the largest state park in Texas, offering a rugged, remote, and scenic wilderness. The area contains Native American rock art sites with a history of indigenous presence dating back thousands of years.
+
+**Why it matters** (26 words): The park shares the Chihuahuan Desert ecosystem with adjacent Big Bend National Park and contains most of the existing populations of the federally threatened Hinckley oak.
+
 ## Brazos Bend State Park (`txbrazosbend`)
 
 **Story** (42 words): Brazos Bend State Park is a 4,897-acre state park located along the Brazos River in Texas, United States. Opened in 1984, the park contains coastal prairie, bottomland forest, and wetlands. It is home to wildlife including a large population of American alligator.
@@ -71,22 +89,4 @@
 **Story** (60 words): Mustang Island State Park covers 3,954 acres on a coastal barrier island in Nueces County, Texas, United States, and opened to the public in 1979. Believed to have formed around 2,500 years ago, the island features sand dunes and a 5-mile beachfront on the Gulf of Mexico. Animals living there include the coyote, alongside many waterfowl, shorebirds, and migratory songbirds.
 
 **Why it matters** (34 words): The coastal barrier island is dependent upon sand dunes for protection from storms and the sea. The sand dunes are held in place by drought-resistant vegetation such as sea oats and beach morning glory.
-
-## Palo Duro Canyon State Park (`txpalodurocanyon`)
-
-**Story** (36 words): Palo Duro Canyon State Park is a state park located in Texas, United States. Opened in 1934, the park covers 28,000 acres. Two threatened species live here: the Palo Duro mouse and the Texas horned lizard.
-
-**Why it matters** (19 words): Two threatened species, the Palo Duro mouse and the Texas horned lizard, live in Palo Duro Canyon State Park.
-
-## Palo Pinto Mountains State Park (`txpalopintomountai`)
-
-**Story** (35 words): Palo Pinto Mountains State Park is a 4,871-acre state park in Palo Pinto and Stephens County, Texas, near the City of Strawn. It surrounds Tucker Lake and is located in the Western Cross Timbers Ecoregion.
-
-**Why it matters** (28 words): The park is home to a variety of animals, including the endangered golden-cheeked warbler, and it surrounds Tucker Lake, which provides drinking water for the town of Strawn.
-
-## Pedernales Falls State Park (`txpedernalesfalls`)
-
-**Story** (55 words): Pedernales Falls State Park is a 5,211.7 acres state park situated along the banks of the Pedernales River in Blanco County, Texas, United States. Opened in 1971, the park occupies an area that was previously a working ranch known as the Circle Bar Ranch. The river limestone at Pedernales Falls is 300 million years old.
-
-**Why it matters** (26 words): Wildlife in the park is typical of the Texas Hill Country. Many types of birds, including the endangered golden-cheeked warbler, can be found in the summer.
 

@@ -1,5 +1,23 @@
 # REVIEW-60.md
 
+## Palo Duro Canyon State Park (`txpalodurocanyon`)
+
+**Story** (36 words): Palo Duro Canyon State Park is a state park located in Texas, United States. Opened in 1934, the park covers 28,000 acres. Two threatened species live here: the Palo Duro mouse and the Texas horned lizard.
+
+**Why it matters** (19 words): Two threatened species, the Palo Duro mouse and the Texas horned lizard, live in Palo Duro Canyon State Park.
+
+## Palo Pinto Mountains State Park (`txpalopintomountai`)
+
+**Story** (35 words): Palo Pinto Mountains State Park is a 4,871-acre state park in Palo Pinto and Stephens County, Texas, near the City of Strawn. It surrounds Tucker Lake and is located in the Western Cross Timbers Ecoregion.
+
+**Why it matters** (28 words): The park is home to a variety of animals, including the endangered golden-cheeked warbler, and it surrounds Tucker Lake, which provides drinking water for the town of Strawn.
+
+## Pedernales Falls State Park (`txpedernalesfalls`)
+
+**Story** (55 words): Pedernales Falls State Park is a 5,211.7 acres state park situated along the banks of the Pedernales River in Blanco County, Texas, United States. Opened in 1971, the park occupies an area that was previously a working ranch known as the Circle Bar Ranch. The river limestone at Pedernales Falls is 300 million years old.
+
+**Why it matters** (26 words): Wildlife in the park is typical of the Texas Hill Country. Many types of birds, including the endangered golden-cheeked warbler, can be found in the summer.
+
 ## Powderhorn State Park (`txpowderhorn`)
 
 **Story** (24 words): Powderhorn State Park is located in Texas, USA. It is home to species such as the American beauty-berry, Live oak, Northern Cardinal, and Coyote.
@@ -71,22 +89,4 @@
 **Story** (40 words): The Apostle Islands National Lakeshore consists of 21 islands and shoreline encompassing 69,540 acres in northern Wisconsin, on the shore of Lake Superior. Established in 1970, it is known for its historic lighthouses, sandstone sea caves, and old-growth remnant forests.
 
 **Why it matters** (26 words): The national lakeshore contains natural animal habitats and supports larger wildlife such as white-tailed deer and black bears, alongside smaller mammals and over 800 plant species.
-
-## Arapaho National Wildlife Refuge (`usarapahonationalwildlif`)
-
-**Story** (36 words): Arapaho National Wildlife Refuge is a United States National Wildlife Refuge located in north-central Colorado. Established in 1967, it was created in part to furnish waterfowl with a suitable place to nest and rear their young.
-
-**Why it matters** (27 words): The refuge manages and protects natural resources for future generations and was established to offset losses of nesting habitat in the prairie wetland region of the Midwest.
-
-## Aroostook National Wildlife Refuge (`usaroostooknationalwildl`)
-
-**Story** (52 words): Aroostook National Wildlife Refuge is located in Aroostook County, Maine, on part of the former Loring Air Force Base. Established in 1998, it covers 5,252 acres and features forested upland, meadows, and wetlands. The vegetated tops of Cold War era concrete bunkers now serve as habitat for a variety of wildlife species.
-
-**Why it matters** (35 words): In a region where the landscape is dominated by agricultural crops such as potatoes and broccoli, Aroostook National Wildlife Refuge protects valuable wildlife habitat. The variety of habitat types attracts a diversity of wildlife species.
-
-## Assateague Island National Seashore (`usassateagueislandnation`)
-
-**Story** (48 words): Assateague Island National Seashore is located on the East Coast along the Atlantic Ocean in Maryland and Virginia. It encompasses a 37-mile-long barrier island and 41,346 acres of land and water. The island is shaped by stormy seas and gentle winds along the coast of the Delmarva Peninsula.
-
-**Why it matters** (37 words): Assateague Island is the largest natural barrier island ecosystem in the Middle Atlantic states region that remains predominantly unaffected by human development. The park aims to preserve and protect unique coastal resources and the natural ecosystem conditions.
 

@@ -1,10 +1,22 @@
 # REVIEW-49.md
 
+## Goosepond Mountain State Park (`nygoosepondmountai`)
+
+**Story** (44 words): Goosepond Mountain State Park is an undeveloped state park covering 1,706-acre in Orange County, New York, within the Town of Chester. It is administered by the Palisades Interstate Park Commission and is available for passive recreation such as hiking, horseback riding, and bird watching.
+
+**Why it matters** (34 words): Part of the area is a wetland used as a bird sanctuary. A small section is accessible to casual hikers via a boardwalk, and there are additional extensive trails for hikers and horseback riders.
+
+## Green Lakes State Park (`nygreenlakes`)
+
+**Story** (52 words): Green Lakes State Park is a New York State Park located east of Syracuse in the town of Manlius. The park is centered on two small meromictic lakes, Green Lake and Round Lake, which have an unusual blue-green color. It preserves the largest stand of old growth forest in Central New York.
+
+**Why it matters** (24 words): The park preserves the largest stand of old growth forest in Central New York and includes an old-growth area within a National Natural Landmark.
+
 ## Harriman State Park (`nyharriman`)
 
-**Story** (38 words): Harriman State Park covers 48,556 acres in the U.S. state of New York, in Rockland and Orange counties. It is the state's second largest state park and features 31 lakes, multiple streams, and over 200 miles of trails.
+**Story** (48 words): Harriman State Park covers 48,556 acres in Rockland and Orange counties in the U.S. state of New York. It is the state's second largest state park, featuring 31 lakes, multiple streams, public camping areas, and over 200 miles of trails. Mary Harriman proposed creating the park in 1909.
 
-**Why it matters** (19 words): The park lies within the Northeastern coastal forests ecoregion. It borders several other protected areas, forming contiguous protected forests.
+**Why it matters** (27 words): The park lies within the Northeastern coastal forests ecoregion. Its contiguous protected forests connect with nearby protected areas to form a nearly combined expanse of conserved nature.
 
 ## Heckscher State Park (`nyheckscher`)
 
@@ -77,16 +89,4 @@
 **Story** (44 words): Alum Creek State Park is an Ohio state park in Delaware County, Ohio, in the United States. Alum Creek Lake was constructed from 1970 to 1974. The park is home to many species of plants and animals that cannot live on the surrounding farmland.
 
 **Why it matters** (22 words): The park provides a habitat for white-tail deer, groundhogs, fox squirrels, and rabbits. It is surrounded by farmlands and new housing developments.
-
-## Buck Creek State Park (`ohbuckcreek`)
-
-**Story** (50 words): Buck Creek State Park is a public recreation area covering 4,016 acres in Clark County, Ohio. Its main feature is the C. J. Brown Reservoir, which was created by the U.S. Army Corps of Engineers on Buck Creek for flood control. More than 4,000 acres of land are protected here.
-
-**Why it matters** (28 words): The park's bogs and fens are home to rare and unusual plant species including the round-leaved sundew. It also shelters the spotted turtle, which is endangered in Ohio.
-
-## Burr Oak State Park (`ohburroak`)
-
-**Story** (42 words): Burr Oak State Park is a public recreation area in Ohio, USA, dedicated in 1952. The park covers 2,593 acres and is centered at Burr Oak Lake, which has an area of 664 acres. It is named for the burr oak tree.
-
-**Why it matters** (14 words): The park borders the Wayne National Forest and the Sunday Creek State Wildlife Area.
 

@@ -1,5 +1,11 @@
 # REVIEW-19.md
 
+## Mary Minerva McCroskey State Park (`idmaryminervamccro`)
+
+**Story** (31 words): Mary Minerva McCroskey State Park covers 5,300 acres in northern Idaho. It occupies the rocky slopes of Skyline Ridge on Mineral Mountain, stretching along a ridge in Latah and Benewah Counties.
+
+**Why it matters** (30 words): The park provides excellent habitat for an assortment of wildlife, including deer, moose, and black bears. It sits in a transitional zone between the Palouse prairie and the Rocky Mountains.
+
 ## Massacre Rocks State Park (`idmassacrerocks`)
 
 **Story** (38 words): Massacre Rocks State Park is located along the Snake River and Rock Creek in Idaho, United States. The park features boulders deposited approximately 14,500 years ago during the Bonneville Flood. It is home to wildlife including the coyote.
@@ -83,10 +89,4 @@
 **Story** (40 words): Chain O'Lakes State Park is a 2,793-acre Illinois state park located in the United States. It sits at the inlet of the Fox River into the Chain O'Lakes in Lake and McHenry counties, within the suburban wildlife of Chicago, Illinois.
 
 **Why it matters** (13 words): It is one of the centerpieces of the proposed Hackmatack National Wildlife Refuge.
-
-## Delabar State Park (`ildelabar`)
-
-**Story** (36 words): Delabar State Park is an Illinois state park on 89 acres in Henderson County, United States. Opened in 1960, the park was named after two brothers, Roy and Jack Delabar, who donated the site in 1959.
-
-**Why it matters** (17 words): The site was donated by two brothers, Roy and Jack Delabar, in 1959 to establish the park.
 

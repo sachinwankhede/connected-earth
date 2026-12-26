@@ -1,5 +1,17 @@
 # REVIEW-48.md
 
+## Echo Canyon State Park (`nvechocanyon`)
+
+**Story** (31 words): Echo Canyon State Park is located in Nevada, United States, and surrounds the seventy-acre Echo Canyon Reservoir. The park was established after the building in 1969-1970 of the Echo Canyon Dam.
+
+**Why it matters** (20 words): It is a historical site along the Mormon trail and surrounds the Echo Canyon Reservoir in the Meadow Valley Wash.
+
+## Kershaw–Ryan State Park (`nvkershawryan`)
+
+**Story** (44 words): Kershaw–Ryan State Park is a public recreation area covering 265 acres at the northern end of Rainbow Canyon in Nevada, United States. Established as one of Nevada's first four state parks, it was settled in 1873 and features trails like the Canyon Overlook Trail.
+
+**Why it matters** (24 words): The park provides a public recreation area and habitat for various recorded species such as mule deer and multiple bird species within Rainbow Canyon.
+
 ## Lake Tahoe–Nevada State Park (`nvlaketahoenevada`)
 
 **Story** (42 words): Lake Tahoe–Nevada State Park is a state park covering approximately 14,301 acres on the northeast shores of Lake Tahoe in the U.S. state of Nevada. It comprises multiple management units and public recreation areas, including the Marlette/Hobart backcountry in the Carson Range.
@@ -77,16 +89,4 @@
 **Story** (35 words): Gilgo State Park is a 1,223-acre undeveloped state park located on Jones Beach Island, a barrier island off the southern shore of Long Island, New York. It features waterfront access, tranquility, shore scenery, and surfing.
 
 **Why it matters** (20 words): The park serves as a wildlife reserve, aiming to preserve habitat for the piping plover and the sea beach amaranth.
-
-## Goosepond Mountain State Park (`nygoosepondmountai`)
-
-**Story** (44 words): Goosepond Mountain State Park is an undeveloped state park covering 1,706-acre in Orange County, New York, within the Town of Chester. It is administered by the Palisades Interstate Park Commission and is available for passive recreation such as hiking, horseback riding, and bird watching.
-
-**Why it matters** (34 words): Part of the area is a wetland used as a bird sanctuary. A small section is accessible to casual hikers via a boardwalk, and there are additional extensive trails for hikers and horseback riders.
-
-## Green Lakes State Park (`nygreenlakes`)
-
-**Story** (52 words): Green Lakes State Park is a New York State Park located east of Syracuse in the town of Manlius. The park is centered on two small meromictic lakes, Green Lake and Round Lake, which have an unusual blue-green color. It preserves the largest stand of old growth forest in Central New York.
-
-**Why it matters** (24 words): The park preserves the largest stand of old growth forest in Central New York and includes an old-growth area within a National Natural Landmark.
 

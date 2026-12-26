@@ -1,5 +1,11 @@
 # REVIEW-15.md
 
+## Northern Gulf of Mexico (`gulf`)
+
+**Story** (42 words): Gulf Islands National Seashore preserves natural and historic resources along the Gulf of Mexico barrier islands of Florida, Alabama, and Mississippi. The protected regions include mainland areas and parts of seven islands. The barrier islands started forming 4500 to 5400 years ago.
+
+**Why it matters** (23 words): The seashore includes the 4,080 acres Gulf Islands Wilderness, offering special protection to parts of Petit Bois Island and Horn Island in Mississippi.
+
 ## Ahupuaʻa O Kahana State Park (`hiahupuaaokahana`)
 
 **Story** (46 words): Ahupuaʻa O Kahana State Park is located on the windward side of Oʻahu between Kaʻaʻawa and Punaluʻu in the state of Hawaii, stretching from the sea to the tip of Puʻu Pauao at 2670 feet. It is Hawaii's only public ahupuaʻa and features a tropical climate.
@@ -83,10 +89,4 @@
 **Story** (49 words): Palaʻau State Park is the sole state park on the Hawaiian island of Molokai in the USA. It offers a panoramic view of the Kalaupapa settlement and its historical leper colony. The park includes campsites, a picnic shelter, and a hiking trail leading to a distinctive phallic rock formation.
 
 **Why it matters** (21 words): The park provides amenities like campsites and hiking trails while overlooking the historical leper colony of the Kalaupapa settlement on Molokai.
-
-## Polihale State Park (`hipolihale`)
-
-**Story** (39 words): Polihale State Park is a remote wild beach on the western side of the Hawaiian island of Kauaʻi. It is the most western publicly accessible area in Hawaii. A sea lettuce called pahapaha grows in the waters near Polihale.
-
-**Why it matters** (24 words): A wreath made from pahapaha from Polihale can fade and dry out, but when soaked in water, it will revive to its original freshness.
 

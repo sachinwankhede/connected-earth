@@ -1,0 +1,22 @@
+{
+ "story": "Table Rock State Park is a public recreation area in the U.S. state of Missouri consisting of 356 acres located in Taney County and Stone County on Table Rock Lake along the southern side of the city of Branson. Its facilities include a marina, campgrounds, and trails for hiking and bicycling.",
+ "matters": "The public recreation area provides a habitat for various species including the Carolina Chickadee, White-tailed deer, and Eastern gray squirrel.",
+ "article": "Table Rock State Park (Missouri)",
+ "id": "motablerock",
+ "name": "Table Rock State Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3938,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 4044,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3938
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-26T00:57:54+00:00"
+}

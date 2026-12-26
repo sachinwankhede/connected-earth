@@ -1,5 +1,11 @@
 # REVIEW-11.md
 
+## Cape Henlopen State Park (`decapehenlopen`)
+
+**Story** (39 words): Cape Henlopen State Park covers 5,450 acres on Cape Henlopen in Sussex County, Delaware, United States. William Penn made the beaches one of the first public lands in 1682. The park is home to endangered shorebirds and horseshoe crabs.
+
+**Why it matters** (26 words): The park is a stop on Delaware's Coastal Heritage Greenway and serves as the eastern terminus of the American Discovery Trail, connecting it to other regions.
+
 ## Cedar Creek Nature Preserve (`decedarcreeknature`)
 
 **Story** (28 words): Cedar Creek Nature Preserve features lakes and wetlands located in Delaware, USA. It is home to various species such as the Bald Eagle, the eastern cottontail, and pickerelweed.
@@ -83,10 +89,4 @@
 **Story** (39 words): Bald Point State Park is a Florida State Park in northwestern Florida, covering approximately 4,860 acres. As of 1999, the state purchased the first land primarily along the shore of Apalachee Bay, and a major expansion occurred in 2002.
 
 **Why it matters** (26 words): The park supports a closed maritime hammock and contains thirty-one archaeological sites within the Bald Point Tract, including the Tucker site, which is a shell midden.
-
-## Blue Spring State Park (`flbluespring`)
-
-**Story** (46 words): Blue Spring State Park is a Florida state park located west of Orange City, Florida, in the United States. The spring in the park is the largest on the St. Johns River. Due to its warm temperature, the spring attracts many Florida manatees during the winter.
-
-**Why it matters** (21 words): The park provides a winter refuge for Florida manatees, whose protection was aided by the Florida Manatee Sanctuary Act of 1978.
 

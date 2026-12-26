@@ -1,5 +1,11 @@
 # REVIEW-03.md
 
+## Wind Creek State Park (`alwindcreek`)
+
+**Story** (32 words): Wind Creek State Park is a public recreation area located on the western side of Lake Martin, a reservoir on the Tallapoosa River in Alabama, USA. The state park occupies 1,445 acres.
+
+**Why it matters** (27 words): The park includes Lake Martin, a 41,000-acre reservoir on the Tallapoosa River, and features a trail system that was designated as a National Recreation Trail in 2011.
+
 ## Bull Shoals-White River State Park (`arbullshoalswhiter`)
 
 **Story** (57 words): Bull Shoals-White River State Park is a 732-acre Arkansas state park in Baxter and Marion Counties, Arkansas in the United States. It entered the system in 1955 after the United States Army Corps of Engineers built Bull Shoals Dam on the White River. The park runs along the shoreline of Bull Shoals Lake and the White River.
@@ -83,10 +89,4 @@
 **Story** (23 words): Lake Ouachita State Park is a 360-acre public recreation area located in Arkansas, USA. It sits on the eastern side of Lake Ouachita.
 
 **Why it matters** (23 words): The park preserves the site of the historic Three Sisters springs, which were once touted for the curative properties of their mineral waters.
-
-## Millwood State Park (`armillwood`)
-
-**Story** (31 words): Millwood State Park is located in Arkansas, USA. It is a public recreation area known for its fishing and wildlife habitats. The site became a state park on April 1, 1976.
-
-**Why it matters** (29 words): The site was chosen because of the important role the various lakes in the Little Red River basin play in controlling flooding on the Red River below Lake Texoma.
 

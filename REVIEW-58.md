@@ -1,5 +1,23 @@
 # REVIEW-58.md
 
+## Frozen Head State Park (`tnfrozenhead`)
+
+**Story** (36 words): Frozen Head State Park and Natural Area is located in Morgan County, Tennessee, in the southeastern United States. The park consists of approximately 24,000 acres, and its namesake mountain is the highest peak at 3,324 feet.
+
+**Why it matters** (28 words): The park allows a mature forest habitat to develop, featuring a mixed mesophytic forest in the lower elevations that gives way to an oak forest along mountain slopes.
+
+## Henry Horton State Park (`tnhenryhorton`)
+
+**Story** (49 words): Henry Horton State Park is a state park located near Chapel Hill, Tennessee, on the Duck River. Covering approximately 1000 acres, it was constructed in the 1960s on the estate of the former Governor of Tennessee Henry Horton. The park offers outdoor recreational activities and features four hiking trails.
+
+**Why it matters** (28 words): The park includes hiking trails that traverse habitats ranging from oak-hickory forest to cedar glades. It also features trails that follow the Duck River among second growth woods.
+
+## Johnsonville State Historic Park (`tnjohnsonville`)
+
+**Story** (35 words): Johnsonville State Historic Park is a state park in Humphreys County in Tennessee, USA. Covering 1,075 acres, it commemorates the Battle of Johnsonville and the historic town site inundated by Kentucky Lake in the 1940s.
+
+**Why it matters** (24 words): The Tennessee River's impoundment of Kentucky Lake provides fishing opportunities. A wooded trail in the park allows visitors to see several species of birds.
+
 ## Long Hunter State Park (`tnlonghunter`)
 
 **Story** (45 words): Long Hunter State Park is a state park located in Davidson County and Rutherford County, Tennessee, in the southeastern United States. It consists of approximately 2,600 acres and is mostly situated along the eastern shores of Percy Priest Lake. The park officially opened in 1978.
@@ -14,9 +32,9 @@
 
 ## Natchez Trace State Park (`tnnatcheztrace`)
 
-**Story** (53 words): Natchez Trace State Park is a state park located in western Tennessee, in the United States. The park covers more than 48,000 acres and was built during the New Deal on land bought from residents who could no longer farm due to erosion. It was named for the historic Natchez Trace woodland path.
+**Story** (41 words): Natchez Trace State Park is a state park located in western Tennessee, in the United States. It covers more than 48,000 acres and features woodlands, four lakes, and several wilderness trails. It was named for the historic Natchez Trace woodland path.
 
-**Why it matters** (23 words): The park was named for the historic Natchez Trace woodland path, an important wilderness trail during the late 18th and early 19th centuries.
+**Why it matters** (35 words): The park was built during the New Deal on land bought from residents who could no longer farm due to erosion. It includes habitats supporting species like white-tailed deer, coyotes, and the North American beaver.
 
 ## Nathan Bedford Forrest State Park (`tnnathanbedfordfor`)
 
@@ -71,22 +89,4 @@
 **Story** (34 words): South Cumberland State Park is a state park located in Tennessee, USA, on the Cumberland Plateau. Established in 1978, the park contains 12,166 acres and features over a dozen large waterfalls, including Foster Falls.
 
 **Why it matters** (20 words): The park protects a series of unique ecosystems on the escarpments and in the ravines of the Southern Cumberland Plateau.
-
-## Tims Ford State Park (`tntimsford`)
-
-**Story** (45 words): Tims Ford State Park is a state park in Franklin County, in the U.S. state of Tennessee, covering 3,546 acres on the north shore of Tims Ford Lake. It opened in 1978 with 478 acres and features steep terrain located in the Highland Rim province.
-
-**Why it matters** (31 words): The park takes its name from Tims Ford Lake, which was formed by a hydroelectric dam over the Elk River. It is managed by the Tennessee Department of Environment and Conservation.
-
-## Bastrop State Park (`txbastrop`)
-
-**Story** (33 words): Bastrop State Park is a state park located in Bastrop County, Texas, United States. Established in 1933, it covers 2,054 acres and is notable for its stands of loblolly pines and historic buildings.
-
-**Why it matters** (23 words): The park preserves stands of loblolly pines and is a certified site of the El Camino Real de los Tejas National Historic Trail.
-
-## Big Bend Ranch State Park (`txbigbendranch`)
-
-**Story** (58 words): Big Bend Ranch State Park is located on the Rio Grande in Brewster and Presidio counties, Texas, United States. It is a 311,000-acre state park and the largest state park in Texas, offering a rugged, remote, and scenic wilderness. The area contains Native American rock art sites with a history of indigenous presence dating back thousands of years.
-
-**Why it matters** (26 words): The park shares the Chihuahuan Desert ecosystem with adjacent Big Bend National Park and contains most of the existing populations of the federally threatened Hinckley oak.
 

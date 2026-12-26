@@ -1,5 +1,23 @@
 # REVIEW-54.md
 
+## Nescopeck State Park (`panescopeck`)
+
+**Story** (41 words): Nescopeck State Park is a Pennsylvania state park on 3,550 acres in Butler and Dennison townships, Luzerne County, Pennsylvania. Nescopeck Creek runs through the valley between Mount Yeager and Nescopeck Mountain. It is one of the newest state parks in Pennsylvania.
+
+**Why it matters** (31 words): The park's wetlands, forests, and the banks of Nescopeck Creek provide habitat for over 160 different species of birds, 30 species of reptiles and amphibians and over 600 species of plants.
+
+## Nockamixon State Park (`panockamixon`)
+
+**Story** (30 words): Nockamixon State Park covers 5,286 acres in northern Bucks County, Pennsylvania. Opened in December 1973, its centerpiece is Lake Nockamixon, an artificial reservoir formed by a dam on Tohickon Creek.
+
+**Why it matters** (20 words): The park's name means place of soft soil in the Lenape language and it contains several historic Native American sites.
+
+## Ohiopyle State Park (`paohiopyle`)
+
+**Story** (52 words): Ohiopyle State Park is a Pennsylvania state park situated on 20,500 acres between Chestnut Ridge and Laurel Hill in Fayette County, United States. The focal point is the more than 14 miles of the Youghiogheny River gorge that passes through the park. Opened to the public in 1965, it features several waterfalls.
+
+**Why it matters** (23 words): The park lies in the Appalachian mixed mesophytic forests ecoregion. It contains Ferncliff Peninsula, which is a 100-acre peninsula in the Youghiogheny River.
+
 ## Oil Creek State Park (`paoilcreek`)
 
 **Story** (41 words): Oil Creek State Park is a Pennsylvania state park on 6,250 acres in Venango County, Pennsylvania in the United States. It follows Oil Creek between Titusville and Oil City, and contains cold water fishery creeks and a diverse second growth forest.
@@ -71,22 +89,4 @@
 **Story** (45 words): Block Island is an island of the Outer Lands coastal archipelago located in Rhode Island, USA. About 40 percent of the island is set aside for conservation. Much of the northwestern tip of the island is an undeveloped natural area and resting stop for birds.
 
 **Why it matters** (27 words): The island serves as a resting stop for birds along the Atlantic flyway. The Nature Conservancy includes Block Island on its list of The Last Great Places.
-
-## Brenton Point State Park (`ribrentonpoint`)
-
-**Story** (53 words): Brenton Point State Park offers wide vistas of the Atlantic Ocean where it meets Narragansett Bay in Newport, Rhode Island. Occupying 89 acres at the southwestern tip of Aquidneck Island, the public recreation area was dedicated as a state park in 1974. Visitors can enjoy hiking paths and the annual Newport Kite Festival.
-
-**Why it matters** (32 words): The park provides a home for various plants and animals, including the Monarch butterfly which eats Seaside goldenrod. It also features a stone observation tower used to view the forest and ocean.
-
-## Burlingame State Park (`riburlingame`)
-
-**Story** (44 words): Burlingame State Park is a public recreation area located in the town of Charlestown, Rhode Island. Covering 3,100 acres, it features Watchaug Pond and opened as a campground in 1934. Mammals observed at the park include deer, rabbits, muskrat, mink, foxes, otters, and weasels.
-
-**Why it matters** (29 words): Up to 80 bird species nest in the park, and many more pass through during migration season. The campground's area abuts the Burlingame Management Area and Kimball Wildlife Sanctuary.
-
-## East Bay Bikepath (`rieastbaybikepath`)
-
-**Story** (46 words): The East Bay Bikepath is a 14.5-mile paved rail trail located in Rhode Island, USA. It runs from Providence to Bristol along the shoreline of Narragansett Bay. The path was constructed between 1987 and 1992 on the former railbed of the Providence, Warren and Bristol Railroad.
-
-**Why it matters** (33 words): The path is part of the East Coast Greenway, which connects the Canada–US border in Maine to Key West. It also provides access to Haines State Park, Brickyard Pond, and Colt State Park.
 

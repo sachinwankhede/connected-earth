@@ -1,5 +1,11 @@
 # REVIEW-18.md
 
+## Waubonsie State Park (`iawaubonsie`)
+
+**Story** (38 words): Waubonsie State Park is located in the Loess Hills region of Iowa, United States. The park features deep, steep-sided and very narrow ridge tops and harbors plants like the yucca which are normally found in more arid climates.
+
+**Why it matters** (33 words): The park is located in the unique Loess Hills, a landform found only along the Missouri River in Iowa and Missouri, and is a site on the Lewis and Clark National Historic Trail.
+
 ## Bruneau Dunes State Park (`idbruneaudunes`)
 
 **Story** (42 words): Bruneau Dunes State Park is located in Owyhee County in southwestern Idaho. It encompasses 4,800 acres and features North America's tallest single-structured sand dune, which stands approximately 470 feet high. The basin has acted as a natural trap for over 12,000 years.
@@ -83,10 +89,4 @@
 **Story** (44 words): Lucky Peak State Park is a public recreation area covering a total of 240 acres in Ada County, Idaho, near Boise. Created in 1956, the park features units with a sandy beach, boat ramps, and picnicking along Lucky Peak Lake and the Boise River.
 
 **Why it matters** (17 words): The park provides a public recreation area and is home to the Lucky Peak Dam Zeolite Occurrence.
-
-## Mary Minerva McCroskey State Park (`idmaryminervamccro`)
-
-**Story** (31 words): Mary Minerva McCroskey State Park covers 5,300 acres in northern Idaho. It occupies the rocky slopes of Skyline Ridge on Mineral Mountain, stretching along a ridge in Latah and Benewah Counties.
-
-**Why it matters** (30 words): The park provides excellent habitat for an assortment of wildlife, including deer, moose, and black bears. It sits in a transitional zone between the Palouse prairie and the Rocky Mountains.
 

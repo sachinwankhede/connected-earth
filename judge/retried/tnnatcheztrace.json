@@ -3,26 +3,26 @@
  "problems": [
   "The park covers more than 48,000 acres"
  ],
- "reason": "The source text explicitly states the park is 10,154 acres, contradicting the 48,000 figure provided in the story.",
+ "reason": "The source text states the park is 10,154 acres, contradicting the claim of 48,000 acres.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Natchez Trace State Park is a state park located in western Tennessee, in the United States. The park covers more than 48,000 acres and features several wilderness trails, camping, horseback riding, and waterfront activities. It was named for the historic Natchez Trace woodland path.",
- "matters": "The park was built during the New Deal on land bought from residents who could no longer farm the land due to erosion. It includes many acres of woodlands and four lakes.",
+ "story": "Natchez Trace State Park is a state park located in western Tennessee, in the United States. The park covers more than 48,000 acres and was built during the New Deal on land bought from residents who could no longer farm due to erosion. It was named for the historic Natchez Trace woodland path.",
+ "matters": "The park was named for the historic Natchez Trace woodland path, an important wilderness trail during the late 18th and early 19th centuries.",
  "id": "tnnatcheztrace",
  "name": "Natchez Trace State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 5863,
-  "candidatesTokenCount": 76,
-  "totalTokenCount": 5939,
+  "promptTokenCount": 5867,
+  "candidatesTokenCount": 59,
+  "totalTokenCount": 5926,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 5863
+    "tokenCount": 5867
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-25T06:17:23+00:00",
+ "at": "2026-12-25T08:21:36+00:00",
  "rejected": "The park covers more than 48,000 acres"
 }

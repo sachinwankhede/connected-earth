@@ -1,5 +1,23 @@
 # REVIEW-81.md
 
+## Ujung Kulon National Park (`whujungkulon`)
+
+**Story** (47 words): Ujung Kulon National Park covers an area of 1,056.95 square kilometers at the westernmost tip of Java, Indonesia. It encompasses the Ujung Kulon peninsula, surrounding islands, and the Gunung Honje mountain range. The park houses a lowland rainforest ecosystem and provides a home for the Javan rhinoceros.
+
+**Why it matters** (32 words): It is the last known refuge for the critically endangered Javan rhinoceros and has been declared a UNESCO World Heritage Site for containing the largest remaining area of lowland rainforests in Java.
+
+## Eduardo Avaroa Andean Fauna National Reserve (`whuyuni`)
+
+**Story** (33 words): Eduardo Avaroa Andean Fauna National Reserve covers 714,745 hectares of southwestern Bolivia, featuring mountainous, desert-like landscapes and high-altitude lakes. Established in December 1973, it is home to vicuñas, pumas, and three flamingo species.
+
+**Why it matters** (28 words): The reserve protects an extreme environment and species adapted to high altitudes, serving as an important habitat for birds and part of the larger Los Lípez Ramsar site.
+
+## Península Valdés (`whvaldes`)
+
+**Story** (43 words): Península Valdés is a peninsula into the Atlantic Ocean in Chubut, Argentina. It is about 3,625 square kilometers in size and is an important nature reserve listed as a World Heritage Site by UNESCO in 1999. The coastline is inhabited by marine mammals.
+
+**Why it matters** (28 words): The adjacent waters contain the most important breeding ground for southern right whales in the world. These whales arrive between May and December for mating and giving birth.
+
 ## Vatnajökull National Park (`whvatnajokull`)
 
 **Story** (51 words): Vatnajökull National Park in Iceland covers 14,967 km2, making it Europe's second largest national park. Established on June 7, 2008, and inscribed as a World Heritage Site on July 5, 2019, it encompasses the vast Vatnajökull glacier and features a landscape shaped by rivers, glacial ice, and volcanic and geothermal activity.
@@ -68,25 +86,7 @@
 
 ## Devil's Lake State Park (`widevilslakestatep`)
 
-**Story** (41 words): Devil's Lake State Park is a state park located in the Baraboo Range in eastern Sauk County, Wisconsin, United States. It encompasses 9,217 acres and is the largest state park in Wisconsin, known for its 500-foot-high quartzite bluffs along Devil's Lake.
+**Story** (39 words): Devil's Lake State Park is a state park located in the Baraboo Range in eastern Sauk County, Wisconsin, United States. Encompassing 9,217 acres, it is the largest state park in Wisconsin and features 500-foot-high quartzite bluffs along Devil's Lake.
 
-**Why it matters** (32 words): The Baraboo Hills surrounding Devil's Lake are home to one of the largest contiguous hardwood forests in the Midwest. The Southern portion of the Baraboo Hills is declared a National Natural Landmark.
-
-## Governor Dodge State Park (`wigovernordodge`)
-
-**Story** (41 words): Governor Dodge State Park covers 5,270 acres in Wisconsin, USA, outside Dodgeville in Iowa County. Named after Henry Dodge, the park contains geologic features indicative of the Driftless Area. It features oak and hickory forest, sandstone bluff outcroppings, and Stephen's Falls.
-
-**Why it matters** (31 words): The park contains geologic features indicative of the Driftless Area and provides habitat for a large variety of fauna, such as white-tailed deer, beaver, and more than 150 species of birds.
-
-## Governor Thompson State Park (`wigovernorthompson`)
-
-**Story** (48 words): Governor Thompson State Park is a 2,800-acre state park in Wisconsin, United States, located northwest of Crivitz. The park contains miles of shoreline on the Caldron Falls Reservoir and two kettles, Woods Lake and Huber Lake. It features hiking trails, campgrounds, a swimming beach, and a boat landing.
-
-**Why it matters** (28 words): Adjacent lands are part of the Peshtigo River State Forest. The park was created in the centennial year of the Wisconsin state park system and opened in 2005.
-
-## Hartman Creek State Park (`wihartmancreek`)
-
-**Story** (26 words): Hartman Creek State Park is a 1,417-acre Wisconsin state park near Waupaca. It contains several small lakes and features trails for hiking, biking, and horseback riding.
-
-**Why it matters** (18 words): The park includes a section of the Ice Age National Scenic Trail, which connects it to other areas.
+**Why it matters** (26 words): The lake is surrounded by a mixed conifer-deciduous forest, and the Baraboo Hills are home to one of the largest contiguous hardwood forests in the Midwest.
 

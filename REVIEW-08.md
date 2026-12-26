@@ -1,5 +1,11 @@
 # REVIEW-08.md
 
+## Castlewood Canyon State Park (`cocastlewoodcanyon`)
+
+**Story** (37 words): Castlewood Canyon State Park is a Colorado state park near Franktown, encompassing 2,136 acres within the northernmost extension of the Black Forest. It contains the remains of the historic Castlewood Canyon Dam and the Cherry Creek Bridge.
+
+**Why it matters** (25 words): The park is on the edge of the Palmer Divide, where more moisture falls to water the Black Forest and support a nature preservation area.
+
 ## Chatfield State Park (`cochatfield`)
 
 **Story** (41 words): Chatfield State Park is located in Douglas and Jefferson counties of Colorado, United States. The park centers on Chatfield Reservoir, which has a 1,423 acre surface area lake. Over three hundred bird species and a variety of mammals roam the park.
@@ -83,10 +89,4 @@
 **Story** (32 words): Spinney Mountain State Park is a Colorado state park in Park County, United States, centering on the Spinney Mountain Reservoir built in 1981. The park takes its name from nearby Spinney Mountain.
 
 **Why it matters** (25 words): The reservoir provides the majority of the water supply for the City of Aurora, Colorado, and offers great fishing for rainbow trout and northern pike.
-
-## State Forest State Park (`costateforest`)
-
-**Story** (34 words): State Forest State Park is located in Jackson and Larimer counties in Colorado, USA. Established in 1970 in the Medicine Bow Range, the 70,838-acre park features wildlife such as moose, elk, and bighorn sheep.
-
-**Why it matters** (18 words): North Park is considered the moose viewing capital of Colorado, with over 600 moose to be observed year-round.
 

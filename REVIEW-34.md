@@ -1,5 +1,11 @@
 # REVIEW-34.md
 
+## Castlewood State Park (`mocastlewood`)
+
+**Story** (47 words): Castlewood State Park is a public recreation area and Missouri state park occupying 1,818 acres that straddles the Meramec River in St. Louis County, Missouri. Established in 1974, the park offers fishing, boating, and more than 26 miles of trails for hiking, mountain biking, and equestrian use.
+
+**Why it matters** (23 words): The park acreage on the south side of the river is accessed from Lone Elk County Park and includes the World Bird Sanctuary.
+
 ## Clarence Cannon National Wildlife Refuge (`moclarencecannon`)
 
 **Story** (28 words): Clarence Cannon National Wildlife Refuge is located in the floodplain of the Mississippi River, adjacent to Pool No. 25 in Pike County, Missouri. The area covers 3,750 acres.
@@ -83,10 +89,4 @@
 **Story** (47 words): Hawn State Park is a public recreation area located in Missouri, USA, covering nearly 5,000 acres. The park's first 1500 acres were willed to the state in 1952 by Helen Coffer Hawn. It includes three state-designated natural areas: Pickle Creek, LaMotte Sandstone Barrens, and Botkins Pine Woods.
 
 **Why it matters** (35 words): The nearly 5,000 acres of the state park include three state-designated natural areas: Pickle Creek, LaMotte Sandstone Barrens, and Botkins Pine Woods. Its trail system intersects the River aux Vases and its tributary Pickle Creek.
-
-## Johnson's Shut-Ins State Park (`mojohnsonsshutins`)
-
-**Story** (35 words): Johnson's Shut-Ins State Park covers 9,432 acres on the East Fork Black River in Reynolds County, Missouri. The state park features shut-ins where the river cascades over smooth-worn igneous rock, creating a natural water park.
-
-**Why it matters** (32 words): The park is jointly administered with adjoining Taum Sauk Mountain State Park. Together, the two parks cover more than sixteen thousand acres in the St. Francois Mountains region of the Missouri Ozarks.
 

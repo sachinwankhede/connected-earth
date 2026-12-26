@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text regarding the location, history, and birding trail status of Chickasaw State Park.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Chickasaw State Park is a state park located in Alabama, USA, covering 520 acres in Marengo County. Developed in the 1930s by the Civilian Conservation Corps, it is a stop on the Alabama Black Belt Birding Trail.",
+ "matters": "It is a stop on the Alabama Black Belt Birding Trail and provides habitats for species such as the Northern Cardinal and Red-bellied Woodpecker.",
+ "id": "alchickasaw",
+ "name": "Chickasaw State Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1292,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 1338,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1292
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-26T00:59:16+00:00"
+}

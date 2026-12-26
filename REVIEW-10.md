@@ -1,5 +1,11 @@
 # REVIEW-10.md
 
+## Kent Falls State Park (`ctkentfalls`)
+
+**Story** (43 words): Kent Falls State Park is located in the town of Kent, Connecticut, within the Litchfield Hills region of the southern Berkshires. Established as a state park in 1919, it is home to a series of waterfalls on Falls Brook that drop 250 feet.
+
+**Why it matters** (21 words): The park features a tributary of the Housatonic River and encompasses 200 acres of land given by philanthropist Alain C. White.
+
 ## Kettletown State Park (`ctkettletown`)
 
 **Story** (34 words): Kettletown State Park is a public recreation area on the eastern shore of the Housatonic River's Lake Zoar in the towns of Oxford and Southbury, Connecticut. Park activities include camping, hiking, picnicking, and fishing.
@@ -83,10 +89,4 @@
 **Story** (33 words): Brandywine Creek State Park is a public recreation area located in Delaware, USA, along the Brandywine Creek. Established in 1965, it contains nature preserves like Tulip Tree Woods, Freshwater Marsh, and Flint Woods.
 
 **Why it matters** (25 words): The park's forests are part of the Northeastern coastal forests ecoregion. Flint Woods is home to species of rare song birds and an old-growth forest.
-
-## Cape Henlopen State Park (`decapehenlopen`)
-
-**Story** (39 words): Cape Henlopen State Park covers 5,450 acres on Cape Henlopen in Sussex County, Delaware, United States. William Penn made the beaches one of the first public lands in 1682. The park is home to endangered shorebirds and horseshoe crabs.
-
-**Why it matters** (26 words): The park is a stop on Delaware's Coastal Heritage Greenway and serves as the eastern terminus of the American Discovery Trail, connecting it to other regions.
 

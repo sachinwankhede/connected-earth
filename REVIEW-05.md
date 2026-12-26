@@ -1,5 +1,11 @@
 # REVIEW-05.md
 
+## Kartchner Caverns State Park (`azkartchnercaverns`)
+
+**Story** (34 words): Kartchner Caverns State Park in Arizona, United States, features a show cave with passages filled with spectacular speleothems growing for 50,000 years or longer. Discovered in 1974, the caverns are carved out of limestone.
+
+**Why it matters** (18 words): The Big Room serves as a nursery roost for cave bats during the summer months, protecting these animals.
+
 ## Lake Havasu State Park (`azlakehavasu`)
 
 **Story** (32 words): Lake Havasu State Park is a public recreation area located on Lake Havasu in Mohave County, Arizona, United States. The state park provides outdoor recreation opportunities such as camping, boating, and fishing.
@@ -83,10 +89,4 @@
 **Story** (34 words): Tubac Presidio State Historic Park is located in Tubac, Arizona, United States. It preserves the ruins of the Presidio San Ignacio de Tubac and is the first park in the Arizona state park system.
 
 **Why it matters** (27 words): The park presents a timeline of European settlement in this Southern Arizona town and contains an underground archeology exhibit displaying the excavated foundations of the Tubac Presidio.
-
-## Verde River Greenway State Natural Area (`azverderivergreenw`)
-
-**Story** (44 words): Verde River Greenway State Natural Area encompasses 480 acres in Arizona, USA. It is part of the Arizona State Parks system and protects a critical reach of the Verde River and its associated riparian zone between Clarkdale and the Bridgeport State Route 89A Bridge.
-
-**Why it matters** (23 words): The area protects a vital river stretch and its associated riparian zone identified by the state of Arizona as a critical natural resource.
 

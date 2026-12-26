@@ -1,5 +1,11 @@
 # REVIEW-20.md
 
+## Delabar State Park (`ildelabar`)
+
+**Story** (36 words): Delabar State Park is an Illinois state park on 89 acres in Henderson County, United States. Opened in 1960, the park was named after two brothers, Roy and Jack Delabar, who donated the site in 1959.
+
+**Why it matters** (17 words): The site was donated by two brothers, Roy and Jack Delabar, in 1959 to establish the park.
+
 ## Edward R. Madigan State Fish and Wildlife Area (`iledwardrmadigan`)
 
 **Story** (49 words): The Edward R. Madigan State Fish and Wildlife Area is a 974-acre conservation area located in the U.S. state of Illinois, south of Lincoln. Founded in 1971 as Railsplitter State Park, it was renamed in 1995. A herd of 100 to 150 deer graze the trees and brush here.
@@ -83,10 +89,4 @@
 **Story** (44 words): Siloam Springs State Park is an Illinois state park on 3,323 acres in Adams and Brown counties, Illinois, United States. It features flatlands, forested gullies, steep wooded valleys, ridge tops, and scenic crests, and is home to deer, wild turkeys, squirrels, rabbits, and raccoons.
 
 **Why it matters** (26 words): The park provides a natural home for several species native to Illinois and contains deciduous woodlands consisting of white oak, red oak, and shagbark hickory timber.
-
-## Silver Springs State Fish and Wildlife Area (`ilsilversprings`)
-
-**Story** (48 words): Silver Springs State Fish and Wildlife Area is an Illinois state park on 1,350 acres in Kendall County, Illinois, United States. Established in the late 1960s, the park is named for the natural spring within its boundaries and features four distinct bodies of water including the Fox River.
-
-**Why it matters** (23 words): The park includes areas of native prairie restoration and deciduous forests and wetlands that are populated with species of mammals, birds, and insects.
 

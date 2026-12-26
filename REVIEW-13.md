@@ -1,5 +1,11 @@
 # REVIEW-13.md
 
+## Myakka River State Park (`flmyakkariver`)
+
+**Story** (48 words): Myakka River State Park is one of the state's largest and oldest parks, located in Florida, USA. It consists of 37,000 acres and is named after the Myakka River, Florida's first Wild and Scenic River. The park is noted for its wildlife, including rare birds and American alligators.
+
+**Why it matters** (34 words): The park is in the southeastern conifer forests ecoregion and features diverse plant communities, wetlands, marshes, and floodplains. It supports a wide variety of native flora and fauna, including fish, amphibians, reptiles, and mammals.
+
 ## St. Marks River Preserve State Park (`flstmarksriverpres`)
 
 **Story** (27 words): St. Marks River Preserve State Park is located in Florida, USA. It features lakes and wetlands. Species found there include the black bear, wild turkey, and raccoon.
@@ -83,10 +89,4 @@
 **Story** (48 words): George L. Smith State Park is a 1,634-acre Georgia state park located in Emanuel County. Its location on a 412-acre mill pond dotted with many cypress trees makes it a destination for anglers and canoeists. Rare birds in residence include the great blue heron and the white ibis.
 
 **Why it matters** (27 words): The park includes nature trails that pass through a bird sanctuary and a tortoise habitat, and features educational materials on the 15 Mile Creek watershed and estuary.
-
-## Georgia Veterans State Park (`gageorgiaveterans`)
-
-**Story** (43 words): Georgia Veterans State Park is located in Georgia, USA, on Lake Blackshear in Crisp County, west of Cordele. Established on December 4, 1946, as a memorial to U.S. Veterans, the 1,308-acre park features a museum with aircraft, vehicles, weapons, uniforms, and other memorabilia.
-
-**Why it matters** (20 words): The park provides a campground and nature trail, and the fish in Lake Blackshear include bass, crappie, catfish, and bream.
 

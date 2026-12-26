@@ -1,5 +1,11 @@
 # REVIEW-07.md
 
+## Montaña de Oro State Park (`camontaadeoro`)
+
+**Story** (34 words): Montaña de Oro State Park is located in California, USA, in Central Coastal California. It consists of 8,000 acres of cliffs, shoreline, sandy beaches, dunes, coastal plains, streams, canyons, and hills, including Valencia Peak.
+
+**Why it matters** (20 words): The park features marine protected areas offshore from the Morro Bay area that help conserve ocean wildlife and marine ecosystems.
+
 ## Mount Diablo State Park (`camountdiablo`)
 
 **Story** (27 words): Mount Diablo State Park is located in California, USA, within the eastern San Francisco Bay Area. The forest covers about 20,000 acres around an isolated upthrust peak.
@@ -38,9 +44,9 @@
 
 ## Red Rock Canyon State Park (`caredrockcanyon`)
 
-**Story** (37 words): Red Rock Canyon State Park is a state park in the U.S. state of California featuring scenic desert cliffs, buttes, and spectacular rock formations formed 3 million years ago. Three overlapping desert ecosystems provide for the wildlife.
+**Story** (39 words): Red Rock Canyon State Park is a state park located in California, USA, along State Highway 14 in Kern County. Formed 3 million years ago, the park features scenic desert cliffs, buttes, and spectacular rock formations with vivid colors.
 
-**Why it matters** (19 words): The park protects significant paleontology sites and the remains of 1890s-era mining operations. It also includes two natural preserves.
+**Why it matters** (30 words): Three overlapping desert ecosystems provide for the wildlife here, which includes eagles, falcons, roadrunners, hawks, coyotes, kit foxes, bobcats, lizards, mice, and squirrels. The park also protects significant paleontology sites.
 
 ## Silver Strand State Beach (`casilverstrandstat`)
 
@@ -83,10 +89,4 @@
 **Story** (30 words): Barr Lake State Park covers 2,715 acres in Colorado, USA, and was established in 1977. Numerous bald eagles spend the winter at the park and one pair nests every year.
 
 **Why it matters** (26 words): Over 350 bird species have been observed at the park, which is popular with birders and features a southern half that serves as a wildlife refuge.
-
-## Castlewood Canyon State Park (`cocastlewoodcanyon`)
-
-**Story** (37 words): Castlewood Canyon State Park is a Colorado state park near Franktown, encompassing 2,136 acres within the northernmost extension of the Black Forest. It contains the remains of the historic Castlewood Canyon Dam and the Cherry Creek Bridge.
-
-**Why it matters** (25 words): The park is on the edge of the Palmer Divide, where more moisture falls to water the Black Forest and support a nature preservation area.
 

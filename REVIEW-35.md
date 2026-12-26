@@ -1,5 +1,11 @@
 # REVIEW-35.md
 
+## Johnson's Shut-Ins State Park (`mojohnsonsshutins`)
+
+**Story** (35 words): Johnson's Shut-Ins State Park covers 9,432 acres on the East Fork Black River in Reynolds County, Missouri. The state park features shut-ins where the river cascades over smooth-worn igneous rock, creating a natural water park.
+
+**Why it matters** (32 words): The park is jointly administered with adjoining Taum Sauk Mountain State Park. Together, the two parks cover more than sixteen thousand acres in the St. Francois Mountains region of the Missouri Ozarks.
+
 ## Knob Noster State Park (`moknobnoster`)
 
 **Story** (35 words): Pin Oak Slough Natural Area is a 4-acre section in Knob Noster State Park in the United States. It is a wet-mesic forest and shrub swamp located in a former oxbow slough of Clearfork Creek.
@@ -83,10 +89,4 @@
 **Story** (37 words): Pomme de Terre State Park is a public recreation area located on Pomme de Terre Lake in Hickory County in Missouri, USA. It consists of 734.44 acres and features a marina, campgrounds, swimming beaches, and hiking trails.
 
 **Why it matters** (25 words): The park is located in Missouri, USA and is part of a state parks system that includes thousands of campsites, cabins, and miles of trails.
-
-## Prairie State Park (`moprairie`)
-
-**Story** (37 words): Prairie State Park is located in Barton County, Missouri, encompassing nearly 4,000 acres of grasslands and woodlands. Captive wild bison and elk roam the park, with the bison herd containing about 100 individuals as of spring 2021.
-
-**Why it matters** (32 words): The state park preserves much of the few remaining acres of tallgrass prairie in the state. It is in the central forest-grasslands transition ecoregion of the temperate grasslands, savannas and shrublands biome.
 

@@ -1,5 +1,17 @@
 # REVIEW-51.md
 
+## Stonelick State Park (`ohstonelick`)
+
+**Story** (42 words): Stonelick State Park is located in Wayne Township, Clermont County, Ohio, United States. The state park covers 1,058 acres of land and 200 acres of water. The land for the park was acquired in 1948, and a dam was completed in 1950.
+
+**Why it matters** (24 words): The lake was dredged in the 1990s to restore the contamination levels of the lake to those that are safe for wildlife and swimming.
+
+## Sycamore State Park (`ohsycamore`)
+
+**Story** (46 words): Sycamore State Park is a 2,384-acre protected woodlands and public recreation park located in Ohio, United States. Dedicated as a state park in November 1979, it holds a ceremonial mound built by the Adena Native Americans who resided in Ohio around 800 B.C. to 700 A.D.
+
+**Why it matters** (28 words): The park is situated along Wolf Creek, which is a tributary of the Miami River in Montgomery County, Ohio, and it features fertile soil that attracted early settlers.
+
 ## West Branch State Park (`ohwestbranch`)
 
 **Story** (32 words): West Branch State Park is located in Ohio, USA, east of Ravenna on the west branch of the Mahoning River. The public recreation area opened in 1966 and encompasses land and water.
@@ -42,6 +54,12 @@
 
 **Why it matters** (26 words): The park offers recreational activities and is one of 22 state parks implementing entrance fees to help fund a backlog of deferred maintenance and park improvements.
 
+## Gloss Mountain State Park (`okglassmountains`)
+
+**Story** (29 words): Gloss Mountain State Park is located in Oklahoma, USA, in Major County near Fairview. Established across 640 acres, it features land geography, geological formations, Selenite gypsum, scenery, and wildlife.
+
+**Why it matters** (13 words): Points of interest include land geography, geological formations, Selenite gypsum, scenery and wildlife.
+
 ## Great Salt Plains State Park (`okgreatsaltplains`)
 
 **Story** (41 words): Great Salt Plains State Park is an 840-acre Oklahoma state park located in Alfalfa County, Oklahoma. The Great Salt Plains cover an area of 11,000 acres and are covered with a layer of salt deposited long ago by an inland sea.
@@ -71,22 +89,4 @@
 **Story** (38 words): Lake Murray State Resort Park is located in Oklahoma, USA. It is home to various plants and animals such as the Virginian Juniper, Blackjack oak, Post Oak, Eastern Persimmon, White-tailed deer, Fox squirrel, North American beaver, and Raccoon.
 
 **Why it matters** (25 words): The area supports diverse species including the Carolina Chickadee, Northern Cardinal, Tufted Titmouse, American Crow, Turkey vulture, Striped skunk, Nine-banded armadillo, and Convergent lady beetle.
-
-## Lake Thunderbird State Park (`oklakethunderbird`)
-
-**Story** (35 words): Lake Thunderbird State Park is an Oklahoma state park located in Cleveland County, Oklahoma. It is a 1,874-acre park providing recreational access to Lake Thunderbird. The area offers a variety of water-based and land-based activities.
-
-**Why it matters** (20 words): The park falls within the bald eagle winter migration corridor, where bald eagles are present roughly from December through February.
-
-## Little Sahara State Park (`oklittlesahara`)
-
-**Story** (47 words): Little Sahara State Park is located in northwest Oklahoma, south of Waynoka. Also called Waynoka Dunes, it was founded in the early 1950s and offers over 1,600 acres of rideable sand dunes. The vast dunes formed over time from terrace deposits, which are remnants of prehistoric times.
-
-**Why it matters** (15 words): The dunes formed from terrace deposits when the Cimarron River flowed over the entire area.
-
-## McGee Creek State Park (`okmcgeecreek`)
-
-**Story** (34 words): McGee Creek State Park is a state park in southern Oklahoma on the south side of McGee Creek Reservoir. The park is approximately 2,600 acres and features bear and deer among the animals present.
-
-**Why it matters** (25 words): McGee Creek Natural Scenic Recreation Area is connected to McGee Creek State Park, and both are a part of the McGee Creek Wildlife Management Area.
 

@@ -1,5 +1,11 @@
 # REVIEW-36.md
 
+## Prairie State Park (`moprairie`)
+
+**Story** (37 words): Prairie State Park is located in Barton County, Missouri, encompassing nearly 4,000 acres of grasslands and woodlands. Captive wild bison and elk roam the park, with the bison herd containing about 100 individuals as of spring 2021.
+
+**Why it matters** (32 words): The state park preserves much of the few remaining acres of tallgrass prairie in the state. It is in the central forest-grasslands transition ecoregion of the temperate grasslands, savannas and shrublands biome.
+
 ## Roaring River State Park (`moroaringriver`)
 
 **Story** (36 words): Roaring River State Park is a public recreation area covering 4,294 acres in Barry County, Missouri. The original park was acquired in 1923 after Thomas Mark "Doc" Sayman purchased and turned over land to the state.
@@ -54,6 +60,12 @@
 
 **Why it matters** (30 words): The primary purpose of the refuge is to provide nesting, resting, and feeding areas for waterfowl, primarily ducks, and it is still considered a primary wintering area for Canada geese.
 
+## Table Rock State Park (`motablerock`)
+
+**Story** (51 words): Table Rock State Park is a public recreation area in the U.S. state of Missouri consisting of 356 acres located in Taney County and Stone County on Table Rock Lake along the southern side of the city of Branson. Its facilities include a marina, campgrounds, and trails for hiking and bicycling.
+
+**Why it matters** (20 words): The public recreation area provides a habitat for various species including the Carolina Chickadee, White-tailed deer, and Eastern gray squirrel.
+
 ## Thousand Hills State Park (`mothousandhills`)
 
 **Story** (31 words): Thousand Hills State Park is a public recreation area covering over 3,000 acres in Missouri, USA. The state park features Native American petroglyphs and a lake with fishing, swimming and boating.
@@ -77,16 +89,4 @@
 **Story** (39 words): Washington State Park covers 2,157 acres in Washington County in the central eastern part of Missouri, on the eastern edge of the Ozarks. It is noted for its Native American rock carvings and finely crafted stonework from the 1930s.
 
 **Why it matters** (29 words): The park preserves petroglyphs believed to have been made around 1000 to 1600 CE by prehistoric Native Americans, making up almost 75 percent of the known petroglyphs in Missouri.
-
-## Weston Bend State Park (`mowestonbend`)
-
-**Story** (44 words): Weston Bend State Park is a public recreation area covering 1,133 acres on the east bank of the Missouri River in Platte County, Missouri. The topography of the entire park is hilly and forested, featuring scenic river views, trails, picnicking facilities, and a campground.
-
-**Why it matters** (29 words): The park preserves a portion of the Missouri River landscape where historical tobacco farming once took place, leaving behind a surviving tobacco barn that is now an enclosed shelter.
-
-## Clarkco State Park (`msclarkco`)
-
-**Story** (23 words): Clarkco State Park is a public recreation area in Mississippi, USA. It is located off Mississippi Highway 145, five miles north of Quitman.
-
-**Why it matters** (13 words): The state park features a sixty-five-acre lake that offers boating, waterskiing, and fishing.
 

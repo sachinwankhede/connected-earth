@@ -1,5 +1,11 @@
 # REVIEW-25.md
 
+## Fontainebleau State Park (`lafontainebleausta`)
+
+**Story** (52 words): Fontainebleau State Park is located in St. Tammany Parish, Louisiana, on the north shore of Lake Pontchartrain. The park is 2,800 acres in size and was once the site of a sugar cane plantation and brickyard. It has a multitude of habitats for birds and is surrounded on three sides by water.
+
+**Why it matters** (27 words): The park was added to the National Register of Historic Places in 1999. The visitor center highlights the history of the land owned by Bernard de Marigny.
+
 ## Lake Bistineau State Park (`lalakebistineau`)
 
 **Story** (38 words): Lake Bistineau State Park is located in Doyline in Webster Parish, in the U.S. state of Louisiana. Opened in 1938, it is one of twenty-two state parks in Louisiana. The park offers over 10 miles of hiking trails.
@@ -83,10 +89,4 @@
 **Story** (24 words): Acushnet Cedar Swamp State Reservation is located in Massachusetts, USA. It features species such as pitch pine, white oak, american holly, and orange balsam.
 
 **Why it matters** (18 words): Recorded species within the area include pitch pine, white oak, bittersweet, american holly, orange balsam, and cape gooseberry.
-
-## Blackstone River and Canal Heritage State Park (`mablackstonerivera`)
-
-**Story** (39 words): The Blackstone River and Canal Heritage State Park is located in Massachusetts, USA, and covers 1,000 acres. The state park recalls the role of canals in transporting goods and features trails used by the Nipmuc people of central Massachusetts.
-
-**Why it matters** (29 words): The park is the midpoint of the Blackstone River Valley National Heritage Corridor of the National Park System, in the region where the industrial revolution was born in America.
 

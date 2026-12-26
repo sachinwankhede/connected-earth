@@ -1,5 +1,11 @@
 # REVIEW-06.md
 
+## Verde River Greenway State Natural Area (`azverderivergreenw`)
+
+**Story** (44 words): Verde River Greenway State Natural Area encompasses 480 acres in Arizona, USA. It is part of the Arizona State Parks system and protects a critical reach of the Verde River and its associated riparian zone between Clarkdale and the Bridgeport State Route 89A Bridge.
+
+**Why it matters** (23 words): The area protects a vital river stretch and its associated riparian zone identified by the state of Arizona as a critical natural resource.
+
 ## Woodcutter's Canyon Linear Park (`azwoodcutterscanyo`)
 
 **Story** (11 words): Woodcutter's Canyon Linear Park is a forest located in Arizona, USA.
@@ -83,10 +89,4 @@
 **Story** (39 words): Mendocino Headlands State Park is located in California, USA, and began operation in 1974. It consists of undeveloped seaside bluffs, islets, two beaches, and the Big River Unit. The park features rocky bluffs overlooking the Pacific Ocean surrounding Mendocino.
 
 **Why it matters** (33 words): The park includes the longest undeveloped estuary in Northern California and wetlands. The hiking path on the north bank of the river leads from the Big River Unit to Mendocino Woodlands State Park.
-
-## Montaña de Oro State Park (`camontaadeoro`)
-
-**Story** (34 words): Montaña de Oro State Park is located in California, USA, in Central Coastal California. It consists of 8,000 acres of cliffs, shoreline, sandy beaches, dunes, coastal plains, streams, canyons, and hills, including Valencia Peak.
-
-**Why it matters** (20 words): The park features marine protected areas offshore from the Morro Bay area that help conserve ocean wildlife and marine ecosystems.
 

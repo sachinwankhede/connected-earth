@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1296 passed, 91 flagged. Read only these; the judge flags or passes and never edits.
+1302 passed, 91 flagged. Read only these; the judge flags or passes and never edits.
 
 ## De Gray State Park (`ardegray`)
 
@@ -574,13 +574,13 @@ Why: The earthworks are preserved for their historic and archaeological signific
 
 ## Natchez Trace State Park (`tnnatcheztrace`)
 
-Problems: The park covers more than 48,000 acres
+Problems: It covers more than 48,000 acres
 
-Judge: The source text states the park is 10,154 acres, contradicting the claim of 48,000 acres. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The source text explicitly states the park is 10,154 acres, contradicting the claim of 48,000 acres. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Natchez Trace State Park is a state park located in western Tennessee, in the United States. The park covers more than 48,000 acres and was built during the New Deal on land bought from residents who could no longer farm due to erosion. It was named for the historic Natchez Trace woodland path.
+Story: Natchez Trace State Park is a state park located in western Tennessee, in the United States. It covers more than 48,000 acres and features woodlands, four lakes, and several wilderness trails. It was named for the historic Natchez Trace woodland path.
 
-Why: The park was named for the historic Natchez Trace woodland path, an important wilderness trail during the late 18th and early 19th centuries.
+Why: The park was built during the New Deal on land bought from residents who could no longer farm due to erosion. It includes habitats supporting species like white-tailed deer, coyotes, and the North American beaver.
 
 ## Pickett (`tnpickett`)
 

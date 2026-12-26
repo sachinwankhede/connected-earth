@@ -1,25 +1,25 @@
 {
  "verdict": "ok",
  "problems": [],
- "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for a children's nature atlas.",
+ "reason": "The texts are accurate based on the provided source material and written in a tone appropriate for children.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Harriman State Park covers 48,556 acres in the U.S. state of New York, in Rockland and Orange counties. It is the state's second largest state park and features 31 lakes, multiple streams, and over 200 miles of trails.",
- "matters": "The park lies within the Northeastern coastal forests ecoregion. It borders several other protected areas, forming contiguous protected forests.",
+ "story": "Harriman State Park covers 48,556 acres in Rockland and Orange counties in the U.S. state of New York. It is the state's second largest state park, featuring 31 lakes, multiple streams, public camping areas, and over 200 miles of trails. Mary Harriman proposed creating the park in 1909.",
+ "matters": "The park lies within the Northeastern coastal forests ecoregion. Its contiguous protected forests connect with nearby protected areas to form a nearly combined expanse of conserved nature.",
  "id": "nyharriman",
  "name": "Harriman State Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 5116,
-  "candidatesTokenCount": 50,
-  "totalTokenCount": 5166,
+  "promptTokenCount": 5140,
+  "candidatesTokenCount": 43,
+  "totalTokenCount": 5183,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 5116
+    "tokenCount": 5140
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-25T08:20:13+00:00"
+ "at": "2026-12-26T01:00:04+00:00"
 }

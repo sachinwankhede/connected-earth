@@ -1,5 +1,17 @@
 # REVIEW-37.md
 
+## Weston Bend State Park (`mowestonbend`)
+
+**Story** (44 words): Weston Bend State Park is a public recreation area covering 1,133 acres on the east bank of the Missouri River in Platte County, Missouri. The topography of the entire park is hilly and forested, featuring scenic river views, trails, picnicking facilities, and a campground.
+
+**Why it matters** (29 words): The park preserves a portion of the Missouri River landscape where historical tobacco farming once took place, leaving behind a surviving tobacco barn that is now an enclosed shelter.
+
+## Clarkco State Park (`msclarkco`)
+
+**Story** (23 words): Clarkco State Park is a public recreation area in Mississippi, USA. It is located off Mississippi Highway 145, five miles north of Quitman.
+
+**Why it matters** (13 words): The state park features a sixty-five-acre lake that offers boating, waterskiing, and fishing.
+
 ## Florewood State Park (`msflorewoodriverpl`)
 
 **Story** (35 words): Florewood State Park, also known as Florewood River Plantation State Park, is a public recreation area in Mississippi, USA. Originating in 1973, it is located off U.S. Highway 82 on the western edge of Greenwood.
@@ -77,16 +89,4 @@
 **Story** (30 words): Paul B. Johnson State Park is a public recreation area located in Mississippi, USA. Situated on rolling hills with southern yellow pines, oaks, and flowering dogwoods, it features Geiger Lake.
 
 **Why it matters** (24 words): The park provides a 225-acre lake stocked with largemouth bass, bluegill, shellcracker, crappie, and channel catfish, and offers various recreational activities and camping facilities.
-
-## Percy Quin State Park (`mspercyquinn`)
-
-**Story** (38 words): Percy Quin State Park is located in Mississippi, USA. Work on the state park began in 1935 as one of the nine original state parks built in Mississippi by the Civilian Conservation Corps, and it surrounds Lake Tangipahoa.
-
-**Why it matters** (14 words): The park surrounds 490-acre Lake Tangipahoa, which is an impoundment of the Tangipahoa River.
-
-## Roosevelt State Park (`msroosevelt`)
-
-**Story** (30 words): Roosevelt State Park is located in Mississippi, USA. Built by the Civilian Conservation Corps in the 1930s, the park surrounds Shadow Lake at the western edge of Bienville National Forest.
-
-**Why it matters** (24 words): The park surrounds 150-acre Shadow Lake at the western edge of Bienville National Forest and features a scenic overlook with views of the forest.
 

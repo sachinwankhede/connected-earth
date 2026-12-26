@@ -1,5 +1,23 @@
 # REVIEW-90.md
 
+## Indio Maiz Biological Reserve (`xnicaragua`)
+
+**Story** (52 words): Indio Maiz Biological Reserve covers about 3,180 square kilometers on the southeastern corner of Nicaragua bordering the San Juan River and Costa Rica. It is one of the largest protected lowland forest systems in Central America and is rich in biodiversity, providing a home for jaguars, Baird's tapirs, and great green macaws.
+
+**Why it matters** (29 words): It is a key component in the proposed Mesoamerican Biological Corridor and serves as an important population stronghold for endangered species like the great green macaw and the jaguar.
+
+## Cross River National Park (`xnigeria`)
+
+**Story** (43 words): Cross River National Park is a national park in Nigeria with an area of about 4,000 square kilometres. It features primary moist tropical rainforests and mangrove swamps, and borders Korup National Park in Cameroon. Rare animals like common chimpanzees and drills live here.
+
+**Why it matters** (29 words): The park is a biodiversity hotspot and part of the Guinean Forests of West Africa. It is one of the two parts of Nigeria where Xavier's greenbul is found.
+
+## Mount Paektu (`xnkorea`)
+
+**Story** (44 words): Mount Paektu is an active stratovolcano on the Chinese–North Korean border, standing at 2,744 meters tall. It features a caldera containing Heaven Lake, which serves as the source for several rivers. The mountain holds deep cultural significance as an ancestral homeland and national symbol.
+
+**Why it matters** (26 words): The mountain is part of the Changbai Mountains range and provides a vital habitat for species such as the Siberian tiger, wild boar, and brown bear.
+
 ## Ras al Jinz Turtle Reserve and Arabian Sea coast (`xoman`)
 
 **Story** (52 words): Ras Al Jinz Turtle Reserve is located in Oman on the easternmost peninsula. Designated as a nature reserve on 23 April 1996, it hosts one of the most important populations of green turtles in the Indian Ocean. Throughout the year, these turtles haul their weight from the sea to lay their eggs.
@@ -17,6 +35,12 @@
 **Story** (38 words): The Judean Desert and Wadi Qelt stretch across the West Bank and Israel, descending from the Judean Mountains to the Dead Sea. This dry desert and valley region features deep ravines, perennial springs, and a well-preserved natural environment.
 
 **Why it matters** (37 words): The desert and wadi support a unique variety of flora and fauna, including rock hyraxes and Nubian ibex living on the cliffs. It is also recognized as an Important Bird Area for its populations of wild birds.
+
+## Defensores del Chaco National Park (`xparaguay`)
+
+**Story** (39 words): Defensores del Chaco National Park is the largest protected area in Paraguay, covering an area of 720.000 ha. Created on 6 August 1975, the park covers a vast plain with low forests, thorn bushes, and various species of cactus.
+
+**Why it matters** (31 words): The park is an excellent area for large mammals such as the jaguar, puma, Chacoan peccary, and South American tapir, and includes Cerro León, a unique geological formation in the Chaco.
 
 ## Varirata National Park and the Owen Stanley foothills (`xpng`)
 
@@ -65,28 +89,4 @@
 **Story** (34 words): Đerdap National Park stretches along the right bank of the Danube River in Serbia. Established in 1974, the forest park spans 63,786.5 hectares and features the long Đerdap gorge, mountainous terrain, caves, and springs.
 
 **Why it matters** (26 words): The heavily forested area is rich in animal life and provides a protected habitat for diverse plant species and rare wildlife such as the Eurasian lynx.
-
-## Gola Rainforest National Park (`xsierra`)
-
-**Story** (31 words): Gola Rainforest National Park protects Sierra Leone's largest tract of rainforest, covering 71,070 ha in the east of the country. It is home to western chimpanzees, pygmy hippopotamuses, and forest elephants.
-
-**Why it matters** (32 words): The park forms part of the Upper Guinea Forest, a biodiversity hotspot that stretches from Guinea to Togo. It is designated as a World Heritage Site as part of the Gola-Tiwai complex.
-
-## Sirmilik National Park (`xsirmiliknational`)
-
-**Story** (39 words): Sirmilik National Park is located in the Qikiqtaaluk Region, Nunavut, Canada. The national park was first established as a bird sanctuary in 1965 and officially became a national park in 2001. In Inuktitut, the name means place of glaciers.
-
-**Why it matters** (36 words): The park serves as an important bird sanctuary and contains polar bears. Its north shore faces Lancaster Sound, which is a polar bear maternity den area and is noted for its high concentrations of marine wildlife.
-
-## Korean Demilitarized Zone (`xskorea`)
-
-**Story** (40 words): The Korean Demilitarized Zone is a strip of land running across the Korean Peninsula in South Korea. It is 250 kilometers long and about 4 kilometers wide. It serves as a border barrier that divides the peninsula roughly in half.
-
-**Why it matters** (22 words): A population of the long-tailed goral exists in the Korean Demilitarized Zone. The long-tailed goral is classified as endangered in South Korea.
-
-## Triglav National Park (`xslovenia`)
-
-**Story** (53 words): Triglav National Park is the only national park in Slovenia, located in the northwestern part of the country. Established in its modern form in 1981, it covers an area of 880 km². Mount Triglav stands almost in the middle of the park, and the area is home to over 700 species of animals.
-
-**Why it matters** (26 words): The park spans two major watersheds, the Sava River watershed and the Soča River watershed. It also protects diverse wildlife, including Alpine chamois and Alpine ibex.
 

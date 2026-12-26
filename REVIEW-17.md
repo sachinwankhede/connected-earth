@@ -1,5 +1,11 @@
 # REVIEW-17.md
 
+## Lacey-Keosauqua State Park (`ialaceykeosauqua`)
+
+**Story** (47 words): Lacey-Keosauqua State Park is a 1,653-acre public recreation area located along the Des Moines River in Van Buren County, Iowa, United States. The land was acquired in 1920 and dedicated as a park the following year. It features a 30-acre lake, historic sites, and nineteen burial mounds.
+
+**Why it matters** (23 words): Part of Shimek State Forest is adjacent to the park. The area includes river bluffs and valleys with hiking trails and natural features.
+
 ## Lake Ahquabi State Park (`ialakeahquabi`)
 
 **Story** (40 words): Lake Ahquabi State Park is located in Warren County, Iowa, United States, and features a 115-acre reservoir. Ahquabi means resting place in the Fox language. The park is six miles south of Indianola and 22 miles south of Des Moines.
@@ -83,10 +89,4 @@
 **Story** (45 words): Viking Lake State Park is a state park located in Montgomery County, Iowa, United States, near the city of Stanton. It covers 1,000 acres and is centered on the eponymous Viking Lake. Animals that live within the park include white-tailed deer, beavers, turkeys, and ducks.
 
 **Why it matters** (28 words): The park is home to a variety of wild plants and animals, and the lake is a popular fishing site that holds bluegill, largemouth bass, and redear sunfish.
-
-## Waubonsie State Park (`iawaubonsie`)
-
-**Story** (38 words): Waubonsie State Park is located in the Loess Hills region of Iowa, United States. The park features deep, steep-sided and very narrow ridge tops and harbors plants like the yucca which are normally found in more arid climates.
-
-**Why it matters** (33 words): The park is located in the unique Loess Hills, a landform found only along the Missouri River in Iowa and Missouri, and is a site on the Lewis and Clark National Historic Trail.
 

@@ -1,5 +1,23 @@
 # REVIEW-61.md
 
+## Arapaho National Wildlife Refuge (`usarapahonationalwildlif`)
+
+**Story** (36 words): Arapaho National Wildlife Refuge is a United States National Wildlife Refuge located in north-central Colorado. Established in 1967, it was created in part to furnish waterfowl with a suitable place to nest and rear their young.
+
+**Why it matters** (27 words): The refuge manages and protects natural resources for future generations and was established to offset losses of nesting habitat in the prairie wetland region of the Midwest.
+
+## Aroostook National Wildlife Refuge (`usaroostooknationalwildl`)
+
+**Story** (52 words): Aroostook National Wildlife Refuge is located in Aroostook County, Maine, on part of the former Loring Air Force Base. Established in 1998, it covers 5,252 acres and features forested upland, meadows, and wetlands. The vegetated tops of Cold War era concrete bunkers now serve as habitat for a variety of wildlife species.
+
+**Why it matters** (35 words): In a region where the landscape is dominated by agricultural crops such as potatoes and broccoli, Aroostook National Wildlife Refuge protects valuable wildlife habitat. The variety of habitat types attracts a diversity of wildlife species.
+
+## Assateague Island National Seashore (`usassateagueislandnation`)
+
+**Story** (48 words): Assateague Island National Seashore is located on the East Coast along the Atlantic Ocean in Maryland and Virginia. It encompasses a 37-mile-long barrier island and 41,346 acres of land and water. The island is shaped by stormy seas and gentle winds along the coast of the Delmarva Peninsula.
+
+**Why it matters** (37 words): Assateague Island is the largest natural barrier island ecosystem in the Middle Atlantic states region that remains predominantly unaffected by human development. The park aims to preserve and protect unique coastal resources and the natural ecosystem conditions.
+
 ## Baca National Wildlife Refuge (`usbacanationalwildlifere`)
 
 **Story** (46 words): The Baca National Wildlife Refuge is a 78,697-acre United States National Wildlife Refuge located in southern Colorado in the San Luis Valley. Authorized in 2000 and established in 2003, it consists of rangeland and riparian wetlands with streams like Crestone Creek inhabited by native fish species.
@@ -71,22 +89,4 @@
 **Story** (44 words): Bosque del Apache National Wildlife Refuge is located in southern New Mexico and was founded in 1939. It is a favorite spot to observe sandhill cranes, which spend the fall and winter in the area. The reserve comprises seasonal wetlands, arid grasslands, and foothills.
 
 **Why it matters** (31 words): It is home to the last known population of the New Mexico meadow jumping mouse along the Rio Grande and hosts rare bird species listed under the U.S. Endangered Species Act.
-
-## Bowdoin National Wildlife Refuge (`usbowdoinnationalwildlif`)
-
-**Story** (39 words): Bowdoin National Wildlife Refuge covers 15,551 acres in the north-central region of Montana. Seasonal floods from spring snow melt created excellent habitat for migratory and nesting waterfowl as well as raptors such as the bald eagle and peregrine falcon.
-
-**Why it matters** (32 words): Lake Bowdoin is on both the Central and Pacific Flyways used by migratory birds and was well known by locals and naturalists as having the largest numbers of migratory birds in Montana.
-
-## Buffalo Gap National Grassland (`usbuffalogapnationalgras`)
-
-**Story** (40 words): Buffalo Gap National Grassland is located primarily in southwestern South Dakota, United States, and is the second largest National Grassland. Its characteristics include mixed prairie and chalky badlands, and it surrounds Badlands National Park and Minuteman Missile National Historic Site.
-
-**Why it matters** (27 words): In the Conata Basin region of the grassland, a federal reintroduction program has established a small but sustainable population of black-footed ferrets, which were previously extirpated mammals.
-
-## Buffalo Lake National Wildlife Refuge (`usbuffalolakenationalwil`)
-
-**Story** (38 words): Buffalo Lake National Wildlife Refuge is a protected area in Randall County in the Texas Panhandle. It covers 7,664 acres of shortgrass prairies, marshes, woodlands, and canyon walls. The area forms a home for migratory and year-round wildlife.
-
-**Why it matters** (22 words): The refuge forms a habitat for black-tailed prairie dogs and burrowing owls. Its shallow lake provides key roosting habitat for migrating birds.
 

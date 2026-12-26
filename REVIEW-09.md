@@ -1,5 +1,11 @@
 # REVIEW-09.md
 
+## State Forest State Park (`costateforest`)
+
+**Story** (34 words): State Forest State Park is located in Jackson and Larimer counties in Colorado, USA. Established in 1970 in the Medicine Bow Range, the 70,838-acre park features wildlife such as moose, elk, and bighorn sheep.
+
+**Why it matters** (18 words): North Park is considered the moose viewing capital of Colorado, with over 600 moose to be observed year-round.
+
 ## Staunton State Park (`costaunton`)
 
 **Story** (41 words): Staunton State Park features dramatic rock outcroppings, several streams and a waterfall in Colorado, USA. Opened on May 18, 2013, the 3,908-acre park was created out of a gift by Frances H. Staunton to be preserved as a natural wilderness-type park.
@@ -83,10 +89,4 @@
 **Story** (37 words): John A. Minetto State Park is a public recreation area encompassing 715 acres in Connecticut, USA. It is managed by the Connecticut Department of Energy and Environmental Protection and offers facilities for picnicking, fishing, and cross-country skiing.
 
 **Why it matters** (28 words): The park is part of a flood control project initiated by the U.S. Army Corps of Engineers following the completion of the Hall Meadow Brook Dam in 1962.
-
-## Kent Falls State Park (`ctkentfalls`)
-
-**Story** (43 words): Kent Falls State Park is located in the town of Kent, Connecticut, within the Litchfield Hills region of the southern Berkshires. Established as a state park in 1919, it is home to a series of waterfalls on Falls Brook that drop 250 feet.
-
-**Why it matters** (21 words): The park features a tributary of the Housatonic River and encompasses 200 acres of land given by philanthropist Alain C. White.
 
