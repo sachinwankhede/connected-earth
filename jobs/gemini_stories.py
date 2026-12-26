@@ -94,7 +94,11 @@ def old_draft(draft_file, place):
         with open(draft_file, encoding='utf-8') as h: d = json.load(h)
     except (OSError, ValueError): return False
     src = [s for s in place.get('sources') or [] if 'wikipedia.org/wiki/' in str(s.get('url')) and s.get('rev')]
-    if d.get('article'): return bool(src) and not any(str(s.get('title')).endswith(': ' + d['article']) for s in src)
+    # a source title may drop the page's "(State)", so the page in the address counts when the title is the start of its name (#2370)
+    def same(s):
+        page = urllib.parse.unquote(str(s.get('url')).split('/wiki/')[-1].split('#')[0]).replace('_', ' '); title = str(s.get('title'))
+        return title.endswith(': ' + d['article']) or (page == d['article'] and page.startswith(title.split(': ', 1)[-1]))
+    if d.get('article'): return bool(src) and not any(same(s) for s in src)
     at = str(d.get('at') or '')[:10]
     return bool(at) and any(str(s.get('at') or '')[:10] >= at for s in src)
 

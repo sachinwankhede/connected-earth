@@ -487,4 +487,15 @@ class LeftOutDraftsAreWrittenAgain(unittest.TestCase):   # #2370
                 self.assertEqual(g.todo(r, o, False, data), [])
 
 
+class ArticleNameWithASuffix(unittest.TestCase):   # #2370
+    def test_the_page_in_the_address_counts_not_only_the_short_title(self):
+        src = [{'title': 'Wikipedia: Pine Park', 'url': 'https://en.wikipedia.org/wiki/Pine_Park_(Ohio)', 'rev': 1, 'at': '2026-12-22'}]
+        with tempfile.TemporaryDirectory() as d:
+            f = os.path.join(d, 'p.json')
+            json.dump({'article': 'Pine Park (Ohio)'}, open(f, 'w'))
+            self.assertFalse(g.old_draft(f, {'sources': src}))
+            json.dump({'article': 'Pine Park (Utah)'}, open(f, 'w'))
+            self.assertTrue(g.old_draft(f, {'sources': src}))
+
+
 if __name__ == '__main__': unittest.main()
