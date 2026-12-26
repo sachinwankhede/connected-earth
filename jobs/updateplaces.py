@@ -21,12 +21,43 @@ def parse(text):
     return items
 
 
-def run(root, items, dry=False):
+def wrong_pages(root, w, items, get):
+    """{id: why} for lines that newly attach a Wikipedia page (a source address or `imgwiki`) that lib/sameplace.py says is not about the place (#2380). Pages already on the place are not re-judged."""
+    import sameplace
+    new = {}
+    for i in items:
+        old = w.places.get(i.get('id')); st = i.get('set')
+        if old is None or not st: continue
+        had = {sameplace.title_of(x.get('url')) for x in old.get('sources') or []} | {old.get('imgwiki')}
+        t = [sameplace.title_of(x.get('url')) for x in st.get('sources') or []] + [st.get('imgwiki')]
+        t = [x for x in t if x and x not in had]
+        if t: new[i['id']] = (dict(old, **st), t)
+    if not new: return {}
+    try: found = sameplace.pages([x for _, t in new.values() for x in t], get)
+    except Exception as ex: return {pid: 'Wikipedia did not answer (%s), so the page is not checked' % ex for pid in new}   # refused, to be run again
+    out = {}
+    for pid, (place, titles) in new.items():
+        o = os.path.join(root, 'data', 'outlines', pid + '.json'); outline = json.load(open(o)) if os.path.exists(o) else None
+        for t in titles:
+            why = sameplace.why_not(place, found[t], outline, asked=t) if t in found else 'Wikipedia did not answer for it'
+            if why: out[pid] = '%s: %s' % (t, why); break
+    return out
+
+
+def _get(url):
+    import fetch
+    return fetch.fetch_json(url, headers={'User-Agent': 'ConnectedEarth/1.0 (https://connected-earth-5ps.pages.dev/; data job)'})
+
+
+def run(root, items, dry=False, get=None):   # get: the web reader for the same-place check; main() passes it, so callers that change no page need none
     w = PL.Places(root)
     before = _used(root) if not dry else set()
+    bad = wrong_pages(root, w, items, get) if get else {}
+    refused = [PL._res('update', 'refused', p, dry, reason='sameplace', errors=[why]) for p, why in bad.items()]
+    items = [i for i in items if not (i.get('set') and i.get('id') in bad)]
     out = [add_evidence(root, w, i['id'], i['evidence'], dry) if i.get('evidence') else drop_picture(root, w, i['id'], dry) if i.get('drop_picture') else w.hold_unsupported(i['id'], dry=dry) if i.get('hold') else w.drop_species(i['id'], i['drop_species'], dry=dry) if 'set' not in i else w.update(i['id'], i['set'], dry=dry, area=i.get('area')) for i in items]
     if not dry and any(r.get('held') or r.get('status') == 'updated' for r in out): _unused_to_pilot(root, before)
-    return out
+    return out + refused
 
 
 def add_evidence(root, w, pid, ev, dry=False):
@@ -70,7 +101,7 @@ def main(argv=None):
     a = ap.parse_args(argv)
     try: items = parse(open(a.file).read() if a.file else a.changes or '')
     except ValueError as ex: print('input error: %s' % ex); return 1
-    res = run('.', items, a.dry)
+    res = run('.', items, a.dry, get=_get)
     if any(r['status'] == 'updated' for r in res):   # a change that leaves a node picture for a concept no place shows takes it away, as a delete does (#1383, #1600)
         import deleteplaces; gone = deleteplaces.drop_orphan_node_pictures('.', a.dry)
         if gone: print(json.dumps({'kind': 'cleanup', 'node_pictures': gone, 'dry': a.dry}))

@@ -41,4 +41,15 @@ class SamePlace(unittest.TestCase):
         self.assertEqual(sp.title_of('https://en.wikipedia.org/wiki/Fisherman%27s#x'), "Fisherman's")
         self.assertEqual(sp.title_of('https://www.gbif.org/'), '')
 
+
+class UpdateRefusesAnotherPlacesArticle(unittest.TestCase):   # #2380
+    def test_only_newly_attached_pages_are_judged(self):
+        import updateplaces as U
+        class W: places = {'p': {'id': 'p', 'name': 'Honey Creek State Park', 'lat': 40.9, 'lon': -92.9, 'sources': []}}
+        get = lambda url: {'query': {'pages': [{'title': 'Honey Creek State Park', 'coordinates': [{'lat': 36.6, 'lon': -94.8}]}]}}
+        items = [{'id': 'p', 'set': {'sources': [{'url': 'https://en.wikipedia.org/wiki/Honey_Creek_State_Park'}]}}]
+        self.assertIn('km away', U.wrong_pages('.', W, items, get)['p'])
+        self.assertEqual(U.wrong_pages('.', W, [{'id': 'p', 'set': {'blurb': 'x'}}], get), {})
+
+
 if __name__ == '__main__': unittest.main()
