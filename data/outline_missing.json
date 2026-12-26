@@ -348,9 +348,9 @@
 "status": "none"
 },
 "whroyalmanas": {
-"attempts": 9,
-"checkedAt": "2026-12-26T00:35:09.645288+00:00",
-"expiresAt": "2027-01-02T00:35:09.645288+00:00",
+"attempts": 10,
+"checkedAt": "2026-12-26T21:19:01.239830+00:00",
+"expiresAt": "2027-01-02T21:19:01.239830+00:00",
 "inputs": {
 "lat": 26.8,
 "lon": 90.9,
@@ -384,9 +384,9 @@
 "status": "none"
 },
 "whuvs": {
-"attempts": 7,
-"checkedAt": "2026-12-23T12:06:30.294170+00:00",
-"expiresAt": "2026-12-28T20:06:30.294170+00:00",
+"attempts": 8,
+"checkedAt": "2026-12-26T21:19:01.239830+00:00",
+"expiresAt": "2027-01-02T21:19:01.239830+00:00",
 "inputs": {
 "lat": 50.3,
 "lon": 92.8,
@@ -444,9 +444,9 @@
 "status": "none"
 },
 "xazer": {
-"attempts": 9,
-"checkedAt": "2026-12-26T00:35:09.645288+00:00",
-"expiresAt": "2027-01-02T00:35:09.645288+00:00",
+"attempts": 10,
+"checkedAt": "2026-12-26T21:19:01.239830+00:00",
+"expiresAt": "2027-01-02T21:19:01.239830+00:00",
 "inputs": {
 "lat": 38.63,
 "lon": 48.71,
@@ -455,22 +455,10 @@
 },
 "status": "none"
 },
-"xbelgium": {
-"attempts": 9,
-"checkedAt": "2026-12-26T00:35:09.645288+00:00",
-"expiresAt": "2027-01-02T00:35:09.645288+00:00",
-"inputs": {
-"lat": 50.5,
-"lon": 6.1,
-"name": "Hautes Fagnes (High Fens)",
-"title": "Hautes Fagnes"
-},
-"status": "none"
-},
 "xbrunei": {
-"attempts": 7,
-"checkedAt": "2026-12-24T20:16:53.702821+00:00",
-"expiresAt": "2026-12-30T04:16:53.702821+00:00",
+"attempts": 8,
+"checkedAt": "2026-12-26T21:19:01.239830+00:00",
+"expiresAt": "2027-01-02T21:19:01.239830+00:00",
 "inputs": {
 "lat": 4.55,
 "lon": 115.15,
@@ -480,9 +468,9 @@
 "status": "none"
 },
 "xburkina": {
-"attempts": 9,
-"checkedAt": "2026-12-26T00:35:09.645288+00:00",
-"expiresAt": "2027-01-02T00:35:09.645288+00:00",
+"attempts": 10,
+"checkedAt": "2026-12-26T21:19:01.239830+00:00",
+"expiresAt": "2027-01-02T21:19:01.239830+00:00",
 "inputs": {
 "lat": 11.9,
 "lon": 2.0,
@@ -515,29 +503,11 @@
 },
 "status": "none"
 },
-"xhaiti": {
-"attempts": 7,
-"checkedAt": "2026-12-24T20:16:53.702821+00:00",
-"expiresAt": "2026-12-30T04:16:53.702821+00:00",
-"inputs": {
-"lat": 18.4,
-"lon": -74.0,
-"name": "Pic Macaya National Park",
-"title": "Pic Macaya National Park"
-},
-"status": "none"
-},
 "xireland": {
-"attempts": 9,
-"checkedAt": "2026-12-26T00:35:09.645288+00:00",
-"expiresAt": "2027-01-02T00:35:09.645288+00:00",
-"inputs": {
-"lat": 53.0,
-"lon": -9.0,
-"name": "The Burren",
-"title": "The Burren"
-},
-"status": "none"
+"attempts": 1,
+"checkedAt": "2026-12-26T21:19:01.239830+00:00",
+"expiresAt": "2026-12-26T23:19:01.239830+00:00",
+"status": "wrong"
 },
 "xisrael": {
 "attempts": 1,
@@ -552,9 +522,9 @@
 "status": "wrong"
 },
 "xmoldova": {
-"attempts": 9,
-"checkedAt": "2026-12-26T00:35:09.645288+00:00",
-"expiresAt": "2027-01-02T00:35:09.645288+00:00",
+"attempts": 10,
+"checkedAt": "2026-12-26T21:19:01.239830+00:00",
+"expiresAt": "2027-01-02T21:19:01.239830+00:00",
 "inputs": {
 "lat": 47.1,
 "lon": 28.4,
@@ -564,16 +534,10 @@
 "status": "none"
 },
 "xmyanmar": {
-"attempts": 6,
-"checkedAt": "2026-12-23T12:06:30.294170+00:00",
-"expiresAt": "2026-12-26T04:06:30.294170+00:00",
-"inputs": {
-"lat": 26.5,
-"lon": 96.5,
-"name": "Hukaung Valley Tiger Reserve",
-"title": "Hukaung Valley Wildlife Sanctuary"
-},
-"status": "none"
+"attempts": 1,
+"checkedAt": "2026-12-26T21:19:01.239830+00:00",
+"expiresAt": "2026-12-26T23:19:01.239830+00:00",
+"status": "wrong"
 },
 "xnewcal": {
 "attempts": 7,
@@ -588,9 +552,9 @@
 "status": "none"
 },
 "xnkorea": {
-"attempts": 9,
-"checkedAt": "2026-12-26T00:35:09.645288+00:00",
-"expiresAt": "2027-01-02T00:35:09.645288+00:00",
+"attempts": 10,
+"checkedAt": "2026-12-26T21:19:01.239830+00:00",
+"expiresAt": "2027-01-02T21:19:01.239830+00:00",
 "inputs": {
 "lat": 41.99,
 "lon": 128.08,
@@ -624,9 +588,9 @@
 "status": "none"
 },
 "xpng": {
-"attempts": 7,
-"checkedAt": "2026-12-24T20:16:53.702821+00:00",
-"expiresAt": "2026-12-30T04:16:53.702821+00:00",
+"attempts": 8,
+"checkedAt": "2026-12-26T21:19:01.239830+00:00",
+"expiresAt": "2027-01-02T21:19:01.239830+00:00",
 "inputs": {
 "lat": -9.45,
 "lon": 147.4,
@@ -648,9 +612,9 @@
 "status": "none"
 },
 "xsierra": {
-"attempts": 9,
-"checkedAt": "2026-12-26T00:35:09.645288+00:00",
-"expiresAt": "2027-01-02T00:35:09.645288+00:00",
+"attempts": 10,
+"checkedAt": "2026-12-26T21:19:01.239830+00:00",
+"expiresAt": "2027-01-02T21:19:01.239830+00:00",
 "inputs": {
 "lat": 7.6,
 "lon": -11.1,
@@ -672,9 +636,9 @@
 "status": "none"
 },
 "xsomalia": {
-"attempts": 7,
-"checkedAt": "2026-12-24T20:16:53.702821+00:00",
-"expiresAt": "2026-12-30T04:16:53.702821+00:00",
+"attempts": 8,
+"checkedAt": "2026-12-26T21:19:01.239830+00:00",
+"expiresAt": "2027-01-02T21:19:01.239830+00:00",
 "inputs": {
 "lat": -1.0,
 "lon": 41.7,
@@ -684,9 +648,9 @@
 "status": "none"
 },
 "xsomaliland": {
-"attempts": 7,
-"checkedAt": "2026-12-24T20:16:53.702821+00:00",
-"expiresAt": "2026-12-30T04:16:53.702821+00:00",
+"attempts": 8,
+"checkedAt": "2026-12-26T21:19:01.239830+00:00",
+"expiresAt": "2027-01-02T21:19:01.239830+00:00",
 "inputs": {
 "lat": 10.75,
 "lon": 47.3,
@@ -744,9 +708,9 @@
 "status": "wrong"
 },
 "xuzb": {
-"attempts": 7,
-"checkedAt": "2026-12-23T12:06:30.294170+00:00",
-"expiresAt": "2026-12-28T20:06:30.294170+00:00",
+"attempts": 8,
+"checkedAt": "2026-12-26T21:19:01.239830+00:00",
+"expiresAt": "2027-01-02T21:19:01.239830+00:00",
 "inputs": {
 "lat": 40.7,
 "lon": 66.6,

@@ -1,0 +1,75 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Forages for fruit and invertebrates in the forest; recorded eating Cupania fruit.",
+"id": "thrush",
+"sp": "g5t3h42t",
+"xh": 0.28
+},
+{
+"desc": "An introduced omnivorous rodent that eats seeds and fruit and is itself prey for cats, hawks and owls.",
+"id": "rat",
+"sp": "gtv6qcsr",
+"xh": 0.64
+},
+{
+"desc": "A nocturnal insectivore that roots in soil and logs for arthropods, worms, snails and small reptiles.",
+"id": "solenodon",
+"sp": "tf7cmbd7",
+"xh": 0.7
+},
+{
+"id": "owl",
+"sp": "82xq64jg",
+"xh": 0.5
+}
+],
+"raw": [
+[
+"rat",
+"hawk"
+],
+[
+"thrush",
+"hawk"
+],
+[
+"rat",
+"owl"
+],
+[
+"rat",
+"cat"
+],
+[
+"solenodon",
+"cat"
+],
+[
+"rat",
+"vulture",
+"s"
+],
+[
+"thrush",
+"decomp",
+"d"
+],
+[
+"rat",
+"decomp",
+"d"
+],
+[
+"solenodon",
+"decomp",
+"d"
+],
+[
+"owl",
+"decomp",
+"d"
+]
+]
+}
