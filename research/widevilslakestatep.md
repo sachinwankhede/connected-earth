@@ -1,6 +1,6 @@
 # Research file: Devil's Lake State Park (widevilslakestatep)
 
-Retrieved 2026-12-25. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-26. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Wisconsin, USA. Coordinates 43.408, -89.7095. Kind: Lakes & wetlands.
@@ -19,12 +19,12 @@ Squawroot (Conopholis americana), Marginal Fern (Dryopteris marginalis), Eastern
 
 ## 4. Wikipedia text
 ### Devils Lake State Park-Iansr
-Source: <https://en.wikipedia.org/wiki/Devils_Lake_State_Park-Iansr> (CC BY-SA), retrieved 2026-12-25.
+Source: <https://en.wikipedia.org/wiki/Devils_Lake_State_Park-Iansr> (CC BY-SA), retrieved 2026-12-26.
 
 (not retrieved)
 
 ### Devil's Lake State Park (Wisconsin)
-Source: <https://en.wikipedia.org/wiki/Devil%27s_Lake_State_Park_%28Wisconsin%29> (CC BY-SA), retrieved 2026-12-25. Revision 1392189912.
+Source: <https://en.wikipedia.org/wiki/Devil%27s_Lake_State_Park_%28Wisconsin%29> (CC BY-SA), retrieved 2026-12-26. Revision 1392189912.
 
 Devil's Lake State Park is a state park located in the Baraboo Range in eastern Sauk County, Wisconsin, United States. It is just south of the city of Baraboo, around 35 mi (56 km) northwest of Madison, and is on the western edge of the last ice-sheet deposited during the Wisconsin glaciation. The state park encompasses 9,217 acres (3,730 ha); it is the largest state park in Wisconsin. The state park is known for its 500-foot-high (150 m) quartzite bluffs along the 360-acre (150 ha) Devil's Lake, which was created by a glacier depositing terminal moraines that plugged the north and south ends of the gap in the bluffs during the last ice age approximately 12,000 years ago. The sand at the bottom of Devil's Lake is thought to be deposited by glaciers.
 There are many quartzite rock formations, such as Balanced Rock and Devil's Doorway, throughout the park. Effigy mounds are also located throughout the park. The park contains approximately eleven miles of the 1,200-mile (1,900 km) Ice Age Trail. It is consistently ranked as the most visited Wisconsin state park. During the fall, the park's brilliant foliage makes it a popular attraction. Parfrey's Glen, Wisconsin's first state natural area, is managed by Devil's Lake State Park and located just east of the park.
@@ -100,7 +100,7 @@ The west side of the park features climbing areas such as "Stettner Rocks", The 
 [...trimmed]
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-25. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-26. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|

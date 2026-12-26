@@ -1,6 +1,6 @@
 # Research file: Grand Gulf State Park (mograndgulf)
 
-Retrieved 2026-12-25. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-26. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Missouri, USA. Coordinates 36.5478, -91.6448. Kind: Forest.
@@ -19,7 +19,7 @@ Allegheny Serviceberry (Amelanchier arborea), Blue haw (Viburnum rufidulum), Bla
 
 ## 4. Wikipedia text
 ### Grand Gulf State Park (Missouri)
-Source: <https://en.wikipedia.org/wiki/Grand_Gulf_State_Park_%28Missouri%29> (CC BY-SA), retrieved 2026-12-25. Revision 1362587568.
+Source: <https://en.wikipedia.org/wiki/Grand_Gulf_State_Park_%28Missouri%29> (CC BY-SA), retrieved 2026-12-26. Revision 1362587568.
 
 Grand Gulf State Park is a state-operated, privately owned and publicly accessible, geologic preserve near Thayer, Missouri, United States, encompassing a forked canyon that is the remnant of an ancient collapsed dolomite cave system. The land that is now the park was acquired by conservationist Leo Drey (1917–2015) before becoming part of the Missouri state parks system. The 322-acre (130 ha) state park has been operated by the Missouri Department of Natural Resources under a lease agreement with the L-A-D Foundation since 1984. Grand Gulf was declared a National Natural Landmark in 1971 as an excellent example of karst topography and underground stream piracy. A 60-acre (24 ha) portion of the park was designated by the state as the Grand Gulf Natural Area in 1986.
 
@@ -30,7 +30,7 @@ The Grand Gulf is nearly 1 mile (1.6 km) long and up to 130 feet (40 m) deep wit
 The park has picnicking facilities and two trails for viewing the gulf. The park's heavy foliage makes fall and winter the best viewing seasons.
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-25. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-26. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|

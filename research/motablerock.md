@@ -1,6 +1,6 @@
 # Research file: Table Rock State Park (motablerock)
 
-Retrieved 2026-12-25. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-26. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Missouri, USA. Coordinates 36.5849, -93.3063. Kind: Forest.
@@ -19,12 +19,12 @@ Button-willow (Cephalanthus occidentalis), Sycamore (Platanus occidentalis), Chi
 
 ## 4. Wikipedia text
 ### Table Rock State Park (Missouri)
-Source: <https://en.wikipedia.org/wiki/Table_Rock_State_Park_%28Missouri%29> (CC BY-SA), retrieved 2026-12-25. Revision 1362676470.
+Source: <https://en.wikipedia.org/wiki/Table_Rock_State_Park_%28Missouri%29> (CC BY-SA), retrieved 2026-12-26. Revision 1362676470.
 
 Table Rock State Park is a public recreation area in the U.S. state of Missouri consisting of 356 acres (144 ha) located in Taney County and Stone County on Table Rock Lake along the southern side of the city of Branson. The state park's facilities include a marina, campgrounds, and trails for hiking and bicycling.
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-25. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-26. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|

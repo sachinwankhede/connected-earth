@@ -1,6 +1,6 @@
 # Research file: Wells State Park (mawells)
 
-Retrieved 2026-12-25. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-26. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Massachusetts, USA. Coordinates 42.1435, -72.0665. Kind: Forest.
@@ -19,7 +19,7 @@ Partridgeberry (Mitchella repens), Eastern hemlock (Tsuga canadensis), Canada Ma
 
 ## 4. Wikipedia text
 ### Wells State Park (Massachusetts)
-Source: <https://en.wikipedia.org/wiki/Wells_State_Park_%28Massachusetts%29> (CC BY-SA), retrieved 2026-12-25. Revision 1384863943.
+Source: <https://en.wikipedia.org/wiki/Wells_State_Park_%28Massachusetts%29> (CC BY-SA), retrieved 2026-12-26. Revision 1384863943.
 
 Wells State Park is a public recreation area located off Route 49 in the town of Sturbridge, Massachusetts. The state park includes frontage on Walker Pond and the  scenic metamorphic rock cliff face of Carpenter Rocks. Terrain is rugged with ledges interspersed between wetlands. Woodlands are of the oak-hickory forest and northern hardwood forest types with groves of eastern white pine. The park is managed by the Massachusetts Department of Conservation and Recreation.
 
@@ -27,7 +27,7 @@ Wells State Park is a public recreation area located off Route 49 in the town of
 The park offers 12 miles (19 km) of trails for hiking, mountain biking, horseback riding, and cross-county skiing. A notable trail leads to the cliffs of Carpenter Rocks, named after John Carpenter, who built and operated a sawmill nearby. Vistas include the eastern section of Walker Pond and surrounding wooded valley. Walker Pond's 104 acres (42 ha) provide opportunities for boating and fishing. A 60-site campground includes a swimming beach for campground users. The park also offers restricted hunting and seasonal interpretive programs.
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-25. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-26. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|

@@ -1,6 +1,6 @@
 # Research file: Village Creek State Park (arvillagecreek)
 
-Retrieved 2026-12-25. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-26. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Arkansas, USA. Coordinates 35.161, -90.708. Kind: Lakes & wetlands.
@@ -19,7 +19,7 @@ Poison Ivy (Toxicodendron radicans), Muscadine Grape (Vitis rotundifolia), Spani
 
 ## 4. Wikipedia text
 ### Village Creek State Park (Arkansas)
-Source: <https://en.wikipedia.org/wiki/Village_Creek_State_Park_%28Arkansas%29> (CC BY-SA), retrieved 2026-12-25. Revision 1370277399.
+Source: <https://en.wikipedia.org/wiki/Village_Creek_State_Park_%28Arkansas%29> (CC BY-SA), retrieved 2026-12-26. Revision 1370277399.
 
 Village Creek State Park is a 6,909-acre (2,796 ha) Arkansas state park in Cross and St. Francis counties, Arkansas in the United States. The park was formed as a result of a study commissioned by the Arkansas General Assembly to form a large park in east Arkansas. Segments of the Old Military Road, later used as the Trail of Tears run through the park, which also features two lakes and 27 holes of golf.
 
@@ -34,7 +34,7 @@ Picnic tables, grills, and bathhouses are available at Lake Austell Day Use Area
 Four other state parks accompany Village Creek State Park atop Crowley's Ridge: Crowley's Ridge State Park, Lake Frierson State Park, Parkin Archeological State Park, and Lake Poinsett State Park are all nearby.
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-25. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-26. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|

@@ -1,6 +1,6 @@
 # Research file: Natural Bridge State Park (vanaturalbridge)
 
-Retrieved 2026-12-25. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-26. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Virginia, USA. Coordinates 37.6325, -79.5386. Kind: Forest.
@@ -19,7 +19,7 @@ Northern White-cedar (Thuja occidentalis), Dutchman's-breeches (Dicentra cuculla
 
 ## 4. Wikipedia text
 ### Natural Bridge (Virginia)
-Source: <https://en.wikipedia.org/wiki/Natural_Bridge_%28Virginia%29> (CC BY-SA), retrieved 2026-12-25. Revision 1391592963.
+Source: <https://en.wikipedia.org/wiki/Natural_Bridge_%28Virginia%29> (CC BY-SA), retrieved 2026-12-26. Revision 1391592963.
 
 Natural Bridge is a geological formation in Rockbridge County, Virginia, United States, comprising a 215-foot-high (66 m) natural arch with a span of 90 feet (27 m). It is situated within a gorge carved from the surrounding mountainous limestone terrain by Cedar Creek, a small tributary of the James River. Consisting of horizontal limestone strata, Natural Bridge is the remains of the roof of a cave or tunnel through which the Cedar Creek once flowed.
 Natural Bridge has been designated a Virginia Historic Landmark and a National Historic Landmark. Since 2016, the bridge and its surroundings have been managed by the Commonwealth of Virginia as Natural Bridge State Park.
@@ -51,7 +51,7 @@ The state park includes several long-standing attractions, including the trail u
 The new state park was designated an "Affiliated Area" by the National Park Service in 2016. The designation does not imply ownership or management by the federal government, though it does allow for their technical and financial assistance.
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-25. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-26. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|

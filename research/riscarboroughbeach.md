@@ -1,6 +1,6 @@
 # Research file: Scarborough Beach (riscarboroughbeach)
 
-Retrieved 2026-12-25. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-26. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 Rhode Island, USA. Coordinates 41.3951, -71.4684. Kind: Forest.
@@ -19,7 +19,7 @@ Rugosa Rose (Rosa rugosa), Orange Balsam (Impatiens capensis), Seaside goldenrod
 
 ## 4. Wikipedia text
 ### Scarborough Beach (Rhode Island)
-Source: <https://en.wikipedia.org/wiki/Scarborough_Beach_%28Rhode_Island%29> (CC BY-SA), retrieved 2026-12-25. Revision 1383142296.
+Source: <https://en.wikipedia.org/wiki/Scarborough_Beach_%28Rhode_Island%29> (CC BY-SA), retrieved 2026-12-26. Revision 1383142296.
 
 Scarborough State Beach is a public recreation area fronting the Atlantic Ocean in the town of Narragansett, Rhode Island. The state park comprises two units located at 870 and 970 Ocean Road. The units offer saltwater bathing, picnicking, observation tower, and boardwalk and are open seasonally. The stone ruins of part of the Windswept Estate mansion also reside by the beach. The State Government purchased the ruins in an effort to preserve them and save them from demolition.
 
@@ -27,7 +27,7 @@ Scarborough State Beach is a public recreation area fronting the Atlantic Ocean 
 The beach was first developed with a pavilion in 1937. The two-unit complex was created with the addition of a southern component when the state purchased 7-acre Lido's Beach in 1981 and 9-acre Olivo's Beach in 1986. Extensive renovations were completed in 1987.
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-25. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-26. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
