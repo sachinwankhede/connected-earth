@@ -1,0 +1,49 @@
+{
+ "about": "Junonia orithya is a nymphalid butterfly with many subspecies occurring from Africa, through South Asia, Southeast Asia, and Australia.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1387351276,
+  "title": "Junonia orithya"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "c": "LC",
+  "q": "Q714571"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Junonia orithya",
+ "name": "Blue pansy",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "zjp2sx7v",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Nymphalidae",
+  "gname": "Junonia orithya Linnaeus, 1758",
+  "key": 5130464,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "order-default"
+ },
+ "wiki": "Junonia orithya"
+}

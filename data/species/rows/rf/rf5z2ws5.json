@@ -1,0 +1,48 @@
+{
+ "about": "Hedychium coccineum is a species of flowering plant in the ginger family Zingiberaceae. It is native to southern China (Guangxi, Tibet, Yunnan), the Himalayas, India and Indochina.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1338465471,
+  "title": "Hedychium coccineum"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Hedychium coccineum",
+ "name": "Hedychium coccineum",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "rf5z2ws5",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Zingiberaceae",
+  "gname": "Hedychium coccineum Buch.-Ham. ex Sm.",
+  "key": 2758716,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Zingiberales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "plant"
+ },
+ "wiki": "Hedychium coccineum"
+}

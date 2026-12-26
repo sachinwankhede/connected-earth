@@ -1,0 +1,48 @@
+{
+ "about": "Acytolepis puspa, the common hedge blue, is a small butterfly found in Cambodia, India, Pakistan, Myanmar, Thailand, Malaysia, Singapur, Yunnan, Taiwan, Sri Lanka, Philippines, Borneo and New Guinea…",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1349226047,
+  "title": "Acytolepis puspa"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Acytolepis puspa",
+ "name": "Acytolepis puspa",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "x3gc7kjc",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Lycaenidae",
+  "gname": "Acytolepis puspa (Horsfield, 1828)",
+  "key": 1924298,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "order-default"
+ },
+ "wiki": "Acytolepis puspa"
+}

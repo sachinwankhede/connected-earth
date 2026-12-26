@@ -1,0 +1,48 @@
+{
+ "about": "Ziziphus nummularia, commonly known as wild jujube or jharberi in Hindi, is a species of Ziziphus native to the Thar Desert of western India and southeastern Pakistan, Afghanistan, south Iran, Iraq,…",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1375782938,
+  "title": "Ziziphus nummularia"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Ziziphus nummularia",
+ "name": "Jujube",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "bq8tn49j",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Rhamnaceae",
+  "gname": "Ziziphus nummularia (Burm.fil.) Wight & Arn.",
+  "key": 3039427,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "plant"
+ },
+ "wiki": "Ziziphus nummularia"
+}

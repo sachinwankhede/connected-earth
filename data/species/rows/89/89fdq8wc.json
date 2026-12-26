@@ -1,0 +1,48 @@
+{
+ "about": "Phoenix sylvestris (sylvestris - Latin, of the forest) also known as silver date palm, Indian date, sugar date palm or wild date palm, is a species of flowering plant in the palm family native to…",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1337693099,
+  "title": "Phoenix sylvestris"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Phoenix sylvestris",
+ "name": "Wild date palm",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "89fdq8wc",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Arecaceae",
+  "gname": "Phoenix sylvestris (L.) Roxb.",
+  "key": 5293177,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Arecales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "plant"
+ },
+ "wiki": "Phoenix sylvestris"
+}

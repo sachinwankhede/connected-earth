@@ -1,0 +1,49 @@
+{
+ "about": "Terminalia chebula, commonly known as black- or chebulic myrobalan, is a species of Terminalia, native to South Asia from India, Pakistan and Nepal east to southwest China (Yunnan), and south to Sri…",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1390980243,
+  "title": "Terminalia chebula"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "c": "LC",
+  "q": "Q3595915"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Terminalia chebula",
+ "name": "Myrobalan",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "rtptnwpg",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Combretaceae",
+  "gname": "Terminalia chebula Retz.",
+  "key": 3189388,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Myrtales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "plant"
+ },
+ "wiki": "Terminalia chebula"
+}

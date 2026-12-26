@@ -1,0 +1,48 @@
+{
+ "about": "Impatiens glandulifera, Himalayan balsam and Policeman's Helmet, is a large annual plant native to the Himalayas.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1391657012,
+  "title": "Impatiens glandulifera"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Impatiens glandulifera",
+ "name": "Himalayan Balsam",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "qvvhjrpr",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Balsaminaceae",
+  "gname": "Impatiens glandulifera Royle",
+  "key": 2891770,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ericales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "plant"
+ },
+ "wiki": "Impatiens glandulifera"
+}

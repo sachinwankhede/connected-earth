@@ -1,0 +1,48 @@
+{
+ "about": "Clerodendrum infortunatum, known as bhat or hill glory bower, is a perennial shrub belonging to the family Lamiaceae, also sometimes classified under Verbenaceae.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1355040521,
+  "title": "Clerodendrum infortunatum"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Clerodendrum infortunatum",
+ "name": "Clerodendrum infortunatum",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "5tq3mdj5",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Lamiaceae",
+  "gname": "Clerodendrum infortunatum L.",
+  "key": 3892486,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "plant"
+ },
+ "wiki": "Clerodendrum infortunatum"
+}

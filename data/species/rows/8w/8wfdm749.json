@@ -1,0 +1,49 @@
+{
+ "about": "Clerodendrum chinense, called the glory bower, is a species of flowering plant in the genus Clerodendrum.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1329880369,
+  "title": "Clerodendrum chinense"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "c": "LC",
+  "q": "Q10475331"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Clerodendrum chinense",
+ "name": "Stickbush",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "8wfdm749",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Lamiaceae",
+  "gname": "Clerodendrum chinense (Osbeck) Mabb.",
+  "key": 2925357,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "plant"
+ },
+ "wiki": "Clerodendrum chinense"
+}

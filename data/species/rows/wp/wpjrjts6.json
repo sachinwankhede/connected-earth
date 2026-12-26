@@ -1,0 +1,48 @@
+{
+ "about": "Clerodendrum paniculatum, the pagoda flower, is a species of flowering plant in the genus Clerodendrum of the Mint Family (Lamiaceae).",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1373364997,
+  "title": "Clerodendrum paniculatum"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Clerodendrum paniculatum",
+ "name": "Clerodendrum paniculatum",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "wpjrjts6",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Lamiaceae",
+  "gname": "Clerodendrum paniculatum L.",
+  "key": 3890745,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "plant"
+ },
+ "wiki": "Clerodendrum paniculatum"
+}

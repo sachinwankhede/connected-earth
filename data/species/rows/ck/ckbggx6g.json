@@ -1,0 +1,48 @@
+{
+ "about": "Jute mallow or Jew's mallow or Mallow leaves or Nalita jute is a species of shrub in the family Malvaceae. Together with C. capsularis it is the primary source of jute fiber.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1390715889,
+  "title": "Corchorus olitorius"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Corchorus olitorius",
+ "name": "Nalta jute",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "ckbggx6g",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Malvaceae",
+  "gname": "Corchorus olitorius L.",
+  "key": 3152084,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malvales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "plant"
+ },
+ "wiki": "Corchorus olitorius"
+}

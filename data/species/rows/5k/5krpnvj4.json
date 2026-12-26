@@ -1,0 +1,49 @@
+{
+ "about": "Portulaca oleracea is a succulent plant in the family Portulacaceae. All parts of the plant are edible raw or cooked.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1384404501,
+  "title": "Portulaca oleracea"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "c": "LC",
+  "q": "Q158015"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Portulaca oleracea",
+ "name": "Little hogweed",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "5krpnvj4",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Portulacaceae",
+  "gname": "Portulaca oleracea L.",
+  "key": 3084719,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Caryophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "plant"
+ },
+ "wiki": "Portulaca oleracea"
+}

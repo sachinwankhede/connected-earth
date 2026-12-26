@@ -1,0 +1,48 @@
+{
+ "about": "Dysoxylum gotadhora is a species of tree in the family Meliaceae. It is native to Bhutan, India, Laos, Nepal, Thailand, and Vietnam.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1378100036,
+  "title": "Dysoxylum gotadhora"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Dysoxylum gotadhora",
+ "name": "Dysoxylum gotadhora",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "5x78x3vb",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Meliaceae",
+  "gname": "Dysoxylum gotadhora (Buch.-Ham.) Mabb.",
+  "key": 3850114,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Sapindales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "plant"
+ },
+ "wiki": "Dysoxylum gotadhora"
+}

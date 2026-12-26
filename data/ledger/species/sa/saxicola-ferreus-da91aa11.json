@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-25",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 3.0, J.M.Garg)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "The grey bush chat is a species of passerine bird in the family Muscicapidae. It",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Saxicola ferreus J.E.Gray & G.R.Gray, 1847",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-26"
+ },
+ "key": "Saxicola ferreus"
+}

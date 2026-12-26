@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-25",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 4.0, Creepanta)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "The Himalayan bulbul, or white-cheeked bulbul, is a species of songbird in the b",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Pycnonotus leucogenys (J.E.Gray, 1835)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-26"
+ },
+ "key": "Pycnonotus leucogenys"
+}

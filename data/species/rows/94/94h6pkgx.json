@@ -1,0 +1,49 @@
+{
+ "about": "Catunaregam spinosa, the mountain pomegranate, is a flowering plant in the family Rubiaceae, found in South Asia and other Asian countries.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1381210722,
+  "title": "Catunaregam spinosa"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "c": "LC",
+  "q": "Q11046535"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Catunaregam spinosa",
+ "name": "Catunaregam spinosa",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "94h6pkgx",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Rubiaceae",
+  "gname": "Catunaregam spinosa (Thunb.) Tirveng.",
+  "key": 2910886,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Gentianales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "plant"
+ },
+ "wiki": "Catunaregam spinosa"
+}

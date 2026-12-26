@@ -1,0 +1,49 @@
+{
+ "about": "The black giant squirrel or Malayan giant squirrel is a large tree squirrel in the genus Ratufa native to the Indomalayan zootope.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1359119800,
+  "title": "Ratufa bicolor"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "c": "NT",
+  "q": "Q917916"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Ratufa bicolor",
+ "name": "Black giant squirrel",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "k7pcdcjp",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Sciuridae",
+  "gname": "Ratufa bicolor (Sparrman, 1778)",
+  "key": 2437566,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "order-default"
+ },
+ "wiki": "Ratufa bicolor"
+}

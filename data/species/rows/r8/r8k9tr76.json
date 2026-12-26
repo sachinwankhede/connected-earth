@@ -1,0 +1,48 @@
+{
+ "about": "Eurema blanda, the three-spot grass yellow, is a small butterfly of the family Pieridae which is found in Sri Lanka, India and southeast Asia.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1366140372,
+  "title": "Eurema blanda"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Eurema blanda",
+ "name": "Eurema blanda",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "r8k9tr76",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Pieridae",
+  "gname": "Eurema blanda (Boisduval, 1836)",
+  "key": 5137808,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "order-default"
+ },
+ "wiki": "Eurema blanda"
+}

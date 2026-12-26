@@ -1,0 +1,48 @@
+{
+ "about": "Sonchus wightianus is an Asian species of plants in the tribe Cichorieae within the family Asteraceae.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1306486363,
+  "title": "Sonchus wightianus"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Sonchus wightianus",
+ "name": "Sonchus wightianus",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "f52phwjz",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Asteraceae",
+  "gname": "Sonchus wightianus DC.",
+  "key": 3105682,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "plant"
+ },
+ "wiki": "Sonchus wightianus"
+}

@@ -1,0 +1,48 @@
+{
+ "about": "Ixias marianne, the white orange tip, is a small butterfly of the family Pieridae, (the yellows and whites) found in India and Sri Lanka.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1244417674,
+  "title": "Ixias marianne"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Ixias marianne",
+ "name": "Ixias marianne",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "c4pwn5p5",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Pieridae",
+  "gname": "Ixias marianne (Cramer, 1779)",
+  "key": 5137747,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "order-default"
+ },
+ "wiki": "Ixias marianne"
+}

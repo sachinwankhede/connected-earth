@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-25",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 4.0, Rejaul karim.rk)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "The small Indian civet is a civet native to South and Southeast Asia.",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Viverricula indica (É.Geoffroy Saint-Hilaire, 1803)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-26"
+ },
+ "key": "Viverricula indica"
+}

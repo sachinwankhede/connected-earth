@@ -1,0 +1,48 @@
+{
+ "about": "Syzygium hemisphericum is a flowering plant species in the family Myrtaceae, commonly called the hemispheric rose-apple.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1386903518,
+  "title": "Syzygium hemisphericum"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Syzygium hemisphericum",
+ "name": "Syzygium hemisphericum",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "zwmk47vq",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Myrtaceae",
+  "gname": "Syzygium hemisphericum (Walp.) Alston",
+  "key": 3182227,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Myrtales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "plant"
+ },
+ "wiki": "Syzygium hemisphericum"
+}

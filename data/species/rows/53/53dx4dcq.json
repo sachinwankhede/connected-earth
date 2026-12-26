@@ -1,0 +1,48 @@
+{
+ "about": "Catopsilia pomona, the common emigrant or lemon emigrant, is a medium-sized pierid butterfly found in Asia and parts of Australia. The species gets its name from its habit of migration.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1330764359,
+  "title": "Catopsilia pomona"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Catopsilia pomona",
+ "name": "Catopsilia pomona",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "53dx4dcq",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Pieridae",
+  "gname": "Catopsilia pomona (Fabricius, 1775)",
+  "key": 1919340,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "order-default"
+ },
+ "wiki": "Catopsilia pomona"
+}

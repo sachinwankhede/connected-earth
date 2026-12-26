@@ -1,0 +1,47 @@
+{
+ "about": "Scoparia dulcis is a species of flowering plant in the plantain family.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1376744614,
+  "title": "Scoparia dulcis"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Scoparia dulcis",
+ "name": "Licorice weed",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "334swg57",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Magnoliopsida",
+  "family": "Plantaginaceae",
+  "gname": "Scoparia dulcis L.",
+  "key": 3171787,
+  "kingdom": "Plantae",
+  "match": "name-search",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "plant"
+ },
+ "wiki": "Scoparia dulcis"
+}

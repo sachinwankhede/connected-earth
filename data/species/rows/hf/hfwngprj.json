@@ -1,0 +1,49 @@
+{
+ "about": "Bridelia retusa is a plant found in Bangladesh, Nepal, India, Sri Lanka, southern China, Indochina, Thailand and Sumatra.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1333066330,
+  "title": "Bridelia retusa"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "c": "LC",
+  "q": "Q2717654"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Bridelia retusa",
+ "name": "Bridelia retusa",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "hfwngprj",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Phyllanthaceae",
+  "gname": "Bridelia retusa (L.) A.Juss.",
+  "key": 3076196,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "plant"
+ },
+ "wiki": "Bridelia retusa"
+}

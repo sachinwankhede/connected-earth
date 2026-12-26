@@ -1,0 +1,48 @@
+{
+ "about": "Amata passalis, the sandalwood defoliator, is a moth of the family Erebidae first described by Johan Christian Fabricius in 1781. It is found in Sri Lanka and India.",
+ "aboutFrom": {
+  "at": "2026-12-26",
+  "rev": 1040085463,
+  "title": "Amata passalis"
+ },
+ "at": "2026-12-26",
+ "cons": {
+  "at": "2026-12-26",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-26",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Amata passalis",
+ "name": "Amata passalis",
+ "nameFrom": {
+  "at": "2026-12-26",
+  "src": "wikipedia-title"
+ },
+ "sid": "ctnw328f",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-26",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Erebidae",
+  "gname": "Amata passalis Fabricius, 1781",
+  "key": 1808180,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-26",
+  "rule": "order-default"
+ },
+ "wiki": "Amata passalis"
+}

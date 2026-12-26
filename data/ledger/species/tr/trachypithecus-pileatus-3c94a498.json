@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-25",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "VU",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 4.0, Dibyendu Ash)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "The capped langur is a primate species in the family Cercopithecidae native to s",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Trachypithecus pileatus (Blyth, 1843)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-26"
+ },
+ "key": "Trachypithecus pileatus"
+}

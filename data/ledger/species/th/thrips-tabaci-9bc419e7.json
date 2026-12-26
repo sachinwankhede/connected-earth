@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-25",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY 3.0 us, Alton N. Sparks, Jr., University of Georgia, Bugwood.org)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "Thrips tabaci is a species of very small insect in the genus Thrips in the order",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Thrips tabaci Lindeman, 1889",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-26"
+ },
+ "key": "Thrips tabaci"
+}
