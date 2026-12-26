@@ -127,6 +127,8 @@ class Judge(Task):
         """JUDGE-FLAGGED.md: only the flagged drafts, with the problems, for Claude to read (at most FLAG_READ a batch)."""
         fl = [json.load(open(f)) for f in sorted(glob.glob(os.path.join(out_dir, 'judge', 'rejected', '*.json')))]; ok = len(glob.glob(os.path.join(out_dir, 'judge', '*.json')))
         lines = ['# Flagged by the judge', '', '%d passed, %d flagged. Read only these; the judge flags or passes and never edits.' % (ok, len(fl)), '']
+        ids = [os.path.basename(f)[:-5] for f in sorted(glob.glob(os.path.join(out_dir, 'judge', 'rejected', '*.json')))]
+        for i, r in zip(ids, fl): r.setdefault('id', i); r.setdefault('name', i)
         for r in fl: lines += ['## %s (`%s`)' % (r['name'], r['id']), '', 'Problems: %s' % r['rejected'], '', 'Judge: %s (model %s, writer %s)' % (r.get('reason', ''), r.get('model', ''), r.get('writer_model', '')), '', 'Story: %s' % r.get('story', ''), '', 'Why: %s' % r.get('matters', ''), '']
         os.makedirs(out_dir, exist_ok=True); open(os.path.join(out_dir, 'JUDGE-FLAGGED.md'), 'w', encoding='utf-8').write('\n'.join(lines) + '\n')
 

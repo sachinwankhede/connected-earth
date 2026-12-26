@@ -498,4 +498,15 @@ class ArticleNameWithASuffix(unittest.TestCase):   # #2370
             self.assertTrue(g.old_draft(f, {'sources': src}))
 
 
+class FlagWrittenByHand(unittest.TestCase):
+    def test_a_flag_without_an_id_takes_the_file_name(self):
+        import story_batch, ai_task
+        with tempfile.TemporaryDirectory() as d:
+            os.makedirs(os.path.join(d, 'judge', 'rejected'))
+            json.dump({'rejected': 'wrong'}, open(os.path.join(d, 'judge', 'rejected', 'p.json'), 'w'))
+            self.assertIn('p', story_batch.load(d, os.path.join('judge', 'rejected')))
+            ai_task.Judge().review(d)
+            self.assertIn('## p (`p`)', open(os.path.join(d, 'JUDGE-FLAGGED.md'), encoding='utf-8').read())
+
+
 if __name__ == '__main__': unittest.main()
