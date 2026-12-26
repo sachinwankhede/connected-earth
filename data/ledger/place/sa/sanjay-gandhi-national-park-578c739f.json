@@ -1,0 +1,39 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-25",
+  "reason": "outline",
+  "steps": {
+   "article": {
+    "detail": "the page 'Sanjay Gandhi National Park' does not name India",
+    "result": "missing"
+   },
+   "id": {
+    "detail": "xsanjaygandhinati",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "outline": {
+    "detail": "an earlier step failed",
+    "result": "skipped"
+   },
+   "picture": {
+    "detail": "an earlier step failed",
+    "result": "skipped"
+   },
+   "species": {
+    "detail": "20 nodes have a row; left out (no row, add with data-addspecies): Tirumala limniace, Corvus splendens, Macaca radiata",
+    "result": "found"
+   },
+   "web": {
+    "detail": "23 nodes built",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-26"
+ },
+ "key": "Sanjay Gandhi National Park"
+}

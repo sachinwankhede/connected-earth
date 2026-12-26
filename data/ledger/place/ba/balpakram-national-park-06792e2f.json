@@ -1,0 +1,43 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-25",
+  "reason": "outline",
+  "steps": {
+   "article": {
+    "detail": "Balpakram National Park",
+    "result": "found"
+   },
+   "id": {
+    "detail": "xbalpakramnationa",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "outline": {
+    "detail": "no boundary on Wikidata or OpenStreetMap matches the name near the point",
+    "result": "missing"
+   },
+   "picture": {
+    "detail": "CC BY-SA 4.0 | Atongmorot",
+    "result": "found"
+   },
+   "species": {
+    "detail": "12 nodes have a row; left out (no row, add with data-addspecies): Senna alata, Sonchus wightianus, Heliophorus epicles, Copsychus saularis",
+    "result": "found"
+   },
+   "story": {
+    "detail": "an earlier step failed (no paid call is made for a place that is refused anyway)",
+    "result": "skipped"
+   },
+   "web": {
+    "detail": "16 nodes built",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-26"
+ },
+ "key": "Balpakram National Park"
+}
