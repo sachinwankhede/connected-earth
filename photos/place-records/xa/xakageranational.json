@@ -1,0 +1,19 @@
+{
+ "large": "xakageranational.webp",
+ "pic": {
+  "a": "Louis Dewame",
+  "checkedAt": "2026-12-26T22:44:22.091431+00:00",
+  "f": "xakageranational.jpg",
+  "fetchedAt": "2026-12-26T22:44:22.091431+00:00",
+  "height": 219,
+  "l": "CC BY 3.0",
+  "lu": "https://creativecommons.org/licenses/by/3.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Parc_National_d%27Akagera.jpg",
+  "reviewStatus": "approved",
+  "sha256": "a407c1c741f114168ac88fb70f16437c79312db88e38241c4d7d0387cf65eef9",
+  "w": "https://en.wikipedia.org/wiki/Akagera_National_Park",
+  "width": 330,
+  "wiki": "Akagera National Park"
+ }
+}

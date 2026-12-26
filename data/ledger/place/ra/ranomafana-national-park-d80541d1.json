@@ -1,0 +1,43 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-25",
+  "reason": "species",
+  "steps": {
+   "article": {
+    "detail": "Ranomafana National Park",
+    "result": "found"
+   },
+   "id": {
+    "detail": "xranomafananation",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "outline": {
+    "detail": "Ranomafana National Park, 2 rings (osm)",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "CC BY 3.0 | Gripso banana prune",
+    "result": "found"
+   },
+   "species": {
+    "detail": "3 nodes have a row; left out (no row, add with data-addspecies): Aphloia theiformis, Micronychia macrophylla, Cynorkis lowiana, Solanum madagascariense, Tina striata, Ficus politoria, Hypsipetes madagascariensis, Zosterops maderaspatanus",
+    "result": "missing"
+   },
+   "story": {
+    "detail": "an earlier step failed (no paid call is made for a place that is refused anyway)",
+    "result": "skipped"
+   },
+   "web": {
+    "detail": "13 nodes built",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-26"
+ },
+ "key": "Ranomafana National Park"
+}

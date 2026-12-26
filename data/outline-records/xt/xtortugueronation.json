@@ -1,0 +1,13 @@
+{
+ "built": "2026-12-26T22:40:10.780688+00:00",
+ "checkedAt": "2026-12-26T22:40:10.780688+00:00",
+ "inputs": {
+  "lat": 10.4232,
+  "lon": -83.4967,
+  "name": "Tortuguero National Park"
+ },
+ "licence": "ODbL 1.0",
+ "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=10312737",
+ "source": "osm"
+}

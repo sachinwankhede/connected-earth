@@ -1,6 +1,6 @@
 {
  "entry": {
-  "attempts": 1,
+  "attempts": 2,
   "hold_until": "2027-01-25",
   "reason": "outline",
   "steps": {
@@ -25,7 +25,7 @@
     "result": "found"
    },
    "species": {
-    "detail": "9 nodes have a row; left out (no row, add with data-addspecies): Potentilla argyrophylla, Pedicularis rhinanthoides, Impatiens glandulifera, Pyrrhocorax pyrrhocorax",
+    "detail": "7 nodes have a row; left out (no row, add with data-addspecies): Saxifraga sibirica, Pedicularis porrecta, Gentiana leucomelaena, Polygonum paronychioides, Pyrrhocorax pyrrhocorax",
     "result": "found"
    },
    "story": {
@@ -33,7 +33,7 @@
     "result": "skipped"
    },
    "web": {
-    "detail": "13 nodes built",
+    "detail": "12 nodes built",
     "result": "found"
    }
   },

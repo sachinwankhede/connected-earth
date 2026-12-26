@@ -1,0 +1,19 @@
+{
+ "large": "xvolcanoesnationa.webp",
+ "pic": {
+  "a": "Volcanoes National Park",
+  "checkedAt": "2026-12-26T22:45:38.155623+00:00",
+  "f": "xvolcanoesnationa.jpg",
+  "fetchedAt": "2026-12-26T22:45:38.155623+00:00",
+  "height": 192,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/gif",
+  "p": "https://commons.wikimedia.org/wiki/File:Volcanoes_National_Park_Banner_Image.gif",
+  "reviewStatus": "approved",
+  "sha256": "137c97ae3fcfe4c1c9a994afb7543484f6f83a6e483a96c112a33388a81bdb0f",
+  "w": "https://en.wikipedia.org/wiki/Volcanoes_National_Park",
+  "width": 330,
+  "wiki": "Volcanoes National Park"
+ }
+}

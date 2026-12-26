@@ -1,0 +1,15 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-25",
+  "reason": "duplicate",
+  "steps": {
+   "identity": {
+    "detail": "conflict with whbialowieza (same name within 8 km)",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-26"
+ },
+ "key": "Białowieża National Park"
+}

@@ -1,12 +1,12 @@
 {
  "entry": {
-  "attempts": 1,
+  "attempts": 2,
   "hold_until": "2027-01-25",
   "reason": "species",
   "steps": {
    "article": {
-    "detail": "Khangchendzonga National Park",
-    "result": "found"
+    "detail": "an earlier step failed",
+    "result": "skipped"
    },
    "id": {
     "detail": "xkhangchendzongan",
@@ -17,24 +17,20 @@
     "result": "found"
    },
    "outline": {
-    "detail": "Khangchendzonga National Park, 1 rings (osm)",
-    "result": "found"
+    "detail": "an earlier step failed",
+    "result": "skipped"
    },
    "picture": {
-    "detail": "CC BY-SA 3.0 | Ashinpt at enwiki",
-    "result": "found"
+    "detail": "an earlier step failed",
+    "result": "skipped"
    },
    "species": {
-    "detail": "3 nodes have a row; left out (no row, add with data-addspecies): Meconopsis discigera, Prunus cerasoides, Primula muscoides, Sitobolium zeylanicum, Odontosoria chinensis, Calanthe biloba, Saxicola ferreus",
-    "result": "missing"
-   },
-   "story": {
-    "detail": "an earlier step failed (no paid call is made for a place that is refused anyway)",
+    "detail": "an earlier step failed",
     "result": "skipped"
    },
    "web": {
-    "detail": "12 nodes built",
-    "result": "found"
+    "detail": "only 0 species / 0 plants after filtering",
+    "result": "missing"
    }
   },
   "tried": "2026-12-26"

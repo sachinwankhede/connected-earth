@@ -1,0 +1,13 @@
+{
+ "built": "2026-12-26T22:49:54.479505+00:00",
+ "checkedAt": "2026-12-26T22:49:54.479505+00:00",
+ "inputs": {
+  "lat": 28.47,
+  "lon": 81.47,
+  "name": "Bardiya National Park"
+ },
+ "licence": "ODbL 1.0",
+ "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=21916672",
+ "source": "osm"
+}

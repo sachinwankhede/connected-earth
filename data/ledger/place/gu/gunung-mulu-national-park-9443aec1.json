@@ -1,0 +1,47 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-25",
+  "reason": "place",
+  "steps": {
+   "article": {
+    "detail": "Gunung Mulu National Park",
+    "result": "found"
+   },
+   "id": {
+    "detail": "xgunungmulunation",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "outline": {
+    "detail": "Gunung Mulu National Park, 1 rings (osm)",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "CC BY-SA 3.0 | Juanita at the Japanese wikpedia",
+    "result": "found"
+   },
+   "place": {
+    "detail": "species count 1 outside 2-34 (build/validate.py)",
+    "result": "missing"
+   },
+   "species": {
+    "detail": "5 nodes have a row; left out (no row, add with data-addspecies): Musa campestris, Plocoglottis plicata, Aeschynanthus tricolor, Polygala venenosa, Begonia conipila, Pycnonotus brunneus",
+    "result": "found"
+   },
+   "story": {
+    "detail": "story by gemini-3.5-flash-lite, passed by gemini-3.1-flash-lite | story: Gunung Mulu National Park covers an area of 52,864 hectares in Sarawak, Malaysia. Gazetted as a national park in 1974, it is a UNESCO World Heritage Site featuring caves and karst formations in an equatorial rainforest setting. | why: The park is the most studied tropical karst area in the world and houses millions of bats and swiftlets within its extensive cave systems.",
+    "result": "found"
+   },
+   "web": {
+    "detail": "11 nodes built",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-26"
+ },
+ "key": "Gunung Mulu National Park"
+}

@@ -1,0 +1,43 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-25",
+  "reason": "species",
+  "steps": {
+   "article": {
+    "detail": "Madidi National Park",
+    "result": "found"
+   },
+   "id": {
+    "detail": "xmadidinationalpa",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "outline": {
+    "detail": "Madidi National Park, 2 rings (osm)",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "CC BY-SA 3.0 | Gareth Fabbro",
+    "result": "found"
+   },
+   "species": {
+    "detail": "2 nodes have a row; left out (no row, add with data-addspecies): Elaphoglossum barbatum, Melpomene melanosticta, Monteverdia flagellata, Nephrolepis pectinata, Theobroma cacao, Dennstaedtia mathewsii",
+    "result": "missing"
+   },
+   "story": {
+    "detail": "an earlier step failed (no paid call is made for a place that is refused anyway)",
+    "result": "skipped"
+   },
+   "web": {
+    "detail": "10 nodes built",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-26"
+ },
+ "key": "Madidi National Park"
+}

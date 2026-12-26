@@ -1,0 +1,43 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-25",
+  "reason": "species",
+  "steps": {
+   "article": {
+    "detail": "Noel Kempff Mercado National Park",
+    "result": "found"
+   },
+   "id": {
+    "detail": "xnoelkempffmercad",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "outline": {
+    "detail": "Noel Kempff Mercado National Park, 1 rings (osm)",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "CC0 | Estefania PlazaPonte",
+    "result": "found"
+   },
+   "species": {
+    "detail": "2 nodes have a row; left out (no row, add with data-addspecies): Cheiloclinium cognatum, Heliconia psittacorum, Trichilia pleeana, Pseudolmedia macrophylla, Pseudolmedia laevis, Miconia argyrophylla",
+    "result": "missing"
+   },
+   "story": {
+    "detail": "an earlier step failed (no paid call is made for a place that is refused anyway)",
+    "result": "skipped"
+   },
+   "web": {
+    "detail": "10 nodes built",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-26"
+ },
+ "key": "Noel Kempff Mercado National Park"
+}
