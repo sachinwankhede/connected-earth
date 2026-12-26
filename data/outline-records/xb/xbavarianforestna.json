@@ -1,0 +1,13 @@
+{
+ "built": "2026-12-26T23:38:55.364771+00:00",
+ "checkedAt": "2026-12-26T23:38:55.364771+00:00",
+ "inputs": {
+  "lat": 48.9667,
+  "lon": 13.3833,
+  "name": "Bavarian Forest National Park"
+ },
+ "licence": "CC0 1.0",
+ "licence link": "https://creativecommons.org/publicdomain/zero/1.0/",
+ "page": "https://www.wikidata.org/wiki/Q704124",
+ "source": "wikidata"
+}
