@@ -14,7 +14,7 @@ def load(d, sub=''):
     out = {}
     for f in sorted(glob.glob(os.path.join(d, sub, '*.json'))):
         with open(f, encoding='utf-8') as h: x = json.load(h)
-        if 'id' in x: out[x['id']] = x
+        x.setdefault('id', os.path.basename(f)[:-5]); out[x['id']] = x   # a flag written by hand may carry no id; the file name is the id
     return out
 
 def research_revision(research_dir, pid):
