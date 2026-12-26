@@ -80,9 +80,9 @@
 
 ## Tajik National Park (Mountains of the Pamirs) (`xtajik`)
 
-**Story** (42 words): Tajik National Park is a national park and nature reserve in eastern Tajikistan. Established in 1992 and expanded in 2001, it covers 26,116.74 square kilometres, including parts of the Pamir Mountains. It features a mix of steppe, desert, grassland and alpine regions.
+**Story** (45 words): Tajik National Park is a national park and nature reserve in eastern Tajikistan. Established in 1992 and expanded in 2001, it covers 26,116.74 square kilometres, including parts of the Pamir Mountains. Species known to live there include the snow leopard and the Marco Polo sheep.
 
-**Why it matters** (38 words): The national park is part of the Fedchenko Glacier, Uzoi Dam, and Karakul Lake. Species known to live in the national park include the brown bear, snow leopard, wolves, markhor, Marco Polo sheep, brown-headed gulls and bar-headed geese.
+**Why it matters** (18 words): The national park features a mix of steppe, desert, grassland and alpine regions, and includes the Fedchenko Glacier.
 
 ## Nino Konis Santana National Park (`xtimor`)
 

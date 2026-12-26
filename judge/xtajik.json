@@ -1,25 +1,25 @@
 {
  "verdict": "ok",
  "problems": [],
- "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "reason": "The texts are accurate, supported by the source material, and written in a tone appropriate for children.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Tajik National Park is a national park and nature reserve in eastern Tajikistan. Established in 1992 and expanded in 2001, it covers 26,116.74 square kilometres, including parts of the Pamir Mountains. It features a mix of steppe, desert, grassland and alpine regions.",
- "matters": "The national park is part of the Fedchenko Glacier, Uzoi Dam, and Karakul Lake. Species known to live in the national park include the brown bear, snow leopard, wolves, markhor, Marco Polo sheep, brown-headed gulls and bar-headed geese.",
+ "story": "Tajik National Park is a national park and nature reserve in eastern Tajikistan. Established in 1992 and expanded in 2001, it covers 26,116.74 square kilometres, including parts of the Pamir Mountains. Species known to live there include the snow leopard and the Marco Polo sheep.",
+ "matters": "The national park features a mix of steppe, desert, grassland and alpine regions, and includes the Fedchenko Glacier.",
  "id": "xtajik",
  "name": "Tajik National Park (Mountains of the Pamirs)",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 6214,
-  "candidatesTokenCount": 45,
-  "totalTokenCount": 6259,
+  "promptTokenCount": 6181,
+  "candidatesTokenCount": 44,
+  "totalTokenCount": 6225,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 6214
+    "tokenCount": 6181
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-26T05:06:32+00:00"
+ "at": "2026-12-26T05:32:09+00:00"
 }

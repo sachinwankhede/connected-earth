@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1302 passed, 92 flagged. Read only these; the judge flags or passes and never edits.
+1303 passed, 93 flagged. Read only these; the judge flags or passes and never edits.
 
 ## De Gray State Park (`ardegray`)
 
@@ -51,6 +51,16 @@ Judge: The texts use an outdated name for the park, which is confusing and inacc
 Story: Yuma Quartermaster Depot State Historic Park is an Arizona state park in the city of Yuma, Arizona, US. The depot was established by the U.S. Army in 1864 to store and distribute supplies to frontier army posts.
 
 Why: The site was an important quartermaster depot during the 1870s, where goods were shipped up the Colorado River for distribution to the desert frontier forts in the Southwestern United States territories.
+
+## Red Rock Canyon State Park (`caredrockcanyon`)
+
+Problems: agent spot check: says the park formed 3 million years ago; the source says the canyon did
+
+Judge:  (model , writer )
+
+Story: 
+
+Why: 
 
 ## Mueller State Park (`comueller`)
 
@@ -522,6 +532,16 @@ Story: Whitewater Park At Rock is located in Nevada, USA. Animals such as the bo
 
 Why: The park provides a habitat for various species, including the mule deer, which is preyed upon by both bobcats and coyotes.
 
+## Harriman State Park (`nyharriman`)
+
+Problems: agent spot check: why line garbles the source; the neighbouring forests together are almost as large as the park
+
+Judge:  (model , writer )
+
+Story: 
+
+Why: 
+
 ## Robert Moses State Park (`nyrobertmoses`)
 
 Problems: Established in 1908, it is the oldest state park on Long Island
@@ -901,16 +921,6 @@ Judge: The source text clarifies that the Korean Demilitarized Zone is a border 
 Story: The Korean Demilitarized Zone is a strip of land running across the Korean Peninsula in South Korea. It is 250 kilometers long and about 4 kilometers wide. It serves as a border barrier that divides the peninsula roughly in half.
 
 Why: A population of the long-tailed goral exists in the Korean Demilitarized Zone. The long-tailed goral is classified as endangered in South Korea.
-
-## Tajik National Park (Mountains of the Pamirs) (`xtajik`)
-
-Problems: The text claims the park is part of the Fedchenko Glacier, but the source states the park features the glacier.
-
-Judge: The phrasing in the text implies the park is a component of the glacier, whereas the source correctly identifies the glacier as a feature within the park. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Tajik National Park is a national park and nature reserve in eastern Tajikistan. It was established in 1992 and expanded in 2001 to include parts of the Pamir Mountains, the third-highest mountain system in the world. The park covers 26,116.74 square kilometres.
-
-Why: It is part of the Fedchenko Glacier, the largest valley glacier in Eurasia and world's longest outside the polar regions. Species known to live in the national park include the snow leopard and Marco Polo sheep.
 
 ## Kaçkar Mountains National Park (`xturkey`)
 
