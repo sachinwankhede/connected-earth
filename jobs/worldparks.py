@@ -77,7 +77,7 @@ for ct in want:
         if not m: continue
         k = r['p']['value']; label = r.get('pLabel', {}).get('value', '')
         if re.match(r'^Q\d+$', label): continue
-        c = best.setdefault(k, dict(name=label, lon=float(m.group(1)), lat=float(m.group(2)), art=r['art']['value'].split('#')[0], sl=int(r['sl']['value']), wh=False, area=None, year=None, cat=None))
+        c = best.setdefault(k, dict(name=label, item=k.rsplit('/', 1)[-1], lon=float(m.group(1)), lat=float(m.group(2)), art=r['art']['value'].split('#')[0], sl=int(r['sl']['value']), wh=False, area=None, year=None, cat=None))
         if 'wh' in r: c['wh'] = True
         if 'area' in r and c['area'] is None: c['area'] = round(float(r['area']['value']) / 1e6)   # km2
         if 'inc' in r and c['year'] is None: c['year'] = r['inc']['value'][:4]
@@ -97,5 +97,5 @@ os.makedirs(os.path.join(here, 'reports'), exist_ok=True)
 json.dump(out, open(os.path.join(here, 'reports', 'worldparks.json'), 'w'), ensure_ascii=False, indent=1)
 for ct, v in out.items():   # the run summary cannot be read through the API: the log carries the same candidates, one JSON line each
     for c in v['new']:
-        print('CANDIDATE ' + json.dumps({'name': c['name'], 'country': ct, 'lat': c['lat'], 'lon': c['lon'], 'wiki': urllib.parse.unquote(c['art'].rsplit('/', 1)[-1]).replace('_', ' ')}, ensure_ascii=False), file=sys.stderr)
+        print('CANDIDATE ' + json.dumps({'name': c['name'], 'country': ct, 'lat': c['lat'], 'lon': c['lon'], 'pinsrc': 'https://www.wikidata.org/wiki/' + c['item'], 'wiki': urllib.parse.unquote(c['art'].rsplit('/', 1)[-1]).replace('_', ' ')}, ensure_ascii=False), file=sys.stderr)
 print('**%d countries, %d new parks listed.**\n\n' % (len(out), total) + '\n'.join(lines))
