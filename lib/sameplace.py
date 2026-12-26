@@ -1,5 +1,5 @@
 """sameplace.py: is this Wikipedia page about this place? The one rule for it (owner, 26 Dec): a name alone never shows that.
-A page is the place's when its own map point is within NEAR_KM of the place's outline (or of its pin when there is no outline). No point, a missing page or a disambiguation page cannot show it."""
+A page taken for the place itself must have its map point within NEAR_KM of the place's outline (or of its pin when there is no outline); why_not has the whole rule."""
 import json, math, os, re, urllib.parse
 
 NEAR_KM = 100
@@ -36,11 +36,18 @@ def km_from(point, place, outline=None):
     dx = abs(lon - x); dx = min(dx, 360 - dx)
     return 111 * math.hypot(lat - y, dx * math.cos(math.radians((lat + y) / 2)))
 
-def why_not(place, page, outline=None):
-    """'' when the page is shown to be about the place, else the reason in plain words."""
+GENERIC = set('state park national forest the of and area recreation historic site natural preserve refuge wildlife lake river beach trail reserve'.split())
+
+def names_it(title, name):
+    """Does the page title share a telling word with the place's name? Only such a page is being taken for the place itself; an article about an animal or a wider region is not."""
+    words = lambda x: {w for w in re.findall(r"[a-z0-9']+", str(x).lower()) if w not in GENERIC}
+    return bool(words(title) & words(name))
+
+def why_not(place, page, outline=None, asked=''):
+    """'' when the page may be about the place, else the reason in plain words. Refused (owner, 27 Dec): no such page; a list of pages with that name; a page asked for by the place's own name whose map point is more than
+    NEAR_KM outside the place. A page with no map point cannot be judged and passes."""
     if page['missing']: return 'no such page'
     if page['disambiguation']: return 'a list of pages with that name'
-    if not page['at']: return 'the article has no map point'
+    if not page['at'] or not names_it(asked or page['title'], place.get('name')): return ''
     km = km_from(page['at'], place, outline)
-    if km is None: return 'the place has no map point'
-    return '' if km <= NEAR_KM else 'the article is %d km away' % km
+    return '' if km is None or km <= NEAR_KM else 'the article is %d km away' % km

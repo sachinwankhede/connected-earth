@@ -136,7 +136,7 @@ def decide_places(found, get):
     """{place id: [[page, what cites it, why it is not shown to be about the place, stage]]}, only for places with such a page (lib/sameplace.py). A report: nothing is removed or blocked."""
     info = sameplace.pages([t for _, _, use in found.values() for t in use], get); out = {}
     for pid, (p, outline, use) in found.items():
-        bad = [[t, use[t], sameplace.why_not(p, info[t], outline), p.get('stage') or 'main'] for t in sorted(use) if t in info and sameplace.why_not(p, info[t], outline)]
+        bad = [[t, use[t], why, p.get('stage') or 'main'] for t in sorted(use) if t in info for why in [sameplace.why_not(p, info[t], outline, t)] if why and ('source' in use[t] or why.endswith('km away'))]   # a picture's page address is built from the name, so only its distance says something
         if bad: out[pid] = bad
     return out
 

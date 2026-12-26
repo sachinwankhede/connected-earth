@@ -32,6 +32,7 @@ sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(ROOT, 'lib'))
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'lib'))
 import runbudget, wm, place_photos as pp, place_pics, photo_registry as pr
 import author_lookup as al, author_repair as ar
+import sameplace
 from place_sources import Res, Vetted, now_iso, SOURCES, find_wikipedia, find_commons, find_nearby, find_category, find_openverse, find_inaturalist   # noqa: F401 (re-exported: the tests and callers use pj.Res, pj.Vetted, pj.find_*)
 
 COMMIT_EVERY = 25
@@ -210,6 +211,23 @@ def move_records(w, root, dry):
     if dry or place_pics.has_records(root): return False
     w.commit(); return True
 
+TITLE_STRATEGIES = ('wikipedia', 'commons', 'category')   # these take their picture from the page named by the place's title
+
+def not_this_place(root, units, get):
+    """{place id: why}: places whose title's page is not the place (lib/sameplace.py, #2380), or that the web gave no answer for; the title sources do not try them."""
+    info = sameplace.pages([u['title'] for u in units], get); out = {}
+    for u in units:
+        f = os.path.join(root, 'data', 'outlines', u['id'] + '.json')
+        outline = None
+        if os.path.exists(f):
+            with open(f, encoding='utf-8') as h: outline = json.load(h)
+        why = sameplace.why_not(u, info[u['title']], outline, u['title']) if u['title'] in info else 'the page could not be read this run'
+        if why and why != 'no such page': out[u['id']] = why
+    return out
+
+def only_this_place(strategies, refused):
+    return [(n, f, (lambda w, u, a=a: a(w, u) and u['id'] not in refused), d) if n in TITLE_STRATEGIES else (n, f, a, d) for n, f, a, d in strategies]
+
 def main(argv=None, root=ROOT, strategies=None, large=make_large):
     """strategies and large are what the tests give in place of the real sources and the Commons download (#1028); None and make_large are the real ones."""
     a = list(sys.argv[1:] if argv is None else argv); opt = lambda k, d: a[a.index(k) + 1] if k in a else d
@@ -220,6 +238,11 @@ def main(argv=None, root=ROOT, strategies=None, large=make_large):
     if w.pics and any('wiki' not in r for r in w.pics.values()): print('places.json is keyed by title, not by place id: this job needs the id-keyed files (migration #906)'); return 1
     print('%d places with a title, %d skipped because another place has the same title: %s' % (len(units), len(shared), ', '.join(sorted(u['id'] for u in shared)) or 'none'))
     rl = int(opt('--repair-limit', 40)); dry = '--dry' in a; t0 = time.monotonic()
+    if strategies is None and only != 'large':
+        import wm
+        refused = not_this_place(root, [u for u in units if not w.has(u['id'])], wm.get)
+        for pid, why in sorted(refused.items()): print('not this place %s: %s' % (pid, why))
+        strategies = only_this_place(STRATEGIES, refused)
     report = {}; stats, stopped = acquire(w, units, strategies, only=only, limit=limit, max_bytes=int(max_mb * 1_000_000), again='--again' in a, dry='--dry' in a, large=large, minutes=minutes, report=report)
     for name, s in stats.items():
         if name == 'large': print('summary large: tried %d, made %d, none possible %d' % (s['tried'], s['made'], s['none']))

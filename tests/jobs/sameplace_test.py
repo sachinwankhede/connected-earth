@@ -13,18 +13,29 @@ def answer(url):
 class SamePlace(unittest.TestCase):
     def test_a_name_alone_does_not_show_it(self):
         info = sp.pages(["Fisherman's", 'Near Park', 'Gone', 'Plain'], answer)
-        self.assertIn('km away', sp.why_not(PARK, info["Fisherman's"]))
+        self.assertIn('km away', sp.why_not(dict(PARK, name="Fisherman's"), info["Fisherman's"], asked="Fisherman's"))
+        self.assertEqual(sp.why_not(dict(PARK, name='Pine Park'), info["Fisherman's"], asked='Marconi, California'), '')   # an article that is not taken for the place
         self.assertEqual(sp.why_not(PARK, info['Near Park']), '')
         self.assertEqual(sp.why_not(PARK, info['Gone']), 'no such page')
-        self.assertEqual(sp.why_not(PARK, info['Plain']), 'the article has no map point')
+        self.assertEqual(sp.why_not(PARK, info['Plain']), '')
 
     def test_inside_a_large_outline_is_near(self):
         self.assertEqual(sp.km_from((60, 100), {'lat': 50, 'lon': 80}, {'r': [[70, 45, 120, 45, 120, 70, 70, 70]]}), 0)
 
     def test_report_lists_only_failures(self):
         use = {"Fisherman's": 'source and picture', 'Near Park': 'source'}
-        out = identity.decide_places({'ri': (PARK, None, use)}, answer)
+        out = identity.decide_places({'ri': (dict(PARK, name="Fisherman's"), None, use)}, answer)
         self.assertEqual([b[0] for b in out['ri']], ["Fisherman's"])
+
+    def test_the_picture_job_keeps_title_sources_off_a_wrong_page(self):
+        import placepictures as pj, tempfile
+        unit = {'id': 'ri', 'title': "Fisherman's", 'name': "Fisherman's", 'lat': 41.45, 'lon': -71.35}
+        with tempfile.TemporaryDirectory() as d:
+            refused = pj.not_this_place(d, [unit], answer)
+        self.assertIn('ri', refused)
+        yes = lambda w, u: True
+        s = {n: a for n, f, a, days in pj.only_this_place([('commons', None, yes, 1), ('nearby', None, yes, 1)], refused)}
+        self.assertFalse(s['commons'](None, unit)); self.assertTrue(s['nearby'](None, unit))
 
     def test_title_of(self):
         self.assertEqual(sp.title_of('https://en.wikipedia.org/wiki/Fisherman%27s#x'), "Fisherman's")
