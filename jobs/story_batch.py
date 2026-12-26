@@ -65,8 +65,7 @@ def select(drafts_dir, data_dir, n, research_dir=None):
             if not os.path.exists(rf): stale += 1; stale_why[pid] = 'no research text to check against'; continue
             with open(rf, encoding='utf-8') as h: text = h.read()
             if not gemini_stories.article_read(text): stale += 1; stale_why[pid] = 'no Wikipedia article was read for this place'; continue
-            why = gemini_stories.check(drafts[pid], text, p.get('kind', ''), [n.get('id', '') for n in p.get('nodes') or []])
-            if not why and p.get('name') and not gemini_stories.names_the_place(drafts[pid].get('story') or '', p['name']): why = 'the story does not start with the place itself (%s)' % p['name']   # #2108
+            why = gemini_stories.refused(drafts[pid], text, p)
             if why: stale += 1; stale_why[pid] = why; continue
         chosen.append(dict(drafts[pid], judge=passed[pid]))
     unjudged = sorted(i for i in drafts if i not in passed and i not in flagged)

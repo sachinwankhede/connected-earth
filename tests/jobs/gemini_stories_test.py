@@ -101,7 +101,7 @@ class RunTests(unittest.TestCase):
         self.assertIn('Never write latitude or longitude', g.SYSTEM); self.assertEqual(g.PROMPT_VERSION, 'stories-4'); self.assertIn('category word', g.SYSTEM)
 
     def test_a_rejected_draft_is_not_chosen_again_unless_asked_and_a_written_one_never(self):
-        self.draft('aa', rejected='numbers not in the research text: 1999'); self.draft('bb')
+        self.draft('aa', rejected='numbers not in the research text: 1999'); self.draft('bb', 'Place bb is in Utah, USA.')
         self.assertEqual([t[0] for t in g.todo(self.res, self.out, False, self.data)], ['cc'])
         self.assertEqual([t[0] for t in g.todo(self.res, self.out, True, self.data)], ['aa', 'cc'])
 
@@ -471,6 +471,20 @@ class GlobiDownTests(unittest.TestCase):
             self.assertEqual(research.GLOBI_FAILS[0], 3)
         finally:
             research.wm.get, research.OFFLINE, research.GLOBI_FAILS[0] = real, off, 0
+
+
+class LeftOutDraftsAreWrittenAgain(unittest.TestCase):   # #2370
+    def test_a_draft_the_batch_would_refuse_is_queued_once(self):
+        with tempfile.TemporaryDirectory() as d:
+            r, o, data = (os.path.join(d, x) for x in ('r', 'o', 'data'))
+            for x in (os.path.join(r, 'research'), o, data): os.makedirs(x)
+            json.dump({'id': 'p', 'name': 'Pine Park', 'kind': 'park'}, open(os.path.join(data, 'p.json'), 'w'))
+            open(os.path.join(r, 'research', 'p.md'), 'w').write('text')
+            json.dump({'story': 'x', 'matters': 'y'}, open(os.path.join(o, 'p.json'), 'w'))
+            with mock.patch.object(g, 'article_read', return_value=True):
+                self.assertEqual([i[0] for i in g.todo(r, o, False, data)], ['p'])
+                os.makedirs(os.path.join(o, 'redrafted')); open(os.path.join(o, 'redrafted', 'p.json'), 'w').write('{}')
+                self.assertEqual(g.todo(r, o, False, data), [])
 
 
 if __name__ == '__main__': unittest.main()
