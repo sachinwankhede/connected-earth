@@ -203,6 +203,9 @@ class Places:
         if not str(cand.get('pinsrc') or '').strip():   # owner 15 Dec (#1662): no place without where its map point came from
             steps = {'pin': {'result': 'missing', 'detail': 'the map point has no source (pinsrc)'}}
             return _res('add', 'refused', None, dry, steps, 'pin', ['a new place needs the source of its map point (pinsrc)'])
+        import place_inputs
+        if not place_inputs.pin_ok(cand['pinsrc']):   # #2395: refused here, not after a whole run at the data check
+            return _res('add', 'refused', None, dry, {'pin': {'result': 'missing', 'detail': 'the map point source is not a link'}}, 'pin', ['pinsrc must be a link (or `unknown`, `region`), not %r' % str(cand['pinsrc'])])
         pid = self.new_id(cand)
         if not pid or not ID_RE.match(pid):
             steps = {'identity': {'result': 'missing', 'detail': 'no usable id for %r' % cand.get('name')}}
@@ -361,6 +364,9 @@ class Places:
         new = dict(self.places[pid]); new.update(changes)
         if dropstory: new.pop('story', None); new.pop('matters', None)
         moved = (new.get('lat'), new.get('lon')) != (self.places[pid].get('lat'), self.places[pid].get('lon'))
+        if pinsrc:
+            import place_inputs
+            if not place_inputs.pin_ok(pinsrc): return _res('update', 'refused', pid, dry, reason='pin', errors=['pinsrc must be a link (or `unknown`, `region`), not %r' % pinsrc])
         if moved and not pinsrc: return _res('update', 'refused', pid, dry, reason='pin', errors=['a moved map point needs its source (pinsrc)'])
         far = moved and _km(self.places[pid], new) > FAR_KM
         if far and new.get('stage') != 'pilot': return _res('update', 'refused', pid, dry, reason='pin', errors=['a map point moved over %d km takes the place to pilot (stage)' % FAR_KM])
