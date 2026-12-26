@@ -1,6 +1,6 @@
 {
- "story": "Blackwater National Wildlife Refuge was established in 1933 on Maryland's Eastern Shore as a waterfowl sanctuary. It consists of over 28,000 acres of freshwater impoundments, brackish tidal wetlands, open fields, and mixed evergreen and deciduous forests. The refuge is home to the formerly endangered Delmarva fox squirrel, the peregrine falcon, and the American bald eagle.",
- "matters": "The refuge serves as a critical migration highway called the Atlantic Flyway and hosts the largest breeding population of bald eagles on the East Coast north of Florida.",
+ "story": "Established in 1933, Blackwater National Wildlife Refuge is located on Maryland's Eastern Shore in the United States. It consists of over 28,000 acres of freshwater impoundments, brackish tidal wetlands, open fields, and mixed evergreen and deciduous forests.",
+ "matters": "The refuge serves as a waterfowl sanctuary for birds migrating along the Atlantic Flyway and hosts one of the highest concentrations of nesting bald eagles on the Atlantic coast.",
  "article": "Blackwater National Wildlife Refuge",
  "id": "mdblackwaternation",
  "name": "Blackwater National Wildlife Refuge",
@@ -8,8 +8,8 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 4452,
-  "candidatesTokenCount": 128,
-  "totalTokenCount": 4580,
+  "candidatesTokenCount": 100,
+  "totalTokenCount": 4552,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -18,5 +18,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-26T02:22:36+00:00"
+ "at": "2026-12-26T03:24:14+00:00"
 }

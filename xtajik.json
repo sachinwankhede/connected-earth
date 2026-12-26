@@ -1,6 +1,6 @@
 {
- "story": "Tajik National Park is a national park and nature reserve in eastern Tajikistan. It covers 26,116.74 square kilometres or a little over 18 percent of Tajikistan's total area, including parts of the Pamir Mountains. The area features a mix of steppe, desert, grassland and alpine regions.",
- "matters": "The park is home to species such as the snow leopard and Marco Polo sheep. It is also part of the Fedchenko Glacier, Uzoi Dam, and Karakul Lake.",
+ "story": "Tajik National Park is a national park and nature reserve in eastern Tajikistan. Established in 1992 and expanded in 2001, it covers 26,116.74 square kilometres and includes parts of the Pamir Mountains. The area features a mix of steppe, desert, grassland, and alpine regions.",
+ "matters": "It is part of the Fedchenko Glacier, which is the largest valley glacier in Eurasia and the world's longest outside the polar regions. Species known to live in the national park include the snow leopard and Marco Polo sheep.",
  "article": "Tajik National Park",
  "id": "xtajik",
  "name": "Tajik National Park (Mountains of the Pamirs)",
@@ -8,8 +8,8 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 6219,
-  "candidatesTokenCount": 119,
-  "totalTokenCount": 6338,
+  "candidatesTokenCount": 131,
+  "totalTokenCount": 6350,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -18,5 +18,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-26T02:28:33+00:00"
+ "at": "2026-12-26T03:25:27+00:00"
 }

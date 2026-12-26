@@ -1,28 +1,28 @@
 {
  "verdict": "flag",
  "problems": [
-  "The text claims the park is part of the Fedchenko Glacier, Uzoi Dam, and Karakul Lake."
+  "It is part of the Fedchenko Glacier"
  ],
- "reason": "The source text states the park contains these features, but it is geographically incorrect to say the park is 'part of' them; rather, they are features located within the park.",
+ "reason": "The text incorrectly states the park is part of the glacier, whereas the source text indicates the glacier is a feature located within the park.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Tajik National Park is a national park and nature reserve in eastern Tajikistan. It covers 26,116.74 square kilometres or a little over 18 percent of Tajikistan's total area, including parts of the Pamir Mountains. The area features a mix of steppe, desert, grassland and alpine regions.",
- "matters": "The park is home to species such as the snow leopard and Marco Polo sheep. It is also part of the Fedchenko Glacier, Uzoi Dam, and Karakul Lake.",
+ "story": "Tajik National Park is a national park and nature reserve in eastern Tajikistan. Established in 1992 and expanded in 2001, it covers 26,116.74 square kilometres and includes parts of the Pamir Mountains. The area features a mix of steppe, desert, grassland, and alpine regions.",
+ "matters": "It is part of the Fedchenko Glacier, which is the largest valley glacier in Eurasia and the world's longest outside the polar regions. Species known to live in the national park include the snow leopard and Marco Polo sheep.",
  "id": "xtajik",
  "name": "Tajik National Park (Mountains of the Pamirs)",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 6192,
-  "candidatesTokenCount": 89,
-  "totalTokenCount": 6281,
+  "promptTokenCount": 6204,
+  "candidatesTokenCount": 66,
+  "totalTokenCount": 6270,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 6192
+    "tokenCount": 6204
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-26T02:38:43+00:00",
- "rejected": "The text claims the park is part of the Fedchenko Glacier, Uzoi Dam, and Karakul Lake."
+ "at": "2026-12-26T03:27:05+00:00",
+ "rejected": "It is part of the Fedchenko Glacier"
 }

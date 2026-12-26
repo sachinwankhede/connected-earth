@@ -904,13 +904,13 @@ Why: A population of the long-tailed goral exists in the Korean Demilitarized Zo
 
 ## Tajik National Park (Mountains of the Pamirs) (`xtajik`)
 
-Problems: The text claims the park is part of the Fedchenko Glacier, Uzoi Dam, and Karakul Lake.
+Problems: It is part of the Fedchenko Glacier
 
-Judge: The source text states the park contains these features, but it is geographically incorrect to say the park is 'part of' them; rather, they are features located within the park. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+Judge: The text incorrectly states the park is part of the glacier, whereas the source text indicates the glacier is a feature located within the park. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
 
-Story: Tajik National Park is a national park and nature reserve in eastern Tajikistan. It covers 26,116.74 square kilometres or a little over 18 percent of Tajikistan's total area, including parts of the Pamir Mountains. The area features a mix of steppe, desert, grassland and alpine regions.
+Story: Tajik National Park is a national park and nature reserve in eastern Tajikistan. Established in 1992 and expanded in 2001, it covers 26,116.74 square kilometres and includes parts of the Pamir Mountains. The area features a mix of steppe, desert, grassland, and alpine regions.
 
-Why: The park is home to species such as the snow leopard and Marco Polo sheep. It is also part of the Fedchenko Glacier, Uzoi Dam, and Karakul Lake.
+Why: It is part of the Fedchenko Glacier, which is the largest valley glacier in Eurasia and the world's longest outside the polar regions. Species known to live in the national park include the snow leopard and Marco Polo sheep.
 
 ## Kaçkar Mountains National Park (`xturkey`)
 

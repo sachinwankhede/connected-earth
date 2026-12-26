@@ -56,9 +56,9 @@
 
 ## Blackwater National Wildlife Refuge (`mdblackwaternation`)
 
-**Story** (55 words): Blackwater National Wildlife Refuge was established in 1933 on Maryland's Eastern Shore as a waterfowl sanctuary. It consists of over 28,000 acres of freshwater impoundments, brackish tidal wetlands, open fields, and mixed evergreen and deciduous forests. The refuge is home to the formerly endangered Delmarva fox squirrel, the peregrine falcon, and the American bald eagle.
+**Story** (37 words): Established in 1933, Blackwater National Wildlife Refuge is located on Maryland's Eastern Shore in the United States. It consists of over 28,000 acres of freshwater impoundments, brackish tidal wetlands, open fields, and mixed evergreen and deciduous forests.
 
-**Why it matters** (28 words): The refuge serves as a critical migration highway called the Atlantic Flyway and hosts the largest breeding population of bald eagles on the East Coast north of Florida.
+**Why it matters** (29 words): The refuge serves as a waterfowl sanctuary for birds migrating along the Atlantic Flyway and hosts one of the highest concentrations of nesting bald eagles on the Atlantic coast.
 
 ## Calvert Cliffs State Park (`mdcalvertcliffssp`)
 

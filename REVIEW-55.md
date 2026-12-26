@@ -64,7 +64,7 @@
 
 **Story** (44 words): Scarborough State Beach is a public recreation area fronting the Atlantic Ocean in the town of Narragansett, Rhode Island. The state park comprises two units featuring saltwater bathing, picnicking, an observation tower, and a boardwalk, and was first developed with a pavilion in 1937.
 
-**Why it matters** (29 words): The State Government purchased the stone ruins of part of the Windswept Estate mansion located by the beach in an effort to preserve them and save them from demolition.
+**Why it matters** (28 words): The State Government purchased the stone ruins of part of the Windswept Estate mansion by the beach in an effort to preserve them and save them from demolition.
 
 ## Snake Den State Park (`risnakeden`)
 

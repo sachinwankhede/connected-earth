@@ -1,25 +1,25 @@
 {
  "verdict": "ok",
  "problems": [],
- "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "reason": "The texts are accurate, age-appropriate, and fully supported by the provided source material.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Blackwater National Wildlife Refuge was established in 1933 on Maryland's Eastern Shore as a waterfowl sanctuary. It consists of over 28,000 acres of freshwater impoundments, brackish tidal wetlands, open fields, and mixed evergreen and deciduous forests. The refuge is home to the formerly endangered Delmarva fox squirrel, the peregrine falcon, and the American bald eagle.",
- "matters": "The refuge serves as a critical migration highway called the Atlantic Flyway and hosts the largest breeding population of bald eagles on the East Coast north of Florida.",
+ "story": "Established in 1933, Blackwater National Wildlife Refuge is located on Maryland's Eastern Shore in the United States. It consists of over 28,000 acres of freshwater impoundments, brackish tidal wetlands, open fields, and mixed evergreen and deciduous forests.",
+ "matters": "The refuge serves as a waterfowl sanctuary for birds migrating along the Atlantic Flyway and hosts one of the highest concentrations of nesting bald eagles on the Atlantic coast.",
  "id": "mdblackwaternation",
  "name": "Blackwater National Wildlife Refuge",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 4435,
-  "candidatesTokenCount": 45,
-  "totalTokenCount": 4480,
+  "promptTokenCount": 4413,
+  "candidatesTokenCount": 42,
+  "totalTokenCount": 4455,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 4435
+    "tokenCount": 4413
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-26T02:31:03+00:00"
+ "at": "2026-12-26T03:26:02+00:00"
 }

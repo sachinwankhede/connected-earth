@@ -1,6 +1,6 @@
 {
  "story": "Scarborough State Beach is a public recreation area fronting the Atlantic Ocean in the town of Narragansett, Rhode Island. The state park comprises two units featuring saltwater bathing, picnicking, an observation tower, and a boardwalk, and was first developed with a pavilion in 1937.",
- "matters": "The State Government purchased the stone ruins of part of the Windswept Estate mansion located by the beach in an effort to preserve them and save them from demolition.",
+ "matters": "The State Government purchased the stone ruins of part of the Windswept Estate mansion by the beach in an effort to preserve them and save them from demolition.",
  "article": "Scarborough Beach (Rhode Island)",
  "id": "riscarboroughbeach",
  "name": "Scarborough Beach",
@@ -8,8 +8,8 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 3302,
-  "candidatesTokenCount": 110,
-  "totalTokenCount": 3412,
+  "candidatesTokenCount": 109,
+  "totalTokenCount": 3411,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -18,5 +18,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-26T02:24:12+00:00"
+ "at": "2026-12-26T03:24:32+00:00"
 }

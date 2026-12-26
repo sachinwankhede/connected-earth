@@ -80,9 +80,9 @@
 
 ## Konza Prairie and the Flint Hills (`xusks`)
 
-**Story** (53 words): The Konza Prairie Biological Station is an 8,616-acre protected area of native tallgrass prairie in the Flint Hills of northeastern Kansas. Owned by The Nature Conservancy and Kansas State University, it is located approximately 10 kilometres south of Manhattan, Kansas. A herd of approximately 200 bison graze on 2,400 acres of its hills.
+**Story** (39 words): Konza Prairie is an 8,616-acre protected area of native tallgrass prairie located in northeastern Kansas. It features a continental climate with warm summers and cold winters, supporting native plants like big bluestem and animals such as the American bison.
 
-**Why it matters** (32 words): It serves as a natural laboratory for the study of ecological patterns and processes in native tallgrass prairie ecosystems, and is one of 26 sites within the Long Term Ecological Research Network.
+**Why it matters** (27 words): The site provides a natural laboratory for studying native tallgrass prairie ecosystems within the largest remaining area of unplowed tallgrass prairie in North America, the Flint Hills.
 
 ## Cape Cod National Seashore (`xusma`)
 

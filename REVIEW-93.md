@@ -80,7 +80,7 @@
 
 ## Greater Yellowstone (`yellowstone`)
 
-**Story** (52 words): Yellowstone National Park is a national park of the United States located mainly in the northwest corner of the state of Wyoming, with small portions extending into Montana and Idaho. Established on March 1, 1872, it spans an area of 3,468.4 sq mi and is known for its wildlife and geothermal features.
+**Story** (42 words): Yellowstone National Park is located mainly in the northwest corner of Wyoming, with small portions extending into Montana and Idaho. Established on March 1, 1872, it spans an area of 3,468.4 sq mi and is known for its wildlife and geothermal features.
 
-**Why it matters** (39 words): The park is the centerpiece of the Greater Yellowstone Ecosystem, which is the largest remaining nearly intact ecosystem in the Earth's northern temperate zone. It is inhabited by grizzly bears, cougars, wolves, and free-ranging herds of bison and elk.
+**Why it matters** (24 words): The park is the centerpiece of the Greater Yellowstone Ecosystem, which is the largest remaining nearly intact ecosystem in the Earth's northern temperate zone.
 
