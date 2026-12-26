@@ -118,12 +118,12 @@ class CheckPlace(Base):
 
 class Add(Base):
     def test_a_whole_place_is_written_after_its_files(self):
-        done = []; r = self.pl.ensure({'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park', 'prefix': '', 'pinsrc': 'Wikipedia: New Park'}, gather_ok(committed=done), self.ledger)
+        done = []; r = self.pl.ensure({'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park', 'prefix': '', 'pinsrc': 'https://en.wikipedia.org/wiki/New_Park'}, gather_ok(committed=done), self.ledger)
         self.assertEqual((r['status'], r['id']), ('added', 'newpark')); self.assertEqual(done, ['newpark']); self.assertTrue(self.exists('data/places/newpark.json'))
-        self.assertEqual(self.pl.ensure({'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park', 'pinsrc': 'Wikipedia: New Park'}, gather_ok(), self.ledger)['status'], 'exists')   # idempotent
+        self.assertEqual(self.pl.ensure({'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park', 'pinsrc': 'https://en.wikipedia.org/wiki/New_Park'}, gather_ok(), self.ledger)['status'], 'exists')   # idempotent
 
     def test_a_dry_run_writes_nothing(self):
-        r = self.pl.ensure({'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park', 'pinsrc': 'Wikipedia: New Park'}, gather_ok(), self.ledger, dry=True)
+        r = self.pl.ensure({'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park', 'pinsrc': 'https://en.wikipedia.org/wiki/New_Park'}, gather_ok(), self.ledger, dry=True)
         self.assertEqual(r['status'], 'added'); self.assertFalse(self.exists('data/places/newpark.json')); self.assertFalse(self.exists('data/ledger/place.json'))
 
     def test_every_required_step_refuses_when_it_is_missing(self):
@@ -132,22 +132,22 @@ class Add(Base):
             def g(cand, pid, step=step):
                 steps = {s: {'result': 'found', 'detail': 'ok'} for s in contracts.PLACE_REQUIRED}; steps[step] = {'result': 'missing', 'detail': 'none'}
                 return steps, place(pid), (lambda: self.fail('commit must not run'))
-            r = pl.ensure({'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park', 'pinsrc': 'Wikipedia: New Park'}, g, led)
+            r = pl.ensure({'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park', 'pinsrc': 'https://en.wikipedia.org/wiki/New_Park'}, g, led)
             self.assertEqual((r['status'], r['reason']), ('refused', step)); self.assertFalse(os.path.exists(os.path.join(d, 'data/places/newpark.json')))
             self.assertEqual(led.get('New Park')['reason'], step)
 
     def test_a_picture_is_not_required_to_add_a_place_to_pilot(self): self.assertNotIn('picture', contracts.PLACE_REQUIRED)   # owner 10 Dec: a missing picture is missing data, allowed in pilot and required for main (build/promote_check.py)
 
     def test_a_duplicate_is_refused_and_named(self):
-        r = self.pl.ensure({'name': 'Park One Trail', 'lat': 41.01, 'lon': -90.0, 'wiki': 'Trail', 'pinsrc': 'x'}, gather_ok(), self.ledger)
+        r = self.pl.ensure({'name': 'Park One Trail', 'lat': 41.01, 'lon': -90.0, 'wiki': 'Trail', 'pinsrc': 'https://example.org/x'}, gather_ok(), self.ledger)
         self.assertEqual((r['status'], r['reason']), ('refused', 'duplicate')); self.assertIn('p1', r['steps']['identity']['detail'])
 
     def test_a_place_that_breaks_a_rule_is_refused_whole(self):
-        r = self.pl.ensure({'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park', 'pinsrc': 'Wikipedia: New Park'}, gather_ok(place(nodes=nodes(3))), self.ledger)
+        r = self.pl.ensure({'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park', 'pinsrc': 'https://en.wikipedia.org/wiki/New_Park'}, gather_ok(place(nodes=nodes(3))), self.ledger)
         self.assertEqual((r['status'], r['reason']), ('refused', 'place')); self.assertFalse(self.exists('data/places/newpark.json'))
 
     def test_a_refusal_that_is_added_later_leaves_the_ledger(self):
-        c = {'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park', 'pinsrc': 'Wikipedia: New Park'}
+        c = {'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park', 'pinsrc': 'https://en.wikipedia.org/wiki/New_Park'}
         def g(cand, pid):
             steps = {s: {'result': 'found', 'detail': 'ok'} for s in contracts.PLACE_REQUIRED}; steps['outline'] = {'result': 'missing', 'detail': 'none'}; return steps, place(pid), (lambda: None)
         self.pl.ensure(c, g, self.ledger); self.assertIsNotNone(cl.Ledger('place', self.d).get('New Park'))
@@ -229,14 +229,14 @@ class Update(Base):
         c = {'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park'}
         r = self.pl.ensure(c, gather_ok(), self.ledger); self.assertEqual((r['status'], r['reason']), ('refused', 'pin'))
         self.assertFalse(os.path.exists(self.pl.path('newpark')))
-        r = self.pl.ensure(dict(c, pinsrc=' Wikipedia: New Park '), gather_ok(), self.ledger); self.assertEqual(r['status'], 'added')
-        rec = json.load(open(os.path.join(self.d, 'data', 'place_inputs', 'newpark.json')))['pin']; self.assertEqual((rec['src'], rec['lat'], rec['lon']), ('Wikipedia: New Park', 40.0, -100.0))
+        r = self.pl.ensure(dict(c, pinsrc=' https://en.wikipedia.org/wiki/New_Park '), gather_ok(), self.ledger); self.assertEqual(r['status'], 'added')
+        rec = json.load(open(os.path.join(self.d, 'data', 'place_inputs', 'newpark.json')))['pin']; self.assertEqual((rec['src'], rec['lat'], rec['lon']), ('https://en.wikipedia.org/wiki/New_Park', 40.0, -100.0))
 
     def test_a_moved_point_needs_its_source_and_the_source_is_kept_beside_the_place(self):   # owner 14 Dec, #1662
         at = self.pl.places['p1']['lat'] + 0.001
         r = self.pl.update('p1', {'lat': at}); self.assertEqual((r['status'], r['reason']), ('refused', 'pin'))
-        r = self.pl.update('p1', {'lat': at, 'pinsrc': 'Wikipedia: X'}); self.assertEqual(r['status'], 'updated')
-        rec = json.load(open(os.path.join(self.d, 'data', 'place_inputs', 'p1.json')))['pin']; self.assertEqual((rec['src'], rec['lat']), ('Wikipedia: X', at))
+        r = self.pl.update('p1', {'lat': at, 'pinsrc': 'https://en.wikipedia.org/wiki/X'}); self.assertEqual(r['status'], 'updated')
+        rec = json.load(open(os.path.join(self.d, 'data', 'place_inputs', 'p1.json')))['pin']; self.assertEqual((rec['src'], rec['lat']), ('https://en.wikipedia.org/wiki/X', at))
         self.assertNotIn('pinsrc', json.load(open(self.pl.path('p1'))))
 
 
@@ -326,7 +326,7 @@ class RealData(unittest.TestCase):
 
 class Admission(Base):
     """DATA-RULES P7: a place is added only when it meets the floors and has a record behind every link; an update never adds a problem."""
-    CAND = {'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park', 'pinsrc': 'Wikipedia: New Park'}
+    CAND = {'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park', 'pinsrc': 'https://en.wikipedia.org/wiki/New_Park'}
 
     def refused(self, pl):
         r = self.pl.ensure(self.CAND, gather_ok(pl), self.ledger)
@@ -512,6 +512,14 @@ class FarPinMove(Base):   # #2390: a point moved far is another place on the gro
     def test_a_main_place_goes_to_pilot_when_moved_far(self):
         p = json.load(open(os.path.join(self.d, 'data/places/p1.json'))); del p['stage']; RT.w(self.d, 'data/places/p1.json', p, indent=1)
         r = P.Places(self.d).update('p1', dict(self.move), area='search'); self.assertEqual((r['status'], r['reason']), ('refused', 'pin'))
+
+
+class PinSourceIsALink(Base):   # #2395
+    def test_a_sentence_is_refused_for_a_new_and_a_moved_point(self):
+        said = 'Wikidata coordinate of the item'
+        c = {'id': 'newpark', 'name': 'New Park', 'lat': 40.0, 'lon': -100.0, 'wiki': 'New Park', 'pinsrc': said}
+        r = self.pl.ensure(c, gather_ok(), self.ledger); self.assertEqual((r['status'], r['reason']), ('refused', 'pin'))
+        r = self.pl.update('p1', {'lat': 41.01, 'pinsrc': said}); self.assertEqual((r['status'], r['reason']), ('refused', 'pin'))
 
 
 if __name__ == '__main__':

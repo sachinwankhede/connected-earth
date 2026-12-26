@@ -86,21 +86,21 @@ class Run(PT.Base):
     def boom(self, cand, pid): raise AssertionError('nothing is downloaded for a duplicate')
 
     def test_a_duplicate_is_refused_before_any_download(self):
-        res = A.run_all(self.d, [{'name': 'Park One Trail', 'state': 'IL', 'lat': 41.01, 'lon': -90.0, 'wiki': 'Trail', 'pinsrc': 'x'}], gather=self.boom)
+        res = A.run_all(self.d, [{'name': 'Park One Trail', 'state': 'IL', 'lat': 41.01, 'lon': -90.0, 'wiki': 'Trail', 'pinsrc': 'https://example.org/x'}], gather=self.boom)
         self.assertEqual((res[0]['status'], res[0]['reason']), ('refused', 'duplicate'))
 
     def test_the_article_found_by_the_gather_is_checked_against_every_place(self):
         def g(cand, pid):
             steps = {s: {'result': 'found', 'detail': 'ok'} for s in tuple(contracts.PLACE_REQUIRED) + ('picture',)}
             return steps, PT.place(pid, imgwiki='Park One Image', name='Elsewhere Place', short='Elsewhere'), (lambda: self.fail('commit must not run'))
-        res = A.run_all(self.d, [{'name': 'Far Away Park', 'state': 'IL', 'lat': 10.0, 'lon': 10.0, 'pinsrc': 'x'}], gather=g)
+        res = A.run_all(self.d, [{'name': 'Far Away Park', 'state': 'IL', 'lat': 10.0, 'lon': 10.0, 'pinsrc': 'https://example.org/x'}], gather=g)
         self.assertEqual((res[0]['status'], res[0]['reason']), ('refused', 'duplicate')); self.assertIn('p1', res[0]['steps']['identity']['detail'])
 
     def test_the_state_prefix_makes_the_id(self):
         def g(cand, pid):
             steps = {s: {'result': 'found', 'detail': 'ok'} for s in tuple(contracts.PLACE_REQUIRED) + ('picture',)}
             return steps, PT.place(pid, imgwiki='Brand New Article'), (lambda: None)
-        res = A.run_all(self.d, [{'name': 'Brand New State Park', 'state': 'IL', 'lat': 10.0, 'lon': 10.0, 'pinsrc': 'x'}], dry=True, gather=g)
+        res = A.run_all(self.d, [{'name': 'Brand New State Park', 'state': 'IL', 'lat': 10.0, 'lon': 10.0, 'pinsrc': 'https://example.org/x'}], dry=True, gather=g)
         self.assertEqual((res[0]['status'], res[0]['id']), ('added', 'ilbrandnew'))
 
 
@@ -118,11 +118,11 @@ class Story(PT.Base):
     def test_a_dry_run_makes_no_call_and_is_not_a_failure(self):
         entry, text, step = self.run_step([], dry=True)
         self.assertEqual((entry, step['result']), (None, 'dry'))
-        res = A.run_all(self.d, [{'name': 'Brand New State Park', 'state': 'IL', 'lat': 10.0, 'lon': 10.0, 'pinsrc': 'x'}], dry=True, gather=lambda c, pid: ({**{s: {'result': 'found', 'detail': 'ok'} for s in tuple(contracts.PLACE_REQUIRED) + ('picture',)}, 'story': step}, PT.place(pid, imgwiki='Brand New Article'), lambda: None))
+        res = A.run_all(self.d, [{'name': 'Brand New State Park', 'state': 'IL', 'lat': 10.0, 'lon': 10.0, 'pinsrc': 'https://example.org/x'}], dry=True, gather=lambda c, pid: ({**{s: {'result': 'found', 'detail': 'ok'} for s in tuple(contracts.PLACE_REQUIRED) + ('picture',)}, 'story': step}, PT.place(pid, imgwiki='Brand New Article'), lambda: None))
         self.assertEqual(res[0]['status'], 'added')   # in a live run the same 'dry' step would refuse (see the next test)
 
     def test_a_live_run_adds_a_place_without_a_passing_story(self):
-        res = A.run_all(self.d, [{'name': 'Brand New State Park', 'state': 'IL', 'lat': 10.0, 'lon': 10.0, 'pinsrc': 'x'}], gather=lambda c, pid: ({**{s: {'result': 'found', 'detail': 'ok'} for s in tuple(contracts.PLACE_REQUIRED) + ('picture',)}, 'story': {'result': 'missing', 'detail': 'flagged'}}, PT.place(pid, imgwiki='Brand New Article'), lambda: None))
+        res = A.run_all(self.d, [{'name': 'Brand New State Park', 'state': 'IL', 'lat': 10.0, 'lon': 10.0, 'pinsrc': 'https://example.org/x'}], gather=lambda c, pid: ({**{s: {'result': 'found', 'detail': 'ok'} for s in tuple(contracts.PLACE_REQUIRED) + ('picture',)}, 'story': {'result': 'missing', 'detail': 'flagged'}}, PT.place(pid, imgwiki='Brand New Article'), lambda: None))
         self.assertEqual(res[0]['status'], 'added')   # owner 10 Dec: no story is missing data, not bad data
 
     def test_no_key_is_a_missing_step(self):
@@ -150,7 +150,7 @@ class Story(PT.Base):
 
     def test_a_live_run_is_capped(self):
         import io, contextlib
-        items = json.dumps([{'name': 'P%d' % i, 'state': 'IL', 'lat': 1, 'lon': 1, 'pinsrc': 'x'} for i in range(A.MAX_LIVE + 1)]); f = os.path.join(self.d, 'c.json'); open(f, 'w').write(items)
+        items = json.dumps([{'name': 'P%d' % i, 'state': 'IL', 'lat': 1, 'lon': 1, 'pinsrc': 'https://example.org/x'} for i in range(A.MAX_LIVE + 1)]); f = os.path.join(self.d, 'c.json'); open(f, 'w').write(items)
         with contextlib.redirect_stdout(io.StringIO()): self.assertEqual(A.main(['--file', f]), 1)
 
 

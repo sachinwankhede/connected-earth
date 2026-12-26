@@ -91,6 +91,12 @@ def places(root):
             if isinstance(e, dict) and e.get('nodes') is not None: yield f[:-5], e
 
 
+def pin_ok(src):
+    """A map-point source is a link we can follow, or `unknown`, or `region` (#1793). One rule for the writer and the data check (#2395)."""
+    src = str(src or '').strip()
+    return src in ('unknown', 'region') or src.startswith(('https://', 'http://'))
+
+
 class PlaceInputs:
     def __init__(self, root=ROOT):
         self.root = root; d = os.path.join(root, *DIR); self.recs = {}
@@ -213,7 +219,7 @@ class PlaceInputs:
             elif not (pin.get('src') and (pin.get('lat'), pin.get('lon')) == (e.get('lat'), e.get('lon'))): errs.append('%s: the map point is not the one its source was recorded for: a moved point needs its source (pinsrc, #1662)' % pid)
         unk = sum(1 for pid, e in places(self.root) if ((self.recs.get(pid) or {}).get('pin') or {}).get('src') == 'unknown')
         reg = sum(1 for pid, e in places(self.root) if ((self.recs.get(pid) or {}).get('pin') or {}).get('src') == 'region')
-        notlink = sum(1 for pid, e in places(self.root) if (lambda p: p.get('src') and p['src'] not in ('unknown', 'region') and not str(p['src']).startswith('http'))((self.recs.get(pid) or {}).get('pin') or {}))
+        notlink = sum(1 for pid, e in places(self.root) if (lambda p: p.get('src') and not pin_ok(p['src']))((self.recs.get(pid) or {}).get('pin') or {}))
         fi = false_inside(self.root, [(pid, self.recs[pid]['pin']) for pid, e in places(self.root) if (self.recs.get(pid) or {}).get('pin')])
         if len(fi) > PIN_INSIDE_FALSE_LIMIT: errs.append('%d places have a map point whose source says it lies inside the boundary while it does not (#1928), over the limit of %d: the writer and this check use one test (lib/outline_check.inside); first %s' % (len(fi), PIN_INSIDE_FALSE_LIMIT, ', '.join(fi[:5])))
         if reg > PIN_REGION_LIMIT: errs.append('%d places have a map point recorded as `region`, over the limit of %d (#1845): only a large region, not a place, has no point to source' % (reg, PIN_REGION_LIMIT))
