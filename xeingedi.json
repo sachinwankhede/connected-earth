@@ -1,0 +1,22 @@
+{
+ "story": "Ein Gedi Nature Reserve is an oasis and a nature reserve in Israel, situated on the eastern slopes of the Judean Desert and bordering the Dead Sea. Declared at the end of 1971, it covers 14 km2 and serves as a home for the Nubian ibex and the rock hyrax.",
+ "matters": "The reserve is a sanctuary for many types of plant, bird and animal species, featuring vegetation from the tropical, desert, Mediterranean, and steppe regions.",
+ "article": "Ein Gedi Nature Reserve",
+ "id": "xeingedi",
+ "name": "Ein Gedi Nature Reserve",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2916,
+  "candidatesTokenCount": 113,
+  "totalTokenCount": 3029,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2916
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-27T06:58:52+00:00"
+}

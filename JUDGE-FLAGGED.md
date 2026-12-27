@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1306 passed, 93 flagged. Read only these; the judge flags or passes and never edits.
+1317 passed, 97 flagged. Read only these; the judge flags or passes and never edits.
 
 ## De Gray State Park (`ardegray`)
 
@@ -772,6 +772,36 @@ Story: Guernsey Reservoir State Park is located in Wyoming, USA. It is home to v
 
 Why: The park provides a habitat for recorded species where animals like the American goldfinch eat common sunflowers and coyotes prey on gopher snakes.
 
+## Arenal Volcano National Park (`xarenalvolcanonat`)
+
+Problems: most of the 850 bird species identified in Costa Rica can be found within its borders
+
+Judge: The source text states that most of the 850 species identified in Costa Rica can be found within the park, but this is a factual error as it is impossible for a single park to contain the majority of a country's entire bird population. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Arenal Volcano National Park is a Costa Rican national park in the central part of the country. It encompasses the Arenal Volcano, the most active in the country, and a second volcano named Chato. The park protects eight of Costa Rica's 12 life zones.
+
+Why: The park is popular with birders because most of the 850 bird species identified in Costa Rica can be found within its borders, including the endangered resplendent quetzal.
+
+## Côn Đảo National Park (`xcondaonational`)
+
+Problems: The text states the park is in Ho Chi Minh City, but the source text identifies it as being on Côn Đảo Island in coastal southeastern Vietnam.
+
+Judge: The source text does not support the claim that the park is located in Ho Chi Minh City, which is a major city on the mainland, not the island location of the park. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Côn Đảo National Park is located on Côn Đảo Island in coastal southeastern Vietnam. The park includes a part of the island and the surrounding sea. It is characterized by a diverse ecosystem.
+
+Why: Many species of corals as well as sea turtles, dolphins, and endangered dugongs are found here. In 2006, a delegation of UNESCO Vietnam representatives concluded that the park is eligible to be a natural-cultural mixture World Heritage.
+
+## De Zoom–Kalmthoutse Heide Cross-Border Park (`xdezoomkalmthouts`)
+
+Problems: The text states the park extends over 37.50 square kilometres, but the source indicates it was expanded by 2,000 hectares (20 square kilometres) a decade after its initial 4,000-hectare (40 square kilometres) establishment, making the current size approximately 60 square kilometres.
+
+Judge: The size mentioned in the text is outdated and contradicts the current size provided in the source text. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: De Zoom–Kalmthoutse Heide Cross-Border Park is located on the Belgian–Dutch border and extends over 37.50 square kilometres. Established in 2001, a very large part of the park is covered with heath.
+
+Why: The area has been part of the Ramsar Convention for the Protection of Important Wetlands since 1986. The Flemish part was designated a bird sanctuary in 1988.
+
 ## Lake Abbe (`xdjibouti`)
 
 Problems: The text claims the lake is part of a chain of six connected lakes.
@@ -871,6 +901,16 @@ Judge: The species of baboon mentioned in the text does not match the species li
 Story: Lake Malawi National Park is a national park located at the southern end of Lake Malawi in Malawi, Southeast Africa. It covers approximately 95 square kilometres of land and water, including a headland, the foreshore, and several small rocky islands. The park is home to mammals such as chacma baboons and leopards, as well as crocodiles and numerous bird species.
 
 Why: Inscribed as a UNESCO World Heritage Site in 1984, the park is of global importance for biodiversity conservation due to its fish diversity. It shelters over 350 species of cichlid fish that provide an outstanding example of evolution at work.
+
+## Matobo National Park (`xmatobonational`)
+
+Problems: The text claims the park contains the highest concentration of leopards worldwide, but the source text states it contains the highest concentration of black eagles worldwide and the highest concentration of leopards is not supported.
+
+Judge: The text incorrectly attributes the 'highest concentration worldwide' status to leopards instead of black eagles, which is a factual error based on the provided source. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
+
+Story: Matobo National Park is located in southern Zimbabwe and is the oldest national park in the country, established in 1926. It features smooth whaleback dwalas and broken kopjes formed over 2 billion years ago. The park is home to white rhinos, leopards, and a wide diversity of flora and fauna.
+
+Why: The park contains the highest concentration of black eagles worldwide and forms the core of the Matobo Hills, which were designated as a UNESCO World Heritage Site in 2003.
 
 ## Mount Harriet National Park (`xmountmanipurnati`)
 

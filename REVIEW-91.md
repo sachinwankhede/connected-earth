@@ -1,92 +1,92 @@
 # REVIEW-91.md
 
-## Nyungwe Forest National Park (`xrwanda`)
+## Nanda Devi National Park (`xnandadevinationa`)
 
-**Story** (46 words): Nyungwe Forest National Park is located in southwestern Rwanda, covering approximately 1,019 square kilometres of rainforest, bamboo, grassland, swamps, and bogs. Established in 2004, it reaches a maximum altitude of 3,000 metres at Mount Bigugu. It is widely considered the best preserved montane rainforest in Africa.
+**Story** (50 words): Nanda Devi National Park is situated around the peak of Nanda Devi in northern India. Established in 1982, the entire park lies at an elevation of more than 3,500 m above mean sea level. It is home to animals such as the snow leopard, Himalayan black bear, and Himalayan tahr.
 
-**Why it matters** (37 words): The park is a priority for conservation in Africa, containing 13 primate species and a high number of restricted-range species found only in the Albertine Rift montane forests ecoregion. It shelters colonies of chimpanzees and Angola colobus.
+**Why it matters** (33 words): The national park is embedded in the Nanda Devi Biosphere Reserve and was inscribed a World Heritage Site by UNESCO in 1988. It shelters a wide variety of flora, including 17 rare species.
 
-## Farasan Islands Marine Reserve (`xsaudi`)
+## Lagoons of New Caledonia: Reef Diversity and Associated Ecosystems (`xnewcal`)
 
-**Story** (51 words): The Farasan Islands Marine Reserve spans 1050 km² in the southeastern Red Sea within Saudi Arabia, featuring nearly 200 coral islands and islets. It is home to the Arabian gazelle and hosts migratory birds in winter. Oceanic animals such as dugongs and sea turtles also live in the warm shallow sea.
+**Story** (38 words): The Lagoons of New Caledonia are located in New Caledonia in the South Pacific. The New Caledonian barrier reef surrounds Grande Terre and reaches a length of 1,500 kilometres. The reef encloses a lagoon of 24,000 square kilometres.
 
-**Why it matters** (24 words): The reserve shelters vulnerable and endangered species like dugongs and green and hawksbill sea turtles, and protects the Arabian gazelle in its natural habitat.
+**Why it matters** (32 words): The reef has great species diversity with a high level of endemism, hosting the third-largest population of endangered dugongs on Earth and serving as an important nesting site for green sea turtles.
 
-## Djoudj National Bird Sanctuary (`xsenegal`)
+## Indio Maiz Biological Reserve (`xnicaragua`)
 
-**Story** (42 words): Djoudj National Bird Sanctuary lies on the southeast bank of the Senegal River in Senegal. Covering an area of 16,000 hectares, it is the world's 3rd largest ornithological reserve. It provides wetland habitats for large populations of pelicans, flamingos, crocodiles, and manatees.
+**Story** (52 words): Indio Maiz Biological Reserve covers about 3,180 square kilometers on the southeastern corner of Nicaragua bordering the San Juan River and Costa Rica. It is one of the largest protected lowland forest systems in Central America and is rich in biodiversity, providing a home for jaguars, Baird's tapirs, and great green macaws.
 
-**Why it matters** (28 words): It is a World Heritage Site that serves as a very popular wintering site for migrating birds crossing the Sahara, including aquatic warblers and millions of other birds.
+**Why it matters** (29 words): It is a key component in the proposed Mesoamerican Biological Corridor and serves as an important population stronghold for endangered species like the great green macaw and the jaguar.
 
-## Đerdap National Park (`xserbia`)
+## Cross River National Park (`xnigeria`)
 
-**Story** (34 words): Đerdap National Park stretches along the right bank of the Danube River in Serbia. Established in 1974, the forest park spans 63,786.5 hectares and features the long Đerdap gorge, mountainous terrain, caves, and springs.
+**Story** (43 words): Cross River National Park is a national park in Nigeria with an area of about 4,000 square kilometres. It features primary moist tropical rainforests and mangrove swamps, and borders Korup National Park in Cameroon. Rare animals like common chimpanzees and drills live here.
 
-**Why it matters** (26 words): The heavily forested area is rich in animal life and provides a protected habitat for diverse plant species and rare wildlife such as the Eurasian lynx.
+**Why it matters** (29 words): The park is a biodiversity hotspot and part of the Guinean Forests of West Africa. It is one of the two parts of Nigeria where Xavier's greenbul is found.
 
-## Gola Rainforest National Park (`xsierra`)
+## Mount Paektu (`xnkorea`)
 
-**Story** (31 words): Gola Rainforest National Park protects Sierra Leone's largest tract of rainforest, covering 71,070 ha in the east of the country. It is home to western chimpanzees, pygmy hippopotamuses, and forest elephants.
+**Story** (44 words): Mount Paektu is an active stratovolcano on the Chinese–North Korean border, standing at 2,744 meters tall. It features a caldera containing Heaven Lake, which serves as the source for several rivers. The mountain holds deep cultural significance as an ancestral homeland and national symbol.
 
-**Why it matters** (32 words): The park forms part of the Upper Guinea Forest, a biodiversity hotspot that stretches from Guinea to Togo. It is designated as a World Heritage Site as part of the Gola-Tiwai complex.
+**Why it matters** (26 words): The mountain is part of the Changbai Mountains range and provides a vital habitat for species such as the Siberian tiger, wild boar, and brown bear.
 
-## Sirmilik National Park (`xsirmiliknational`)
+## Ras al Jinz Turtle Reserve and Arabian Sea coast (`xoman`)
 
-**Story** (39 words): Sirmilik National Park is located in the Qikiqtaaluk Region, Nunavut, Canada. The national park was first established as a bird sanctuary in 1965 and officially became a national park in 2001. In Inuktitut, the name means place of glaciers.
+**Story** (52 words): Ras Al Jinz Turtle Reserve is located in Oman on the easternmost peninsula. Designated as a nature reserve on 23 April 1996, it hosts one of the most important populations of green turtles in the Indian Ocean. Throughout the year, these turtles haul their weight from the sea to lay their eggs.
 
-**Why it matters** (36 words): The park serves as an important bird sanctuary and contains polar bears. Its north shore faces Lancaster Sound, which is a polar bear maternity den area and is noted for its high concentrations of marine wildlife.
+**Why it matters** (22 words): It provides a vital breeding ground for green sea turtles, which are part of the biologically productive Arabian Sea large marine ecosystem.
 
-## Korean Demilitarized Zone (`xskorea`)
+## Deosai National Park (`xpakistan`)
 
-**Story** (40 words): The Korean Demilitarized Zone is a strip of land running across the Korean Peninsula in South Korea. It is 250 kilometers long and about 4 kilometers wide. It serves as a border barrier that divides the peninsula roughly in half.
+**Story** (50 words): Deosai National Park protects 843 square kilometres of high-elevation alpine plain in Pakistan. Situated at an average elevation of 4,114 metres above sea level, it is the second highest plateau in the world. The park is home to rich flora and fauna of the Karakoram-West Tibetan Plateau alpine steppe eco-region.
 
-**Why it matters** (22 words): A population of the long-tailed goral exists in the Korean Demilitarized Zone. The long-tailed goral is classified as endangered in South Korea.
+**Why it matters** (34 words): The national park was established to protect the survival of the critically endangered Himalayan brown bear and its habitat. The plateau is currently home to the most significant and stable Himalayan brown bear population.
 
-## Triglav National Park (`xslovenia`)
+## Judean Desert and Wadi Qelt (`xpalestine`)
 
-**Story** (53 words): Triglav National Park is the only national park in Slovenia, located in the northwestern part of the country. Established in its modern form in 1981, it covers an area of 880 km². Mount Triglav stands almost in the middle of the park, and the area is home to over 700 species of animals.
+**Story** (38 words): The Judean Desert and Wadi Qelt stretch across the West Bank and Israel, descending from the Judean Mountains to the Dead Sea. This dry desert and valley region features deep ravines, perennial springs, and a well-preserved natural environment.
 
-**Why it matters** (26 words): The park spans two major watersheds, the Sava River watershed and the Soča River watershed. It also protects diverse wildlife, including Alpine chamois and Alpine ibex.
+**Why it matters** (37 words): The desert and wadi support a unique variety of flora and fauna, including rock hyraxes and Nubian ibex living on the cliffs. It is also recognized as an Important Bird Area for its populations of wild birds.
 
-## Marovo Lagoon (`xsolomon`)
+## Pantanal Matogrossense National Park (`xpantanalmatogros`)
 
-**Story** (50 words): Marovo Lagoon is the largest double-barrier enclosed lagoon in the world, covering 700 square kilometres in the Western Province of the Solomon Islands between Vangunu and Nggatokae islands. It is protected by a double barrier reef system and includes many islands where some people live and speak the Marovo language.
+**Story** (45 words): Pantanal Matogrossense National Park is a national park in Brazil covering 135,606 hectares. Created on 24 September 1981, it sits in the Pantanal biome where the Cuiabá River runs through it. Protected species such as the jaguar, ocelot, and giant otter live in the park.
 
-**Why it matters** (25 words): The Marovo Lagoon World Heritage Area is considered an area of high biodiversity and conservation value, featuring high live coral cover in the Western Province.
+**Why it matters** (32 words): The park is in the Pantanal Biosphere Reserve and was listed as a Wetland of International Importance under the Ramsar Convention in 1993. It adjoins the Guirá State Park to the north.
 
-## Lag Badana National Park (Bush-Bush) (`xsomalia`)
+## Defensores del Chaco National Park (`xparaguay`)
 
-**Story** (58 words): Lag Badana National Park is a national park of Somalia located on the far southern coast, next to the border with Kenya. It was the first national park to be established in the country. The Lag Badana area contains over 200 vascular plant species and is home to rare small animals in the forests like the lesser kudu.
+**Story** (39 words): Defensores del Chaco National Park is the largest protected area in Paraguay, covering an area of 720.000 ha. Created on 6 August 1975, the park covers a vast plain with low forests, thorn bushes, and various species of cactus.
 
-**Why it matters** (24 words): Since 2005, the protected area is considered a Lion Conservation Unit, and the park has been designated an Important Bird Area by BirdLife International.
+**Why it matters** (31 words): The park is an excellent area for large mammals such as the jaguar, puma, Chacoan peccary, and South American tapir, and includes Cerro León, a unique geological formation in the Chaco.
 
-## Daallo Forest (`xsomaliland`)
+## Varirata National Park and the Owen Stanley foothills (`xpng`)
 
-**Story** (44 words): Daallo Forest is a national park located in the eastern Sanaag region of Somaliland, forming part of the Ogo Mountains. The reserve features an unspoiled wilderness with dense evergreen forest on a limestone and gypsum escarpment, where some trees are over 1000 years old.
+**Story** (31 words): Varirata National Park and the Owen Stanley foothills are located in Papua New Guinea. This forest area is home to wildlife including the Raggiana bird-of-paradise, hooded pitohui, and spectacled flying fox.
 
-**Why it matters** (29 words): The site is designated an Important Bird Area by BirdLife International and supports high-elevation species and characteristic fauna of the North Somali mountains such as the endemic Warsangli linnet.
+**Why it matters** (25 words): The park provides a habitat for forest species such as the Raggiana bird-of-paradise, which is an important seed disperser of fruiting trees in New Guinea.
 
-## The Sudd (Ramsar wetland) (`xssudan`)
+## Peneda-Gerês National Park (`xportugal`)
 
-**Story** (59 words): The Sudd is a vast swamp in South Sudan, formed by the White Nile's Baḥr al-Jabal section. Designated as a Ramsar Wetland of International Importance in 2006, an area of 57,000 square kilometres was designated. The shallow and flat inland delta covers an area varying from over 30,000 square kilometres to over 130,000 square kilometres during the wet season.
+**Story** (45 words): Peneda-Geres National Park covers an area of 695.9 km2 in Norte Region, Portugal. Created in May 1971, it is the oldest protected area and the only national park in the country. Precipitous valleys crossed by high flowing streams host lush temperate broadleaf and mixed forests.
 
-**Why it matters** (18 words): Hydrologically the Sudd plays an important role in storing floodwaters and trapping sediments from the Bahr al Jabal.
+**Why it matters** (36 words): The park is home to around 220 vertebrate species, including native and threatened ones such as the Pyrenean desman and Iberian frog. It protects vital soils, water, flora, fauna, and landscapes in the northwest of Portugal.
 
-## Sundarbans (`xsundarbansmangro`)
+## El Yunque National Forest (`xpuertorico`)
 
-**Story** (49 words): The Sundarbans is a mangrove forest area in the Ganges Delta formed in the Bay of Bengal, spanning from India to Bangladesh. Spread across 10,277 km2, it is the world's largest mangrove forest. It is known for the Bengal tiger and numerous fauna including birds, chital, crocodiles, and snakes.
+**Story** (58 words): El Yunque National Forest is a tropical rainforest in the northeast of the main island of Puerto Rico. Covering 28,516 acres of the Sierra de Luquillo mountain subrange, it is the only tropical rainforest in the U.S. National Forest System. It features multiple peaks and rivers, and provides a protected habitat for over 1,000 tree and plant species.
 
-**Why it matters** (25 words): The mangrove species of the Sundarbans serve a vital ecological role, forming a natural barrier that shields residents from cyclone-induced flooding, tsunamis, and soil erosion.
+**Why it matters** (30 words): It operates as an experimental forest providing scientific research on ecology, and it includes the Iguaca Aviary, which is dedicated to the preservation of the critically endangered Puerto Rican parrot.
 
-## Central Suriname Nature Reserve (`xsuriname`)
+## Al Reem Biosphere Reserve (`xqatar`)
 
-**Story** (56 words): The Central Suriname Nature Reserve is a conservation unit in Suriname that preserves an area of pristine tropical rainforest. Created in 1998, it covers 16,000 square kilometres of montane and lowland primary forest, including granite domes and sections of the Guyana Highlands. It is known for large mammals like the jaguar and eight species of primates.
+**Story** (44 words): Al Reem Biosphere Reserve covers 120,000 hectares of northwest Qatar. Established in 2005, this inhabited area includes semi-arid desert landscapes and is home to gazelles and Arabian oryx. Due to its dense vegetation, the reserve is of great importance for the people of Qatar.
 
-**Why it matters** (37 words): It is in the Guianan moist forests ecoregion and protects a pristine tropical rainforest ecosystem with over 5,000 different plants and endemic plant species. The reserve is supported for protected-area planning and management by Conservation International Suriname.
+**Why it matters** (29 words): The reserve is part of the World Network of Biosphere Reserves in the Arab States and helps protect native desert wildlife such as the Arabian oryx and Arabian gazelle.
 
-## Syrian Steppe and Palmyra (`xsyria`)
+## Rila National Park (`xrilanational`)
 
-**Story** (32 words): The Syrian Steppe and Palmyra is located in Syria and is associated with the ancient city of Palmyra. The region is an open, rocky or gravelly desert pavement cut with occasional wadis.
+**Story** (42 words): Rila National Park is the largest national park in Bulgaria, spanning an area of 810.46 km2 in the south-west of the country. Established on 24 February 1992, it features Musala Peak, the highest summit in the Balkan Peninsula, and 120 glacial lakes.
 
-**Why it matters** (24 words): The Syrian Desert is the origin of the golden hamster and provides habitat for visitors to seasonal lakes such as storks, herons, and cranes.
+**Why it matters** (31 words): The park falls within the Rodope montane mixed forests terrestrial ecoregion of the Palearctic temperate broadleaf and mixed forest. It protects several ecosystems of national importance and includes four nature reserves.
 

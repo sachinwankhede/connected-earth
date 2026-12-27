@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text states the park is in Ho Chi Minh City, but the source text identifies it as being on Côn Đảo Island in coastal southeastern Vietnam."
+ ],
+ "reason": "The source text does not support the claim that the park is located in Ho Chi Minh City, which is a major city on the mainland, not the island location of the park.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Côn Đảo National Park is located on Côn Đảo Island in coastal southeastern Vietnam. The park includes a part of the island and the surrounding sea. It is characterized by a diverse ecosystem.",
+ "matters": "Many species of corals as well as sea turtles, dolphins, and endangered dugongs are found here. In 2006, a delegation of UNESCO Vietnam representatives concluded that the park is eligible to be a natural-cultural mixture World Heritage.",
+ "id": "xcondaonational",
+ "name": "Côn Đảo National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1281,
+  "candidatesTokenCount": 97,
+  "totalTokenCount": 1378,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1281
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-27T07:03:06+00:00",
+ "rejected": "The text states the park is in Ho Chi Minh City, but the source text identifies it as being on Côn Đảo Island in coastal southeastern Vietnam."
+}

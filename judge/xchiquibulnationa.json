@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Chiquibul National Park is Belize's largest national park, covering 1,073 km2 in Belize's Cayo District. It surrounds Caracol, a Mayan city, and includes Doyle's Delight, the highest mountain in Belize.",
+ "matters": "The park incorporates portions of the Chiquibul Cave System, the longest known cave system in Central America, and has high biodiversity.",
+ "id": "xchiquibulnationa",
+ "name": "Chiquibul National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1313,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 1359,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1313
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-27T07:02:34+00:00"
+}

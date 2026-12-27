@@ -1,0 +1,23 @@
+{
+ "story": "Nxai Pan National Park is a national park in north-eastern Botswana. It consists of Nxai Pan, which is a fossil lake bed of approximately 40 km2 in size, and is home to a cluster of millennia-old baobab trees known as Baines' Baobabs.",
+ "matters": "This park is included in the five-nation Kavango - Zambezi Transfrontier Conservation Area, which is the second-largest nature and landscape conservation area in the world.",
+ "article": "Nxai Pan National Park",
+ "id": "xnxaipannational",
+ "name": "Nxai Pan National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2763,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 2869,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2763
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-27T07:00:34+00:00",
+ "rejected": "names not in the research text: Baines'"
+}

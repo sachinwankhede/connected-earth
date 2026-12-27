@@ -1,0 +1,23 @@
+{
+ "story": "Belovezhskaya Pushcha National Park is a national park within parts of the Brest Region and Grodno Region in Belarus adjacent to the Polish border. It is home to a large population of European bison, which are the continent's heaviest land animals. Since 1992, it has been a preserved part of the UNESCO World Heritage Site Bialowieza Forest.",
+ "matters": "It is the last primeval forest fragment of the European woodlands that once stretched across the European Plain. BirdLife International designated the park an Important Bird Area because it supports significant populations of storks, eagles, and other birds.",
+ "article": "Belovezhskaya Pushcha National Park",
+ "id": "xbelavezhskayapus",
+ "name": "Belovezhskaya Pushcha National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4186,
+  "candidatesTokenCount": 131,
+  "totalTokenCount": 4317,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4186
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-27T06:56:26+00:00",
+ "rejected": "names not in the research text: Bialowieza"
+}

@@ -1,0 +1,22 @@
+{
+ "story": "Mountain Zebra National Park is located in the Eastern Cape province of South Africa and was established in July 1937. It covers 284 km2 and is surrounded by 896,146 hectares of the Mountain Zebra-Camdeboo Protected Environment.",
+ "matters": "The park was established to provide a nature reserve for the endangered Cape mountain zebra when the species was threatened with extinction in the early 1930s.",
+ "article": "Mountain Zebra National Park",
+ "id": "xmountainzebranat",
+ "name": "Mountain Zebra National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1802,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 1908,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1802
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-27T07:00:00+00:00"
+}

@@ -1,0 +1,22 @@
+{
+ "story": "Eifel National Park is the 14th national park in Germany and the first in North Rhine-Westphalia, founded in 2004. It covers about 10,700 hectares in the north of the Eifel region. The park is home to over 7,100 animal and plant species, including the European wildcat and black stork.",
+ "matters": "The national park is part of the much larger High Fens – Eifel Nature Park, a cross-border protection between Germany and Belgium established in 1960. It protects wood-rush and beech woods that originally covered large parts of Central Europe.",
+ "article": "Eifel National Park",
+ "id": "xeifelnational",
+ "name": "Eifel National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 5433,
+  "candidatesTokenCount": 147,
+  "totalTokenCount": 5580,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 5433
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-27T06:58:06+00:00"
+}

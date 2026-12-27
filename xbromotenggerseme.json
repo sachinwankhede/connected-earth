@@ -1,0 +1,22 @@
+{
+ "story": "Bromo Tengger Semeru National Park is located in East Java, Indonesia, and covers a total area of 5,250 hectares. It is the only conservation area in Indonesia that has a sand sea. The massif contains Mount Semeru, which is the highest mountain in Java.",
+ "matters": "The Tengger Sand Sea has been protected since 1919. Endangered flora are protected in this park, which also shelters species such as the besra, green peafowl, Javan rusa, Sumatran dhole, crab-eating macaque, marbled cat, and Javan leopard.",
+ "article": "Bromo Tengger Semeru National Park",
+ "id": "xbromotenggerseme",
+ "name": "Bromo Tengger Semeru National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2888,
+  "candidatesTokenCount": 136,
+  "totalTokenCount": 3024,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2888
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-27T06:56:42+00:00"
+}

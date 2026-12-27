@@ -72,6 +72,12 @@
 
 **Why it matters** (31 words): The park protects the core of an 8,000 km2 ecosystem that spreads across the Kenya-Tanzania border. It harbours 400 species of birds and between 50 and 80 other species of mammal.
 
+## Arenal Volcano National Park (`xarenalvolcanonat`)
+
+**Story** (44 words): Arenal Volcano National Park is a Costa Rican national park in the central part of the country. It encompasses the Arenal Volcano, the most active in the country, and a second volcano named Chato. The park protects eight of Costa Rica's 12 life zones.
+
+**Why it matters** (28 words): The park is popular with birders because most of the 850 bird species identified in Costa Rica can be found within its borders, including the endangered resplendent quetzal.
+
 ## Khosrov Forest State Reserve (`xarmenia`)
 
 **Story** (46 words): Khosrov Forest State Reserve is located in Ararat Province of Armenia. It has a history of about 1,700 years, having been founded in the 4th century by King Khosrov Kotak. The reserve covers around 23,213.5 hectares and protects juniper and oak forests from the Tertiary Period.
@@ -83,10 +89,4 @@
 **Story** (43 words): Hohe Tauern National Park stretches for 100 kilometres along the Hohe Tauern mountain range in Austria and covers an area of about 1,834 square kilometres. It is the largest nature reserve in the Alps and features glaciers, waterfalls, extended tundra areas, and forests.
 
 **Why it matters** (29 words): The park shelters diverse alpine flora and fauna, including chamois, Alpine ibex, red deer, griffon vultures, golden eagles, and successfully reintroduced populations of the bearded vulture and Alpine marmot.
-
-## Hirkan National Park (`xazer`)
-
-**Story** (37 words): Hirkan National Park covers 40,358 hectares in the Talysh region of Azerbaijan. Established in 2004 and enlarged in 2008, the park is 99% covered by forests in a mountainous region and protects humid subtropical and temperate forests.
-
-**Why it matters** (22 words): The park belongs to the Caspian Hyrcanian mixed forests ecoregion and shelters many endemic plant and animal species, including the Caucasian leopard.
 

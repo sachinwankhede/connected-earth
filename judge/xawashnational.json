@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Awash National Park is located in Ethiopia and was established in 1966. It covers acacia woodland and grassland, and is home to Mount Fentale and the Awash Falls. The park is best known for its rich biodiversity and rural landscapes.",
+ "matters": "The park's vegetation is classified into four ecosystems: arid Acacia woodlands, thorned bushlands, grazing savannas, and diverse riverine wetlands. It is home to more than 81 species of mammals, 43 species of reptiles, and 453 species of native birds.",
+ "id": "xawashnational",
+ "name": "Awash National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2133,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2179,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2133
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-27T07:02:03+00:00"
+}

@@ -804,11 +804,23 @@ Story: Chief Logan State Park is located on 3,988 acres about 4 miles north of L
 
 Why: The wildlife exhibit features animals native to West Virginia.
 
+## Belovezhskaya Pushcha National Park (`xbelavezhskayapus`) - names not in the research text: Bialowieza
+
+Story: Belovezhskaya Pushcha National Park is a national park within parts of the Brest Region and Grodno Region in Belarus adjacent to the Polish border. It is home to a large population of European bison, which are the continent's heaviest land animals. Since 1992, it has been a preserved part of the UNESCO World Heritage Site Bialowieza Forest.
+
+Why: It is the last primeval forest fragment of the European woodlands that once stretched across the European Plain. BirdLife International designated the park an Important Bird Area because it supports significant populations of storks, eagles, and other birds.
+
 ## Kolkheti National Park (`xgeorgia`) - matters has 45 words (limit 40)
 
 Story: Kolkheti National Park is located in western Georgia on a coastal plain on the Black Sea. Established between 1998 and 1999, it covers an area of 28,940 hectares. It protects unique forests, wetlands, and a high number of threatened species.
 
 Why: The wetlands of Central Kolkheti are a Wetland of International Importance and a Ramsar Site. Because of its unique forests, wetlands, and threatened species, the park was inscribed on the UNESCO World Heritage List as part of the Colchic Rainforests and Wetlands site in 2021.
+
+## Jasmund National Park (`xjasmundnational`) - matters has 44 words (limit 40)
+
+Story: Jasmund National Park is located on the Jasmund peninsula, in the northeast of Rügen island in Germany. Consisting of only 30 square kilometers, this is the smallest national park in Germany and was founded in September 1990. It is famous for containing the largest Rügen chalk cliffs in Germany and beech forests behind the cliffs.
+
+Why: The beech forest in the park was added to the UNESCO World Heritage List as an extension of the Primeval Beech Forests of Europe site because of its undisturbed nature and its testimony to the ecological history of Europe since the last Ice Age.
 
 ## Lake Baikal (`xlakebaikal`) - story has 61 words (limit 60)
 
@@ -828,11 +840,23 @@ Story: Mount Paektu is an active stratovolcano on the Chinese–North Korean bor
 
 Why: The mountain is part of the Changbai Mountains range and includes the Changbaishan Biosphere Reserve, which is important for biodiversity conservation and ecological research.
 
+## Nxai Pan National Park (`xnxaipannational`) - names not in the research text: Baines'
+
+Story: Nxai Pan National Park is a national park in north-eastern Botswana. It consists of Nxai Pan, which is a fossil lake bed of approximately 40 km2 in size, and is home to a cluster of millennia-old baobab trees known as Baines' Baobabs.
+
+Why: This park is included in the five-nation Kavango - Zambezi Transfrontier Conservation Area, which is the second-largest nature and landscape conservation area in the world.
+
 ## Defensores del Chaco National Park (`xparaguay`) - numbers not in the research text: 720,000
 
 Story: Defensores del Chaco National Park is the largest protected area in Paraguay, covering 720,000 ha. Created in 1975, it features a vast plain and Cerro León, a unique geological formation of hills. It is home to animals like jaguars, pumas, tapirs, and Chacoan peccaries.
 
 Why: The park provides a vital habitat for large mammals and diverse plant species, including white quebracho and palo santo, within the Paraguayan Chaco.
+
+## Slītere National Park (`xslterenational`) - matters has 42 words (limit 40)
+
+Story: Slītere National Park is located in Talsi Municipality, Courland, on the west coast of Latvia, covering an area of 265 km2. Established formally in 2000, it is the smallest national park in Latvia and is based on the former Slītere Nature Reserve. Broadleaf forests, a unique complex of dunes and depressions, and the Blue Hills shape its landscape.
+
+Why: The park lies along the Baltic migratory flyways, making it one of the best places in Latvia for birdwatching. Along the coast, Baltic grey seals establish their nurseries under the iced-over sea in winter at their most southerly location in the world.
 
 ## Syrian Steppe and Palmyra (`xsyria`) - story has 63 words (limit 60)
 

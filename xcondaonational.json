@@ -1,0 +1,22 @@
+{
+ "story": "Côn Đảo National Park is located on Côn Đảo Island in coastal southeastern Vietnam. The park includes a part of the island and the surrounding sea. It is characterized by a diverse ecosystem.",
+ "matters": "Many species of corals as well as sea turtles, dolphins, and endangered dugongs are found here. In 2006, a delegation of UNESCO Vietnam representatives concluded that the park is eligible to be a natural-cultural mixture World Heritage.",
+ "article": "Côn Đảo National Park",
+ "id": "xcondaonational",
+ "name": "Côn Đảo National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1323,
+  "candidatesTokenCount": 137,
+  "totalTokenCount": 1460,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1323
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-27T06:57:32+00:00"
+}

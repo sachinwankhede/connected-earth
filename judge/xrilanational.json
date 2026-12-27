@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Rila National Park is the largest national park in Bulgaria, spanning an area of 810.46 km2 in the south-west of the country. Established on 24 February 1992, it features Musala Peak, the highest summit in the Balkan Peninsula, and 120 glacial lakes.",
+ "matters": "The park falls within the Rodope montane mixed forests terrestrial ecoregion of the Palearctic temperate broadleaf and mixed forest. It protects several ecosystems of national importance and includes four nature reserves.",
+ "id": "xrilanational",
+ "name": "Rila National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2430,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2476,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2430
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-27T07:05:28+00:00"
+}

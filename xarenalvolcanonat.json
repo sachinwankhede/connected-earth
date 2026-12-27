@@ -1,0 +1,22 @@
+{
+ "story": "Arenal Volcano National Park is a Costa Rican national park in the central part of the country. It encompasses the Arenal Volcano, the most active in the country, and a second volcano named Chato. The park protects eight of Costa Rica's 12 life zones.",
+ "matters": "The park is popular with birders because most of the 850 bird species identified in Costa Rica can be found within its borders, including the endangered resplendent quetzal.",
+ "article": "Arenal Volcano National Park",
+ "id": "xarenalvolcanonat",
+ "name": "Arenal Volcano National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1902,
+  "candidatesTokenCount": 104,
+  "totalTokenCount": 2006,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1902
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-27T06:55:52+00:00"
+}

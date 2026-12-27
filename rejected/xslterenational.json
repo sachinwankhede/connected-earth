@@ -1,0 +1,23 @@
+{
+ "story": "Slītere National Park is located in Talsi Municipality, Courland, on the west coast of Latvia, covering an area of 265 km2. Established formally in 2000, it is the smallest national park in Latvia and is based on the former Slītere Nature Reserve. Broadleaf forests, a unique complex of dunes and depressions, and the Blue Hills shape its landscape.",
+ "matters": "The park lies along the Baltic migratory flyways, making it one of the best places in Latvia for birdwatching. Along the coast, Baltic grey seals establish their nurseries under the iced-over sea in winter at their most southerly location in the world.",
+ "article": "Slītere National Park",
+ "id": "xslterenational",
+ "name": "Slītere National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2646,
+  "candidatesTokenCount": 150,
+  "totalTokenCount": 2796,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2646
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-27T07:01:31+00:00",
+ "rejected": "matters has 42 words (limit 40)"
+}

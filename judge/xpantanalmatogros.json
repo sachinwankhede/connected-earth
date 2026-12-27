@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Pantanal Matogrossense National Park is a national park in Brazil covering 135,606 hectares. Created on 24 September 1981, it sits in the Pantanal biome where the Cuiabá River runs through it. Protected species such as the jaguar, ocelot, and giant otter live in the park.",
+ "matters": "The park is in the Pantanal Biosphere Reserve and was listed as a Wetland of International Importance under the Ramsar Convention in 1993. It adjoins the Guirá State Park to the north.",
+ "id": "xpantanalmatogros",
+ "name": "Pantanal Matogrossense National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2780,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2826,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2780
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-27T07:05:12+00:00"
+}

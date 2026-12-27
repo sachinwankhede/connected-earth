@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information found in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Makalu Barun National Park is located in the Himalayas of Nepal and was established in 1992. It covers an area of 1,500 km2 and is the world's only protected area with an elevation gain of more than 8,000 m enclosing tropical forest and snow-capped peaks.",
+ "matters": "The protected area is part of the Sacred Himalayan Landscape. It is home to pristine forests, alpine meadows, and a wide diversity of animal and plant species.",
+ "id": "xmakalubarunnatio",
+ "name": "Makalu Barun National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2634,
+  "candidatesTokenCount": 46,
+  "totalTokenCount": 2680,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2634
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-27T07:04:09+00:00"
+}

@@ -1,5 +1,17 @@
 # REVIEW-86.md
 
+## Awash National Park (`xawashnational`)
+
+**Story** (40 words): Awash National Park is located in Ethiopia and was established in 1966. It covers acacia woodland and grassland, and is home to Mount Fentale and the Awash Falls. The park is best known for its rich biodiversity and rural landscapes.
+
+**Why it matters** (39 words): The park's vegetation is classified into four ecosystems: arid Acacia woodlands, thorned bushlands, grazing savannas, and diverse riverine wetlands. It is home to more than 81 species of mammals, 43 species of reptiles, and 453 species of native birds.
+
+## Hirkan National Park (`xazer`)
+
+**Story** (37 words): Hirkan National Park covers 40,358 hectares in the Talysh region of Azerbaijan. Established in 2004 and enlarged in 2008, the park is 99% covered by forests in a mountainous region and protects humid subtropical and temperate forests.
+
+**Why it matters** (22 words): The park belongs to the Caspian Hyrcanian mixed forests ecoregion and shelters many endemic plant and animal species, including the Caucasian leopard.
+
 ## Exuma Cays Land and Sea Park (`xbahamas`)
 
 **Story** (41 words): The Exuma Cays Land and Sea Park is a protected area in the Exuma Cays of the Bahamas. Established in 1958, it extends from Shroud Cay in the north to Bell Cay in the south. Its headquarters are on Warderick Wells.
@@ -29,6 +41,12 @@
 **Story** (51 words): Sutjeska National Park is located in Bosnia and Herzegovina and was established in 1962 as the country's oldest national park. It covers an area of about 17,500 hectares and includes the high peak of Maglić as well as Perućica, which is one of the last two remaining primeval forests in Europe.
 
 **Why it matters** (29 words): The park shelters diverse wildlife including the brown bear, wolf, and Balkan chamois. It forms a transboundary protected area connection with the adjoining Durmitor National Park in northwestern Montenegro.
+
+## Bromo Tengger Semeru National Park (`xbromotenggerseme`)
+
+**Story** (44 words): Bromo Tengger Semeru National Park is located in East Java, Indonesia, and covers a total area of 5,250 hectares. It is the only conservation area in Indonesia that has a sand sea. The massif contains Mount Semeru, which is the highest mountain in Java.
+
+**Why it matters** (37 words): The Tengger Sand Sea has been protected since 1919. Endangered flora are protected in this park, which also shelters species such as the besra, green peafowl, Javan rusa, Sumatran dhole, crab-eating macaque, marbled cat, and Javan leopard.
 
 ## Ulu Temburong National Park (`xbrunei`)
 
@@ -66,27 +84,9 @@
 
 **Why it matters** (24 words): It preserves a pristine tropical rainforest ecosystem in the Guianan moist forests ecoregion. The reserve was designated a UNESCO World Heritage Site in 2000.
 
-## Zapata Swamp (`xcuba`)
+## Chiquibul National Park (`xchiquibulnationa`)
 
-**Story** (44 words): Zapata Swamp is located on the Zapata Peninsula in the southern Matanzas Province of Cuba. The swamp is over one million acres in total size. It is home to over 900 plant species, 175 bird species, 31 reptile species, and over 1,000 invertebrate species.
+**Story** (30 words): Chiquibul National Park is Belize's largest national park, covering 1,073 km2 in Belize's Cayo District. It surrounds Caracol, a Mayan city, and includes Doyle's Delight, the highest mountain in Belize.
 
-**Why it matters** (35 words): The Zapata Swamp is the best preserved wetland in all of the Antilles and is part of the larger Ciénaga de Zapata Biosphere Reserve, which is the largest protected area in Cuba and the Caribbean.
-
-## Cúc Phương National Park (`xcucphuongnationa`)
-
-**Story** (42 words): Cuc Phuong National Park is located in Ninh Binh Province, in Vietnam's Red River Delta. It is Vietnam's first national park and the country's largest nature reserve. The park is home to an amazing diversity of flora and fauna, including endangered langurs.
-
-**Why it matters** (29 words): The park is one of the most important sites for biodiversity in Vietnam and covers portions of the Northern Vietnam lowland rain forests and Northern Indochina subtropical forests ecoregions.
-
-## Troodos Mountains (`xcyprus`)
-
-**Story** (39 words): The Troodos Mountains are the largest mountain range in Cyprus, located roughly in the centre of the island with Mount Olympus as the highest peak. The range covers a third of Cyprus and features many endemic plants and animals.
-
-**Why it matters** (26 words): The mountains are home to the endangered Cyprus mouflon, which is the national animal of Cyprus. They also shelter a rich bird population including Bonelli's eagle.
-
-## Sumava National Park (`xczechia`)
-
-**Story** (47 words): Sumava National Park is a forest located in Czechia in the South Bohemian regions along the border with Germany and Austria. It protects a little-inhabited mountain range covered by extensive forest and raised peat bogs. Since the 1970s, the park has sheltered a stable population of lynxes.
-
-**Why it matters** (30 words): The park preserves the most extensive forest in Central Europe and features a mosaic of habitats like glacial lakes and primeval forest remnants that are little disturbed by human activity.
+**Why it matters** (21 words): The park incorporates portions of the Chiquibul Cave System, the longest known cave system in Central America, and has high biodiversity.
 

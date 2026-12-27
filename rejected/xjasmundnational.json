@@ -1,0 +1,23 @@
+{
+ "story": "Jasmund National Park is located on the Jasmund peninsula, in the northeast of Rügen island in Germany. Consisting of only 30 square kilometers, this is the smallest national park in Germany and was founded in September 1990. It is famous for containing the largest Rügen chalk cliffs in Germany and beech forests behind the cliffs.",
+ "matters": "The beech forest in the park was added to the UNESCO World Heritage List as an extension of the Primeval Beech Forests of Europe site because of its undisturbed nature and its testimony to the ecological history of Europe since the last Ice Age.",
+ "article": "Jasmund National Park",
+ "id": "xjasmundnational",
+ "name": "Jasmund National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2145,
+  "candidatesTokenCount": 135,
+  "totalTokenCount": 2280,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2145
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-27T06:59:08+00:00",
+ "rejected": "matters has 44 words (limit 40)"
+}

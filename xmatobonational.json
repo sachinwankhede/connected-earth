@@ -1,0 +1,22 @@
+{
+ "story": "Matobo National Park is located in southern Zimbabwe and is the oldest national park in the country, established in 1926. It features smooth whaleback dwalas and broken kopjes formed over 2 billion years ago. The park is home to white rhinos, leopards, and a wide diversity of flora and fauna.",
+ "matters": "The park contains the highest concentration of black eagles worldwide and forms the core of the Matobo Hills, which were designated as a UNESCO World Heritage Site in 2003.",
+ "article": "Matobo National Park",
+ "id": "xmatobonational",
+ "name": "Matobo National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3199,
+  "candidatesTokenCount": 119,
+  "totalTokenCount": 3318,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3199
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-27T06:59:45+00:00"
+}

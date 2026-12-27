@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the park contains the highest concentration of leopards worldwide, but the source text states it contains the highest concentration of black eagles worldwide and the highest concentration of leopards is not supported."
+ ],
+ "reason": "The text incorrectly attributes the 'highest concentration worldwide' status to leopards instead of black eagles, which is a factual error based on the provided source.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Matobo National Park is located in southern Zimbabwe and is the oldest national park in the country, established in 1926. It features smooth whaleback dwalas and broken kopjes formed over 2 billion years ago. The park is home to white rhinos, leopards, and a wide diversity of flora and fauna.",
+ "matters": "The park contains the highest concentration of black eagles worldwide and forms the core of the Matobo Hills, which were designated as a UNESCO World Heritage Site in 2003.",
+ "id": "xmatobonational",
+ "name": "Matobo National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3171,
+  "candidatesTokenCount": 97,
+  "totalTokenCount": 3268,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3171
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-27T07:04:25+00:00",
+ "rejected": "The text claims the park contains the highest concentration of leopards worldwide, but the source text states it contains the highest concentration of black eagles worldwide and the highest concentration of leopards is not supported."
+}
