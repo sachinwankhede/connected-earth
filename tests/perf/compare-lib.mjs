@@ -33,6 +33,18 @@ export const isTapCount = (n) => /^tap: .*(requests|\(KB\)|local files)/.test(n)
 // the one tap that exists to find out how many cards are tapped before the local places load: its time depends on that race, so it is shown and never flagged
 export const isRace = (n) => /with locals/.test(n);
 
+// The nightly live-site alert (perf.mjs, #2331): one night is compared with the median of the last LIVE_NIGHTS nights, not with the night before,
+// and the rows perf-ab never flags (tap counts and sizes, "with locals") are not flagged here either.
+export const LIVE_NIGHTS = 5;
+export function liveJudge(name, value, earlier) {
+  const xs = earlier.filter((x) => x != null).slice(-LIVE_NIGHTS).sort((a, b) => a - b);
+  const m = xs.length >> 1;
+  const typical = !xs.length ? null : xs.length % 2 ? xs[m] : (xs[m - 1] + xs[m]) / 2;
+  const change = value != null && typical ? (value - typical) / typical : null;
+  const flag = change != null && !isTapCount(name) && !isRace(name) && change > 0.15 && value - typical > 20;
+  return { typical, change, flag };
+}
+
 // verdict for one metric: a = values of A per run, b = values of B per run (index = run number; a missing run is null)
 export function judge(name, a, b) {
   const av = median(a), bv = median(b);
