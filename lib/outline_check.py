@@ -73,7 +73,14 @@ def inside_point_near(x, y, rings):
         if cands: c = min(cands); return (c[1], c[2])
     return None
 
-def outside(root, km=5.0):
+FAR_KM = 5.0   # a place's point may lie at most this far outside its outline: the add step refuses such an outline and the validator fails it
+
+def too_far(x, y, rings):
+    """True when the point (x, y) lies more than FAR_KM outside the outline."""
+    rings = [r for r in rings or [] if isinstance(r, list) and len(r) >= 4 and len(r) % 2 == 0]
+    return bool(rings) and not inside(x, y, rings) and distance_km(x, y, rings) > FAR_KM
+
+def outside(root, km=FAR_KM):
     out = []
     for f in sorted(glob.glob(os.path.join(root, 'data', 'outlines', '*.json'))):
         pid = os.path.basename(f)[:-5]; pf = os.path.join(root, 'data', 'places', pid + '.json')
