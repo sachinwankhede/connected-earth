@@ -1,0 +1,49 @@
+{
+ "about": "Acacia cyclops, commonly known as coastal wattle, cyclops wattle, one-eyed wattle, red-eyed wattle, redwreath acacia, western coastal wattle, and as rooikrans or rooikrans acacia in South Africa, is…",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1362186635,
+  "title": "Acacia cyclops"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q3644005"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Acacia cyclops",
+ "name": "Coastal wattle",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "k4573sgd",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Fabaceae",
+  "gname": "Acacia cyclops A.Cunn. ex G.Don",
+  "key": 2980425,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Acacia cyclops"
+}

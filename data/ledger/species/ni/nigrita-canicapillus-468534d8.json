@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-26",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 3.0, Mientjie)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "The grey-headed nigrita is a common species of estrildid finch found in Africa. ",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Nigrita canicapillus (Strickland, 1841)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-27"
+ },
+ "key": "Nigrita canicapillus"
+}

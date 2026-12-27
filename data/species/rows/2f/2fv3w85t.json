@@ -1,0 +1,49 @@
+{
+ "about": "Solanum campylacanthum is a species of flowering plant in the nightshade family Solanaceae. The species is very common and is widespread in grasslands, savannas, and woodlands.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1282511119,
+  "title": "Solanum campylacanthum"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q17400569"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Solanum campylacanthum",
+ "name": "Solanum campylacanthum",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "2fv3w85t",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Solanaceae",
+  "gname": "Solanum campylacanthum Hochst. ex A.Rich.",
+  "key": 2929236,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Solanales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Solanum campylacanthum"
+}

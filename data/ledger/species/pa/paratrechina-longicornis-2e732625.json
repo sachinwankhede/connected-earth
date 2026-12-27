@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-26",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY 4.0, Erin Prado)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "The longhorn crazy ant, also known as the black crazy ant, is a species of small",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Paratrechina longicornis (Latreille, 1802)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-27"
+ },
+ "key": "Paratrechina longicornis"
+}

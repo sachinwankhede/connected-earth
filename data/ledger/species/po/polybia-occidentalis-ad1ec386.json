@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-26",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY 2.0, Charlie Jackson)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "Polybia occidentalis, commonly known as camoati, is a swarm-founding advanced eu",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Polybia occidentalis (Olivier, 1791)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-27"
+ },
+ "key": "Polybia occidentalis"
+}

@@ -1,0 +1,48 @@
+{
+ "about": "Orobanche hederae, the ivy broomrape, is, like other members of the genus Orobanche, a parasitic plant without chlorophyll, and thus totally dependent on its host, which is ivy.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1380984922,
+  "title": "Orobanche hederae"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Orobanche hederae",
+ "name": "Ivy broomrape",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "pb56b46v",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Orobanchaceae",
+  "gname": "Orobanche hederae Duby",
+  "key": 3733128,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Orobanche hederae"
+}

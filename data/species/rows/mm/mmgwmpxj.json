@@ -1,0 +1,49 @@
+{
+ "about": "The harnessed bushbuck or northern bushbuck, is a medium-sized antelope, widespread in sub-Saharan-Africa.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1378220276,
+  "title": "Tragelaphus scriptus"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q328803"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Tragelaphus scriptus",
+ "name": "Harnessed bushbuck",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "mmgwmpxj",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Bovidae",
+  "gname": "Tragelaphus scriptus (Pallas, 1766)",
+  "key": 5220182,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "order-default"
+ },
+ "wiki": "Tragelaphus scriptus"
+}

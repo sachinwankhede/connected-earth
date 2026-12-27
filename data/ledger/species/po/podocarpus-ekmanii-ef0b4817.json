@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-26",
+  "reason": "summary",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY 4.0, J. L. Gómez-Hechavarría)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "the summary never names the species (ekmanii): the page is probably about its genus or a neighbouring species; a person decides",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Podocarpus ekmanii Urb.",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (a plant)",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-27"
+ },
+ "key": "Podocarpus ekmanii"
+}

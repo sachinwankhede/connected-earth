@@ -1,0 +1,49 @@
+{
+ "about": "The desert warthog is a mammalian, artiodactyl-ungulate species of the pig and swine family (Suidae) native to the Horn of Africa region of East Africa.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1382208445,
+  "title": "Phacochoerus aethiopicus"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q529738"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Phacochoerus aethiopicus",
+ "name": "Desert warthog",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "55rkfpfz",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Suidae",
+  "gname": "Phacochoerus aethiopicus (Pallas, 1766)",
+  "key": 2441211,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "order-default"
+ },
+ "wiki": "Phacochoerus aethiopicus"
+}

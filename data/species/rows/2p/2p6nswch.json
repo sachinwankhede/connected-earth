@@ -1,0 +1,49 @@
+{
+ "about": "Persicaria senegalensis is a species of perennial herb in the family Polygonaceae. They have a self-supporting growth form and simple, broad leaves.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1391938409,
+  "title": "Persicaria senegalensis"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q15598402"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Persicaria senegalensis",
+ "name": "Persicaria senegalensis",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "2p6nswch",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Polygonaceae",
+  "gname": "Persicaria senegalensis (Meisn.) Soják",
+  "key": 7291212,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Caryophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Persicaria senegalensis"
+}

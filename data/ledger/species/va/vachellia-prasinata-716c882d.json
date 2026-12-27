@@ -1,0 +1,39 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-26",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "EN",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "name": {
+    "detail": "Vachellia prasinata",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: item has no usable P18; gbif: 0 usable photos; openverse: request failed: retry-after exceeds bounded wait for https://api.openverse.org/v1/images/?q=%22Vachellia+prasinata%22&license=cc0%2Cpdm%2Cby%2Cby-sa&cate; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "Vachellia prasinata is a species of plant in the family Fabaceae.",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Vachellia prasinata (Hunde) Kyal. & Boatwr.",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (a plant)",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-27"
+ },
+ "key": "Vachellia prasinata"
+}

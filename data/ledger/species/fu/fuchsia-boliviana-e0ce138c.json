@@ -1,0 +1,39 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-26",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "name": {
+    "detail": "Bolivian fuchsia",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: refused (any licence with no author); commons: file Fuchsia-boliviana-Réunion.jpg: licence '', type 'image/jpeg', link https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Fuchsia-boliviana-R%C3%A9union.jpg/330px-Fuchsia-boliviana-R%C3%A9union.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail; gbif: 0 usable photos; openverse: request failed: retry-after exceeds bounded wait for https://api.openverse.org/v1/images/?q=%22Fuchsia+boliviana%22&license=cc0%2Cpdm%2Cby%2Cby-sa&catego; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "Fuchsia boliviana is a species of Fuchsia native to southern Peru, Bolivia and n",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Fuchsia boliviana Carrière",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (a plant)",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-27"
+ },
+ "key": "Fuchsia boliviana"
+}

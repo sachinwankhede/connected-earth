@@ -1,0 +1,48 @@
+{
+ "about": "Exostema purpureum is a species of flowering plant in the family Rubiaceae. It is a shrub or tree with thickly leathery leaves, purple flowers, and capsule fruits.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1367354113,
+  "title": "Exostema purpureum"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Exostema purpureum",
+ "name": "Exostema purpureum",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "jntsvrfh",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Rubiaceae",
+  "gname": "Exostema purpureum Griseb.",
+  "key": 2911099,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Gentianales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Exostema purpureum"
+}

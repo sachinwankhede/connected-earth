@@ -52,9 +52,9 @@ describe('places load on demand', () => {
       await H.pause(t.page, 2500);
       assert.deepEqual(t.index, [], 'the species index is not fetched at start');
       const ties = []; t.page.on('request', (r) => { const m = /\/api\/(ties(?:-pilot)?\/[\w-]+\.json)/.exec(r.url()); if (m) ties.push(m[1]); });
-      const ids = places.filter((x) => x.level !== 'local').slice(0, 2).map((x) => x.id);
+      const two = places.filter((x) => x.level !== 'local').slice(0, 2).map((x) => x.id), ids = [...two, ...two];
       for (const id of ids) { await t.page.evaluate((i) => window.__M.peek(i), id); await H.pause(t.page, 1200); }
-      assert.deepEqual(ties, ['ties/world.json'], 'one ties file for two world places: ' + ties);
+      assert.ok(ties.length && ties.every((f) => /^ties\/world-[a-z-]+\.json$/.test(f)), 'the continent file of a place that is not local: ' + ties); assert.equal(new Set(ties).size, ties.length, 'each ties file once: ' + ties);
       assert.deepEqual(t.index, [], 'cards and arcs do not need the species index');
       assert.deepEqual(t.errors, []); await t.ctx.close();
     });

@@ -1,0 +1,49 @@
+{
+ "about": "The Cape porcupine is a species of Old World porcupine native to central and southern Africa.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1383493279,
+  "title": "Hystrix africaeaustralis"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q844420"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Hystrix africaeaustralis",
+ "name": "Cape porcupine",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "dn4zvnb5",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Hystricidae",
+  "gname": "Hystrix africaeaustralis Peters, 1852",
+  "key": 5219885,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "order-default"
+ },
+ "wiki": "Hystrix africaeaustralis"
+}

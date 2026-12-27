@@ -1,0 +1,48 @@
+{
+ "about": "Daphne mezereum, the mezereon, is a species of Daphne in the flowering plant family Thymelaeaceae, native to most of Europe and Western Asia, north to northern Scandinavia and Russia.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1377594012,
+  "title": "Daphne mezereum"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Daphne mezereum",
+ "name": "Mezereon",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "nsqzdn56",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Thymelaeaceae",
+  "gname": "Daphne mezereum L.",
+  "key": 5420852,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malvales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Daphne mezereum"
+}

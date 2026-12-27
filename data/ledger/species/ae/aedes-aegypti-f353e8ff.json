@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-26",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "commons (Public domain, James Gathany)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "Aedes aegypti (; US: ; from Ancient Greek αηδής (aēdḗs) 'unpleasant' and Latin a",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Aedes aegypti (Linnaeus, 1762)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-27"
+ },
+ "key": "Aedes aegypti"
+}

@@ -1,0 +1,39 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-26",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "name": {
+    "detail": "Colotis amata",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: licence 'GFDL'; commons: file Small Salmon Arab.JPG: licence 'GFDL', type 'image/jpeg', link https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Small_Salmon_Arab.JPG/330px-Small_Salmon_Arab.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail; gbif: 0 usable photos; openverse: request failed: retry-after exceeds bounded wait for https://api.openverse.org/v1/images/?q=%22Colotis+amata%22&license=cc0%2Cpdm%2Cby%2Cby-sa&category=p; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "Colotis amata, the Small Salmon Arab, is a small butterfly in the family Pierida",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Colotis amata (Fabricius, 1775)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "2 (its order (Lepidoptera) eats plants as a rule)",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-27"
+ },
+ "key": "Colotis amata"
+}

@@ -1,0 +1,49 @@
+{
+ "about": "Ficus cordata, the Namaqua rock fig or Namaqua fig, is a species of fig native to southwestern and west-central Africa.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1373123812,
+  "title": "Ficus cordata"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q15261017"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Ficus cordata",
+ "name": "Ficus cordata",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "dhskj7dg",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Moraceae",
+  "gname": "Ficus cordata Thunb.",
+  "key": 8141207,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Ficus cordata"
+}

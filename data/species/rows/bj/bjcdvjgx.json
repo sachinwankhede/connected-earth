@@ -1,0 +1,48 @@
+{
+ "about": "Asplenium ceterach, also known as the rustyback fern, is a fern species in the spleenwort family Aspleniaceae.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1361967314,
+  "title": "Asplenium ceterach"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Asplenium ceterach",
+ "name": "Asplenium ceterach",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "bjcdvjgx",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Polypodiopsida",
+  "conf": 99,
+  "family": "Aspleniaceae",
+  "gname": "Asplenium ceterach L.",
+  "key": 2650617,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Polypodiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Asplenium ceterach"
+}

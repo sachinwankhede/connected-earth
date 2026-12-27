@@ -1,0 +1,48 @@
+{
+ "about": "Senecio inaequidens, known as narrow-leaved ragwort and South African ragwort, is a species of flowering plant in the daisy family Asteraceae.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1324639392,
+  "title": "Senecio inaequidens"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Senecio inaequidens",
+ "name": "Narrow-leaved ragwort",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "mgk9sv28",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Asteraceae",
+  "gname": "Senecio inaequidens DC.",
+  "key": 3109086,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Senecio inaequidens"
+}

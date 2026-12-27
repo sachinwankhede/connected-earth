@@ -1,0 +1,48 @@
+{
+ "about": "Rhododendron campanulatum, the bell-flowered rhododendron or bell rhododendron, is a species of flowering plant in the family Ericaceae.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1369382307,
+  "title": "Rhododendron campanulatum"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Rhododendron campanulatum",
+ "name": "Rhododendron campanulatum",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "s2ssw2mn",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Ericaceae",
+  "gname": "Rhododendron campanulatum D.Don",
+  "key": 7327918,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ericales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Rhododendron campanulatum"
+}

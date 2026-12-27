@@ -1,0 +1,48 @@
+{
+ "about": "Miconia lacera is a species of shrub in the family Melastomataceae. It is native to North and South America.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1027908418,
+  "title": "Miconia lacera"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Miconia lacera",
+ "name": "Miconia lacera",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "43gcx8dm",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Melastomataceae",
+  "gname": "Miconia lacera (Bonpl.) Naudin",
+  "key": 3863059,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Myrtales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Miconia lacera"
+}

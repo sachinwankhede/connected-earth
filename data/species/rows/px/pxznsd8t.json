@@ -1,0 +1,48 @@
+{
+ "about": "Erica coccinea , the hanging heath, is a species of flowering plant in the genus Erica, part of the fynbos. The species is endemic to Western Cape in South Africa, with some found in Free State.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1323140706,
+  "title": "Erica coccinea"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Erica coccinea",
+ "name": "Erica coccinea",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "pxznsd8t",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Ericaceae",
+  "gname": "Erica coccinea L.",
+  "key": 7711443,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ericales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Erica coccinea"
+}

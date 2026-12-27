@@ -1,0 +1,49 @@
+{
+ "about": "Sterculia apetala, the Panama tree, is a species of flowering plant in the family Malvaceae.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1319007580,
+  "title": "Sterculia apetala"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q5436961"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Sterculia apetala",
+ "name": "Panama tree",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "74mx7wjd",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Malvaceae",
+  "gname": "Sterculia apetala (Jacq.) H.Karst.",
+  "key": 5406679,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malvales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Sterculia apetala"
+}

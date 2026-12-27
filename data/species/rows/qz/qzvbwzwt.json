@@ -1,0 +1,48 @@
+{
+ "about": "Campanula rapunculoides, known by the common names creeping bellflower, rampion bellflower, rover bellflower, garden bluebell, creeping bluebell, purple bell, garden harebell, and creeping campanula,…",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1317389509,
+  "title": "Campanula rapunculoides"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Campanula rapunculoides",
+ "name": "Rampion bellflower",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "qzvbwzwt",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Campanulaceae",
+  "gname": "Campanula rapunculoides L.",
+  "key": 5410436,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Campanula rapunculoides"
+}

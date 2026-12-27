@@ -1,0 +1,48 @@
+{
+ "about": "Polygala myrtifolia, the myrtle-leaf milkwort, is an evergreen 2–4 m tall South African shrub or small tree found along the southern and south-eastern coasts, from near Clanwilliam in the Western…",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1306472944,
+  "title": "Polygala myrtifolia"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Polygala myrtifolia",
+ "name": "Myrtle-leaf milkwort",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "rhpncdpr",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Polygalaceae",
+  "gname": "Polygala myrtifolia L.",
+  "key": 3191402,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Polygala myrtifolia"
+}
