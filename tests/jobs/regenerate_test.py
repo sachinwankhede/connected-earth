@@ -14,6 +14,21 @@ def gen(**kw):
          'raw': [['sun', 'moss', 'r'], ['moss', 'deer'], ['deer', 'wolf']], 'ev': {'moss>deer': ['g', 'a', 'b'], 'deer>wolf': ['w', 'c', 'd']}}
     g.update(kw); return g
 
+class OwnLinks(unittest.TestCase):   # links between two species a place has, also when the builder did not pick them
+    TAB = {'ficus': {'sk': 'taxon', 'tl': 1, 'latin': 'Ficus alba', 'tax': {'kingdom': 'Plantae', 'family': 'Moraceae'}},
+           'bat': {'sk': 'taxon', 'tl': 2, 'latin': 'Pteropus niger', 'tax': {'kingdom': 'Animalia', 'class': 'Mammalia', 'order': 'Chiroptera', 'phylum': 'Chordata'}},
+           'bird': {'sk': 'taxon', 'tl': 3, 'latin': 'Corvus albus', 'tax': {'kingdom': 'Animalia', 'class': 'Aves', 'order': 'Passeriformes', 'phylum': 'Chordata'}}}
+    PLACE = {'nodes': [{'id': k, 'sp': k} for k in ('ficus', 'bat', 'bird')], 'raw': []}
+
+    def test_adds_a_recorded_plausible_link_and_nothing_else(self):
+        says = {'Pteropus niger': ['Ficus'], 'Corvus albus': ['Pteropus niger']}   # a crow does not eat a bat
+        r, ev = T.own_links(self.PLACE, self.TAB, says.get)
+        self.assertEqual((r, ev), ([['ficus', 'bat']], {'ficus>bat': ['gg', 'Pteropus niger', 'Ficus alba']}))
+        self.assertEqual(T.own_links(dict(self.PLACE, raw=r), self.TAB, says.get)[0], [])
+
+    def test_a_failed_request_adds_nothing(self):
+        self.assertEqual(T.own_links(self.PLACE, self.TAB, lambda n: None), ([], {}))
+
 class StampSources(unittest.TestCase):   # #1959: a source is dated only when it was really read
     SRC = [{'title': 'Wikipedia: X', 'url': 'u', 'at': '2026-12-01', 'rev': 3}, {'title': 'GBIF: species occurrence records', 'url': 'g', 'at': 'unknown'}, {'title': 'GloBI: Global Biotic Interactions', 'url': 'b', 'at': 'unknown'}]
 

@@ -41,19 +41,20 @@ def sp(k, errs=None):
         if not t: return None
         d=json.loads(t); return {'name':d.get('canonicalName') or d.get('species'),'common':d.get('vernacularName'),'family':d.get('family'),'order':d.get('order'),'cls':d.get('class'),'genus':d.get('genus')}
     return k,cached('sp'+str(k),f)
+def eats_names(n, errs=None):
+    """The names GloBI says `n` eats (species and the taxa above them); None when the request failed."""
+    u='https://api.globalbioticinteractions.org/interaction?sourceTaxon=%s&interactionType=eats&field=source_taxon_name&field=target_taxon_name&field=target_taxon_path&limit=1500&type=csv'%urllib.parse.quote(n)
+    t=getu(u, errs)
+    if t is None: return None
+    rows=list(csv.reader(io.StringIO(t)))[1:]
+    names=set()
+    for r in rows:
+        if len(r)>2 and r[0].lower()==n.lower():
+            names.add(r[1])
+            for x in r[2].split('|'): names.add(x.strip())
+    return sorted(names)
 def eats(n, errs=None):
-    def f():
-        u='https://api.globalbioticinteractions.org/interaction?sourceTaxon=%s&interactionType=eats&field=source_taxon_name&field=target_taxon_name&field=target_taxon_path&limit=1500&type=csv'%urllib.parse.quote(n)
-        t=getu(u, errs)
-        if t is None: return None
-        rows=list(csv.reader(io.StringIO(t)))[1:]
-        names=set()
-        for r in rows:
-            if len(r)>2 and r[0].lower()==n.lower():
-                names.add(r[1])
-                for x in r[2].split('|'): names.add(x.strip())
-        return sorted(names)
-    return n,cached('eats'+n,f)
+    return n,cached('eats'+n,lambda:eats_names(n,errs))
 def run(p):
     area_wkt,how=search_area(p)
     p=dict(p,speciesArea=how); rings=p.pop('outline',None)

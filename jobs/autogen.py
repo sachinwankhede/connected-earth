@@ -3,6 +3,7 @@
 import json,os,re,sys,collections
 sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','lib'))
 import wikidiet, contracts
+from feeding import plausible, level, MAX_EATERS, RAPTOR, CETACEAN, CARNIVORE_ONLY
 sys.path.insert(0,os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))),'build')); import geoids
 here=os.path.dirname(os.path.abspath(__file__)); work=os.environ.get('WORK') or here; os.makedirs(os.path.join(work,'out'),exist_ok=True)
 # ---- layer rules (by taxonomy) ----
@@ -47,20 +48,8 @@ def clean(s):
     return re.sub(r'\s+',' ',re.sub(r'\s*\[[^\]]*\]','',s.split(',')[0])).strip()
 def titled(s): return s[:1].upper()+s[1:]
 ROLE={1:'a plant that turns sunlight into food',2:'eats plants or other primary food sources',3:'hunts or scavenges other animals',4:'a top predator in this web'}
-RAPTOR={'Accipitriformes','Strigiformes','Falconiformes','Cathartiformes'}
 ABSENT={'Canis lupus'}
 NAMES={'Danaus plexippus':'Monarch butterfly','Cervus elaphus':'Elk','Cervus canadensis':'Elk','Sus scrofa':'Feral pig','Asimina triloba':'Pawpaw','Trillium recurvatum':'Prairie trillium','Perilla frutescens':'Perilla (beefsteak mint)','Rhus aromatica':'Fragrant sumac','Phlox divaricata':'Wild blue phlox','Claytonia virginica':'Spring beauty','Tephrosia virginiana':"Goat's rue",'Sambucus canadensis':'American elderberry','Staphylea trifolia':'American bladdernut','Branta canadensis':'Canada goose','Mertensia virginica':'Virginia bluebells','Podophyllum peltatum':'Mayapple'}
-CETACEAN={'Phocoenidae','Delphinidae','Balaenidae','Balaenopteridae','Eschrichtiidae','Ziphiidae','Physeteridae','Kogiidae','Monodontidae','Platanistidae','Iniidae','Pontoporiidae','Lipotidae','Neobalaenidae'}
-CARNIVORE_ONLY={'Odonata','Scorpiones'}
-def plausible(c,s):
-    if s['g']=='Plants' and (c.get('order')=='Cetacea' or c.get('family') in CETACEAN): return False   # a whale, dolphin or porpoise does not eat a land plant (#1410; the place writer refuses it too, so the build must not make it: Ebey's Landing, 11 Dec)
-    if s['g']=='Plants' and c.get('order') in CARNIVORE_ONLY: return False   # a dragonfly or a scorpion eats no plant; GloBI records of it sitting on one are not feeding (#1599)
-    if c['latin'].split()[0] in ('Nerodia','Thamnophis') and s['g'] in ('Mammals','Birds'): return False
-    # eater c, food s: block records that are biologically implausible (size / diet)
-    if s['g'] in ('Mammals','Birds') and c['g']=='Birds' and c.get('order') not in RAPTOR: return False
-    if s['g'] in ('Mammals','Birds') and c['g']=='Mammals' and c.get('order') not in ('Carnivora','Didelphimorphia','Soricomorpha','Eulipotyphla'): return False
-    if s['g']=='Mammals' and c['g'] in ('Amphibians','Fish','Insects'): return False
-    return True
 def build(d,wiki=None):
     # wiki: None, or a function consumer latin name -> (article title, article text) or None; when given, a link GloBI has no record for is also kept when the consumer's Wikipedia article names the prey node (code w, lib/wikidiet.py, #1342)
     p=d['park']; cand=[]
@@ -105,11 +94,8 @@ def build(d,wiki=None):
             for s in sel:
                 if s is c or s['tl']>=c['tl'] and not (c['tl']==4 and s['tl']==3 and False): continue
                 if not plausible(c,s): continue
-                lv=None
-                if s['latin'].lower() in T: lv='g'
-                elif s['latin'].lower() in CD: lv='cd'
-                elif s['g']=='Plants' and s['genus'] and s['genus'].lower() in T: lv='gg'
-                elif s['g']=='Plants' and s['family'] and s['family'].lower() in T: lv='gf'
+                lv=level(s,T)
+                if lv!='g' and s['latin'].lower() in CD: lv='cd'
                 if not lv and wiki:
                     art=wiki(c['latin'])
                     if art and art[1] and wikidiet.match(art[1],wikidiet.names_of({'latin':s['latin'],'name':s.get('common')})): lv='w'
@@ -130,8 +116,8 @@ def build(d,wiki=None):
     rank={'g':0,'cd':1,'gg':1,'w':1,'gf':2}; byfood=collections.defaultdict(list)
     for (a,b),lv in E.items(): byfood[a].append((rank[lv],b))
     for a,L in byfood.items():
-        if len(L)>8:
-            for _,b in sorted(L)[8:]:
+        if len(L)>MAX_EATERS:
+            for _,b in sorted(L)[MAX_EATERS:]:
                 if sum(1 for (x,y) in E if y==b)>1: del E[(a,b)]
     return p,sel,E
 def emit(d,wiki=None):

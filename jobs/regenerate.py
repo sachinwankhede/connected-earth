@@ -128,6 +128,35 @@ def cd_links(place, tab, pairs):
     return raw, ev
 
 
+def own_links(place, tab, eats):
+    """([new raw links], {link key: evidence}) between species `place` already has, from what GloBI says each of its animals eats. The builder only asks about the species it picks afresh, a part of a big place, so these are asked here. `eats(latin)` -> names eaten, or None on a failed request. Same rules as the builder (lib/feeding.py); a link is [eaten id, eater id], its evidence [code, eater, eaten]."""
+    import feeding, admission
+    classes = {'Aves': 'Birds', 'Mammalia': 'Mammals', 'Amphibia': 'Amphibians', 'Insecta': 'Insects', 'Squamata': 'Reptiles', 'Testudines': 'Reptiles', 'Crocodylia': 'Reptiles', 'Reptilia': 'Reptiles'}
+    nodes = []
+    for n in place['nodes']:
+        r = tab.get(n.get('sp')) or {}; lat = (r.get('latin') or '').strip(); t = r.get('tax') or {}
+        if r.get('sk') != 'taxon' or len(lat.split()) < 2 or not r.get('tl') or not t: continue
+        g = 'Plants' if t.get('kingdom') == 'Plantae' else classes.get(t.get('class')) or ('Fish' if t.get('phylum') == 'Chordata' else 'Other')
+        nodes.append({'id': n['id'], 'latin': lat, 'tl': r['tl'], 'g': g, 'genus': lat.split()[0], 'family': t.get('family'), 'order': t.get('order'), 'tax': t})
+    have = {tuple(r[:2]) for r in place['raw']}; fed = {r[1] for r in place['raw']}; eaters = {}
+    for r in place['raw']: eaters[r[0]] = eaters.get(r[0], 0) + 1
+    found = []
+    for c in nodes:
+        if c['tl'] < 2: continue
+        names = {x.lower() for x in eats(c['latin']) or ()}
+        for s in nodes:
+            if s['id'] == c['id'] or s['tl'] >= c['tl'] or (s['id'], c['id']) in have or not feeding.plausible(c, s) or admission.implausible_link(s['tax'], c['tax']): continue
+            lv = feeding.level(s, names)
+            if lv: found.append((lv == 'gf', s['id'], c['id'], lv, c['latin'], s['latin']))
+    raw = []; ev = {}
+    for _, a, b, lv, eater, food in sorted(found):   # species and genus records first
+        if eaters.get(a, 0) >= feeding.MAX_EATERS and b in fed: continue
+        eaters[a] = eaters.get(a, 0) + 1; fed.add(b); link = [a, b]
+        if (next(x for x in nodes if x['id'] == b)['family']) == 'Cathartidae': link.append('s')
+        raw.append(link); ev['%s>%s' % (a, b)] = [lv, eater, food]
+    return raw, ev
+
+
 def missing(place, gen, rows):
     """Species the generated web has, with an eating link that carries evidence to a species the place has, but no row in the master list: what `merge` has to skip (owner 6 Dec: add the species first, through the species writer, then regenerate again). [{latin, name}]: no level (the species writer, jobs/addspecies.py, works it out from the page and the order: lib/trophic.py)."""
     have = {n['sp'] for n in place['nodes']}; gev = gen.get('ev') or {}; names = {n['id']: n for n in gen['nodes']}
@@ -428,13 +457,15 @@ def move(w, root, p, point, full, extra, tab, dry, build, evidence):
     return {'id': pid, 'status': r['status'], 'species': len(kept), 'reason': r.get('reason'), 'errors': r.get('errors')}
 
 
-def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None, evidence=None, cd_pairs=None, budget=None, left=None):
+def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None, evidence=None, cd_pairs=None, budget=None, left=None, eats=None):
     """One result per id from the place writer: the place with the sourced species and links it lacked, or why nothing was added. `build(cand, pid, full, work, outline)` is addplace.build_web unless a test passes another. `radii` maps a place id to a search radius in km, or to 'auto' (the radius of the circle with the place's area, `radius_from_area`; `area_of(place)` gives the km2, Wikidata by default), used only when the place has no outline (the circle is the fallback of rule 1; a place with an outline is searched by its outline)."""
     import sys, tempfile, shutil
     here = os.path.dirname(os.path.abspath(__file__)); [sys.path.insert(0, os.path.join(os.path.dirname(here), d)) for d in ('lib', 'build', 'jobs')]
     import places as PL, species
     if build is None:
         import addplace; build = addplace.build_web
+    if eats is None:
+        import draft; eats = draft.eats_names
     infos = {}; evs = {}; restored = {}
     tab = species.table(root); w = PL.Places(root); rows = {species.name_key(r): r['sid'] for r in tab.values()}; out = []
     for k, pid in enumerate(ids):
@@ -493,6 +524,8 @@ def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None, 
             import carnidiet; cd_pairs = carnidiet.load()
         cd_raw, cd_ev = cd_links(dict(p, nodes=nodes, raw=raw), tab, cd_pairs)   # CarniDIET links between nodes the place has (#1439)
         raw = raw + cd_raw; ev = dict(ev, **cd_ev)
+        own_raw, own_ev = own_links(dict(p, nodes=nodes, raw=raw), tab, eats)
+        raw = raw + own_raw; ev = dict(ev, **own_ev)
         if not added and len(raw) == len(p['raw']):   # no new species or link: nothing new to add: a pilot place that already has everything for main still moves (owner 9 Dec); the writer checks it again
             moved = promote(w, p, {'sources': dated} if dated else {})
             if moved.get('stage') == 'main':
