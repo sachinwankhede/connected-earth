@@ -1,0 +1,19 @@
+{
+ "large": "xmerunational.webp",
+ "pic": {
+  "a": "neiljs",
+  "checkedAt": "2026-12-27T02:06:03.137548+00:00",
+  "f": "xmerunational.jpg",
+  "fetchedAt": "2026-12-27T02:06:03.137548+00:00",
+  "height": 247,
+  "l": "CC BY 2.0",
+  "lu": "https://creativecommons.org/licenses/by/2.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Mt_Meru.jpg",
+  "reviewStatus": "approved",
+  "sha256": "787e524c2811c01e863bccb6786238271c753ea53b420ed31cef5a25940e8e7a",
+  "w": "https://en.wikipedia.org/wiki/Meru_National_Park",
+  "width": 330,
+  "wiki": "Meru National Park"
+ }
+}

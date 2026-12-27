@@ -1,0 +1,13 @@
+{
+ "built": "2026-12-27T01:58:43.915251+00:00",
+ "checkedAt": "2026-12-27T01:58:43.915251+00:00",
+ "inputs": {
+  "lat": -21.6667,
+  "lon": 31.6667,
+  "name": "Gonarezhou National Park"
+ },
+ "licence": "ODbL 1.0",
+ "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=2454840",
+ "source": "osm"
+}
