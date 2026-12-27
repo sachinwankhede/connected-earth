@@ -1,7 +1,7 @@
 // Unit test of compare-lib.mjs with synthetic runs (no browser, no network; #1015 item 9). Run: node --test tests/perf/compare.test.mjs
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { compare, judge } from './compare-lib.mjs';
+import { compare, judge, liveJudge } from './compare-lib.mjs';
 
 const run = (v) => ({ phone: { 'first paint (ms)': v.fp, 'requests': v.req ?? 21, 'download (KB)': v.kb ?? 797, 'tap: open place requests': v.tapReq ?? 26 }, desktop: {} });
 const side = (vals) => vals.map((x) => run(typeof x === 'number' ? { fp: x } : x));
@@ -65,4 +65,13 @@ test('duplicate rows are dropped', () => {
 });
 test('no results on one side is said plainly', () => {
   assert.match(compare([], [run({ fp: 1 })]).md, /nothing to compare/);
+});
+
+test('live alert: median of the last nights, and never a tap size or a with-locals row (#2331)', () => {
+  assert.equal(liveJudge('tap: open place (KB)', 146, [167, 60, 56]).flag, false);
+  assert.equal(liveJudge('tap: open place with locals blocked (ms)', 81, [41, 41]).flag, false);
+  assert.equal(liveJudge('tap: search mar blocked (ms)', 645, [650, 700, 519]).flag, false);   // worse than last night only
+  assert.equal(liveJudge('tap: search mar blocked (ms)', 645, [400, 410, 420]).flag, true);
+  assert.equal(liveJudge('download (KB)', 900, []).flag, false);
+  assert.equal(liveJudge('download (KB)', 900, [900, 100, 700, 700, 700, 700, 700]).typical, 700);
 });
