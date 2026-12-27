@@ -107,6 +107,13 @@ class Merge(unittest.TestCase):
         self.assertIn(['moss', 'deer'], r); self.assertIn(['deer', 'wolf'], r); self.assertIn(['sun', 'moss', 'r'], r)
         self.assertIn('moss>deer', ev); self.assertIn('deer>wolf', ev); self.assertEqual(ev['oak>deer'], ['g', 'x', 'y'])
 
+    def test_a_sourced_link_between_two_species_the_place_has_is_added(self):
+        place = dict(PLACE, raw=[['sun', 'oak', 'r']], ev={})
+        g = gen(raw=[['oak', 'deer']], ev={'oak>deer': ['g', 'x', 'y']})
+        n, r, ev, added = T.merge(place, g, ROWS)
+        self.assertEqual((added, r, ev), ([], [['sun', 'oak', 'r'], ['oak', 'deer']], {'oak>deer': ['g', 'x', 'y']}))
+        self.assertEqual(T.merge(place, gen(raw=[['oak', 'deer']], ev={}), ROWS)[1], place['raw'])
+
     def test_a_link_with_no_evidence_adds_nothing(self):
         n, r, ev, added = T.merge(PLACE, gen(ev={}), ROWS)
         self.assertEqual((added, r, len(n)), ([], PLACE['raw'], 3))
