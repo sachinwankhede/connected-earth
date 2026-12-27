@@ -1,0 +1,49 @@
+{
+ "about": "Piper aduncum, the spiked pepper, matico, hierba del soldado, achotlín, cordoncillo, higuillo or higuillo de hoja menuda, is a flowering plant in the family Piperaceae.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1368805196,
+  "title": "Piper aduncum"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q3281616"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Piper aduncum",
+ "name": "Higuillo de hoja menuda",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "c2576kzz",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Piperaceae",
+  "gname": "Piper aduncum L.",
+  "key": 3086337,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Piperales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Piper aduncum"
+}

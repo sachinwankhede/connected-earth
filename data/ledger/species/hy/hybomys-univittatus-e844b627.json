@@ -1,0 +1,39 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-26",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "name": {
+    "detail": "Peters's striped mouse",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: item has no usable P18; gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "Peters's striped mouse or Peters's hybomys is a species of rodent in the family ",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Hybomys univittatus (Peters, 1876)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "2 (its order (Rodentia) eats plants as a rule)",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-27"
+ },
+ "key": "Hybomys univittatus"
+}

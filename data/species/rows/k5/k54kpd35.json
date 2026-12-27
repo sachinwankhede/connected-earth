@@ -1,0 +1,48 @@
+{
+ "about": "Searsia erosa, or the broom karee, is a shrub native to Botswana, South Africa, and Lesotho.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1295721362,
+  "title": "Searsia erosa"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Searsia erosa",
+ "name": "Searsia erosa",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "k54kpd35",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Anacardiaceae",
+  "gname": "Searsia erosa (Thunb.) Moffett",
+  "key": 5544358,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Sapindales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Searsia erosa"
+}
