@@ -9,7 +9,7 @@ files import them back, so their own tests still hold. Network goes through lib/
 import collections, datetime, glob, io, json, os, re, shutil, sys, tempfile, unicodedata, urllib.parse
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
-import wm, photo_registry as pr, contracts
+import wm, photo_registry as pr, contracts, outline_check
 from photo_registry import ALLOWED_IMAGE_HOSTS, safe_https
 import author_lookup as al, wikipedia_photo as ph, commons_api as cs, openverse_api as o   # nothing here imports from jobs/
 
@@ -369,6 +369,48 @@ def find_inaturalist(todo):
             continue
         if hit: yield u, Res('found', inat_entry(u['id'], hit[1], hit[2], hit[3], hit[0], hit[4], now_iso()), hit[6], note='https://www.inaturalist.org/observations/%d (%s)' % (hit[4], hit[5]))
         else: yield u, Res('miss', why=why)
+
+# --- TRIAL ONLY (owner, 28 Dec 2026): a licensed Commons photo taken inside the park's outline, no name match. Not in SOURCES: jobs/placepictures.py runs it only when named, and only with --dry.
+BOUNDARY_RADIUS = 10000; BOUNDARY_CENTRES = 5
+def outline_rings(pid, root=ROOT):
+    try:
+        with open(os.path.join(root, 'data', 'outlines', pid + '.json'), encoding='utf-8') as f: return json.load(f).get('r') or []
+    except (OSError, ValueError): return []
+
+def boundary_centres(lat, lon, rings):
+    """The place's point, then up to four points of a 3 x 3 grid over the outline's box that lie inside it (one search reaches only 10 km)."""
+    out = [(lat, lon)]; xs = [x for r in rings for x in r[0::2]]; ys = [y for r in rings for y in r[1::2]]
+    for i in (1, 3, 5):
+        for j in (1, 3, 5):
+            x = min(xs) + (max(xs) - min(xs)) * i / 6; y = min(ys) + (max(ys) - min(ys)) * j / 6
+            if len(out) < BOUNDARY_CENTRES and outline_check.inside(x, y, rings): out.append((round(y, 4), round(x, 4)))
+    return out
+
+def inside_files(lat, lon, rings):
+    """Commons file names geotagged inside the outline, nearest to the place's point first."""
+    got = {}
+    for cla, clo in boundary_centres(lat, lon, rings):
+        q = ('https://commons.wikimedia.org/w/api.php?action=query&list=geosearch&gsnamespace=6&gslimit=500&format=json&gsradius=%d&gscoord=%s%%7C%s' % (BOUNDARY_RADIUS, cla, clo))
+        for g in ((wm.get(q) or {}).get('query') or {}).get('geosearch', []):
+            if outline_check.inside(g['lon'], g['lat'], rings): got[g['title'][5:].replace(' ', '_')] = _km(lat, lon, g['lat'], g['lon'])
+    return sorted(got.items(), key=lambda kv: (kv[1], kv[0]))
+
+def find_boundary(todo):
+    for u in todo:
+        rings = outline_rings(u['id'])
+        if not rings: yield u, Res('miss', why='no outline'); continue
+        cands = inside_files(u['lat'], u['lon'], rings)
+        files = [(fn, km) for fn, km in cands if not BUILDING.search(fn) and not NOTPLACE.search(fn)][:50]
+        info = Vetted(cs.commons_info([fn for fn, _ in files]) if files else {}); hit = None
+        for fn, km in files:
+            got = pick([fn], info)
+            if got: hit = (got, km); break
+        if not hit: yield u, Res('miss', why='%d files inside the outline, none usable' % len(cands)); continue
+        got, km = hit; b = wm.get(got[4], raw=True)
+        if not b: yield u, Res('retry', why='download failed'); continue
+        e = entry(u['id'], u['title'], got, now_iso())
+        yield u, Res('found', e, b, note='%s (%.1f km from the point)' % (e['p'], km))
+
 
 def _missing(w, u): return w.is_missing(u['id'])
 # (name, source, which places it applies to, retry days; None = the missing record's own expiry). The order is the order they are tried in.
