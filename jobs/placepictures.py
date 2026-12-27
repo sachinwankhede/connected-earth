@@ -33,7 +33,7 @@ sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(
 import runbudget, wm, place_photos as pp, place_pics, photo_registry as pr
 import author_lookup as al, author_repair as ar
 import sameplace
-from place_sources import Res, Vetted, now_iso, SOURCES, find_wikipedia, find_commons, find_nearby, find_category, find_openverse, find_inaturalist, find_boundary   # noqa: F401 (re-exported: the tests and callers use pj.Res, pj.Vetted, pj.find_*)
+from place_sources import Res, Vetted, now_iso, SOURCES, find_wikipedia, find_commons, find_nearby, find_category, find_openverse, find_inaturalist   # noqa: F401 (re-exported: the tests and callers use pj.Res, pj.Vetted, pj.find_*)
 
 COMMIT_EVERY = 25
 COMMONS_THUMBS = 'https://upload.wikimedia.org/wikipedia/commons/thumb/'; LARGE_SIZE = 400; LARGE_QUALITY = 70
@@ -118,8 +118,6 @@ def measure(entry, jpg):
 
 # --- the five sources (wikipedia, commons, nearby, category, openverse) live in lib/place_sources.py; STRATEGIES is its SOURCES list, in the order they are tried
 STRATEGIES = SOURCES
-# trials: run only when named, only with --dry, nothing written (the accept rule is not decided)
-TRIALS = [('boundary', find_boundary, lambda w, u: w.is_missing(u['id']) and u['lat'] is not None and u['lon'] is not None and os.path.exists(os.path.join(ROOT, 'data', 'outlines', u['id'] + '.json')), 30)]
 
 def held(w, pid, source, days, today, unit=None):
     """True while the source must not try this place again. With the place (`unit`), a miss recorded for another point, name or title no longer holds."""
@@ -234,12 +232,7 @@ def main(argv=None, root=ROOT, strategies=None, large=make_large):
     """strategies and large are what the tests give in place of the real sources and the Commons download (#1028); None and make_large are the real ones."""
     a = list(sys.argv[1:] if argv is None else argv); opt = lambda k, d: a[a.index(k) + 1] if k in a else d
     only = opt('--strategy', 'all'); limit = int(opt('--limit', 0)); max_mb = float(opt('--max-mb', 25)); minutes = float(opt('--minutes', 120))
-    trial = [t for t in TRIALS if t[0] == only]; log = print
-    if trial:
-        if '--dry' not in a: print('%s is a trial: it runs only with --dry' % only); return 1
-        strategies = trial; a += ['--repair-limit', '0']
-        log = lambda m: None if m.startswith('no %s ' % only) else print(m)   # the workflow shows the last 60 lines: keep the finds
-    elif only not in ['all', 'large'] + [s[0] for s in STRATEGIES]: print('unknown strategy', only); return 1
+    if only not in ['all', 'large'] + [s[0] for s in STRATEGIES]: print('unknown strategy', only); return 1
     w = pp.PlacePhotos(root); units, shared = load_units(os.path.join(root, 'data', 'places'))
     if move_records(w, root, '--dry' in a): print('the place pictures are now one record per place (#2020)')
     if w.pics and any('wiki' not in r for r in w.pics.values()): print('places.json is keyed by title, not by place id: this job needs the id-keyed files (migration #906)'); return 1
@@ -250,7 +243,7 @@ def main(argv=None, root=ROOT, strategies=None, large=make_large):
         refused = not_this_place(root, [u for u in units if not w.has(u['id'])], wm.get)
         for pid, why in sorted(refused.items()): print('not this place %s: %s' % (pid, why))
         strategies = only_this_place(STRATEGIES, refused)
-    report = {}; stats, stopped = acquire(w, units, strategies, only=only, limit=limit, max_bytes=int(max_mb * 1_000_000), again='--again' in a, dry='--dry' in a, large=large, minutes=minutes, report=report, log=log)
+    report = {}; stats, stopped = acquire(w, units, strategies, only=only, limit=limit, max_bytes=int(max_mb * 1_000_000), again='--again' in a, dry='--dry' in a, large=large, minutes=minutes, report=report)
     for name, s in stats.items():
         if name == 'large': print('summary large: tried %d, made %d, none possible %d' % (s['tried'], s['made'], s['none']))
         else: print('summary %s: tried %d, found %d, nothing %d, refused (no author) %d, tried again later %d, larger copies %d (none possible %d)' % (name, s['tried'], s['found'], s['miss'], s['refused'], s['retry'], s['large'], s['nolarge']))
