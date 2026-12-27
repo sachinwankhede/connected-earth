@@ -68,10 +68,12 @@ def early_outline(cand, us):
         if us:
             import bounds
             o = bounds.outline_for(dict(stub, states=[cand.get('state')]))
-            return o[1] if o else None
-        import bounds_more
-        packed = bounds_more.outline_for(dict(stub, country=cand.get('country')))[0]
-        return packed or None
+            rings = o[1] if o else None
+        else:
+            import bounds_more
+            rings = bounds_more.outline_for(dict(stub, country=cand.get('country')))[0]
+        import outline_check
+        return None if not rings or outline_check.too_far(cand['lon'], cand['lat'], rings) else rings
     except Exception: return None
 
 
@@ -239,6 +241,8 @@ def gather_for(root, key='', dry=False):
                     packed, osrc, opage = bounds_more.outline_for(place); o = (place['name'], packed) if packed else None
                 except Exception as ex: o = None; nowhy = str(ex)[:120]
                 else: nowhy = 'no boundary on Wikidata or OpenStreetMap matches the name near the point'
+            import outline_check
+            if o and outline_check.too_far(place['lon'], place['lat'], o[1]): o = None; nowhy = 'the boundary found lies more than %d km from the map point' % outline_check.FAR_KM
             steps['outline'] = {'result': 'found', 'detail': '%s, %d rings (%s)' % (o[0], len(o[1]), osrc)} if o else {'result': 'missing', 'detail': nowhy}
             area = {}
             if o:
