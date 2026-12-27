@@ -4,6 +4,7 @@
 import { chromium } from 'playwright';
 import fs from 'node:fs';
 import { INITIAL_STAGE_DEFINITIONS, summarizeInitialStages, pickPlaces } from './metrics.mjs';
+import { liveJudge, LIVE_NIGHTS } from './compare-lib.mjs';
 
 const arg = (k, d) => { const i = process.argv.indexOf('--' + k); return i > 0 ? process.argv[i + 1] : d; };
 const URL_ = arg('url', '');
@@ -534,18 +535,17 @@ await browser.close();
 fs.writeFileSync(OUT, JSON.stringify(result, null, 1));
 
 // report, compared with the last entry of the history
-let prev = null;
-try { const h = JSON.parse(fs.readFileSync(HIST, 'utf8')); prev = h[h.length - 1]; } catch (e) {}
+let past = [];
+try { past = JSON.parse(fs.readFileSync(HIST, 'utf8')); } catch (e) {}
 const fmt = (v) => (v == null ? 'n/a' : Math.round(v).toString());
-let md = `# Site speed, ${result.when.slice(0, 16).replace('T', ' ')} UTC\n\n${URL_}  \nMedian of ${RUNS} runs per profile. Phone: 4x slower CPU, 1.6 Mbps, 150 ms latency. Desktop: no throttling. Results depend on the runner and network used for this URL. A mark ⚠ means more than 15% worse than the previous run.\n`;
+let md = `# Site speed, ${result.when.slice(0, 16).replace('T', ' ')} UTC\n\n${URL_}  \nMedian of ${RUNS} runs per profile. Phone: 4x slower CPU, 1.6 Mbps, 150 ms latency. Desktop: no throttling. Results depend on the runner and network used for this URL. A mark ⚠ means more than 15% worse than the median of the last ${LIVE_NIGHTS} runs; tap sizes and counts are never marked.\n`;
 for (const name of Object.keys(PROFILES)) {
   const s = result[name];
-  md += `\n## ${name}\n\n| Metric | Now | Previous | Change |\n|---|---|---|---|\n`;
+  md += `\n## ${name}\n\n| Metric | Now | Typical | Change |\n|---|---|---|---|\n`;
   for (const [k, v] of Object.entries(s)) {
     if (k === 'hosts' || k === 'navigation' || k === 'navigationResources' || k === 'initialLoad' || k === 'returning') continue;
-    const pv = prev && prev[name] && prev[name][k]; const d = v != null && pv ? (v - pv) / pv : null;
-    const lowerIsBetter = true; const flag = d != null && d > 0.15 && v - pv > 20 ? ' ⚠' : '';
-    md += `| ${k} | ${fmt(v)} | ${fmt(pv)} | ${d == null ? '' : (d > 0 ? '+' : '') + Math.round(d * 100) + '%'}${flag} |\n`;
+    const { typical, change: d, flag } = liveJudge(k, v, past.map((h) => h && h[name] && h[name][k]));
+    md += `| ${k} | ${fmt(v)} | ${fmt(typical)} | ${d == null ? '' : (d > 0 ? '+' : '') + Math.round(d * 100) + '%'}${flag ? ' ⚠' : ''} |\n`;
   }
   md += `\nBy host: ` + Object.entries(s.hosts).sort((a, b) => b[1].kb - a[1].kb).slice(0, 8).map(([h, x]) => `${h} ${x.requests} req / ${x.kb} KB`).join('; ') + '\n';
   md += `\n### Initial Places-page load stages (observational)\n\n`;
