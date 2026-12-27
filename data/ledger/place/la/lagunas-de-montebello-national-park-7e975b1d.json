@@ -1,0 +1,39 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-26",
+  "reason": "species",
+  "steps": {
+   "article": {
+    "detail": "the page 'Lagunas de Montebello National Park' does not name Mexico",
+    "result": "missing"
+   },
+   "id": {
+    "detail": "xlagunasdemontebe",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "outline": {
+    "detail": "an earlier step failed",
+    "result": "skipped"
+   },
+   "picture": {
+    "detail": "an earlier step failed",
+    "result": "skipped"
+   },
+   "species": {
+    "detail": "2 nodes have a row; left out (no row, add with data-addspecies): Epidendrum radicans, Lepanthes scopula, Werauhia werckleana, Palicourea padifolia, Hedyosmum mexicanum, Cavendishia laurifolia, Chlorospingus flavopectus, Myioborus miniatus, Desmodus rotundus, Sturnira hondurensis",
+    "result": "missing"
+   },
+   "web": {
+    "detail": "14 nodes built",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-27"
+ },
+ "key": "Lagunas de Montebello National Park"
+}

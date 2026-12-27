@@ -1,0 +1,43 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-26",
+  "reason": "outline",
+  "steps": {
+   "article": {
+    "detail": "Diawling National Park",
+    "result": "found"
+   },
+   "id": {
+    "detail": "xdiawlingnational",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "outline": {
+    "detail": "no boundary on Wikidata or OpenStreetMap matches the name near the point",
+    "result": "missing"
+   },
+   "picture": {
+    "detail": "no source had a licensed picture with a named author",
+    "result": "missing"
+   },
+   "species": {
+    "detail": "13 nodes have a row; left out (no row, add with data-addspecies): Tamarix senegalensis, Sporobolus robustus, Philanthus triangulum, Colotis phisadia, Spilostethus pandurus, Mastomys natalensis",
+    "result": "found"
+   },
+   "story": {
+    "detail": "an earlier step failed (no paid call is made for a place that is refused anyway)",
+    "result": "skipped"
+   },
+   "web": {
+    "detail": "19 nodes built",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-27"
+ },
+ "key": "Diawling National Park"
+}

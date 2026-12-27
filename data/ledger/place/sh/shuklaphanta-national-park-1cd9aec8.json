@@ -1,0 +1,43 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-26",
+  "reason": "outline",
+  "steps": {
+   "article": {
+    "detail": "Shuklaphanta National Park",
+    "result": "found"
+   },
+   "id": {
+    "detail": "xshuklaphantanati",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "outline": {
+    "detail": "the boundary found lies more than 5 km from the map point",
+    "result": "missing"
+   },
+   "picture": {
+    "detail": "CC BY-SA 3.0 | Ganesh Paudel",
+    "result": "found"
+   },
+   "species": {
+    "detail": "15 nodes have a row; left out (no row, add with data-addspecies): Sida acuta, Pleurolobus gangeticus, Caprolagus hispidus, Herpestes smithii",
+    "result": "found"
+   },
+   "story": {
+    "detail": "an earlier step failed (no paid call is made for a place that is refused anyway)",
+    "result": "skipped"
+   },
+   "web": {
+    "detail": "19 nodes built",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-27"
+ },
+ "key": "Shuklaphanta National Park"
+}

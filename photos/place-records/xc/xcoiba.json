@@ -1,0 +1,19 @@
+{
+ "large": "xcoiba.webp",
+ "pic": {
+  "a": "Seibert",
+  "checkedAt": "2026-12-27T03:05:40.914445+00:00",
+  "f": "xcoiba.jpg",
+  "fetchedAt": "2026-12-27T03:05:40.914445+00:00",
+  "height": 247,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Coiba.JPG",
+  "reviewStatus": "approved",
+  "sha256": "9c4fcfa7d4c21e7564542f4023fee9e476191c572b5e9c7e80e37ff56a752926",
+  "w": "https://en.wikipedia.org/wiki/Coiba",
+  "width": 330,
+  "wiki": "Coiba"
+ }
+}
