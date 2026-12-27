@@ -1,0 +1,43 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-26",
+  "reason": "species",
+  "steps": {
+   "article": {
+    "detail": "Marojejy National Park",
+    "result": "found"
+   },
+   "id": {
+    "detail": "xmarojejynational",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "outline": {
+    "detail": "Marojejy National Park, 1 rings (osm)",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "CC BY-SA 3.0 | Eric Mathieu",
+    "result": "found"
+   },
+   "species": {
+    "detail": "2 nodes have a row; left out (no row, add with data-addspecies): Uapaca densifolia, Gaertnera pauciflora, Andriana marojejyensis, Aphloia theiformis, Rousseauxia marojejensis, Fenerivia emarginata, Hypsipetes madagascariensis, Zosterops maderaspatanus",
+    "result": "missing"
+   },
+   "story": {
+    "detail": "an earlier step failed (no paid call is made for a place that is refused anyway)",
+    "result": "skipped"
+   },
+   "web": {
+    "detail": "12 nodes built",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-27"
+ },
+ "key": "Marojejy National Park"
+}

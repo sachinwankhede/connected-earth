@@ -1,0 +1,39 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-26",
+  "reason": "outline",
+  "steps": {
+   "article": {
+    "detail": "the page 'Qumran' does not name Palestine",
+    "result": "missing"
+   },
+   "id": {
+    "detail": "xqumran",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "outline": {
+    "detail": "an earlier step failed",
+    "result": "skipped"
+   },
+   "picture": {
+    "detail": "an earlier step failed",
+    "result": "skipped"
+   },
+   "species": {
+    "detail": "14 nodes have a row; left out (no row, add with data-addspecies): Stipa dregeana, Atriplex holocarpa, Calendula arvensis, Colotis phisadia, Azanus jesous",
+    "result": "found"
+   },
+   "web": {
+    "detail": "19 nodes built",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-27"
+ },
+ "key": "Qumran"
+}
