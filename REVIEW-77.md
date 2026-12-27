@@ -46,7 +46,7 @@
 
 **Story** (37 words): Columbia Hills State Park is a Washington public recreation area located in Washington, USA, occupying 3,338 acres on Horsethief Lake. It was created in 2003 with the merger of Horsethief Lake State Park and Dalles Mountain Ranch.
 
-**Why it matters** (22 words): The park provides a home for wildlife and features several petroglyph panels that were saved from inundation by the nearby Dalles Dam.
+**Why it matters** (29 words): The park provides a home for various wildlife and plants like the mule deer and Garry oak, and features petroglyph panels saved from inundation by the nearby Dalles Dam.
 
 ## Deception Pass State Park (`wadeceptionpass`)
 
