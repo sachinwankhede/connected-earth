@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """regenerate.py: look for new data for places that already exist and make them better (#1326; owner 6 Dec: "regenerate .. looks for new data for existing place and makes it better, follows all rules"). One operation of the place writer (lib/places.py): `merge` is the pure step, the web is built by jobs/addplace.py `build_web` with today's rules (species from the outline plus 2 km, GloBI and Wikipedia links).
-For a place that misses a P7 floor, the species recorded in its area (jobs/draft.py: outline plus 2 km, else the circle) and who eats whom (GloBI, Wikipedia `w`) are built in a scratch folder like a new place. `merge` then adds only what the place does not have: a species with a row of the master list and at least one eating link that carries evidence, with that link and its evidence, and for a plant the link from the sun. Nothing without a source, nothing removed, no node left without a link; the writer refuses the result if admission gets worse.
+For a place that misses a P7 floor, the species recorded in its area (jobs/draft.py: outline plus 2 km, else the circle) and who eats whom (GloBI, Wikipedia `w`) are built in a scratch folder like a new place. `merge` then adds only what the place does not have: an eating link with evidence between two species it has, and a species with a row of the master list and at least one eating link that carries evidence, with that link and its evidence, and for a plant the link from the sun. Nothing without a source, nothing removed, no node left without a link; the writer refuses the result if admission gets worse.
 Shared steps (owner 9 Dec, #1456: regenerate reuses, never copies): the search shape is `search_shape` (over jobs/draft.py), a species in a shape is `gbif_record`, the list of a place's species is `lib/place_inputs.species_of`; a new mode calls these.
 Usage: regenerate.py --ids "madagascar|labigcypress" (`id:km` gives a search radius for a place with no outline; `id:base` adds the sunlight, rainfall and soil nodes a place lacks (#1544); `id:check` reports the species of a place with no sighting inside its outline plus 2 km (Rule 1, nothing written); `id:auto` takes it from the place's area on Wikidata, 6 km when none is on record, none when over 50 km) [--dry] [--out result.json]   (run from the repository root)"""
 import json, os, sys
@@ -9,7 +9,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 def merge(place, gen, rows, cap=34):
     """(nodes, raw, ev, added ids): `place` plus what `gen` (a generated place) has that `place` lacks. `rows` maps a lower-case Latin or common name to a species sid. `place` is not changed.
-    A generated node is the place's own node when it names the same species, else a candidate; a candidate is added only when an eating link with evidence ties it to the web, with the sun and decomposer links it brings."""
+    A generated node is the place's own node when it names the same species, else a candidate; a candidate is added only when an eating link with evidence ties it to the web, with the sun and decomposer links it brings.
+    An eating link with evidence between two species the place already has is added too."""
     local = {n['sp']: n['id'] for n in place['nodes']}; ids = set(local.values()); cand = {}; gmap = {}
     for n in gen['nodes']:
         sid = rows.get((n.get('latin') or n['name']).lower())
@@ -22,7 +23,6 @@ def merge(place, gen, rows, cap=34):
     for r in gen['raw']:
         a, b = r[0], r[1]
         if a not in gmap or b not in gmap or len(r) != 2 or '%s>%s' % (a, b) not in gev or (gmap[a], gmap[b]) in seen: continue
-        if a not in cand and b not in cand: continue
         eat.append(r); seen.add((gmap[a], gmap[b])); keep |= {x for x in (a, b) if x in cand}
     raw = [list(r) for r in place['raw']] + [[gmap[r[0]], gmap[r[1]]] for r in eat]
     ev = dict(place.get('ev') or {}); ev.update({'%s>%s' % (gmap[r[0]], gmap[r[1]]): gev['%s>%s' % (r[0], r[1])] for r in eat})
@@ -112,7 +112,7 @@ def usable(place, rows, tab, writer):
 
 
 def cd_links(place, tab, pairs):
-    """([new raw links], {link key: evidence}) between nodes `place` already has that CarniDIET 1.0 backs (code `cd`, #1439; `merge` skips a link whose two ends are both the place's own nodes, so these are found here). `tab` is the species table {sid: row}, `pairs` {consumer Latin name: {prey Latin names}} (lib/carnidiet.py, lower case). A link is [eaten id, eater id]; the evidence is [cd, eater Latin name, eaten Latin name] like GloBI's `g`: [cd, consumer, prey]. Only an animal eating something of a lower trophic level; the place writer still refuses an implausible link."""
+    """([new raw links], {link key: evidence}) between nodes `place` already has that CarniDIET 1.0 backs (code `cd`, #1439; CarniDIET is not part of the generated web, so its links are found here). `tab` is the species table {sid: row}, `pairs` {consumer Latin name: {prey Latin names}} (lib/carnidiet.py, lower case). A link is [eaten id, eater id]; the evidence is [cd, eater Latin name, eaten Latin name] like GloBI's `g`: [cd, consumer, prey]. Only an animal eating something of a lower trophic level; the place writer still refuses an implausible link."""
     by = {}
     for n in place['nodes']:
         r = tab.get(n.get('sp')) or {}; lat = (r.get('latin') or '').strip().lower()
@@ -493,7 +493,7 @@ def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None, 
             import carnidiet; cd_pairs = carnidiet.load()
         cd_raw, cd_ev = cd_links(dict(p, nodes=nodes, raw=raw), tab, cd_pairs)   # CarniDIET links between nodes the place has (#1439)
         raw = raw + cd_raw; ev = dict(ev, **cd_ev)
-        if not added and not cd_raw:   # nothing new to add: a pilot place that already has everything for main still moves (owner 9 Dec); the writer checks it again
+        if not added and len(raw) == len(p['raw']):   # no new species or link: nothing new to add: a pilot place that already has everything for main still moves (owner 9 Dec); the writer checks it again
             moved = promote(w, p, {'sources': dated} if dated else {})
             if moved.get('stage') == 'main':
                 r = w.update(pid, moved, dry=dry)
