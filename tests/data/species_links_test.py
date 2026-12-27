@@ -61,7 +61,7 @@ def check(pilot):
             assert all(isinstance(r, list) for r in rows[:5]) and all(isinstance(r, str) for r in rows[5:]), i + ': named entries come first'
     assert set(seen) == set(oties), 'every place with ties is in a file'
     light_by = {e['id']: e for e in light}
-    assert all(f == ('world.json' if light_by[i].get('level') != 'local' else B.region_key(light_by[i]) + '.json') for i, f in seen.items()), 'a ties file is the place region file'
+    assert all(f == (B.region_key(light_by[i]) if light_by[i].get('level') == 'local' else 'world-' + B.slug(B.geoids.continent_name(light_by[i]['conts'][0]))) + '.json' for i, f in seen.items()), 'a ties file is the region file, or the continent file of a place that is not local'
     return rel, ties, where, files
 
 mrel, mties, mwhere, mfiles = check(False)

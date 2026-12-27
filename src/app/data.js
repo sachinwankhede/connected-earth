@@ -144,11 +144,11 @@
   var ECO_BY = {};
   ECOS.forEach(function (e) { ECO_BY[e.id] = e; });
   /* Shared-species ties between places (the map arcs and the line on a map card): api/ties[-pilot]/<region>.json, one file per region (the region place files'
-     grouping: world, a US state or a continent), fetched on the first tap in that region (item #252). A place has its 16 closest places, the first 5 with the
+     grouping: a US state or a continent, with "world-" in front for a place that is not local), fetched on the first tap in that region (item #252). A place has its 16 closest places, the first 5 with the
      number of shared species and up to 3 of their names. */
   var TIESD = { f: {}, d: {}, lw: false };
   function slugOf(t) { return t.toLowerCase().normalize("NFKD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, ""); }
-  function tieRegion(e) { return e.level === "local" ? slugOf(e.countries.indexOf(US) >= 0 && e.states && e.states.length ? sn(e.states[0]) : kn(e.conts[0])) : "world"; }
+  function tieRegion(e) { return e.level === "local" ? slugOf(e.countries.indexOf(US) >= 0 && e.states && e.states.length ? sn(e.states[0]) : kn(e.conts[0])) : "world-" + slugOf(kn(e.conts[0])); }
   function loadTies(k) {
     if (!TIESD.f[k]) TIESD.f[k] = Data.ties(k).then(function (d) {
       TIESD.d[k] = d; refreshArcs(); if (M.peekId) fillPeekTies(M.peekId); return true;
