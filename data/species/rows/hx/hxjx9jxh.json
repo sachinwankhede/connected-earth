@@ -1,0 +1,48 @@
+{
+ "about": "Piper marginatum, the cake bush, Anesi wiwiri, marigold pepper, Ti Bombé in Creole or Hinojo, is a plant species in the genus Piper found in moist, shady spots in the Amazon rainforest in Surinam,…",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1102596475,
+  "title": "Piper marginatum"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Piper marginatum",
+ "name": "Marigold pepper",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "hxjx9jxh",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Piperaceae",
+  "gname": "Piper marginatum Jacq.",
+  "key": 3086325,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Piperales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Piper marginatum"
+}

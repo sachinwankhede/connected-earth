@@ -1,0 +1,48 @@
+{
+ "about": "Heliconia bihai (red palulu) of the family Heliconiaceae is an erect herb typically growing taller than 1.5 m. It is native to northern South America and the West Indies.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1384509232,
+  "title": "Heliconia bihai"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Heliconia bihai",
+ "name": "Macawflower",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "jgt3bcgj",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Heliconiaceae",
+  "gname": "Heliconia bihai (L.) L.",
+  "key": 2760874,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Zingiberales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Heliconia bihai"
+}

@@ -1,0 +1,48 @@
+{
+ "about": "Boophone disticha is a bulbous tropical and subtropical flowering plant, native to Africa. It is commonly called the century plant or tumbleweed.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1336588306,
+  "title": "Boophone disticha"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Boophone disticha",
+ "name": "Boophone disticha",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "f8pc3ggz",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Amaryllidaceae",
+  "gname": "Boophone disticha (L.f.) Herb.",
+  "key": 2854664,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asparagales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Boophone disticha"
+}

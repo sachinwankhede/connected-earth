@@ -1,0 +1,48 @@
+{
+ "about": "Haemanthus coccineus, the blood flower, blood lily or paintbrush lily, is a species of flowering plant in the amaryllis family Amaryllidaceae, native to Southern Africa.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1306387223,
+  "title": "Haemanthus coccineus"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Haemanthus coccineus",
+ "name": "April fool",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "m3w7w7k6",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Amaryllidaceae",
+  "gname": "Haemanthus coccineus L.",
+  "key": 2855143,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asparagales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Haemanthus coccineus"
+}

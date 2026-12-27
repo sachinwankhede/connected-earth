@@ -1,0 +1,48 @@
+{
+ "about": "Momordica balsamina, known by the common name balsam apple, is a species of tendril-bearing annual vine native to tropical regions of Africa, as well as introduced and invasive in parts of Asia,…",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1330408344,
+  "title": "Momordica balsamina"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Momordica balsamina",
+ "name": "Southern balsampear",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "zbhgt2bp",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Cucurbitaceae",
+  "gname": "Momordica balsamina L.",
+  "key": 2874582,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Cucurbitales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Momordica balsamina"
+}

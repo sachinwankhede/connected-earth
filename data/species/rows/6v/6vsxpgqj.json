@@ -1,0 +1,49 @@
+{
+ "about": "Euphorbia margalidiana is a species of flowering plant in the spurge family Euphorbiaceae, endemic to the Balearic Islands, where its natural habitats are Mediterranean Matorral shrubland vegetation…",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1343687636,
+  "title": "Euphorbia margalidiana"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "VU",
+  "q": "Q1334646"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Euphorbia margalidiana",
+ "name": "Iletrera",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "6vsxpgqj",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Euphorbiaceae",
+  "gname": "Euphorbia margalidiana Kuhbier & Lewej.",
+  "key": 3065201,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Euphorbia margalidiana"
+}

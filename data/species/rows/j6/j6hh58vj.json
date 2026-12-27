@@ -1,0 +1,48 @@
+{
+ "about": "Eupatorium cannabinum, commonly known as hemp-agrimony, is a herbaceous plant in the family Asteraceae.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1379561374,
+  "title": "Eupatorium cannabinum"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Eupatorium cannabinum",
+ "name": "Hemp-agrimony",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "j6hh58vj",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Asteraceae",
+  "gname": "Eupatorium cannabinum L.",
+  "key": 5402943,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Eupatorium cannabinum"
+}

@@ -1,0 +1,49 @@
+{
+ "about": "The African green pigeon is a species of bird in the family Columbidae, and one of 5 green pigeon species in the Afrotropics.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1389761640,
+  "title": "Treron calvus"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q512566"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Treron calvus",
+ "name": "African green pigeon",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "mk5j4mb6",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Aves",
+  "conf": 99,
+  "family": "Columbidae",
+  "gname": "Treron calvus (Temminck, 1811)",
+  "key": 2495783,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Columbiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "order-default"
+ },
+ "wiki": "Treron calvus"
+}

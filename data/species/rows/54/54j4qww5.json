@@ -1,0 +1,48 @@
+{
+ "about": "The wart-biter is a bush-cricket in the family Tettigoniidae. Its common and scientific names derive from the eighteenth-century Swedish practice of allowing the crickets to nibble at warts to remove…",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1387515199,
+  "title": "Decticus verrucivorus"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Decticus verrucivorus",
+ "name": "Wart-biter",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "54j4qww5",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Tettigoniidae",
+  "gname": "Decticus verrucivorus (Linnaeus, 1758)",
+  "key": 1690685,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Orthoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "order-default"
+ },
+ "wiki": "Decticus verrucivorus"
+}

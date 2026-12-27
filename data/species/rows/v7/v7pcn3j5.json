@@ -1,0 +1,48 @@
+{
+ "about": "Carex arenaria, or sand sedge, is a species of perennial sedge of the genus Carex which is commonly found growing in dunes and other sandy habitats, as the species epithet suggests.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1325353690,
+  "title": "Carex arenaria"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Carex arenaria",
+ "name": "Sand sedge",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "v7pcn3j5",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Cyperaceae",
+  "gname": "Carex arenaria L.",
+  "key": 2721897,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Carex arenaria"
+}

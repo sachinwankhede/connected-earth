@@ -1,0 +1,48 @@
+{
+ "about": "Solidago virgaurea, the European goldenrod or woundwort, is an herbaceous perennial plant of the family Asteraceae.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1367646117,
+  "title": "Solidago virgaurea"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Solidago virgaurea",
+ "name": "Goldenrod",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "9rtzd46b",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Asteraceae",
+  "gname": "Solidago virgaurea L.",
+  "key": 6446462,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Solidago virgaurea"
+}

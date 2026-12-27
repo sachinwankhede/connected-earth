@@ -1,0 +1,49 @@
+{
+ "about": "The Himalayan goral or gray goral is a bovid species native to the Himalayas.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1390873013,
+  "title": "Naemorhedus goral"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "NT",
+  "q": "Q494436"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Naemorhedus goral",
+ "name": "Himalayan Goral",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "86rfsc3z",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Bovidae",
+  "gname": "Naemorhedus goral (Hardwicke, 1825)",
+  "key": 2441016,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "order-default"
+ },
+ "wiki": "Naemorhedus goral"
+}

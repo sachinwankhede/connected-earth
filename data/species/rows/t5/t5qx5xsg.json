@@ -1,0 +1,48 @@
+{
+ "about": "Rumex alpinus, common name monk's-rhubarb, Munk's rhubarb or Alpine dock, is a leafy perennial herb in the family Polygonaceae. It is native to upland areas of Europe and Western Asia.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1306460676,
+  "title": "Rumex alpinus"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Rumex alpinus",
+ "name": "Munk's rhubarb",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "t5qx5xsg",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Polygonaceae",
+  "gname": "Rumex alpinus L.",
+  "key": 2888948,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Caryophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Rumex alpinus"
+}

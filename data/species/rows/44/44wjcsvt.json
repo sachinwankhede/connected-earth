@@ -1,0 +1,49 @@
+{
+ "about": "Searsia glauca (or the blue kuni-rhus) is a small, compact tree or bush native to the Cape Provinces of South Africa.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1303800587,
+  "title": "Searsia glauca"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q18077694"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Searsia glauca",
+ "name": "Searsia glauca",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "44wjcsvt",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Anacardiaceae",
+  "gname": "Searsia glauca (Thunb.) Moffett",
+  "key": 5544347,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Sapindales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Searsia glauca"
+}

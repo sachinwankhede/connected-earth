@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-26",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 4.0, Diego Delso)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "The vervet monkey, or simply vervet, is an Old World monkey of the family Cercop",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Chlorocebus pygerythrus (F.Cuvier, 1821)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-27"
+ },
+ "key": "Chlorocebus pygerythrus"
+}

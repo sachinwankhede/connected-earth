@@ -1,0 +1,39 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-26",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "name": {
+    "detail": "Ruby tiger",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: licence 'Attribution'; commons: file Phragmatobia fuliginosa01.jpg: licence 'Attribution', type 'image/jpeg', link https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Phragmatobia_fuliginosa01.jpg/330px-Phragmatobia_fuliginosa01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail; gbif: request failed: too many errors (PermissionError) for https://arter.dk/media/81be480d-f340-4d4b-9d21-09350e805891.jpg; openverse: request failed: retry-after exceeds bounded wait for https://api.openverse.org/v1/images/?q=%22Phragmatobia+fuliginosa%22&license=cc0%2Cpdm%2Cby%2Cby-sa&; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "Phragmatobia fuliginosa, the ruby tiger, is a moth of the family Erebidae.",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Phragmatobia fuliginosa (Linnaeus, 1758)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "2 (its order (Lepidoptera) eats plants as a rule)",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-27"
+ },
+ "key": "Phragmatobia fuliginosa"
+}

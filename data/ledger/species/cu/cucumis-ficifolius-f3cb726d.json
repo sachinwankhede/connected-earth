@@ -1,0 +1,39 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-26",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "name": {
+    "detail": "Cucumis ficifolius",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: item has no usable P18; gbif: 0 usable photos; openverse: request failed: retry-after exceeds bounded wait for https://api.openverse.org/v1/images/?q=%22Cucumis+ficifolius%22&license=cc0%2Cpdm%2Cby%2Cby-sa&categ; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "Cucumis ficifolius is a dioecious flowering vine in the family Cucurbitaceae. Th",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Cucumis ficifolius A.Rich.",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (a plant)",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-27"
+ },
+ "key": "Cucumis ficifolius"
+}

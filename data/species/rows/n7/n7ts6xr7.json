@@ -1,0 +1,49 @@
+{
+ "about": "Tabernaemontana alba, the white milkwood, is a species of plant in the family Apocynaceae. It is native to Central America, Mexico, Cuba, and Colombia.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1352855122,
+  "title": "Tabernaemontana alba"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q15378399"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Tabernaemontana alba",
+ "name": "White milkwood",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "n7ts6xr7",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Apocynaceae",
+  "gname": "Tabernaemontana alba Mill.",
+  "key": 3169628,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Gentianales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Tabernaemontana alba"
+}

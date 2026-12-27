@@ -1,0 +1,48 @@
+{
+ "about": "Trifolium hybridum, the alsike clover, is a species of flowering plant in the pea family, Fabaceae.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1384644830,
+  "title": "Trifolium hybridum"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Trifolium hybridum",
+ "name": "Alsike clover",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "cf2tbmh7",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Fabaceae",
+  "gname": "Trifolium hybridum L.",
+  "key": 6109535,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Trifolium hybridum"
+}
