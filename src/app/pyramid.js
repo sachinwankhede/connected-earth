@@ -3,7 +3,7 @@
   var pyrEl = document.getElementById("pyr"), vswEl = document.getElementById("vsw");
   function pyrDeg(n) { return adj.ins[n.id].length + adj.outs[n.id].length; }
   function pyrChip(n) {
-    return '<button type="button" class="pyc' + (state.sel === n.id ? " on" : "") + '" data-n="' + n.id + '"><i style="background:' + colorVar(n) + '"></i>' + escH(n.name) + "</button>";
+    return '<button type="button" class="pyc' + (state.sel === n.id ? " on" : "") + '" data-n="' + n.id + '"><i style="--c:' + colorVar(n) + '"></i>' + escH(n.name) + "</button>";
   }
   function pyrBand(tl, list) {
     list.sort(function (a, b) { return pyrDeg(b) - pyrDeg(a) || a.name.localeCompare(b.name); });
@@ -19,6 +19,11 @@
     var by = { 0: [], 1: [], 2: [], 3: [], 4: [] };
     NODES.forEach(function (n) { if (isVis(n)) by[n.cat ? 0 : n.tl].push(n); });
     pyrEl.innerHTML = [4, 3, 2, 1].map(function (tl) { return pyrBand(tl, by[tl]); }).join("") + (by[0].length ? pyrBand(0, by[0]) : "");
+    Array.prototype.forEach.call(pyrEl.querySelectorAll(".pyc"), function (b) {   /* the species picture, loaded as it scrolls into view; the coloured dot stays when there is none */
+      var ph = photoOf(BY[b.getAttribute("data-n")]); if (!ph) return;
+      var im = document.createElement("img"); im.alt = ""; im.referrerPolicy = "no-referrer"; im.loading = "lazy"; bindPhoto(im, ph); im.src = ph.src;
+      b.firstChild.appendChild(im); b.classList.add("has");
+    });
   }
   vswEl.addEventListener("click", function (ev) {
     var b = ev.target.closest("button"); if (!b) return;
