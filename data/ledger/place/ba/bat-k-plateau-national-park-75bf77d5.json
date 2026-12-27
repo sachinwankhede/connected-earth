@@ -1,0 +1,43 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-26",
+  "reason": "species",
+  "steps": {
+   "article": {
+    "detail": "Batéké Plateau National Park",
+    "result": "found"
+   },
+   "id": {
+    "detail": "xbatkplateaunatio",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "outline": {
+    "detail": "no boundary on Wikidata or OpenStreetMap matches the name near the point",
+    "result": "missing"
+   },
+   "picture": {
+    "detail": "no source had a licensed picture with a named author",
+    "result": "missing"
+   },
+   "species": {
+    "detail": "3 nodes have a row; left out (no row, add with data-addspecies): Hugonia platysepala, Harungana rubescens, Combretum inflatum, Keetia venosa, Harungana madagascariensis, Syzygium staudtii, Pternistis afer",
+    "result": "missing"
+   },
+   "story": {
+    "detail": "an earlier step failed (no paid call is made for a place that is refused anyway)",
+    "result": "skipped"
+   },
+   "web": {
+    "detail": "12 nodes built",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-27"
+ },
+ "key": "Batéké Plateau National Park"
+}
