@@ -1,0 +1,49 @@
+{
+ "about": "Apeiba tibourbou is a tree native to Caatinga and Cerrado vegetation in Brazil, and Costa Rica. It is used as an alternative fiber crop to make paper.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1389706034,
+  "title": "Apeiba tibourbou"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q4779309"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Apeiba tibourbou",
+ "name": "Apeiba tibourbou",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "qzm522dh",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Malvaceae",
+  "gname": "Apeiba tibourbou Aubl.",
+  "key": 3152052,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malvales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Apeiba tibourbou"
+}

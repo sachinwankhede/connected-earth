@@ -1,0 +1,49 @@
+{
+ "about": "The variegated squirrel is a tree squirrel in the genus Sciurus found in Costa Rica, El Salvador, Guatemala, Honduras, southern Mexico, Nicaragua, and Panama. Fifteen subspecies are recognised.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1376513155,
+  "title": "Sciurus variegatoides"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q508774"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Sciurus variegatoides",
+ "name": "Variegated squirrel",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "6ptv52bd",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Sciuridae",
+  "gname": "Sciurus variegatoides Ogilby, 1839",
+  "key": 5219677,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "order-default"
+ },
+ "wiki": "Sciurus variegatoides"
+}

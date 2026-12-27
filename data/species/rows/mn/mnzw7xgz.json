@@ -1,0 +1,48 @@
+{
+ "about": "Geum montanum, the Alpine avens, is a species of flowering plant of the genus Geum in the Rosaceae family, native to the mountains of central and southern Europe.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1306384763,
+  "title": "Geum montanum"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Geum montanum",
+ "name": "Geum montanum",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "mnzw7xgz",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Rosaceae",
+  "gname": "Geum montanum L.",
+  "key": 5369806,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Geum montanum"
+}

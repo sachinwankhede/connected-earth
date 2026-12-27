@@ -1,0 +1,48 @@
+{
+ "about": "Dracaena pearsonii is a species of succulent plant native to Southern Africa.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1282277036,
+  "title": "Dracaena pearsonii"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Dracaena pearsonii",
+ "name": "Dracaena pearsonii",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "64s8bm8z",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Asparagaceae",
+  "gname": "Dracaena pearsonii (N.E.Br.) Byng & Christenh.",
+  "key": 10907637,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asparagales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Dracaena pearsonii"
+}

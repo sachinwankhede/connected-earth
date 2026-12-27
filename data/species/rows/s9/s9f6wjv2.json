@@ -1,0 +1,48 @@
+{
+ "about": "Daphne glomerata is a shrub, of the family Thymelaeaceae. It is evergreen, and is found in Turkey and Caucasus.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1188998275,
+  "title": "Daphne glomerata"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Daphne glomerata",
+ "name": "Daphne glomerata",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "s9f6wjv2",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Thymelaeaceae",
+  "gname": "Daphne glomerata Lam.",
+  "key": 7311312,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malvales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Daphne glomerata"
+}

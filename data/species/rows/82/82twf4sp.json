@@ -1,0 +1,48 @@
+{
+ "about": "Ammocharis tinneana, commonly known as the northern ammocharis, is a flowering plant and geophyte belonging to the family Amaryllidaceae and is native to Angola, Botswana, Burundi, Democratic…",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1370385633,
+  "title": "Ammocharis tinneana"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Ammocharis tinneana",
+ "name": "Ammocharis tinneana",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "82twf4sp",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Amaryllidaceae",
+  "gname": "Ammocharis tinneana (Kotschy & Peyr.) Milne-Redh. & Schweick.",
+  "key": 5325622,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asparagales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Ammocharis tinneana"
+}

@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-26",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 3.0, Sandy Rae)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "Platycheirus albimanus is a common widespread species of hoverfly.",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Platycheirus albimanus (Fabricius, 1781)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-27"
+ },
+ "key": "Platycheirus albimanus"
+}

@@ -1,0 +1,48 @@
+{
+ "about": "Erica tetralix, the cross-leaved heath, is a species of flowering plant in the family Ericaceae, native to western Europe.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1371143964,
+  "title": "Erica tetralix"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Erica tetralix",
+ "name": "Crossleaf heath",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "znzws7nf",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Ericaceae",
+  "gname": "Erica tetralix L.",
+  "key": 5333412,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ericales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Erica tetralix"
+}

@@ -1,0 +1,48 @@
+{
+ "about": "Cyperus albostriatus is a species of sedge that is native to southern parts of Africa, ranging from Mozambique and Zambia to South Africa.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1200958331,
+  "title": "Cyperus albostriatus"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Cyperus albostriatus",
+ "name": "Cyperus albostriatus",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "r3g65xdf",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Cyperaceae",
+  "gname": "Cyperus albostriatus Schrad.",
+  "key": 2715443,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Cyperus albostriatus"
+}

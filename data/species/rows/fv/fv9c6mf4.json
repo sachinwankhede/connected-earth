@@ -1,0 +1,48 @@
+{
+ "about": "The Scotch argus is a butterfly of the family Nymphalidae. In spite of its English name argus, it is not a close relation of the brown argus nor the northern brown argus.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1380399476,
+  "title": "Erebia aethiops"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Erebia aethiops",
+ "name": "Scotch argus",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "fv9c6mf4",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Insecta",
+  "conf": 97,
+  "family": "Nymphalidae",
+  "gname": "Erebia aethiops Esper, 1777",
+  "key": 5135191,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "order-default"
+ },
+ "wiki": "Erebia aethiops"
+}

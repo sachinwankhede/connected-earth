@@ -1,0 +1,49 @@
+{
+ "about": "Senegalia mellifera is a common thorn tree in Africa. The name mellifera refers to its sweet-smelling blossoms and honey.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1371433105,
+  "title": "Senegalia mellifera"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q42755394"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Senegalia mellifera",
+ "name": "Senegalia mellifera",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "wm6npqdd",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Fabaceae",
+  "gname": "Senegalia mellifera (Vahl) Seigler & Ebinger",
+  "key": 6710006,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Senegalia mellifera"
+}

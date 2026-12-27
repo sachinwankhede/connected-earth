@@ -1,0 +1,48 @@
+{
+ "about": "Ageratina riparia, commonly known as mistflower, is a species of flowering plant in the family Asteraceae, native to Mexico.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1384596138,
+  "title": "Ageratina riparia"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Ageratina riparia",
+ "name": "Spreading snakeroot",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "mkw87tsr",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Asteraceae",
+  "gname": "Ageratina riparia (Regel) R.M.King & H.Rob.",
+  "key": 5400790,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Ageratina riparia"
+}

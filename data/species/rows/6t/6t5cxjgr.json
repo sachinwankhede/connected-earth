@@ -1,0 +1,49 @@
+{
+ "about": "Rauvolfia vomitoria, the poison devil's-pepper, is a plant species in the genus Rauvolfia.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1370995653,
+  "title": "Rauvolfia vomitoria"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q5225969"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Rauvolfia vomitoria",
+ "name": "Poison devil's-pepper",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "6t5cxjgr",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Apocynaceae",
+  "gname": "Rauvolfia vomitoria Afzel.",
+  "key": 3169770,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Gentianales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Rauvolfia vomitoria"
+}

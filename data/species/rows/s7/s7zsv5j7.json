@@ -1,0 +1,48 @@
+{
+ "about": "Phoradendron quadrangulare, with no commonly accepted English name other than mistletoe, which is shared with many other similar species, is an evergreen shrub partly parasitic on branches of woody…",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1377013189,
+  "title": "Phoradendron quadrangulare"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Phoradendron quadrangulare",
+ "name": "Quacimmila de canario",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "s7zsv5j7",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Viscaceae",
+  "gname": "Phoradendron quadrangulare (Kunth) Griseb.",
+  "key": 2889874,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Santalales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Phoradendron quadrangulare"
+}

@@ -1,0 +1,49 @@
+{
+ "about": "Musa velutina, the hairy banana or pink banana, is a diploid species of wild banana. These plants are originally from Assam and the eastern Himalayas.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1379297826,
+  "title": "Musa velutina"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q3867465"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Musa velutina",
+ "name": "Hairy banana",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "pt5cj2c7",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Liliopsida",
+  "conf": 98,
+  "family": "Musaceae",
+  "gname": "Musa velutina H.Wendl. & Drude",
+  "key": 2762971,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Zingiberales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Musa velutina"
+}

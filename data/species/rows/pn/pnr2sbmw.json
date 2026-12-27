@@ -1,0 +1,48 @@
+{
+ "about": "Asplenium obtusatum, the shore spleenwort or paranako, is a species of spleenwort found in New Zealand and other Pacific isles.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1317515274,
+  "title": "Asplenium obtusatum"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Asplenium obtusatum",
+ "name": "Asplenium obtusatum",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "pnr2sbmw",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Polypodiopsida",
+  "conf": 99,
+  "family": "Aspleniaceae",
+  "gname": "Asplenium obtusatum G.Forst.",
+  "key": 7310589,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Polypodiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Asplenium obtusatum"
+}

@@ -1,0 +1,49 @@
+{
+ "about": "Piper auritum is an aromatic culinary herb in the pepper family Piperaceae, which grows in and is endemic to tropical Central America.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1391534620,
+  "title": "Piper auritum"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q585844"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Piper auritum",
+ "name": "Vera cruz pepper",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "x2v692dv",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Piperaceae",
+  "gname": "Piper auritum Kunth",
+  "key": 3086352,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Piperales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Piper auritum"
+}
