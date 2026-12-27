@@ -1,0 +1,39 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-26",
+  "reason": "outline",
+  "steps": {
+   "article": {
+    "detail": "the page 'Lower Saxon Wadden Sea National Park' does not name Germany",
+    "result": "missing"
+   },
+   "id": {
+    "detail": "xlowersaxonwadden",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "outline": {
+    "detail": "an earlier step failed",
+    "result": "skipped"
+   },
+   "picture": {
+    "detail": "an earlier step failed",
+    "result": "skipped"
+   },
+   "species": {
+    "detail": "15 nodes have a row; left out (no row, add with data-addspecies): Senecio inaequidens, Coenonympha pamphilus, Anthus pratensis",
+    "result": "found"
+   },
+   "web": {
+    "detail": "18 nodes built",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-27"
+ },
+ "key": "Lower Saxon Wadden Sea National Park"
+}
