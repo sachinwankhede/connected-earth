@@ -28,6 +28,9 @@ class Stopped(Exception):
 def _dayiso(now): return (now or datetime.date.today()).isoformat()
 
 
+NOT_SEARCHED = 'not searched, '   # a source that could not be asked (rate limit, failed request): the search is unfinished, which is not a "no picture" (#2421)
+
+
 class Sources:
     """The real sources. Each method returns what it found and why not; none writes anything."""
     def __init__(self, picture_sources=None, get=None):
@@ -52,7 +55,7 @@ class Sources:
                         need = ('medium',) if kind == 'resource' else ('medium', 'large')
                         copies, cwhy = self.spp.make_copies(entry, need, self.get)
                         return {'entry': entry, 'small': small, 'copies': copies, 'source': name, 'copy_note': cwhy}, trail + ['%s: found' % name]
-                    trail.append('%s: %s' % (name, r.why))
+                    trail.append('%s: %s%s' % (name, NOT_SEARCHED if r.kind == 'retry' else '', r.why))
             except RuntimeError as ex: raise Stopped('%s: %s' % (name, ex))
         return None, trail
 
@@ -151,6 +154,7 @@ def make_gather(src, root, now=None):
         pic, trail = src.picture(unit, kind)
         steps['picture'] = {'result': 'found', 'detail': '%s (%s, %s)' % (pic['source'], pic['entry'].get('l', ''), pic['entry'].get('a', ''))} if pic else {'result': 'missing', 'detail': 'no licensed picture; ' + '; '.join(trail)}
         if pic and pic['copy_note']: steps['picture']['detail'] += '; ' + pic['copy_note']
+        if not pic and any(': ' + NOT_SEARCHED in t for t in trail): steps['picture']['retry'] = True
         tax = None
         if kind == 'taxon':
             tax, why = src.taxonomy(cand); steps['taxonomy'] = {'result': 'found', 'detail': '%s %s' % (tax.get('match'), tax.get('gname', ''))} if tax else {'result': 'missing', 'detail': why}
@@ -258,7 +262,7 @@ def report(res, dry=False, stopped=None):
         for r in n('added'):
             st = r['steps']; out.append('- `%s` %s: %s | taxonomy %s | summary %s | conservation %s' % (r['id'], r['wiki'], st['picture']['detail'], st['taxonomy']['result'], st['summary']['result'], st['conservation']['result']))
     if n('refused'):
-        out += ['', '**Refused** (no row written; each is in `data/ledger/species.json` and tried again after the hold):', '']
+        out += ['', '**Refused** (no row written; each is in `data/ledger/species/` and tried again after the hold, except one marked `not searched`, which has no record and can be run again at any time):', '']
         for r in n('refused'):
             miss = '; '.join('%s: %s' % (k, v.get('detail', '')) for k, v in r['steps'].items() if v['result'] == 'missing')
             out.append('- %s: **%s** (%s)' % (r['wiki'], r['reason'], miss or '-'))

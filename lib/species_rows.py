@@ -109,8 +109,12 @@ class SpeciesRows:
         if pilot and row is not None: row = dict(row, stage='pilot')
         failed = [s for s in needed if steps.get(s, {}).get('result') != 'found']
         if failed:
-            self._refuse(ledger, key, steps, failed[0], day, dry)
-            return out('refused', None, steps, failed[0])
+            # a step a source could not finish (`retry`) is no refusal: with nothing else missing, no hold is recorded and the next run asks again (#2421)
+            retry = [s for s in failed if steps.get(s, {}).get('retry')]; real = [s for s in failed if s not in retry]
+            for s in retry: steps[s].pop('retry')
+            if not real: return out('refused', None, steps, retry[0] + ' not searched')
+            self._refuse(ledger, key, steps, real[0], day, dry)
+            return out('refused', None, steps, real[0])
         errs = self.check_row(row or {})
         if errs:
             steps['row'] = {'result': 'missing', 'detail': '; '.join(errs)}
