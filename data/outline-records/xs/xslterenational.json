@@ -1,0 +1,13 @@
+{
+ "built": "2026-12-27T02:22:21.064683+00:00",
+ "checkedAt": "2026-12-27T02:22:21.064683+00:00",
+ "inputs": {
+  "lat": 57.6242,
+  "lon": 22.2944,
+  "name": "Slītere National Park"
+ },
+ "licence": "ODbL 1.0",
+ "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=W&osmid=129855953",
+ "source": "osm"
+}
