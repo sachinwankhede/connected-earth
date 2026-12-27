@@ -1,0 +1,13 @@
+{
+ "built": "2026-12-27T03:06:45.144826+00:00",
+ "checkedAt": "2026-12-27T03:06:45.144826+00:00",
+ "inputs": {
+  "lat": -22.6514,
+  "lon": -56.0179,
+  "name": "Cerro Corá National Park"
+ },
+ "licence": "ODbL 1.0",
+ "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=W&osmid=591286596",
+ "source": "osm"
+}

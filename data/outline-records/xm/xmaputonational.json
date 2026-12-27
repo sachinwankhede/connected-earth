@@ -1,0 +1,13 @@
+{
+ "built": "2026-12-27T02:59:50.381422+00:00",
+ "checkedAt": "2026-12-27T02:59:50.381422+00:00",
+ "inputs": {
+  "lat": -26.5,
+  "lon": 32.8,
+  "name": "Maputo National Park"
+ },
+ "licence": "ODbL 1.0",
+ "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=W&osmid=572206953",
+ "source": "osm"
+}

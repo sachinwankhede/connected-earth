@@ -1,0 +1,39 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-26",
+  "reason": "outline",
+  "steps": {
+   "article": {
+    "detail": "the page 'Kluane National Park and Reserve' does not name Canada",
+    "result": "missing"
+   },
+   "id": {
+    "detail": "xkluanenationalpa",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "outline": {
+    "detail": "an earlier step failed",
+    "result": "skipped"
+   },
+   "picture": {
+    "detail": "an earlier step failed",
+    "result": "skipped"
+   },
+   "species": {
+    "detail": "9 nodes have a row; left out (no row, add with data-addspecies): Carex nardina, Carex maritima, Lupinus kuschei, Equisetum variegatum",
+    "result": "found"
+   },
+   "web": {
+    "detail": "13 nodes built",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-27"
+ },
+ "key": "Kluane National Park and Reserve"
+}

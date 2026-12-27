@@ -1,0 +1,39 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-26",
+  "reason": "outline",
+  "steps": {
+   "article": {
+    "detail": "the page 'Saadani National Park' does not name Kenya",
+    "result": "missing"
+   },
+   "id": {
+    "detail": "xsaadaninational",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "outline": {
+    "detail": "an earlier step failed",
+    "result": "skipped"
+   },
+   "picture": {
+    "detail": "an earlier step failed",
+    "result": "skipped"
+   },
+   "species": {
+    "detail": "7 nodes have a row; left out (no row, add with data-addspecies): Solanum goetzei, Diospyros shimbaensis, Mimusops obtusifolia, Solanum stipitatostellatum, Asparagus buchananii, Vachellia zanzibarica, Chlorocebus pygerythrus",
+    "result": "found"
+   },
+   "web": {
+    "detail": "16 nodes built",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-27"
+ },
+ "key": "Saadani National Park"
+}
