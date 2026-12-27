@@ -69,6 +69,7 @@
     drawGuides();
     paint();
     apply();
+    renderPyramid();
     el.h1.textContent = ECO.name;
     loadPhotos();
     

@@ -117,6 +117,8 @@ __INCLUDE:app/style.css__
       <p class="webload" id="webload" hidden></p>
       <svg id="svg" role="group" aria-label="Food web graph. Each node is a species or environmental factor; arrows run from food to eater."></svg>
       <p class="hint">Drag nodes · scroll or pinch to zoom · Esc clears</p>
+      <div class="pyr" id="pyr" hidden></div>
+      <div class="seg vsw" id="vsw" role="group" aria-label="View"><button type="button" data-v="net" aria-pressed="true">Network</button><button type="button" data-v="pyr" aria-pressed="false">Pyramid</button></div>
     </div>
     <p class="gcap" id="gcap">Arrow: food to eater &middot; Dotted ring: key species</p>
     <button type="button" class="pbk" id="pbk">&#8249; Places</button>
@@ -148,6 +150,7 @@ __INCLUDE:app/glyphs.js__
 __INCLUDE:app/data.js__
 __INCLUDE:app/state.js__
 __INCLUDE:app/graph.js__
+__INCLUDE:app/pyramid.js__
 __INCLUDE:app/whatif.js__
 __INCLUDE:app/photos.js__
 __INCLUDE:app/panel.js__

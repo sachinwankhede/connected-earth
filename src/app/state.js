@@ -9,7 +9,7 @@
     return ls.map(function (l) { return l.length > 15 ? l.slice(0, 14).replace(/\s+$/, "") + "…" : l; });
   }
   function sname(s) { return PH && s.length > 15 ? s.slice(0, 14).replace(/\s+$/, "") + "\u2026" : s; }
-  var state = { eco: null, mode: "layers", sel: null, hov: null, trace: false, env: true, edits: {}, fx: {} };
+  var state = { eco: null, view: "net", mode: "layers", sel: null, hov: null, trace: false, env: true, edits: {}, fx: {} };
 
   function isVis(n) { return state.env || !n.cat; }
   function visE(e) { return isVis(BY[e.s]) && isVis(BY[e.t]); }

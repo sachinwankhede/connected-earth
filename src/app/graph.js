@@ -221,6 +221,7 @@
   }
   function apply() {
     if (!node) return;
+    if (state.view === "pyr") renderPyramid();
     var id = state.sel || state.hov;
     if (!id) {
       node.classed("dim", false).classed("sel", false);
