@@ -1,0 +1,39 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-26",
+  "reason": "species",
+  "steps": {
+   "article": {
+    "detail": "an earlier step failed",
+    "result": "skipped"
+   },
+   "id": {
+    "detail": "xjiuzhaigou",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "outline": {
+    "detail": "an earlier step failed",
+    "result": "skipped"
+   },
+   "picture": {
+    "detail": "an earlier step failed",
+    "result": "skipped"
+   },
+   "species": {
+    "detail": "an earlier step failed",
+    "result": "skipped"
+   },
+   "web": {
+    "detail": "unknown country \"People's Republic of China\"",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-27"
+ },
+ "key": "Jiuzhaigou"
+}
