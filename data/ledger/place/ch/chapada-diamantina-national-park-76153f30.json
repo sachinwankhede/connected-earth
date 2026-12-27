@@ -1,0 +1,43 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-26",
+  "reason": "species",
+  "steps": {
+   "article": {
+    "detail": "Chapada Diamantina National Park",
+    "result": "found"
+   },
+   "id": {
+    "detail": "xchapadadiamantin",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "outline": {
+    "detail": "Chapada Diamantina National Park, 1 rings (osm)",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "CC BY 2.0 | roney",
+    "result": "found"
+   },
+   "species": {
+    "detail": "3 nodes have a row; left out (no row, add with data-addspecies): Manihot reniformis, Leiothrix schlechtendalii, Alchornea triplinervia, Hohenbergia pennae, Clusia burle-marxii, Hohenbergia igatuensis, Turdus rufiventris, Turdus leucomelas, Elaenia cristata",
+    "result": "missing"
+   },
+   "story": {
+    "detail": "an earlier step failed (no paid call is made for a place that is refused anyway)",
+    "result": "skipped"
+   },
+   "web": {
+    "detail": "14 nodes built",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-27"
+ },
+ "key": "Chapada Diamantina National Park"
+}
