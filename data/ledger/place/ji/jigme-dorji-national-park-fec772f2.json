@@ -1,0 +1,43 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-26",
+  "reason": "species",
+  "steps": {
+   "article": {
+    "detail": "Jigme Dorji National Park",
+    "result": "found"
+   },
+   "id": {
+    "detail": "xjigmedorjination",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "outline": {
+    "detail": "Jigme Dorji National Park, 1 rings (osm)",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "CC BY-SA 3.0 | A. J. T. Johnsingh, WWF-India and NCF",
+    "result": "found"
+   },
+   "species": {
+    "detail": "3 nodes have a row; left out (no row, add with data-addspecies): Lonicera lanceolata, Gentianella griersonii, Thalictrum elegans, Delphinium lihengianum, Berberis virescens, Betula utilis, Pyrrhocorax pyrrhocorax",
+    "result": "missing"
+   },
+   "story": {
+    "detail": "an earlier step failed (no paid call is made for a place that is refused anyway)",
+    "result": "skipped"
+   },
+   "web": {
+    "detail": "12 nodes built",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-27"
+ },
+ "key": "Jigme Dorji National Park"
+}

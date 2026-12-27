@@ -1,0 +1,43 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-26",
+  "reason": "species",
+  "steps": {
+   "article": {
+    "detail": "Ubajara National Park",
+    "result": "found"
+   },
+   "id": {
+    "detail": "xubajaranational",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "outline": {
+    "detail": "Ubajara National Park, 1 rings (osm)",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "Public domain | Rapper Ouriço",
+    "result": "found"
+   },
+   "species": {
+    "detail": "2 nodes have a row; left out (no row, add with data-addspecies): Psychotria carthagenensis, Passiflora capsularis, Centropogon cornutus, Psychotria bahiensis, Cordia taguahuyensis, Miconia minutiflora, Heliconius erato, Turdus leucomelas, Chiroxiphia pareola, Basileuterus culicivorus, Phyllostomus hastatus",
+    "result": "missing"
+   },
+   "story": {
+    "detail": "an earlier step failed (no paid call is made for a place that is refused anyway)",
+    "result": "skipped"
+   },
+   "web": {
+    "detail": "15 nodes built",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-27"
+ },
+ "key": "Ubajara National Park"
+}

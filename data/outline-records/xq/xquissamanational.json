@@ -1,0 +1,13 @@
+{
+ "built": "2026-12-27T02:07:44.356552+00:00",
+ "checkedAt": "2026-12-27T02:07:44.356552+00:00",
+ "inputs": {
+  "lat": -9.75,
+  "lon": 13.5833,
+  "name": "Quiçama National Park"
+ },
+ "licence": "ODbL 1.0",
+ "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=W&osmid=580265297",
+ "source": "osm"
+}

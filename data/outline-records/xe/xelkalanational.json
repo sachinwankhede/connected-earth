@@ -1,0 +1,13 @@
+{
+ "built": "2026-12-27T02:07:08.490787+00:00",
+ "checkedAt": "2026-12-27T02:07:08.490787+00:00",
+ "inputs": {
+  "lat": 36.8167,
+  "lon": 8.4167,
+  "name": "El Kala National Park"
+ },
+ "licence": "ODbL 1.0",
+ "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=5424406",
+ "source": "osm"
+}
