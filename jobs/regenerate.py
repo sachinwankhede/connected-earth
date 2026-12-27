@@ -429,7 +429,7 @@ def write_move(w, pid, place, changes, unpromoted, area, dry=False):
     """Write `changes`; when they move a pilot place to main and the writer refuses, keep what was found, in pilot (#2343). -> (result, changes written, area)."""
     r = w.update(pid, changes, dry=dry, area=area)
     if r['status'] != 'updated' and not dry and place.get('stage') == 'pilot' and changes.get('stage') == 'main':
-        changes, area = unpromoted, 'search'
+        changes, area = unpromoted, (area if isinstance(area, dict) else 'search')
         r = w.update(pid, changes, dry=dry, area=area)
     return r, changes, area
 
@@ -526,6 +526,17 @@ def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None, 
         raw = raw + cd_raw; ev = dict(ev, **cd_ev)
         own_raw, own_ev = own_links(dict(p, nodes=nodes, raw=raw), tab, eats)
         raw = raw + own_raw; ev = dict(ev, **own_ev)
+        area = 'search'; no_record = []
+        import place_inputs, addplace
+        old = set(place_inputs.species_of(p, _sp_rows(root)))
+        new = set(place_inputs.species_of(dict(p, nodes=nodes), _sp_rows(root))) - old
+        if new:   # a new species is written only with its GBIF record (#2432): the bare word `search` fails the data check, so one with no record is left out
+            try: got = (evidence or gbif_evidence)(dict(p, nodes=nodes), rings, root, km=(want if isinstance(want, float) else 6.0), have=old)[0]
+            except Exception as ex: got = {}; evs.setdefault(pid, {})['upgrade_error'] = str(ex)
+            gone = {n['id'] for n in nodes if n.get('sp') in new - set(got)}
+            nodes, raw, ev = addplace.without(nodes, raw, ev, gone)
+            no_record = sorted(set(added) & gone); kept = {n['id'] for n in nodes}; added = [x for x in added if x in kept]
+            area = {x: got[x] for x in set(place_inputs.species_of(dict(p, nodes=nodes), _sp_rows(root))) - old} or 'search'
         if not added and len(raw) == len(p['raw']):   # no new species or link: nothing new to add: a pilot place that already has everything for main still moves (owner 9 Dec); the writer checks it again
             moved = promote(w, p, {'sources': dated} if dated else {})
             if moved.get('stage') == 'main':
@@ -534,24 +545,11 @@ def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None, 
             if dated:   # nothing new to add, but the sources were read today: record the day alone
                 r = w.update(pid, {'sources': dated}, dry=dry)
                 out.append({'id': pid, 'status': r['status'], 'added': [], 'dated': True, 'reason': r.get('reason'), 'errors': r.get('errors')}); continue
-            out.append(dict({'id': pid, 'status': 'unchanged', 'reason': 'no new species with a sourced link'}, **({'missing': miss} if miss else {}))); continue
+            out.append(dict({'id': pid, 'status': 'unchanged', 'reason': 'no new species with a sourced link'}, **({'missing': miss} if miss else {}), **({'no_record': no_record} if no_record else {}))); continue
         unpromoted = dict({'nodes': nodes, 'raw': raw, 'ev': ev}, **({'sources': dated} if dated else {}))
         changes = promote(w, p, unpromoted)
-        area = 'search'
-        if changes.get('stage') == 'main' and p.get('stage') == 'pilot':   # a place enters main only with a record for every species, so the new ones get theirs before the write, not after it (owner 23 Dec, Yellowstone)
-            import place_inputs
-            old = set(place_inputs.species_of(p, _sp_rows(root))); got = {}
-            new = set(place_inputs.species_of(dict(p, nodes=changes.get('nodes') or nodes), _sp_rows(root))) - old
-            if new:
-                try: got = (evidence or gbif_evidence)(dict(p, nodes=changes.get('nodes') or nodes), rings, root, km=(want if isinstance(want, float) else 6.0), have=old)[0]
-                except Exception as ex: evs.setdefault(pid, {})['upgrade_error'] = str(ex)
-                if new <= set(got): area = {s: got[s] for s in new}
-                else: changes = unpromoted   # a new species has no record: the place stays in pilot, with every node
         r, changes, area = write_move(w, pid, p, changes, unpromoted, area, dry)
-        if r['status'] == 'updated' and added and not dry and area == 'search':   # the species just added carry `search`: give them a GBIF record now (a species with none keeps `search` and is listed)
-            try: evs.setdefault(pid, {})['upgraded'] = evidence_only(dict(p, nodes=nodes), rings, root, dry, evidence)['recorded']
-            except Exception as ex: evs.setdefault(pid, {})['upgrade_error'] = str(ex)
-        out.append({'id': pid, 'status': r['status'], 'added': added, **({'cd_links': len(cd_raw)} if cd_raw else {}), **({'promoted': True} if changes.get('stage') == 'main' else {}), 'reason': r.get('reason'), 'errors': r.get('errors'), **({'missing': miss} if miss else {})})
+        out.append({'id': pid, 'status': r['status'], 'added': added, **({'cd_links': len(cd_raw)} if cd_raw else {}), **({'promoted': True} if changes.get('stage') == 'main' else {}), 'reason': r.get('reason'), 'errors': r.get('errors'), **({'missing': miss} if miss else {}), **({'no_record': no_record} if no_record else {})})
     for r in out:
         if r['id'] in infos: r['radius'] = infos[r['id']]
         if r['id'] in evs: r['evidence'] = evs[r['id']]
