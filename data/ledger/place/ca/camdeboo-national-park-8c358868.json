@@ -1,0 +1,39 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-26",
+  "reason": "species",
+  "steps": {
+   "article": {
+    "detail": "an earlier step failed",
+    "result": "skipped"
+   },
+   "id": {
+    "detail": "xcamdeboonational",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "outline": {
+    "detail": "an earlier step failed",
+    "result": "skipped"
+   },
+   "picture": {
+    "detail": "an earlier step failed",
+    "result": "skipped"
+   },
+   "species": {
+    "detail": "an earlier step failed",
+    "result": "skipped"
+   },
+   "web": {
+    "detail": "search failed: 1 request(s) failed (first: api.gbif.org/v1/occurrence/search: HTTP Error 429: Too Many Requests); this is not a place with no species. only 0 species / 0 plants after filtering",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-27"
+ },
+ "key": "Camdeboo National Park"
+}
