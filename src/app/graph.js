@@ -157,8 +157,53 @@
     for (var i = 0; i < 170; i++) sim.tick();
     stretchWeb(); ticked(); pendingFit = false; fit(false); drawGuides();
   }
+  /* phone Layers view (#2428): every level gets fixed lines and its own height, so pictures, names and headings never overlap */
+  var LINES = null;   /* level -> middle of its band, while the fixed lines are in use */
+  var BAR = 66;   /* the title and share button lie over the top of the stage */
+  function placeLines() {
+    var cw = stage.clientWidth || 390, ch = Math.max(240, (stage.clientHeight || 560) - 30 - BAR);
+    var lv = [4, 3, 2, 1, 0].map(function (tl) {
+      var out = [];
+      NODES.filter(function (n) { return n.tl === tl && isVis(n); })
+        .sort(function (a, b) { return (adj.ins[b.id].length + adj.outs[b.id].length) - (adj.ins[a.id].length + adj.outs[a.id].length); })
+        .forEach(function (n, i) { if (i % 2) out.push(n); else out.unshift(n); });   /* most linked in the middle */
+      return { tl: tl, list: out };
+    }).filter(function (l) { return l.list.length; });
+    var R = Math.max.apply(null, NODES.map(function (n) { return n.r0 * 1.3; }));   /* the size a node has once its picture shows */
+    var cell = Math.max(2 * R + 12, Math.max.apply(null, NODES.map(function (n) { return n.lw; })) + 10), lineH = 2 * R + 44;
+    var best = null;
+    for (var per = 3; per <= 10; per++) {
+      var lines = 0; lv.forEach(function (l) { lines += Math.ceil(l.list.length / per); });
+      var w = per * cell, k = Math.min(1.3, cw / (w + 56)), head = 22 / k;
+      var h = lines * lineH + lv.length * head;
+      k = Math.min(k, ch / (h + 56));
+      if (!best || k > best.k) best = { k: k, per: per, head: 22 / Math.max(0.3, k), w: w };
+    }
+    var y = 0; LINES = {};
+    lv.forEach(function (l) {
+      var rows = Math.ceil(l.list.length / best.per), i = 0, top = y;
+      y += best.head;
+      for (var r = 0; r < rows; r++, y += lineH) {
+        var take = Math.ceil((l.list.length - i) / (rows - r));
+        for (var c = 0; c < take; c++, i++) {
+          var n = l.list[i];
+          n.gx = (best.w - take * cell) / 2 + (c + 0.5) * cell; n.gy = y + R + 5;
+          n.x = n.gx; n.y = n.gy; n.vx = 0; n.vy = 0;
+        }
+      }
+      LINES[l.tl] = (top + y) / 2;
+    });
+  }
   function configure() {
     var L = state.mode === "layers";
+    LINES = null;
+    if (L && PH) {
+      placeLines();
+      sim.force("link").strength(0); sim.force("charge").strength(0); sim.force("collide").radius(0);
+      sim.force("x").x(function (d) { return d.gx; }).strength(1);
+      sim.force("y").y(function (d) { return d.gy; }).strength(1);
+      return;
+    }
     sim.force("link").distance(L ? 110 : 95).strength(L ? 0.015 : 0.3);
     sim.force("charge").strength(L ? -60 : -380);
     sim.force("collide").radius(function (d) { return L ? Math.max(d.r + (PH ? 16 : 10), d.lw / 2 + 4) : d.r + 16; }).strength(0.9);
@@ -172,8 +217,8 @@
   function drawGuides() {
     var w = stage.clientWidth;
     guide.each(function (d) {
-      var y = cur.applyY(rowY(d)), g = d3.select(this);
-      g.style("display", d === 0 && !state.env ? "none" : null);
+      var y = cur.applyY(LINES && LINES[d] !== undefined ? LINES[d] : rowY(d)), g = d3.select(this);
+      g.style("display", (d === 0 && !state.env) || (LINES && LINES[d] === undefined) ? "none" : null);
       g.select("line").attr("x1", 0).attr("x2", w).attr("y1", y).attr("y2", y);
       var tp = Infinity; NODES.forEach(function (n) { if (n.tl === d && isVis(n)) tp = Math.min(tp, cur.applyY(n.y) - n.r * cur.k); });
       g.select("text").attr("x", 12).attr("y", isFinite(tp) ? tp - 7 : y - 8 - (PH ? 44 : 22) * Math.min(1, cur.k));
@@ -184,14 +229,15 @@
     NODES.filter(isVis).forEach(function (d) {
       var hw = Math.max(d.r, d.lw / 2);
       minX = Math.min(minX, d.x - hw); maxX = Math.max(maxX, d.x + hw);
-      minY = Math.min(minY, d.y - d.r - (PH ? 54 : 26)); maxY = Math.max(maxY, d.y + d.r + 18);
+      minY = Math.min(minY, d.y - d.r - (LINES ? 30 : PH ? 54 : 26)); maxY = Math.max(maxY, d.y + d.r + 18);
     });
     if (!isFinite(minX)) return;
     var cw = stage.clientWidth || 900, ch = stage.clientHeight || 560;
     if (cw < 560) ch -= 30;
+    var top = LINES ? BAR : 0; ch -= top;
     var k = Math.min(cw / (maxX - minX + 56), ch / (maxY - minY + 56));
     k = Math.max(0.3, Math.min(1.3, k));
-    var t = d3.zoomIdentity.translate(cw / 2 - k * (minX + maxX) / 2, ch / 2 - k * (minY + maxY) / 2).scale(k);
+    var t = d3.zoomIdentity.translate(cw / 2 - k * (minX + maxX) / 2, top + ch / 2 - k * (minY + maxY) / 2).scale(k);
     if (animate && !reduce) svg.transition().duration(500).call(zoom.transform, t);
     else svg.call(zoom.transform, t);
     userMoved = false; document.getElementById("webctl").classList.remove("moved");
