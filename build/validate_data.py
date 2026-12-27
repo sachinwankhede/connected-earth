@@ -404,7 +404,7 @@ def check(root):
     orphan = npw.orphans(concept_ids) if concept_ids is not None else []
     if len(orphan) > NODE_ORPHAN_LIMIT: errs.append('photos/node_*.json: %d entr(ies) name a concept no place shows, over the limit of %d (N6): remove them with their writer (lib/node_photos.py remove)' % (len(orphan), NODE_ORPHAN_LIMIT))   # a picture, miss or ledger entry for a concept no place shows any more: a warning that lists them (nothing is deleted; #1183)
     if orphan: warns.append('photos/node_*.json: %d entr(ies) name a concept no place shows (%d pictures, %d missing, %d tried), first %s' % (len(orphan), sum(1 for n, _ in orphan if n == 'node_pictures.json'), sum(1 for n, _ in orphan if n == 'node_missing.json'), sum(1 for n, _ in orphan if n == 'node_tried.json'), ', '.join('%s:%s' % x for x in orphan[:5])))
-    import outline_check; far = outline_check.outside(root, 5.0)   # a point far outside its own outline means a wrong point or the wrong outline (#977, docs/DATA-AUDIT.md)
+    import outline_check; far = outline_check.outside(root)   # a point far outside its own outline means a wrong point or the wrong outline (#977, docs/DATA-AUDIT.md)
     if far: (errs if OUTSIDE_IS_ERROR else warns).append('%d place point(s) lie more than 5 km outside their own outline, first %s' % (len(far), ', '.join('%s (%s km)' % (pid, d) for d, pid in far[:5])))
     if os.path.exists(os.path.join(root, 'data', 'outline_records.json')): errs.append('data/outline_records.json: the outline credits are one record per place (data/outline-records); this combined file must not exist')   # #2026
     import outline_records   # credit records of park outlines (#977): files and records agree, once data/outline-records exists (nothing to check before)

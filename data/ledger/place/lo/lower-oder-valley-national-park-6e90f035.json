@@ -1,0 +1,39 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-26",
+  "reason": "outline",
+  "steps": {
+   "article": {
+    "detail": "the page 'Lower Oder Valley National Park' does not name Germany",
+    "result": "missing"
+   },
+   "id": {
+    "detail": "xlowerodervalleyn",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "outline": {
+    "detail": "an earlier step failed",
+    "result": "skipped"
+   },
+   "picture": {
+    "detail": "an earlier step failed",
+    "result": "skipped"
+   },
+   "species": {
+    "detail": "16 nodes have a row; left out (no row, add with data-addspecies): Veronica longifolia, Plantago uliginosa, Stachys palustris, Vicia cracca, Emberiza calandra, Pyrrhocoris apterus",
+    "result": "found"
+   },
+   "web": {
+    "detail": "22 nodes built",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-27"
+ },
+ "key": "Lower Oder Valley National Park"
+}
