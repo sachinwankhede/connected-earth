@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-26",
+  "reason": "taxonomy",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 3.0, Der Irbis)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "The smooth snake is a species of small snakes in the family Colubridae. The spec",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "no exact match",
+    "result": "missing"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-27"
+ },
+ "key": "Coronella austriaca"
+}

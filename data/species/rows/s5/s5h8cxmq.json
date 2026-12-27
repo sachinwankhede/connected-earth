@@ -1,0 +1,49 @@
+{
+ "about": "Litsea glutinosa is a rainforest tree in the laurel family, Lauraceae. Common names include soft bollygum, bolly beech, Bollywood, bollygum, brown bollygum, brown Bollywood, sycamore and brown beech.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1377678348,
+  "title": "Litsea glutinosa"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q10743709"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Litsea glutinosa",
+ "name": "Indian laurel",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "s5h8cxmq",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Lauraceae",
+  "gname": "Litsea glutinosa (Lour.) C.B.Rob.",
+  "key": 7304140,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Laurales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Litsea glutinosa"
+}

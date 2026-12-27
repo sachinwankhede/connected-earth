@@ -1,0 +1,48 @@
+{
+ "about": "Senegalia senegal is a small thorny deciduous tree from the genus Senegalia, which is known by several common names, including gum acacia, gum arabic tree, Sudan gum and Sudan gum arabic.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1338572315,
+  "title": "Senegalia senegal"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Senegalia senegal",
+ "name": "Senegalia senegal",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "hxgd42gp",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Fabaceae",
+  "gname": "Senegalia senegal (L.) Britton",
+  "key": 3977346,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Senegalia senegal"
+}

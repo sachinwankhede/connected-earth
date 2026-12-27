@@ -1,0 +1,48 @@
+{
+ "about": "Ficus lacor is a large evergreen tree of the family Moraceae. It is native to the Himalayas, India, Bangladesh, Myanmar, Laos, Cambodia, and Vietnam.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1374310633,
+  "title": "Ficus lacor"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Ficus lacor",
+ "name": "Ficus lacor",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "cr8wqdk7",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Moraceae",
+  "gname": "Ficus lacor Buch.-Ham.",
+  "key": 5572206,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Ficus lacor"
+}

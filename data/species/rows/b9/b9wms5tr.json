@@ -1,0 +1,48 @@
+{
+ "about": "Myrsine melanophloeos, commonly known as Cape beech, Kaapboekenhout (Afrikaans), isiCalabi (Zulu) or isiQwane sehlati (Xhosa) is a dense evergreen tree that is native to the afromontane forests of…",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1360097192,
+  "title": "Myrsine melanophloeos"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Myrsine melanophloeos",
+ "name": "Myrsine melanophloeos",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "b9wms5tr",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Primulaceae",
+  "gname": "Myrsine melanophloeos (L.) R.Br.",
+  "key": 7899792,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ericales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Myrsine melanophloeos"
+}

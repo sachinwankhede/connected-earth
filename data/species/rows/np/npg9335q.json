@@ -1,0 +1,48 @@
+{
+ "about": "Acacia mearnsii, commonly known as black wattle, late black wattle or green wattle, is a species of flowering plant in the family Fabaceae and is endemic to south-eastern Australia.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1380620726,
+  "title": "Acacia mearnsii"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Acacia mearnsii",
+ "name": "Black wattle",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "npg9335q",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Fabaceae",
+  "gname": "Acacia mearnsii De Wild.",
+  "key": 2979775,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Acacia mearnsii"
+}

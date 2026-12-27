@@ -1,0 +1,49 @@
+{
+ "about": "Searsia laevigata, the dune currant rhus, is a small, bushy, evergreen tree that occurs in rocky fynbos slopes and coastal shrub in South Africa.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1242677281,
+  "title": "Searsia laevigata"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q18079188"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Searsia laevigata",
+ "name": "Blue-fruited crowberry",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "rphrr43t",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Anacardiaceae",
+  "gname": "Searsia laevigata (L.) F.A.Barkley",
+  "key": 7321783,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Sapindales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Searsia laevigata"
+}

@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-26",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 2.0, Bernard DUPONT from FRANCE)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "The rusty-spotted genet, also called panther genet and large-spotted genet, is a",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Genetta maculata (Gray, 1830)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-27"
+ },
+ "key": "Genetta maculata"
+}

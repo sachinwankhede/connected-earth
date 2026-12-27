@@ -1,0 +1,48 @@
+{
+ "about": "Anchusa officinalis, also knowns as common bugloss or common alkanet, is a species of flowering plant in the borage family.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1371037708,
+  "title": "Anchusa officinalis"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Anchusa officinalis",
+ "name": "Common bugloss",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "m5nbjzzw",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Boraginaceae",
+  "gname": "Anchusa officinalis L.",
+  "key": 5341201,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Boraginales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Anchusa officinalis"
+}

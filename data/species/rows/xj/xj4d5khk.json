@@ -1,0 +1,49 @@
+{
+ "about": "Alibertia edulis is a species of tree in the family Rubiaceae. It is native to the tropical forests of the Americas.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1191426157,
+  "title": "Alibertia edulis"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q15396944"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Alibertia edulis",
+ "name": "Alibertia edulis",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "xj4d5khk",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Rubiaceae",
+  "gname": "Alibertia edulis (Rich.) A.Rich. ex DC.",
+  "key": 5335670,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Gentianales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Alibertia edulis"
+}

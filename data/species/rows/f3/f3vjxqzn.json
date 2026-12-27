@@ -1,0 +1,49 @@
+{
+ "about": "The red-legged sun squirrel is a species of rodent in the family Sciuridae, also commonly known as the isabelline red-legged sun squirrel.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1315215051,
+  "title": "Heliosciurus rufobrachium"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q309306"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Heliosciurus rufobrachium",
+ "name": "Red-legged sun squirrel",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "f3vjxqzn",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Sciuridae",
+  "gname": "Heliosciurus rufobrachium (Waterhouse, 1842)",
+  "key": 2437540,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "order-default"
+ },
+ "wiki": "Heliosciurus rufobrachium"
+}

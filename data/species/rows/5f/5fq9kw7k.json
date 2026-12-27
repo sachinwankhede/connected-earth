@@ -1,0 +1,48 @@
+{
+ "about": "Primula deorum, also known as Rila primrose, Rila cowslip or God's cowslip, is a flowering dicot plant of the genus Primula in the family Primulaceae.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1314561457,
+  "title": "Primula deorum"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Primula deorum",
+ "name": "Primula deorum",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "5fq9kw7k",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Primulaceae",
+  "gname": "Primula deorum Velen.",
+  "key": 5641253,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ericales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Primula deorum"
+}

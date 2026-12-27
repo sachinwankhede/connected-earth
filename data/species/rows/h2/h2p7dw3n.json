@@ -1,0 +1,48 @@
+{
+ "about": "Geum coccineum is a species of flowering plant in the genus Geum, in the rose family Rosaceae.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1349291176,
+  "title": "Geum coccineum"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Geum coccineum",
+ "name": "Geum coccineum",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "h2p7dw3n",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Rosaceae",
+  "gname": "Geum coccineum Sibth. & Sm.",
+  "key": 5369695,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Geum coccineum"
+}

@@ -1,0 +1,49 @@
+{
+ "about": "Cascabela thevetia is a species of poisonous plant in the dogbane family Apocynaceae, native throughout Mexico and Central America and cultivated widely as an ornamental.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1352558539,
+  "title": "Cascabela thevetia"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q10694475"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Cascabela thevetia",
+ "name": "Yellow oleander",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "3s3gnxmj",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Apocynaceae",
+  "gname": "Cascabela thevetia (L.) Lippold",
+  "key": 3169652,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Gentianales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Cascabela thevetia"
+}

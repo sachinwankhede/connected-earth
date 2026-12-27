@@ -1,0 +1,48 @@
+{
+ "about": "Allium ursinum, known as wild garlic, ramsons, cowleekes, cows's leek, cowleek, buckrams, broad-leaved garlic, wood garlic, bear leek, Eurasian wild garlic, onion grass, or bear's garlic, is a…",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1375036004,
+  "title": "Allium ursinum"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Allium ursinum",
+ "name": "Wild Garlic",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "8d5spj88",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Amaryllidaceae",
+  "gname": "Allium ursinum L.",
+  "key": 2857601,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asparagales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Allium ursinum"
+}

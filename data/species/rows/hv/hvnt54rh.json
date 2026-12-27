@@ -1,0 +1,49 @@
+{
+ "about": "Balanites aegyptiaca is a species of tree, classified as a member of either the Zygophyllaceae or the Balanitaceae. This tree is native to much of Africa and parts of the Middle East.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1392592662,
+  "title": "Balanites aegyptiaca"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q606704"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Balanites aegyptiaca",
+ "name": "Desert date",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "hvnt54rh",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Zygophyllaceae",
+  "gname": "Balanites aegyptiaca (L.) Delile",
+  "key": 5421115,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Zygophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Balanites aegyptiaca"
+}

@@ -1,0 +1,48 @@
+{
+ "about": "Fuchsia regia is a plant species in the genus Fuchsia native to Brazil.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1267765314,
+  "title": "Fuchsia regia"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Fuchsia regia",
+ "name": "Fuchsia regia",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "b2wv54cz",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Onagraceae",
+  "gname": "Fuchsia regia (Vand. ex Vell.) Munz",
+  "key": 7322827,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Myrtales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Fuchsia regia"
+}

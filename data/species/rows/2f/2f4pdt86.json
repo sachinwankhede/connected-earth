@@ -1,0 +1,48 @@
+{
+ "about": "Platanthera chlorantha, commonly known as greater butterfly-orchid, is a species of flowering plant in the orchid family. It can be found throughout Europe and Morocco.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1379596734,
+  "title": "Platanthera chlorantha"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Platanthera chlorantha",
+ "name": "Greater butterfly orchid",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "2f4pdt86",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Orchidaceae",
+  "gname": "Platanthera chlorantha (Custer) Rchb.",
+  "key": 2797913,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asparagales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Platanthera chlorantha"
+}

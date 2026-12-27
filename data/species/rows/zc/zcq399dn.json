@@ -1,0 +1,49 @@
+{
+ "about": "Croton gratissimus, is a tropical African shrub or small tree with corky bark, growing to 8 m and belonging to the family of Euphorbiaceae or spurges.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1317639461,
+  "title": "Croton gratissimus"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q3004405"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Croton gratissimus",
+ "name": "Croton gratissimus",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "zcq399dn",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Euphorbiaceae",
+  "gname": "Croton gratissimus Burch.",
+  "key": 3058727,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Croton gratissimus"
+}

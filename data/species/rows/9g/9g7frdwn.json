@@ -1,0 +1,48 @@
+{
+ "about": "Crepis rubra is a European species of flowering plant in the family Asteraceae with the common name red hawksbeard or pink hawk's-beard.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1306378372,
+  "title": "Crepis rubra"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Crepis rubra",
+ "name": "Red hawksbeard",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "9g7frdwn",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Asteraceae",
+  "gname": "Crepis rubra L.",
+  "key": 5403562,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Crepis rubra"
+}

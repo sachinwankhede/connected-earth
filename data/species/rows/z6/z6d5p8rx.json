@@ -1,0 +1,48 @@
+{
+ "about": "The coconut is a member of the palm family (Arecaceae) and the only living species of the genus Cocos.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1392240999,
+  "title": "Cocos nucifera"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Cocos nucifera",
+ "name": "Coconut",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "z6d5p8rx",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Arecaceae",
+  "gname": "Cocos nucifera L.",
+  "key": 2735117,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Arecales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Cocos nucifera"
+}

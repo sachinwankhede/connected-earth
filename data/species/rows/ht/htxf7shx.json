@@ -1,0 +1,48 @@
+{
+ "about": "Lysimachia europaea is a flowering plant in the primrose family Primulaceae, called by the common name chickweed-wintergreen or arctic starflower.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1381366051,
+  "title": "Lysimachia europaea"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Lysimachia europaea",
+ "name": "Chickweed-wintergreen",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "htxf7shx",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Primulaceae",
+  "gname": "Lysimachia europaea (L.) U.Manns & Anderb.",
+  "key": 8272844,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ericales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Lysimachia europaea"
+}

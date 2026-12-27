@@ -1,0 +1,48 @@
+{
+ "about": "The blood-vein is a moth of the family Geometridae. The species was first described by Anton Schmidt in 1931.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1185066932,
+  "title": "Timandra comae"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Timandra comae",
+ "name": "Blood-vein",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "47tw3sf9",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Geometridae",
+  "gname": "Timandra comae Schmidt, 1931",
+  "key": 1966017,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "order-default"
+ },
+ "wiki": "Timandra comae"
+}

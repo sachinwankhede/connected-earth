@@ -1,0 +1,49 @@
+{
+ "about": "Calotropis procera is a species of flowering plant in the family Apocynaceae that is native to Northern and Tropical Africa, Western Asia, South Asia and Indochina (mainland Southeast Asia).",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1388630931,
+  "title": "Calotropis procera"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q948690"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Calotropis procera",
+ "name": "Roostertree",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "6wt4cn7g",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Apocynaceae",
+  "gname": "Calotropis procera (Aiton) W.T.Aiton",
+  "key": 5414566,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Gentianales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Calotropis procera"
+}

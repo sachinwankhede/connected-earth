@@ -1,0 +1,49 @@
+{
+ "about": "Allium atrosanguineum is an Asian species of onion native to China, Siberia, Mongolia, and Central Asia. It grows high in the mountains at elevations of 2400–5400 m.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1203897217,
+  "title": "Allium atrosanguineum"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q15225230"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Allium atrosanguineum",
+ "name": "Allium atrosanguineum",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "75bspzgh",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Liliopsida",
+  "conf": 98,
+  "family": "Amaryllidaceae",
+  "gname": "Allium atrosanguineum Schrenk",
+  "key": 2855771,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asparagales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Allium atrosanguineum"
+}

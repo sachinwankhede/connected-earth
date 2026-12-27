@@ -1,0 +1,49 @@
+{
+ "about": "The picazuro pigeon is a pigeon native to South America.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1385827527,
+  "title": "Patagioenas picazuro"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q1269659"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Patagioenas picazuro",
+ "name": "Picazuro pigeon",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "mn527rmt",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Aves",
+  "conf": 99,
+  "family": "Columbidae",
+  "gname": "Patagioenas picazuro (Temminck, 1813)",
+  "key": 2495287,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Columbiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "order-default"
+ },
+ "wiki": "Patagioenas picazuro"
+}

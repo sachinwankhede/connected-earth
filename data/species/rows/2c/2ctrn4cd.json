@@ -1,0 +1,48 @@
+{
+ "about": "Lonicera xylosteum, commonly known as fly honeysuckle, European fly honeysuckle, dwarf honeysuckle or fly woodbine is a deciduous shrub.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1306412115,
+  "title": "Lonicera xylosteum"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Lonicera xylosteum",
+ "name": "Dwarf honeysuckle",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "2ctrn4cd",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Caprifoliaceae",
+  "gname": "Lonicera xylosteum L.",
+  "key": 5334259,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Dipsacales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Lonicera xylosteum"
+}

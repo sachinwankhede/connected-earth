@@ -1,0 +1,48 @@
+{
+ "about": "Muehlenbeckia axillaris, commonly known as creeping wire vine, sprawling wire vine, or matted lignum, is a low evergreen shrub, forming wiry mats up to about 1 metre (3 ft 3 in) in diameter, native…",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1388918003,
+  "title": "Muehlenbeckia axillaris"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Muehlenbeckia axillaris",
+ "name": "Sprawling wirevine",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "n54r53br",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Polygonaceae",
+  "gname": "Muehlenbeckia axillaris (Hook.fil.) Walp.",
+  "key": 2888860,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Caryophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Muehlenbeckia axillaris"
+}

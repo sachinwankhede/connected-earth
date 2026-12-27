@@ -1,0 +1,49 @@
+{
+ "about": "Maerua crassifolia is a species of plant in the Capparaceae family. It is native to Africa, tropical Arabia, and Israel, but is disappearing from Egypt.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1372531171,
+  "title": "Maerua crassifolia"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q3842924"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Maerua crassifolia",
+ "name": "Maerua crassifolia",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "nk7s5p9f",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Capparaceae",
+  "gname": "Maerua crassifolia Forssk.",
+  "key": 3871765,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Brassicales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Maerua crassifolia"
+}

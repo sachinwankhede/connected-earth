@@ -1,0 +1,48 @@
+{
+ "about": "The European greenfinch, or simply the greenfinch, is a small passerine bird in the finch family Fringillidae. This songbird is widespread throughout Europe, North Africa and Southwest Asia.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1386476882,
+  "title": "Chloris chloris"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q27075785"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Chloris chloris",
+ "name": "European greenfinch",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "zjvd2cqj",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Liliopsida",
+  "family": "Poaceae",
+  "gname": "Chloris chloris",
+  "key": 11212714,
+  "kingdom": "Plantae",
+  "match": "name-search",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Chloris chloris"
+}

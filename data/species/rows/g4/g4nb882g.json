@@ -1,0 +1,49 @@
+{
+ "about": "Zanthoxylum capense, the small knobwood, is a species of plant in the family Rutaceae.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1369089356,
+  "title": "Zanthoxylum capense"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q8066275"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Zanthoxylum capense",
+ "name": "Small knobwood",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "g4nb882g",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Rutaceae",
+  "gname": "Zanthoxylum capense (Thunb.) Harv.",
+  "key": 3832553,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Sapindales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Zanthoxylum capense"
+}

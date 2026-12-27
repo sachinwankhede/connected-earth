@@ -1,0 +1,49 @@
+{
+ "about": "The tarbagan marmot is a species of rodent in the family Sciuridae. It is found in China, northern and western Mongolia, and Russia (southwest Siberia, Tuva, Transbaikalia).",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1383376162,
+  "title": "Marmota sibirica"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "EN",
+  "q": "Q1251864"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Marmota sibirica",
+ "name": "Tarbagan marmot",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "n2976xvt",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Sciuridae",
+  "gname": "Marmota sibirica (Radde, 1862)",
+  "key": 2437372,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "order-default"
+ },
+ "wiki": "Marmota sibirica"
+}

@@ -1,0 +1,49 @@
+{
+ "about": "Leucospermum pedunculatum is an evergreen, low shrub of 15–30 cm (5.9–11.8 in) high, spreading from a single stern upright stem, from the family Proteaceae.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1368812537,
+  "title": "Leucospermum pedunculatum"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "NT",
+  "q": "Q18079338"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Leucospermum pedunculatum",
+ "name": "Leucospermum pedunculatum",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "9pjghtzf",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Proteaceae",
+  "gname": "Leucospermum pedunculatum Klotzsch ex Krauss",
+  "key": 3997127,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Proteales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Leucospermum pedunculatum"
+}

@@ -1,0 +1,48 @@
+{
+ "about": "Byrsonima intermedia is a species of plant in the Malpighiaceae family. It is found in Brazil and Paraguay.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1175441363,
+  "title": "Byrsonima intermedia"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Byrsonima intermedia",
+ "name": "Byrsonima intermedia",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "2k9xsxfj",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Malpighiaceae",
+  "gname": "Byrsonima intermedia A.Juss.",
+  "key": 7285641,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Byrsonima intermedia"
+}

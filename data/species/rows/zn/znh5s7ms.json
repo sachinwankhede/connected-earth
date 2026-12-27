@@ -1,0 +1,48 @@
+{
+ "about": "Calotropis gigantea, the crown flower, is a species of Calotropis native to India, Cambodia, Vietnam, Bangladesh, Indonesia, Malaysia, Philippines, Thailand, Sri Lanka, China, Pakistan, and Nepal.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1390380376,
+  "title": "Calotropis gigantea"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Calotropis gigantea",
+ "name": "Giant milkweed",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "znh5s7ms",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Apocynaceae",
+  "gname": "Calotropis gigantea (L.) W.T.Aiton",
+  "key": 3579089,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Gentianales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Calotropis gigantea"
+}

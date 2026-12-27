@@ -1,0 +1,49 @@
+{
+ "about": "Lathyrus linifolius is a species of pea, commonly called bitter vetch or heath pea. The name bitter vetch is also sometimes used for Vicia ervilia and also for Vicia orobus.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1315122533,
+  "title": "Lathyrus linifolius"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q158866"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Lathyrus linifolius",
+ "name": "Bitter vetch",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "swskkc88",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Fabaceae",
+  "gname": "Lathyrus linifolius (Reichard) Bässler",
+  "key": 5356393,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Lathyrus linifolius"
+}

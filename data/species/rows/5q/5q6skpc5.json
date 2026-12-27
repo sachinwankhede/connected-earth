@@ -1,0 +1,48 @@
+{
+ "about": "Amaranthus hypochondriacus is a domesticated plant commonly used for its grain or as an ornamental. When grown as an ornamental, its common names include Prince-of-Wales feather or prince's-feather.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1391578543,
+  "title": "Amaranthus hypochondriacus"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Amaranthus hypochondriacus",
+ "name": "Prince-of-Wales feather",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "5q6skpc5",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Amaranthaceae",
+  "gname": "Amaranthus hypochondriacus L.",
+  "key": 9080185,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Caryophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Amaranthus hypochondriacus"
+}

@@ -1,0 +1,49 @@
+{
+ "about": "Carissa bispinosa grows as a shrub or small tree up to 5 metres (16 ft) tall. Its fragrant flowers feature a white corolla.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1362131397,
+  "title": "Carissa bispinosa"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q12234248"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Carissa bispinosa",
+ "name": "Carissa bispinosa",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "xxnzxn8n",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Apocynaceae",
+  "gname": "Carissa bispinosa (L.) Desf. ex Brenan",
+  "key": 7600659,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Gentianales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Carissa bispinosa"
+}

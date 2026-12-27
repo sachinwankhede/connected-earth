@@ -1,0 +1,49 @@
+{
+ "about": "Cinnamomum verum, also known as true cinnamon or Ceylon cinnamon, is a small evergreen tree belonging to the family Lauraceae, native to Sri Lanka.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1380696488,
+  "title": "Cinnamomum verum"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "VU",
+  "q": "Q370239"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Cinnamomum verum",
+ "name": "Cinnamon",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "9md2mz4v",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Lauraceae",
+  "gname": "Cinnamomum verum J.Presl",
+  "key": 3033987,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Laurales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Cinnamomum verum"
+}

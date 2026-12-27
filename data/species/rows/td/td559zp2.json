@@ -1,0 +1,49 @@
+{
+ "about": "Capparis sepiaria, also commonly called hedge caper or wild caper bush, is a shrub that has a pantropical distribution, especially in dry deciduous forests, foothills and scrub jungles.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1389580236,
+  "title": "Capparis sepiaria"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q15226409"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Capparis sepiaria",
+ "name": "Capparis sepiaria",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "td559zp2",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Capparaceae",
+  "gname": "Capparis sepiaria L.",
+  "key": 7273413,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Brassicales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Capparis sepiaria"
+}

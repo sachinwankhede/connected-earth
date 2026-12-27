@@ -1,0 +1,49 @@
+{
+ "about": "The pale-vented pigeon is a large pigeon (family Columbidae) found in the tropical Americas. Formerly often placed in Columba, it actually belongs to a clade of the older New World genus Patagioenas.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1356203359,
+  "title": "Patagioenas cayennensis"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q1263074"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Patagioenas cayennensis",
+ "name": "Pale-vented pigeon",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "rh2qwbjm",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Aves",
+  "conf": 99,
+  "family": "Columbidae",
+  "gname": "Patagioenas cayennensis (Bonnaterre, 1792)",
+  "key": 2495295,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Columbiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "order-default"
+ },
+ "wiki": "Patagioenas cayennensis"
+}

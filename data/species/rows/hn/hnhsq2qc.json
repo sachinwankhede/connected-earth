@@ -1,0 +1,49 @@
+{
+ "about": "Lathyrus vernus, the spring vetchling, spring pea, or spring vetch, is a species of flowering herbaceous perennial plant in the genus Lathyrus, native to forests of Europe and Siberia.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1306409159,
+  "title": "Lathyrus vernus"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q157490"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Lathyrus vernus",
+ "name": "Spring-vetch",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "hnhsq2qc",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Fabaceae",
+  "gname": "Lathyrus vernus (L.) Bernh.",
+  "key": 5356704,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Lathyrus vernus"
+}

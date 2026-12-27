@@ -1,0 +1,48 @@
+{
+ "about": "Aechmea recurvata is a plant species in the genus Aechmea. This species is native to southern Brazil, Paraguay, Uruguay and northern Argentina.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1330768387,
+  "title": "Aechmea recurvata"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Aechmea recurvata",
+ "name": "Aechmea recurvata",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "3vrdqn3g",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Bromeliaceae",
+  "gname": "Aechmea recurvata (Klotzsch) L.B.Sm.",
+  "key": 2698386,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Aechmea recurvata"
+}

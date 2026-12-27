@@ -1,0 +1,49 @@
+{
+ "about": "The ruddy ground dove is a small New World tropical dove. It is a resident breeder from Mexico south to Brazil, Peru and Paraguay, and northern Argentina, and on Trinidad and Tobago.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1322269080,
+  "title": "Columbina talpacoti"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q1386698"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Columbina talpacoti",
+ "name": "Ruddy ground dove",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "ntdc95hv",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Aves",
+  "conf": 99,
+  "family": "Columbidae",
+  "gname": "Columbina talpacoti (Temminck, 1810)",
+  "key": 2495858,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Columbiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "order-default"
+ },
+ "wiki": "Columbina talpacoti"
+}
