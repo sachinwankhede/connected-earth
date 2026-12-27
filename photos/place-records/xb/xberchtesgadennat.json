@@ -1,0 +1,19 @@
+{
+ "large": "xberchtesgadennat.webp",
+ "pic": {
+  "a": "Jörg Braukmann",
+  "checkedAt": "2026-12-27T01:53:06.937179+00:00",
+  "f": "xberchtesgadennat.jpg",
+  "fetchedAt": "2026-12-27T01:53:06.937179+00:00",
+  "height": 216,
+  "l": "CC BY-SA 4.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/4.0",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Herbst_in_den_Berchtesgadener_Alpen.jpg",
+  "reviewStatus": "approved",
+  "sha256": "df0934ca612c75d451c284bcd1830db351eb6006c9d2fc6479063ff6270fb016",
+  "w": "https://en.wikipedia.org/wiki/Berchtesgaden_National_Park",
+  "width": 330,
+  "wiki": "Berchtesgaden National Park"
+ }
+}
