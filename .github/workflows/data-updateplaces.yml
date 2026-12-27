@@ -30,12 +30,12 @@ jobs:
           MAX: ${{ github.event.inputs.max }}
         run: |
           python3 jobs/sourcedates.py --out sourcedates.json --max "${MAX:-300}" | tee dates.log
-          if [ "$(python3 -c "import json;print(len(json.load(open('sourcedates.json'))))")" = "0" ]; then echo "no source entries to date"; echo "SKIP=yes" >> "$GITHUB_ENV"; else echo "CHANGES=$(cat sourcedates.json)" >> "$GITHUB_ENV"; echo "NOTE=Source dates: the English Wikipedia revision read today for each Wikipedia entry (lib/wm.py, read-only, text CC BY-SA); every other old entry is marked unknown, nothing is guessed." >> "$GITHUB_ENV"; fi
+          if [ "$(python3 -c "import json;print(len(json.load(open('sourcedates.json'))))")" = "0" ]; then echo "no source entries to date"; echo "SKIP=yes" >> "$GITHUB_ENV"; else cp sourcedates.json changes.json; echo "NOTE=Source dates: the English Wikipedia revision read today for each Wikipedia entry (lib/wm.py, read-only, text CC BY-SA); every other old entry is marked unknown, nothing is guessed." >> "$GITHUB_ENV"; fi
       - name: The rule that made the text of each auto-built place (no changes given, what = textfrom)
         if: env.CHANGES == '' && github.event.inputs.what == 'textfrom'
         run: |
           python3 jobs/textfrom.py --out textfrom.json | tee textfrom.log
-          if [ "$(python3 -c "import json;print(len(json.load(open('textfrom.json'))))")" = "0" ]; then echo "no auto-built place without textFrom"; echo "SKIP=yes" >> "$GITHUB_ENV"; else echo "CHANGES=$(cat textfrom.json)" >> "$GITHUB_ENV"; echo "NOTE=Text rule: textFrom {rule, at} on each auto-built place (jobs/textfrom.py, #1941): autogen-v1 where the blurb, tip and notes are exactly what jobs/autogen.py writes, written where they are not. No download, nothing guessed." >> "$GITHUB_ENV"; fi
+          if [ "$(python3 -c "import json;print(len(json.load(open('textfrom.json'))))")" = "0" ]; then echo "no auto-built place without textFrom"; echo "SKIP=yes" >> "$GITHUB_ENV"; else cp textfrom.json changes.json; echo "NOTE=Text rule: textFrom {rule, at} on each auto-built place (jobs/textfrom.py, #1941): autogen-v1 where the blurb, tip and notes are exactly what jobs/autogen.py writes, written where they are not. No download, nothing guessed." >> "$GITHUB_ENV"; fi
       - name: The real Wikipedia article for places whose source page does not exist (no changes given, what = deadlinks)
         if: env.CHANGES == '' && github.event.inputs.what == 'deadlinks'
         env:
@@ -44,33 +44,35 @@ jobs:
           python3 jobs/deadlinks.py --out dl-main.json --report dl-main.md --max "${MAX:-60}" | tee dead.log
           python3 jobs/deadlinks.py --out dl-pilot.json --report dl-pilot.md --max "${MAX:-60}" --pilot | tee -a dead.log
           python3 -c "import json;json.dump(json.load(open('dl-main.json'))+json.load(open('dl-pilot.json')),open('deadlinks.json','w'))"
-          if [ "$(python3 -c "import json;print(len(json.load(open('deadlinks.json'))))")" = "0" ]; then echo "no dead link with a real article"; echo "SKIP=yes" >> "$GITHUB_ENV"; else echo "CHANGES=$(cat deadlinks.json)" >> "$GITHUB_ENV"; echo "NOTE=Dead Wikipedia links: the real article, its day and revision (jobs/deadlinks.py, #1947), found by the name-job rules (park-word title, close name, same state, within 80 km). Places with no close match are unchanged. Read-only Wikipedia lookups through lib/wm.py." >> "$GITHUB_ENV"; fi
+          if [ "$(python3 -c "import json;print(len(json.load(open('deadlinks.json'))))")" = "0" ]; then echo "no dead link with a real article"; echo "SKIP=yes" >> "$GITHUB_ENV"; else cp deadlinks.json changes.json; echo "NOTE=Dead Wikipedia links: the real article, its day and revision (jobs/deadlinks.py, #1947), found by the name-job rules (park-word title, close name, same state, within 80 km). Places with no close match are unchanged. Read-only Wikipedia lookups through lib/wm.py." >> "$GITHUB_ENV"; fi
       - name: The day each official-site source entry was checked (no changes given, what = linkcheck)
         if: env.CHANGES == '' && github.event.inputs.what == 'linkcheck'
         env:
           MAX: ${{ github.event.inputs.max }}
         run: |
           python3 jobs/linkcheck.py --out linkcheck.json --report linkcheck.md --max "${MAX:-60}" | tee link.log
-          if [ "$(python3 -c "import json;print(len(json.load(open('linkcheck.json'))))")" = "0" ]; then echo "no official-site entry to date"; echo "SKIP=yes" >> "$GITHUB_ENV"; else echo "CHANGES=$(cat linkcheck.json)" >> "$GITHUB_ENV"; echo "NOTE=Official-site source entries: the day each page was checked and answered (jobs/linkcheck.py, #1958). Only existence is checked, no content is read or stored; robots.txt honoured. A dead page stays unknown and is listed in the log." >> "$GITHUB_ENV"; fi
+          if [ "$(python3 -c "import json;print(len(json.load(open('linkcheck.json'))))")" = "0" ]; then echo "no official-site entry to date"; echo "SKIP=yes" >> "$GITHUB_ENV"; else cp linkcheck.json changes.json; echo "NOTE=Official-site source entries: the day each page was checked and answered (jobs/linkcheck.py, #1958). Only existence is checked, no content is read or stored; robots.txt honoured. A dead page stays unknown and is listed in the log." >> "$GITHUB_ENV"; fi
       - name: The Wikipedia summary sentence of each park without a story (no changes given, what = summaries)
         if: env.CHANGES == '' && github.event.inputs.what == 'summaries'
         env:
           MAX: ${{ github.event.inputs.max }}
         run: |
           python3 jobs/summaries.py --out summaries.json --max "${MAX:-300}" | tee summ.log
-          if [ "$(python3 -c "import json;print(len(json.load(open('summaries.json'))))")" = "0" ]; then echo "no park summary to write"; echo "SKIP=yes" >> "$GITHUB_ENV"; else echo "CHANGES=$(cat summaries.json)" >> "$GITHUB_ENV"; fi
+          if [ "$(python3 -c "import json;print(len(json.load(open('summaries.json'))))")" = "0" ]; then echo "no park summary to write"; echo "SKIP=yes" >> "$GITHUB_ENV"; else cp summaries.json changes.json; fi
       - name: Where the old map points came from (no changes given)
         if: env.CHANGES == '' && github.event.inputs.what != 'sourcedates' && github.event.inputs.what != 'textfrom' && github.event.inputs.what != 'deadlinks' && github.event.inputs.what != 'linkcheck' && github.event.inputs.what != 'summaries'
         env:
           MAX: ${{ github.event.inputs.max }}
         run: |
           python3 jobs/pinsources.py --out pinsources.json --max "${MAX:-300}" | tee pin.log
-          if [ "$(python3 -c "import json;print(len(json.load(open('pinsources.json'))))")" = "0" ]; then echo "no map points to check"; echo "SKIP=yes" >> "$GITHUB_ENV"; else echo "CHANGES=$(cat pinsources.json)" >> "$GITHUB_ENV"; echo "NOTE=Map point sources: old job reports in this repository, the place's own outline record, and English Wikipedia and Wikidata coordinates (licence CC0 / CC BY-SA; only a link and a distance are stored). $(head -1 pin.log)" >> "$GITHUB_ENV"; fi
+          if [ "$(python3 -c "import json;print(len(json.load(open('pinsources.json'))))")" = "0" ]; then echo "no map points to check"; echo "SKIP=yes" >> "$GITHUB_ENV"; else cp pinsources.json changes.json; echo "NOTE=Map point sources: old job reports in this repository, the place's own outline record, and English Wikipedia and Wikidata coordinates (licence CC0 / CC BY-SA; only a link and a distance are stored). $(head -1 pin.log)" >> "$GITHUB_ENV"; fi
       - name: Run
         if: env.SKIP != 'yes'
         run: |
           set +e
-          ARGS=(--changes "$CHANGES")
+          # the list goes to the job as a file: a long list does not fit in an argument or an environment variable (#1983)
+          [ -f changes.json ] || printf '%s' "$CHANGES" > changes.json
+          ARGS=(--file changes.json)
           [ "$DRY" = "no" ] || ARGS+=(--dry)
 
           python3 jobs/updateplaces.py "${ARGS[@]}" --out result.json | tee run.log
