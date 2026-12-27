@@ -1,0 +1,39 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-26",
+  "reason": "outline",
+  "steps": {
+   "article": {
+    "detail": "the page 'Saxon Switzerland National Park' does not name Germany",
+    "result": "missing"
+   },
+   "id": {
+    "detail": "xsaxonswitzerland",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "outline": {
+    "detail": "an earlier step failed",
+    "result": "skipped"
+   },
+   "picture": {
+    "detail": "an earlier step failed",
+    "result": "skipped"
+   },
+   "species": {
+    "detail": "15 nodes have a row; left out (no row, add with data-addspecies): Campanula patula, Pholidoptera griseoaptera, Araschnia levana, Gonepteryx rhamni, Erithacus rubecula, Sitta europaea",
+    "result": "found"
+   },
+   "web": {
+    "detail": "21 nodes built",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-27"
+ },
+ "key": "Saxon Switzerland National Park"
+}
