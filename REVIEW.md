@@ -1,6 +1,6 @@
 # Story drafts (Gemini, to read and approve)
 
-1394 accepted by the checks, 144 rejected. Nothing here is in a place file yet. Read one page at a time:
+1397 accepted by the checks, 145 rejected. Nothing here is in a place file yet. Read one page at a time:
 
 - [REVIEW-01.md](REVIEW-01.md): Chilkat State Park to Cheaha State Park
 - [REVIEW-02.md](REVIEW-02.md): Chewacla State Park to Shell Mound Park
@@ -86,13 +86,14 @@
 - [REVIEW-82.md](REVIEW-82.md): Governor Thompson State Park to Willow River State Park
 - [REVIEW-83.md](REVIEW-83.md): Wyalusing State Park to Little Beaver State Park
 - [REVIEW-84.md](REVIEW-84.md): Lost River State Park to Guernsey Reservoir State Park
-- [REVIEW-85.md](REVIEW-85.md): Hawk Springs State Recreation Area to Exuma Cays Land and Sea Park
-- [REVIEW-86.md](REVIEW-86.md): Bandhavgarh National Park to Los Haitises National Park
-- [REVIEW-87.md](REVIEW-87.md): El Imposible National Park to Bijagós Archipelago Biosphere Reserve
-- [REVIEW-88.md](REVIEW-88.md): Iwokrama Forest to Bubiyan Island and Kuwait Bay
-- [REVIEW-89.md](REVIEW-89.md): Issyk-Kul Biosphere Reserve to Hukaung Valley Tiger Reserve
-- [REVIEW-90.md](REVIEW-90.md): Lagoons of New Caledonia: Reef Diversity and Associated Ecosystems to Djoudj National Bird Sanctuary
-- [REVIEW-91.md](REVIEW-91.md): Đerdap National Park to Nino Konis Santana National Park
-- [REVIEW-92.md](REVIEW-92.md): Fazao-Malfakassa National Park to Cape Cod National Seashore
-- [REVIEW-93.md](REVIEW-93.md): Pascagoula River to Greater Yellowstone
-- [REVIEW-rejected.md](REVIEW-rejected.md): 144 drafts the checks refused
+- [REVIEW-85.md](REVIEW-85.md): Hawk Springs State Recreation Area to Hirkan National Park
+- [REVIEW-86.md](REVIEW-86.md): Exuma Cays Land and Sea Park to Sumava National Park
+- [REVIEW-87.md](REVIEW-87.md): Lake Abbe to Northeast Greenland National Park
+- [REVIEW-88.md](REVIEW-88.md): Mount Nimba Strict Nature Reserve to Korgalzhyn State Nature Reserve (Tengiz-Korgalzhyn Lakes)
+- [REVIEW-89.md](REVIEW-89.md): Kerguelen Islands (French Southern Lands reserve) to Manas National Park
+- [REVIEW-90.md](REVIEW-90.md): Codru Nature Reserve (Codrii) to Al Reem Biosphere Reserve
+- [REVIEW-91.md](REVIEW-91.md): Nyungwe Forest National Park to Syrian Steppe and Palmyra
+- [REVIEW-92.md](REVIEW-92.md): Yushan National Park to Okefenokee National Wildlife Refuge
+- [REVIEW-93.md](REVIEW-93.md): Loess Hills to Espiritu Santo Highland Forest
+- [REVIEW-94.md](REVIEW-94.md): South Luangwa National Park to Greater Yellowstone
+- [REVIEW-rejected.md](REVIEW-rejected.md): 145 drafts the checks refused

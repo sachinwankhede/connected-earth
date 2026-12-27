@@ -864,3 +864,9 @@ Story: The New Jersey Pine Barrens is the largest remaining example of the Atlan
 
 Why: The territory helps recharge the Kirkwood-Cohansey aquifer, which contains some of the purest water in the United States. Its unique ecology also provides vital habitat for rare plant species that depend on frequent fires to reproduce.
 
+## Zakouma National Park (`xzakoumanational`) - names not in the research text: Guera
+
+Story: Zakouma National Park is a 3,000 km2 national park in southeastern Chad, straddling the border of Guera Region and Salamat Region. Declared in 1963, it is the nation's oldest national park. It supports large mammals and has been designated an Important Bird Area.
+
+Why: It is home to an estimated 60% of the global Kordofan giraffe population and provides vital habitat for African elephants and other wildlife within the Sudano-Sahelian vegetation zone.
+

@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1303 passed, 93 flagged. Read only these; the judge flags or passes and never edits.
+1306 passed, 93 flagged. Read only these; the judge flags or passes and never edits.
 
 ## De Gray State Park (`ardegray`)
 

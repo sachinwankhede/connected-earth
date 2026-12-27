@@ -1,0 +1,22 @@
+{
+ "story": "Amboseli National Park is a national park measuring 392 km2 in size located in Loitoktok District in Kajiado County, Kenya. Gazetted a national park in 1974, it features a dried-up Pleistocene lake, semiarid vegetation, and two of the five main swamps. It is best known for its large population of African bush elephants.",
+ "matters": "The park protects the core of an 8,000 km2 ecosystem that spreads across the Kenya-Tanzania border. It harbours 400 species of birds and between 50 and 80 other species of mammal.",
+ "article": "Amboseli National Park",
+ "id": "xamboselinational",
+ "name": "Amboseli National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2434,
+  "candidatesTokenCount": 140,
+  "totalTokenCount": 2574,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2434
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-27T00:12:24+00:00"
+}

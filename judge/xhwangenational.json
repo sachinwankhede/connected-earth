@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in an appropriate tone for a children's nature atlas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Hwange National Park is the largest protected area in Zimbabwe, covering about 14,600 km2 in the northwest of the country. Founded in 1928, it hosts over 100 mammal and 400 bird species. The park is home to a large population of African bush elephants and lions.",
+ "matters": "The park's population of the African wild dog is thought to be one of the larger surviving groups in Africa today. It is also considered a Lion Conservation Unit together with the Okavango Delta.",
+ "id": "xhwangenational",
+ "name": "Hwange National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3133,
+  "candidatesTokenCount": 50,
+  "totalTokenCount": 3183,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3133
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-27T00:14:08+00:00"
+}

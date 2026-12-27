@@ -1,5 +1,23 @@
 # REVIEW-92.md
 
+## Yushan National Park (`xtaiwan`)
+
+**Story** (41 words): Yushan National Park covers a total area of 103,121 hectares in Taiwan. It contains more than thirty peaks over 3,000 metres in elevation, featuring many canyons, cliffs, and valleys. The park is home to a large variety of animals and plants.
+
+**Why it matters** (31 words): The national park is an important nesting ground for the Taiwanese population of the mountain hawk-eagle. It also shelters the Formosan black bear, which is an endangered species endemic to Taiwan.
+
+## Tajik National Park (Mountains of the Pamirs) (`xtajik`)
+
+**Story** (45 words): Tajik National Park is a national park and nature reserve in eastern Tajikistan. Established in 1992 and expanded in 2001, it covers 26,116.74 square kilometres, including parts of the Pamir Mountains. Species known to live there include the snow leopard and the Marco Polo sheep.
+
+**Why it matters** (18 words): The national park features a mix of steppe, desert, grassland and alpine regions, and includes the Fedchenko Glacier.
+
+## Nino Konis Santana National Park (`xtimor`)
+
+**Story** (48 words): Nino Konis Santana National Park covers 1,236 square kilometres in Timor-Leste. Established on 15 August 2007, it is Timor-Leste's first national park and includes lowland, tropical, and monsoon forest as well as marine areas. The park is home to rare birds such as the critically endangered yellow-crested cockatoo.
+
+**Why it matters** (37 words): It links important bird areas and includes part of the Coral Triangle, an underwater area containing great diversity of coral and coral reef fish. The park protects both nature and culture as a single unit for conservation.
+
 ## Fazao-Malfakassa National Park (`xtogo`)
 
 **Story** (51 words): Fazao-Malfakassa National Park is the largest of three national parks in Togo, situated between the Kara Region and Centrale Region. Established in 1975, the park was formed by the merger of two reserve forests created in 1951, namely Fazao and Malfakassa. The park features rocky hills, savanna woodland, and gallery forest.
@@ -71,22 +89,4 @@
 **Story** (39 words): The Okefenokee National Wildlife Refuge is a 402,000-acre National Wildlife Refuge located in Georgia and Florida, United States. Established in 1937, it protects a majority of the Okefenokee Swamp and is home to an abundance of plants and animals.
 
 **Why it matters** (27 words): The Okefenokee Swamp is one of the world's largest intact freshwater ecosystems and is world renowned for its amphibian populations that serve as bio-indicators of global health.
-
-## Loess Hills (`xusia`)
-
-**Story** (51 words): The Loess Hills are a formation of wind-deposited loess soil in the westernmost parts of Iowa and Missouri, and the easternmost parts of Nebraska and Kansas, along the Missouri River. These hills rise 200 feet above the flat plains forming a narrow band running north–south 200 miles along the Missouri River.
-
-**Why it matters** (21 words): The Loess Hills have abundant oak-hickory hardwood forests and some of the last remaining stands of prairie grass in the region.
-
-## Konza Prairie and the Flint Hills (`xusks`)
-
-**Story** (39 words): Konza Prairie is an 8,616-acre protected area of native tallgrass prairie located in northeastern Kansas. It features a continental climate with warm summers and cold winters, supporting native plants like big bluestem and animals such as the American bison.
-
-**Why it matters** (27 words): The site provides a natural laboratory for studying native tallgrass prairie ecosystems within the largest remaining area of unplowed tallgrass prairie in North America, the Flint Hills.
-
-## Cape Cod National Seashore (`xusma`)
-
-**Story** (41 words): Cape Cod National Seashore is a US national seashore on Cape Cod in Massachusetts. Created on August 7, 1961, by President John F. Kennedy, it spans 43,607 acres. It includes ponds, woods, and beachfront of the Atlantic coastal pine barrens ecoregion.
-
-**Why it matters** (30 words): It encompasses habitats like shifting sand dunes and shores that support wildlife such as piping plovers and grey seals. Conservation efforts here include the restoration of the Herring River estuary.
 

@@ -1,5 +1,23 @@
 # REVIEW-89.md
 
+## Kerguelen Islands (French Southern Lands reserve) (`xkerguelen`)
+
+**Story** (41 words): The Kerguelen Islands are a group of islands in the subantarctic region within the French Southern and Antarctic Lands. The main island, Grande Terre, is 6,675 square kilometres in area. The islands are home to the Kerguelen cabbage and king penguins.
+
+**Why it matters** (34 words): The Kerguelen Islands shelter the king penguin, which breeds on subantarctic islands. Since the end of the whaling and sealing era, most of the islands' species have been able to increase their population again.
+
+## Sharr Mountains National Park (`xkosovo`)
+
+**Story** (42 words): Sharr Mountains National Park covers 532.72 km2 of southern Kosovo on the northern Sharr Mountains. Declared in 1986 and re-established in 2012, it contains glacial lakes, alpine and periglacial landscapes, and numerous species of plants, mammals, birds, reptiles, amphibia, fish, and butterflies.
+
+**Why it matters** (32 words): The park falls entirely within the Balkan mixed forests terrestrial ecoregion of the Palearctic temperate broadleaf and mixed forests biome. It provides a home and habitat for diverse native wildlife and vegetation.
+
+## Bubiyan Island and Kuwait Bay (`xkuwait`)
+
+**Story** (38 words): Bubiyan Island and Kuwait Bay are located in Kuwait. Bubiyan Island is the largest island in the Kuwaiti coastal island chain with an area of 863 square kilometers and is mainly flat, with salt marshes covering some coasts.
+
+**Why it matters** (30 words): The Mubarak al-Kabeer reserve on Bubiyan Island is a Wetland of International Importance that serves as a stop-over for migrating birds and supports the world's largest breeding colony of crab-plover.
+
 ## Issyk-Kul Biosphere Reserve (`xkyrgyz`)
 
 **Story** (43 words): Issyk-Kul Biosphere Reserve is located in eastern Kyrgyzstan and features Issyk-Kul Lake, an endorheic saline lake in the western Tian Shan mountains. Established in 1948 and covering the Issyk-Kul Region, the lake is fed by about 118 rivers, hot springs, and snow melt.
@@ -71,22 +89,4 @@
 **Story** (43 words): Manas National Park covers 500 square kilometres in Assam, India, in the Himalayan foothills. It borders the Royal Manas National Park in Bhutan and is famous for rare and endangered wildlife like the pygmy hog, golden langur, hispid hare, and Assam roofed turtle.
 
 **Why it matters** (34 words): The park is a biosphere reserve and a UNESCO World Heritage Site known for its exceptional biodiversity, scenery, and variety of habitats. It hosts the only known population of pygmy hogs in the world.
-
-## Codru Nature Reserve (Codrii) (`xmoldova`)
-
-**Story** (40 words): Codru Nature Reserve is a scientific reserve located in Străşeni District, Moldova. Established in 1971, it encompasses 5,177 hectares of protected forest ecosystem. The reserve is situated in the central part of Moldova and includes the Condriȓa forest reserve area.
-
-**Why it matters** (26 words): The Codru Reserve is the single known Moldovan location for the gastropod species Bulgarica cana and protects part of the forest ecosystem of the Codri area.
-
-## Mount Harriet National Park (`xmountmanipurnati`)
-
-**Story** (38 words): Mount Harriet National Park is a national park located in India. Established in 1969, the park covers about 4.62 km2. It is home to Andaman wild pigs, saltwater crocodiles, turtles, and robber crabs, and is a butterfly hotspot.
-
-**Why it matters** (21 words): The park shelters endangered Andaman wild pigs and features a likely extension to include the marine ecosystem on the eastern coast.
-
-## Hukaung Valley Tiger Reserve (`xmyanmar`)
-
-**Story** (33 words): Hukaung Valley Tiger Reserve is a protected area in northern Myanmar, covering 17,373.57 square kilometers in the Hukawng Valley. Established in 2004 and extended in 2010, it harbours evergreen and mixed deciduous forests.
-
-**Why it matters** (24 words): The valley is known as a habitat of tigers and the extremely rare leaf muntjac, also called the phet-gyi, dwarf deer or leaf deer.
 

@@ -1,0 +1,23 @@
+{
+ "story": "Zakouma National Park is a 3,000 km2 national park in southeastern Chad, straddling the border of Guera Region and Salamat Region. Declared in 1963, it is the nation's oldest national park. It supports large mammals and has been designated an Important Bird Area.",
+ "matters": "It is home to an estimated 60% of the global Kordofan giraffe population and provides vital habitat for African elephants and other wildlife within the Sudano-Sahelian vegetation zone.",
+ "article": "Zakouma National Park",
+ "id": "xzakoumanational",
+ "name": "Zakouma National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2837,
+  "candidatesTokenCount": 115,
+  "totalTokenCount": 2952,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2837
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-27T00:13:20+00:00",
+ "rejected": "names not in the research text: Guera"
+}

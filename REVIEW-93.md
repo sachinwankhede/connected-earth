@@ -1,5 +1,23 @@
 # REVIEW-93.md
 
+## Loess Hills (`xusia`)
+
+**Story** (51 words): The Loess Hills are a formation of wind-deposited loess soil in the westernmost parts of Iowa and Missouri, and the easternmost parts of Nebraska and Kansas, along the Missouri River. These hills rise 200 feet above the flat plains forming a narrow band running north–south 200 miles along the Missouri River.
+
+**Why it matters** (21 words): The Loess Hills have abundant oak-hickory hardwood forests and some of the last remaining stands of prairie grass in the region.
+
+## Konza Prairie and the Flint Hills (`xusks`)
+
+**Story** (39 words): Konza Prairie is an 8,616-acre protected area of native tallgrass prairie located in northeastern Kansas. It features a continental climate with warm summers and cold winters, supporting native plants like big bluestem and animals such as the American bison.
+
+**Why it matters** (27 words): The site provides a natural laboratory for studying native tallgrass prairie ecosystems within the largest remaining area of unplowed tallgrass prairie in North America, the Flint Hills.
+
+## Cape Cod National Seashore (`xusma`)
+
+**Story** (41 words): Cape Cod National Seashore is a US national seashore on Cape Cod in Massachusetts. Created on August 7, 1961, by President John F. Kennedy, it spans 43,607 acres. It includes ponds, woods, and beachfront of the Atlantic coastal pine barrens ecoregion.
+
+**Why it matters** (30 words): It encompasses habitats like shifting sand dunes and shores that support wildlife such as piping plovers and grey seals. Conservation efforts here include the restoration of the Herring River estuary.
+
 ## Pascagoula River (`xusms`)
 
 **Story** (45 words): The Pascagoula River is about 80 miles long in southeastern Mississippi in the United States. It drains an area of about 8,800 square miles and flows into Mississippi Sound of the Gulf of Mexico. In its lower course the river forms several channels and bayous.
@@ -71,16 +89,4 @@
 **Story** (31 words): Espiritu Santo Highland Forest is in Vanuatu. The island belongs to the archipelago of Vanuatu in the Pacific region of Melanesia. Vanuatu's highest peak is Mount Tabwemasana in west-central Espiritu Santo.
 
 **Why it matters** (19 words): The island provides habitat for various species including the Pacific imperial pigeon, swamp harrier, and the fawn leaf-nosed bat.
-
-## South Luangwa National Park (`xzambia`)
-
-**Story** (52 words): South Luangwa National Park covers 9,050 square kilometres in eastern Zambia in the valley of the Luangwa River. It was founded as a game reserve in 1938 and became a national park in 1972. The meandering Luangwa River and its lagoons support over 400 bird species and more than 60 mammal species.
-
-**Why it matters** (37 words): The park spans two woodland savannah eco-regions and shares a lion conservation unit status with North Luangwa National Park. Its river and lagoons support abundant wildlife, including hippopotamuses whose dung fertilises the waters to sustain fish populations.
-
-## Greater Yellowstone (`yellowstone`)
-
-**Story** (42 words): Yellowstone National Park is located mainly in the northwest corner of Wyoming, with small portions extending into Montana and Idaho. Established on March 1, 1872, it spans an area of 3,468.4 sq mi and is known for its wildlife and geothermal features.
-
-**Why it matters** (24 words): The park is the centerpiece of the Greater Yellowstone Ecosystem, which is the largest remaining nearly intact ecosystem in the Earth's northern temperate zone.
 

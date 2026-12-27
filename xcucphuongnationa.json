@@ -1,0 +1,22 @@
+{
+ "story": "Cuc Phuong National Park is located in Ninh Binh Province, in Vietnam's Red River Delta. It is Vietnam's first national park and the country's largest nature reserve. The park is home to an amazing diversity of flora and fauna, including endangered langurs.",
+ "matters": "The park is one of the most important sites for biodiversity in Vietnam and covers portions of the Northern Vietnam lowland rain forests and Northern Indochina subtropical forests ecoregions.",
+ "article": "Cúc Phương National Park",
+ "id": "xcucphuongnationa",
+ "name": "Cúc Phương National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2442,
+  "candidatesTokenCount": 108,
+  "totalTokenCount": 2550,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2442
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-27T00:12:42+00:00"
+}

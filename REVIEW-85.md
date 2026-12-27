@@ -66,6 +66,12 @@
 
 **Why it matters** (39 words): The lagoon is recognized as a wetland of international importance under the Ramsar Convention. It is home to 6.4% of Europe's population of the Dalmatian pelican, serving as its only coastal breeding site along the Adriatic and Ionian Sea.
 
+## Amboseli National Park (`xamboselinational`)
+
+**Story** (53 words): Amboseli National Park is a national park measuring 392 km2 in size located in Loitoktok District in Kajiado County, Kenya. Gazetted a national park in 1974, it features a dried-up Pleistocene lake, semiarid vegetation, and two of the five main swamps. It is best known for its large population of African bush elephants.
+
+**Why it matters** (31 words): The park protects the core of an 8,000 km2 ecosystem that spreads across the Kenya-Tanzania border. It harbours 400 species of birds and between 50 and 80 other species of mammal.
+
 ## Khosrov Forest State Reserve (`xarmenia`)
 
 **Story** (46 words): Khosrov Forest State Reserve is located in Ararat Province of Armenia. It has a history of about 1,700 years, having been founded in the 4th century by King Khosrov Kotak. The reserve covers around 23,213.5 hectares and protects juniper and oak forests from the Tertiary Period.
@@ -83,10 +89,4 @@
 **Story** (37 words): Hirkan National Park covers 40,358 hectares in the Talysh region of Azerbaijan. Established in 2004 and enlarged in 2008, the park is 99% covered by forests in a mountainous region and protects humid subtropical and temperate forests.
 
 **Why it matters** (22 words): The park belongs to the Caspian Hyrcanian mixed forests ecoregion and shelters many endemic plant and animal species, including the Caucasian leopard.
-
-## Exuma Cays Land and Sea Park (`xbahamas`)
-
-**Story** (41 words): The Exuma Cays Land and Sea Park is a protected area in the Exuma Cays of the Bahamas. Established in 1958, it extends from Shroud Cay in the north to Bell Cay in the south. Its headquarters are on Warderick Wells.
-
-**Why it matters** (28 words): All fishing is prohibited within the boundaries of the park, making it a protected replenishment zone. This helps marine species reach adulthood and restock areas outside the park.
 
