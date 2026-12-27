@@ -167,18 +167,6 @@
 },
 "status": "none"
 },
-"nyrobertmoses": {
-"attempts": 9,
-"checkedAt": "2026-12-26T00:35:09.645288+00:00",
-"expiresAt": "2027-01-02T00:35:09.645288+00:00",
-"inputs": {
-"lat": 42.817,
-"lon": -74.0485,
-"name": "Robert Moses State Park",
-"title": "Robert Moses State Park"
-},
-"status": "none"
-},
 "oklakeeufula": {
 "attempts": 6,
 "checkedAt": "2026-12-24T20:16:53.702821+00:00",
