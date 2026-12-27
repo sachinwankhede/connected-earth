@@ -1,0 +1,22 @@
+{
+ "story": "Biogradska Gora is a national park located in Montenegro within the mountainous region of Bjelasica. It covers 54 km² and features mountain ridges, glacial lakes, and a virgin forest with trees over five hundred years old. Animals such as the brown bear, Eurasian otter, red deer, and roe deer live here.",
+ "matters": "The national park contains one of the last European virgin forests and is recognized as an Important Plant Area, an Important Fungus Area, and an Important Bird Area by UNESCO.",
+ "article": "Biogradska Gora",
+ "id": "xbiogradskagora",
+ "name": "Biogradska Gora",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 3535,
+  "candidatesTokenCount": 118,
+  "totalTokenCount": 3653,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3535
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-27T14:31:27+00:00"
+}

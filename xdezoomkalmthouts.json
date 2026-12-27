@@ -1,6 +1,6 @@
 {
- "story": "De Zoom–Kalmthoutse Heide Cross-Border Park is located on the Belgian–Dutch border and extends over 37.50 square kilometres. Established in 2001, a very large part of the park is covered with heath.",
- "matters": "The area has been part of the Ramsar Convention for the Protection of Important Wetlands since 1986. The Flemish part was designated a bird sanctuary in 1988.",
+ "story": "De Zoom–Kalmthoutse Heide Cross-Border Park is located on the Belgian–Dutch border and covers 37.50 square kilometres. It was established in 2001 by combining nature reserves on both sides of the border, with a very large part of the park covered with heath.",
+ "matters": "The area has been part of the Ramsar Convention for the Protection of Important Wetlands since 1986. Additionally, the Flemish part was designated a bird sanctuary in 1988.",
  "article": "De Zoom–Kalmthoutse Heide Cross-Border Park",
  "id": "xdezoomkalmthouts",
  "name": "De Zoom–Kalmthoutse Heide Cross-Border Park",
@@ -8,8 +8,8 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 3301,
-  "candidatesTokenCount": 107,
-  "totalTokenCount": 3408,
+  "candidatesTokenCount": 120,
+  "totalTokenCount": 3421,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -18,5 +18,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-27T06:57:49+00:00"
+ "at": "2026-12-27T14:30:52+00:00"
 }

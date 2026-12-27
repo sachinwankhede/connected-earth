@@ -1,6 +1,6 @@
 # Story drafts (Gemini, to read and approve)
 
-1412 accepted by the checks, 149 rejected. Nothing here is in a place file yet. Read one page at a time:
+1415 accepted by the checks, 153 rejected. Nothing here is in a place file yet. Read one page at a time:
 
 - [REVIEW-01.md](REVIEW-01.md): Chilkat State Park to Cheaha State Park
 - [REVIEW-02.md](REVIEW-02.md): Chewacla State Park to Shell Mound Park
@@ -87,14 +87,14 @@
 - [REVIEW-83.md](REVIEW-83.md): Wyalusing State Park to Little Beaver State Park
 - [REVIEW-84.md](REVIEW-84.md): Lost River State Park to Guernsey Reservoir State Park
 - [REVIEW-85.md](REVIEW-85.md): Hawk Springs State Recreation Area to Hohe Tauern National Park
-- [REVIEW-86.md](REVIEW-86.md): Awash National Park to Chiquibul National Park
-- [REVIEW-87.md](REVIEW-87.md): Parco Nazionale del Cilento, Vallo di Diano e Alburni to Soomaa National Park
-- [REVIEW-88.md](REVIEW-88.md): Hlane Royal National Park to Hwange National Park
-- [REVIEW-89.md](REVIEW-89.md): Hyrcanian Forests to Nam Et-Phou Louey National Protected Area
-- [REVIEW-90.md](REVIEW-90.md): Gauja National Park to Hukaung Valley Tiger Reserve
-- [REVIEW-91.md](REVIEW-91.md): Nanda Devi National Park to Rila National Park
-- [REVIEW-92.md](REVIEW-92.md): Nyungwe Forest National Park to Syrian Steppe and Palmyra
-- [REVIEW-93.md](REVIEW-93.md): Yushan National Park to Okefenokee National Wildlife Refuge
-- [REVIEW-94.md](REVIEW-94.md): Loess Hills to Espiritu Santo Highland Forest
-- [REVIEW-95.md](REVIEW-95.md): South Luangwa National Park to Greater Yellowstone
-- [REVIEW-rejected.md](REVIEW-rejected.md): 149 drafts the checks refused
+- [REVIEW-86.md](REVIEW-86.md): Awash National Park to Central Suriname Nature Reserve
+- [REVIEW-87.md](REVIEW-87.md): Cerro Corá National Park to Monte Alén National Park
+- [REVIEW-88.md](REVIEW-88.md): Dahlak Archipelago to Pic Macaya National Park
+- [REVIEW-89.md](REVIEW-89.md): Río Plátano Biosphere Reserve to Issyk-Kul Biosphere Reserve
+- [REVIEW-90.md](REVIEW-90.md): Lake Baikal to Mount Harriet National Park
+- [REVIEW-91.md](REVIEW-91.md): Hukaung Valley Tiger Reserve to Al Reem Biosphere Reserve
+- [REVIEW-92.md](REVIEW-92.md): Rila National Park to Sundarbans
+- [REVIEW-93.md](REVIEW-93.md): Central Suriname Nature Reserve to Connecticut River Estuary
+- [REVIEW-94.md](REVIEW-94.md): Rock Creek Park to Green Mountain National Forest
+- [REVIEW-95.md](REVIEW-95.md): Nuratau-Kyzylkum Biosphere Reserve to Greater Yellowstone
+- [REVIEW-rejected.md](REVIEW-rejected.md): 153 drafts the checks refused

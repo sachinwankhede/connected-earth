@@ -1,0 +1,23 @@
+{
+ "story": "The Zapatera Archipelago is located in Lake Nicaragua, Nicaragua. It consists of Zapatera Island, Isla el Muerto, and several other islets. The Zapatera Archipelago National Park is located there.",
+ "matters": "",
+ "article": "Zapatera Archipelago",
+ "id": "xzapateraarchipel",
+ "name": "Zapatera Archipelago",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 1372,
+  "candidatesTokenCount": 55,
+  "totalTokenCount": 1427,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1372
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-27T14:33:10+00:00",
+ "rejected": "story or matters is empty"
+}

@@ -1,0 +1,23 @@
+{
+ "story": "Hustai National Park is located in the Khustai Mountains of Tov Province in Mongolia and covers an area of 506 km2. The Tuul River runs through the park, which was declared a Specially Protected Area in 1993.",
+ "matters": "The park is notable for the reintroduction of the Takhi, which is the last species of wild horse, and for building up a sustainable wild population.",
+ "article": "Hustai National Park",
+ "id": "xkhustainnuruunat",
+ "name": "Hustai National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2657,
+  "candidatesTokenCount": 97,
+  "totalTokenCount": 2754,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2657
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-27T14:32:18+00:00",
+ "rejected": "names not in the research text: Tov"
+}

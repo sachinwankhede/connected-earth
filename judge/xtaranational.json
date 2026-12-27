@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Tara National Park is located on a mountain in western Serbia. Established in July 1981, it was enlarged in October 2015 to encompass 249.92 square kilometers. The area features deep gorges, karst caves, and dense forests.",
+ "matters": "Forests account for three quarters of the national park, making it the most forested area of Serbia. It shelters rare species such as the Serbian spruce, bears, and chamois.",
+ "id": "xtaranational",
+ "name": "Tara",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 6061,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 6106,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 6061
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-27T14:35:33+00:00"
+}

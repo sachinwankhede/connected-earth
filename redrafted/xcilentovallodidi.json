@@ -1,0 +1,22 @@
+{
+ "story": "Cilento, Vallo di Diano and Alburni National Park is an Italian national park in southern Italy founded in 1991. It includes much of the Cilento, the Vallo di Diano and the Monti Alburni, and its territory is one of the largest in Italy.",
+ "matters": "The park was officially instituted to protect the territory of Cilento from building speculation and mass tourism. In 1998 it became a World Heritage Site of UNESCO.",
+ "article": "Parco Nazionale del Cilento, Vallo di Diano e Alburni",
+ "id": "xcilentovallodidi",
+ "name": "Parco Nazionale del Cilento, Vallo di Diano e Alburni",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2745,
+  "candidatesTokenCount": 108,
+  "totalTokenCount": 2853,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2745
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-27T06:57:16+00:00"
+}

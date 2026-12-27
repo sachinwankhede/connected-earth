@@ -810,6 +810,12 @@ Story: Belovezhskaya Pushcha National Park is a national park within parts of th
 
 Why: It is the last primeval forest fragment of the European woodlands that once stretched across the European Plain. BirdLife International designated the park an Important Bird Area because it supports significant populations of storks, eagles, and other birds.
 
+## Coiba (`xcoiba`) - matters has 44 words (limit 40)
+
+Story: Coiba is the largest island in Central America, with an area of 494 km2 off the Pacific coast of the Panamanian province of Veraguas. Separated from continental Panama between 12,000 and 18,000 years ago, it is home to many endemic subspecies, including the Coiba Island howler monkey and the Coiba spinetail.
+
+Why: The island is one of the last places in Central America where the scarlet macaw can be found in large numbers in the wild. It harbours rare flora and fauna found only on the island, alongside tree species that have disappeared from the mainland.
+
 ## Kolkheti National Park (`xgeorgia`) - matters has 45 words (limit 40)
 
 Story: Kolkheti National Park is located in western Georgia on a coastal plain on the Black Sea. Established between 1998 and 1999, it covers an area of 28,940 hectares. It protects unique forests, wetlands, and a high number of threatened species.
@@ -822,6 +828,12 @@ Story: Jasmund National Park is located on the Jasmund peninsula, in the northea
 
 Why: The beech forest in the park was added to the UNESCO World Heritage List as an extension of the Primeval Beech Forests of Europe site because of its undisturbed nature and its testimony to the ecological history of Europe since the last Ice Age.
 
+## Hustai National Park (`xkhustainnuruunat`) - names not in the research text: Tov
+
+Story: Hustai National Park is located in the Khustai Mountains of Tov Province in Mongolia and covers an area of 506 km2. The Tuul River runs through the park, which was declared a Specially Protected Area in 1993.
+
+Why: The park is notable for the reintroduction of the Takhi, which is the last species of wild horse, and for building up a sustainable wild population.
+
 ## Lake Baikal (`xlakebaikal`) - story has 61 words (limit 60)
 
 Story: Lake Baikal is situated in southern Siberia, Russia, between Irkutsk Oblast and the Republic of Buryatia. At 25 to 30 million years old, it is the world's oldest lake and the deepest lake in the world, with a maximum depth of 1,642 metres. It is home to thousands of species of plants and animals, many of them endemic to the region.
@@ -833,6 +845,12 @@ Why: Lake Baikal contains 22 to 23 percent of the world's fresh surface water, m
 Story: Lake Malawi National Park is situated at the southern end of Lake Malawi in Malawi, Southeast Africa. Covering approximately 95 square kilometers, the park includes a headland, the foreshore, and several small rocky islands. It is home to diverse wildlife such as chacma baboons, leopards, hippopotamuses, and crocodiles.
 
 Why: Inscribed as a UNESCO World Heritage Site in 1984, the park is of global importance for biodiversity conservation due to its remarkable fish diversity. It shelters hundreds of endemic cichlid fish species that provide an outstanding example of evolution at work.
+
+## Matobo National Park (`xmatobonational`) - matters has 41 words (limit 40)
+
+Story: Matobo National Park is located in southern Zimbabwe and is the oldest national park in the country, established in 1926. It features smooth whaleback dwalas and broken kopjes formed over two billion years ago. The park is home to a wide diversity of fauna, including white rhinoceros, plains zebra, and leopards.
+
+Why: The park is located within the southern Africa bushveld ecoregion and contains the world's highest concentration of black eagles and densest population of leopards. Part of the park is set aside as a game park stocked with white and black rhinos.
 
 ## Mount Paektu (`xnkorea`) - story has 64 words (limit 60)
 
@@ -893,4 +911,10 @@ Why: The territory helps recharge the Kirkwood-Cohansey aquifer, which contains 
 Story: Zakouma National Park is a 3,000 km2 national park in southeastern Chad, straddling the border of Guera Region and Salamat Region. Declared in 1963, it is the nation's oldest national park. It supports large mammals and has been designated an Important Bird Area.
 
 Why: It is home to an estimated 60% of the global Kordofan giraffe population and provides vital habitat for African elephants and other wildlife within the Sudano-Sahelian vegetation zone.
+
+## Zapatera Archipelago (`xzapateraarchipel`) - story or matters is empty
+
+Story: The Zapatera Archipelago is located in Lake Nicaragua, Nicaragua. It consists of Zapatera Island, Isla el Muerto, and several other islets. The Zapatera Archipelago National Park is located there.
+
+Why: 
 

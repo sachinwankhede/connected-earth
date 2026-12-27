@@ -1,28 +1,28 @@
 {
  "verdict": "flag",
  "problems": [
-  "most of the 850 bird species identified in Costa Rica can be found within its borders"
+  "most of the 850 species identified in Costa Rica can be found within its borders"
  ],
- "reason": "The source text states that most of the 850 species identified in Costa Rica can be found within the park, but this is a factual error as it is impossible for a single park to contain the majority of a country's entire bird population.",
+ "reason": "The source text states that most of the 850 species identified in Costa Rica can be found within the park, but this is a factual error in the source text itself as it is biologically impossible for a single park to contain the majority of the country's total bird diversity.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Arenal Volcano National Park is a Costa Rican national park in the central part of the country. It encompasses the Arenal Volcano, the most active in the country, and a second volcano named Chato. The park protects eight of Costa Rica's 12 life zones.",
- "matters": "The park is popular with birders because most of the 850 bird species identified in Costa Rica can be found within its borders, including the endangered resplendent quetzal.",
+ "story": "Arenal Volcano National Park is a Costa Rican national park in the central part of the country. It encompasses the Arenal Volcano, the most active in the country. The park protects eight of Costa Rica's 12 life zones and 16 protected reserves.",
+ "matters": "The park is popular with birders because most of the 850 species identified in Costa Rica can be found within its borders, including the endangered resplendent quetzal.",
  "id": "xarenalvolcanonat",
  "name": "Arenal Volcano National Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 1865,
-  "candidatesTokenCount": 102,
-  "totalTokenCount": 1967,
+  "promptTokenCount": 1862,
+  "candidatesTokenCount": 106,
+  "totalTokenCount": 1968,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 1865
+    "tokenCount": 1862
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-27T07:01:47+00:00",
- "rejected": "most of the 850 bird species identified in Costa Rica can be found within its borders"
+ "at": "2026-12-27T14:33:27+00:00",
+ "rejected": "most of the 850 species identified in Costa Rica can be found within its borders"
 }

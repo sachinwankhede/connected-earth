@@ -1,5 +1,17 @@
 # REVIEW-89.md
 
+## Río Plátano Biosphere Reserve (`xhonduras`)
+
+**Story** (46 words): The Río Plátano Biosphere Reserve covers 5,250 square kilometers of the Gracias a Dios department region on the Caribbean coast of Honduras. Most of the reserve runs along the Río Plátano. It encompasses both mountainous and lowland tropical rainforest, full of diverse wildlife and plant life.
+
+**Why it matters** (36 words): The reserve is part of the Mesoamerican Biological Corridor that stretches from Mexico southward through Central America. It has some of the largest remnants of tropical forest in Central America and a number of endangered species.
+
+## Hwange National Park (`xhwangenational`)
+
+**Story** (46 words): Hwange National Park is the largest protected area in Zimbabwe, covering about 14,600 km2 in the northwest of the country. Founded in 1928, it hosts over 100 mammal and 400 bird species. The park is home to a large population of African bush elephants and lions.
+
+**Why it matters** (34 words): The park's population of the African wild dog is thought to be one of the larger surviving groups in Africa today. It is also considered a Lion Conservation Unit together with the Okavango Delta.
+
 ## Hyrcanian Forests (`xiran`)
 
 **Story** (44 words): The Hyrcanian forests cover about 55,000 square kilometres near the shores of the Caspian Sea in Iran and Azerbaijan. Designated a UNESCO World Heritage Site in 2019, these lush lowland and montane forests are home to animals like the Persian leopard and brown bear.
@@ -77,16 +89,4 @@
 **Story** (43 words): Issyk-Kul Biosphere Reserve is located in eastern Kyrgyzstan and features Issyk-Kul Lake, an endorheic saline lake in the western Tian Shan mountains. Established in 1948 and covering the Issyk-Kul Region, the lake is fed by about 118 rivers, hot springs, and snow melt.
 
 **Why it matters** (33 words): The lake is a Ramsar site of globally significant biodiversity that supports large numbers of wintering waterfowl and endemic fish species, while forming part of the biosphere reserve established in the year 2000.
-
-## Lake Baikal (`xlakebaikal`)
-
-**Story** (43 words): Lake Baikal is a rift lake and the world's deepest lake in southern Siberia, Russia. At 25 to 30 million years old, it is the world's oldest lake. It is home to thousands of species of plants and animals, many of them endemic.
-
-**Why it matters** (30 words): It contains 22 to 23 percent of the world's fresh surface water and is the world's largest freshwater lake by volume. UNESCO declared Baikal a World Heritage Site in 1996.
-
-## Nam Et-Phou Louey National Protected Area (`xlaos`)
-
-**Story** (34 words): Nam Et-Phou Louey National Park is a protected area in northern Laos, covering 4,107.1 km2 across Houaphan, Luang Prabang, and Xieng Khouang. It consists mainly of mountains and hills with a tropical monsoon climate.
-
-**Why it matters** (25 words): The area has a high level of biodiversity, sheltering endangered species such as the dhole and the sambar deer within its forests and river habitats.
 

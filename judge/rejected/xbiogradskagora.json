@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text claims the park is recognized as an Important Plant Area, an Important Fungus Area, and an Important Bird Area by UNESCO."
+ ],
+ "reason": "The source text states the park is recognized as an Important Plant Area, an Important Fungus Area, and an Important Bird Area, but it does not attribute these specific designations to UNESCO; UNESCO is mentioned in the context of the Man and the Biosphere Programme.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Biogradska Gora is a national park located in Montenegro within the mountainous region of Bjelasica. It covers 54 km² and features mountain ridges, glacial lakes, and a virgin forest with trees over five hundred years old. Animals such as the brown bear, Eurasian otter, red deer, and roe deer live here.",
+ "matters": "The national park contains one of the last European virgin forests and is recognized as an Important Plant Area, an Important Fungus Area, and an Important Bird Area by UNESCO.",
+ "id": "xbiogradskagora",
+ "name": "Biogradska Gora",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 3506,
+  "candidatesTokenCount": 109,
+  "totalTokenCount": 3615,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 3506
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-27T14:33:43+00:00",
+ "rejected": "The text claims the park is recognized as an Important Plant Area, an Important Fungus Area, and an Important Bird Area by UNESCO."
+}

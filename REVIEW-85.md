@@ -74,9 +74,9 @@
 
 ## Arenal Volcano National Park (`xarenalvolcanonat`)
 
-**Story** (44 words): Arenal Volcano National Park is a Costa Rican national park in the central part of the country. It encompasses the Arenal Volcano, the most active in the country, and a second volcano named Chato. The park protects eight of Costa Rica's 12 life zones.
+**Story** (42 words): Arenal Volcano National Park is a Costa Rican national park in the central part of the country. It encompasses the Arenal Volcano, the most active in the country. The park protects eight of Costa Rica's 12 life zones and 16 protected reserves.
 
-**Why it matters** (28 words): The park is popular with birders because most of the 850 bird species identified in Costa Rica can be found within its borders, including the endangered resplendent quetzal.
+**Why it matters** (27 words): The park is popular with birders because most of the 850 species identified in Costa Rica can be found within its borders, including the endangered resplendent quetzal.
 
 ## Khosrov Forest State Reserve (`xarmenia`)
 

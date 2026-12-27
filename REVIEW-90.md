@@ -1,5 +1,17 @@
 # REVIEW-90.md
 
+## Lake Baikal (`xlakebaikal`)
+
+**Story** (43 words): Lake Baikal is a rift lake and the world's deepest lake in southern Siberia, Russia. At 25 to 30 million years old, it is the world's oldest lake. It is home to thousands of species of plants and animals, many of them endemic.
+
+**Why it matters** (30 words): It contains 22 to 23 percent of the world's fresh surface water and is the world's largest freshwater lake by volume. UNESCO declared Baikal a World Heritage Site in 1996.
+
+## Nam Et-Phou Louey National Protected Area (`xlaos`)
+
+**Story** (34 words): Nam Et-Phou Louey National Park is a protected area in northern Laos, covering 4,107.1 km2 across Houaphan, Luang Prabang, and Xieng Khouang. It consists mainly of mountains and hills with a tropical monsoon climate.
+
+**Why it matters** (25 words): The area has a high level of biodiversity, sheltering endangered species such as the dhole and the sambar deer within its forests and river habitats.
+
 ## Gauja National Park (`xlatvia`)
 
 **Story** (42 words): Gauja National Park in Latvia is the largest national park in the country, covering 917.86 km2 along the valley of the Gauja River. Forests cover about 47 percent of the territory, which features high biological diversity, rock outcrops, springs, and varied terrain.
@@ -60,12 +72,6 @@
 
 **Why it matters** (34 words): The park is a biosphere reserve and a UNESCO World Heritage Site known for its exceptional biodiversity, scenery, and variety of habitats. It hosts the only known population of pygmy hogs in the world.
 
-## Matobo National Park (`xmatobonational`)
-
-**Story** (50 words): Matobo National Park is located in southern Zimbabwe and is the oldest national park in the country, established in 1926. It features smooth whaleback dwalas and broken kopjes formed over 2 billion years ago. The park is home to white rhinos, leopards, and a wide diversity of flora and fauna.
-
-**Why it matters** (29 words): The park contains the highest concentration of black eagles worldwide and forms the core of the Matobo Hills, which were designated as a UNESCO World Heritage Site in 2003.
-
 ## Codru Nature Reserve (Codrii) (`xmoldova`)
 
 **Story** (40 words): Codru Nature Reserve is a scientific reserve located in Străşeni District, Moldova. Established in 1971, it encompasses 5,177 hectares of protected forest ecosystem. The reserve is situated in the central part of Moldova and includes the Condriȓa forest reserve area.
@@ -83,10 +89,4 @@
 **Story** (38 words): Mount Harriet National Park is a national park located in India. Established in 1969, the park covers about 4.62 km2. It is home to Andaman wild pigs, saltwater crocodiles, turtles, and robber crabs, and is a butterfly hotspot.
 
 **Why it matters** (21 words): The park shelters endangered Andaman wild pigs and features a likely extension to include the marine ecosystem on the eastern coast.
-
-## Hukaung Valley Tiger Reserve (`xmyanmar`)
-
-**Story** (33 words): Hukaung Valley Tiger Reserve is a protected area in northern Myanmar, covering 17,373.57 square kilometers in the Hukawng Valley. Established in 2004 and extended in 2010, it harbours evergreen and mixed deciduous forests.
-
-**Why it matters** (24 words): The valley is known as a habitat of tigers and the extremely rare leaf muntjac, also called the phet-gyi, dwarf deer or leaf deer.
 

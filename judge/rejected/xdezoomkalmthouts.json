@@ -1,28 +1,28 @@
 {
  "verdict": "flag",
  "problems": [
-  "The text states the park extends over 37.50 square kilometres, but the source indicates it was expanded by 2,000 hectares (20 square kilometres) a decade after its initial 4,000-hectare (40 square kilometres) establishment, making the current size approximately 60 square kilometres."
+  "The text states the park covers 37.50 square kilometres, but the source text indicates the park was expanded a decade after 2001 to a larger size."
  ],
- "reason": "The size mentioned in the text is outdated and contradicts the current size provided in the source text.",
+ "reason": "The size mentioned in the text is outdated according to the source text, which notes a significant expansion of the park area.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "De Zoom–Kalmthoutse Heide Cross-Border Park is located on the Belgian–Dutch border and extends over 37.50 square kilometres. Established in 2001, a very large part of the park is covered with heath.",
- "matters": "The area has been part of the Ramsar Convention for the Protection of Important Wetlands since 1986. The Flemish part was designated a bird sanctuary in 1988.",
+ "story": "De Zoom–Kalmthoutse Heide Cross-Border Park is located on the Belgian–Dutch border and covers 37.50 square kilometres. It was established in 2001 by combining nature reserves on both sides of the border, with a very large part of the park covered with heath.",
+ "matters": "The area has been part of the Ramsar Convention for the Protection of Important Wetlands since 1986. Additionally, the Flemish part was designated a bird sanctuary in 1988.",
  "id": "xdezoomkalmthouts",
  "name": "De Zoom–Kalmthoutse Heide Cross-Border Park",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 3261,
-  "candidatesTokenCount": 119,
-  "totalTokenCount": 3380,
+  "promptTokenCount": 3274,
+  "candidatesTokenCount": 91,
+  "totalTokenCount": 3365,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 3261
+    "tokenCount": 3274
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-27T07:03:22+00:00",
- "rejected": "The text states the park extends over 37.50 square kilometres, but the source indicates it was expanded by 2,000 hectares (20 square kilometres) a decade after its initial 4,000-hectare (40 square kilometres) establishment, making the current size approximately 60 square kilometres."
+ "at": "2026-12-27T14:35:02+00:00",
+ "rejected": "The text states the park covers 37.50 square kilometres, but the source text indicates the park was expanded a decade after 2001 to a larger size."
 }

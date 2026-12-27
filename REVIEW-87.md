@@ -1,16 +1,28 @@
 # REVIEW-87.md
 
+## Cerro Corá National Park (`xcerrocoranationa`)
+
+**Story** (27 words): Cerro Corá National Park is located in Paraguay in Amambay Department. Established on February 11, 1976, it covers 5,538 hectares as the largest protected area in Paraguay.
+
+**Why it matters** (25 words): The park is a major historical site and a nature reserve where the last battle of the Paraguayan War took place on March 1, 1870.
+
+## Chiquibul National Park (`xchiquibulnationa`)
+
+**Story** (30 words): Chiquibul National Park is Belize's largest national park, covering 1,073 km2 in Belize's Cayo District. It surrounds Caracol, a Mayan city, and includes Doyle's Delight, the highest mountain in Belize.
+
+**Why it matters** (21 words): The park incorporates portions of the Chiquibul Cave System, the longest known cave system in Central America, and has high biodiversity.
+
 ## Parco Nazionale del Cilento, Vallo di Diano e Alburni (`xcilentovallodidi`)
 
-**Story** (43 words): Cilento, Vallo di Diano and Alburni National Park is an Italian national park in southern Italy founded in 1991. It includes much of the Cilento, the Vallo di Diano and the Monti Alburni, and its territory is one of the largest in Italy.
+**Story** (41 words): Cilento, Vallo di Diano and Alburni National Park is an Italian national park in southern Italy founded in 1991. It is one of the largest in Italy and includes much of the Cilento, the Vallo di Diano and the Monti Alburni.
 
 **Why it matters** (27 words): The park was officially instituted to protect the territory of Cilento from building speculation and mass tourism. In 1998 it became a World Heritage Site of UNESCO.
 
 ## Côn Đảo National Park (`xcondaonational`)
 
-**Story** (33 words): Côn Đảo National Park is located on Côn Đảo Island in coastal southeastern Vietnam. The park includes a part of the island and the surrounding sea. It is characterized by a diverse ecosystem.
+**Story** (42 words): Côn Đảo National Park is located on Côn Đảo Island in coastal southeastern Vietnam. The park includes a part of the island and the surrounding sea. Many species of corals as well as sea turtles, dolphins, and endangered dugongs are found here.
 
-**Why it matters** (37 words): Many species of corals as well as sea turtles, dolphins, and endangered dugongs are found here. In 2006, a delegation of UNESCO Vietnam representatives concluded that the park is eligible to be a natural-cultural mixture World Heritage.
+**Why it matters** (34 words): The national park is characterized by a diverse ecosystem. In 2006, a delegation of UNESCO Vietnam representatives surveyed the area and concluded that the park is eligible to be a natural-cultural mixture World Heritage.
 
 ## Zapata Swamp (`xcuba`)
 
@@ -38,9 +50,9 @@
 
 ## De Zoom–Kalmthoutse Heide Cross-Border Park (`xdezoomkalmthouts`)
 
-**Story** (31 words): De Zoom–Kalmthoutse Heide Cross-Border Park is located on the Belgian–Dutch border and extends over 37.50 square kilometres. Established in 2001, a very large part of the park is covered with heath.
+**Story** (42 words): De Zoom–Kalmthoutse Heide Cross-Border Park is located on the Belgian–Dutch border and covers 37.50 square kilometres. It was established in 2001 by combining nature reserves on both sides of the border, with a very large part of the park covered with heath.
 
-**Why it matters** (27 words): The area has been part of the Ramsar Convention for the Protection of Important Wetlands since 1986. The Flemish part was designated a bird sanctuary in 1988.
+**Why it matters** (28 words): The area has been part of the Ramsar Convention for the Protection of Important Wetlands since 1986. Additionally, the Flemish part was designated a bird sanctuary in 1988.
 
 ## Lake Abbe (`xdjibouti`)
 
@@ -77,16 +89,4 @@
 **Story** (44 words): Monte Al&eacute;n National Park is located near the center of Equatorial Guinea and was established in 1990. Covering an area of 2,000 km2, it is the country's largest national park. The park features the goliath frog, which is the biggest frog in the world.
 
 **Why it matters** (19 words): The park supports significant populations of many bird species and includes 105 mammal species such as gorillas and chimpanzees.
-
-## Dahlak Archipelago (`xeritrea`)
-
-**Story** (41 words): The Dahlak Archipelago is an Eritrean island group located in the Red Sea, measuring around 643 square km. It consists of two larger and 124 smaller islands, with coral reefs, shoals, and mangroves supporting dolphins, dugongs, sharks, turtles, seabirds, and waders.
-
-**Why it matters** (32 words): The archipelago has been designated an Important Bird Area because it supports significant populations of spotted sandgrouse, white-eyed gulls, lesser crested terns, lesser kestrels, sooty falcons, greater hoopoe-larks, blackstarts, and cinereous buntings.
-
-## Soomaa National Park (`xestonia`)
-
-**Story** (36 words): Soomaa National Park is situated in south-western Estonia. Created in 1993, it protects 390 square kilometres of large raised bogs, floodplain grasslands, paludified forests, and meandering rivers. Steep-sloped raised bogs stand as islands during spring floods.
-
-**Why it matters** (36 words): The park is the largest intact peat bog system in Europe preserved as wilderness. It is a home and breeding area for several mammal species that are very rare or extinct in other parts of Europe.
 

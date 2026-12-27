@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The texts accurately reflect the information provided in the source text and are written in a tone appropriate for children.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Cerro Corá National Park is located in Paraguay in Amambay Department. Established on February 11, 1976, it covers 5,538 hectares as the largest protected area in Paraguay.",
+ "matters": "The park is a major historical site and a nature reserve where the last battle of the Paraguayan War took place on March 1, 1870.",
+ "id": "xcerrocoranationa",
+ "name": "Cerro Corá National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1418,
+  "candidatesTokenCount": 45,
+  "totalTokenCount": 1463,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1418
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-27T14:34:15+00:00"
+}

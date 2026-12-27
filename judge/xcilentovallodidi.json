@@ -1,25 +1,25 @@
 {
  "verdict": "ok",
  "problems": [],
- "reason": "The texts are accurate based on the source and written in a tone appropriate for children.",
+ "reason": "The texts are accurate, supported by the source, and written in a tone appropriate for children.",
  "writer_model": "gemini-3.5-flash-lite",
- "story": "Cilento, Vallo di Diano and Alburni National Park is an Italian national park in southern Italy founded in 1991. It includes much of the Cilento, the Vallo di Diano and the Monti Alburni, and its territory is one of the largest in Italy.",
+ "story": "Cilento, Vallo di Diano and Alburni National Park is an Italian national park in southern Italy founded in 1991. It is one of the largest in Italy and includes much of the Cilento, the Vallo di Diano and the Monti Alburni.",
  "matters": "The park was officially instituted to protect the territory of Cilento from building speculation and mass tourism. In 1998 it became a World Heritage Site of UNESCO.",
  "id": "xcilentovallodidi",
  "name": "Parco Nazionale del Cilento, Vallo di Diano e Alburni",
  "model": "gemini-3.1-flash-lite",
  "prompt": "judge-1",
  "tokens": {
-  "promptTokenCount": 2711,
-  "candidatesTokenCount": 33,
-  "totalTokenCount": 2744,
+  "promptTokenCount": 2708,
+  "candidatesTokenCount": 43,
+  "totalTokenCount": 2751,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
-    "tokenCount": 2711
+    "tokenCount": 2708
    }
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-27T07:02:51+00:00"
+ "at": "2026-12-27T14:34:30+00:00"
 }

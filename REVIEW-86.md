@@ -36,6 +36,12 @@
 
 **Why it matters** (34 words): The park is part of the WAP Complex, a large protected area in Benin, Burkina Faso and Niger. Since 2005, the protected area is considered a Lion Conservation Unit and a potential lion stronghold.
 
+## Biogradska Gora (`xbiogradskagora`)
+
+**Story** (51 words): Biogradska Gora is a national park located in Montenegro within the mountainous region of Bjelasica. It covers 54 km² and features mountain ridges, glacial lakes, and a virgin forest with trees over five hundred years old. Animals such as the brown bear, Eurasian otter, red deer, and roe deer live here.
+
+**Why it matters** (30 words): The national park contains one of the last European virgin forests and is recognized as an Important Plant Area, an Important Fungus Area, and an Important Bird Area by UNESCO.
+
 ## Sutjeska National Park (`xbosnia`)
 
 **Story** (51 words): Sutjeska National Park is located in Bosnia and Herzegovina and was established in 1962 as the country's oldest national park. It covers an area of about 17,500 hectares and includes the high peak of Maglić as well as Perućica, which is one of the last two remaining primeval forests in Europe.
@@ -44,9 +50,9 @@
 
 ## Bromo Tengger Semeru National Park (`xbromotenggerseme`)
 
-**Story** (44 words): Bromo Tengger Semeru National Park is located in East Java, Indonesia, and covers a total area of 5,250 hectares. It is the only conservation area in Indonesia that has a sand sea. The massif contains Mount Semeru, which is the highest mountain in Java.
+**Story** (40 words): Bromo Tengger Semeru National Park is located in East Java, Indonesia. The Tengger Sand Sea has been protected since 1919, and the national park was declared in 1982. It features the Tengger caldera, Mount Semeru, four lakes, and fifty rivers.
 
-**Why it matters** (37 words): The Tengger Sand Sea has been protected since 1919. Endangered flora are protected in this park, which also shelters species such as the besra, green peafowl, Javan rusa, Sumatran dhole, crab-eating macaque, marbled cat, and Javan leopard.
+**Why it matters** (28 words): The park protects endangered flora such as Javanese edelweiss and about two hundred species of endemic orchids, along with protected animals including the Javan leopard and green peafowl.
 
 ## Ulu Temburong National Park (`xbrunei`)
 
@@ -83,10 +89,4 @@
 **Story** (48 words): The Central Suriname Nature Reserve is a conservation unit in Suriname created in 1998 from three existing nature reserves. It contains 16,000 square kilometres of tropical rainforest, including granite domes and the highest mountain in Suriname. Over 5,000 different plants have been identified, alongside large mammals and birds.
 
 **Why it matters** (24 words): It preserves a pristine tropical rainforest ecosystem in the Guianan moist forests ecoregion. The reserve was designated a UNESCO World Heritage Site in 2000.
-
-## Chiquibul National Park (`xchiquibulnationa`)
-
-**Story** (30 words): Chiquibul National Park is Belize's largest national park, covering 1,073 km2 in Belize's Cayo District. It surrounds Caracol, a Mayan city, and includes Doyle's Delight, the highest mountain in Belize.
-
-**Why it matters** (21 words): The park incorporates portions of the Chiquibul Cave System, the longest known cave system in Central America, and has high biodiversity.
 
