@@ -1,5 +1,5 @@
 {
- "story": "Stora Sjöfallet National Park covers 1,278 km2 in Norrbotten County in northern Sweden and is the third-largest in Sweden. The area was declared a national park in 1909 and surrounds the Akkajaure reservoir. Reindeer, moose, red fox, ermine, and rabbit are mammals that one can catch sight of.",
+ "story": "Stora Sjöfallet National Park is a national park in Norrbotten County in northern Sweden, covering 1,278 km2. It was declared a national park in 1909 and surrounds the Akkajaure reservoir, featuring mountains and diverse vegetation.",
  "matters": "The national park is part of the Laponian area, which is a UNESCO World Heritage Site, and is also a part of Natura 2000, a network for protected areas in the European Union.",
  "article": "Stora Sjöfallet National Park",
  "id": "xstorasjfalletnat",
@@ -8,8 +8,8 @@
  "prompt": "stories-4",
  "tokens": {
   "promptTokenCount": 4156,
-  "candidatesTokenCount": 137,
-  "totalTokenCount": 4293,
+  "candidatesTokenCount": 117,
+  "totalTokenCount": 4273,
   "promptTokensDetails": [
    {
     "modality": "TEXT",
@@ -18,5 +18,5 @@
   ],
   "serviceTier": "standard"
  },
- "at": "2026-12-27T14:32:36+00:00"
+ "at": "2026-12-27T19:20:37+00:00"
 }

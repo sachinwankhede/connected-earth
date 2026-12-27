@@ -38,9 +38,9 @@
 
 ## Biogradska Gora (`xbiogradskagora`)
 
-**Story** (51 words): Biogradska Gora is a national park located in Montenegro within the mountainous region of Bjelasica. It covers 54 km² and features mountain ridges, glacial lakes, and a virgin forest with trees over five hundred years old. Animals such as the brown bear, Eurasian otter, red deer, and roe deer live here.
+**Story** (44 words): Biogradska Gora is a national park located in the mountainous region of Bjelasica in the central part of Montenegro. The national park is 54 km2 in area and features mountain ridges, glacial lakes, and a virgin forest with trees over five hundred years old.
 
-**Why it matters** (30 words): The national park contains one of the last European virgin forests and is recognized as an Important Plant Area, an Important Fungus Area, and an Important Bird Area by UNESCO.
+**Why it matters** (36 words): This national park contains a great diversity of flora and fauna, including one of the last European virgin forests. UNESCO recognizes it as an Important Plant Area, an Important Fungus Area, and an Important Bird Area.
 
 ## Sutjeska National Park (`xbosnia`)
 

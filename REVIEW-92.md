@@ -80,7 +80,7 @@
 
 ## Stora Sjöfallet National Park (`xstorasjfalletnat`)
 
-**Story** (48 words): Stora Sjöfallet National Park covers 1,278 km2 in Norrbotten County in northern Sweden and is the third-largest in Sweden. The area was declared a national park in 1909 and surrounds the Akkajaure reservoir. Reindeer, moose, red fox, ermine, and rabbit are mammals that one can catch sight of.
+**Story** (35 words): Stora Sjöfallet National Park is a national park in Norrbotten County in northern Sweden, covering 1,278 km2. It was declared a national park in 1909 and surrounds the Akkajaure reservoir, featuring mountains and diverse vegetation.
 
 **Why it matters** (33 words): The national park is part of the Laponian area, which is a UNESCO World Heritage Site, and is also a part of Natura 2000, a network for protected areas in the European Union.
 

@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1319 passed, 98 flagged. Read only these; the judge flags or passes and never edits.
+1321 passed, 96 flagged. Read only these; the judge flags or passes and never edits.
 
 ## De Gray State Park (`ardegray`)
 
@@ -782,16 +782,6 @@ Story: Arenal Volcano National Park is a Costa Rican national park in the centra
 
 Why: The park is popular with birders because most of the 850 species identified in Costa Rica can be found within its borders, including the endangered resplendent quetzal.
 
-## Biogradska Gora (`xbiogradskagora`)
-
-Problems: The text claims the park is recognized as an Important Plant Area, an Important Fungus Area, and an Important Bird Area by UNESCO.
-
-Judge: The source text states the park is recognized as an Important Plant Area, an Important Fungus Area, and an Important Bird Area, but it does not attribute these specific designations to UNESCO; UNESCO is mentioned in the context of the Man and the Biosphere Programme. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Biogradska Gora is a national park located in Montenegro within the mountainous region of Bjelasica. It covers 54 km² and features mountain ridges, glacial lakes, and a virgin forest with trees over five hundred years old. Animals such as the brown bear, Eurasian otter, red deer, and roe deer live here.
-
-Why: The national park contains one of the last European virgin forests and is recognized as an Important Plant Area, an Important Fungus Area, and an Important Bird Area by UNESCO.
-
 ## Côn Đảo National Park (`xcondaonational`)
 
 Problems: The text states the park is in Ho Chi Minh City, but the source text does not support this location.
@@ -961,16 +951,6 @@ Judge: The source text clarifies that the Korean Demilitarized Zone is a border 
 Story: The Korean Demilitarized Zone is a strip of land running across the Korean Peninsula in South Korea. It is 250 kilometers long and about 4 kilometers wide. It serves as a border barrier that divides the peninsula roughly in half.
 
 Why: A population of the long-tailed goral exists in the Korean Demilitarized Zone. The long-tailed goral is classified as endangered in South Korea.
-
-## Stora Sjöfallet National Park (`xstorasjfalletnat`)
-
-Problems: The text lists 'rabbit' as a mammal one can catch sight of, but the source text does not mention rabbits.
-
-Judge: The claim about rabbits is not supported by the provided source text, which lists mountain hare instead. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Stora Sjöfallet National Park covers 1,278 km2 in Norrbotten County in northern Sweden and is the third-largest in Sweden. The area was declared a national park in 1909 and surrounds the Akkajaure reservoir. Reindeer, moose, red fox, ermine, and rabbit are mammals that one can catch sight of.
-
-Why: The national park is part of the Laponian area, which is a UNESCO World Heritage Site, and is also a part of Natura 2000, a network for protected areas in the European Union.
 
 ## Kaçkar Mountains National Park (`xturkey`)
 
