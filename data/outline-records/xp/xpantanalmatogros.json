@@ -1,0 +1,13 @@
+{
+ "built": "2026-12-27T02:51:02.349879+00:00",
+ "checkedAt": "2026-12-27T02:51:02.349879+00:00",
+ "inputs": {
+  "lat": -17.65,
+  "lon": -57.4333,
+  "name": "Pantanal Matogrossense National Park"
+ },
+ "licence": "ODbL 1.0",
+ "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=10721586",
+ "source": "osm"
+}

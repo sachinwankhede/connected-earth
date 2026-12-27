@@ -1,0 +1,13 @@
+{
+ "built": "2026-12-27T02:13:59.912691+00:00",
+ "checkedAt": "2026-12-27T02:13:59.912691+00:00",
+ "inputs": {
+  "lat": -8.0252,
+  "lon": 112.9607,
+  "name": "Bromo Tengger Semeru National Park"
+ },
+ "licence": "ODbL 1.0",
+ "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=7731898",
+ "source": "osm"
+}
