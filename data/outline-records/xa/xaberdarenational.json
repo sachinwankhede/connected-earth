@@ -1,0 +1,13 @@
+{
+ "built": "2026-12-27T01:54:26.665759+00:00",
+ "checkedAt": "2026-12-27T01:54:26.665759+00:00",
+ "inputs": {
+  "lat": -0.38,
+  "lon": 36.6992,
+  "name": "Aberdare National Park"
+ },
+ "licence": "ODbL 1.0",
+ "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=21112393",
+ "source": "osm"
+}
