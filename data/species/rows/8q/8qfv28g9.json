@@ -1,0 +1,48 @@
+{
+ "about": "Ascotis selenaria, the giant looper, is a moth of the family Geometridae. The species was first described by Michael Denis and Ignaz Schiffermüller in 1775.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1294866827,
+  "title": "Ascotis selenaria"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Ascotis selenaria",
+ "name": "Ascotis selenaria",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "8qfv28g9",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Geometridae",
+  "gname": "Ascotis selenaria (Denis & Schiffermüller) , 1775",
+  "key": 1980521,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "order-default"
+ },
+ "wiki": "Ascotis selenaria"
+}
