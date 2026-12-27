@@ -72,6 +72,16 @@ class Job(unittest.TestCase):
         self.assertEqual({k: v['result'] for k, v in rec['steps'].items()}, {'identity': 'found', 'picture': 'missing', 'taxonomy': 'missing', 'summary': 'found', 'trophic': 'found', 'conservation': 'found'})
         self.assertIn('gbif: refused', rec['steps']['picture']['detail'])   # the ledger says which source refused and why: the priority list for the next source
 
+    def test_a_source_that_could_not_be_asked_is_not_recorded_as_no_picture(self):   # #2421
+        class Limited(Fake):
+            def picture(self, unit, kind): return None, ['wikipedia: no usable picture', 'openverse: ' + A.NOT_SEARCHED + 'rate limit']
+        d = tree(); res, _ = A.run([TAXON], Limited(), d, dry=False, now=DAY, log=lambda *a: None)
+        self.assertEqual((res[0]['status'], res[0]['reason']), ('refused', 'picture not searched'))
+        self.assertEqual(files(d), [])
+        d = tree(); res, _ = A.run([TAXON], Limited(taxonomy=1), d, dry=False, now=DAY, log=lambda *a: None)   # another step really failed: that one is recorded
+        self.assertEqual(res[0]['reason'], 'taxonomy')
+        self.assertNotIn('retry', cl.Ledger('species', d).get('Eastern coyote')['steps']['picture'])
+
     def test_a_pilot_species_is_added_without_a_picture_and_marked_pilot(self):   # owner 12 Dec (#1443)
         d = tree(); f = Fake(picture=1)
         res, _ = A.run([dict(TAXON, pilot=True)], f, d, dry=False, now=DAY, log=lambda *a: None)
@@ -185,7 +195,7 @@ class RealSourcesWithFakes(unittest.TestCase):
     def test_nothing_found_returns_none_with_every_source_in_the_trail(self):
         miss = lambda todo: [(todo[0], Res('retry', why='the batch request failed'))]
         got, trail = self.make([('wikipedia', miss, lambda w, u: True, None), ('openverse', miss, lambda w, u: False, None)]).picture({'sid': 'a', 'title': 'A'}, 'taxon')
-        self.assertEqual((got, trail), (None, ['wikipedia: the batch request failed', 'openverse: not for this kind']))
+        self.assertEqual((got, trail), (None, ['wikipedia: ' + A.NOT_SEARCHED + 'the batch request failed', 'openverse: not for this kind']))
 
     def test_a_source_that_stops_raises_stopped(self):
         def boom(todo): raise RuntimeError('too many throttles')

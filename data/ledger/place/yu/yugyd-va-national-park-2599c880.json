@@ -1,0 +1,47 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-26",
+  "reason": "place",
+  "steps": {
+   "article": {
+    "detail": "Yugyd Va National Park",
+    "result": "found"
+   },
+   "id": {
+    "detail": "xyugydvanational",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "outline": {
+    "detail": "Yugyd Va National Park, 1 rings (osm)",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "Public domain | xndr",
+    "result": "found"
+   },
+   "place": {
+    "detail": "species count 1 outside 2-34 (build/validate.py)",
+    "result": "missing"
+   },
+   "species": {
+    "detail": "5 nodes have a row; left out (no row, add with data-addspecies): Chrysanthemum zawadzkii, Thymus talijevii, Valeriana wolgensis",
+    "result": "found"
+   },
+   "story": {
+    "detail": "story by gemini-3.5-flash-lite, passed by gemini-3.1-flash-lite | story: Yugyd Va National Park is located in Russia on the western slopes of the Polar Urals and Northern Ural. Created by the Russian Government on April 23, 1994, it is Europe's largest national park. More than half of the park is covered with the taiga boreal forest. | why: In 1995, the forest area including Yugyd Va National Park and the nearby Pechora-Ilych Nature Reserve were recognized by UNESCO as a World Heritage Site, Virgin Komi Forests.",
+    "result": "found"
+   },
+   "web": {
+    "detail": "8 nodes built",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-27"
+ },
+ "key": "Yugyd Va National Park"
+}

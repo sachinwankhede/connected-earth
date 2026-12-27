@@ -1,0 +1,13 @@
+{
+ "built": "2026-12-27T03:02:30.664202+00:00",
+ "checkedAt": "2026-12-27T03:02:30.664202+00:00",
+ "inputs": {
+  "lat": 49.1803,
+  "lon": 19.9194,
+  "name": "Tatra National Park, Slovakia"
+ },
+ "licence": "ODbL 1.0",
+ "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=6757027",
+ "source": "osm"
+}

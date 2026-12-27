@@ -421,14 +421,19 @@ def species_overlap(ecos):
 TIES_N, TIES_NAMED = 16, 5   # places kept per place; the first TIES_NAMED also carry up to 3 species names (the map card lists 5, the arcs use up to 8 of those inside the view)
 
 
+def tie_key(e):
+    """The ties file of a place: a local place's region file; every other place by continent ('world-africa'), because one file for them all passed its size limit as parks were added."""
+    return region_key(e) if e.get('level') == 'local' else 'world-' + slug(geoids.continent_name(e['conts'][0]))
+
+
 def split_ties(light, ties):
-    """{file name: {place id: [[other id, species in common, [first 3 names]] x5, then other ids]}}: one file per region, the grouping of the region place files (world, a US state, another continent).
+    """{file name: {place id: [[other id, species in common, [first 3 names]] x5, then other ids]}}: one file per region (a US state, a continent, or for places that are not local, 'world-' and the continent).
     A tap on a place asks for the file of its region once. Only the first TIES_NAMED entries carry the count and names; the others are the bare id, in order."""
     files = {}
     for e in light:
         t = ties.get(e['id'])
         if not t: continue
-        k = region_key(e) if e.get('level') == 'local' else 'world'
+        k = tie_key(e)
         files.setdefault('%s.json' % k, {})[e['id']] = [[b, len(names), names[:3]] if i < TIES_NAMED else b for i, (b, names) in enumerate(t[:TIES_N])]
     return dict(sorted(files.items()))
 
