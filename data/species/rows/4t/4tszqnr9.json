@@ -1,0 +1,49 @@
+{
+ "about": "Musanga cecropioides, the African corkwood tree or umbrella tree, is found in tropical Africa from Sierra Leone south to Angola and east to Uganda. It is typical in secondary forests.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1385890918,
+  "title": "Musanga cecropioides"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q773545"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Musanga cecropioides",
+ "name": "Musanga cecropioides",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "4tszqnr9",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Urticaceae",
+  "gname": "Musanga cecropioides R.Br. ex Tedlie",
+  "key": 5643189,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Musanga cecropioides"
+}

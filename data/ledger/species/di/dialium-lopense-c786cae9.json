@@ -1,0 +1,39 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-26",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "name": {
+    "detail": "Dialium lopense",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: item has no usable P18; gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "Dialium lopense is a species of legume in the family Fabaceae. It is endemic to ",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Dialium lopense Breteler",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (a plant)",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-27"
+ },
+ "key": "Dialium lopense"
+}
