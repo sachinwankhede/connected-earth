@@ -198,7 +198,7 @@ class RefusedMove(unittest.TestCase):
         class W:
             def update(self, pid, changes, dry=False, area=None): return {'status': 'refused' if changes.get('stage') == 'main' else 'updated'}
         r, ch, area = T.write_move(W(), 'x', {'stage': 'pilot'}, {'nodes': [1], 'stage': 'main'}, {'nodes': [1]}, {'a': 'b'})
-        self.assertEqual((r['status'], ch, area), ('updated', {'nodes': [1]}, 'search'))
+        self.assertEqual((r['status'], ch, area), ('updated', {'nodes': [1]}, {'a': 'b'}))   # the new species keep their records (#2432)
 
 class AreaRadius(unittest.TestCase):
     def test_radius_from_area(self):
@@ -281,6 +281,28 @@ class DatedWhenRead(unittest.TestCase):   # #1544: a full regenerate dates GBIF 
 
     def test_a_read_with_a_failed_request_dates_nothing(self):
         r = self._run(True); self.assertEqual(r['status'], 'unchanged', r)
+
+class NewSpeciesNeedARecord(unittest.TestCase):   # #2432: the bare word `search` fails the data check, so no species is written with it
+    def _run(self, got):
+        written = []
+        class W:
+            places = {'p': {'id': 'p', 'name': 'P', 'lat': 0, 'lon': 0, 'nodes': [{'id': 'oak', 'sp': 'o'}], 'raw': [], 'ev': {}}}
+            def update(self, pid, changes, dry=False, area=None): written.append((changes, area)); return {'status': 'updated'}
+        merged = (W.places['p']['nodes'] + [{'id': 'fox', 'sp': 'f'}, {'id': 'owl', 'sp': 'w'}], [['oak', 'fox'], ['oak', 'owl']], {}, ['fox', 'owl'])
+        with mock.patch.object(T, 'where', return_value=({}, True)), mock.patch('places.Places', return_value=W()), mock.patch.object(T, 'restore_held', return_value=[]), mock.patch.object(T, 'merge', return_value=merged), mock.patch.object(T, 'missing', return_value=[]), \
+             mock.patch.object(T, 'usable', return_value=[]), mock.patch.object(T, 'cd_links', return_value=([], {})), mock.patch.object(T, 'own_links', return_value=([], {})), mock.patch('species.table', return_value={}), mock.patch('species.name_key', return_value=''), \
+             mock.patch('place_inputs.species_of', side_effect=lambda pl, tab: [n['sp'] for n in pl['nodes']]), mock.patch.object(T, '_sp_rows', return_value={}), mock.patch.object(T, 'promote', side_effect=lambda w, p, ch: ch):
+            out = T.run('/nonexistent', ['p'], build=lambda *a, **k: ({'nodes': []}, None), evidence=lambda *a, **k: ({x: got[x] for x in got if x in [n['sp'] for n in a[0]['nodes']]} if k.get('have') == {'o'} else {}, []), cd_pairs={}, eats=lambda n: [])
+        return out[0], written
+
+    def test_only_the_species_with_a_record_is_written(self):
+        r, written = self._run({'f': 'gbif:1:outline:5'})
+        self.assertEqual((r['added'], r['no_record']), (['fox'], ['owl']))
+        self.assertEqual(([n['id'] for n in written[-1][0]['nodes']], written[-1][1]), (['oak', 'fox'], {'f': 'gbif:1:outline:5'}))
+
+    def test_none_with_a_record_writes_nothing(self):
+        r, written = self._run({})
+        self.assertEqual((r['status'], r['no_record'], written), ('unchanged', ['fox', 'owl'], []))
 
 class Evidence(unittest.TestCase):
     def test_gbif_evidence_records_an_occurrence_and_lists_species_without_one(self):   # #1456
