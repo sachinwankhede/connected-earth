@@ -1,0 +1,49 @@
+{
+ "about": "Searsia dentata, the nana-berry (English), or nanabessie (Afrikaans), is a medium-sized, deciduous tree, reaching a height of about 5 metres and a spread of 4 metres, and with a tendency to scramble…",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1327145649,
+  "title": "Searsia dentata"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q18077965"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Searsia dentata",
+ "name": "Searsia dentata",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "fn3f27tc",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Anacardiaceae",
+  "gname": "Searsia dentata (Thunb.) F.A.Barkley",
+  "key": 5544380,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Sapindales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Searsia dentata"
+}

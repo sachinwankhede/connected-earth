@@ -1,0 +1,49 @@
+{
+ "about": "Vachellia sieberiana, until recently known as Acacia sieberiana, is a tree native to southern Africa and introduced into Pakistan. It is used in many areas for various purposes.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1363005601,
+  "title": "Vachellia sieberiana"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q43375469"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Vachellia sieberiana",
+ "name": "Vachellia sieberiana",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "qqbr62f4",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Fabaceae",
+  "gname": "Vachellia sieberiana (DC.) Kyal. & Boatwr.",
+  "key": 7564113,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Vachellia sieberiana"
+}

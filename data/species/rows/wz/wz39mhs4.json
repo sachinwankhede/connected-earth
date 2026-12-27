@@ -1,0 +1,49 @@
+{
+ "about": "Vachellia drepanolobium, more commonly known as Acacia drepanolobium or whistling thorn, is a swollen-thorn acacia native to East Africa. The whistling thorn grows up to 6 meters tall.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1374246326,
+  "title": "Vachellia drepanolobium"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q15544744"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Vachellia drepanolobium",
+ "name": "Vachellia drepanolobium",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "wz39mhs4",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Fabaceae",
+  "gname": "Vachellia drepanolobium (Harms ex Y.Sjöstedt) P.J.H.Hurter",
+  "key": 3974788,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Vachellia drepanolobium"
+}

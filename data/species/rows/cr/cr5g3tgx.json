@@ -1,0 +1,48 @@
+{
+ "about": "Bidens pilosa is an annual species of herbaceous flowering plant in the daisy family Asteraceae.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1370463771,
+  "title": "Bidens pilosa"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Bidens pilosa",
+ "name": "Hairy beggarticks",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "cr5g3tgx",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Asteraceae",
+  "gname": "Bidens pilosa L.",
+  "key": 5391845,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Bidens pilosa"
+}

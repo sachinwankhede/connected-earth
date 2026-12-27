@@ -1,0 +1,49 @@
+{
+ "about": "Fraxinus ornus, the manna ash or South European flowering ash, is a species of Fraxinus native to Southern Europe and Southwestern Asia, from Spain and Italy north to Austria and the Czech Republic,…",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1381356185,
+  "title": "Fraxinus ornus"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q161421"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Fraxinus ornus",
+ "name": "Manna Ash",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "xtwfgdr3",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Oleaceae",
+  "gname": "Fraxinus ornus L.",
+  "key": 3172347,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Fraxinus ornus"
+}

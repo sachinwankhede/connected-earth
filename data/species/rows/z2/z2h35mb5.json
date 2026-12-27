@@ -1,0 +1,48 @@
+{
+ "about": "Thunbergia grandiflora is an evergreen vine in the family Acanthaceae. It is native to southeast Asia, particularly Indochina, and is widely naturalised elsewhere.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1365726912,
+  "title": "Thunbergia grandiflora"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Thunbergia grandiflora",
+ "name": "Bengal trumpet",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "z2h35mb5",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Acanthaceae",
+  "gname": "Thunbergia grandiflora (Roxb. ex Rottler) Roxb.",
+  "key": 5415456,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Thunbergia grandiflora"
+}

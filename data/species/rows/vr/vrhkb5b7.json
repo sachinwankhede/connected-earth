@@ -1,0 +1,48 @@
+{
+ "about": "Euphorbia mauritanica, commonly known as yellow milk bush or golden spurge, is a species of plant in the family Euphorbiaceae native to Africa.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1182993086,
+  "title": "Euphorbia mauritanica"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Euphorbia mauritanica",
+ "name": "Euphorbia mauritanica",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "vrhkb5b7",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Euphorbiaceae",
+  "gname": "Euphorbia mauritanica L.",
+  "key": 7926635,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Euphorbia mauritanica"
+}

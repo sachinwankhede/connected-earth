@@ -1,0 +1,48 @@
+{
+ "about": "Campanula patula or spreading bellflower is a plant species of the genus Campanula. It can grow to more than half a meter high.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1368001792,
+  "title": "Campanula patula"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Campanula patula",
+ "name": "Spreading bellflower",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "7xgmpx3q",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Campanulaceae",
+  "gname": "Campanula patula L.",
+  "key": 5410564,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Campanula patula"
+}

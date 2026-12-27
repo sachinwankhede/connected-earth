@@ -1,0 +1,49 @@
+{
+ "about": "Searsia lancea commonly known as karee (archaically karree), is an evergreen, frost hardy, drought resistant tree, which can reach up to 8 metres (26 ft) in height with a 5-metre (16 ft) spread.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1357611195,
+  "title": "Searsia lancea"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q15525290"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Searsia lancea",
+ "name": "Searsia lancea",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "qf36xvv2",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Anacardiaceae",
+  "gname": "Searsia lancea (L.fil.) F.A.Barkley",
+  "key": 5421370,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Sapindales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Searsia lancea"
+}

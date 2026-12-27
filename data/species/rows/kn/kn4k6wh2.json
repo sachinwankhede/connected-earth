@@ -1,0 +1,48 @@
+{
+ "about": "Gomphocerus sibiricus is a species of insect belonging to the family Acrididae subfamily Gomphocerinae.It is found across the Palearctic east to Siberia.The main distribution area is Siberia.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1387508747,
+  "title": "Gomphocerus sibiricus"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Gomphocerus sibiricus",
+ "name": "Gomphocerus sibiricus",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "kn4k6wh2",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Acrididae",
+  "gname": "Gomphocerus sibiricus (Linnaeus, 1767)",
+  "key": 1699913,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Orthoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "order-default"
+ },
+ "wiki": "Gomphocerus sibiricus"
+}

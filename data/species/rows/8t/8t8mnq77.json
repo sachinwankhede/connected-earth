@@ -1,0 +1,48 @@
+{
+ "about": "Gorteria diffusa is a highly variable, small annual herbaceous plant or rarely a shrublet that is assigned to the daisy family.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1193312840,
+  "title": "Gorteria diffusa"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Gorteria diffusa",
+ "name": "Gorteria diffusa",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "8t8mnq77",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Asteraceae",
+  "gname": "Gorteria diffusa Thunb.",
+  "key": 3139403,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Gorteria diffusa"
+}

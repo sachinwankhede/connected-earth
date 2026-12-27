@@ -1,0 +1,48 @@
+{
+ "about": "Aechmea gamosepala is a bromeliad endemic to southern Brazil. It is often cultivated as an ornamental plant.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1332678591,
+  "title": "Aechmea gamosepala"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Aechmea gamosepala",
+ "name": "Aechmea gamosepala",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "nfbcw45m",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Bromeliaceae",
+  "gname": "Aechmea gamosepala Wittm.",
+  "key": 2698108,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Aechmea gamosepala"
+}

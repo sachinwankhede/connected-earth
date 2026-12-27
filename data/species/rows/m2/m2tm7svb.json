@@ -1,0 +1,49 @@
+{
+ "about": "Uapaca heudelotii, also known as rikio des rivières, is an evergreen plant in the family Phyllanthaceae.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1377523389,
+  "title": "Uapaca heudelotii"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q15517185"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Uapaca heudelotii",
+ "name": "Uapaca heudelotii",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "m2tm7svb",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Phyllanthaceae",
+  "gname": "Uapaca heudelotii Baill.",
+  "key": 3079870,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Uapaca heudelotii"
+}

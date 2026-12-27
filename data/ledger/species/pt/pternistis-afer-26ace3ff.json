@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-26",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 4.0, Charles J. Sharp)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "The red-necked spurfowl or red-necked francolin, is a gamebird in the pheasant f",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Pternistis afer (P.L.S.Müller, 1776)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-27"
+ },
+ "key": "Pternistis afer"
+}

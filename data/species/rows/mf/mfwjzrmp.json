@@ -1,0 +1,49 @@
+{
+ "about": "Senna siamea, also known as Siamese cassia, kassod tree, cassod tree and cassia tree, is a legume in the subfamily Caesalpinioideae.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1383706368,
+  "title": "Senna siamea"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q36154"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Senna siamea",
+ "name": "Siamese cassia",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "mfwjzrmp",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Fabaceae",
+  "gname": "Senna siamea (Lam.) H.S.Irwin & Barneby",
+  "key": 2956905,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Senna siamea"
+}

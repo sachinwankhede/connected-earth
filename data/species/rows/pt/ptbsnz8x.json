@@ -1,0 +1,49 @@
+{
+ "about": "Euclea natalensis, the Natal guarri, is a dioecious African plant species of the family Ebenaceae. It occurs from Ethiopia and Somalia in the north, southwards to the Western Cape, South Africa.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1271426389,
+  "title": "Euclea natalensis"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q13034883"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Euclea natalensis",
+ "name": "Euclea natalensis",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "ptbsnz8x",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Ebenaceae",
+  "gname": "Euclea natalensis A.DC.",
+  "key": 6056978,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ericales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Euclea natalensis"
+}

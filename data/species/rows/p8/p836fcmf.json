@@ -1,0 +1,48 @@
+{
+ "about": "Geranium sylvaticum, the wood cranesbill or woodland geranium, is a species of hardy flowering plant in the family Geraniaceae, native to Europe and northern Turkey.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1354926719,
+  "title": "Geranium sylvaticum"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Geranium sylvaticum",
+ "name": "Wood Crane's-bill",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "p836fcmf",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 98,
+  "family": "Geraniaceae",
+  "gname": "Geranium sylvaticum L.",
+  "key": 2891147,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Geraniales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Geranium sylvaticum"
+}

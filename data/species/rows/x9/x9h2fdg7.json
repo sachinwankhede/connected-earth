@@ -1,0 +1,48 @@
+{
+ "about": "Euphorbia clavarioides, lion's spoor, anthill euphorbia, is a species of herbaceous plant in the family Euphorbiaceae. It is native to Botswana, Lesotho, and South Africa.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1365702777,
+  "title": "Euphorbia clavarioides"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Euphorbia clavarioides",
+ "name": "Euphorbia clavarioides",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "x9h2fdg7",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Euphorbiaceae",
+  "gname": "Euphorbia clavarioides Boiss.",
+  "key": 3065778,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Euphorbia clavarioides"
+}

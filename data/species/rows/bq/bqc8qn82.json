@@ -1,0 +1,49 @@
+{
+ "about": "The harvest mouse is a small mouse native to Europe and Asia. It is typically found in fields of cereal crops, such as wheat, rice and oats, in reed beds and in other tall ground vegetation, such as…",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1381883908,
+  "title": "Micromys minutus"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q209516"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Micromys minutus",
+ "name": "Eurasian harvest mouse",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "bqc8qn82",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Muridae",
+  "gname": "Micromys minutus (Pallas, 1771)",
+  "key": 5219833,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "order-default"
+ },
+ "wiki": "Micromys minutus"
+}

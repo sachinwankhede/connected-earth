@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-26",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 3.0, spacebirdy(also known as geimfyglið (:> )=| made with Sternenlaus-spirit))",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "The speckled mousebird is the largest species of mousebird, as well as one of th",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Colius striatus J.F.Gmelin, 1789",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-27"
+ },
+ "key": "Colius striatus"
+}

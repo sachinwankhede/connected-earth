@@ -1,0 +1,49 @@
+{
+ "about": "Mimusops zeyheri is a medium-sized (up to 15m) evergreen tree belonging to the family Sapotaceae and widely distributed in rocky places from the east coast of southern Africa, inland and northwards…",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1350790886,
+  "title": "Mimusops zeyheri"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q3642788"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Mimusops zeyheri",
+ "name": "Mimusops zeyheri",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "6bx9cjh7",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Sapotaceae",
+  "gname": "Mimusops zeyheri Sond.",
+  "key": 2883759,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ericales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Mimusops zeyheri"
+}

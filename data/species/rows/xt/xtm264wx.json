@@ -1,0 +1,49 @@
+{
+ "about": "Miconia mirabilis, known as camsey cuatrocanales, is a species of flowering plant of the family Melastomataceae. It is found in Mexico, the Caribbean, and South America.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1389767075,
+  "title": "Miconia mirabilis"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q6013097"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Miconia mirabilis",
+ "name": "Camasey cuatrocanales",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "xtm264wx",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Melastomataceae",
+  "gname": "Miconia mirabilis (Aubl.) L.O.Williams",
+  "key": 3188577,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Myrtales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Miconia mirabilis"
+}

@@ -1,0 +1,49 @@
+{
+ "about": "Vachellia seyal, the red acacia, known also as the shittah tree (the source of shittim wood), is a thorny, 6– to 10-m-high (20 to 30 ft) tree with a pale greenish or reddish bark.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1370686679,
+  "title": "Vachellia seyal"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q15525147"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Vachellia seyal",
+ "name": "Shittimwood",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "wvwqtn2k",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Fabaceae",
+  "gname": "Vachellia seyal (Delile) P.J.H.Hurter",
+  "key": 3974722,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Vachellia seyal"
+}

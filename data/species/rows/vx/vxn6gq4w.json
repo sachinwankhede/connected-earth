@@ -1,0 +1,48 @@
+{
+ "about": "Phytolacca icosandra, sometimes known as button pokeweed or tropical pokeweed, is a species of flowering plant found in the neotropics and introduced into the warmer areas of the western USA.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1351180178,
+  "title": "Phytolacca icosandra"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Phytolacca icosandra",
+ "name": "Tropical pokeweed",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "vxn6gq4w",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Phytolaccaceae",
+  "gname": "Phytolacca icosandra L.",
+  "key": 3084023,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Caryophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Phytolacca icosandra"
+}

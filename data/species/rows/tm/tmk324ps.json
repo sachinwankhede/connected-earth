@@ -1,0 +1,49 @@
+{
+ "about": "Ipomoea alba, known in English as white tropical morning glory, evening glory, moonflower or moonvine, is a species of night-blooming morning glory, native to tropical and subtropical regions of…",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1391779037,
+  "title": "Ipomoea alba"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q133294"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Ipomoea alba",
+ "name": "Tropical white morning-glory",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "tmk324ps",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Convolvulaceae",
+  "gname": "Ipomoea alba L.",
+  "key": 2928631,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Solanales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Ipomoea alba"
+}

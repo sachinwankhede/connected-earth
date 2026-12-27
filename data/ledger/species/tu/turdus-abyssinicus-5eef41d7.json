@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-26",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 2.0, Lip Kee from Singapore, Republic of Singapore)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "The Abyssinian thrush is a passerine bird in the family Turdidae.",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Turdus abyssinicus Gmelin, 1789",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-27"
+ },
+ "key": "Turdus abyssinicus"
+}

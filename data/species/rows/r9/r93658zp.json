@@ -1,0 +1,48 @@
+{
+ "about": "Hibiscus striatus, the striped hibiscus or striped rosemallow, is a plant in the mallow family, Malvaceae.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1323755868,
+  "title": "Hibiscus striatus"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Hibiscus striatus",
+ "name": "Striped rosemallow",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "r93658zp",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Malvaceae",
+  "gname": "Hibiscus striatus Cav.",
+  "key": 3152597,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malvales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Hibiscus striatus"
+}

@@ -1,0 +1,49 @@
+{
+ "about": "Maclura tinctoria, known as old fustic and dyer's mulberry, is a medium to large tree of the Neotropics, from Mexico to Argentina.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1382478662,
+  "title": "Maclura tinctoria"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q168042"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Maclura tinctoria",
+ "name": "Fustictree",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "c9bszbw3",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Moraceae",
+  "gname": "Maclura tinctoria (L.) D.Don ex Steud.",
+  "key": 2984583,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Maclura tinctoria"
+}

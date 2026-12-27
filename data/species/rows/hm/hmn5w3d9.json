@@ -1,0 +1,49 @@
+{
+ "about": "Acacia saligna, commonly known by various names including coojong, golden wreath wattle, willow wattle, orange wattle, blue-leafed wattle, Western Australian golden wattle, and, in Africa, Port…",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1370642236,
+  "title": "Acacia saligna"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q402385"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Acacia saligna",
+ "name": "Orange wattle",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "hmn5w3d9",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Fabaceae",
+  "gname": "Acacia saligna (Labill.) H.L.Wendl.",
+  "key": 2978552,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Acacia saligna"
+}

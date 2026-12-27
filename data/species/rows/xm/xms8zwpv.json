@@ -1,0 +1,49 @@
+{
+ "about": "Papilio demodocus, the citrus swallowtail or Christmas butterfly, is a swallowtail butterfly which commonly occurs over the entirety of sub-Saharan Africa, including Madagascar, besides the southern…",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1387488790,
+  "title": "Papilio demodocus"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q133397"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Papilio demodocus",
+ "name": "Citrus swallowtail",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "xms8zwpv",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Papilionidae",
+  "gname": "Papilio demodocus Esper, 1798",
+  "key": 1938125,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "order-default"
+ },
+ "wiki": "Papilio demodocus"
+}

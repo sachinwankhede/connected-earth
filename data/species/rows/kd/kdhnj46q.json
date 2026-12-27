@@ -1,0 +1,48 @@
+{
+ "about": "Cucumis dipsaceus, also known as Arabian cucumber or hedgehog cucumber, is an annual climbing herb that can be found in tropical and arid locations.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1391506907,
+  "title": "Cucumis dipsaceus"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Cucumis dipsaceus",
+ "name": "Hedgehog gourd",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "kdhnj46q",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Cucurbitaceae",
+  "gname": "Cucumis dipsaceus Ehrenb. ex Spach",
+  "key": 2874574,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Cucurbitales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Cucumis dipsaceus"
+}

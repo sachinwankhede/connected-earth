@@ -1,0 +1,48 @@
+{
+ "about": "Veronica chamaedrys, the germander speedwell, bird's-eye speedwell, or cat's eyes, is a herbaceous perennial species of flowering plant in the plantain family Plantaginaceae.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1376540521,
+  "title": "Veronica chamaedrys"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Veronica chamaedrys",
+ "name": "Germander speedwell",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "pj3s89vk",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Plantaginaceae",
+  "gname": "Veronica chamaedrys L.",
+  "key": 7874883,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Veronica chamaedrys"
+}

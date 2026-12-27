@@ -1,0 +1,49 @@
+{
+ "about": "Tabernaemontana elegans, the toad tree, is a shrub or small tree in the family Apocynaceae. It is native to eastern Africa.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1388815720,
+  "title": "Tabernaemontana elegans"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q199132"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Tabernaemontana elegans",
+ "name": "Tabernaemontana elegans",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "nwx95n8w",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Apocynaceae",
+  "gname": "Tabernaemontana elegans Stapf",
+  "key": 3617608,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Gentianales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Tabernaemontana elegans"
+}

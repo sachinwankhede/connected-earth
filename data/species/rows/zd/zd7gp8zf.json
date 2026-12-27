@@ -1,0 +1,49 @@
+{
+ "about": "Socratea exorrhiza, the walking palm or cashapona, is a palm native to rainforests in tropical Central and South America.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1357411744,
+  "title": "Socratea exorrhiza"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q140538"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Socratea exorrhiza",
+ "name": "Cashapona",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "zd7gp8zf",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Arecaceae",
+  "gname": "Socratea exorrhiza (Mart.) H.Wendl.",
+  "key": 2732453,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Arecales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Socratea exorrhiza"
+}

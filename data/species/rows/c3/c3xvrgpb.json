@@ -1,0 +1,49 @@
+{
+ "about": "Equisetum telmateia, the great horsetail, is a species of Equisetum (horsetail) native to Europe, western Asia and northwest Africa.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1386527833,
+  "title": "Equisetum telmateia"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q936546"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Equisetum telmateia",
+ "name": "Great Horsetail",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "c3xvrgpb",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Polypodiopsida",
+  "conf": 99,
+  "family": "Equisetaceae",
+  "gname": "Equisetum telmateia Ehrh.",
+  "key": 2687943,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Equisetales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Equisetum telmateia"
+}

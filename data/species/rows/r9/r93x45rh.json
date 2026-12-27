@@ -1,0 +1,49 @@
+{
+ "about": "Combretum glutinosum is a shrub species of the genus Combretum, found in the Sahel belt in parts of Senegal, Burkina Faso, Ghana, Mali, the Gambia, Niger, Nigeria and Cameroon, across to parts of…",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1391210810,
+  "title": "Combretum glutinosum"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q1113729"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Combretum glutinosum",
+ "name": "Combretum glutinosum",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "r93x45rh",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Combretaceae",
+  "gname": "Combretum glutinosum Perr. ex DC.",
+  "key": 3698250,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Myrtales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Combretum glutinosum"
+}

@@ -1,0 +1,48 @@
+{
+ "about": "Gaultheria crassa, commonly known as the scarlet snowberry, is a species of small shrub that belongs to the heath family Ericaceae. It is endemic to New Zealand.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1391950785,
+  "title": "Gaultheria crassa"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Gaultheria crassa",
+ "name": "Gaultheria crassa",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "6bftczh8",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Ericaceae",
+  "gname": "Gaultheria crassa Allan",
+  "key": 7430494,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ericales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Gaultheria crassa"
+}

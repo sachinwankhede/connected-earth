@@ -1,0 +1,48 @@
+{
+ "about": "Centaurea diffusa, also known as diffuse knapweed, white knapweed or tumble knapweed, is a member of the genus Centaurea in the family Asteraceae.",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1389055455,
+  "title": "Centaurea diffusa"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Centaurea diffusa",
+ "name": "Diffuse knapweed",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "vk9zk6fn",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Asteraceae",
+  "gname": "Centaurea diffusa Lam.",
+  "key": 3128962,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Centaurea diffusa"
+}

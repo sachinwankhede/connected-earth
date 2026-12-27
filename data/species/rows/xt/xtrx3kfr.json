@@ -1,0 +1,49 @@
+{
+ "about": "Celtis australis, the European nettle tree, European hackberry, Mediterranean hackberry, lote tree, southern nettle tree, or honeyberry, is a deciduous tree native to Southern Europe, North Africa,…",
+ "aboutFrom": {
+  "at": "2026-12-27",
+  "rev": 1388878700,
+  "title": "Celtis australis"
+ },
+ "at": "2026-12-27",
+ "cons": {
+  "at": "2026-12-27",
+  "c": "LC",
+  "q": "Q255375"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-27",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Celtis australis",
+ "name": "Nettle Tree",
+ "nameFrom": {
+  "at": "2026-12-27",
+  "src": "wikipedia-title"
+ },
+ "sid": "xtrx3kfr",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-27",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Cannabaceae",
+  "gname": "Celtis australis L.",
+  "key": 2984492,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-27",
+  "rule": "plant"
+ },
+ "wiki": "Celtis australis"
+}
