@@ -111,26 +111,6 @@ def from_whc(ids, cap=6):
             r, pg = from_pin(('R' if x.get('type') == 'relation' else 'W') + str(x['id']))
             if r: rings += r; page = page or pg
     return (rings, page) if rings else (None, None)
-WH60_PAGE = 'https://zenodo.org/records/25009871'
-WH60_URL = WH60_PAGE + '/files/WH_boundaries_60.geojson?download=1'
-_WH60 = []
-def wh60():
-    if not _WH60:
-        _WH60.append(json.loads(get(WH60_URL)).get('features') or [])
-        for f in _WH60[0]: q = f.get('properties') or {}; print('wh60 site', q.get('site_id'), q.get('site_name') or q.get('name'), '|', q.get('country'), flush=True)   # once a run: what the set holds
-    return _WH60[0]
-def from_wh60(e, ids):
-    """A World Heritage boundary from the Zenodo set (CC BY 4.0; owner 28 Dec): the feature that carries the site's UNESCO id, else one whose name matches and that holds the place's point (within 5 km)."""
-    want = toks(e['name'])
-    for f in wh60():
-        props = f.get('properties') or {}; rings = rings_of(f.get('geometry') or {}) if (f.get('geometry') or {}).get('type') in ('Polygon', 'MultiPolygon') else []
-        if not rings: continue
-        by_id = any(('id' in k.lower() or 'site' in k.lower()) and str(v).strip() in ids for k, v in props.items())
-        words = set().union(*[toks(v) for v in props.values() if isinstance(v, str)]) if props else set()
-        by_name = want and len(want & words) / len(want) >= 0.6 and inside(e, rings, 5)
-        if by_id or by_name: return rings
-    WHY.append('zenodo: no match among %d boundaries (fields: %s)' % (len(wh60()), ', '.join(sorted((wh60()[0].get('properties') or {}))) if wh60() else 'none'))
-    return None
 def from_eco(e, name):
     """A large natural region takes the RESOLVE ecoregion a person named for it, or several ("A|B|C") joined into one shape, only when the place's point lies inside."""
     every = ecoregions.regions(); want = name.split('|')
@@ -224,9 +204,6 @@ def outline_for(e):
             rings, page = from_osm(e, qid); src = 'osm'
         if not rings and WHC:
             rings, page = from_whc(WHC); src = 'osm'
-        if not rings and e['id'].startswith('wh'):   # the set holds World Heritage sites only
-            rings = from_wh60(e, WHC)
-            if rings: src = 'wh60'; page = WH60_PAGE
     except Exception as ex: print('ERR', e['id'], ex, flush=True)
     if rings and src != 'resolve' and not plausible(e, rings): print('far from the place, dropped', e['id'], e['name'], src, flush=True); rings = None
     packed = pack(rings) if rings else []
