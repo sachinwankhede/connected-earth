@@ -19,6 +19,10 @@ def allowed(source):
 def ok(source, text):
     c = canonical(text)
     return c is not None and c in allowed(source)
+GBIF_PARAM = {'CC0': 'CC0_1_0', 'CC BY': 'CC_BY_4_0'}   # the occurrence search's own names for them
+def gbif_query():
+    """The query text that keeps a GBIF occurrence search to the licences allowed for GBIF (never CC BY-NC)."""
+    return ''.join('&license=' + GBIF_PARAM[x] for x in allowed('GBIF'))
 class _Matcher:
     def __init__(self, source): self.source = source
     def match(self, text): return ok(self.source, text)

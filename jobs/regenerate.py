@@ -250,7 +250,8 @@ def species_keys_in_area(wkt, getj=None, limit=2000):
     """(set of GBIF speciesKey recorded inside `wkt`, truncated?) from one facet query."""
     import urllib.parse, json as _json
     getj = getj or _gbif_json
-    d = getj('https://api.gbif.org/v1/occurrence/search?limit=0&hasCoordinate=true&occurrenceStatus=PRESENT&geometry=%s&facet=speciesKey&facetLimit=%d' % (urllib.parse.quote(wkt), limit))
+    import licences
+    d = getj('https://api.gbif.org/v1/occurrence/search?limit=0&hasCoordinate=true&occurrenceStatus=PRESENT%s&geometry=%s&facet=speciesKey&facetLimit=%d' % (licences.gbif_query(), urllib.parse.quote(wkt), limit))
     counts = (((d or {}).get('facets') or [{}])[0]).get('counts', [])
     return {int(c['name']) for c in counts}, len(counts) >= limit, d is not None
 
@@ -301,7 +302,8 @@ def search_shape(place, rings, km=6.0, margin=2.0):
 def gbif_record(key, wkt, getj=None):
     """(number of records, ID of the first) of a species (GBIF taxon key) inside `wkt`; None for the count when GBIF did not answer. The one species query of this module."""
     import urllib.parse
-    d = (getj or _gbif_json)('https://api.gbif.org/v1/occurrence/search?limit=1&hasCoordinate=true&occurrenceStatus=PRESENT&taxonKey=%d&geometry=%s' % (int(key), urllib.parse.quote(wkt)))
+    import licences
+    d = (getj or _gbif_json)('https://api.gbif.org/v1/occurrence/search?limit=1&hasCoordinate=true&occurrenceStatus=PRESENT%s&taxonKey=%d&geometry=%s' % (licences.gbif_query(), int(key), urllib.parse.quote(wkt)))
     if d is None: return None, None
     r = d.get('results') or []
     return d.get('count', len(r)), (r[0].get('key') if r else None)
@@ -320,7 +322,8 @@ def genus_candidates(place, rings, root, getj=None, km=6.0, top=5, have=None):
         if place_inputs._evidence_ok(have.get(sid)): continue
         t = tax.get(sid) or {}
         if t.get('rank') != 'GENUS' or not t.get('key'): other += 1; continue
-        d = getj('https://api.gbif.org/v1/occurrence/search?limit=0&hasCoordinate=true&occurrenceStatus=PRESENT&taxonKey=%d&geometry=%s&facet=speciesKey&facetLimit=%d' % (int(t['key']), urllib.parse.quote(wkt), top))
+        import licences
+        d = getj('https://api.gbif.org/v1/occurrence/search?limit=0&hasCoordinate=true&occurrenceStatus=PRESENT%s&taxonKey=%d&geometry=%s&facet=speciesKey&facetLimit=%d' % (licences.gbif_query(), int(t['key']), urllib.parse.quote(wkt), top))
         counts = (((d or {}).get('facets') or [{}])[0]).get('counts', [])
         c = []
         for x in counts[:top]:

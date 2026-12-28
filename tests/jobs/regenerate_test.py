@@ -395,5 +395,12 @@ class MovePoint(unittest.TestCase):   # #2390: id:move=lat,lon,source draws the 
         self.assertEqual((seen['ch']['lat'], seen['ch']['stage'], sorted(seen['area'])), (45.0, 'pilot', ['ss00-x', 'ss01-x', 'ss02-x']))
 
 
+class SightingLicence(unittest.TestCase):
+    def test_a_sighting_query_takes_only_cc0_and_cc_by(self):
+        seen = []
+        T.gbif_record(1, 'POINT(0 0)', lambda u: seen.append(u) or {'count': 0, 'results': []})
+        self.assertIn('&license=CC0_1_0&license=CC_BY_4_0&', seen[0])
+
+
 if __name__ == '__main__':
     unittest.main()
