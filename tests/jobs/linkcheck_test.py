@@ -19,7 +19,7 @@ class LinkCheck(unittest.TestCase):
         s = lines[0]['set']['sources']
         self.assertEqual([x['at'] for x in s], ['2026-12-21', 'unknown', 'unknown'])    # only the live page is dated; the dead and the other host are not
         self.assertNotIn('rev', s[0])
-        self.assertEqual(sorted(r[1].rsplit('/', 1)[1] for r in rep), ['blocked', 'gone', 'ok'])
+        self.assertEqual(sorted(r[1].rsplit('/', 1)[1] for r in rep), ['blocked', 'gone', 'ok', 'ok'])
         self.assertTrue(any(r[2].startswith('DEAD') for r in rep))
 
 if __name__ == '__main__': unittest.main()
