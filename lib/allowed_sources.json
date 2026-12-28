@@ -133,13 +133,12 @@
       ]
     },
     "Zenodo": {
-      "used_for": "Diet data for meat-eaters (CC0); outlines of World Heritage sites (CC BY 4.0, Tumturk, record 25009871)",
+      "used_for": "Diet data for meat-eaters",
       "hosts": [
         "zenodo.org"
       ],
       "allowed_licences": [
-        "CC0",
-        "CC BY"
+        "CC0"
       ]
     },
     "Official park and heritage sites (link check only)": {
