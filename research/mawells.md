@@ -31,50 +31,50 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-28. 
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
-| Eastern white pine -> Black-capped Chickadee | g | Poecile atricapillus -> Pinus strobus | not queried |
-| Eastern hemlock -> Black-capped Chickadee | gg | Poecile atricapillus -> Tsuga canadensis | not queried |
-| Eastern white pine -> Tufted Titmouse | gf | Baeolophus bicolor -> Pinus strobus | not queried |
-| Eastern hemlock -> Tufted Titmouse | gf | Baeolophus bicolor -> Tsuga canadensis | not queried |
-| Eastern white pine -> American Goldfinch | gg | Spinus tristis -> Pinus strobus | not queried |
-| Eastern hemlock -> American Goldfinch | gf | Spinus tristis -> Tsuga canadensis | not queried |
-| Eastern hemlock -> Hickory Tussock Moth | gf | Lophocampa caryae -> Tsuga canadensis | not queried |
-| Eastern white pine -> American red squirrel | g | Tamiasciurus hudsonicus -> Pinus strobus | not queried |
-| Eastern hemlock -> American red squirrel | gf | Tamiasciurus hudsonicus -> Tsuga canadensis | not queried |
-| Eastern white pine -> North American beaver | g | Castor canadensis -> Pinus strobus | not queried |
-| Eastern hemlock -> North American beaver | g | Castor canadensis -> Tsuga canadensis | not queried |
-| Eastern white pine -> Eastern gray squirrel | g | Sciurus carolinensis -> Pinus strobus | not queried |
-| Eastern hemlock -> Eastern gray squirrel | gf | Sciurus carolinensis -> Tsuga canadensis | not queried |
-| Thunberg's Barberry -> Eastern gray squirrel | gg | Sciurus carolinensis -> Berberis thunbergii | not queried |
-| Partridgeberry -> Eastern gray squirrel | gf | Sciurus carolinensis -> Mitchella repens | not queried |
-| Eastern white pine -> American Robin | gg | Turdus migratorius -> Pinus strobus | not queried |
-| Thunberg's Barberry -> American Robin | gg | Turdus migratorius -> Berberis thunbergii | not queried |
-| Partridgeberry -> American Robin | g | Turdus migratorius -> Mitchella repens | not queried |
-| Partridgeberry -> American black bear | gf | Ursus americanus -> Mitchella repens | not queried |
-| Canada Mayflower -> American black bear | gg | Ursus americanus -> Maianthemum canadense | not queried |
-| North American beaver -> American black bear | g | Ursus americanus -> Castor canadensis | not queried |
-| American red squirrel -> Bobcat | g | Lynx rufus -> Tamiasciurus hudsonicus | not queried |
-| North American beaver -> Bobcat | g | Lynx rufus -> Castor canadensis | not queried |
-| Eastern gray squirrel -> Bobcat | g | Lynx rufus -> Sciurus carolinensis | not queried |
-| Checkerberry -> Black-capped Chickadee | gf | Poecile atricapillus -> Gaultheria procumbens | not queried |
-| Mapleleaf viburnum -> Northern Cardinal | gg | Cardinalis cardinalis -> Viburnum acerifolium | not queried |
-| Partridgeberry -> Northern Cardinal | gf | Cardinalis cardinalis -> Mitchella repens | not queried |
-| Canada Mayflower -> Northern Cardinal | gf | Cardinalis cardinalis -> Maianthemum canadense | not queried |
-| Checkerberry -> Northern Cardinal | gf | Cardinalis cardinalis -> Gaultheria procumbens | not queried |
-| Mapleleaf viburnum -> North American beaver | g | Castor canadensis -> Viburnum acerifolium | not queried |
-| Checkerberry -> North American beaver | gf | Castor canadensis -> Gaultheria procumbens | not queried |
-| Mapleleaf viburnum -> Hickory Tussock Moth | gg | Lophocampa caryae -> Viburnum acerifolium | not queried |
-| Checkerberry -> Hickory Tussock Moth | gf | Lophocampa caryae -> Gaultheria procumbens | not queried |
-| Eastern white pine -> North American porcupine | g | Erethizon dorsatus -> Pinus strobus | not queried |
-| Eastern hemlock -> North American porcupine | g | Erethizon dorsatus -> Tsuga canadensis | not queried |
-| Eastern white pine -> Western conifer seed bug | g | Leptoglossus occidentalis -> Pinus strobus | not queried |
-| Eastern hemlock -> Western conifer seed bug | gf | Leptoglossus occidentalis -> Tsuga canadensis | not queried |
-| Checkerberry -> American red squirrel | gf | Tamiasciurus hudsonicus -> Gaultheria procumbens | not queried |
-| Mapleleaf viburnum -> American Robin | gg | Turdus migratorius -> Viburnum acerifolium | not queried |
-| Checkerberry -> American Robin | gf | Turdus migratorius -> Gaultheria procumbens | not queried |
-| Mapleleaf viburnum -> American black bear | gg | Ursus americanus -> Viburnum acerifolium | not queried |
-| Checkerberry -> American black bear | g | Ursus americanus -> Gaultheria procumbens | not queried |
-| Northern Cardinal -> Bobcat | g | Lynx rufus -> Cardinalis cardinalis | not queried |
-| North American porcupine -> Bobcat | g | Lynx rufus -> Erethizon dorsatus | not queried |
+| Eastern white pine -> Black-capped Chickadee | g | Poecile atricapillus -> Pinus strobus | 1 record(s): Poecile atricapillus eats Pinus strobus |
+| Eastern hemlock -> Black-capped Chickadee | gg | Poecile atricapillus -> Tsuga canadensis | 0 record(s):  |
+| Eastern white pine -> Tufted Titmouse | gf | Baeolophus bicolor -> Pinus strobus | 0 record(s):  |
+| Eastern hemlock -> Tufted Titmouse | gf | Baeolophus bicolor -> Tsuga canadensis | 0 record(s):  |
+| Eastern white pine -> American Goldfinch | gg | Spinus tristis -> Pinus strobus | 0 record(s):  |
+| Eastern hemlock -> American Goldfinch | gf | Spinus tristis -> Tsuga canadensis | 0 record(s):  |
+| Eastern hemlock -> Hickory Tussock Moth | gf | Lophocampa caryae -> Tsuga canadensis | 0 record(s):  |
+| Eastern white pine -> American red squirrel | g | Tamiasciurus hudsonicus -> Pinus strobus | 1 record(s): Tamiasciurus hudsonicus eats Pinus strobus |
+| Eastern hemlock -> American red squirrel | gf | Tamiasciurus hudsonicus -> Tsuga canadensis | 0 record(s):  |
+| Eastern white pine -> North American beaver | g | Castor canadensis -> Pinus strobus | 1 record(s): Castor canadensis eats Pinus strobus |
+| Eastern hemlock -> North American beaver | g | Castor canadensis -> Tsuga canadensis | 1 record(s): Castor canadensis eats Tsuga canadensis |
+| Eastern white pine -> Eastern gray squirrel | g | Sciurus carolinensis -> Pinus strobus | 1 record(s): Sciurus carolinensis eats Pinus strobus |
+| Eastern hemlock -> Eastern gray squirrel | gf | Sciurus carolinensis -> Tsuga canadensis | 0 record(s):  |
+| Thunberg's Barberry -> Eastern gray squirrel | gg | Sciurus carolinensis -> Berberis thunbergii | 0 record(s):  |
+| Partridgeberry -> Eastern gray squirrel | gf | Sciurus carolinensis -> Mitchella repens | 0 record(s):  |
+| Eastern white pine -> American Robin | gg | Turdus migratorius -> Pinus strobus | 0 record(s):  |
+| Thunberg's Barberry -> American Robin | gg | Turdus migratorius -> Berberis thunbergii | 0 record(s):  |
+| Partridgeberry -> American Robin | g | Turdus migratorius -> Mitchella repens | 1 record(s): Turdus migratorius eats Mitchella repens |
+| Partridgeberry -> American black bear | gf | Ursus americanus -> Mitchella repens | 0 record(s):  |
+| Canada Mayflower -> American black bear | gg | Ursus americanus -> Maianthemum canadense | 0 record(s):  |
+| North American beaver -> American black bear | g | Ursus americanus -> Castor canadensis | 1 record(s): Ursus americanus eats Castor canadensis |
+| American red squirrel -> Bobcat | g | Lynx rufus -> Tamiasciurus hudsonicus | 5+ record(s): Lynx rufus eats Tamiasciurus hudsonicus; Lynx rufus preysOn Tamiasciurus hudsonicus; Lynx rufus rufus preysOn Tamiasciurus hudsonicus |
+| North American beaver -> Bobcat | g | Lynx rufus -> Castor canadensis | 4 record(s): Lynx rufus eats Castor canadensis; Lynx rufus preysOn Castor canadensis; Lynx rufus rufus preysOn Castor canadensis |
+| Eastern gray squirrel -> Bobcat | g | Lynx rufus -> Sciurus carolinensis | 4 record(s): Lynx rufus eats Sciurus carolinensis; Lynx rufus rufus preysOn Sciurus carolinensis; Lynx rufus preysOn Sciurus carolinensis |
+| Checkerberry -> Black-capped Chickadee | gf | Poecile atricapillus -> Gaultheria procumbens | 0 record(s):  |
+| Mapleleaf viburnum -> Northern Cardinal | gg | Cardinalis cardinalis -> Viburnum acerifolium | 0 record(s):  |
+| Partridgeberry -> Northern Cardinal | gf | Cardinalis cardinalis -> Mitchella repens | 0 record(s):  |
+| Canada Mayflower -> Northern Cardinal | gf | Cardinalis cardinalis -> Maianthemum canadense | 0 record(s):  |
+| Checkerberry -> Northern Cardinal | gf | Cardinalis cardinalis -> Gaultheria procumbens | 0 record(s):  |
+| Mapleleaf viburnum -> North American beaver | g | Castor canadensis -> Viburnum acerifolium | 1 record(s): Castor canadensis eats Viburnum acerifolium |
+| Checkerberry -> North American beaver | gf | Castor canadensis -> Gaultheria procumbens | 0 record(s):  |
+| Mapleleaf viburnum -> Hickory Tussock Moth | gg | Lophocampa caryae -> Viburnum acerifolium | 0 record(s):  |
+| Checkerberry -> Hickory Tussock Moth | gf | Lophocampa caryae -> Gaultheria procumbens | 0 record(s):  |
+| Eastern white pine -> North American porcupine | g | Erethizon dorsatus -> Pinus strobus | 2 record(s): Erethizon dorsatus eats Pinus strobus; Erethizon dorsatum eats Pinus strobus |
+| Eastern hemlock -> North American porcupine | g | Erethizon dorsatus -> Tsuga canadensis | 2 record(s): Erethizon dorsatus eats Tsuga canadensis; Erethizon dorsatum eats Tsuga canadensis |
+| Eastern white pine -> Western conifer seed bug | g | Leptoglossus occidentalis -> Pinus strobus | 1 record(s): Leptoglossus occidentalis eats Pinus strobus |
+| Eastern hemlock -> Western conifer seed bug | gf | Leptoglossus occidentalis -> Tsuga canadensis | 0 record(s):  |
+| Checkerberry -> American red squirrel | gf | Tamiasciurus hudsonicus -> Gaultheria procumbens | 0 record(s):  |
+| Mapleleaf viburnum -> American Robin | gg | Turdus migratorius -> Viburnum acerifolium | 0 record(s):  |
+| Checkerberry -> American Robin | gf | Turdus migratorius -> Gaultheria procumbens | 0 record(s):  |
+| Mapleleaf viburnum -> American black bear | gg | Ursus americanus -> Viburnum acerifolium | 0 record(s):  |
+| Checkerberry -> American black bear | g | Ursus americanus -> Gaultheria procumbens | 1 record(s): Ursus americanus eats Gaultheria procumbens |
+| Northern Cardinal -> Bobcat | g | Lynx rufus -> Cardinalis cardinalis | 1 record(s): Lynx rufus preysOn Cardinalis cardinalis |
+| North American porcupine -> Bobcat | g | Lynx rufus -> Erethizon dorsatus | 4 record(s): Lynx rufus eats Erethizon dorsatum; Lynx rufus preysOn Erethizon dorsatum; Lynx rufus eats Erethizon dorsatus |
 
 ### Links with no GloBI record (be careful with these)
 (none)

@@ -38,61 +38,61 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-28. 
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
-| Spanish oak -> Tufted Titmouse | gg | Baeolophus bicolor -> Quercus falcata | not queried |
-| White Oak -> Tufted Titmouse | gg | Baeolophus bicolor -> Quercus alba | not queried |
-| Flowering Dogwood -> Tufted Titmouse | g | Baeolophus bicolor -> Cornus florida | not queried |
-| Muscadine Grape -> Tufted Titmouse | gg | Baeolophus bicolor -> Vitis rotundifolia | not queried |
-| Poison Ivy -> Tufted Titmouse | g | Baeolophus bicolor -> Toxicodendron radicans | not queried |
-| Poison Ivy -> Carolina Chickadee | g | Poecile carolinensis -> Toxicodendron radicans | not queried |
-| Sweetgum -> Carolina Chickadee | g | Poecile carolinensis -> Liquidambar styraciflua | not queried |
-| Flowering Dogwood -> Northern Cardinal | g | Cardinalis cardinalis -> Cornus florida | not queried |
-| Muscadine Grape -> Northern Cardinal | gg | Cardinalis cardinalis -> Vitis rotundifolia | not queried |
-| Poison Ivy -> Northern Cardinal | g | Cardinalis cardinalis -> Toxicodendron radicans | not queried |
-| Spanish oak -> White-tailed deer | gg | Odocoileus virginianus -> Quercus falcata | not queried |
-| White Oak -> White-tailed deer | gg | Odocoileus virginianus -> Quercus alba | not queried |
-| Flowering Dogwood -> White-tailed deer | gg | Odocoileus virginianus -> Cornus florida | not queried |
-| Muscadine Grape -> White-tailed deer | gf | Odocoileus virginianus -> Vitis rotundifolia | not queried |
-| Spanish oak -> North American beaver | gg | Castor canadensis -> Quercus falcata | not queried |
-| White Oak -> North American beaver | gg | Castor canadensis -> Quercus alba | not queried |
-| Flowering Dogwood -> North American beaver | gg | Castor canadensis -> Cornus florida | not queried |
-| Poison Ivy -> North American beaver | gf | Castor canadensis -> Toxicodendron radicans | not queried |
-| Spanish oak -> Eastern gray squirrel | gg | Sciurus carolinensis -> Quercus falcata | not queried |
-| White Oak -> Eastern gray squirrel | g | Sciurus carolinensis -> Quercus alba | not queried |
-| Flowering Dogwood -> Eastern gray squirrel | g | Sciurus carolinensis -> Cornus florida | not queried |
-| Poison Ivy -> Eastern gray squirrel | g | Sciurus carolinensis -> Toxicodendron radicans | not queried |
-| Sweetgum -> Eastern gray squirrel | g | Sciurus carolinensis -> Liquidambar styraciflua | not queried |
-| Spanish oak -> Red-bellied Woodpecker | gg | Melanerpes carolinus -> Quercus falcata | not queried |
-| White Oak -> Red-bellied Woodpecker | gg | Melanerpes carolinus -> Quercus alba | not queried |
-| Flowering Dogwood -> Red-bellied Woodpecker | g | Melanerpes carolinus -> Cornus florida | not queried |
-| Muscadine Grape -> Red-bellied Woodpecker | gg | Melanerpes carolinus -> Vitis rotundifolia | not queried |
-| Poison Ivy -> Red-bellied Woodpecker | g | Melanerpes carolinus -> Toxicodendron radicans | not queried |
-| Sweetgum -> Red-bellied Woodpecker | g | Melanerpes carolinus -> Liquidambar styraciflua | not queried |
-| Spanish oak -> Blue Jay | gg | Cyanocitta cristata -> Quercus falcata | not queried |
-| White Oak -> Blue Jay | gg | Cyanocitta cristata -> Quercus alba | not queried |
-| Muscadine Grape -> Blue Jay | gg | Cyanocitta cristata -> Vitis rotundifolia | not queried |
-| Spanish oak -> American Crow | gg | Corvus brachyrhynchos -> Quercus falcata | not queried |
-| White Oak -> American Crow | gg | Corvus brachyrhynchos -> Quercus alba | not queried |
-| Muscadine Grape -> American Crow | gg | Corvus brachyrhynchos -> Vitis rotundifolia | not queried |
-| Poison Ivy -> American Crow | gf | Corvus brachyrhynchos -> Toxicodendron radicans | not queried |
-| Sweetgum -> American Crow | g | Corvus brachyrhynchos -> Liquidambar styraciflua | not queried |
-| Spanish oak -> Raccoon | gg | Procyon lotor -> Quercus falcata | not queried |
-| White Oak -> Raccoon | gg | Procyon lotor -> Quercus alba | not queried |
-| Flowering Dogwood -> Raccoon | gg | Procyon lotor -> Cornus florida | not queried |
-| Muscadine Grape -> Raccoon | gg | Procyon lotor -> Vitis rotundifolia | not queried |
-| Northern Cardinal -> Raccoon | g | Procyon lotor -> Cardinalis cardinalis | not queried |
-| White-tailed deer -> Raccoon | g | Procyon lotor -> Odocoileus virginianus | not queried |
-| Eastern gray squirrel -> Raccoon | g | Procyon lotor -> Sciurus carolinensis | not queried |
-| Carolina Chickadee -> Black Rat Snake | g | Pantherophis obsoletus -> Poecile carolinensis | not queried |
-| Northern Cardinal -> Black Rat Snake | g | Pantherophis obsoletus -> Cardinalis cardinalis | not queried |
-| Eastern gray squirrel -> Black Rat Snake | g | Pantherophis obsoletus -> Sciurus carolinensis | not queried |
-| Florida maple -> Northern Cardinal | gg | Cardinalis cardinalis -> Acer floridanum | not queried |
-| Florida maple -> White-tailed deer | gg | Odocoileus virginianus -> Acer floridanum | not queried |
-| Florida maple -> North American beaver | gg | Castor canadensis -> Acer floridanum | not queried |
-| Florida maple -> Eastern gray squirrel | gg | Sciurus carolinensis -> Acer floridanum | not queried |
-| Florida maple -> Red-bellied Woodpecker | gg | Melanerpes carolinus -> Acer floridanum | not queried |
-| Florida maple -> Raccoon | gf | Procyon lotor -> Acer floridanum | not queried |
-| Tufted Titmouse -> Timber rattlesnake | g | Crotalus horridus -> Baeolophus bicolor | not queried |
-| Eastern gray squirrel -> Timber rattlesnake | g | Crotalus horridus -> Sciurus carolinensis | not queried |
+| Spanish oak -> Tufted Titmouse | gg | Baeolophus bicolor -> Quercus falcata | 0 record(s):  |
+| White Oak -> Tufted Titmouse | gg | Baeolophus bicolor -> Quercus alba | 0 record(s):  |
+| Flowering Dogwood -> Tufted Titmouse | g | Baeolophus bicolor -> Cornus florida | 1 record(s): Baeolophus bicolor eats Cornus florida |
+| Muscadine Grape -> Tufted Titmouse | gg | Baeolophus bicolor -> Vitis rotundifolia | 0 record(s):  |
+| Poison Ivy -> Tufted Titmouse | g | Baeolophus bicolor -> Toxicodendron radicans | 1 record(s): Baeolophus bicolor eats Toxicodendron radicans |
+| Poison Ivy -> Carolina Chickadee | g | Poecile carolinensis -> Toxicodendron radicans | 1 record(s): Poecile carolinensis eats Toxicodendron radicans |
+| Sweetgum -> Carolina Chickadee | g | Poecile carolinensis -> Liquidambar styraciflua | 1 record(s): Poecile carolinensis eats Liquidambar styraciflua |
+| Flowering Dogwood -> Northern Cardinal | g | Cardinalis cardinalis -> Cornus florida | 1 record(s): Cardinalis cardinalis eats Cornus florida |
+| Muscadine Grape -> Northern Cardinal | gg | Cardinalis cardinalis -> Vitis rotundifolia | 0 record(s):  |
+| Poison Ivy -> Northern Cardinal | g | Cardinalis cardinalis -> Toxicodendron radicans | 1 record(s): Cardinalis cardinalis eats Toxicodendron radicans |
+| Spanish oak -> White-tailed deer | gg | Odocoileus virginianus -> Quercus falcata | 0 record(s):  |
+| White Oak -> White-tailed deer | gg | Odocoileus virginianus -> Quercus alba | 0 record(s):  |
+| Flowering Dogwood -> White-tailed deer | gg | Odocoileus virginianus -> Cornus florida | 0 record(s):  |
+| Muscadine Grape -> White-tailed deer | gf | Odocoileus virginianus -> Vitis rotundifolia | 0 record(s):  |
+| Spanish oak -> North American beaver | gg | Castor canadensis -> Quercus falcata | 0 record(s):  |
+| White Oak -> North American beaver | gg | Castor canadensis -> Quercus alba | 0 record(s):  |
+| Flowering Dogwood -> North American beaver | gg | Castor canadensis -> Cornus florida | 0 record(s):  |
+| Poison Ivy -> North American beaver | gf | Castor canadensis -> Toxicodendron radicans | 0 record(s):  |
+| Spanish oak -> Eastern gray squirrel | gg | Sciurus carolinensis -> Quercus falcata | 0 record(s):  |
+| White Oak -> Eastern gray squirrel | g | Sciurus carolinensis -> Quercus alba | 0 record(s):  |
+| Flowering Dogwood -> Eastern gray squirrel | g | Sciurus carolinensis -> Cornus florida | 1 record(s): Sciurus carolinensis eats Cornus florida |
+| Poison Ivy -> Eastern gray squirrel | g | Sciurus carolinensis -> Toxicodendron radicans | 1 record(s): Sciurus carolinensis eats Toxicodendron radicans |
+| Sweetgum -> Eastern gray squirrel | g | Sciurus carolinensis -> Liquidambar styraciflua | 1 record(s): Sciurus carolinensis eats Liquidambar styraciflua |
+| Spanish oak -> Red-bellied Woodpecker | gg | Melanerpes carolinus -> Quercus falcata | 0 record(s):  |
+| White Oak -> Red-bellied Woodpecker | gg | Melanerpes carolinus -> Quercus alba | 0 record(s):  |
+| Flowering Dogwood -> Red-bellied Woodpecker | g | Melanerpes carolinus -> Cornus florida | 1 record(s): Melanerpes carolinus eats Cornus florida |
+| Muscadine Grape -> Red-bellied Woodpecker | gg | Melanerpes carolinus -> Vitis rotundifolia | 0 record(s):  |
+| Poison Ivy -> Red-bellied Woodpecker | g | Melanerpes carolinus -> Toxicodendron radicans | 1 record(s): Melanerpes carolinus eats Toxicodendron radicans |
+| Sweetgum -> Red-bellied Woodpecker | g | Melanerpes carolinus -> Liquidambar styraciflua | 1 record(s): Melanerpes carolinus eats Liquidambar styraciflua |
+| Spanish oak -> Blue Jay | gg | Cyanocitta cristata -> Quercus falcata | 0 record(s):  |
+| White Oak -> Blue Jay | gg | Cyanocitta cristata -> Quercus alba | 0 record(s):  |
+| Muscadine Grape -> Blue Jay | gg | Cyanocitta cristata -> Vitis rotundifolia | 0 record(s):  |
+| Spanish oak -> American Crow | gg | Corvus brachyrhynchos -> Quercus falcata | 0 record(s):  |
+| White Oak -> American Crow | gg | Corvus brachyrhynchos -> Quercus alba | 0 record(s):  |
+| Muscadine Grape -> American Crow | gg | Corvus brachyrhynchos -> Vitis rotundifolia | 0 record(s):  |
+| Poison Ivy -> American Crow | gf | Corvus brachyrhynchos -> Toxicodendron radicans | 0 record(s):  |
+| Sweetgum -> American Crow | g | Corvus brachyrhynchos -> Liquidambar styraciflua | 1 record(s): Corvus brachyrhynchos eats Liquidambar styraciflua |
+| Spanish oak -> Raccoon | gg | Procyon lotor -> Quercus falcata | 0 record(s):  |
+| White Oak -> Raccoon | gg | Procyon lotor -> Quercus alba | 0 record(s):  |
+| Flowering Dogwood -> Raccoon | gg | Procyon lotor -> Cornus florida | 0 record(s):  |
+| Muscadine Grape -> Raccoon | gg | Procyon lotor -> Vitis rotundifolia | 0 record(s):  |
+| Northern Cardinal -> Raccoon | g | Procyon lotor -> Cardinalis cardinalis | 2 record(s): Procyon lotor eats Cardinalis cardinalis; Procyon lotor preysOn Cardinalis cardinalis |
+| White-tailed deer -> Raccoon | g | Procyon lotor -> Odocoileus virginianus | 3 record(s): Procyon lotor lotor eats Odocoileus virginianus; Procyon lotor eats Odocoileus virginianus |
+| Eastern gray squirrel -> Raccoon | g | Procyon lotor -> Sciurus carolinensis | 1 record(s): Procyon lotor preysOn Sciurus carolinensis |
+| Carolina Chickadee -> Black Rat Snake | g | Pantherophis obsoletus -> Poecile carolinensis | 1 record(s): Pantherophis obsoletus preysOn Poecile carolinensis |
+| Northern Cardinal -> Black Rat Snake | g | Pantherophis obsoletus -> Cardinalis cardinalis | 3 record(s): Pantherophis alleghaniensis eats Cardinalis cardinalis; Pantherophis obsoletus preysOn Cardinalis cardinalis; Pantherophis alleghaniensis preysOn Cardinalis cardinalis |
+| Eastern gray squirrel -> Black Rat Snake | g | Pantherophis obsoletus -> Sciurus carolinensis | 4 record(s): Pantherophis obsoletus eats Sciurus carolinensis; Pantherophis alleghaniensis eats Sciurus carolinensis; Pantherophis obsoletus preysOn Sciurus carolinensis |
+| Florida maple -> Northern Cardinal | gg | Cardinalis cardinalis -> Acer floridanum | 0 record(s):  |
+| Florida maple -> White-tailed deer | gg | Odocoileus virginianus -> Acer floridanum | 0 record(s):  |
+| Florida maple -> North American beaver | gg | Castor canadensis -> Acer floridanum | 0 record(s):  |
+| Florida maple -> Eastern gray squirrel | gg | Sciurus carolinensis -> Acer floridanum | 0 record(s):  |
+| Florida maple -> Red-bellied Woodpecker | gg | Melanerpes carolinus -> Acer floridanum | 0 record(s):  |
+| Florida maple -> Raccoon | gf | Procyon lotor -> Acer floridanum | 0 record(s):  |
+| Tufted Titmouse -> Timber rattlesnake | g | Crotalus horridus -> Baeolophus bicolor | 1 record(s): Crotalus horridus preysOn Baeolophus bicolor |
+| Eastern gray squirrel -> Timber rattlesnake | g | Crotalus horridus -> Sciurus carolinensis | 2 record(s): Crotalus horridus eats Sciurus carolinensis; Crotalus horridus preysOn Sciurus carolinensis |
 
 ### Links with no GloBI record (be careful with these)
 (none)

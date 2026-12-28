@@ -37,63 +37,63 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-28. 
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
-| Northwest Territory sedge -> Canada goose | gg | Branta canadensis -> Carex utriculata | not queried |
-| Needle Spike-rush -> Canada goose | gg | Branta canadensis -> Eleocharis acicularis | not queried |
-| Big sagebrush -> Trumpeter swan | gf | Cygnus buccinator -> Artemisia tridentata | not queried |
-| Lodgepole Pine -> Mallard | gg | Anas platyrhynchos -> Pinus contorta | not queried |
-| White Clover -> Mallard | g | Anas platyrhynchos -> Trifolium repens | not queried |
-| Silvery lupine -> Mallard | gg | Anas platyrhynchos -> Lupinus argenteus | not queried |
-| Sticky geranium -> Mallard | gg | Anas platyrhynchos -> Geranium viscosissimum | not queried |
-| Big sagebrush -> Mallard | gg | Anas platyrhynchos -> Artemisia tridentata | not queried |
-| Oregon grape -> Mallard | gg | Anas platyrhynchos -> Mahonia repens | not queried |
-| White Clover -> Nevada Bumble Bee | gf | Bombus nevadensis -> Trifolium repens | not queried |
-| Silvery lupine -> Nevada Bumble Bee | g | Bombus nevadensis -> Lupinus argenteus | not queried |
-| Big sagebrush -> Nevada Bumble Bee | gf | Bombus nevadensis -> Artemisia tridentata | not queried |
-| Lodgepole Pine -> Mule deer | gf | Odocoileus hemionus -> Pinus contorta | not queried |
-| White Clover -> Mule deer | gf | Odocoileus hemionus -> Trifolium repens | not queried |
-| Silvery lupine -> Mule deer | gf | Odocoileus hemionus -> Lupinus argenteus | not queried |
-| Big sagebrush -> Mule deer | gg | Odocoileus hemionus -> Artemisia tridentata | not queried |
-| Lodgepole Pine -> American red squirrel | g | Tamiasciurus hudsonicus -> Pinus contorta | not queried |
-| Big sagebrush -> American red squirrel | gf | Tamiasciurus hudsonicus -> Artemisia tridentata | not queried |
-| White Clover -> Moose | gg | Alces alces -> Trifolium repens | not queried |
-| Silvery lupine -> Moose | gf | Alces alces -> Lupinus argenteus | not queried |
-| Big sagebrush -> Moose | gf | Alces alces -> Artemisia tridentata | not queried |
-| White Clover -> Red-belted Bumble Bee | g | Bombus rufocinctus -> Trifolium repens | not queried |
-| Silvery lupine -> Red-belted Bumble Bee | gg | Bombus rufocinctus -> Lupinus argenteus | not queried |
-| Sticky geranium -> Red-belted Bumble Bee | gg | Bombus rufocinctus -> Geranium viscosissimum | not queried |
-| Big sagebrush -> Red-belted Bumble Bee | gf | Bombus rufocinctus -> Artemisia tridentata | not queried |
-| Lodgepole Pine -> American Robin | gg | Turdus migratorius -> Pinus contorta | not queried |
-| White Clover -> American Robin | g | Turdus migratorius -> Trifolium repens | not queried |
-| Silvery lupine -> American Robin | gf | Turdus migratorius -> Lupinus argenteus | not queried |
-| Oregon grape -> American Robin | gf | Turdus migratorius -> Mahonia repens | not queried |
-| Lodgepole Pine -> Common raven | gg | Corvus corax -> Pinus contorta | not queried |
-| White Clover -> Common raven | g | Corvus corax -> Trifolium repens | not queried |
-| Silvery lupine -> Common raven | gg | Corvus corax -> Lupinus argenteus | not queried |
-| Sticky geranium -> Common raven | gg | Corvus corax -> Geranium viscosissimum | not queried |
-| Big sagebrush -> Common raven | gg | Corvus corax -> Artemisia tridentata | not queried |
-| Oregon grape -> Common raven | gg | Corvus corax -> Mahonia repens | not queried |
-| Lodgepole Pine -> Coyote | gf | Canis latrans -> Pinus contorta | not queried |
-| White Clover -> Coyote | gf | Canis latrans -> Trifolium repens | not queried |
-| Silvery lupine -> Coyote | gf | Canis latrans -> Lupinus argenteus | not queried |
-| Trumpeter swan -> Coyote | g | Canis latrans -> Cygnus buccinator | not queried |
-| Mallard -> Coyote | g | Canis latrans -> Anas platyrhynchos | not queried |
-| Mule deer -> Coyote | g | Canis latrans -> Odocoileus hemionus | not queried |
-| American red squirrel -> Coyote | g | Canis latrans -> Tamiasciurus hudsonicus | not queried |
-| Moose -> Coyote | g | Canis latrans -> Alces alces | not queried |
-| Common raven -> Coyote | g | Canis latrans -> Corvus corax | not queried |
-| Hoary Alison -> Trumpeter swan | gf | Cygnus buccinator -> Berteroa incana | not queried |
-| Hoary Alison -> Mallard | g | Anas platyrhynchos -> Berteroa incana | not queried |
-| Hoary Alison -> Moose | gf | Alces alces -> Berteroa incana | not queried |
-| Hoary Alison -> Red-belted Bumble Bee | gf | Bombus rufocinctus -> Berteroa incana | not queried |
-| Hoary Alison -> American Robin | gf | Turdus migratorius -> Berteroa incana | not queried |
-| Hoary Alison -> Common raven | g | Corvus corax -> Berteroa incana | not queried |
-| Old-man's-whiskers -> Mallard | gg | Anas platyrhynchos -> Geum triflorum | not queried |
-| Old-man's-whiskers -> American red squirrel | gf | Tamiasciurus hudsonicus -> Geum triflorum | not queried |
-| Old-man's-whiskers -> Mule deer | gf | Odocoileus hemionus -> Geum triflorum | not queried |
-| Old-man's-whiskers -> Moose | gf | Alces alces -> Geum triflorum | not queried |
-| Old-man's-whiskers -> Red-belted Bumble Bee | gf | Bombus rufocinctus -> Geum triflorum | not queried |
-| Old-man's-whiskers -> Common raven | gg | Corvus corax -> Geum triflorum | not queried |
-| Old-man's-whiskers -> Coyote | gf | Canis latrans -> Geum triflorum | not queried |
+| Northwest Territory sedge -> Canada goose | gg | Branta canadensis -> Carex utriculata | 0 record(s):  |
+| Needle Spike-rush -> Canada goose | gg | Branta canadensis -> Eleocharis acicularis | 0 record(s):  |
+| Big sagebrush -> Trumpeter swan | gf | Cygnus buccinator -> Artemisia tridentata | 0 record(s):  |
+| Lodgepole Pine -> Mallard | gg | Anas platyrhynchos -> Pinus contorta | 0 record(s):  |
+| White Clover -> Mallard | g | Anas platyrhynchos -> Trifolium repens | 2 record(s): Anas platyrhynchos eats Trifolium repens; Anas platyrhynchos eats Trifolium pallescens |
+| Silvery lupine -> Mallard | gg | Anas platyrhynchos -> Lupinus argenteus | 0 record(s):  |
+| Sticky geranium -> Mallard | gg | Anas platyrhynchos -> Geranium viscosissimum | 0 record(s):  |
+| Big sagebrush -> Mallard | gg | Anas platyrhynchos -> Artemisia tridentata | 0 record(s):  |
+| Oregon grape -> Mallard | gg | Anas platyrhynchos -> Mahonia repens | 0 record(s):  |
+| White Clover -> Nevada Bumble Bee | gf | Bombus nevadensis -> Trifolium repens | 0 record(s):  |
+| Silvery lupine -> Nevada Bumble Bee | g | Bombus nevadensis -> Lupinus argenteus | 1 record(s): Bombus nevadensis eats Lupinus argenteus |
+| Big sagebrush -> Nevada Bumble Bee | gf | Bombus nevadensis -> Artemisia tridentata | 0 record(s):  |
+| Lodgepole Pine -> Mule deer | gf | Odocoileus hemionus -> Pinus contorta | 0 record(s):  |
+| White Clover -> Mule deer | gf | Odocoileus hemionus -> Trifolium repens | 0 record(s):  |
+| Silvery lupine -> Mule deer | gf | Odocoileus hemionus -> Lupinus argenteus | 0 record(s):  |
+| Big sagebrush -> Mule deer | gg | Odocoileus hemionus -> Artemisia tridentata | 0 record(s):  |
+| Lodgepole Pine -> American red squirrel | g | Tamiasciurus hudsonicus -> Pinus contorta | 1 record(s): Tamiasciurus hudsonicus preysOn Pinus contorta |
+| Big sagebrush -> American red squirrel | gf | Tamiasciurus hudsonicus -> Artemisia tridentata | 0 record(s):  |
+| White Clover -> Moose | gg | Alces alces -> Trifolium repens | 0 record(s):  |
+| Silvery lupine -> Moose | gf | Alces alces -> Lupinus argenteus | 0 record(s):  |
+| Big sagebrush -> Moose | gf | Alces alces -> Artemisia tridentata | 0 record(s):  |
+| White Clover -> Red-belted Bumble Bee | g | Bombus rufocinctus -> Trifolium repens | 1 record(s): Bombus rufocinctus eats Trifolium repens |
+| Silvery lupine -> Red-belted Bumble Bee | gg | Bombus rufocinctus -> Lupinus argenteus | 0 record(s):  |
+| Sticky geranium -> Red-belted Bumble Bee | gg | Bombus rufocinctus -> Geranium viscosissimum | 0 record(s):  |
+| Big sagebrush -> Red-belted Bumble Bee | gf | Bombus rufocinctus -> Artemisia tridentata | 0 record(s):  |
+| Lodgepole Pine -> American Robin | gg | Turdus migratorius -> Pinus contorta | 0 record(s):  |
+| White Clover -> American Robin | g | Turdus migratorius -> Trifolium repens | 1 record(s): Turdus migratorius eats Trifolium repens |
+| Silvery lupine -> American Robin | gf | Turdus migratorius -> Lupinus argenteus | 0 record(s):  |
+| Oregon grape -> American Robin | gf | Turdus migratorius -> Mahonia repens | 0 record(s):  |
+| Lodgepole Pine -> Common raven | gg | Corvus corax -> Pinus contorta | 0 record(s):  |
+| White Clover -> Common raven | g | Corvus corax -> Trifolium repens | 2 record(s): Corvus corax eats Trifolium repens; Corvus corax eats Trifolium pallescens |
+| Silvery lupine -> Common raven | gg | Corvus corax -> Lupinus argenteus | 0 record(s):  |
+| Sticky geranium -> Common raven | gg | Corvus corax -> Geranium viscosissimum | 0 record(s):  |
+| Big sagebrush -> Common raven | gg | Corvus corax -> Artemisia tridentata | 0 record(s):  |
+| Oregon grape -> Common raven | gg | Corvus corax -> Mahonia repens | 0 record(s):  |
+| Lodgepole Pine -> Coyote | gf | Canis latrans -> Pinus contorta | 0 record(s):  |
+| White Clover -> Coyote | gf | Canis latrans -> Trifolium repens | 0 record(s):  |
+| Silvery lupine -> Coyote | gf | Canis latrans -> Lupinus argenteus | 0 record(s):  |
+| Trumpeter swan -> Coyote | g | Canis latrans -> Cygnus buccinator | 2 record(s): Canis latrans eats Cygnus buccinator; Canis latrans preysOn Cygnus buccinator |
+| Mallard -> Coyote | g | Canis latrans -> Anas platyrhynchos | 3 record(s): Canis latrans eats Anas platyrhynchos; Canis latrans preysOn Anas platyrhynchos; Coyote eats Anas platyrhynchos |
+| Mule deer -> Coyote | g | Canis latrans -> Odocoileus hemionus | 5+ record(s): Canis latrans eats Odocoileus hemionus columbianus; Canis latrans preysOn Odocoileus hemionus columbianus; Canis latrans eats Odocoileus hemionus |
+| American red squirrel -> Coyote | g | Canis latrans -> Tamiasciurus hudsonicus | 3 record(s): Canis latrans eats Tamiasciurus hudsonicus; Coyote eats Tamiasciurus hudsonicus |
+| Moose -> Coyote | g | Canis latrans -> Alces alces | 2 record(s): Canis latrans eats Alces alces |
+| Common raven -> Coyote | g | Canis latrans -> Corvus corax | 1 record(s): Canis latrans eats Corvus corax |
+| Hoary Alison -> Trumpeter swan | gf | Cygnus buccinator -> Berteroa incana | 0 record(s):  |
+| Hoary Alison -> Mallard | g | Anas platyrhynchos -> Berteroa incana | 1 record(s): Anas platyrhynchos eats Berteroa incana |
+| Hoary Alison -> Moose | gf | Alces alces -> Berteroa incana | 0 record(s):  |
+| Hoary Alison -> Red-belted Bumble Bee | gf | Bombus rufocinctus -> Berteroa incana | 0 record(s):  |
+| Hoary Alison -> American Robin | gf | Turdus migratorius -> Berteroa incana | 0 record(s):  |
+| Hoary Alison -> Common raven | g | Corvus corax -> Berteroa incana | 1 record(s): Corvus corax eats Berteroa incana |
+| Old-man's-whiskers -> Mallard | gg | Anas platyrhynchos -> Geum triflorum | 0 record(s):  |
+| Old-man's-whiskers -> American red squirrel | gf | Tamiasciurus hudsonicus -> Geum triflorum | 0 record(s):  |
+| Old-man's-whiskers -> Mule deer | gf | Odocoileus hemionus -> Geum triflorum | 0 record(s):  |
+| Old-man's-whiskers -> Moose | gf | Alces alces -> Geum triflorum | 0 record(s):  |
+| Old-man's-whiskers -> Red-belted Bumble Bee | gf | Bombus rufocinctus -> Geum triflorum | 0 record(s):  |
+| Old-man's-whiskers -> Common raven | gg | Corvus corax -> Geum triflorum | 0 record(s):  |
+| Old-man's-whiskers -> Coyote | gf | Canis latrans -> Geum triflorum | 0 record(s):  |
 
 ### Links with no GloBI record (be careful with these)
 (none)

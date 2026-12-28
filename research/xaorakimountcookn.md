@@ -28,38 +28,38 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-28. 
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
-| European hare -> Stoat | g | Mustela erminea -> Lepus europaeus | not queried |
-| European rabbit -> Stoat | g | Mustela erminea -> Oryctolagus cuniculus | not queried |
-| Eurasian chaffinch -> Feral cat | g | Felis catus -> Fringilla coelebs | not queried |
-| European hare -> Feral cat | g | Felis catus -> Lepus europaeus | not queried |
-| European rabbit -> Feral cat | g | Felis catus -> Oryctolagus cuniculus | not queried |
-| Common brushtail possum -> Stoat | cd | Mustela erminea -> Trichosurus vulpecula | not queried |
-| Common brushtail possum -> Feral cat | g | Felis catus -> Trichosurus vulpecula | not queried |
-| Common blackbird -> Feral cat | g | Felis catus -> Turdus merula | not queried |
-| Silvereye -> Feral cat | g | Felis catus -> Zosterops lateralis | not queried |
-| Sprawling wirevine -> Eurasian chaffinch | gf | Fringilla coelebs -> Muehlenbeckia axillaris | not queried |
-| Poa colensoi -> Eurasian chaffinch | gg | Fringilla coelebs -> Poa colensoi | not queried |
-| The shepard's lily -> Eurasian chaffinch | gg | Fringilla coelebs -> Ranunculus lyallii | not queried |
-| Gaultheria crassa -> Eurasian chaffinch | gf | Fringilla coelebs -> Gaultheria crassa | not queried |
-| Poa colensoi -> European hare | gf | Lepus europaeus -> Poa colensoi | not queried |
-| Sprawling wirevine -> European rabbit | gg | Oryctolagus cuniculus -> Muehlenbeckia axillaris | not queried |
-| Poa colensoi -> European rabbit | gg | Oryctolagus cuniculus -> Poa colensoi | not queried |
-| The shepard's lily -> European rabbit | gf | Oryctolagus cuniculus -> Ranunculus lyallii | not queried |
-| Poa colensoi -> Himalayan tahr | gf | Hemitragus jemlahicus -> Poa colensoi | not queried |
-| Sprawling wirevine -> Common blackbird | gf | Turdus merula -> Muehlenbeckia axillaris | not queried |
-| Poa colensoi -> Common blackbird | gg | Turdus merula -> Poa colensoi | not queried |
-| The shepard's lily -> Common blackbird | gg | Turdus merula -> Ranunculus lyallii | not queried |
-| Gaultheria crassa -> Common blackbird | gf | Turdus merula -> Gaultheria crassa | not queried |
-| Sprawling wirevine -> Tomtit | g | Petroica macrocephala -> Muehlenbeckia axillaris | not queried |
-| Gaultheria crassa -> Tomtit | g | Petroica macrocephala -> Gaultheria crassa | not queried |
-| Alpine Totara -> Tomtit | g | Petroica macrocephala -> Podocarpus nivalis | not queried |
-| Sprawling wirevine -> Silvereye | g | Zosterops lateralis -> Muehlenbeckia axillaris | not queried |
-| Gaultheria crassa -> Silvereye | g | Zosterops lateralis -> Gaultheria crassa | not queried |
-| Alpine Totara -> Silvereye | g | Zosterops lateralis -> Podocarpus nivalis | not queried |
-| Sprawling wirevine -> Common brushtail possum | gg | Trichosurus vulpecula -> Muehlenbeckia axillaris | not queried |
-| Alpine Totara -> Common brushtail possum | gg | Trichosurus vulpecula -> Podocarpus nivalis | not queried |
-| Poa colensoi -> Feral cat | gf | Felis catus -> Poa colensoi | not queried |
-| Gaultheria crassa -> European hedgehog | gf | Erinaceus europaeus -> Gaultheria crassa | not queried |
+| European hare -> Stoat | g | Mustela erminea -> Lepus europaeus | 2 record(s): Mustela erminea eats Lepus europaeus; Mustela erminea preysOn Lepus europaeus |
+| European rabbit -> Stoat | g | Mustela erminea -> Oryctolagus cuniculus | 5+ record(s): Mustela erminea preysOn Oryctolagus cuniculus cuniculus; Mustela erminea eats Oryctolagus cuniculus; Mustela erminea hibernica preysOn Oryctolagus cuniculus |
+| Eurasian chaffinch -> Feral cat | g | Felis catus -> Fringilla coelebs | 3 record(s): Felis catus eats Fringilla coelebs; Felis catus preysOn Fringilla coelebs; Felis catus preysOn Fringilla coelebs gengleri |
+| European hare -> Feral cat | g | Felis catus -> Lepus europaeus | 3 record(s): Felis catus eats Lepus europaeus; Felis catus preysOn Lepus europaeus |
+| European rabbit -> Feral cat | g | Felis catus -> Oryctolagus cuniculus | 4 record(s): Felis catus preysOn Oryctolagus cuniculus cuniculus; Felis catus eats Oryctolagus cuniculus; Felis catus preysOn Oryctolagus cuniculus |
+| Common brushtail possum -> Stoat | cd | Mustela erminea -> Trichosurus vulpecula | 1 record(s): Mustela erminea eats Trichosurus vulpecula |
+| Common brushtail possum -> Feral cat | g | Felis catus -> Trichosurus vulpecula | 1 record(s): Felis catus preysOn Trichosurus vulpecula |
+| Common blackbird -> Feral cat | g | Felis catus -> Turdus merula | 2 record(s): Felis catus preysOn Turdus merula; Felis catus preysOn Turdus merula merula |
+| Silvereye -> Feral cat | g | Felis catus -> Zosterops lateralis | 2 record(s): Felis catus preysOn Zosterops lateralis; Felis catus preysOn Zosterops lateralis lateralis |
+| Sprawling wirevine -> Eurasian chaffinch | gf | Fringilla coelebs -> Muehlenbeckia axillaris | 1 record(s): Fringilla coelebs eats Muehlenbeckia axillaris |
+| Poa colensoi -> Eurasian chaffinch | gg | Fringilla coelebs -> Poa colensoi | 0 record(s):  |
+| The shepard's lily -> Eurasian chaffinch | gg | Fringilla coelebs -> Ranunculus lyallii | 0 record(s):  |
+| Gaultheria crassa -> Eurasian chaffinch | gf | Fringilla coelebs -> Gaultheria crassa | 1 record(s): Fringilla coelebs eats Gaultheria crassa |
+| Poa colensoi -> European hare | gf | Lepus europaeus -> Poa colensoi | 0 record(s):  |
+| Sprawling wirevine -> European rabbit | gg | Oryctolagus cuniculus -> Muehlenbeckia axillaris | 0 record(s):  |
+| Poa colensoi -> European rabbit | gg | Oryctolagus cuniculus -> Poa colensoi | 0 record(s):  |
+| The shepard's lily -> European rabbit | gf | Oryctolagus cuniculus -> Ranunculus lyallii | 0 record(s):  |
+| Poa colensoi -> Himalayan tahr | gf | Hemitragus jemlahicus -> Poa colensoi | 0 record(s):  |
+| Sprawling wirevine -> Common blackbird | gf | Turdus merula -> Muehlenbeckia axillaris | 1 record(s): Turdus merula eats Muehlenbeckia axillaris |
+| Poa colensoi -> Common blackbird | gg | Turdus merula -> Poa colensoi | 0 record(s):  |
+| The shepard's lily -> Common blackbird | gg | Turdus merula -> Ranunculus lyallii | 0 record(s):  |
+| Gaultheria crassa -> Common blackbird | gf | Turdus merula -> Gaultheria crassa | 1 record(s): Turdus merula eats Gaultheria crassa |
+| Sprawling wirevine -> Tomtit | g | Petroica macrocephala -> Muehlenbeckia axillaris | 1 record(s): Petroica macrocephala eats Muehlenbeckia axillaris |
+| Gaultheria crassa -> Tomtit | g | Petroica macrocephala -> Gaultheria crassa | 1 record(s): Petroica macrocephala eats Gaultheria crassa |
+| Alpine Totara -> Tomtit | g | Petroica macrocephala -> Podocarpus nivalis | 1 record(s): Petroica macrocephala eats Podocarpus nivalis |
+| Sprawling wirevine -> Silvereye | g | Zosterops lateralis -> Muehlenbeckia axillaris | 1 record(s): Zosterops lateralis eats Muehlenbeckia axillaris |
+| Gaultheria crassa -> Silvereye | g | Zosterops lateralis -> Gaultheria crassa | 1 record(s): Zosterops lateralis eats Gaultheria crassa |
+| Alpine Totara -> Silvereye | g | Zosterops lateralis -> Podocarpus nivalis | 1 record(s): Zosterops lateralis eats Podocarpus nivalis |
+| Sprawling wirevine -> Common brushtail possum | gg | Trichosurus vulpecula -> Muehlenbeckia axillaris | 0 record(s):  |
+| Alpine Totara -> Common brushtail possum | gg | Trichosurus vulpecula -> Podocarpus nivalis | 0 record(s):  |
+| Poa colensoi -> Feral cat | gf | Felis catus -> Poa colensoi | 0 record(s):  |
+| Gaultheria crassa -> European hedgehog | gf | Erinaceus europaeus -> Gaultheria crassa | 0 record(s):  |
 
 ### Links with no GloBI record (be careful with these)
 (none)

@@ -50,46 +50,46 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-28. 
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
-| Chia -> House Finch | gg | Haemorhous mexicanus -> Salvia columbariae | not queried |
-| Ganagra -> House Finch | gg | Haemorhous mexicanus -> Rumex hymenosepalus | not queried |
-| Beavertail cactus -> House Finch | gg | Haemorhous mexicanus -> Opuntia basilaris | not queried |
-| Yellow pepperwort -> House Finch | gf | Haemorhous mexicanus -> Lepidium flavum | not queried |
-| Desert trumpet -> House Finch | gf | Haemorhous mexicanus -> Eriogonum inflatum | not queried |
-| Chia -> White-crowned Sparrow | gg | Zonotrichia leucophrys -> Salvia columbariae | not queried |
-| Ganagra -> White-crowned Sparrow | gg | Zonotrichia leucophrys -> Rumex hymenosepalus | not queried |
-| Yellow pepperwort -> White-crowned Sparrow | gf | Zonotrichia leucophrys -> Lepidium flavum | not queried |
-| Desert trumpet -> White-crowned Sparrow | gf | Zonotrichia leucophrys -> Eriogonum inflatum | not queried |
-| Chia -> White-lined sphinx | gg | Hyles lineata -> Salvia columbariae | not queried |
-| Ganagra -> White-lined sphinx | g | Hyles lineata -> Rumex hymenosepalus | not queried |
-| Beavertail cactus -> White-lined sphinx | gf | Hyles lineata -> Opuntia basilaris | not queried |
-| Yellow pepperwort -> White-lined sphinx | gf | Hyles lineata -> Lepidium flavum | not queried |
-| Desert evening primrose -> White-lined sphinx | gg | Hyles lineata -> Oenothera primiveris | not queried |
-| Desert trumpet -> White-lined sphinx | gg | Hyles lineata -> Eriogonum inflatum | not queried |
-| Chia -> Western pygmy blue | gg | Brephidium exilis -> Salvia columbariae | not queried |
-| Ganagra -> Western pygmy blue | gf | Brephidium exilis -> Rumex hymenosepalus | not queried |
-| Yellow pepperwort -> Western pygmy blue | gg | Brephidium exilis -> Lepidium flavum | not queried |
-| Desert trumpet -> Western pygmy blue | gg | Brephidium exilis -> Eriogonum inflatum | not queried |
-| Beavertail cactus -> White-tailed antelope squirrel | g | Ammospermophilus leucurus -> Opuntia basilaris | not queried |
-| Beavertail cactus -> Desert cottontail | gg | Sylvilagus audubonii -> Opuntia basilaris | not queried |
-| Yellow pepperwort -> Desert cottontail | gf | Sylvilagus audubonii -> Lepidium flavum | not queried |
-| Chia -> Common raven | gg | Corvus corax -> Salvia columbariae | not queried |
-| Ganagra -> Common raven | gg | Corvus corax -> Rumex hymenosepalus | not queried |
-| Yellow pepperwort -> Common raven | gg | Corvus corax -> Lepidium flavum | not queried |
-| Desert evening primrose -> Common raven | gg | Corvus corax -> Oenothera primiveris | not queried |
-| Desert trumpet -> Common raven | gf | Corvus corax -> Eriogonum inflatum | not queried |
-| White-lined sphinx -> Say's Phoebe | g | Sayornis saya -> Hyles lineata | not queried |
-| White-crowned Sparrow -> American badger | g | Taxidea taxus -> Zonotrichia leucophrys | not queried |
-| White-tailed antelope squirrel -> American badger | g | Taxidea taxus -> Ammospermophilus leucurus | not queried |
-| White-crowned Sparrow -> Bobcat | g | Lynx rufus -> Zonotrichia leucophrys | not queried |
-| White-tailed antelope squirrel -> Bobcat | g | Lynx rufus -> Ammospermophilus leucurus | not queried |
-| Desert cottontail -> Bobcat | g | Lynx rufus -> Sylvilagus audubonii | not queried |
-| American badger -> Bobcat | g | Lynx rufus -> Taxidea taxus | not queried |
-| Shadscale -> House Finch | gg | Haemorhous mexicanus -> Atriplex confertifolia | not queried |
-| Shadscale -> White-crowned Sparrow | gf | Zonotrichia leucophrys -> Atriplex confertifolia | not queried |
-| Shadscale -> White-lined sphinx | gf | Hyles lineata -> Atriplex confertifolia | not queried |
-| Shadscale -> Western pygmy blue | gg | Brephidium exilis -> Atriplex confertifolia | not queried |
-| Shadscale -> Common raven | gg | Corvus corax -> Atriplex confertifolia | not queried |
-| Common raven -> Coyote | g | Canis latrans -> Corvus corax | not queried |
+| Chia -> House Finch | gg | Haemorhous mexicanus -> Salvia columbariae | 0 record(s):  |
+| Ganagra -> House Finch | gg | Haemorhous mexicanus -> Rumex hymenosepalus | 0 record(s):  |
+| Beavertail cactus -> House Finch | gg | Haemorhous mexicanus -> Opuntia basilaris | 0 record(s):  |
+| Yellow pepperwort -> House Finch | gf | Haemorhous mexicanus -> Lepidium flavum | 0 record(s):  |
+| Desert trumpet -> House Finch | gf | Haemorhous mexicanus -> Eriogonum inflatum | 0 record(s):  |
+| Chia -> White-crowned Sparrow | gg | Zonotrichia leucophrys -> Salvia columbariae | 0 record(s):  |
+| Ganagra -> White-crowned Sparrow | gg | Zonotrichia leucophrys -> Rumex hymenosepalus | 0 record(s):  |
+| Yellow pepperwort -> White-crowned Sparrow | gf | Zonotrichia leucophrys -> Lepidium flavum | 0 record(s):  |
+| Desert trumpet -> White-crowned Sparrow | gf | Zonotrichia leucophrys -> Eriogonum inflatum | 0 record(s):  |
+| Chia -> White-lined sphinx | gg | Hyles lineata -> Salvia columbariae | 0 record(s):  |
+| Ganagra -> White-lined sphinx | g | Hyles lineata -> Rumex hymenosepalus | 1 record(s): Hyles lineata eats Rumex hymenosepalus |
+| Beavertail cactus -> White-lined sphinx | gf | Hyles lineata -> Opuntia basilaris | 0 record(s):  |
+| Yellow pepperwort -> White-lined sphinx | gf | Hyles lineata -> Lepidium flavum | 0 record(s):  |
+| Desert evening primrose -> White-lined sphinx | gg | Hyles lineata -> Oenothera primiveris | 0 record(s):  |
+| Desert trumpet -> White-lined sphinx | gg | Hyles lineata -> Eriogonum inflatum | 0 record(s):  |
+| Chia -> Western pygmy blue | gg | Brephidium exilis -> Salvia columbariae | 0 record(s):  |
+| Ganagra -> Western pygmy blue | gf | Brephidium exilis -> Rumex hymenosepalus | 0 record(s):  |
+| Yellow pepperwort -> Western pygmy blue | gg | Brephidium exilis -> Lepidium flavum | 0 record(s):  |
+| Desert trumpet -> Western pygmy blue | gg | Brephidium exilis -> Eriogonum inflatum | 0 record(s):  |
+| Beavertail cactus -> White-tailed antelope squirrel | g | Ammospermophilus leucurus -> Opuntia basilaris | 1 record(s): Ammospermophilus leucurus eats Opuntia basilaris |
+| Beavertail cactus -> Desert cottontail | gg | Sylvilagus audubonii -> Opuntia basilaris | 0 record(s):  |
+| Yellow pepperwort -> Desert cottontail | gf | Sylvilagus audubonii -> Lepidium flavum | 0 record(s):  |
+| Chia -> Common raven | gg | Corvus corax -> Salvia columbariae | 0 record(s):  |
+| Ganagra -> Common raven | gg | Corvus corax -> Rumex hymenosepalus | 0 record(s):  |
+| Yellow pepperwort -> Common raven | gg | Corvus corax -> Lepidium flavum | 0 record(s):  |
+| Desert evening primrose -> Common raven | gg | Corvus corax -> Oenothera primiveris | 0 record(s):  |
+| Desert trumpet -> Common raven | gf | Corvus corax -> Eriogonum inflatum | 0 record(s):  |
+| White-lined sphinx -> Say's Phoebe | g | Sayornis saya -> Hyles lineata | 1 record(s): Sayornis saya preysOn Hyles lineata |
+| White-crowned Sparrow -> American badger | g | Taxidea taxus -> Zonotrichia leucophrys | 1 record(s): Taxidea taxus eats Zonotrichia leucophrys |
+| White-tailed antelope squirrel -> American badger | g | Taxidea taxus -> Ammospermophilus leucurus | 1 record(s): Taxidea taxus eats Ammospermophilus leucurus |
+| White-crowned Sparrow -> Bobcat | g | Lynx rufus -> Zonotrichia leucophrys | 1 record(s): Lynx rufus eats Zonotrichia leucophrys |
+| White-tailed antelope squirrel -> Bobcat | g | Lynx rufus -> Ammospermophilus leucurus | 2 record(s): Lynx rufus eats Ammospermophilus leucurus |
+| Desert cottontail -> Bobcat | g | Lynx rufus -> Sylvilagus audubonii | 3 record(s): Lynx rufus eats Sylvilagus audubonii; Lynx rufus preysOn Sylvilagus audubonii |
+| American badger -> Bobcat | g | Lynx rufus -> Taxidea taxus | 1 record(s): Lynx rufus eats Taxidea taxus |
+| Shadscale -> House Finch | gg | Haemorhous mexicanus -> Atriplex confertifolia | 0 record(s):  |
+| Shadscale -> White-crowned Sparrow | gf | Zonotrichia leucophrys -> Atriplex confertifolia | 0 record(s):  |
+| Shadscale -> White-lined sphinx | gf | Hyles lineata -> Atriplex confertifolia | 0 record(s):  |
+| Shadscale -> Western pygmy blue | gg | Brephidium exilis -> Atriplex confertifolia | 0 record(s):  |
+| Shadscale -> Common raven | gg | Corvus corax -> Atriplex confertifolia | 0 record(s):  |
+| Common raven -> Coyote | g | Canis latrans -> Corvus corax | 1 record(s): Canis latrans eats Corvus corax |
 
 ### Links with no GloBI record (be careful with these)
 (none)
