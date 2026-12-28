@@ -20,6 +20,7 @@ SOURCES = {
     'wikidata': ('CC0 1.0', 'https://creativecommons.org/publicdomain/zero/1.0/'),
     'osm': ('ODbL 1.0', 'https://opendatacommons.org/licenses/odbl/1-0/'),
     'resolve': ('CC BY 4.0', 'https://creativecommons.org/licenses/by/4.0/'),
+    'wh60': ('CC BY 4.0', 'https://creativecommons.org/licenses/by/4.0/'),   # 60 World Heritage boundaries traced from nomination maps (Tumturk, Zenodo 25009871)
 }
 
 
