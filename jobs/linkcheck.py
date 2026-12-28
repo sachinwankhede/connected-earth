@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""jobs/linkcheck.py: date the official-site source entries of main places by checking the page still exists (#1958, #1662).
+"""jobs/linkcheck.py: date the official-site source entries of places (pilot ones too: they need the day before they can move to main, #2146) by checking the page still exists (#1958, #1662).
 Entries of the allowed group "Official park and heritage sites (link check only)" that are `at: unknown` get `at` = today when the page answers (status 200 to 399). The day means "the page was there and checked on this day", not "this is when the fact was read": no page content is read, copied or stored, and an entry gets no `rev`. A page that answers 404 or 410 is reported, left `unknown` and never guessed; any other answer (a block, a timeout) leaves it for the next run. robots.txt of the host is honoured and requests are paced. Writes `updateplaces` lines; writes no data itself. Usage: linkcheck.py --out lines.json --report report.md [--max 60]"""
 import datetime, json, os, sys, time, urllib.parse, urllib.request, urllib.robotparser
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
@@ -12,11 +12,10 @@ def hosts(root=ROOT):
     return set(json.load(open(os.path.join(root, 'lib', 'allowed_sources.json')))['sources'].get(GROUP, {}).get('hosts', []))
 
 def pending(root, only):
-    """-> [(place id, index, url)] for each `unknown` entry of a main place whose host is in `only` and that has no `rev`."""
+    """-> [(place id, index, url)] for each `unknown` entry of a place whose host is in `only` and that has no `rev`."""
     import place_inputs
     out = []
     for pid, e in place_inputs.places(root):
-        if e.get('stage') == 'pilot': continue
         for i, s in enumerate(e.get('sources') or []):
             if s.get('at') == 'unknown' and not s.get('rev') and urllib.parse.urlparse(s.get('url') or '').netloc in only: out.append((pid, i, s['url']))
     return out
