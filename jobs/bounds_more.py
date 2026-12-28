@@ -227,8 +227,22 @@ def known_area(e):
     except Exception as x: print('no area', e['id'], x, flush=True); return None
 MIN_KM2 = 5   # with no area on record, a place that is not local needs an outline at least this large
 TOO_SMALL = 0.1   # an outline under this share of the area on the place's Wikidata item is one piece of the place, not the place (#1617)
+def move_into(root, pid, url, rr):
+    """Move the map point of `pid` to the nearest point inside its saved outline, the outline's link as the source. -> (the place as written, None) or (None, why)."""
+    import places as PL
+    w = PL.Places(root); p = w.places.get(pid)
+    at = p and oc.inside_point_near(p['lon'], p['lat'], rr)
+    if not at: return None, 'no point inside was found'
+    src = '%s (the point of this place lay %.1f km outside this boundary; moved to the nearest point inside it; old point %.4f,%.4f)' % (url, oc.distance_km(p['lon'], p['lat'], rr), p['lat'], p['lon'])
+    r = w.update(pid, {'lon': at[0], 'lat': at[1], 'pinsrc': src})
+    if r['status'] != 'updated': return None, '; '.join(r.get('errors') or [str(r.get('reason'))])
+    return w.places[pid], None
+
+
 def run(want=(), root=ROOT, now=None, area=None):
-    """Find the outline of every park without one (the places named in `want` when given), write the file and its credit record, record a miss for the rest. Returns (got, missing places)."""
+    """Find the outline of every park without one (the places named in `want` when given), write the file and its credit record, record a miss for the rest. Returns (got, missing places).
+    `id:move` says the shape is the right site and only the map point is rough (a site of several areas): a set-aside outline is kept and the point moves into it, in the same run."""
+    moving = {i[:-5] for i in want if i.endswith(':move')}; want = [i[:-5] if i.endswith(':move') else i for i in want]
     out = os.path.join(root, 'data', 'outlines'); os.makedirs(out, exist_ok=True); got = 0; missing = []
     rec = outline_records.OutlineRecords(root); now = now or photo_registry._utcnow()
     every = lambda: places(root, want) if want else places(root)
@@ -250,7 +264,7 @@ def run(want=(), root=ROOT, now=None, area=None):
             pf = os.path.join(root, 'data', 'places', pid + '.json')
             rec.record(pid, src, page=outline_records.padus_page(o.get('n')) if src == 'padus' else None, now=now, inputs=outline_records.outline_inputs(json.load(open(pf))) if os.path.exists(pf) else None)
     for d, pid in oc.outside(root, 5.0):   # the validator's rule (#977): one bad outline must not stop the whole run, so set the new one aside for a check (#1617)
-        if pid in had: continue
+        if pid in had or pid in moving: continue
         with open(os.path.join(out, pid + '.json')) as h: rr = json.load(h).get('r') or []   # say what was found, so a person can tell a wrong outline from a rough map point
         xs = [x for r in rr for x in r[0::2]]; ys = [y for r in rr for y in r[1::2]]
         at = (rec.recs.get(pid) or {}).get('inputs') or {}
@@ -267,6 +281,14 @@ def run(want=(), root=ROOT, now=None, area=None):
         if not km2 and (e.get('level') == 'local' or size >= MIN_KM2): continue
         rec.drop(e['id'], 'wrong', now=now); got -= 1; missing.append(e)
         print('set aside', e['id'], '(outline %g km2, the place is %s km2)' % (round(size, 1), round(km2) if km2 else 'of unknown'), flush=True)
+    for d, pid in oc.outside(root, 5.0):
+        if pid not in moving or pid in had or not rec.has(pid): continue
+        with open(os.path.join(out, pid + '.json')) as h: rr = json.load(h).get('r') or []
+        moved, why = move_into(root, pid, rec.recs[pid].get('page'), rr)
+        if moved:
+            rec.recs[pid]['inputs'] = outline_records.outline_inputs(moved); print('moved', pid, 'into its outline: %s,%s' % (moved['lat'], moved['lon']), flush=True); continue
+        os.remove(os.path.join(out, pid + '.json')); rec.drop(pid, 'wrong', now=now); got -= 1; missing += [e for e in every() if e['id'] == pid]
+        print('set aside', pid, '(the point could not move into it: %s)' % why, flush=True)
     rec.commit()
     return got, missing
 if __name__ == '__main__':

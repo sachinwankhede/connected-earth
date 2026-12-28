@@ -514,6 +514,13 @@ class FarPinMove(Base):   # #2390: a point moved far is another place on the gro
         r = P.Places(self.d).update('p1', dict(self.move), area='search'); self.assertEqual((r['status'], r['reason']), ('refused', 'pin'))
 
 
+    def test_a_far_move_into_the_places_own_outline_is_the_same_place(self):   # #1443
+        import place_inputs
+        RT.w(self.d, 'data/outlines/p1.json', {'n': 'p', 'r': [[-90.1, 44.9, -89.9, 44.9, -89.9, 45.1, -90.1, 45.1, -90.1, 44.9]], 's': 'osm'})
+        r = P.Places(self.d).update('p1', dict(self.move)); self.assertEqual(r['status'], 'updated', r)
+        self.assertNotIn('area', place_inputs.PlaceInputs(self.d).recs['p1'])   # the old point's records do not carry over: the evidence step reads them again from the outline
+
+
 class PinSourceIsALink(Base):   # #2395
     def test_a_sentence_is_refused_for_a_new_and_a_moved_point(self):
         said = 'Wikidata coordinate of the item'
