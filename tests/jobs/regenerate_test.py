@@ -258,7 +258,7 @@ class PromoteWithoutChange(unittest.TestCase):
         import places as PL
         w = PL.Places(root); pid = next((i for i, e in w.places.items() if e.get('stage') == 'pilot' and not w.admission(dict(e, stage='main')) and e.get('nodes')), None)
         if not pid: self.skipTest('no ready pilot place')
-        with mock.patch('admission.unsourced', return_value=[]):
+        with mock.patch('admission.unsourced', return_value=[]), mock.patch.object(T, 'own_links', return_value=([], {})):   # no GloBI in a test: a slow answer there hung the job
             out = T.run(root, [pid], dry=True, build=lambda *a, **k: ({'nodes': [], 'raw': [], 'ev': {}}, None), evidence=lambda *a, **k: ({}, []), cd_pairs={})
         self.assertEqual((out[0]['status'], out[0].get('promoted')), ('updated', True), out[0])
 
@@ -274,7 +274,8 @@ class DatedWhenRead(unittest.TestCase):   # #1544: a full regenerate dates GBIF 
         def build(cand, p, full, work, outline):
             os.makedirs(os.path.join(work, 'drafts'), exist_ok=True); J.dump(dict(id=p, **({'failed': 1} if failed else {})), open(os.path.join(work, 'drafts', p + '.json'), 'w'))
             return {'nodes': [], 'raw': [], 'ev': {}}, None
-        return T.run(root, [pid], dry=True, build=build, evidence=lambda *a, **k: ({}, []), cd_pairs={})[0]
+        with mock.patch.object(T, 'own_links', return_value=([], {})):
+            return T.run(root, [pid], dry=True, build=build, evidence=lambda *a, **k: ({}, []), cd_pairs={})[0]
 
     def test_a_clean_read_dates_the_sources_even_when_nothing_else_is_new(self):
         r = self._run(False); self.assertEqual((r['status'], r.get('dated')), ('updated', True), r)
