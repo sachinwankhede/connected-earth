@@ -381,8 +381,12 @@ class Places:
         if other: errs.append('the article %r is already the article of %s' % (new.get('imgwiki'), ', '.join(other)))
         if errs: return _res('update', 'refused', pid, dry, reason='place', errors=errs)
         import place_inputs; old_sp = set(place_inputs.species_of(self.places[pid], self.tab))
-        base = dict(self.places[pid], nodes=[]) if far else self.places[pid]   # far: every species needs a record from the new area (#2390)
-        if far and old_sp and set(place_inputs.species_of(new, self.tab)) and area == 'search': area = None
+        import outline_check as oc
+        of = os.path.join(self.root, 'data', 'outlines', pid + '.json')
+        into = far and os.path.exists(of) and oc.inside(new.get('lon'), new.get('lat'), json.load(open(of)).get('r') or [])   # a rough point moved into the place's own outline: the area is the outline, so it is the same place (#1443, owner 28 Dec)
+        elsewhere = far and not into
+        base = dict(self.places[pid], nodes=[]) if elsewhere else self.places[pid]   # another area: every species needs a record from it (#2390)
+        if elsewhere and old_sp and set(place_inputs.species_of(new, self.tab)) and area == 'search': area = None
         errs = self._area_problems(base, new, area)
         if errs: return _res('update', 'refused', pid, dry, reason='area', errors=errs)
         un = 0
@@ -394,7 +398,7 @@ class Places:
             kind = lambda w: 'unsourced' if w.endswith('without evidence') else w.split(' ')[0]
             seen = {kind(w) for w in before} | {'links', 'species', 'plants'}; worse = [w for w in worse if kind(w) not in seen]
         if un: worse.append('%d species without area evidence' % un)
-        if worse and not far: return _res('update', 'refused', pid, dry, reason='admission', errors=worse)   # far: the old web's floors were met with another area's species
+        if worse and not elsewhere: return _res('update', 'refused', pid, dry, reason='admission', errors=worse)   # far: the old web's floors were met with another area's species
         if self.places[pid].get('stage') == 'pilot' and new.get('stage') != 'pilot' and not os.path.exists(os.path.join(self.root, 'data', 'outlines', pid + '.json')):   # a species is verified against the outline, so a place enters main only with one (#1617)
             return _res('update', 'refused', pid, dry, reason='outline', errors=['a place needs an outline to enter main'])
         if self.places[pid].get('stage') == 'pilot' and new.get('stage') != 'pilot':   # sourced before it moves (owner 22 Dec, #2122), held here too and not only by the callers (owner 25 Dec); places already on main are not re-judged on edits
@@ -407,7 +411,7 @@ class Places:
             if far:
                 pi = place_inputs.PlaceInputs(self.root)
                 if pi.recs.get(pid, {}).pop('area', None) is not None: pi.commit()
-            self._promote_used(new); self._write(pid, new); self._record_area(self.places[pid], area, set() if far else old_sp)
+            self._promote_used(new); self._write(pid, new); self._record_area(self.places[pid], area, set() if elsewhere else old_sp)
             if pinsrc:
                 import place_inputs; pi = place_inputs.PlaceInputs(self.root); pi.set_pin(pid, pinsrc, new.get('lat'), new.get('lon')); pi.commit()
             if dropstory and 'story' not in new:

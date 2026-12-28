@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """#977: jobs/bounds_more.py writes the credit record of every outline it finds and a miss for every park it does not, and does not retry a miss before its delay is over."""
+from unittest import mock
 import datetime, json, os, sys, tempfile, unittest
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, os.path.join(ROOT, 'jobs')); sys.path.insert(0, os.path.join(ROOT, 'lib'))
@@ -94,6 +95,19 @@ class AcquireTests(unittest.TestCase):
         self.assertEqual(r.recs['wd']['page'], 'https://www.wikidata.org/wiki/Q1'); self.assertIn('osmtype=R', r.recs['os']['page'])
         self.assertEqual(r.miss_['no']['status'], 'none'); self.assertEqual(r.miss_['no']['attempts'], 1)
         self.assertEqual(r.check(), []); self.assertNotIn('city', r.miss_)   # not a park: not looked for
+
+    def test_a_named_site_moves_the_rough_point_into_its_outline(self):   # #1443
+        put(self.root, 'data/places/os.json', {'id': 'os', 'name': 'OS National Park', 'lat': 0.05, 'lon': 0.18, 'park': True})
+        import places as PL
+        seen = []
+        class W:
+            def __init__(s, root): s.places = {'os': json.load(open(os.path.join(root, 'data/places/os.json')))}
+            def update(s, pid, ch): seen.append(ch); s.places[pid].update({k: v for k, v in ch.items() if k != 'pinsrc'}); return {'status': 'updated'}
+        with mock.patch.object(PL, 'Places', W): got, missing = bm.run(want=['os:move'], root=self.root, now=NOW)
+        self.assertEqual((got, missing), (1, []))
+        self.assertIn('osmid=9 (the point of this place lay', seen[0]['pinsrc'])
+        r = orc.OutlineRecords(self.root); self.assertEqual(r.recs['os']['inputs']['lat'], seen[0]['lat'])
+        self.assertTrue(os.path.exists(os.path.join(self.root, 'data/outlines/os.json')))
 
     def test_a_miss_is_not_retried_before_its_delay_and_is_afterwards(self):
         bm.run(root=self.root, now=NOW)
