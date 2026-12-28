@@ -1,6 +1,6 @@
 # Research file: Harriman State Park (nyharriman)
 
-Retrieved 2026-12-27. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-28. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 New York, USA. Coordinates 41.2305, -74.093. Kind: Forest.
@@ -19,7 +19,7 @@ Sassafras (Sassafras albidum), Japanese Wineberry (Rubus phoenicolasius), Japane
 
 ## 4. Wikipedia text
 ### Harriman State Park (New York)
-Source: <https://en.wikipedia.org/wiki/Harriman_State_Park_%28New_York%29> (CC BY-SA), retrieved 2026-12-27. Revision 1382393318.
+Source: <https://en.wikipedia.org/wiki/Harriman_State_Park_%28New_York%29> (CC BY-SA), retrieved 2026-12-28. Revision 1382393318.
 
 Harriman State Park is a 48,556-acre (196.50 km2) state park in the U.S. state of New York. Located in Rockland and Orange counties 30 miles (48 km) north of New York City, it is the state's second largest, and features 31 lakes, multiple streams, public camping area, and great vistas. Its over 200 miles (320 km) of trails, maintained by volunteers from the New York–New Jersey Trail Conference, are a haven for hikers.
 On its northeastern edge, Harriman State Park borders the 5,000-acre (20 km2) Bear Mountain State Park and the United States Military Academy's 16,000-acre (65 km2) forest reserve. To the southwest, it partly borders the state-owned 22,000-acre (89 km2) Sterling Forest reserve. Together with the state's 1,900-acre (7.7 km2) Storm King, these contiguous protected forests are almost as large as Harriman alone.
@@ -73,70 +73,70 @@ Arden Valley Road
 Orange-Rockland CR 106
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-27. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-28. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
-| White Oak -> Tufted Titmouse | gg | Baeolophus bicolor -> Quercus alba | 0 record(s):  |
-| Japanese Angelica Tree -> Tufted Titmouse | gg | Baeolophus bicolor -> Aralia elata | 0 record(s):  |
-| Sassafras -> Tufted Titmouse | g | Baeolophus bicolor -> Sassafras albidum | 1 record(s): Baeolophus bicolor eats Sassafras albidum |
-| American beech -> Tufted Titmouse | gf | Baeolophus bicolor -> Fagus grandifolia | 0 record(s):  |
-| Japanese Wineberry -> White-tailed deer | gg | Odocoileus virginianus -> Rubus phoenicolasius | 0 record(s):  |
-| White Oak -> White-tailed deer | gg | Odocoileus virginianus -> Quercus alba | 0 record(s):  |
-| Arrow-wood -> White-tailed deer | gg | Odocoileus virginianus -> Viburnum dentatum | 0 record(s):  |
-| Japanese Angelica Tree -> White-tailed deer | gg | Odocoileus virginianus -> Aralia elata | 0 record(s):  |
-| American beech -> White-tailed deer | g | Odocoileus virginianus -> Fagus grandifolia | 0 record(s):  |
-| Japanese Wineberry -> Eastern gray squirrel | gg | Sciurus carolinensis -> Rubus phoenicolasius | 0 record(s):  |
-| White Oak -> Eastern gray squirrel | g | Sciurus carolinensis -> Quercus alba | 0 record(s):  |
-| Japanese Wineberry -> Eastern Tent Caterpillar | gg | Malacosoma americana -> Rubus phoenicolasius | 0 record(s):  |
-| White Oak -> Eastern Tent Caterpillar | gg | Malacosoma americana -> Quercus alba | 0 record(s):  |
-| American beech -> Eastern Tent Caterpillar | g | Malacosoma americana -> Fagus grandifolia | 0 record(s):  |
-| Japanese Wineberry -> Hickory Tussock Moth | gg | Lophocampa caryae -> Rubus phoenicolasius | 0 record(s):  |
-| White Oak -> Hickory Tussock Moth | g | Lophocampa caryae -> Quercus alba | 1 record(s): Lophocampa caryae eats Quercus alba |
-| American beech -> Hickory Tussock Moth | g | Lophocampa caryae -> Fagus grandifolia | 0 record(s):  |
-| White Oak -> Blue Jay | gg | Cyanocitta cristata -> Quercus alba | 0 record(s):  |
-| American beech -> Blue Jay | g | Cyanocitta cristata -> Fagus grandifolia | 0 record(s):  |
-| Japanese Wineberry -> Gray Catbird | gg | Dumetella carolinensis -> Rubus phoenicolasius | 0 record(s):  |
-| Japanese Angelica Tree -> Gray Catbird | gg | Dumetella carolinensis -> Aralia elata | 0 record(s):  |
-| Sassafras -> Gray Catbird | g | Dumetella carolinensis -> Sassafras albidum | 1 record(s): Dumetella carolinensis eats Sassafras albidum |
-| Arrow-wood -> American Robin | g | Turdus migratorius -> Viburnum dentatum | 1 record(s): Turdus migratorius eats Viburnum dentatum |
-| Japanese Angelica Tree -> American Robin | gg | Turdus migratorius -> Aralia elata | 0 record(s):  |
-| Sassafras -> American Robin | g | Turdus migratorius -> Sassafras albidum | 1 record(s): Turdus migratorius eats Sassafras albidum |
-| Japanese Angelica Tree -> Red-eyed Vireo | gg | Vireo olivaceus -> Aralia elata | 0 record(s):  |
-| Sassafras -> Red-eyed Vireo | g | Vireo olivaceus -> Sassafras albidum | 1 record(s): Vireo olivaceus eats Sassafras albidum |
-| Japanese Wineberry -> Raccoon | gg | Procyon lotor -> Rubus phoenicolasius | 0 record(s):  |
-| White Oak -> Raccoon | gg | Procyon lotor -> Quercus alba | 0 record(s):  |
-| Sassafras -> Raccoon | gf | Procyon lotor -> Sassafras albidum | 0 record(s):  |
-| American beech -> Raccoon | gf | Procyon lotor -> Fagus grandifolia | 0 record(s):  |
-| White-tailed deer -> Raccoon | g | Procyon lotor -> Odocoileus virginianus | 3 record(s): Procyon lotor lotor eats Odocoileus virginianus; Procyon lotor eats Odocoileus virginianus |
-| Eastern gray squirrel -> Raccoon | g | Procyon lotor -> Sciurus carolinensis | 1 record(s): Procyon lotor preysOn Sciurus carolinensis |
-| Eastern gray squirrel -> Yellow ratsnake | g | Pantherophis alleghaniensis -> Sciurus carolinensis | 2 record(s): Pantherophis alleghaniensis eats Sciurus carolinensis; Pantherophis alleghaniensis preysOn Sciurus carolinensis |
-| Japanese Angelica Tree -> American black bear | gg | Ursus americanus -> Aralia elata | 0 record(s):  |
-| Sassafras -> American black bear | g | Ursus americanus -> Sassafras albidum | 1 record(s): Ursus americanus eats Sassafras albidum |
-| American beech -> American black bear | g | Ursus americanus -> Fagus grandifolia | 0 record(s):  |
-| White-tailed deer -> American black bear | g | Ursus americanus -> Odocoileus virginianus | 2 record(s): Ursus americanus eats Odocoileus virginianus; Ursus americanus preysOn Odocoileus virginianus |
-| White-tailed deer -> Bobcat | g | Lynx rufus -> Odocoileus virginianus | 5+ record(s): Lynx rufus eats Odocoileus virginianus; Lynx rufus preysOn Odocoileus virginianus |
-| Eastern gray squirrel -> Bobcat | g | Lynx rufus -> Sciurus carolinensis | 4 record(s): Lynx rufus eats Sciurus carolinensis; Lynx rufus rufus preysOn Sciurus carolinensis; Lynx rufus preysOn Sciurus carolinensis |
-| Gray Catbird -> Bobcat | g | Lynx rufus -> Dumetella carolinensis | 1 record(s): Lynx rufus eats Dumetella carolinensis |
-| Raccoon -> Bobcat | g | Lynx rufus -> Procyon lotor | 4 record(s): Lynx rufus eats Procyon lotor; Lynx rufus preysOn Procyon lotor |
-| Japanese Wineberry -> Coyote | gg | Canis latrans -> Rubus phoenicolasius | 0 record(s):  |
-| Japanese Angelica Tree -> Coyote | gf | Canis latrans -> Aralia elata | 0 record(s):  |
-| Sassafras -> Coyote | gf | Canis latrans -> Sassafras albidum | 0 record(s):  |
-| White-tailed deer -> Coyote | g | Canis latrans -> Odocoileus virginianus | 5+ record(s): Coyote eats Odocoileus virginianus; Canis latrans eats Odocoileus virginianus; Canis latrans preysOn Odocoileus virginianus |
-| Eastern gray squirrel -> Coyote | g | Canis latrans -> Sciurus carolinensis | 3 record(s): Canis latrans eats Sciurus carolinensis; Canis latrans preysOn Sciurus carolinensis |
-| Gray Catbird -> Coyote | g | Canis latrans -> Dumetella carolinensis | 1 record(s): Canis latrans eats Dumetella carolinensis |
-| Raccoon -> Coyote | g | Canis latrans -> Procyon lotor | 3 record(s): Canis latrans eats Procyon lotor; Canis latrans preysOn Procyon lotor |
-| Japanese Wineberry -> Northern Cardinal | gg | Cardinalis cardinalis -> Rubus phoenicolasius | 0 record(s):  |
-| Mapleleaf viburnum -> Northern Cardinal | gg | Cardinalis cardinalis -> Viburnum acerifolium | 0 record(s):  |
-| Many-flowered Rose -> Northern Cardinal | gg | Cardinalis cardinalis -> Rosa multiflora | 0 record(s):  |
-| Striped maple -> Northern Cardinal | gg | Cardinalis cardinalis -> Acer pensylvanicum | 0 record(s):  |
-| Mapleleaf viburnum -> White-tailed deer | g | Odocoileus virginianus -> Viburnum acerifolium | 1 record(s): Odocoileus virginianus eats Viburnum acerifolium |
-| Many-flowered Rose -> White-tailed deer | gg | Odocoileus virginianus -> Rosa multiflora | 0 record(s):  |
-| Striped maple -> White-tailed deer | gg | Odocoileus virginianus -> Acer pensylvanicum | 0 record(s):  |
-| Japanese Wineberry -> Common Eastern Bumble Bee | g | Bombus impatiens -> Rubus phoenicolasius | 1 record(s): Bombus impatiens eats Rubus phoenicolasius |
-| Mapleleaf viburnum -> Common Eastern Bumble Bee | gg | Bombus impatiens -> Viburnum acerifolium | 0 record(s):  |
-| Many-flowered Rose -> Common Eastern Bumble Bee | g | Bombus impatiens -> Rosa multiflora | 1 record(s): Bombus impatiens eats Rosa multiflora |
-| Striped maple -> Common Eastern Bumble Bee | gg | Bombus impatiens -> Acer pensylvanicum | 0 record(s):  |
+| White Oak -> Tufted Titmouse | gg | Baeolophus bicolor -> Quercus alba | not queried |
+| Japanese Angelica Tree -> Tufted Titmouse | gg | Baeolophus bicolor -> Aralia elata | not queried |
+| Sassafras -> Tufted Titmouse | g | Baeolophus bicolor -> Sassafras albidum | not queried |
+| American beech -> Tufted Titmouse | gf | Baeolophus bicolor -> Fagus grandifolia | not queried |
+| Japanese Wineberry -> White-tailed deer | gg | Odocoileus virginianus -> Rubus phoenicolasius | not queried |
+| White Oak -> White-tailed deer | gg | Odocoileus virginianus -> Quercus alba | not queried |
+| Arrow-wood -> White-tailed deer | gg | Odocoileus virginianus -> Viburnum dentatum | not queried |
+| Japanese Angelica Tree -> White-tailed deer | gg | Odocoileus virginianus -> Aralia elata | not queried |
+| American beech -> White-tailed deer | g | Odocoileus virginianus -> Fagus grandifolia | not queried |
+| Japanese Wineberry -> Eastern gray squirrel | gg | Sciurus carolinensis -> Rubus phoenicolasius | not queried |
+| White Oak -> Eastern gray squirrel | g | Sciurus carolinensis -> Quercus alba | not queried |
+| Japanese Wineberry -> Eastern Tent Caterpillar | gg | Malacosoma americana -> Rubus phoenicolasius | not queried |
+| White Oak -> Eastern Tent Caterpillar | gg | Malacosoma americana -> Quercus alba | not queried |
+| American beech -> Eastern Tent Caterpillar | g | Malacosoma americana -> Fagus grandifolia | not queried |
+| Japanese Wineberry -> Hickory Tussock Moth | gg | Lophocampa caryae -> Rubus phoenicolasius | not queried |
+| White Oak -> Hickory Tussock Moth | g | Lophocampa caryae -> Quercus alba | not queried |
+| American beech -> Hickory Tussock Moth | g | Lophocampa caryae -> Fagus grandifolia | not queried |
+| White Oak -> Blue Jay | gg | Cyanocitta cristata -> Quercus alba | not queried |
+| American beech -> Blue Jay | g | Cyanocitta cristata -> Fagus grandifolia | not queried |
+| Japanese Wineberry -> Gray Catbird | gg | Dumetella carolinensis -> Rubus phoenicolasius | not queried |
+| Japanese Angelica Tree -> Gray Catbird | gg | Dumetella carolinensis -> Aralia elata | not queried |
+| Sassafras -> Gray Catbird | g | Dumetella carolinensis -> Sassafras albidum | not queried |
+| Arrow-wood -> American Robin | g | Turdus migratorius -> Viburnum dentatum | not queried |
+| Japanese Angelica Tree -> American Robin | gg | Turdus migratorius -> Aralia elata | not queried |
+| Sassafras -> American Robin | g | Turdus migratorius -> Sassafras albidum | not queried |
+| Japanese Angelica Tree -> Red-eyed Vireo | gg | Vireo olivaceus -> Aralia elata | not queried |
+| Sassafras -> Red-eyed Vireo | g | Vireo olivaceus -> Sassafras albidum | not queried |
+| Japanese Wineberry -> Raccoon | gg | Procyon lotor -> Rubus phoenicolasius | not queried |
+| White Oak -> Raccoon | gg | Procyon lotor -> Quercus alba | not queried |
+| Sassafras -> Raccoon | gf | Procyon lotor -> Sassafras albidum | not queried |
+| American beech -> Raccoon | gf | Procyon lotor -> Fagus grandifolia | not queried |
+| White-tailed deer -> Raccoon | g | Procyon lotor -> Odocoileus virginianus | not queried |
+| Eastern gray squirrel -> Raccoon | g | Procyon lotor -> Sciurus carolinensis | not queried |
+| Eastern gray squirrel -> Yellow ratsnake | g | Pantherophis alleghaniensis -> Sciurus carolinensis | not queried |
+| Japanese Angelica Tree -> American black bear | gg | Ursus americanus -> Aralia elata | not queried |
+| Sassafras -> American black bear | g | Ursus americanus -> Sassafras albidum | not queried |
+| American beech -> American black bear | g | Ursus americanus -> Fagus grandifolia | not queried |
+| White-tailed deer -> American black bear | g | Ursus americanus -> Odocoileus virginianus | not queried |
+| White-tailed deer -> Bobcat | g | Lynx rufus -> Odocoileus virginianus | not queried |
+| Eastern gray squirrel -> Bobcat | g | Lynx rufus -> Sciurus carolinensis | not queried |
+| Gray Catbird -> Bobcat | g | Lynx rufus -> Dumetella carolinensis | not queried |
+| Raccoon -> Bobcat | g | Lynx rufus -> Procyon lotor | not queried |
+| Japanese Wineberry -> Coyote | gg | Canis latrans -> Rubus phoenicolasius | not queried |
+| Japanese Angelica Tree -> Coyote | gf | Canis latrans -> Aralia elata | not queried |
+| Sassafras -> Coyote | gf | Canis latrans -> Sassafras albidum | not queried |
+| White-tailed deer -> Coyote | g | Canis latrans -> Odocoileus virginianus | not queried |
+| Eastern gray squirrel -> Coyote | g | Canis latrans -> Sciurus carolinensis | not queried |
+| Gray Catbird -> Coyote | g | Canis latrans -> Dumetella carolinensis | not queried |
+| Raccoon -> Coyote | g | Canis latrans -> Procyon lotor | not queried |
+| Japanese Wineberry -> Northern Cardinal | gg | Cardinalis cardinalis -> Rubus phoenicolasius | not queried |
+| Mapleleaf viburnum -> Northern Cardinal | gg | Cardinalis cardinalis -> Viburnum acerifolium | not queried |
+| Many-flowered Rose -> Northern Cardinal | gg | Cardinalis cardinalis -> Rosa multiflora | not queried |
+| Striped maple -> Northern Cardinal | gg | Cardinalis cardinalis -> Acer pensylvanicum | not queried |
+| Mapleleaf viburnum -> White-tailed deer | g | Odocoileus virginianus -> Viburnum acerifolium | not queried |
+| Many-flowered Rose -> White-tailed deer | gg | Odocoileus virginianus -> Rosa multiflora | not queried |
+| Striped maple -> White-tailed deer | gg | Odocoileus virginianus -> Acer pensylvanicum | not queried |
+| Japanese Wineberry -> Common Eastern Bumble Bee | g | Bombus impatiens -> Rubus phoenicolasius | not queried |
+| Mapleleaf viburnum -> Common Eastern Bumble Bee | gg | Bombus impatiens -> Viburnum acerifolium | not queried |
+| Many-flowered Rose -> Common Eastern Bumble Bee | g | Bombus impatiens -> Rosa multiflora | not queried |
+| Striped maple -> Common Eastern Bumble Bee | gg | Bombus impatiens -> Acer pensylvanicum | not queried |
 
 ### Links with no GloBI record (be careful with these)
 - Japanese Angelica Tree -> Common Eastern Bumble Bee (not queried this run)
