@@ -263,18 +263,6 @@
 },
 "status": "none"
 },
-"whbelize": {
-"attempts": 1,
-"checkedAt": "2026-12-23T12:06:30.294170+00:00",
-"expiresAt": "2026-12-23T14:06:30.294170+00:00",
-"status": "wrong"
-},
-"whcapefloral": {
-"attempts": 1,
-"checkedAt": "2026-12-26T00:35:09.645288+00:00",
-"expiresAt": "2026-12-26T02:35:09.645288+00:00",
-"status": "wrong"
-},
 "whcarpathian": {
 "attempts": 1,
 "checkedAt": "2026-12-24T20:16:53.702821+00:00",
