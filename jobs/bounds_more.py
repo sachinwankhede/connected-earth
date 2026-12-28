@@ -253,7 +253,9 @@ def run(want=(), root=ROOT, now=None, area=None):
         if pid in had: continue
         with open(os.path.join(out, pid + '.json')) as h: rr = json.load(h).get('r') or []   # say what was found, so a person can tell a wrong outline from a rough map point
         xs = [x for r in rr for x in r[0::2]]; ys = [y for r in rr for y in r[1::2]]
+        at = (rec.recs.get(pid) or {}).get('inputs') or {}
         print('found but set aside', pid, (rec.recs.get(pid) or {}).get('page'), '%d rings, %.0f km2, lon %.2f..%.2f lat %.2f..%.2f' % (len(rr), outline_km2(rr), min(xs), max(xs), min(ys), max(ys)), flush=True)
+        if at.get('lat') is not None: print('nearest point inside', pid, oc.inside_point_near(at['lon'], at['lat'], rr), '(lon, lat)', flush=True)
         rec.drop(pid, 'wrong', now=now); got -= 1; missing += [e for e in every() if e['id'] == pid]
         print('set aside', pid, '(its point is %s km outside)' % d, flush=True)
     for e in every():
