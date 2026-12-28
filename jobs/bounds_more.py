@@ -274,6 +274,9 @@ def run(want=(), root=ROOT, now=None, area=None):
             rec.record(pid, src, page=outline_records.padus_page(o.get('n')) if src == 'padus' else None, now=now, inputs=outline_records.outline_inputs(json.load(open(pf))) if os.path.exists(pf) else None)
     for d, pid in oc.outside(root, 5.0):   # the validator's rule (#977): one bad outline must not stop the whole run, so set the new one aside for a check (#1617)
         if pid in had: continue
+        with open(os.path.join(out, pid + '.json')) as h: rr = json.load(h).get('r') or []   # say what was found, so a person can tell a wrong outline from a rough map point
+        xs = [x for r in rr for x in r[0::2]]; ys = [y for r in rr for y in r[1::2]]
+        print('found but set aside', pid, (rec.recs.get(pid) or {}).get('page'), '%d rings, %.0f km2, lon %.2f..%.2f lat %.2f..%.2f' % (len(rr), outline_km2(rr), min(xs), max(xs), min(ys), max(ys)), flush=True)
         rec.drop(pid, 'wrong', now=now); got -= 1; missing += [e for e in every() if e['id'] == pid]
         print('set aside', pid, '(its point is %s km outside)' % d, flush=True)
     for e in every():
