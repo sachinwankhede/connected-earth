@@ -1,0 +1,91 @@
+{
+"ev": {},
+"nodes": [
+{
+"desc": "Wide-ranging shark with a very broad diet that includes sea turtles and other sharks.",
+"id": "tiger",
+"sp": "zmmj779f",
+"xh": 0.55
+},
+{
+"id": "gulffritillary",
+"rc": 4,
+"sp": "94b3fnpk",
+"xh": 0.393
+},
+{
+"id": "juliaheliconia",
+"rc": 518,
+"sp": "2x89zcq7",
+"xh": 0.607
+},
+{
+"id": "westernhoneybe",
+"rc": 4,
+"sp": "4btcrmhz",
+"xh": 0.823
+}
+],
+"raw": [
+[
+"turtle",
+"tiger"
+],
+[
+"tiger",
+"decomp",
+"d"
+],
+[
+"parrot",
+"tiger"
+],
+[
+"nurse",
+"tiger"
+],
+[
+"nassau",
+"tiger"
+],
+[
+"ray",
+"tiger"
+],
+[
+"seagrape",
+"gulffritillary"
+],
+[
+"seagrape",
+"juliaheliconia"
+],
+[
+"westindianbirc",
+"westernhoneybe"
+],
+[
+"seagrape",
+"westernhoneybe"
+],
+[
+"westernhoneybe",
+"brownanole"
+],
+[
+"gulffritillary",
+"decomp",
+"d"
+],
+[
+"juliaheliconia",
+"decomp",
+"d"
+],
+[
+"westernhoneybe",
+"decomp",
+"d"
+]
+]
+}
