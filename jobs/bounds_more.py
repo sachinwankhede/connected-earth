@@ -115,7 +115,9 @@ WH60_PAGE = 'https://zenodo.org/records/25009871'
 WH60_URL = WH60_PAGE + '/files/WH_boundaries_60.geojson?download=1'
 _WH60 = []
 def wh60():
-    if not _WH60: _WH60.append(json.loads(get(WH60_URL)).get('features') or [])
+    if not _WH60:
+        _WH60.append(json.loads(get(WH60_URL)).get('features') or [])
+        for f in _WH60[0]: q = f.get('properties') or {}; print('wh60 site', q.get('site_id'), q.get('site_name') or q.get('name'), '|', q.get('country'), flush=True)   # once a run: what the set holds
     return _WH60[0]
 def from_wh60(e, ids):
     """A World Heritage boundary from the Zenodo set (CC BY 4.0; owner 28 Dec): the feature that carries the site's UNESCO id, else one whose name matches and that holds the place's point (within 5 km)."""
