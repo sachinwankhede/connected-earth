@@ -56,6 +56,7 @@ def eats_names(n, errs=None):
 def eats(n, errs=None):
     return n,cached('eats'+n,lambda:eats_names(n,errs))
 def run(p):
+    import licences
     area_wkt,how=search_area(p)
     p=dict(p,speciesArea=how); rings=p.pop('outline',None)
     out={'id':p['id'],'park':p,'groups':{}}; fails=[]   # failed requests of this place: counted, never read as "no species" (#1413)
@@ -64,7 +65,7 @@ def run(p):
         tot={}
         for (lo,la) in pts:
             wkt=area_wkt or circ(la,lo,p['radius'])
-            u='https://api.gbif.org/v1/occurrence/search?limit=0&hasCoordinate=true&occurrenceStatus=PRESENT&taxonKey=%d&geometry=%s&facet=speciesKey&facetLimit=%d'%(G[g],urllib.parse.quote(wkt),LIM[g])
+            u='https://api.gbif.org/v1/occurrence/search?limit=0&hasCoordinate=true&occurrenceStatus=PRESENT%s&taxonKey=%d&geometry=%s&facet=speciesKey&facetLimit=%d'%(licences.gbif_query(),G[g],urllib.parse.quote(wkt),LIM[g])
             key='facet%s%s'%(p['id'],g) if len(pts)==1 else 'facet%s%s%.4f%.4f'%(p['id'],g,lo,la)
             t=cached(key,lambda:(lambda r:r and json.loads(r))(getu(u,fails)))
             f=(t or {}).get('facets',[{}])
