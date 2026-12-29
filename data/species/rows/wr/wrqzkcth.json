@@ -1,0 +1,49 @@
+{
+ "about": "The sombre greenbul is a member of the bulbul family of passerine birds. It is a resident breeder in coastal bush, evergreen forest and dry shrub land in eastern and southern Africa.",
+ "aboutFrom": {
+  "at": "2026-12-29",
+  "rev": 1384266627,
+  "title": "Andropadus importunus"
+ },
+ "at": "2026-12-29",
+ "cons": {
+  "at": "2026-12-29",
+  "c": "LC",
+  "q": "Q941386"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-29",
+  "rule": "role-v1"
+ },
+ "ic": "meadowlark",
+ "latin": "Andropadus importunus",
+ "name": "Sombre greenbul",
+ "nameFrom": {
+  "at": "2026-12-29",
+  "src": "wikipedia-title"
+ },
+ "sid": "wrqzkcth",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-29",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Pycnonotidae",
+  "gname": "Andropadus importunus (Vieillot, 1818)",
+  "key": 2486162,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-29",
+  "rule": "set-by-person"
+ },
+ "wiki": "Andropadus importunus"
+}

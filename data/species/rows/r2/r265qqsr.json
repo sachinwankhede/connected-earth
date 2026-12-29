@@ -1,0 +1,49 @@
+{
+ "about": "The northern treeshrew is a treeshrew species native to Southeast Asia.",
+ "aboutFrom": {
+  "at": "2026-12-29",
+  "rev": 1338452906,
+  "title": "Tupaia belangeri"
+ },
+ "at": "2026-12-29",
+ "cons": {
+  "at": "2026-12-29",
+  "c": "LC",
+  "q": "Q378959"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-29",
+  "rule": "role-v1"
+ },
+ "ic": "rsquirrel",
+ "latin": "Tupaia belangeri",
+ "name": "Northern treeshrew",
+ "nameFrom": {
+  "at": "2026-12-29",
+  "src": "wikipedia-title"
+ },
+ "sid": "r265qqsr",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-29",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Tupaiidae",
+  "gname": "Tupaia belangeri (Wagner, 1841)",
+  "key": 2436268,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Scandentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 3,
+ "tlFrom": {
+  "at": "2026-12-29",
+  "rule": "set-by-person"
+ },
+ "wiki": "Tupaia belangeri"
+}

@@ -1,0 +1,49 @@
+{
+ "about": "Carissa spinarum, the conkerberry or bush plum, is a large shrub of the dogbane family (Apocynaceae), widely distributed in tropical regions of Africa, Southern Asia, Australia, and various islands…",
+ "aboutFrom": {
+  "at": "2026-12-29",
+  "rev": 1354930766,
+  "title": "Carissa spinarum"
+ },
+ "at": "2026-12-29",
+ "cons": {
+  "at": "2026-12-29",
+  "c": "LC",
+  "q": "Q2938847"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-29",
+  "rule": "role-v1"
+ },
+ "ic": "willow",
+ "latin": "Carissa spinarum",
+ "name": "Carissa spinarum",
+ "nameFrom": {
+  "at": "2026-12-29",
+  "src": "wikipedia-title"
+ },
+ "sid": "dqqb8hh8",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-29",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Apocynaceae",
+  "gname": "Carissa spinarum L.",
+  "key": 5536282,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Gentianales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-29",
+  "rule": "set-by-person"
+ },
+ "wiki": "Carissa spinarum"
+}

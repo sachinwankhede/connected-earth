@@ -1,0 +1,49 @@
+{
+ "about": "The bonnet macaque, is a macaque species endemic to south India. Its distribution is limited by the Indian Ocean on three sides and the Godavari and Tapti rivers.",
+ "aboutFrom": {
+  "at": "2026-12-29",
+  "rev": 1385875594,
+  "title": "Macaca radiata"
+ },
+ "at": "2026-12-29",
+ "cons": {
+  "at": "2026-12-29",
+  "c": "VU",
+  "q": "Q520949"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-29",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Macaca radiata",
+ "name": "Bonnet macaque",
+ "nameFrom": {
+  "at": "2026-12-29",
+  "src": "wikipedia-title"
+ },
+ "sid": "pdm334cv",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-29",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Cercopithecidae",
+  "gname": "Macaca radiata (É.Geoffroy Saint-Hilaire, 1812)",
+  "key": 2436612,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Primates",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-29",
+  "rule": "set-by-person"
+ },
+ "wiki": "Macaca radiata"
+}

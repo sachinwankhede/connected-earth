@@ -1,0 +1,39 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-28",
+  "reason": "picture",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "name": {
+    "detail": "Bridelia tenuifolia",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: item has no usable P18; gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
+    "result": "missing"
+   },
+   "summary": {
+    "detail": "Bridelia tenuifolia is a tree in the family Phyllanthaceae. It is native to sout",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Bridelia tenuifolia Müll.Arg.",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-29"
+ },
+ "key": "Bridelia tenuifolia"
+}

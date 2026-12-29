@@ -1,15 +1,15 @@
 {
  "entry": {
-  "attempts": 1,
-  "hold_until": "2027-01-13",
+  "attempts": 2,
+  "hold_until": "2027-01-28",
   "reason": "conflict",
   "steps": {
    "identity": {
-    "detail": "conflict: quercus-infectoria-quercus-coccifera (matched by page of another kind (group))",
+    "detail": "conflict: v6pdzhbw (matched by page of another kind (group))",
     "result": "missing"
    }
   },
-  "tried": "2026-12-14"
+  "tried": "2026-12-29"
  },
  "key": "Quercus coccifera"
 }

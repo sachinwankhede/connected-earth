@@ -1,7 +1,7 @@
 {
  "entry": {
-  "attempts": 1,
-  "hold_until": "2027-01-26",
+  "attempts": 2,
+  "hold_until": "2027-01-28",
   "reason": "summary",
   "steps": {
    "conservation": {
@@ -25,11 +25,11 @@
     "result": "found"
    },
    "trophic": {
-    "detail": "1 (a plant)",
+    "detail": "1 (given)",
     "result": "found"
    }
   },
-  "tried": "2026-12-27"
+  "tried": "2026-12-29"
  },
  "key": "Garcinia ovalifolia"
 }

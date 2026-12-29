@@ -1,0 +1,49 @@
+{
+ "about": "The Ethiopian narrow-headed rat is a species of rodent in the family Muridae. It is found only in Ethiopia.",
+ "aboutFrom": {
+  "at": "2026-12-29",
+  "rev": 1387344884,
+  "title": "Stenocephalemys albocaudata"
+ },
+ "at": "2026-12-29",
+ "cons": {
+  "at": "2026-12-29",
+  "c": "LC",
+  "q": "Q1110406"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-29",
+  "rule": "role-v1"
+ },
+ "ic": "vole",
+ "latin": "Stenocephalemys albocaudata",
+ "name": "Ethiopian narrow-headed rat",
+ "nameFrom": {
+  "at": "2026-12-29",
+  "src": "wikipedia-title"
+ },
+ "sid": "xrd96kmk",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-29",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Muridae",
+  "gname": "Stenocephalemys albocaudata Frick, 1914",
+  "key": 2439016,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-29",
+  "rule": "set-by-person"
+ },
+ "wiki": "Stenocephalemys albocaudata"
+}

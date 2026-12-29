@@ -1,0 +1,49 @@
+{
+ "about": "The streaked laughingthrush is a species of bird in the family Leiothrichidae. Its range extends from the Turkestan Range to the Safed Koh and east through the Himalayas towards Sikkim.",
+ "aboutFrom": {
+  "at": "2026-12-29",
+  "rev": 1385823735,
+  "title": "Trochalopteron lineatum"
+ },
+ "at": "2026-12-29",
+ "cons": {
+  "at": "2026-12-29",
+  "c": "LC",
+  "q": "Q879650"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-29",
+  "rule": "role-v1"
+ },
+ "ic": "meadowlark",
+ "latin": "Trochalopteron lineatum",
+ "name": "Streaked laughingthrush",
+ "nameFrom": {
+  "at": "2026-12-29",
+  "src": "wikipedia-title"
+ },
+ "sid": "jkvwskpv",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-29",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Leiothrichidae",
+  "gname": "Trochalopteron lineatum (Vigors, 1831)",
+  "key": 6101138,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 3,
+ "tlFrom": {
+  "at": "2026-12-29",
+  "rule": "set-by-person"
+ },
+ "wiki": "Trochalopteron lineatum"
+}

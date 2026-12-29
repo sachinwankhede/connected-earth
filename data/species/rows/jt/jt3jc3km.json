@@ -1,0 +1,49 @@
+{
+ "about": "The redwing is a bird in the thrush family, Turdidae, native to Europe and the Palearctic, slightly smaller than the related song thrush.",
+ "aboutFrom": {
+  "at": "2026-12-29",
+  "rev": 1386483325,
+  "title": "Turdus iliacus"
+ },
+ "at": "2026-12-29",
+ "cons": {
+  "at": "2026-12-29",
+  "c": "LC",
+  "q": "Q184825"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-29",
+  "rule": "role-v1"
+ },
+ "ic": "meadowlark",
+ "latin": "Turdus iliacus",
+ "name": "Redwing",
+ "nameFrom": {
+  "at": "2026-12-29",
+  "src": "wikipedia-title"
+ },
+ "sid": "jt3jc3km",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-29",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Turdidae",
+  "gname": "Turdus iliacus Linnaeus, 1758",
+  "key": 2490781,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 3,
+ "tlFrom": {
+  "at": "2026-12-29",
+  "rule": "set-by-person"
+ },
+ "wiki": "Turdus iliacus"
+}

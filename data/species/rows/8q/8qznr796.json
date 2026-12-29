@@ -1,0 +1,49 @@
+{
+ "about": "Solanum anguivi is a plant indigenous to non-arid parts of Africa, and is commonly known as forest bitterberry or African eggplant, although the latter term is most commonly associated with Solanum…",
+ "aboutFrom": {
+  "at": "2026-12-29",
+  "rev": 1016705698,
+  "title": "Solanum anguivi"
+ },
+ "at": "2026-12-29",
+ "cons": {
+  "at": "2026-12-29",
+  "c": "LC",
+  "q": "Q15533802"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-29",
+  "rule": "role-v1"
+ },
+ "ic": "sage",
+ "latin": "Solanum anguivi",
+ "name": "Forest Bitterberry",
+ "nameFrom": {
+  "at": "2026-12-29",
+  "src": "wikipedia-title"
+ },
+ "sid": "8qznr796",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-29",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Solanaceae",
+  "gname": "Solanum anguivi Lam.",
+  "key": 2931542,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Solanales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-29",
+  "rule": "set-by-person"
+ },
+ "wiki": "Solanum anguivi"
+}

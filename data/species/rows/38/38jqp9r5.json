@@ -1,0 +1,48 @@
+{
+ "about": "Cerastium alpinum, commonly called alpine mouse-ear or alpine chickweed, is a mat-forming perennial plant. The species was first described by Carl Linnaeus in 1753.",
+ "aboutFrom": {
+  "at": "2026-12-29",
+  "rev": 1348124837,
+  "title": "Cerastium alpinum"
+ },
+ "at": "2026-12-29",
+ "cons": {
+  "at": "2026-12-29",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-29",
+  "rule": "role-v1"
+ },
+ "ic": "sage",
+ "latin": "Cerastium alpinum",
+ "name": "Alpine chickweed",
+ "nameFrom": {
+  "at": "2026-12-29",
+  "src": "wikipedia-title"
+ },
+ "sid": "38jqp9r5",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-29",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Caryophyllaceae",
+  "gname": "Cerastium alpinum L.",
+  "key": 3085450,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Caryophyllales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-29",
+  "rule": "set-by-person"
+ },
+ "wiki": "Cerastium alpinum"
+}
