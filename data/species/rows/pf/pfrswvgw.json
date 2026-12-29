@@ -1,0 +1,49 @@
+{
+ "about": "The vervet monkey, or simply vervet, is an Old World monkey of the family Cercopithecidae native to Africa. The term \"vervet\" is also used to refer to all the members of the genus Chlorocebus.",
+ "aboutFrom": {
+  "at": "2026-12-29",
+  "rev": 1384005838,
+  "title": "Chlorocebus pygerythrus"
+ },
+ "at": "2026-12-29",
+ "cons": {
+  "at": "2026-12-29",
+  "c": "LC",
+  "q": "Q8985570"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-29",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Chlorocebus pygerythrus",
+ "name": "Vervet monkey",
+ "nameFrom": {
+  "at": "2026-12-29",
+  "src": "wikipedia-title"
+ },
+ "sid": "pfrswvgw",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-29",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Cercopithecidae",
+  "gname": "Chlorocebus pygerythrus (F.Cuvier, 1821)",
+  "key": 7262034,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Primates",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-29",
+  "rule": "set-by-person"
+ },
+ "wiki": "Chlorocebus pygerythrus"
+}

@@ -1,0 +1,49 @@
+{
+ "about": "The Chinese whistling thrush is a bird in the Old World flycatchers family Muscicapidae that breeds in central and eastern China.",
+ "aboutFrom": {
+  "at": "2026-12-29",
+  "rev": 1385216318,
+  "title": "Myophonus caeruleus"
+ },
+ "at": "2026-12-29",
+ "cons": {
+  "at": "2026-12-29",
+  "c": "LC",
+  "q": "Q73427"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-29",
+  "rule": "role-v1"
+ },
+ "ic": "meadowlark",
+ "latin": "Myophonus caeruleus",
+ "name": "Chinese whistling thrush",
+ "nameFrom": {
+  "at": "2026-12-29",
+  "src": "wikipedia-title"
+ },
+ "sid": "fgxnwg53",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-29",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Muscicapidae",
+  "gname": "Myophonus caeruleus (Scopoli, 1786)",
+  "key": 7341196,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 3,
+ "tlFrom": {
+  "at": "2026-12-29",
+  "rule": "set-by-person"
+ },
+ "wiki": "Myophonus caeruleus"
+}

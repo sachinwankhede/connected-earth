@@ -1,8 +1,8 @@
 {
  "entry": {
-  "attempts": 1,
-  "hold_until": "2027-01-26",
-  "reason": "summary",
+  "attempts": 2,
+  "hold_until": "2027-01-28",
+  "reason": "picture",
   "steps": {
    "conservation": {
     "detail": "no status on Wikidata",
@@ -13,7 +13,7 @@
     "result": "found"
    },
    "picture": {
-    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: no Wikidata item for this page (after following redirects); gbif: 0 usable photos; openverse: not searched, request failed: retry-after exceeds bounded wait for https://api.openverse.org/v1/images/?q=%22Aristida+kenyensis%22&license=cc0%2Cpdm%2Cby%2Cby-sa&categ; inaturalist: 0 usable photos",
+    "detail": "no licensed picture; wikipedia: Wikipedia has no usable picture for the page; commons: no Wikidata item for this page (after following redirects); gbif: 0 usable photos; openverse: 0 usable photos; inaturalist: 0 usable photos",
     "result": "missing"
    },
    "summary": {
@@ -25,11 +25,11 @@
     "result": "found"
    },
    "trophic": {
-    "detail": "1 (a plant)",
+    "detail": "1 (given)",
     "result": "found"
    }
   },
-  "tried": "2026-12-27"
+  "tried": "2026-12-29"
  },
  "key": "Aristida kenyensis"
 }

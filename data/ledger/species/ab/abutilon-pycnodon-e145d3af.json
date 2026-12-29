@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-28",
+  "reason": "summary",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "inaturalist (CC BY 4.0, Wynand Uys)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Abutilon pycnodon Hochr.",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (given)",
+    "result": "found"
+   }
+  },
+  "tried": "2026-12-29"
+ },
+ "key": "Abutilon pycnodon"
+}

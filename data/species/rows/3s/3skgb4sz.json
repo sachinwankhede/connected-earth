@@ -1,0 +1,49 @@
+{
+ "about": "The northern collared lemming or Nearctic collared lemming, sometimes called the Peary Land collared lemming in Canada, is a small lemming found in Arctic North America and Wrangel Island.",
+ "aboutFrom": {
+  "at": "2026-12-29",
+  "rev": 1392643750,
+  "title": "Dicrostonyx groenlandicus"
+ },
+ "at": "2026-12-29",
+ "cons": {
+  "at": "2026-12-29",
+  "c": "LC",
+  "q": "Q1765394"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-29",
+  "rule": "role-v1"
+ },
+ "ic": "vole",
+ "latin": "Dicrostonyx groenlandicus",
+ "name": "Northern collared lemming",
+ "nameFrom": {
+  "at": "2026-12-29",
+  "src": "wikipedia-title"
+ },
+ "sid": "3skgb4sz",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-29",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Cricetidae",
+  "gname": "Dicrostonyx groenlandicus (Traill, 1823)",
+  "key": 2438391,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-29",
+  "rule": "set-by-person"
+ },
+ "wiki": "Dicrostonyx groenlandicus"
+}

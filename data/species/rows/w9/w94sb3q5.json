@@ -1,0 +1,49 @@
+{
+ "about": "Guarea guidonia is a species of flowering plant in the family Meliaceae. It ranges from Cuba and Honduras south to Argentina.",
+ "aboutFrom": {
+  "at": "2026-12-29",
+  "rev": 1314594254,
+  "title": "Guarea guidonia"
+ },
+ "at": "2026-12-29",
+ "cons": {
+  "at": "2026-12-29",
+  "c": "LC",
+  "q": "Q5479016"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-29",
+  "rule": "role-v1"
+ },
+ "ic": "aspen",
+ "latin": "Guarea guidonia",
+ "name": "American muskwood",
+ "nameFrom": {
+  "at": "2026-12-29",
+  "src": "wikipedia-title"
+ },
+ "sid": "w94sb3q5",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-29",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Meliaceae",
+  "gname": "Guarea guidonia (L.) Sleumer",
+  "key": 3190500,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Sapindales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-29",
+  "rule": "set-by-person"
+ },
+ "wiki": "Guarea guidonia"
+}
