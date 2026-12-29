@@ -108,7 +108,7 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-29. 
 | White Oak -> Raccoon | gg | Procyon lotor -> Quercus alba | 0 record(s):  |
 | Sassafras -> Raccoon | gf | Procyon lotor -> Sassafras albidum | 0 record(s):  |
 | American beech -> Raccoon | gf | Procyon lotor -> Fagus grandifolia | 0 record(s):  |
-| White-tailed deer -> Raccoon | g | Procyon lotor -> Odocoileus virginianus | 3 record(s): Procyon lotor lotor eats Odocoileus virginianus; Procyon lotor eats Odocoileus virginianus |
+| White-tailed deer -> Raccoon | g | Procyon lotor -> Odocoileus virginianus | 3 record(s): Procyon lotor eats Odocoileus virginianus; Procyon lotor lotor eats Odocoileus virginianus |
 | Eastern gray squirrel -> Raccoon | g | Procyon lotor -> Sciurus carolinensis | 1 record(s): Procyon lotor preysOn Sciurus carolinensis |
 | Eastern gray squirrel -> Yellow ratsnake | g | Pantherophis alleghaniensis -> Sciurus carolinensis | 2 record(s): Pantherophis alleghaniensis eats Sciurus carolinensis; Pantherophis alleghaniensis preysOn Sciurus carolinensis |
 | Japanese Angelica Tree -> American black bear | gg | Ursus americanus -> Aralia elata | 0 record(s):  |

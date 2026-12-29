@@ -28,7 +28,7 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-29. 
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
-| European hare -> Stoat | g | Mustela erminea -> Lepus europaeus | 2 record(s): Mustela erminea eats Lepus europaeus; Mustela erminea preysOn Lepus europaeus |
+| European hare -> Stoat | g | Mustela erminea -> Lepus europaeus | 1 record(s): Mustela erminea preysOn Lepus europaeus |
 | European rabbit -> Stoat | g | Mustela erminea -> Oryctolagus cuniculus | 5+ record(s): Mustela erminea preysOn Oryctolagus cuniculus cuniculus; Mustela erminea eats Oryctolagus cuniculus; Mustela erminea hibernica preysOn Oryctolagus cuniculus |
 | Eurasian chaffinch -> Feral cat | g | Felis catus -> Fringilla coelebs | 3 record(s): Felis catus eats Fringilla coelebs; Felis catus preysOn Fringilla coelebs; Felis catus preysOn Fringilla coelebs gengleri |
 | European hare -> Feral cat | g | Felis catus -> Lepus europaeus | 3 record(s): Felis catus eats Lepus europaeus; Felis catus preysOn Lepus europaeus |

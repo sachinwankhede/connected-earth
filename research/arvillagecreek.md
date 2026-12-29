@@ -80,7 +80,7 @@ Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-29. 
 | Flowering Dogwood -> Raccoon | gg | Procyon lotor -> Cornus florida | 0 record(s):  |
 | Muscadine Grape -> Raccoon | gg | Procyon lotor -> Vitis rotundifolia | 0 record(s):  |
 | Northern Cardinal -> Raccoon | g | Procyon lotor -> Cardinalis cardinalis | 2 record(s): Procyon lotor eats Cardinalis cardinalis; Procyon lotor preysOn Cardinalis cardinalis |
-| White-tailed deer -> Raccoon | g | Procyon lotor -> Odocoileus virginianus | 3 record(s): Procyon lotor lotor eats Odocoileus virginianus; Procyon lotor eats Odocoileus virginianus |
+| White-tailed deer -> Raccoon | g | Procyon lotor -> Odocoileus virginianus | 3 record(s): Procyon lotor eats Odocoileus virginianus; Procyon lotor lotor eats Odocoileus virginianus |
 | Eastern gray squirrel -> Raccoon | g | Procyon lotor -> Sciurus carolinensis | 1 record(s): Procyon lotor preysOn Sciurus carolinensis |
 | Carolina Chickadee -> Black Rat Snake | g | Pantherophis obsoletus -> Poecile carolinensis | 1 record(s): Pantherophis obsoletus preysOn Poecile carolinensis |
 | Northern Cardinal -> Black Rat Snake | g | Pantherophis obsoletus -> Cardinalis cardinalis | 3 record(s): Pantherophis alleghaniensis eats Cardinalis cardinalis; Pantherophis obsoletus preysOn Cardinalis cardinalis; Pantherophis alleghaniensis preysOn Cardinalis cardinalis |
