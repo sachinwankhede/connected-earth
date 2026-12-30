@@ -61,5 +61,19 @@ class Relicense(unittest.TestCase):   # #2453
         area = place_inputs.area_of(root, 'xp')
         self.assertEqual((area['a'], area['b'], area['c']), ('gbif:1:outline:11', 'gbif:2:circle6:99', 'gbif:3:outline:33'))
 
+    def test_a_deleted_record_is_an_answer_and_other_errors_are_not(self):
+        import urllib.error, bounds_more as bm, regenerate as R
+        old = bm.get
+        def fail(code):
+            def get(url): raise urllib.error.HTTPError(url, code, 'x', None, None)
+            return get
+        try:
+            bm.get = fail(404)
+            self.assertEqual(R._gbif_json('https://api.gbif.org/v1/occurrence/12'), {'gone': True})
+            self.assertIsNone(R._gbif_json('https://api.gbif.org/v1/occurrence/search?taxonKey=1'))
+            bm.get = fail(503)
+            self.assertIsNone(R._gbif_json('https://api.gbif.org/v1/occurrence/12'))
+        finally: bm.get = old
+
 
 if __name__ == '__main__': unittest.main()
