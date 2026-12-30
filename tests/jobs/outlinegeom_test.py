@@ -74,4 +74,12 @@ class LargeRegion(unittest.TestCase):
         self.assertIsNotNone(w); self.assertLessEqual(len(outlinegeom._quote(w)), 3200)
 
 
+@unittest.skipIf(G.Polygon is None, 'shapely is not installed')
+class DateLine(unittest.TestCase):   # Wrangel, 30 Dec: GBIF refuses a shape that passes 180 degrees
+    def test_the_margin_is_cut_at_180(self):
+        rings = [[179.9, 70.8, 180.0, 70.8, 180.0, 71.0, 179.9, 71.0, 179.9, 70.8], [-180.0, 70.8, -179.9, 70.8, -179.9, 71.0, -180.0, 71.0, -180.0, 70.8]]
+        x0, _, x1, _ = bbox(G.search_wkt(rings, 2.0))
+        self.assertGreaterEqual(x0, -180.0); self.assertLessEqual(x1, 180.0)
+
+
 if __name__ == '__main__': unittest.main()

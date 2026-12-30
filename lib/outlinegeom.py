@@ -9,7 +9,7 @@ from urllib.parse import quote as _quote
 
 KM_LAT = 110.57
 try:
-    from shapely.geometry import Polygon
+    from shapely.geometry import Polygon, box as _box
     from shapely.ops import unary_union
     from shapely.validation import make_valid
     from shapely import wkt as _wkt
@@ -52,6 +52,9 @@ def search_wkt(rings, margin_km=2.0, max_chars=3200):
         s = g.simplify(tol)
         if s.is_empty or not s.is_valid: continue
         s = _scale(s, xfact=1 / kx, yfact=1 / KM_LAT, origin=(0, 0))   # km back to degrees
+        b = s.bounds
+        if b[0] < -180 or b[2] > 180:   # the margin of an outline on the date line passes 180 degrees and GBIF answers 400 (Wrangel, 30 Dec): cut it there
+            s = s.intersection(_box(-180, -90, 180, 90))
         w = _wkt.dumps(s, rounding_precision=4)
         w = _clean(w)   # rounding to 4 decimals can collapse a sliver ring to fewer than 3 distinct points, which GBIF answers with 400 (Buffalo Gap, 11 Dec)
         if w and len(_quote(w)) <= max_chars: return w
