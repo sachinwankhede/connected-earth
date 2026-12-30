@@ -289,6 +289,10 @@
   function boundBox(b) {
     var x0 = 999, x1 = -999, y0 = 99, y1 = -99;
     b.r.forEach(function (flat) { for (var i = 0; i < flat.length; i += 2) { x0 = Math.min(x0, flat[i]); x1 = Math.max(x1, flat[i]); y0 = Math.min(y0, flat[i + 1]); y1 = Math.max(y1, flat[i + 1]); } });
+    if (x1 - x0 > 180) {   /* an outline on both sides of the date line: measure it going east, so the map does not zoom out to the whole world */
+      x0 = 999; x1 = -999;
+      b.r.forEach(function (flat) { for (var i = 0; i < flat.length; i += 2) { var x = flat[i] < 0 ? flat[i] + 360 : flat[i]; x0 = Math.min(x0, x); x1 = Math.max(x1, x); } });
+    }
     return [[x0, y0], [x1, y1]];
   }
   function setBound(fc) { M.boundFC = fc; var m = M.map; if (m && m.getSource("atl-bound")) m.getSource("atl-bound").setData(fc || EMPTY_FC); }
