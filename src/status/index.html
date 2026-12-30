@@ -50,6 +50,7 @@
 @media(max-width:480px){.ds .ft th,.ds .ft td{padding:8px 6px}}
 .ds .krow{padding:12px 16px;border-bottom:1px solid var(--ln)}.ds .krow:last-child{border-bottom:0}.ds .kt{display:flex;justify-content:space-between;gap:8px}.ds .kt span:last-child{font-variant-numeric:tabular-nums}.ds .krow .lab{margin-top:2px}
 .ds .krs{display:grid;grid-template-columns:minmax(0,1fr) 64px 64px 64px;gap:8px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--ln)}.ds .krs span:not(:first-child){text-align:right;font-variant-numeric:tabular-nums}.ds .krs.krow:last-child{border-bottom:0}@media(max-width:480px){.ds .krs{grid-template-columns:minmax(0,1fr) 54px 54px 54px;padding-left:12px;padding-right:12px}}
+.ds .kinds summary.one{grid-template-columns:minmax(0,1fr) auto}.ds .kinds summary.one span:last-child{font-variant-numeric:tabular-nums}
 </style></head><body>
 <main class="ds">
 <div><h1>Data status</h1><p class="sub" id="lead"></p></div>
@@ -59,6 +60,7 @@
 <section id="tabsec"><h2 class="sec">Main: fields</h2><p class="sub">One table each for places, species and journeys.</p><div id="tables" style="display:grid;gap:16px"></div></section>
 <section><h2 class="sec" id="pilh">Pilot: not yet on main</h2><p class="sub">Pilot may be incomplete. Complete here means the share that already meets what main needs; a dash means not measured for pilot yet.</p><div id="pilotbad" style="display:grid;gap:10px;margin-bottom:12px"></div>
 <div class="kinds"><div class="hd"><span>Kind</span><span>Count</span><span>Complete</span><span>Sourced</span></div><div id="pkinds"></div></div>
+<div id="onesec" hidden><h2 class="sec">One step from main</h2><p class="sub">Each place here lacks only this one thing. Tap a line for the places.</p><div class="kinds" id="onestep"></div></div>
 <h2 class="sec">Pilot: fields</h2><div id="ptables" style="display:grid;gap:16px"></div></section>
 <a class="more" href="audit.html">Audit detail: name and identity checks, rules, sources, accepted by design</a>
 <p class="sub" id="builtat"></p>
@@ -83,6 +85,7 @@ fetch('audit.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()
  if(!bad.length)L.append(el('div','All checks are clear.','allok'));bad.forEach(r=>L.append(need(r)));
  const TB=$('tables'),TP=$('ptables');Object.keys(d.tables.main).forEach(k=>{if(d.tables.main[k].length)TB.append(ftable(k,d.tables.main[k]))});Object.keys(d.tables.pilot).forEach(k=>{if(d.tables.pilot[k].length)TP.append(ftable(k,d.tables.pilot[k]))});const K=$('kinds');d.bykind.forEach(k=>K.append(kind(k)));
  if(badP.length){$('pilotbad').append(el('div','Bad data in pilot: '+N(badP.reduce((a,r)=>a+r.count,0))+' items','sub'));badP.forEach(r=>$('pilotbad').append(need(r)))}
+ const O=f.oneStep||[];if(O.length){$('onesec').hidden=false;O.forEach(s=>{const x=document.createElement('details'),m=document.createElement('summary');m.className='one';m.append(el('span',s.what,'k'),el('span',N(s.count)));x.append(m,el('div',s.places.join(', '),'fl'));$('onestep').append(x)})}
  const PK=$('pkinds');d.pilotkinds.forEach(k=>PK.append(kind(k)));
  $('lead').textContent=N(d.bykind[0].count)+' places on main'+(bad.length?'. Bad data is fixed first.':'. No bad data is known.');
  $('builtat').textContent=d.builtAt?'Counts as of '+d.builtAt+(d.commit?' (commit '+d.commit+').':'.'):'';

@@ -318,7 +318,7 @@ def fixfirst(root, S, rows, nodes=None):
     def _k(r):
         o = (PORDER if r.get('stage') == 'pilot' else ORDER).get(r.get('group'), []); return (r.get('stage') != 'pilot', list(ORDER).index(r['group']) if r.get('group') in ORDER else 9, o.index(r['label']) if r['label'] in o else 99)
     stats.sort(key=_k)
-    return {'problems': problems, 'missing': missing, 'stats': stats}
+    return {'problems': problems, 'missing': missing, 'stats': stats, 'oneStep': pm['oneStep']}
 
 def record_counts(root, tab, stage='main'):
     """The tiles for "where did this come from" on main (owner, 22 Dec: add every count): [(label, have, of, group, sub)]. A value counts as recorded when it carries its source or rule and its day; conservation is optional, so it is counted against the rows that have a status."""
@@ -377,10 +377,15 @@ def place_links(root, tab, stage):
     return sum(seen.values()), len(seen)
 
 
+STEPS = (('photo', 'A photo with its credit'), ('links', 'More eating links'), ('species', 'More species'), ('plants', 'More plants'), ('outline', 'An outline with its credit'), ('story', 'A story or summary with its source'),
+         ('date', 'A read day on a source'), ('text', 'The rule and day behind the place text'), ('sighting', 'A sighting record for every species'))
+STEP_OF = {'a source without its read day': 'date', 'place text without its rule and day': 'text', 'picture without its credit': 'photo', 'outline without its credit': 'outline', 'story without its source page record': 'story', 'park without a story or a valid summary': 'story'}   # the reasons of admission.unsourced
+
+
 def pilot_missing(root):
     """What the pilot places still lack for main (owner 9 Dec: "we should know what is missing for pilot places"): {'pilot': n, 'main': n, 'species': n, 'plants': n, 'links': n, 'photo': n, 'ready': n}, a place counted once per thing it lacks and in `ready` when it lacks none. The floors are lib/admission.py's `missing`, as the gate and `regenerate` use them; the photo is the list of photos/places/places.json."""
     import admission, species
-    tab = _table(root); full = os.path.join(root, 'data', 'places'); c = dict(pilot=0, main=0, species=0, plants=0, links=0, photo=0, ready=0)
+    tab = _table(root); full = os.path.join(root, 'data', 'places'); c = dict(pilot=0, main=0, species=0, plants=0, links=0, photo=0, ready=0); one = {k: [] for k, _ in STEPS}
     import place_pics
     man = place_pics.load(root)['pics']   # one record file per place (#2020), or the old combined list
     import place_inputs; recs = place_inputs.PlaceInputs(root).recs
@@ -395,7 +400,15 @@ def pilot_missing(root):
         except (KeyError, TypeError, ValueError, SystemExit): continue
         ph = e.get('id') in man or e.get('imgwiki') in man
         for k in ('species', 'plants', 'links'): c[k] += any(x.startswith(k) for x in w)
-        c['photo'] += not ph; c['ready'] += not w and ph and not admission.unsourced(species.join(e, tab), root, recs)   # owner 22 Dec (#2122): ready means sourced too
+        c['photo'] += not ph
+        # every rule the promotion applies (lib/admission.py): floors, picture, sources (#2122) and a sighting record for each species
+        left = {x.split()[0] for x in w} & {'species', 'plants', 'links'}
+        if not ph: left.add('photo')
+        left |= {STEP_OF[x] for x in admission.unsourced(species.join(e, tab), root, recs)}
+        if admission.unevidenced(e, root, tab): left.add('sighting')
+        c['ready'] += not left
+        if len(left) == 1: one[left.pop()].append(e.get('name') or f[:-5])
+    c['oneStep'] = sorted(({'what': lab, 'count': len(one[k]), 'places': sorted(one[k])} for k, lab in STEPS if one[k]), key=lambda x: -x['count'])
     return c
 
 
