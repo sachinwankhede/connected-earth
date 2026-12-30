@@ -1,0 +1,242 @@
+{
+"ev": {
+"carex>muskox": [
+"gf",
+"Ovibos moschatus",
+"Carex bigelowii"
+],
+"fox>bear": [
+"ga",
+"Ursus maritimus",
+"Vulpes lagopus"
+],
+"goose>bear": [
+"ga",
+"Ursus maritimus",
+"Anser caerulescens"
+],
+"hair>muskox": [
+"gf",
+"Ovibos moschatus",
+"Deschampsia cespitosa"
+],
+"hair>reindeer": [
+"gf",
+"Rangifer tarandus",
+"Deschampsia cespitosa"
+],
+"owl>bear": [
+"ga",
+"Ursus maritimus",
+"Bubo scandiacus"
+],
+"reindeer>fox": [
+"ga",
+"Vulpes lagopus",
+"Rangifer tarandus"
+]
+},
+"nodes": [
+{
+"id": "carex",
+"sp": "r798tk44",
+"xh": 0.45
+},
+{
+"id": "hair",
+"sp": "63tgt7w4",
+"xh": 0.8
+},
+{
+"desc": "Domestic reindeer brought in during the 1950s now live wild, kept to about 1,000 animals to limit damage to bird nesting grounds.",
+"id": "reindeer",
+"sp": "jts4sw9v",
+"xh": 0.86
+},
+{
+"desc": "The seal most often taken by polar bears. Its pups wait in snow dens in spring, where Arctic foxes can also reach them.",
+"id": "ringed",
+"sp": "3v3x92jj",
+"xh": 0.2
+},
+{
+"desc": "Wrangel hosts one of the largest walrus gatherings, up to 100,000 on one beach at a time. It dives for clams on the seafloor.",
+"id": "walrus",
+"sp": "k62qd8tp",
+"xh": 0.34
+},
+{
+"id": "jaeger",
+"sp": "8j8j9dtq",
+"xh": 0.76
+},
+{
+"desc": "A scavenger and predator that depends heavily on lemmings, and also feeds on carrion and larger animals.",
+"id": "wolverine",
+"sp": "kdkjvpxb",
+"xh": 0.9
+},
+{
+"desc": "Wrangel has the densest known concentration of polar bear dens. Females den on the island while the bears hunt seals on the sea ice.",
+"id": "bear",
+"sp": "4vqp8qn6",
+"xh": 0.3
+}
+],
+"raw": [
+[
+"sun",
+"carex",
+"r"
+],
+[
+"sun",
+"hair",
+"r"
+],
+[
+"ringed",
+"bear"
+],
+[
+"walrus",
+"bear"
+],
+[
+"ringed",
+"fox"
+],
+[
+"carex",
+"goose"
+],
+[
+"carex",
+"reindeer"
+],
+[
+"hair",
+"goose"
+],
+[
+"goose",
+"jaeger"
+],
+[
+"muskox",
+"wolverine"
+],
+[
+"reindeer",
+"wolverine"
+],
+[
+"muskox",
+"bear"
+],
+[
+"reindeer",
+"bear"
+],
+[
+"bear",
+"fox",
+"s"
+],
+[
+"reindeer",
+"fox"
+],
+[
+"goose",
+"bear"
+],
+[
+"fox",
+"bear"
+],
+[
+"owl",
+"bear"
+],
+[
+"jaeger",
+"bear"
+],
+[
+"carex",
+"decomp",
+"d"
+],
+[
+"ringed",
+"decomp",
+"d"
+],
+[
+"bear",
+"decomp",
+"d"
+],
+[
+"commoneider",
+"bear"
+],
+[
+"carex",
+"bear"
+],
+[
+"carex",
+"muskox"
+],
+[
+"hair",
+"bear"
+],
+[
+"hair",
+"muskox"
+],
+[
+"hair",
+"reindeer"
+],
+[
+"alpinefescue",
+"reindeer"
+],
+[
+"rocksedge",
+"reindeer"
+],
+[
+"alpinefescue",
+"bear"
+],
+[
+"carex",
+"northerncollar"
+],
+[
+"hair",
+"northerncollar"
+],
+[
+"northernbluegr",
+"bear"
+],
+[
+"northernbluegr",
+"reindeer"
+],
+[
+"oxytropissordi",
+"walrus"
+],
+[
+"rocksedge",
+"bear"
+]
+]
+}

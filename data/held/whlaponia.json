@@ -1,0 +1,47 @@
+{
+"ev": {
+"reindeer>arcticfox": [
+"ga",
+"Vulpes lagopus",
+"Rangifer tarandus"
+]
+},
+"nodes": [
+{
+"desc": "Rare in Scandinavia. Lemmings are its most common prey, and its breeding success follows the lemming cycle.",
+"id": "arcticfox",
+"sp": "j26nnmp8",
+"xh": 0.12
+}
+],
+"raw": [
+[
+"lemming",
+"arcticfox"
+],
+[
+"vole",
+"arcticfox"
+],
+[
+"ptarmigan",
+"arcticfox"
+],
+[
+"arcticfox",
+"redfox"
+],
+[
+"reindeer",
+"arcticfox"
+],
+[
+"hare",
+"arcticfox"
+],
+[
+"arcticfox",
+"eagle"
+]
+]
+}

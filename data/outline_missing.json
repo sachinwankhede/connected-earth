@@ -251,18 +251,6 @@
 },
 "status": "none"
 },
-"whbanff": {
-"attempts": 9,
-"checkedAt": "2026-12-26T00:35:09.645288+00:00",
-"expiresAt": "2027-01-02T00:35:09.645288+00:00",
-"inputs": {
-"lat": 51.5,
-"lon": -116.5,
-"name": "Canadian Rocky Mountain Parks",
-"title": "Canadian Rocky Mountain Parks"
-},
-"status": "none"
-},
 "whcarpathian": {
 "attempts": 1,
 "checkedAt": "2026-12-24T20:16:53.702821+00:00",
@@ -288,26 +276,14 @@
 "status": "wrong"
 },
 "whjungfrau": {
-"attempts": 8,
-"checkedAt": "2026-12-26T00:35:09.645288+00:00",
-"expiresAt": "2027-01-02T00:35:09.645288+00:00",
+"attempts": 9,
+"checkedAt": "2026-12-30T01:11:08.007036+00:00",
+"expiresAt": "2027-01-06T01:11:08.007036+00:00",
 "inputs": {
 "lat": 46.5,
 "lon": 8.0,
 "name": "Swiss Alps Jungfrau-Aletsch",
 "title": "Swiss Alps Jungfrau-Aletsch"
-},
-"status": "none"
-},
-"whlaponia": {
-"attempts": 8,
-"checkedAt": "2026-12-24T20:16:53.702821+00:00",
-"expiresAt": "2026-12-31T20:16:53.702821+00:00",
-"inputs": {
-"lat": 67.3,
-"lon": 18.0,
-"name": "Laponian Area",
-"title": "Sarek National Park"
 },
 "status": "none"
 },
@@ -332,18 +308,6 @@
 "lon": 90.9,
 "name": "Royal Manas National Park",
 "title": "Royal Manas National Park"
-},
-"status": "none"
-},
-"whtasmania": {
-"attempts": 9,
-"checkedAt": "2026-12-26T00:35:09.645288+00:00",
-"expiresAt": "2027-01-02T00:35:09.645288+00:00",
-"inputs": {
-"lat": -42.8,
-"lon": 146.2,
-"name": "Tasmanian Wilderness World Heritage Area",
-"title": "Tasmanian Wilderness"
 },
 "status": "none"
 },
@@ -372,9 +336,9 @@
 "status": "none"
 },
 "whwcaucasus": {
-"attempts": 9,
-"checkedAt": "2026-12-26T00:35:09.645288+00:00",
-"expiresAt": "2027-01-02T00:35:09.645288+00:00",
+"attempts": 10,
+"checkedAt": "2026-12-30T01:11:08.007036+00:00",
+"expiresAt": "2027-01-06T01:11:08.007036+00:00",
 "inputs": {
 "lat": 43.8,
 "lon": 40.2,
@@ -384,9 +348,9 @@
 "status": "none"
 },
 "whwesternghats": {
-"attempts": 9,
-"checkedAt": "2026-12-26T00:35:09.645288+00:00",
-"expiresAt": "2027-01-02T00:35:09.645288+00:00",
+"attempts": 10,
+"checkedAt": "2026-12-30T01:11:08.007036+00:00",
+"expiresAt": "2027-01-06T01:11:08.007036+00:00",
 "inputs": {
 "lat": 11.5,
 "lon": 76.5,
@@ -404,18 +368,6 @@
 "lon": 145.4,
 "name": "Wet Tropics of Queensland",
 "title": "Wet Tropics of Queensland"
-},
-"status": "none"
-},
-"whwrangel": {
-"attempts": 8,
-"checkedAt": "2026-12-24T20:16:53.702821+00:00",
-"expiresAt": "2026-12-31T20:16:53.702821+00:00",
-"inputs": {
-"lat": 71.2,
-"lon": -179.4,
-"name": "Natural System of Wrangel Island Reserve",
-"title": "Wrangel Island"
 },
 "status": "none"
 },
@@ -444,9 +396,9 @@
 "status": "none"
 },
 "xburkina": {
-"attempts": 10,
-"checkedAt": "2026-12-26T21:19:01.239830+00:00",
-"expiresAt": "2027-01-02T21:19:01.239830+00:00",
+"attempts": 11,
+"checkedAt": "2026-12-30T01:11:08.007036+00:00",
+"expiresAt": "2027-01-06T01:11:08.007036+00:00",
 "inputs": {
 "lat": 11.9,
 "lon": 2.0,
@@ -679,8 +631,8 @@
 },
 "xusnj": {
 "attempts": 1,
-"checkedAt": "2026-12-26T00:35:09.645288+00:00",
-"expiresAt": "2026-12-26T02:35:09.645288+00:00",
+"checkedAt": "2026-12-30T01:11:08.007036+00:00",
+"expiresAt": "2026-12-30T03:11:08.007036+00:00",
 "status": "wrong"
 },
 "xuzb": {
