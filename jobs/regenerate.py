@@ -57,19 +57,33 @@ def base_nodes(place, tab):
     return nodes, raw
 
 
-def restore(place, held, tab, has_picture):
-    """(changes, [node ids put back]) from a place's held record (data/held/<id>.json): the soil, water, climate and other resource rows (sk `resource`) that now have a picture go back with their links to nodes the place has (#1544, owner 23 Dec). Held species are not handled here: they return through `merge`, with a record and a sourced link. A base node that took the old node's place, or the plain soil when a specific soil returns, gives way to it."""
+def restore(place, held, tab, has_picture, found=frozenset()):
+    """(changes, [node ids put back]) from a place's held record (data/held/<id>.json): the soil, water, climate and other resource rows (sk `resource`) that now have a picture go back with their links to nodes the place has (#1544, owner 23 Dec). A held species goes back the same way, with the links it was held with, when its sighting record has been found (`found`, species rows). A base node that took the old node's place, or the plain soil when a specific soil returns, gives way to it."""
     nodes = [dict(n) for n in place.get('nodes') or []]; raw = [list(r) for r in place.get('raw') or []]; ev = dict(place.get('ev') or {}); back = []
     plain = {sp for sp, _, _ in BASE}
-    for h in held.get('nodes') or []:
+    todo = list(held.get('nodes') or []); i = 0
+    while i < len(todo):   # a species fed only by another held one waits until that one is back
+        h = todo[i]; i += 1
         row = tab.get(h.get('sp')) or {}
-        if row.get('sk') != 'resource' or any(n.get('sp') == h['sp'] for n in nodes) or not has_picture(row): continue
+        ready = has_picture(row) if row.get('sk') == 'resource' else h.get('sp') in found
+        there = next((n['id'] for n in nodes if n.get('sp') == h['sp']), None)
         old = h['id']; ids = {n['id'] for n in nodes}
+        if there is not None:   # the species is already back as a new node (the polar bear, Wrangel): its held links move to that node
+            if row.get('sk') == 'resource': continue
+            for r in held.get('raw') or []:
+                if old not in r[:2]: continue
+                k = [there if x == old else x for x in r[:2]]
+                if k[0] in ids and k[1] in ids and k not in [x[:2] for x in raw]:
+                    raw.append(k + r[2:]); v = (held.get('ev') or {}).get('%s>%s' % (r[0], r[1]))
+                    if v: ev['%s>%s' % tuple(k)] = v
+            back.append((old, there)); todo.remove(h); i = 0; continue
+        if not ready: continue
         out = {n['id'] for n in nodes if n.get('sp') in plain and (n['id'] == old or (n['sp'] == 'soil-and-nutrients' and 'soil' in h['sp']))}
         nid = old; k = 2
         while nid in ids - out: nid = '%s%d' % (old, k); k += 1
         here = (ids - out) | {nid}
-        links = [[nid if x == old else x for x in r[:2]] + r[2:] for r in held.get('raw') or [] if old in r[:2]]
+        moved = dict({m: t for m, t in back if m != t}, **{old: nid})
+        links = [[moved.get(x, x) for x in r[:2]] + r[2:] for r in held.get('raw') or [] if old in r[:2]]
         links = [r for r in links if r[0] in here and r[1] in here]
         if not any(len(r) < 3 or r[2] != 'd' for r in links): continue   # nothing left that it feeds
         nodes = [n for n in nodes if n['id'] not in out] + [dict(h, id=nid)]
@@ -77,14 +91,14 @@ def restore(place, held, tab, has_picture):
         raw += [r for r in links if r[:2] not in [x[:2] for x in raw]]
         ev = {k2: v for k2, v in ev.items() if not out & set(k2.split('>'))}
         for k2, v in (held.get('ev') or {}).items():
-            a, b = k2.split('>'); a, b = (nid if a == old else a), (nid if b == old else b)
+            a, b = (moved.get(x, x) for x in k2.split('>'))
             if nid in (a, b) and a in here and b in here: ev['%s>%s' % (a, b)] = v
-        back.append((old, nid))
+        back.append((old, nid)); todo.remove(h); i = 0
     if not back: return {}, []
     return {'nodes': nodes, 'raw': raw, 'ev': ev}, back
 
 
-def restore_held(w, pid, tab, dry=False, has_picture=None):
+def restore_held(w, pid, tab, dry=False, has_picture=None, evidence=None):
     """Put back what `restore` finds for one place through the place writer, and take it off the held record. Returns the node ids put back."""
     f = os.path.join(w.root, 'data', 'held', pid + '.json')
     if not os.path.exists(f): return []
@@ -92,8 +106,16 @@ def restore_held(w, pid, tab, dry=False, has_picture=None):
     if has_picture is None:
         import node_photos; pics = node_photos.NodePhotos(w.root)
         has_picture = lambda row: bool(row.get('wiki')) and pics.has(node_photos.node_id(row['wiki']))
-    p = w.places[pid]; changes, back = restore(p, held, tab, has_picture)
-    if not back or w.update(pid, promote(w, p, changes), dry=dry)['status'] != 'updated': return []
+    p = w.places[pid]; got = {}
+    species_held = [h for h in held.get('nodes') or [] if (tab.get(h.get('sp')) or {}).get('sk') != 'resource']
+    if species_held:   # they were held for want of a record: look again in the place's own area
+        o = os.path.join(w.root, 'data', 'outlines', pid + '.json'); rings = json.load(open(o)).get('r') if os.path.exists(o) else None
+        try: got = (evidence or gbif_evidence)(dict(p, nodes=species_held), rings, w.root, have={})[0]
+        except Exception as ex: print('held species of %s not looked up: %s' % (pid, ex))
+    changes, back = restore(p, held, tab, has_picture, frozenset(got))
+    if not back: return []
+    ids = {nid for old, nid in back}; area = {n['sp']: got[n['sp']] for n in changes['nodes'] if n['id'] in ids and n['sp'] in got}
+    if w.update(pid, promote(w, p, changes), dry=dry, **({'area': area} if area else {}))['status'] != 'updated': return []
     if not dry:
         done = {old for old, _ in back}
         held['nodes'] = [n for n in held['nodes'] if n['id'] not in done]
@@ -507,7 +529,7 @@ def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None, 
         if isinstance(point, tuple) and point[0] == 'move':
             out.append(move(w, root, p, point[1], full, extra, species.table(root), dry, build, evidence or gbif_evidence)); continue
         if not isinstance((radii or {}).get(pid), (str, tuple)) or (radii or {}).get(pid) == 'auto':   # a build run also puts back held resource rows that now have a picture (#1544)
-            back = restore_held(w, pid, tab, dry=dry)
+            back = restore_held(w, pid, tab, dry=dry, evidence=evidence)
             if back: restored[pid] = back; p = w.places[pid]
         o = os.path.join(root, 'data', 'outlines', pid + '.json'); rings = json.load(open(o)).get('r') if os.path.exists(o) else None
         cand = dict(name=p['name'], lat=p['lat'], lon=p['lon'], kind=p.get('kind'), **extra)

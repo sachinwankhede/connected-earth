@@ -38,7 +38,14 @@ class Restore(unittest.TestCase):
         self.assertEqual(T.restore_held(W(), 'x', TAB, has_picture=lambda r: True), ['water'])
         self.assertFalse(os.path.exists(f))
 
-
+    def test_a_held_species_with_a_found_record_returns_and_one_without_stays(self):   # Wrangel, 30 Dec
+        h = {'nodes': [{'id': 'owl', 'sp': 'owl', 'xh': .9}, {'id': 'moss', 'sp': 'moss', 'xh': .1}, {'id': 'bear', 'sp': 'bear', 'xh': .8}],
+             'raw': [['moss', 'owl'], ['owl', 'bear'], ['deer', 'bear']], 'ev': {'owl>bear': ['g']}}
+        tab = dict(TAB, owl={'sk': 'taxon'}, moss={'sk': 'taxon'}, bear={'sk': 'taxon'})
+        ch, back = T.restore(PLACE, h, tab, lambda r: False, frozenset({'owl', 'bear'}))
+        self.assertEqual([x for x, _ in back], ['bear', 'owl'])   # bear hangs on the deer, then the owl on the bear
+        self.assertNotIn('moss', [n['sp'] for n in ch['nodes']])
+        self.assertEqual(ch['ev']['owl>bear'], ['g'])
 
 
 class Usable(unittest.TestCase):
