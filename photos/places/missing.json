@@ -1841,18 +1841,6 @@
 },
 "status": "nophoto"
 },
-"whvaldes": {
-"attempts": 3,
-"checkedAt": "2026-12-26T20:41:14.430194+00:00",
-"expiresAt": "2027-01-25T20:41:14.430194+00:00",
-"inputs": {
-"lat": -42.5,
-"lon": -63.9,
-"name": "Península Valdés",
-"title": "Valdés Peninsula"
-},
-"status": "notfree"
-},
 "wimenomineeriver": {
 "attempts": 3,
 "checkedAt": "2026-12-23T11:34:27.177566+00:00",
