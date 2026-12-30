@@ -165,12 +165,22 @@ def state_of_place(place):
     """The US state name of a place whose `place` field is "<State>, USA", else ''."""
     p = (place or '').strip()
     return p.split(',')[0].strip() if p.endswith(', USA') else ''
-def names_place(r, name, state):
-    """True when the result's title or tags contain the whole place name and the state name."""
-    n, s = o.norm(name), o.norm(state)
-    if not n or not s: return False
+def countries_of_place(place):
+    """The country names of a place outside the USA (`place` is "<Country>" or "<Country>, <Country>"), else ()."""
+    p = (place or '').strip()
+    return () if p.endswith('USA') else tuple(x.strip() for x in p.split(',') if x.strip())
+def openverse_wants(u):
+    """(the name to search, the state or the countries a result must also name) for one place; the second is empty when the place cannot be checked this way.
+    A US place keeps its short name and its state; elsewhere the full name without a bracketed note, and any one of its countries (owner 30 Dec: try Openverse outside the US)."""
+    state = state_of_place(u['place'])
+    if state: return u['short'] or u['name'], state
+    return re.sub(r'\s*\([^)]*\)', '', u['name']).strip(), countries_of_place(u['place'])
+def names_place(r, name, area):
+    """True when the result's title or tags contain the whole place name and the area: a state name, or any of several country names."""
+    n = o.norm(name); areas = [a for a in map(o.norm, [area] if isinstance(area, str) else area) if a]
+    if not n or not areas: return False
     blob = [o.norm(r.get('title'))] + [o.norm(t.get('name')) for t in r.get('tags') or []]
-    return any(n in b for b in blob) and any(s in b for b in blob)
+    return any(n in b for b in blob) and any(a in b for a in areas for b in blob)
 def openverse_candidates(results, name, state):
     """[(id, thumbnail link, creator, short licence, licence link)] in Openverse's order, only what may be used for this place."""
     out = []
@@ -287,7 +297,7 @@ def find_category(todo):
 def find_openverse(todo):
     fails = 0
     for u in todo:
-        name = u['short'] or u['name']; state = state_of_place(u['place'])
+        name, state = openverse_wants(u)
         try:
             res = openverse_search(name, state); cands = openverse_candidates(res, name, state); fails = 0; hit = None
             for rid, url, au, lic, lu in cands[:TRY_FILES]:
@@ -376,5 +386,5 @@ SOURCES = [('wikipedia', find_wikipedia, lambda w, u: True, None),
            ('commons', find_commons, _missing, RETRY_DAYS),
            ('nearby', find_nearby, lambda w, u: _missing(w, u) and u['lat'] is not None and u['lon'] is not None, RETRY_DAYS),
            ('category', find_category, _missing, RETRY_DAYS),
-           ('openverse', find_openverse, lambda w, u: _missing(w, u) and bool(state_of_place(u['place'])), RETRY_DAYS),
+           ('openverse', find_openverse, lambda w, u: _missing(w, u) and bool(openverse_wants(u)[1]), RETRY_DAYS),
            ('inaturalist', find_inaturalist, lambda w, u: _missing(w, u) and u['lat'] is not None and u['lon'] is not None, RETRY_DAYS)]

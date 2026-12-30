@@ -158,5 +158,18 @@ class INaturalistTests(unittest.TestCase):
         self.assertEqual(len(ps.inat_candidates([self.ob(id=i) for i in range(1, 9)])), ps.INAT_TRY, 'at most INAT_TRY candidates')
 
 
+class OpenverseOutsideTheUS(unittest.TestCase):
+    def test_wants(self):
+        self.assertEqual(ps.openverse_wants({'name': 'Alpha State Park', 'short': 'Alpha', 'place': 'Maine, USA'}), ('Alpha', 'Maine'))
+        self.assertEqual(ps.openverse_wants({'name': 'Kerguelen Islands (reserve)', 'short': 'Kerguelen', 'place': 'Zimbabwe, Zambia'}), ('Kerguelen Islands', ('Zimbabwe', 'Zambia')))
+        self.assertEqual(ps.openverse_wants({'name': 'Alpha', 'short': 'Alpha', 'place': ''})[1], ())
+
+    def test_name_and_one_country(self):
+        r = {'title': 'Elephants, Hwange National Park', 'tags': [{'name': 'Zimbabwe'}]}
+        self.assertTrue(ps.names_place(r, 'Hwange National Park', ('Zambia', 'Zimbabwe')))
+        self.assertFalse(ps.names_place(r, 'Hwange National Park', ('Kenya',)))
+        self.assertFalse(ps.names_place(r, 'Hwange National Park', ()))
+
+
 if __name__ == '__main__':
     unittest.main()
