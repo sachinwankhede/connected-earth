@@ -111,6 +111,25 @@ def from_whc(ids, cap=6):
             r, pg = from_pin(('R' if x.get('type') == 'relation' else 'W') + str(x['id']))
             if r: rings += r; page = page or pg
     return (rings, page) if rings else (None, None)
+def from_parts(e, spec, country=None):
+    """A place made of several protected areas (a serial site): one boundary for each named part, all joined into one outline. `spec` is "A|B|C"; a part may list other names for the same area as "A=A2".
+    All or nothing, as with ecoregions: a shape short of one part is the wrong shape. Each part must be a boundary polygon in the place's country whose name has the words of a name given for it (owner 30 Dec)."""
+    country = geoids.country_name(e.get('country') or '') if country is None else country
+    rings, page, lost = [], None, []
+    for part in spec.split('|'):
+        got = None
+        for n in part.split('='):
+            url = 'https://nominatim.openstreetmap.org/search?format=jsonv2&polygon_geojson=1&polygon_threshold=0.0005&namedetails=1&limit=8&q=' + urllib.parse.quote(n + ', ' + country if country else n)
+            r = json.loads(get(url)); time.sleep(1.1)
+            for x in r:
+                g = x.get('geojson') or {}; names = [x.get('name') or ''] + list((x.get('namedetails') or {}).values())
+                same = any(n.casefold() == m.casefold() or (toks(n) and toks(n) == toks(m)) for m in names)
+                if same and g.get('type') in ('Polygon', 'MultiPolygon') and x.get('category') in ('boundary', 'leisure'): got = (rings_of(g), osm_page(x)); break
+            if got: break
+        if got: rings += got[0]; page = page or got[1]; print('part found', e['id'], n, got[1], flush=True)
+        else: lost.append(part)
+    if lost: WHY.extend('part not found: %s' % n for n in lost); return None, None
+    return rings, page
 def from_eco(e, name):
     """A large natural region takes the RESOLVE ecoregion a person named for it, or several ("A|B|C") joined into one shape, only when the place's point lies inside."""
     every = ecoregions.regions(); want = name.split('|')
@@ -191,6 +210,9 @@ def outline_for(e):
             print('no outline why', e['id'], 'pinned as none', flush=True); return None, None, None
         if ref and ref.startswith('eco:'):
             rings = from_eco(e, ref[4:]); src = 'resolve'; page = ECO_PAGE
+        elif ref and ref.startswith('parts:'):
+            rings, page = from_parts(e, ref[6:]); src = 'osm'
+            if not rings: print('no outline why', e['id'], ' | '.join(WHY), flush=True); return None, None, None   # one member alone would stand for the whole site
         elif ref and not ref.startswith('name:'):
             rings, page = from_pin(ref); src = 'osm'
         qid, shape = (None, None) if rings else wikidata(e); WHY.append('wikidata: %s' % ('no Wikipedia source on the place' if qid is None and shape is None and not any('en.wikipedia.org/wiki/' in x.get('url', '') for x in e.get('sources', [])) else 'item %s, map boundary %s' % (qid, 'yes' if shape else 'no')))
