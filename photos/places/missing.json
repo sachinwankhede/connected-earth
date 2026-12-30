@@ -1901,6 +1901,18 @@
 },
 "status": "nophoto"
 },
+"xchiquibulnationa": {
+"attempts": 1,
+"checkedAt": "2026-12-30T00:51:37.015279+00:00",
+"expiresAt": "2027-01-29T00:51:37.015279+00:00",
+"inputs": {
+"lat": 16.7103,
+"lon": -88.9375,
+"name": "Chiquibul National Park",
+"title": "Chiquibul National Park"
+},
+"status": "nophoto"
+},
 "xhaiti": {
 "attempts": 2,
 "checkedAt": "2026-11-17T16:14:01.451191+00:00",
@@ -1970,6 +1982,18 @@
 "lon": 41.7,
 "name": "Lag Badana National Park (Bush-Bush)",
 "title": "Lag Badana National Park"
+},
+"status": "nophoto"
+},
+"xzapateraarchipel": {
+"attempts": 1,
+"checkedAt": "2026-12-30T00:51:47.112726+00:00",
+"expiresAt": "2027-01-29T00:51:47.112726+00:00",
+"inputs": {
+"lat": 11.734,
+"lon": -85.84,
+"name": "Zapatera Archipelago",
+"title": "Zapatera Archipelago"
 },
 "status": "nophoto"
 }
