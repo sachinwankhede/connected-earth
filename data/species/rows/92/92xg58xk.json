@@ -1,0 +1,49 @@
+{
+ "about": "Lannea acida is a shrub or small deciduous tree within the family Anacardiaceae. It is endemic to the Guinea and Sudan savannas of West and Central Africa.",
+ "aboutFrom": {
+  "at": "2026-12-30",
+  "rev": 1301103372,
+  "title": "Lannea acida"
+ },
+ "at": "2026-12-30",
+ "cons": {
+  "at": "2026-12-30",
+  "c": "LC",
+  "q": "Q15546078"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-30",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Lannea acida",
+ "name": "Lannea acida",
+ "nameFrom": {
+  "at": "2026-12-30",
+  "src": "wikipedia-title"
+ },
+ "sid": "92xg58xk",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-30",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Anacardiaceae",
+  "gname": "Lannea acida A.Rich.",
+  "key": 3661319,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Sapindales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-30",
+  "rule": "plant"
+ },
+ "wiki": "Lannea acida"
+}

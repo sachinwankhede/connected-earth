@@ -1,0 +1,48 @@
+{
+ "about": "Geniostoma petiolosum, commonly known as boar tree, is a flowering plant in the Loganiaceae family. The specific epithet refers to the relatively long and narrow petioles.",
+ "aboutFrom": {
+  "at": "2026-12-30",
+  "rev": 1355341978,
+  "title": "Geniostoma petiolosum"
+ },
+ "at": "2026-12-30",
+ "cons": {
+  "at": "2026-12-30",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-30",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Geniostoma petiolosum",
+ "name": "Geniostoma petiolosum",
+ "nameFrom": {
+  "at": "2026-12-30",
+  "src": "wikipedia-title"
+ },
+ "sid": "8g2388c2",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-30",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Loganiaceae",
+  "gname": "Geniostoma petiolosum C.Moore & F.Muell.",
+  "key": 4019329,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Gentianales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-30",
+  "rule": "plant"
+ },
+ "wiki": "Geniostoma petiolosum"
+}

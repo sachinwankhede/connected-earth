@@ -1,0 +1,49 @@
+{
+ "about": "Equisetum ramosissimum Desf., known as branched horsetail, is a species of evergreen horsetail (genus Equisetum, subgenus Hippochaete).",
+ "aboutFrom": {
+  "at": "2026-12-30",
+  "rev": 1351908907,
+  "title": "Equisetum ramosissimum"
+ },
+ "at": "2026-12-30",
+ "cons": {
+  "at": "2026-12-30",
+  "c": "LC",
+  "q": "Q256971"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-30",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Equisetum ramosissimum",
+ "name": "Branched scouringrush",
+ "nameFrom": {
+  "at": "2026-12-30",
+  "src": "wikipedia-title"
+ },
+ "sid": "f9szhptp",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-30",
+  "class": "Polypodiopsida",
+  "conf": 97,
+  "family": "Equisetaceae",
+  "gname": "Equisetum ramosissimum Desf.",
+  "key": 2687940,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Equisetales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-30",
+  "rule": "plant"
+ },
+ "wiki": "Equisetum ramosissimum"
+}

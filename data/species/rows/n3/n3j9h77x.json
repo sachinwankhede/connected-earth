@@ -1,0 +1,48 @@
+{
+ "about": "Anthurium scandens is a species of plant in the genus Anthurium.",
+ "aboutFrom": {
+  "at": "2026-12-30",
+  "rev": 1190114054,
+  "title": "Anthurium scandens"
+ },
+ "at": "2026-12-30",
+ "cons": {
+  "at": "2026-12-30",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-30",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Anthurium scandens",
+ "name": "Pearl laceleaf",
+ "nameFrom": {
+  "at": "2026-12-30",
+  "src": "wikipedia-title"
+ },
+ "sid": "n3j9h77x",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-30",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Araceae",
+  "gname": "Anthurium scandens (Aubl.) Engl.",
+  "key": 2873423,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Alismatales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-30",
+  "rule": "plant"
+ },
+ "wiki": "Anthurium scandens"
+}

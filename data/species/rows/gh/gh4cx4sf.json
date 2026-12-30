@@ -1,0 +1,49 @@
+{
+ "about": "Rauvolfia tetraphylla is a plant in the family Apocynaceae, growing as a bush or small tree. It is commonly known as the be still tree or devil-pepper.",
+ "aboutFrom": {
+  "at": "2026-12-30",
+  "rev": 1369271215,
+  "title": "Rauvolfia tetraphylla"
+ },
+ "at": "2026-12-30",
+ "cons": {
+  "at": "2026-12-30",
+  "c": "LC",
+  "q": "Q3595081"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-30",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Rauvolfia tetraphylla",
+ "name": "Be still tree",
+ "nameFrom": {
+  "at": "2026-12-30",
+  "src": "wikipedia-title"
+ },
+ "sid": "gh4cx4sf",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-30",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Apocynaceae",
+  "gname": "Rauvolfia tetraphylla L.",
+  "key": 3169782,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Gentianales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-30",
+  "rule": "plant"
+ },
+ "wiki": "Rauvolfia tetraphylla"
+}

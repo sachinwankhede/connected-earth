@@ -1,8 +1,8 @@
 {
  "entry": {
-  "attempts": 1,
-  "hold_until": "2027-01-13",
-  "reason": "summary",
+  "attempts": 2,
+  "hold_until": "2027-01-29",
+  "reason": "picture",
   "steps": {
    "conservation": {
     "detail": "LC",
@@ -29,7 +29,7 @@
     "result": "found"
    }
   },
-  "tried": "2026-12-14"
+  "tried": "2026-12-30"
  },
  "key": "Myrcia splendens"
 }

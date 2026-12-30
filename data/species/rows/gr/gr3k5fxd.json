@@ -1,0 +1,48 @@
+{
+ "about": "Piper umbellatum, commonly known as cow-foot leaf, is a species of pepper plant native to the Americas, including Mexico, Central America, the Caribbean, and tropical regions of South America.",
+ "aboutFrom": {
+  "at": "2026-12-30",
+  "rev": 1377210294,
+  "title": "Piper umbellatum"
+ },
+ "at": "2026-12-30",
+ "cons": {
+  "at": "2026-12-30",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-30",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Piper umbellatum",
+ "name": "Piper umbellatum",
+ "nameFrom": {
+  "at": "2026-12-30",
+  "src": "wikipedia-title"
+ },
+ "sid": "gr3k5fxd",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-30",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Piperaceae",
+  "gname": "Piper umbellatum L.",
+  "key": 3086364,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Piperales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-30",
+  "rule": "plant"
+ },
+ "wiki": "Piper umbellatum"
+}

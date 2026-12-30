@@ -1,0 +1,48 @@
+{
+ "about": "Botrychium lunaria is a species of fern in the family Ophioglossaceae known by the common name moonwort or common moonwort.",
+ "aboutFrom": {
+  "at": "2026-12-30",
+  "rev": 1378911613,
+  "title": "Botrychium lunaria"
+ },
+ "at": "2026-12-30",
+ "cons": {
+  "at": "2026-12-30",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-30",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Botrychium lunaria",
+ "name": "Common moonwort",
+ "nameFrom": {
+  "at": "2026-12-30",
+  "src": "wikipedia-title"
+ },
+ "sid": "ddk3gxmb",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-30",
+  "class": "Polypodiopsida",
+  "conf": 99,
+  "family": "Ophioglossaceae",
+  "gname": "Botrychium lunaria (L.) Sw.",
+  "key": 2650165,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Ophioglossales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-30",
+  "rule": "plant"
+ },
+ "wiki": "Botrychium lunaria"
+}

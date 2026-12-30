@@ -1,0 +1,48 @@
+{
+ "about": "Xylosma maidenii, commonly known as the ship tree or shitum wood is a small tree in the genus Xylosma of the family Salicaceae, endemic to the lowland forests of Australia's Lord Howe Island in the…",
+ "aboutFrom": {
+  "at": "2026-12-30",
+  "rev": 1114947358,
+  "title": "Xylosma maidenii"
+ },
+ "at": "2026-12-30",
+ "cons": {
+  "at": "2026-12-30",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-30",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Xylosma maidenii",
+ "name": "Xylosma maidenii",
+ "nameFrom": {
+  "at": "2026-12-30",
+  "src": "wikipedia-title"
+ },
+ "sid": "ghkqkhb9",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-30",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Salicaceae",
+  "gname": "Xylosma maidenii Sleumer",
+  "key": 3879646,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-30",
+  "rule": "plant"
+ },
+ "wiki": "Xylosma maidenii"
+}

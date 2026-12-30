@@ -1,0 +1,48 @@
+{
+ "about": "Livistona halongensis is a species of palm first collected in Ha Long Bay, Vietnam, in 1999. The species was described by Tiên Hiêp Nguyên and Ruth Kiew in 2000.",
+ "aboutFrom": {
+  "at": "2026-12-30",
+  "rev": 1317718939,
+  "title": "Livistona halongensis"
+ },
+ "at": "2026-12-30",
+ "cons": {
+  "at": "2026-12-30",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-30",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Livistona halongensis",
+ "name": "Livistona halongensis",
+ "nameFrom": {
+  "at": "2026-12-30",
+  "src": "wikipedia-title"
+ },
+ "sid": "h9km6rmj",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-30",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Arecaceae",
+  "gname": "Livistona halongensis T.H.Nguyên & Kiew",
+  "key": 2733468,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Arecales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-30",
+  "rule": "plant"
+ },
+ "wiki": "Livistona halongensis"
+}

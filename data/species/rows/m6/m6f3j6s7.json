@@ -1,0 +1,49 @@
+{
+ "about": "The African pygmy mouse is one of the smallest rodents. It is widespread within sub-Saharan Africa, and is kept as a pet in other parts of the world.",
+ "aboutFrom": {
+  "at": "2026-12-30",
+  "rev": 1387329833,
+  "title": "Mus minutoides"
+ },
+ "at": "2026-12-30",
+ "cons": {
+  "at": "2026-12-30",
+  "c": "LC",
+  "q": "Q386974"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-30",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Mus minutoides",
+ "name": "African pygmy mouse",
+ "nameFrom": {
+  "at": "2026-12-30",
+  "src": "wikipedia-title"
+ },
+ "sid": "m6f3j6s7",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-30",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Muridae",
+  "gname": "Mus minutoides A.Smith, 1834",
+  "key": 2438796,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-30",
+  "rule": "order-default"
+ },
+ "wiki": "Mus minutoides"
+}

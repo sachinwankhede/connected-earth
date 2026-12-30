@@ -1,0 +1,48 @@
+{
+ "about": "Allium petraeum is an Asian species of wild onion native to Xinjiang, Kyrgyzstan, and Kazakhstan. It occurs on cliff faces and other sun-lit rocky places.",
+ "aboutFrom": {
+  "at": "2026-12-30",
+  "rev": 1390176079,
+  "title": "Allium petraeum"
+ },
+ "at": "2026-12-30",
+ "cons": {
+  "at": "2026-12-30",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-30",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Allium petraeum",
+ "name": "Allium petraeum",
+ "nameFrom": {
+  "at": "2026-12-30",
+  "src": "wikipedia-title"
+ },
+ "sid": "mhpzgxxp",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-30",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Amaryllidaceae",
+  "gname": "Allium petraeum Kar. & Kir.",
+  "key": 2855720,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asparagales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-30",
+  "rule": "plant"
+ },
+ "wiki": "Allium petraeum"
+}

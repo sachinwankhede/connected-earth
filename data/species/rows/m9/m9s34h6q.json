@@ -1,0 +1,49 @@
+{
+ "about": "Protium heptaphyllum, also known as almécega, breu, and almíscar, is a species of tree from South America commonly found in the areas of Brazil, the Guyanas, and Venezuela.",
+ "aboutFrom": {
+  "at": "2026-12-30",
+  "rev": 1321207694,
+  "title": "Protium heptaphyllum"
+ },
+ "at": "2026-12-30",
+ "cons": {
+  "at": "2026-12-30",
+  "c": "LC",
+  "q": "Q9063301"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-30",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Protium heptaphyllum",
+ "name": "Protium heptaphyllum",
+ "nameFrom": {
+  "at": "2026-12-30",
+  "src": "wikipedia-title"
+ },
+ "sid": "m9s34h6q",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-30",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Burseraceae",
+  "gname": "Protium heptaphyllum (Aubl.) Marchand",
+  "key": 7286785,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Sapindales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-30",
+  "rule": "plant"
+ },
+ "wiki": "Protium heptaphyllum"
+}

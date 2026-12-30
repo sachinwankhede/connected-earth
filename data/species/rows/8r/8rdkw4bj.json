@@ -1,0 +1,49 @@
+{
+ "about": "Strombosia pustulata is a species of tree in the family Olacaceae. It is native to the rainforests of tropical West and Central Africa.",
+ "aboutFrom": {
+  "at": "2026-12-30",
+  "rev": 1315335210,
+  "title": "Strombosia pustulata"
+ },
+ "at": "2026-12-30",
+ "cons": {
+  "at": "2026-12-30",
+  "c": "LC",
+  "q": "Q15354877"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-30",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Strombosia pustulata",
+ "name": "Strombosia pustulata",
+ "nameFrom": {
+  "at": "2026-12-30",
+  "src": "wikipedia-title"
+ },
+ "sid": "8rdkw4bj",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-30",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Strombosiaceae",
+  "gname": "Strombosia pustulata Oliv.",
+  "key": 7326453,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Santalales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-30",
+  "rule": "plant"
+ },
+ "wiki": "Strombosia pustulata"
+}

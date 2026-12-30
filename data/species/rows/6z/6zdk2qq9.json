@@ -1,0 +1,48 @@
+{
+ "about": "Pedicularis verticillata, the whorled lousewort, is a species of flowering plant in the family Orobanchaceae which can be found in Alaska, North-Western Canada, and everywhere in China at the…",
+ "aboutFrom": {
+  "at": "2026-12-30",
+  "rev": 1306454238,
+  "title": "Pedicularis verticillata"
+ },
+ "at": "2026-12-30",
+ "cons": {
+  "at": "2026-12-30",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-30",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Pedicularis verticillata",
+ "name": "Whorled lousewort",
+ "nameFrom": {
+  "at": "2026-12-30",
+  "src": "wikipedia-title"
+ },
+ "sid": "6zdk2qq9",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-30",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Orobanchaceae",
+  "gname": "Pedicularis verticillata L.",
+  "key": 3171697,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-30",
+  "rule": "plant"
+ },
+ "wiki": "Pedicularis verticillata"
+}

@@ -1,0 +1,48 @@
+{
+ "about": "Allium karataviense is a species of onion in the Amaryllis family. It is commonly known as Turkistan onion or ornamental onion.",
+ "aboutFrom": {
+  "at": "2026-12-30",
+  "rev": 1346456351,
+  "title": "Allium karataviense"
+ },
+ "at": "2026-12-30",
+ "cons": {
+  "at": "2026-12-30",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-30",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Allium karataviense",
+ "name": "Turkestan onion",
+ "nameFrom": {
+  "at": "2026-12-30",
+  "src": "wikipedia-title"
+ },
+ "sid": "zxxg4kqb",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-30",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Amaryllidaceae",
+  "gname": "Allium karataviense Regel",
+  "key": 2856891,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asparagales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-30",
+  "rule": "plant"
+ },
+ "wiki": "Allium karataviense"
+}
