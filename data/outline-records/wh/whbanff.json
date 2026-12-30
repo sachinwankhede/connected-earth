@@ -1,0 +1,13 @@
+{
+ "built": "2026-12-30T01:45:45.110203+00:00",
+ "checkedAt": "2026-12-30T01:45:45.110203+00:00",
+ "inputs": {
+  "lat": 51.5,
+  "lon": -116.5,
+  "name": "Canadian Rocky Mountain Parks"
+ },
+ "licence": "ODbL 1.0",
+ "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=6365995",
+ "source": "osm"
+}

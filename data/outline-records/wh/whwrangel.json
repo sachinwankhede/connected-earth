@@ -1,0 +1,14 @@
+{
+ "built": "2026-12-30T01:45:45.110203+00:00",
+ "checkedAt": "2026-12-30T01:45:45.110203+00:00",
+ "inputs": {
+  "lat": 71.2,
+  "lon": -179.4,
+  "name": "Natural System of Wrangel Island Reserve"
+ },
+ "licence": "CC BY 4.0",
+ "licence link": "https://creativecommons.org/licenses/by/4.0/",
+ "page": "https://storage.googleapis.com/teow2016/Ecoregions2017.zip",
+ "ref": "Wrangel Island Arctic desert",
+ "source": "resolve"
+}
