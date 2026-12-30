@@ -123,3 +123,40 @@ describe('place sheet', () => {
     });
   }
 });
+
+describe('peek card swipe (#746)', () => {
+  let browser;
+  before(async () => { browser = await H.launch(); });
+  after(async () => { await browser.close(); });
+
+  async function drag(t, dx, dy) {
+    const cdp = await t.page.context().newCDPSession(t.page);
+    await cdp.send('Emulation.setTouchEmulationEnabled', { enabled: true });
+    const box = await t.page.locator('#peek h2').boundingBox(), x = box.x + 10, y = box.y + 5;
+    const at = (type, i) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: type === 'touchEnd' ? [] : [{ x: x + (dx * i) / 8, y: y + (dy * i) / 8 }] });
+    await at('touchStart', 0); for (let i = 1; i <= 8; i++) await at('touchMove', i); await at('touchEnd', 8);
+    await H.pause(t.page, 500);
+  }
+  const card = (t) => t.page.evaluate(() => { const p = document.getElementById('peek'); return { open: !p.hidden, moved: p.style.transform, mapview: !document.getElementById('mapview').hidden }; });
+
+  test('phone: a long drag down closes the card; a short drag, a drag up and a sideways drag leave it open and in place', async () => {
+    const t = await H.open(browser, H.FMAIN, H.SIZES.phone, { hash: '#p=yellowstone' });
+    await t.page.waitForSelector('#peek:not([hidden]) h2');
+    for (const [dx, dy, what] of [[0, 30, 'short drag'], [0, -80, 'drag up'], [120, 10, 'sideways drag']]) {
+      await drag(t, dx, dy);
+      assert.deepEqual(await card(t), { open: true, moved: '', mapview: true }, what);
+    }
+    await drag(t, 0, 90);
+    assert.deepEqual(await card(t), { open: false, moved: '', mapview: true }, 'long drag down');
+    assert.deepEqual(t.errors, []);
+    await t.close();
+  });
+
+  test('desktop: a drag does not close the floating card', async () => {
+    const t = await H.open(browser, H.FMAIN, H.SIZES.desktop, { hash: '#p=yellowstone' });
+    await t.page.waitForSelector('#peek:not([hidden]) h2');
+    await drag(t, 0, 90);
+    assert.equal((await card(t)).open, true);
+    await t.close();
+  });
+});

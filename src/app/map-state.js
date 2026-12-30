@@ -259,6 +259,27 @@
     document.getElementById("znear").addEventListener("click", nearMe);
     document.getElementById("share").addEventListener("click", function () { share(this); });
     document.getElementById("peek").addEventListener("click", function (ev) { var b = ev.target.closest("[data-share]"); if (b) { share(b); return; } if (ev.target.closest("button, a, [data-peek]")) return; var go = document.getElementById("peek").querySelector("[data-open]"); if (go) go.click(); });
+    (function () {   /* phone: drag the peek card down to close it (#746). Touch events, so a card with more text than fits still scrolls: the drag starts only from the top of the card, going down */
+      var pk = document.getElementById("peek"), x0 = 0, y0 = null, dy = 0, on = false;
+      function rest() { pk.style.transition = pk.style.transform = ""; }
+      function back() { pk.style.transition = reduce ? "" : "transform .18s ease"; pk.style.transform = ""; setTimeout(function () { pk.style.transition = ""; }, 200); }
+      pk.addEventListener("touchstart", function (e) { rest(); on = false; dy = 0; y0 = sheetMode() && e.touches.length === 1 && pk.scrollTop <= 0 ? e.touches[0].clientY : null; if (y0 !== null) x0 = e.touches[0].clientX; }, { passive: true });
+      pk.addEventListener("touchmove", function (e) {
+        if (y0 === null) return;
+        var d = e.touches[0].clientY - y0, dx = Math.abs(e.touches[0].clientX - x0);
+        if (!on) { if (d < -4 || dx > Math.max(8, d)) { y0 = null; return; } if (d < 8) return; on = true; }
+        e.preventDefault(); dy = Math.max(0, d); pk.style.transform = "translateY(" + dy + "px)";
+      }, { passive: false });
+      function end(e) {
+        if (y0 === null || !on) { y0 = null; return; }
+        y0 = null; on = false;
+        if (e.type === "touchcancel" || dy < 50) { back(); return; }
+        var card = pk.firstChild, gone = function () { if (pk.firstChild !== card) return; pk.hidden = true; rest(); spanHi(null); showTies(null); };
+        if (reduce) { gone(); return; }
+        pk.style.transition = "transform .18s ease"; pk.style.transform = "translateY(100%)"; setTimeout(gone, 180);
+      }
+      pk.addEventListener("touchend", end); pk.addEventListener("touchcancel", end);
+    })();
     new MutationObserver(function () { syncHash(); if (document.getElementById("peek").hidden) { parkHi(null); restoreCam(); } }).observe(document.getElementById("peek"), { attributes: true, attributeFilter: ["hidden"], childList: true });
     document.getElementById("mapview").addEventListener("click", function (ev) {
       var mb = ev.target.closest("#more"); if (mb) { M.pageN += 15; renderView(false); return; }
