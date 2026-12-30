@@ -286,8 +286,11 @@ def species_keys_in_area(wkt, getj=None, limit=2000):
 
 
 def _gbif_json(url):
-    import json as _json, bounds_more as bm
+    import json as _json, bounds_more as bm, urllib.error, re
     try: return _json.loads(bm.get(url))
+    except urllib.error.HTTPError as ex:
+        # a single record GBIF has deleted is an answer, not a failed request: it has no licence, so relicense replaces it (#2453)
+        return {'gone': True} if ex.code in (404, 410) and re.search(r'/occurrence/\d+$', url) else None
     except Exception: return None
 
 
