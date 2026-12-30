@@ -296,7 +296,7 @@ def find_category(todo):
 
 def find_openverse(todo):
     fails = 0
-    for u in todo:
+    for u in sorted(todo, key=lambda u: bool(state_of_place(u['place']))):   # outside the US first: Openverse stops a run after a few requests, and US places have had it before (30 Dec)
         name, state = openverse_wants(u)
         try:
             res = openverse_search(name, state); cands = openverse_candidates(res, name, state); fails = 0; hit = None
