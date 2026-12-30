@@ -45,4 +45,21 @@ class SubspeciesEvidence(unittest.TestCase):
         self.assertEqual(got['ursus-a'], 'gbif:77:circle6:555')
         self.assertTrue(any('taxonKey=77' in u for u in asked) and not any('taxonKey=5&' in u for u in asked))
 
+class Relicense(unittest.TestCase):   # #2453
+    def test_only_non_allowed_records_are_replaced(self):
+        import json, tempfile, place_inputs, regenerate as R
+        root = tempfile.mkdtemp(); pi = place_inputs.PlaceInputs(root)
+        pi.add_area('xp', {'a': 'gbif:1:outline:11', 'b': 'gbif:2:outline:22', 'c': 'gbif:3:outline:33', 'd': 'https://en.wikipedia.org/wiki/D'}); pi.commit()
+
+        def getj(url):
+            if url.endswith('/11'): return {'license': 'http://creativecommons.org/licenses/by/4.0/legalcode'}
+            if url.endswith('/22') or url.endswith('/33'): return {'license': 'http://creativecommons.org/licenses/by-nc/4.0/legalcode'}
+            return {'count': 1, 'results': [{'key': 99}]} if 'taxonKey=2&' in url else {'count': 0, 'results': []}
+
+        r = R.relicense({'id': 'xp', 'lat': 1.0, 'lon': 2.0}, None, root, getj=getj)
+        self.assertEqual((r['replaced'], r['allowed'], r['no_replacement'], r['failed']), (1, 1, 1, 0))
+        area = place_inputs.area_of(root, 'xp')
+        self.assertEqual((area['a'], area['b'], area['c']), ('gbif:1:outline:11', 'gbif:2:circle6:99', 'gbif:3:outline:33'))
+
+
 if __name__ == '__main__': unittest.main()

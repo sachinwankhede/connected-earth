@@ -356,6 +356,30 @@ def gbif_evidence(place, rings, root, getj=None, km=6.0, have=None):
     return got, none
 
 
+def relicense(place, rings, root, dry=False, getj=None, km=6.0):
+    """`id:relicense` (#2453): every stored GBIF record that is not CC0 or CC BY is replaced by one that is, of the same species in the place's own search area (the searches filter by licence, #2451).
+    A record with no replacement stays and is counted (owner 30 Dec: nothing is removed and no place moves). A request that fails changes nothing."""
+    import place_inputs, licences, re
+    getj = getj or _gbif_json
+    pid = place['id']; pi = place_inputs.PlaceInputs(root)
+    allowed = ('publicdomain/zero', 'licenses/by/')
+    got, ok, none, failed = {}, 0, 0, 0
+    for sid, v in sorted(((pi.recs.get(pid) or {}).get('area') or {}).items()):
+        m = re.fullmatch(r'gbif:(\d+):([a-z0-9.]+):(\d+)', v) if isinstance(v, str) else None
+        if not m: continue
+        d = getj('https://api.gbif.org/v1/occurrence/' + m.group(3))
+        if d is not None and any(x in (d.get('license') or '') for x in allowed): ok += 1; continue
+        if d is None: failed += 1; continue   # not read: try again another time
+        c = re.fullmatch(r'circle([0-9.]+)', m.group(2))   # a place with no outline keeps the radius its record was found in
+        wkt, shape = search_shape(place, rings, float(c.group(1)) if c else km)
+        n, occ = gbif_record(int(m.group(1)), wkt, getj)
+        if occ: got[sid] = 'gbif:%s:%s:%s' % (m.group(1), shape, occ)
+        elif n is None: failed += 1
+        else: none += 1
+    if got and not dry: pi.add_area(pid, got); pi.commit()
+    return {'id': pid, 'status': 'recorded' if got else 'unchanged', 'replaced': len(got), 'allowed': ok, 'no_replacement': none, 'failed': failed}
+
+
 def _wiki_text(title, getj=None):
     """The plain text of an English Wikipedia page (redirects followed), '' when there is none; through lib/fetch via bounds_more.get."""
     import urllib.parse, json as _json
@@ -500,6 +524,7 @@ def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None, 
             out.append({'id': pid, 'status': 'checked', 'stage': p.get('stage', 'main'), 'genus': g, 'not_genus': other}); continue
         if want == 'evidence':   # `id:evidence`: only the area evidence is recorded (no species, no link, no stage change)
             import datetime; out.append(evidence_only(p, rings, root, dry, evidence, w=w, today=datetime.date.today().isoformat())); continue
+        if want == 'relicense': out.append(relicense(p, rings, root, dry)); continue
         if want == 'check':   # `id:check`: Rule 1 for what is stored, nothing is built or written
             rr = json.load(open(os.path.join(root, 'data', 'outlines', pid + '.json'))).get('r') if os.path.exists(os.path.join(root, 'data', 'outlines', pid + '.json')) else None
             if not rr: out.append({'id': pid, 'status': 'refused', 'reason': 'no outline to check against'}); continue
@@ -566,7 +591,7 @@ def main(argv=None):
     a = ap.parse_args(argv); ids = []; radii = {}
     for t in [i for i in a.ids.split('|') if i]:   # `id` or `id:km`
         i, _, km = t.partition(':'); ids.append(i)
-        if km in ('auto', 'check', 'evidence', 'base', 'genus'): radii[i] = km; continue
+        if km in ('auto', 'check', 'evidence', 'base', 'genus', 'relicense'): radii[i] = km; continue
         if km.startswith('move='):
             try: y, x, src = km[5:].split(',', 2); radii[i] = ('move', (float(y), float(x), src.strip())); continue
             except ValueError: print('input error: give %s:move=lat,lon,source address' % i); return 1
