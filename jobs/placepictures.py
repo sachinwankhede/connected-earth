@@ -8,7 +8,7 @@ SOURCES are strategies tried in this order, and a place stops at the first one t
   commons    Wikidata's image property, then the file's licence on Commons (place_sources.pick)
   nearby     Commons files geotagged within 1.5 km whose name shares a distinctive word with the place (place_sources.match)
   category   the place's own Commons category (place_sources.good_category, choose: other-state and other-country files are refused, #891)
-  openverse  US places only: an Openverse photograph that names the place and the state, with a named creator (place_sources.openverse_candidates)
+  openverse  an Openverse photograph that names the place and its state (US) or one of its countries, with a named creator (place_sources.openverse_candidates)
   inaturalist  (#675) iNaturalist's own place of this name, checked to lie near the point; then its best-voted research-grade observation photo inside it (CC0, CC BY, CC BY-SA, the observer named, open-data bucket only; place_sources.inat_candidates). The picture is of an organism seen there, and the credit names iNaturalist
 The per-source rules live in lib/place_sources.py (one function per source, moved there from the old jobs unchanged): this file decides only the order, the holds, the author rule and the writing.
 
