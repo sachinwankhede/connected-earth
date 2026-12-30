@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-29",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 2.0, Juan Emilio from Las Palmas de Gran Canaria, España)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "The Canary Islands chiffchaff is a species of leaf warbler endemic to the Canary",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Phylloscopus canariensis (Hartwig, 1886)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-30"
+ },
+ "key": "Phylloscopus canariensis"
+}
