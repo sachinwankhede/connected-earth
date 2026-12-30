@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-29",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "commons (CC BY-SA 3.0, MarisaLR)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "Gallotia galloti, also known commonly as Gallot's lizard, the Tenerife lizard, a",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Gallotia galloti (Oudart, 1839)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-30"
+ },
+ "key": "Gallotia galloti"
+}
