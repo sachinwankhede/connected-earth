@@ -179,6 +179,13 @@ def own_links(place, tab, eats):
     return raw, ev
 
 
+def scavenged(raw, nodes, tax):
+    """`raw` with every eating link of an obligate scavenger marked `s` (D6, lib/contracts.py): the place writer refuses it otherwise, and the whole place with it (Comoe and Uzbekistan, 30 Dec)."""
+    import contracts
+    eats = {n['id'] for n in nodes if contracts.obligate_scavenger(tax.get(n.get('sp')))}
+    return [list(r) + ['s'] if len(r) == 2 and r[1] in eats else r for r in raw]
+
+
 def missing(place, gen, rows):
     """Species the generated web has, with an eating link that carries evidence to a species the place has, but no row in the master list: what `merge` has to skip (owner 6 Dec: add the species first, through the species writer, then regenerate again). [{latin, name}]: no level (the species writer, jobs/addspecies.py, works it out from the page and the order: lib/trophic.py)."""
     have = {n['sp'] for n in place['nodes']}; gev = gen.get('ev') or {}; names = {n['id']: n for n in gen['nodes']}
@@ -589,6 +596,8 @@ def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None, 
         raw = raw + cd_raw; ev = dict(ev, **cd_ev)
         own_raw, own_ev = own_links(dict(p, nodes=nodes, raw=raw), tab, eats)
         raw = raw + own_raw; ev = dict(ev, **own_ev)
+        import species as _sp
+        raw = scavenged(raw, nodes, _sp.taxonomy_of(tab))
         area = 'search'; no_record = []
         import place_inputs, addplace
         old = set(place_inputs.species_of(p, _sp_rows(root)))
