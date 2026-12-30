@@ -1,5 +1,5 @@
 {
- "latin": "Ardenna pacifica",
+ "latin": "Puffinus pacificus",
  "name": "Wedge-tailed shearwater",
  "tl": 3,
  "wiki": "Wedge-tailed shearwater",
@@ -15,25 +15,6 @@
   "rev": 1387559742,
   "at": "2026-12-18"
  },
- "tax": {
-  "at": "2026-11-04",
-  "class": "Aves",
-  "conf": 100,
-  "family": "Procellariidae",
-  "gname": "Ardenna pacifica (J.F.Gmelin, 1789)",
-  "key": 7763948,
-  "kingdom": "Animalia",
-  "match": "exact",
-  "order": "Procellariiformes",
-  "phylum": "Chordata",
-  "rank": "SPECIES",
-  "src": "gbif"
- },
- "cons": {
-  "c": "LC",
-  "q": "Q27074601",
-  "at": "2026-12-18"
- },
  "nameFrom": {
   "src": "wikipedia-title",
   "at": "2026-12-19"
@@ -44,5 +25,23 @@
  },
  "descFrom": {
   "rule": "legacy"
+ },
+ "tax": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Aves",
+  "order": "Procellariiformes",
+  "family": "Procellariidae",
+  "rank": "SPECIES",
+  "key": 5229344,
+  "match": "exact",
+  "conf": 100,
+  "gname": "Puffinus pacificus (Gmelin, 1789)",
+  "src": "gbif",
+  "at": "2026-12-30"
+ },
+ "cons": {
+  "none": true,
+  "at": "2026-12-30"
  }
 }

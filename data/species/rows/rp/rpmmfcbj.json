@@ -1,5 +1,5 @@
 {
- "latin": "Otocolobus manul",
+ "latin": "Felis manul",
  "name": "Pallas's cat",
  "tl": 3,
  "wiki": "Pallas's cat",
@@ -15,25 +15,6 @@
   "rev": 1390230625,
   "at": "2026-12-18"
  },
- "tax": {
-  "at": "2026-11-04",
-  "class": "Mammalia",
-  "conf": 100,
-  "family": "Felidae",
-  "gname": "Otocolobus manul (Pallas, 1776)",
-  "key": 5219399,
-  "kingdom": "Animalia",
-  "match": "exact",
-  "order": "Carnivora",
-  "phylum": "Chordata",
-  "rank": "SPECIES",
-  "src": "gbif"
- },
- "cons": {
-  "c": "LC",
-  "q": "Q166794",
-  "at": "2026-12-18"
- },
  "nameFrom": {
   "src": "wikipedia-title",
   "at": "2026-12-19"
@@ -44,5 +25,23 @@
  },
  "descFrom": {
   "rule": "legacy"
+ },
+ "tax": {
+  "kingdom": "Animalia",
+  "phylum": "Chordata",
+  "class": "Mammalia",
+  "order": "Carnivora",
+  "family": "Felidae",
+  "rank": "SPECIES",
+  "key": 2435023,
+  "match": "exact",
+  "conf": 100,
+  "gname": "Felis manul Pallas, 1776",
+  "src": "gbif",
+  "at": "2026-12-30"
+ },
+ "cons": {
+  "none": true,
+  "at": "2026-12-30"
  }
 }
