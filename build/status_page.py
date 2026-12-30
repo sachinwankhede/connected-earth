@@ -396,6 +396,7 @@ def pilot_missing(root):
         if not isinstance(e, dict) or not e.get('nodes'): continue
         if e.get('stage') != 'pilot': c['main'] += 1; continue
         c['pilot'] += 1
+        unseen = admission.unevidenced(e, root, tab)   # first: species.join below replaces each node's species id, and this count would then always be 0
         try: w = admission.missing(species.join(e, tab), lambda n: n.get('tl') or 0)
         except (KeyError, TypeError, ValueError, SystemExit): continue
         ph = e.get('id') in man or e.get('imgwiki') in man
@@ -405,7 +406,7 @@ def pilot_missing(root):
         left = {x.split()[0] for x in w} & {'species', 'plants', 'links'}
         if not ph: left.add('photo')
         left |= {STEP_OF[x] for x in admission.unsourced(species.join(e, tab), root, recs)}
-        if admission.unevidenced(e, root, tab): left.add('sighting')
+        if unseen: left.add('sighting')
         c['ready'] += not left
         if len(left) == 1: one[left.pop()].append(e.get('name') or f[:-5])
     c['oneStep'] = sorted(({'what': lab, 'count': len(one[k]), 'places': sorted(one[k])} for k, lab in STEPS if one[k]), key=lambda x: -x['count'])
