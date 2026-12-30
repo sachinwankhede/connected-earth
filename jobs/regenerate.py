@@ -378,6 +378,19 @@ def gbif_evidence(place, rings, root, getj=None, km=6.0, have=None):
     return got, none
 
 
+def not_shown_absent(place, rings, root, getj=None, km=6.0):
+    """Species rows of the place with no area evidence that a hold must leave alone (#2476): GBIF did not answer, or has a record. Only an answered search that finds nothing shows a species missing. A row GBIF cannot be asked about (no species key) is not listed."""
+    import species as _sp, place_inputs
+    tax = _sp.taxonomy_of(_sp.table(root)); have = (place_inputs.PlaceInputs(root).recs.get(place['id']) or {}).get('area') or {}
+    wkt = None; out = set()
+    for sid in place_inputs.species_of(place, _sp_rows(root)):
+        t = tax.get(sid) or {}
+        if sid in have or t.get('rank') not in ('SPECIES', 'SUBSPECIES') or not t.get('key'): continue
+        wkt = wkt or search_shape(place, rings, km)[0]
+        if gbif_record(t['key'], wkt, getj)[0] != 0: out.add(sid)
+    return out
+
+
 def relicense(place, rings, root, dry=False, getj=None, km=6.0):
     """`id:relicense` (#2453): every stored GBIF record that is not CC0 or CC BY is replaced by one that is, of the same species in the place's own search area (the searches filter by licence, #2451).
     A record with no replacement stays and is counted (owner 30 Dec: nothing is removed and no place moves). A request that fails changes nothing."""

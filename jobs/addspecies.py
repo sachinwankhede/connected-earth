@@ -149,6 +149,7 @@ def build_row(cand, sid, about, now=None):
 def make_gather(src, root, now=None):
     """The `gather(cand, sid)` lib/species_rows.SpeciesRows.ensure wants: runs every step but identity, writes nothing, returns (steps, row, commit)."""
     def gather(cand, sid):
+        if cand.get('kind') == 'taxon' and cand.get('name') not in (None, cand['wiki']): cand = {k: v for k, v in cand.items() if k != 'name'}   # a passed-in name has no record of where it is shown, which fails the whole run (#2483): the page's title is used and checked like any other
         kind = cand['kind']; steps = {}; trail = []
         unit = dict(sid=sid, title=cand['wiki'], name=cand.get('name') or cand['wiki'], latin=cand.get('latin') or '', abiotic=cand.get('cat') == 'abiotic')
         pic, trail = src.picture(unit, kind)

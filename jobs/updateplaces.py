@@ -55,9 +55,18 @@ def run(root, items, dry=False, get=None):   # get: the web reader for the same-
     bad = wrong_pages(root, w, items, get) if get else {}
     refused = [PL._res('update', 'refused', p, dry, reason='sameplace', errors=[why]) for p, why in bad.items()]
     items = [i for i in items if not (i.get('set') and i.get('id') in bad)]
-    out = [add_evidence(root, w, i['id'], i['evidence'], dry) if i.get('evidence') else drop_picture(root, w, i['id'], dry) if i.get('drop_picture') else w.hold_unsupported(i['id'], dry=dry) if i.get('hold') else w.drop_species(i['id'], i['drop_species'], dry=dry) if 'set' not in i else w.update(i['id'], i['set'], dry=dry, area=i.get('area')) for i in items]
+    out = [add_evidence(root, w, i['id'], i['evidence'], dry) if i.get('evidence') else drop_picture(root, w, i['id'], dry) if i.get('drop_picture') else hold(root, w, i['id'], dry) if i.get('hold') else w.drop_species(i['id'], i['drop_species'], dry=dry) if 'set' not in i else w.update(i['id'], i['set'], dry=dry, area=i.get('area')) for i in items]
     if not dry and any(r.get('held') or r.get('status') == 'updated' for r in out): _unused_to_pilot(root, before)
     return out + refused
+
+
+def hold(root, w, pid, dry=False):
+    """Hold the species of one place that a sighting search shows nothing for. A failed search holds nothing (#2476: Wrangel, 8 species held on a 400 answer)."""
+    o = os.path.join(root, 'data', 'outlines', pid + '.json'); keep = frozenset()
+    if pid in w.places and os.path.exists(o):
+        import regenerate
+        keep = regenerate.not_shown_absent(w.places[pid], json.load(open(o)).get('r'), root)
+    return w.hold_unsupported(pid, dry=dry, keep=keep)
 
 
 def add_evidence(root, w, pid, ev, dry=False):

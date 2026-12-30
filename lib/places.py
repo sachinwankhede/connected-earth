@@ -323,7 +323,7 @@ class Places:
         if not ch: return _res('update', 'unchanged', pid, dry)
         return self.update(pid, ch, dry=dry)
 
-    def hold_unsupported(self, pid, dry=False):
+    def hold_unsupported(self, pid, dry=False, keep=frozenset()):
         """Take the species with no evidence out of one place and keep them in data/held/<id>.json with their nodes and links (owner 14 Dec, #1601: a missing record is not proof of absence, so the listing is held, not thrown away). Only a place with an outline (the others are not yet checked). All or nothing: refused when the place would break a rule. A held species comes back when regenerate finds a record and a sourced link for it."""
         e = self.places.get(pid)
         if e is None: return _res('hold', 'refused', pid, dry, reason='no such place', errors=['no place %r' % pid])
@@ -334,6 +334,8 @@ class Places:
         if not sids: return _res('hold', 'unchanged', pid, dry)
         if len(sids) >= 5 and len(sids) == len(set(place_inputs.species_of(e, self.tab))):   # not one species found in the whole area is a search that failed (the Amazon, 23 Dec), not a place with no species
             return _res('hold', 'refused', pid, dry, reason='search', errors=['no species of %s has a record: the search is suspect, nothing is held' % pid])
+        sids = [x for x in sids if x not in keep]   # not shown to be absent: the search failed, or found a record (#2476)
+        if not sids: return _res('hold', 'unchanged', pid, dry)
         ch, err = self.without(pid, sids)
         if err: return _res('hold', 'refused', pid, dry, reason='drop', errors=[err])
         old = json.loads(json.dumps(e)); r = self.update(pid, ch, dry=dry)

@@ -62,6 +62,13 @@ class Job(unittest.TestCase):
         self.assertEqual(A.build_row(dict(cand, desc='A tree.'), 'x1', {'text': 'A tree.'})['descFrom']['rule'], 'addspecies')
         self.assertNotIn('descFrom', A.build_row({'kind': 'group', 'latin': '', 'name': 'Oaks', 'wiki': 'Oaks', 'tl': 1}, 'g1', {'text': 'Oaks.'}))
 
+    def test_a_passed_in_name_is_not_written_without_a_record(self):   # #2483
+        d = tree(); res, _ = A.run([dict(TAXON, name='Some common name')], Fake(), d, dry=False, now=DAY, log=lambda *a: None)
+        self.assertEqual(res[0]['status'], 'added')
+        import species
+        row = species.table(d)[res[0]['id']]
+        self.assertNotEqual(row['name'], 'Some common name'); self.assertTrue(row.get('nameFrom'))
+
     def test_a_missing_picture_refuses_runs_every_step_and_writes_only_the_ledger(self):
         d = tree(); f = Fake(picture=1, taxonomy=1)
         res, _ = A.run([TAXON], f, d, dry=False, now=DAY, log=lambda *a: None)
@@ -291,12 +298,12 @@ class NameAtAdd(unittest.TestCase):   # #1061: a new row's name is checked when 
         got = self.add(('change', 'Coyote', 'Wikidata label of Q1'), dict(TAXON, wiki='Canis latrans var'))
         self.assertEqual(got, ('Coyote', ['same', 'Coyote', '']))
 
-    def test_a_given_name_is_kept_and_the_proposal_is_recorded(self):
+    def test_a_given_name_has_no_source_so_the_checked_name_is_used(self):   # #2483 over #1061: every name needs a record (#1802)
         got = self.add(('change', 'Coyote', 'Wikidata label of Q1'), dict(TAXON, name='Prairie wolf'))
-        self.assertEqual(got, ('Prairie wolf', ['change', 'Coyote', 'Wikidata label of Q1']))
+        self.assertEqual(got, ('Coyote', ['same', 'Coyote', '']))
 
     def test_a_name_another_row_holds_is_not_taken(self):
-        d = tree(); self.add(('same', 'Coyote', ''), dict(TAXON, name='Coyote'), d)
+        d = tree(); self.add(('change', 'Coyote', 'label'), dict(TAXON, wiki='Canis latrans var'), d)
         name, rec = self.add(('change', 'Coyote', 'label'), {'wiki': 'Canis latrans minor', 'kind': 'taxon', 'latin': 'Canis latrans minor', 'tl': 4}, d)
         self.assertEqual((name, rec[0]), ('Canis latrans minor', 'change'))
 

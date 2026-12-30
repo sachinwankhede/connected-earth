@@ -391,6 +391,7 @@ class Admission(Base):
         self.assertEqual(self.pl.hold_unsupported('p1')['reason'], 'outline')
         RT.w(self.d, 'data/places/p1.json', dict(self.pl.places['p1'], stage='pilot')); self.pl = P.Places(self.d)
         RT.w(self.d, 'data/outlines/p1.json', {'n': 'x', 'r': []})
+        self.assertEqual(self.pl.hold_unsupported('p1', keep={lost})['status'], 'unchanged')   # #2476: its search failed or found it
         r = self.pl.hold_unsupported('p1')
         if r['status'] == 'updated':
             kept = json.load(open(os.path.join(self.d, 'data/held/p1.json')))
