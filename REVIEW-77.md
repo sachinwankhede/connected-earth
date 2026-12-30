@@ -44,9 +44,9 @@
 
 ## Columbia Hills State Park (`wacolumbiahills`)
 
-**Story** (41 words): Columbia Hills State Park is a Washington public recreation area occupying 3,338 acres on Horsethief Lake, an impoundment of the Columbia River. The state park was created in 2003 with the merger of Horsethief Lake State Park and Dalles Mountain Ranch.
+**Story** (37 words): Columbia Hills State Park is a Washington public recreation area occupying 3,338 acres on Horsethief Lake, an impoundment of the Columbia River. Created in 2003, it features petroglyph panels saved from inundation by the nearby Dalles Dam.
 
-**Why it matters** (19 words): Several petroglyph panels that were saved from inundation by the nearby Dalles Dam have been installed in the park.
+**Why it matters** (23 words): The park provides a habitat for various plants and animals, including Garry oak, mule deer, and western meadowlark, while offering trails and recreation.
 
 ## Deception Pass State Park (`wadeceptionpass`)
 
