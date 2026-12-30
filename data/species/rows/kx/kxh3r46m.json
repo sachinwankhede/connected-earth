@@ -1,0 +1,48 @@
+{
+ "about": "Olea paniculata, commonly known as the native olive, is a plant of the genus Olea and a relative of the olive.",
+ "aboutFrom": {
+  "at": "2026-12-30",
+  "rev": 1357445378,
+  "title": "Olea paniculata"
+ },
+ "at": "2026-12-30",
+ "cons": {
+  "at": "2026-12-30",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-30",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Olea paniculata",
+ "name": "Olea paniculata",
+ "nameFrom": {
+  "at": "2026-12-30",
+  "src": "wikipedia-title"
+ },
+ "sid": "kxh3r46m",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-30",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Oleaceae",
+  "gname": "Olea paniculata R.Br.",
+  "key": 7506783,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-30",
+  "rule": "plant"
+ },
+ "wiki": "Olea paniculata"
+}

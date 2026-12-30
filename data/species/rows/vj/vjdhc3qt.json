@@ -1,0 +1,49 @@
+{
+ "about": "Pterospermum acerifolium, the bayur tree or karnikara tree, is a flowering plant indigenous to Southeast Asia, from India to Burma. It is most likely to grow naturally along forested stream banks.",
+ "aboutFrom": {
+  "at": "2026-12-30",
+  "rev": 1382991710,
+  "title": "Pterospermum acerifolium"
+ },
+ "at": "2026-12-30",
+ "cons": {
+  "at": "2026-12-30",
+  "c": "LC",
+  "q": "Q33221"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-30",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Pterospermum acerifolium",
+ "name": "Pterospermum acerifolium",
+ "nameFrom": {
+  "at": "2026-12-30",
+  "src": "wikipedia-title"
+ },
+ "sid": "vjdhc3qt",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-30",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Malvaceae",
+  "gname": "Pterospermum acerifolium (L.) Willd.",
+  "key": 3669210,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malvales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-30",
+  "rule": "plant"
+ },
+ "wiki": "Pterospermum acerifolium"
+}

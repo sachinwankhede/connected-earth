@@ -1,0 +1,49 @@
+{
+ "about": "Emin's pouched rat, also known as the African pouched rat, is a large rat of the muroid superfamily. It is related to Cricetomys gambianus, the Gambian pouched rat.",
+ "aboutFrom": {
+  "at": "2026-12-30",
+  "rev": 1384893579,
+  "title": "Cricetomys emini"
+ },
+ "at": "2026-12-30",
+ "cons": {
+  "at": "2026-12-30",
+  "c": "LC",
+  "q": "Q307235"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-30",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Cricetomys emini",
+ "name": "Emin's pouched rat",
+ "nameFrom": {
+  "at": "2026-12-30",
+  "src": "wikipedia-title"
+ },
+ "sid": "k8kj8pjr",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-30",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Nesomyidae",
+  "gname": "Cricetomys emini Wroughton, 1910",
+  "key": 2438551,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Rodentia",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-30",
+  "rule": "order-default"
+ },
+ "wiki": "Cricetomys emini"
+}

@@ -1,0 +1,49 @@
+{
+ "about": "Echinochloa stagnina is a species of Echinochloa widespread in tropical Africa and Asia, with an invasive status in many Pacific islands.",
+ "aboutFrom": {
+  "at": "2026-12-30",
+  "rev": 1269997842,
+  "title": "Echinochloa stagnina"
+ },
+ "at": "2026-12-30",
+ "cons": {
+  "at": "2026-12-30",
+  "c": "LC",
+  "q": "Q1943984"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-30",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Echinochloa stagnina",
+ "name": "Echinochloa stagnina",
+ "nameFrom": {
+  "at": "2026-12-30",
+  "src": "wikipedia-title"
+ },
+ "sid": "hc5zg7zb",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-30",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Poaceae",
+  "gname": "Echinochloa stagnina (Retz.) P.Beauv.",
+  "key": 2702806,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-30",
+  "rule": "plant"
+ },
+ "wiki": "Echinochloa stagnina"
+}

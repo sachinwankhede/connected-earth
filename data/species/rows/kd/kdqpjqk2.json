@@ -1,0 +1,49 @@
+{
+ "about": "Sorghum arundinaceum, the common wild sorghum, is a species of flowering plant in the family Poaceae.",
+ "aboutFrom": {
+  "at": "2026-12-30",
+  "rev": 1221818549,
+  "title": "Sorghum arundinaceum"
+ },
+ "at": "2026-12-30",
+ "cons": {
+  "at": "2026-12-30",
+  "c": "LC",
+  "q": "Q11704010"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-30",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Sorghum arundinaceum",
+ "name": "Broom corn",
+ "nameFrom": {
+  "at": "2026-12-30",
+  "src": "wikipedia-title"
+ },
+ "sid": "kdqpjqk2",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-30",
+  "class": "Liliopsida",
+  "conf": 98,
+  "family": "Poaceae",
+  "gname": "Sorghum arundinaceum (Desv.) Stapf",
+  "key": 4108497,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-30",
+  "rule": "plant"
+ },
+ "wiki": "Sorghum arundinaceum"
+}
