@@ -1,0 +1,48 @@
+{
+ "about": "Cepora nadina, the lesser gull, is a small to medium-sized butterfly of the family Pieridae, that is, the yellows and whites. The species was first described by Hippolyte Lucas in 1852.",
+ "aboutFrom": {
+  "at": "2026-12-30",
+  "rev": 1326496633,
+  "title": "Cepora nadina"
+ },
+ "at": "2026-12-30",
+ "cons": {
+  "at": "2026-12-30",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-30",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Cepora nadina",
+ "name": "Cepora nadina",
+ "nameFrom": {
+  "at": "2026-12-30",
+  "src": "wikipedia-title"
+ },
+ "sid": "993wmvd4",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-30",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Pieridae",
+  "gname": "Cepora nadina (Lucas, 1852)",
+  "key": 1919731,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2026-12-30",
+  "rule": "order-default"
+ },
+ "wiki": "Cepora nadina"
+}
