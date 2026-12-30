@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-29",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (Public domain, G H Ford)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "Franquet's epauletted fruit bat is a species of megabat in the family Pteropodid",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Epomops franqueti (Tomes, 1860)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2026-12-30"
+ },
+ "key": "Epomops franqueti"
+}

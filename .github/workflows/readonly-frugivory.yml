@@ -1,0 +1,19 @@
+name: readonly-frugivory
+# Read only (CLAUDE.md "Read-only workflows"; owner yes 30 Dec): one look at two bird and fruit datasets on Zenodo (12543685, CC BY 4.0; 14632336) to see whether they would add eating links, before any source is allowed. Writes nothing: no commit, no pull request, no secret. The result is in the run summary. Removed when decided (one-off, #1218).
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency: readonly-frugivory
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+        with: { ref: main }
+      - name: Look at the files
+        run: |
+          set -o pipefail
+          python3 jobs/frugivory_look.py | tee /tmp/look.log
+          { echo '### Bird and fruit datasets'; echo; echo '```'; cat /tmp/look.log; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
