@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """#977: jobs/bounds_more.py writes the credit record of every outline it finds and a miss for every park it does not, and does not retry a miss before its delay is over."""
 from unittest import mock
-import datetime, json, os, sys, tempfile, unittest
+import datetime, json, os, sys, tempfile, unittest, urllib.parse
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(os.path.dirname(HERE))
 sys.path.insert(0, os.path.join(ROOT, 'jobs')); sys.path.insert(0, os.path.join(ROOT, 'lib'))
 import bounds_more as bm, outline_records as orc, photo_registry as pr
@@ -269,6 +269,25 @@ class WorldHeritageIdTests(unittest.TestCase):
         bm.get = lambda u: json.dumps(j)
         q, shape = bm.wikidata({'sources': [{'url': 'https://en.wikipedia.org/wiki/Some_Site', 'title': 'Some Site'}]})
         self.assertEqual((q, shape, bm.WHC), ('Q1', None, ['1133']))
+
+
+class Parts(unittest.TestCase):
+    def hit(self, name, kind='boundary'):
+        return {'name': name, 'category': kind, 'osm_type': 'relation', 'osm_id': 1, 'geojson': {'type': 'Polygon', 'coordinates': [[[0, 0], [1, 0], [1, 1], [0, 0]]]}}
+
+    def run_(self, spec, found):
+        def get(url): return json.dumps([x for n, x in found.items() if urllib.parse.quote(n) in url])
+        del bm.WHY[:]
+        with mock.patch.object(bm, 'get', get), mock.patch.object(bm.time, 'sleep', lambda s: None):
+            return bm.from_parts({'id': 'xp'}, spec, country='')
+
+    def test_all_parts_join(self):
+        rings, page = self.run_('Alpha Park|Gone=Beta Park', {'Alpha Park': self.hit('Alpha Park'), 'Beta Park': self.hit('Beta Park')})
+        self.assertEqual(len(rings), 2); self.assertTrue(page)
+
+    def test_a_missing_part_or_an_office_gives_nothing(self):
+        self.assertEqual(self.run_('Alpha Park|Beta Park', {'Alpha Park': self.hit('Alpha Park')}), (None, None))
+        self.assertEqual(self.run_('Alpha Park', {'Alpha Park': self.hit('Alpha Park', 'office')}), (None, None))
 
 
 if __name__ == '__main__': unittest.main()
