@@ -30,6 +30,11 @@ assert all(0 <= x[0] <= x[1] for st in tb.values() for v in st.values() for r in
 pk = a['pilotkinds']; assert [k['kind'] for k in pk][0] == 'Places' and all(0 <= k[c][0] <= k[c][1] for k in pk for c in ('complete', 'sourced')) and pk[0]['count'] > 0   # pilot has its own table, same columns (owner, 22 Dec)
 one = a['fixfirst']['oneStep']; assert all(x['count'] == len(x['places']) > 0 for x in one) and [x['count'] for x in one] == sorted((x['count'] for x in one), reverse=True)   # pilot places one thing from main, by what they lack
 assert sum(x['count'] for x in one) <= pk[0]['count']
+# a ready place has a sighting record for every species (checked on the stored file: species.join rewrites the nodes)
+import glob, admission, species as _sp
+_tab = _sp.table(ROOT); _raw = {json.load(open(f))['id']: json.load(open(f)) for f in glob.glob(os.path.join(ROOT, 'data', 'places', '*.json')) if 'stage' in open(f).read()}
+_pm = SP.pilot_missing(ROOT); _none = [e for e in _raw.values() if e.get('stage') == 'pilot' and not admission.unevidenced(e, ROOT, _tab)]
+assert _pm['ready'] <= len(_none), (_pm['ready'], len(_none))
 assert {'Species in places', 'Eating links'} <= {k['kind'] for k in pk} and {'Species in places', 'Eating links'} <= {r['kind'] for r in tb['pilot']['Places']}   # the pilot tables have them too (owner, 23 Dec)
 assert "$('pkinds')" in html and "$('ptables')" in html
 assert "$('tables')" in html and 'd.tables' in html   # the field tables, main and pilot (#2089)
