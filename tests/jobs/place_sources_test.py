@@ -171,5 +171,14 @@ class OpenverseOutsideTheUS(unittest.TestCase):
         self.assertFalse(ps.names_place(r, 'Hwange National Park', ()))
 
 
+class OpenverseOrder(unittest.TestCase):
+    def test_places_outside_the_us_are_asked_first(self):
+        asked = []
+        us = {'id': 'us', 'name': 'Alpha', 'short': 'Alpha', 'place': 'Maine, USA'}; far = {'id': 'far', 'name': 'Beta', 'short': 'Beta', 'place': 'Kenya'}
+        with mock.patch.object(ps, 'openverse_search', lambda name, state='': asked.append(name) or []):
+            list(ps.find_openverse([us, far]))
+        self.assertEqual(asked, ['Beta', 'Alpha'])
+
+
 if __name__ == '__main__':
     unittest.main()
