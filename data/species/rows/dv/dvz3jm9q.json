@@ -1,0 +1,49 @@
+{
+ "about": "Avena fatua is a species of grass in the oat genus. It is known as the common wild oat.",
+ "aboutFrom": {
+  "at": "2026-12-30",
+  "rev": 1346934761,
+  "title": "Avena fatua"
+ },
+ "at": "2026-12-30",
+ "cons": {
+  "at": "2026-12-30",
+  "c": "LC",
+  "q": "Q158634"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-30",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Avena fatua",
+ "name": "Avena fatua",
+ "nameFrom": {
+  "at": "2026-12-30",
+  "src": "wikipedia-title"
+ },
+ "sid": "dvz3jm9q",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-30",
+  "class": "Liliopsida",
+  "conf": 98,
+  "family": "Poaceae",
+  "gname": "Avena fatua L.",
+  "key": 2705297,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-30",
+  "rule": "plant"
+ },
+ "wiki": "Avena fatua"
+}

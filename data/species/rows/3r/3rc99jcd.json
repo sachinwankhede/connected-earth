@@ -1,0 +1,49 @@
+{
+ "about": "Sapranthus palanga, commonly known as palanca, is a species of cauliflorous tree in the family Annonaceae, native to the tropical regions of Central America, especially Costa Rica.",
+ "aboutFrom": {
+  "at": "2026-12-30",
+  "rev": 1360999055,
+  "title": "Sapranthus palanga"
+ },
+ "at": "2026-12-30",
+ "cons": {
+  "at": "2026-12-30",
+  "c": "LC",
+  "q": "Q15366037"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-30",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Sapranthus palanga",
+ "name": "Sapranthus palanga",
+ "nameFrom": {
+  "at": "2026-12-30",
+  "src": "wikipedia-title"
+ },
+ "sid": "3rc99jcd",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-30",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Annonaceae",
+  "gname": "Sapranthus palanga R.E.Fr.",
+  "key": 3154711,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Magnoliales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-30",
+  "rule": "plant"
+ },
+ "wiki": "Sapranthus palanga"
+}

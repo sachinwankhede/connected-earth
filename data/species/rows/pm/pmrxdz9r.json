@@ -1,0 +1,49 @@
+{
+ "about": "Pinus canariensis, the Canary Island pine or Canary pine, is a species of conifer in the family Pinaceae. A pine, it is a large tree, endemic to the outer Canary Islands of the Atlantic Ocean.",
+ "aboutFrom": {
+  "at": "2026-12-30",
+  "rev": 1382703648,
+  "title": "Pinus canariensis"
+ },
+ "at": "2026-12-30",
+ "cons": {
+  "at": "2026-12-30",
+  "c": "LC",
+  "q": "Q756191"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2026-12-30",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Pinus canariensis",
+ "name": "Canary Islands Pine",
+ "nameFrom": {
+  "at": "2026-12-30",
+  "src": "wikipedia-title"
+ },
+ "sid": "pmrxdz9r",
+ "sk": "taxon",
+ "src": "addspecies",
+ "tax": {
+  "at": "2026-12-30",
+  "class": "Pinopsida",
+  "conf": 98,
+  "family": "Pinaceae",
+  "gname": "Pinus canariensis C.Sm.",
+  "key": 5285243,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Pinales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2026-12-30",
+  "rule": "plant"
+ },
+ "wiki": "Pinus canariensis"
+}
