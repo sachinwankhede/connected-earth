@@ -804,6 +804,12 @@ Story: Chief Logan State Park is located on 3,988 acres about 4 miles north of L
 
 Why: The wildlife exhibit features animals native to West Virginia.
 
+## Mount Cook National Park (`xaorakimountcookn`) - story has 62 words (limit 60)
+
+Story: Aoraki / Mount Cook National Park is located in the Canterbury Region in the central-west of the South Island of New Zealand. Established in October 1953, the area of the national park is 707 km2 and it is home to more than four hundred species of plants. Glaciers cover 40% of the park, including the country's largest glacier, Haupapa / Tasman Glacier.
+
+Why: In 1990, the national park was included in the area designated as the Te Wāhipounamu World Heritage Site. The national park consists of reserves that were established as early as 1885 to protect the area's significant landscape and vegetation.
+
 ## Belovezhskaya Pushcha National Park (`xbelavezhskayapus`) - names not in the research text: Bialowieza
 
 Story: Belovezhskaya Pushcha National Park is a national park within parts of the Brest Region and Grodno Region in Belarus adjacent to the Polish border. It is home to a large population of European bison, which are the continent's heaviest land animals. Since 1992, it has been a preserved part of the UNESCO World Heritage Site Bialowieza Forest.

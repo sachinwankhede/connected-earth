@@ -1,6 +1,6 @@
 # Story drafts (Gemini, to read and approve)
 
-1415 accepted by the checks, 153 rejected. Nothing here is in a place file yet. Read one page at a time:
+1415 accepted by the checks, 154 rejected. Nothing here is in a place file yet. Read one page at a time:
 
 - [REVIEW-01.md](REVIEW-01.md): Chilkat State Park to Cheaha State Park
 - [REVIEW-02.md](REVIEW-02.md): Chewacla State Park to Shell Mound Park
@@ -97,4 +97,4 @@
 - [REVIEW-93.md](REVIEW-93.md): Central Suriname Nature Reserve to Connecticut River Estuary
 - [REVIEW-94.md](REVIEW-94.md): Rock Creek Park to Green Mountain National Forest
 - [REVIEW-95.md](REVIEW-95.md): Nuratau-Kyzylkum Biosphere Reserve to Greater Yellowstone
-- [REVIEW-rejected.md](REVIEW-rejected.md): 153 drafts the checks refused
+- [REVIEW-rejected.md](REVIEW-rejected.md): 154 drafts the checks refused

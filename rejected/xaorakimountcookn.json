@@ -1,0 +1,23 @@
+{
+ "story": "Aoraki / Mount Cook National Park is located in the Canterbury Region in the central-west of the South Island of New Zealand. Established in October 1953, the area of the national park is 707 km2 and it is home to more than four hundred species of plants. Glaciers cover 40% of the park, including the country's largest glacier, Haupapa / Tasman Glacier.",
+ "matters": "In 1990, the national park was included in the area designated as the Te Wāhipounamu World Heritage Site. The national park consists of reserves that were established as early as 1885 to protect the area's significant landscape and vegetation.",
+ "article": "Aoraki / Mount Cook National Park",
+ "id": "xaorakimountcookn",
+ "name": "Mount Cook National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4564,
+  "candidatesTokenCount": 165,
+  "totalTokenCount": 4729,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4564
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2026-12-31T15:55:19+00:00",
+ "rejected": "story has 62 words (limit 60)"
+}
