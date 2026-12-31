@@ -48,14 +48,23 @@ def search_wkt(rings, margin_km=2.0, max_chars=3200):
     tols = [0.05, 0.1, 0.2, 0.4, 0.8, 1.6, 3.2, 6.4] + [t for t in (12.8, 25.6, 51.2) if t <= widest]
     if widest > 12.8:   # and its slivers and gaps are not worth their length
         g = unary_union([Polygon(p.exterior.coords) for p in getattr(g, 'geoms', [g]) if p.area >= 0.001 * g.area])
-    for tol in tols:
-        s = g.simplify(tol)
-        if s.is_empty or not s.is_valid: continue
+    def fit(s):
+        if s.is_empty or not s.is_valid: return None
         s = _scale(s, xfact=1 / kx, yfact=1 / KM_LAT, origin=(0, 0))   # km back to degrees
         b = s.bounds
         if b[0] < -180 or b[2] > 180:   # the margin of an outline on the date line passes 180 degrees and GBIF answers 400 (Wrangel, 30 Dec): cut it there
             s = s.intersection(_box(-180, -90, 180, 90))
         w = _wkt.dumps(s, rounding_precision=4)
         w = _clean(w)   # rounding to 4 decimals can collapse a sliver ring to fewer than 3 distinct points, which GBIF answers with 400 (Buffalo Gap, 11 Dec)
-        if w and len(_quote(w)) <= max_chars: return w
-    return None
+        return w if w and len(_quote(w)) <= max_chars else None
+    for tol in tols:
+        w = fit(g.simplify(tol))
+        if w: return w
+    # an outline of too many parts to send (Greenland, Eritrea's islands): search its largest parts, as many as fit, not a small circle round one point. A part left out can only lose a sighting.
+    kept, best = [], None
+    for part in sorted(getattr(g, 'geoms', [g]), key=lambda x: -x.area):
+        piece = part.simplify(tols[-1])
+        if piece.is_empty or not piece.is_valid: continue
+        w = fit(unary_union(kept + [piece]))
+        if w: kept.append(piece); best = w
+    return best
