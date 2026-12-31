@@ -457,6 +457,32 @@ def wiki_evidence(place, species, getj=None):
     return out
 
 
+def wiki_proof(place, root, getj=None, tab=None):
+    """`id:wikiproof` (#2453): for each species whose only proof is a GBIF record that is not CC0 or CC BY, the sentence of the place's Wikipedia article that names it. Nothing is written: the agent reads each sentence and records the ones that show the species is there (data-updateplaces evidence)."""
+    import re, urllib.parse, place_inputs, species as _sp
+    getj = getj or _gbif_json
+    pid = place['id']; tab = tab if tab is not None else _sp.table(root)
+    title = place.get('imgwiki') or place.get('name', '')
+    text = _wiki_text(title, getj)
+    found, failed = [], 0
+    for sid, v in sorted(((place_inputs.PlaceInputs(root).recs.get(pid) or {}).get('area') or {}).items()):
+        m = re.fullmatch(r'gbif:(\d+):([a-z0-9.]+):(\d+)', v) if isinstance(v, str) else None
+        if not m or not text: continue
+        r = tab.get(sid) or {}
+        said = None
+        for name in (r.get('latin'), r.get('name')):
+            if not name: continue
+            word = re.compile(r'\b%s(e?s)?\b' % re.escape(name), re.I)
+            said = next((x.strip() for x in re.split(r'(?<=[.!?])\s+|\n+', text) if word.search(x)), None)
+            if said: break
+        if not said: continue
+        d = getj('https://api.gbif.org/v1/occurrence/' + m.group(3))   # the licence is asked only for the species the article names
+        if d is None: failed += 1; continue
+        if any(x in (d.get('license') or '') for x in ('publicdomain/zero', 'licenses/by/')): continue
+        found.append({'species': sid, 'name': r.get('name') or r.get('latin'), 'sentence': said[:300]})
+    return {'id': pid, 'status': 'checked', 'stage': place.get('stage', 'main'), 'article': 'https://en.wikipedia.org/wiki/' + urllib.parse.quote(title.replace(' ', '_')), 'proof': found, 'failed': failed}
+
+
 def stamp_source(place, prefix, today):
     """The place's `sources` with the entry whose title starts with `prefix` ("GBIF", "GloBI") dated `today`, or None when there is no such entry or it already has a day (#1959, #1544: a source is dated only when it was really read, never guessed)."""
     import re
@@ -570,6 +596,7 @@ def run(root, ids, dry=False, build=None, radii=None, area_of=None, check=None, 
         if want == 'evidence':   # `id:evidence`: only the area evidence is recorded (no species, no link, no stage change)
             import datetime; out.append(evidence_only(p, rings, root, dry, evidence, w=w, today=datetime.date.today().isoformat())); continue
         if want == 'relicense': out.append(relicense(p, rings, root, dry)); continue
+        if want == 'wikiproof': out.append(wiki_proof(p, root)); continue
         if want == 'check':   # `id:check`: Rule 1 for what is stored, nothing is built or written
             rr = json.load(open(os.path.join(root, 'data', 'outlines', pid + '.json'))).get('r') if os.path.exists(os.path.join(root, 'data', 'outlines', pid + '.json')) else None
             if not rr: out.append({'id': pid, 'status': 'refused', 'reason': 'no outline to check against'}); continue
@@ -638,7 +665,7 @@ def main(argv=None):
     a = ap.parse_args(argv); ids = []; radii = {}
     for t in [i for i in a.ids.split('|') if i]:   # `id` or `id:km`
         i, _, km = t.partition(':'); ids.append(i)
-        if km in ('auto', 'check', 'evidence', 'base', 'genus', 'relicense'): radii[i] = km; continue
+        if km in ('auto', 'check', 'evidence', 'base', 'genus', 'relicense', 'wikiproof'): radii[i] = km; continue
         if km.startswith('move='):
             try: y, x, src = km[5:].split(',', 2); radii[i] = ('move', (float(y), float(x), src.strip())); continue
             except ValueError: print('input error: give %s:move=lat,lon,source address' % i); return 1

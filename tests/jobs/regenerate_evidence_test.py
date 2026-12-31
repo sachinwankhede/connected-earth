@@ -76,4 +76,22 @@ class Relicense(unittest.TestCase):   # #2453
         finally: bm.get = old
 
 
+class WikiProof(unittest.TestCase):   # #2453
+    def test_only_a_named_species_with_a_non_open_record_is_listed_and_nothing_is_written(self):
+        import place_inputs, regenerate as R
+        root = tempfile.mkdtemp(); pi = place_inputs.PlaceInputs(root)
+        pi.add_area('xp', {'bear': 'gbif:1:outline:11', 'oak': 'gbif:2:outline:22', 'elk': 'gbif:3:outline:33'}); pi.commit()
+        before = place_inputs.area_of(root, 'xp')
+        tab = {'bear': {'name': 'Black bear', 'latin': 'Ursus americanus'}, 'oak': {'name': 'Bur oak'}, 'elk': {'name': 'Elk'}}
+
+        def getj(url):
+            if 'wikipedia' in url: return {'query': {'pages': {'1': {'extract': 'Black bears live in the park. Bur oaks grow there. Elkhorn ferns too.'}}}}
+            return {'license': 'http://creativecommons.org/licenses/by-nc/4.0/' if url.endswith('/11') else 'http://creativecommons.org/licenses/by/4.0/'}
+
+        r = R.wiki_proof({'id': 'xp', 'name': 'X Park'}, root, getj=getj, tab=tab)
+        self.assertEqual([(x['species'], x['sentence']) for x in r['proof']], [('bear', 'Black bears live in the park.')])
+        self.assertEqual(r['article'], 'https://en.wikipedia.org/wiki/X_Park')
+        self.assertEqual(place_inputs.area_of(root, 'xp'), before)
+
+
 if __name__ == '__main__': unittest.main()
