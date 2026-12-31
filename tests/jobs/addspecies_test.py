@@ -164,7 +164,7 @@ class Sourced(unittest.TestCase):
 
     def test_a_new_row_records_its_revision_and_the_conservation_date(self):
         d = tree(); A.run([TAXON], self.WithRevision(), d, dry=False, now=DAY, log=lambda *a: None); sp = os.path.join(d, 'data', 'species')
-        row = [json.load(open(os.path.join(sp, 'rows', x, f))) for x in os.listdir(os.path.join(sp, 'rows')) for f in os.listdir(os.path.join(sp, 'rows', x))][0]; self.assertEqual(row['cons']['at'], DAY.isoformat())
+        row = [json.load(open(os.path.join(sp, 'rows', x, f))) for x in os.listdir(os.path.join(sp, 'rows')) for f in os.listdir(os.path.join(sp, 'rows', x))][0]; self.assertEqual(row['cons']['at'], DAY.isoformat()); self.assertEqual(row['stage'], 'pilot')   # no place uses a new row yet (R10)
         self.assertEqual(row['aboutFrom'], {'title': 'Eastern coyote', 'rev': 4242, 'at': DAY.isoformat()}); self.assertTrue(row['about'])   # the sentence and its source are on the row (#1968)
         self.assertFalse(os.path.exists(os.path.join(sp, 'about_source.json')))
 

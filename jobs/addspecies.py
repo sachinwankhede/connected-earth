@@ -177,6 +177,7 @@ def make_gather(src, root, now=None):
         if row and tax: row = dict(row, tax=tax)   # the GBIF match is part of the species' own record (#1802)
         if row and kind == 'taxon': row = dict(row, cons=(cons if cons.get('at') else dict(cons, at=_dayiso(now))) if cons else {'none': True, 'at': _dayiso(now)})   # and so is what Wikidata says about its conservation status, or that it has none (#1802 stage 3)
 
+        if row: row = dict(row, stage='pilot')   # no place uses a new row yet (R10, owner 12 Dec, #1443); the main place that takes it promotes it (lib/places.py)
         checked = None
         if row and kind in ('taxon', 'group') and hasattr(src, 'name_of'):   # the name is checked when the row is made, not at the next weekly run (#1061)
             status, name, why = src.name_of(row)
