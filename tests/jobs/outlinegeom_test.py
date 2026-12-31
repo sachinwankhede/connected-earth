@@ -37,6 +37,13 @@ class Widen(unittest.TestCase):
         self.assertTrue(w); url = 'https://api.gbif.org/v1/occurrence/search?limit=0&hasCoordinate=true&occurrenceStatus=PRESENT&taxonKey=359&geometry=%s&facet=speciesKey&facetLimit=20' % urllib.parse.quote(w)
         self.assertLess(len(url), 3600)   # GBIF answers 400 to a URL over about 3,700 characters (measured 7 Dec; Olympic National Park returned no species)
 
+    def test_too_many_parts_to_send_searches_the_largest_ones_not_a_circle(self):
+        def square(x, size): return [x, 40.0, x + size, 40.0, x + size, 40.0 + size, x, 40.0 + size, x, 40.0]
+        rings = [square(-100.0, 0.5)] + [square(-98.0 + i * 0.1, 0.01) for i in range(60)]
+        w = G.search_wkt(rings, 0.1, max_chars=600)
+        self.assertTrue(w)
+        x0, _, _, _ = bbox(w); self.assertAlmostEqual(x0, -100.0, delta=0.05)   # the big part is in
+
     def test_a_ring_that_crosses_itself_is_repaired_not_refused(self):
         bow = [[-100.0, 40.0, -99.99, 40.01, -99.99, 40.0, -100.0, 40.01, -100.0, 40.0]]
         self.assertTrue((G.search_wkt(bow, 2.0) or '').startswith(('POLYGON', 'MULTIPOLYGON')))
