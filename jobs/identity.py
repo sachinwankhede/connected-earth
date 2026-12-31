@@ -86,8 +86,9 @@ def gbif_changes(rows, names):
 
 RENAME_CAP = 25
 
-def rename_lines(rows, changes, cap=RENAME_CAP):
+def rename_lines(rows, changes, cap=RENAME_CAP, wikidata=None):
     """(lines, skipped) for the apply step (#1760): updatespecies lines that give a taxon row the name GBIF accepts today ({"sid","set":{"latin":new}} then {"sid","retaxonomy":true}, so the taxonomy entry is looked up again), at most `cap` rows a run.
+    `wikidata` is {sid: taxon name} from the same run: a name Wikidata still uses for the row's page is kept, because GBIF alone calls some current names synonyms (owner 31 Dec).
     A rename is clean when the new name is not already another taxon row's name (R5a; GBIF folding two rows into one is never merged by the job) and the rank is kept or moves between species and subspecies keeping the last word. The rest is listed in `skipped` as [sid, old, new, why] and left for a person to decide; the row writer still checks every rule."""
     norm = lambda x: ' '.join((x or '').replace('\u00d7', ' ').split()).lower()
     taken = {}
@@ -96,6 +97,7 @@ def rename_lines(rows, changes, cap=RENAME_CAP):
     lines, skipped = [], []
     for sid, (old, new, st) in sorted(changes.items()):
         a, b = norm(old).split(), norm(new).split()
+        if norm((wikidata or {}).get(sid)) == norm(old): skipped.append([sid, old, new, 'Wikidata still uses the old name']); continue
         if any(o != sid for o in taken.get(norm(new), [])): skipped.append([sid, old, new, 'folded into another row, kept']); continue   # a lump of two rows is never merged by the job (#1775)
         if len(a) != len(b) and not ({len(a), len(b)} == {2, 3} and a[-1] == b[-1]): skipped.append([sid, old, new, 'another rank']); continue   # species <-> subspecies with the same last word moves; genus or family changes do not
         if len(lines) >= 2 * cap: skipped.append([sid, old, new, 'over the cap, next run']); continue
@@ -150,8 +152,10 @@ def to_json(res, labels, today, gbif=None, single=None, places=None):
 def renames_from_file(root, audit, out):
     """No network (#1760): read the GBIF answers the weekly run saved in `audit` (data/audit/identity.json) and write the updatespecies lines for the clean renames to `out`. Returns the line count / 2."""
     rows = rows_in(root)
-    gb = (json.load(open(audit, encoding='utf-8')) or {}).get('gbif') or {}
-    lines, skipped = rename_lines(rows, gbif_changes(rows, gb))
+    saved = json.load(open(audit, encoding='utf-8')) or {}
+    gb = saved.get('gbif') or {}
+    wd = {sid: v[2] for sid, v in (saved.get('rows') or {}).items() if v[2]}
+    lines, skipped = rename_lines(rows, gbif_changes(rows, gb), wikidata=wd)
     json.dump(lines, open(out, 'w'))
     print('%d renames ready to apply, %d left for a person%s' % (len(lines) // 2, len(skipped), ''.join('\n  skipped %s: %s -> %s (%s)' % tuple(x) for x in skipped[:30])))
     return len(lines) // 2

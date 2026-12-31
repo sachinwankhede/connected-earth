@@ -43,4 +43,6 @@ assert ID.renames_from_file('.', _a, _o) == 0 and json.load(open(_o)) == []   # 
 rows4 = [{'sid': 'p', 'sk': 'taxon', 'latin': 'Lama guanicoe'}, {'sid': 'q', 'sk': 'taxon', 'latin': 'Dendrohyrax validus'}, {'sid': 'r', 'sk': 'taxon', 'latin': 'Dendrohyrax arboreus'}, {'sid': 's', 'sk': 'taxon', 'latin': 'Munida gregaria'}]
 l4, s4 = ID.rename_lines(rows4, {'p': ['Lama guanicoe', 'Lama glama guanicoe', 'SYNONYM'], 'q': ['Dendrohyrax validus', 'Dendrohyrax arboreus', 'SYNONYM'], 's': ['Munida gregaria', 'Grimothea', 'ACCEPTED']})
 assert [x['sid'] for x in l4 if 'set' in x] == ['p'] and [(x[0], x[3]) for x in s4] == [('q', 'folded into another row, kept'), ('s', 'another rank')], (l4, s4)   # #1775
+l5, s5 = ID.rename_lines([{'sid': 'm', 'sk': 'taxon', 'latin': 'Otocolobus manul'}, {'sid': 'k', 'sk': 'taxon', 'latin': 'Crocodylus johnstoni'}], {'m': ['Otocolobus manul', 'Felis manul', 'SYNONYM'], 'k': ['Crocodylus johnstoni', 'Crocodylus johnsoni', 'HOMOTYPIC_SYNONYM']}, wikidata={'m': 'Otocolobus manul', 'k': 'Crocodylus johnsoni'})
+assert [x['sid'] for x in l5 if 'set' in x] == ['k'] and [(x[0], x[3]) for x in s5] == [('m', 'Wikidata still uses the old name')], (l5, s5)
 print('identity ok')
