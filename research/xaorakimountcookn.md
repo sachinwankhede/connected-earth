@@ -1,6 +1,6 @@
 # Research file: Mount Cook National Park (xaorakimountcookn)
 
-Retrieved 2026-12-30. Each section names its source. Nothing here is verified beyond what the source says.
+Retrieved 2026-12-31. Each section names its source. Nothing here is verified beyond what the source says.
 
 ## 1. Where the place is
 New Zealand. Coordinates -43.7333, 170.1. Kind: Forest.
@@ -19,12 +19,12 @@ Eurasian chaffinch (Fringilla coelebs), European hare (Lepus europaeus), Europea
 
 ## 4. Wikipedia text
 ### Mount Cook National Park
-Source: <https://en.wikipedia.org/wiki/Mount_Cook_National_Park> (CC BY-SA), retrieved 2026-12-30.
+Source: <https://en.wikipedia.org/wiki/Mount_Cook_National_Park> (CC BY-SA), retrieved 2026-12-31.
 
 (not retrieved)
 
 ## 5. Feeding links and what GloBI records say
-Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-30. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
+Source: GloBI <https://www.globalbioticinteractions.org>, retrieved 2026-12-31. Codes: g = recorded for these species, gg = genus, gf = family, ga = added from a record.
 
 | Link | Code | Query | Records found |
 |---|---|---|---|
