@@ -1,0 +1,50 @@
+{
+ "about": "The little greenbul is a species of the bulbul family of passerine birds. It is found in many parts of sub-Saharan Africa.",
+ "aboutFrom": {
+  "at": "2027-01-01",
+  "rev": 1379673990,
+  "title": "Eurillas virens"
+ },
+ "at": "2027-01-01",
+ "cons": {
+  "at": "2027-01-01",
+  "c": "LC",
+  "q": "Q25249305"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2027-01-01",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Eurillas virens",
+ "name": "Little greenbul",
+ "nameFrom": {
+  "at": "2027-01-01",
+  "src": "wikipedia-title"
+ },
+ "sid": "9ck36pxr",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tax": {
+  "at": "2027-01-01",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Pycnonotidae",
+  "gname": "Eurillas virens (Cassin, 1857)",
+  "key": 7340348,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2027-01-01",
+  "rule": "set-by-person"
+ },
+ "wiki": "Eurillas virens"
+}

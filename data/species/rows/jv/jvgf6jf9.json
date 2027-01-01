@@ -1,0 +1,50 @@
+{
+ "about": "The black-and-white-casqued hornbill, also known as the grey-cheeked hornbill, is a large black and white hornbill. It has an oversized blackish bill with a large casque on top.",
+ "aboutFrom": {
+  "at": "2027-01-01",
+  "rev": 1380705974,
+  "title": "Bycanistes subcylindricus"
+ },
+ "at": "2027-01-01",
+ "cons": {
+  "at": "2027-01-01",
+  "c": "LC",
+  "q": "Q1083466"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2027-01-01",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Bycanistes subcylindricus",
+ "name": "Black-and-white-casqued hornbill",
+ "nameFrom": {
+  "at": "2027-01-01",
+  "src": "wikipedia-title"
+ },
+ "sid": "jvgf6jf9",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tax": {
+  "at": "2027-01-01",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Bucerotidae",
+  "gname": "Bycanistes subcylindricus (P.L.Sclater, 1871)",
+  "key": 5228440,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Bucerotiformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2027-01-01",
+  "rule": "set-by-person"
+ },
+ "wiki": "Bycanistes subcylindricus"
+}

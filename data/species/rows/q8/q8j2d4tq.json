@@ -1,0 +1,50 @@
+{
+ "about": "Pidonia lurida is a species of the Lepturinae subfamily in the long-horned beetle family. This beetle is distributed in Central and Southeast Europe, Russia, north of Italy and France.",
+ "aboutFrom": {
+  "at": "2027-01-01",
+  "rev": 1364734720,
+  "title": "Pidonia lurida"
+ },
+ "at": "2027-01-01",
+ "cons": {
+  "at": "2027-01-01",
+  "c": "LC",
+  "q": "Q883599"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2027-01-01",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Pidonia lurida",
+ "name": "Pidonia lurida",
+ "nameFrom": {
+  "at": "2027-01-01",
+  "src": "wikipedia-title"
+ },
+ "sid": "q8j2d4tq",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tax": {
+  "at": "2027-01-01",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Cerambycidae",
+  "gname": "Pidonia lurida (Fabricius, 1793)",
+  "key": 8096366,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Coleoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2027-01-01",
+  "rule": "set-by-person"
+ },
+ "wiki": "Pidonia lurida"
+}

@@ -1,0 +1,49 @@
+{
+ "about": "Pseudomyrmex gracilis, also known as the graceful twig ant, Mexican twig ant, slender twig ant, or elongated twig ant, is a large, slender species of ant native to Mexico and arid parts of the US.",
+ "aboutFrom": {
+  "at": "2027-01-01",
+  "rev": 1296884804,
+  "title": "Pseudomyrmex gracilis"
+ },
+ "at": "2027-01-01",
+ "cons": {
+  "at": "2027-01-01",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2027-01-01",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Pseudomyrmex gracilis",
+ "name": "Elongate twig ant",
+ "nameFrom": {
+  "at": "2027-01-01",
+  "src": "wikipedia-title"
+ },
+ "sid": "66zwhttc",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tax": {
+  "at": "2027-01-01",
+  "class": "Insecta",
+  "conf": 100,
+  "family": "Formicidae",
+  "gname": "Pseudomyrmex gracilis (Fabricius, 1804)",
+  "key": 1327098,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Hymenoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2027-01-01",
+  "rule": "set-by-person"
+ },
+ "wiki": "Pseudomyrmex gracilis"
+}

@@ -1,0 +1,50 @@
+{
+ "about": "The chalk-browed mockingbird is a bird in the family Mimidae. It is found in Brazil, Bolivia, Argentina, Paraguay, Suriname, and Uruguay.",
+ "aboutFrom": {
+  "at": "2027-01-01",
+  "rev": 1385816584,
+  "title": "Mimus saturninus"
+ },
+ "at": "2027-01-01",
+ "cons": {
+  "at": "2027-01-01",
+  "c": "LC",
+  "q": "Q1591533"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2027-01-01",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Mimus saturninus",
+ "name": "Chalk-browed mockingbird",
+ "nameFrom": {
+  "at": "2027-01-01",
+  "src": "wikipedia-title"
+ },
+ "sid": "n346n9sv",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tax": {
+  "at": "2027-01-01",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Mimidae",
+  "gname": "Mimus saturninus (Lichtenstein, 1823)",
+  "key": 5231675,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 3,
+ "tlFrom": {
+  "at": "2027-01-01",
+  "rule": "set-by-person"
+ },
+ "wiki": "Mimus saturninus"
+}
