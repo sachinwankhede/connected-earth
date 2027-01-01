@@ -1,0 +1,50 @@
+{
+ "about": "The Colombian red howler or Venezuelan red howler is a South American species of howler monkey, a type of New World monkey, found in the western Amazon Basin in Venezuela, Colombia, Ecuador, Peru and…",
+ "aboutFrom": {
+  "at": "2027-01-01",
+  "rev": 1387274768,
+  "title": "Alouatta seniculus"
+ },
+ "at": "2027-01-01",
+ "cons": {
+  "at": "2027-01-01",
+  "c": "LC",
+  "q": "Q583362"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2027-01-01",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Alouatta seniculus",
+ "name": "Colombian red howler",
+ "nameFrom": {
+  "at": "2027-01-01",
+  "src": "wikipedia-title"
+ },
+ "sid": "4gr6j9g9",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tax": {
+  "at": "2027-01-01",
+  "class": "Mammalia",
+  "conf": 100,
+  "family": "Atelidae",
+  "gname": "Alouatta seniculus (Linnaeus, 1766)",
+  "key": 2436648,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Primates",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2027-01-01",
+  "rule": "set-by-person"
+ },
+ "wiki": "Alouatta seniculus"
+}

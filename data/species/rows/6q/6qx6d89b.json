@@ -1,0 +1,49 @@
+{
+ "about": "The blue-gray tanager is a medium-sized South American songbird of the tanager family, Thraupidae.",
+ "aboutFrom": {
+  "at": "2027-01-01",
+  "rev": 1386473138,
+  "title": "Thraupis episcopus"
+ },
+ "at": "2027-01-01",
+ "cons": {
+  "at": "2027-01-01",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2027-01-01",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Thraupis episcopus",
+ "name": "Blue-gray tanager",
+ "nameFrom": {
+  "at": "2027-01-01",
+  "src": "wikipedia-title"
+ },
+ "sid": "6qx6d89b",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tax": {
+  "at": "2027-01-01",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Thraupidae",
+  "gname": "Thraupis episcopus (Linnaeus, 1766)",
+  "key": 2488602,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2027-01-01",
+  "rule": "set-by-person"
+ },
+ "wiki": "Thraupis episcopus"
+}

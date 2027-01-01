@@ -1,0 +1,50 @@
+{
+ "about": "The Eurasian blackcap is a bird usually known simply as the blackcap. It is a common and widespread warbler.",
+ "aboutFrom": {
+  "at": "2027-01-01",
+  "rev": 1390432839,
+  "title": "Sylvia atricapilla"
+ },
+ "at": "2027-01-01",
+ "cons": {
+  "at": "2027-01-01",
+  "c": "LC",
+  "q": "Q188446"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2027-01-01",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Sylvia atricapilla",
+ "name": "Eurasian blackcap",
+ "nameFrom": {
+  "at": "2027-01-01",
+  "src": "wikipedia-title"
+ },
+ "sid": "bwwhf6mc",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tax": {
+  "at": "2027-01-01",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Sylviidae",
+  "gname": "Sylvia atricapilla (Linnaeus, 1758)",
+  "key": 2492956,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 3,
+ "tlFrom": {
+  "at": "2027-01-01",
+  "rule": "set-by-person"
+ },
+ "wiki": "Sylvia atricapilla"
+}

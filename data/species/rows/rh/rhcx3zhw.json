@@ -1,0 +1,50 @@
+{
+ "about": "The crimson-backed tanager is a species of bird in the family Thraupidae, the tanagers and allies. It is native to Colombia, Panama, and Venezuela and has an introduced population in French Polynesia.",
+ "aboutFrom": {
+  "at": "2027-01-01",
+  "rev": 1387242044,
+  "title": "Ramphocelus dimidiatus"
+ },
+ "at": "2027-01-01",
+ "cons": {
+  "at": "2027-01-01",
+  "c": "LC",
+  "q": "Q684954"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2027-01-01",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Ramphocelus dimidiatus",
+ "name": "Crimson-backed tanager",
+ "nameFrom": {
+  "at": "2027-01-01",
+  "src": "wikipedia-title"
+ },
+ "sid": "rhcx3zhw",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tax": {
+  "at": "2027-01-01",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Thraupidae",
+  "gname": "Ramphocelus dimidiatus Lafresnaye, 1837",
+  "key": 2488424,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2027-01-01",
+  "rule": "set-by-person"
+ },
+ "wiki": "Ramphocelus dimidiatus"
+}

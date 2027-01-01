@@ -1,0 +1,50 @@
+{
+ "about": "Styan's bulbul is a species of bulbul that is endemic to eastern and southern Taiwan. Though locally common in some areas, it has been listed as a species vulnerable to extinction.",
+ "aboutFrom": {
+  "at": "2027-01-01",
+  "rev": 1220282091,
+  "title": "Pycnonotus taivanus"
+ },
+ "at": "2027-01-01",
+ "cons": {
+  "at": "2027-01-01",
+  "c": "VU",
+  "q": "Q716262"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2027-01-01",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Pycnonotus taivanus",
+ "name": "Styan's bulbul",
+ "nameFrom": {
+  "at": "2027-01-01",
+  "src": "wikipedia-title"
+ },
+ "sid": "qrwk6m5v",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tax": {
+  "at": "2027-01-01",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Pycnonotidae",
+  "gname": "Pycnonotus taivanus Styan, 1893",
+  "key": 2486141,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2027-01-01",
+  "rule": "set-by-person"
+ },
+ "wiki": "Pycnonotus taivanus"
+}
