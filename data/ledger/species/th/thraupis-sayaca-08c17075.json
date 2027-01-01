@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-31",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 2.5, Eurico Zimbres)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "The sayaca tanager is a species of bird in the family Thraupidae, the tanagers.",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Thraupis sayaca (Linnaeus, 1766)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2027-01-01"
+ },
+ "key": "Thraupis sayaca"
+}

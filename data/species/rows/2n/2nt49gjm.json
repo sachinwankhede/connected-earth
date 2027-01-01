@@ -1,0 +1,49 @@
+{
+ "about": "Daphne laureola, commonly called spurge-laurel, is a woodland shrub in the flowering plant family Thymelaeaceae.",
+ "aboutFrom": {
+  "at": "2027-01-01",
+  "rev": 1362822929,
+  "title": "Daphne laureola"
+ },
+ "at": "2027-01-01",
+ "cons": {
+  "at": "2027-01-01",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2027-01-01",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Daphne laureola",
+ "name": "Spurge-laurel",
+ "nameFrom": {
+  "at": "2027-01-01",
+  "src": "wikipedia-title"
+ },
+ "sid": "2nt49gjm",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tax": {
+  "at": "2027-01-01",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Thymelaeaceae",
+  "gname": "Daphne laureola L.",
+  "key": 5420853,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malvales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2027-01-01",
+  "rule": "plant"
+ },
+ "wiki": "Daphne laureola"
+}

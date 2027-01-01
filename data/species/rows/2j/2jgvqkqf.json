@@ -1,0 +1,49 @@
+{
+ "about": "Teucrium pyrenaicum, the Pyrenean germander, is a species of germander native to the Pyrenees. It has gained the Royal Horticultural Society's Award of Garden Merit.",
+ "aboutFrom": {
+  "at": "2027-01-01",
+  "rev": 1313375716,
+  "title": "Teucrium pyrenaicum"
+ },
+ "at": "2027-01-01",
+ "cons": {
+  "at": "2027-01-01",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2027-01-01",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Teucrium pyrenaicum",
+ "name": "Teucrium pyrenaicum",
+ "nameFrom": {
+  "at": "2027-01-01",
+  "src": "wikipedia-title"
+ },
+ "sid": "2jgvqkqf",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tax": {
+  "at": "2027-01-01",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Lamiaceae",
+  "gname": "Teucrium pyrenaicum L.",
+  "key": 7308145,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2027-01-01",
+  "rule": "plant"
+ },
+ "wiki": "Teucrium pyrenaicum"
+}

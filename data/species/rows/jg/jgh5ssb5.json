@@ -1,0 +1,50 @@
+{
+ "about": "Solanum arboreum is an arborescent shrub in the family Solanaceae, which reaches a height of 0.5–3 m (1 ft 8 in – 9 ft 10 in). It is native to Central and South America.",
+ "aboutFrom": {
+  "at": "2027-01-01",
+  "rev": 1146798578,
+  "title": "Solanum arboreum"
+ },
+ "at": "2027-01-01",
+ "cons": {
+  "at": "2027-01-01",
+  "c": "LC",
+  "q": "Q15533787"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2027-01-01",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Solanum arboreum",
+ "name": "Solanum arboreum",
+ "nameFrom": {
+  "at": "2027-01-01",
+  "src": "wikipedia-title"
+ },
+ "sid": "jgh5ssb5",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tax": {
+  "at": "2027-01-01",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Solanaceae",
+  "gname": "Solanum arboreum Humb. & Bonpl. ex Dunal",
+  "key": 2931033,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Solanales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2027-01-01",
+  "rule": "plant"
+ },
+ "wiki": "Solanum arboreum"
+}

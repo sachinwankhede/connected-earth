@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-31",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY 4.0, April Nobile)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "Pseudomyrmex gracilis, also known as the graceful twig ant, Mexican twig ant, sl",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Pseudomyrmex gracilis (Fabricius, 1804)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2027-01-01"
+ },
+ "key": "Pseudomyrmex gracilis"
+}

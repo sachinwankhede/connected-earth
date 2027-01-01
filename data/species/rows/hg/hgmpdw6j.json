@@ -1,0 +1,49 @@
+{
+ "about": "Euonymus japonicus is a species of flowering plant in the family Celastraceae, native to Japan and Korea.",
+ "aboutFrom": {
+  "at": "2027-01-01",
+  "rev": 1354923469,
+  "title": "Euonymus japonicus"
+ },
+ "at": "2027-01-01",
+ "cons": {
+  "at": "2027-01-01",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2027-01-01",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Euonymus japonicus",
+ "name": "Japanese spindletree",
+ "nameFrom": {
+  "at": "2027-01-01",
+  "src": "wikipedia-title"
+ },
+ "sid": "hgmpdw6j",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tax": {
+  "at": "2027-01-01",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Celastraceae",
+  "gname": "Euonymus japonicus Thunb.",
+  "key": 7102937,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Celastrales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2027-01-01",
+  "rule": "plant"
+ },
+ "wiki": "Euonymus japonicus"
+}

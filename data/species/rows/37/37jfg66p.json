@@ -1,0 +1,49 @@
+{
+ "about": "Monstera adansonii, the Adanson's monstera, Swiss cheese plant, five holes plant or monkey mask plant, is a species of flowering plant from family Araceae, which is widespread across much of South…",
+ "aboutFrom": {
+  "at": "2027-01-01",
+  "rev": 1366521609,
+  "title": "Monstera adansonii"
+ },
+ "at": "2027-01-01",
+ "cons": {
+  "at": "2027-01-01",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2027-01-01",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Monstera adansonii",
+ "name": "Adanson's monstera",
+ "nameFrom": {
+  "at": "2027-01-01",
+  "src": "wikipedia-title"
+ },
+ "sid": "37jfg66p",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tax": {
+  "at": "2027-01-01",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Araceae",
+  "gname": "Monstera adansonii Schott",
+  "key": 2868136,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Alismatales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2027-01-01",
+  "rule": "plant"
+ },
+ "wiki": "Monstera adansonii"
+}

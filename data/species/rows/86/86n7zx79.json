@@ -1,0 +1,49 @@
+{
+ "about": "Salix koriyanagi is a species of willow native to the Korean Peninsula, and introduced to Japan. It can reach a height of 4 m (13 ft).",
+ "aboutFrom": {
+  "at": "2027-01-01",
+  "rev": 1188515360,
+  "title": "Salix koriyanagi"
+ },
+ "at": "2027-01-01",
+ "cons": {
+  "at": "2027-01-01",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2027-01-01",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Salix koriyanagi",
+ "name": "Kori-yanagi",
+ "nameFrom": {
+  "at": "2027-01-01",
+  "src": "wikipedia-title"
+ },
+ "sid": "86n7zx79",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tax": {
+  "at": "2027-01-01",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Salicaceae",
+  "gname": "Salix koriyanagi Kimura ex Goerz",
+  "key": 7104172,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2027-01-01",
+  "rule": "plant"
+ },
+ "wiki": "Salix koriyanagi"
+}
