@@ -1,0 +1,49 @@
+{
+ "about": "Luzula luzuloides, the white wood-rush or oakforest wood-rush is a species of flowering plant in the family Juncaceae (rush family).",
+ "aboutFrom": {
+  "at": "2027-01-01",
+  "rev": 1365195359,
+  "title": "Luzula luzuloides"
+ },
+ "at": "2027-01-01",
+ "cons": {
+  "at": "2027-01-01",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2027-01-01",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Luzula luzuloides",
+ "name": "Oakforest woodrush",
+ "nameFrom": {
+  "at": "2027-01-01",
+  "src": "wikipedia-title"
+ },
+ "sid": "g9w6gsdr",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tax": {
+  "at": "2027-01-01",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Juncaceae",
+  "gname": "Luzula luzuloides (Lam.) Dandy & Wilmott",
+  "key": 2700874,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2027-01-01",
+  "rule": "plant"
+ },
+ "wiki": "Luzula luzuloides"
+}

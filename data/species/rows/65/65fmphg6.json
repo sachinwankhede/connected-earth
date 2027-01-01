@@ -1,0 +1,49 @@
+{
+ "about": "Lolium arundinaceum, commonly known as tall fescue, is a cool-season, perennial C3 grass species native to Europe and introduced to North America and other parts of the world.",
+ "aboutFrom": {
+  "at": "2027-01-01",
+  "rev": 1359396897,
+  "title": "Lolium arundinaceum"
+ },
+ "at": "2027-01-01",
+ "cons": {
+  "at": "2027-01-01",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2027-01-01",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Lolium arundinaceum",
+ "name": "Tall fescue",
+ "nameFrom": {
+  "at": "2027-01-01",
+  "src": "wikipedia-title"
+ },
+ "sid": "65fmphg6",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tax": {
+  "at": "2027-01-01",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Poaceae",
+  "gname": "Lolium arundinaceum (Schreb.) Darbysh.",
+  "key": 2706231,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2027-01-01",
+  "rule": "plant"
+ },
+ "wiki": "Lolium arundinaceum"
+}

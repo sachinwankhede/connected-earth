@@ -1,0 +1,49 @@
+{
+ "about": "Anthyllis vulneraria, the common kidneyvetch, kidney vetch or woundwort is a medicinal plant native to Europe, northern Africa, and Western Asia. The specific epithet vulneraria means 'wound healer'.",
+ "aboutFrom": {
+  "at": "2027-01-01",
+  "rev": 1394133353,
+  "title": "Anthyllis vulneraria"
+ },
+ "at": "2027-01-01",
+ "cons": {
+  "at": "2027-01-01",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2027-01-01",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Anthyllis vulneraria",
+ "name": "Common kidneyvetch",
+ "nameFrom": {
+  "at": "2027-01-01",
+  "src": "wikipedia-title"
+ },
+ "sid": "zz98z3kt",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tax": {
+  "at": "2027-01-01",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Fabaceae",
+  "gname": "Anthyllis vulneraria L.",
+  "key": 5352367,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Fabales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2027-01-01",
+  "rule": "plant"
+ },
+ "wiki": "Anthyllis vulneraria"
+}

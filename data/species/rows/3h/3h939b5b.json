@@ -1,0 +1,49 @@
+{
+ "about": "Hypochaeris radicata, phonetically hy-poh-KAIR-iss rad-ee-KAY-tuh, is sometimes spelled Hypochoeris radicata and known as catsear, flatweed, cat's-ear, hairy cat's ear, or false dandelion.",
+ "aboutFrom": {
+  "at": "2027-01-01",
+  "rev": 1394227478,
+  "title": "Hypochaeris radicata"
+ },
+ "at": "2027-01-01",
+ "cons": {
+  "at": "2027-01-01",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2027-01-01",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Hypochaeris radicata",
+ "name": "Hairy cat's ear",
+ "nameFrom": {
+  "at": "2027-01-01",
+  "src": "wikipedia-title"
+ },
+ "sid": "3h939b5b",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tax": {
+  "at": "2027-01-01",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Asteraceae",
+  "gname": "Hypochaeris radicata L.",
+  "key": 3093702,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2027-01-01",
+  "rule": "plant"
+ },
+ "wiki": "Hypochaeris radicata"
+}

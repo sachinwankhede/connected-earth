@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-31",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 3.0, User:Dante Alighieri)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "The black-and-white-casqued hornbill, also known as the grey-cheeked hornbill, i",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Bycanistes subcylindricus (P.L.Sclater, 1871)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2027-01-01"
+ },
+ "key": "Bycanistes subcylindricus"
+}

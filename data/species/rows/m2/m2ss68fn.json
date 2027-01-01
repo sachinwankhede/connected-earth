@@ -1,0 +1,49 @@
+{
+ "about": "Prunus incisa, the Fuji cherry, is a species of flowering plant in the family Rosaceae, which gets its scientific name from the deep incisions on the leaves.",
+ "aboutFrom": {
+  "at": "2027-01-01",
+  "rev": 1340257213,
+  "title": "Prunus incisa"
+ },
+ "at": "2027-01-01",
+ "cons": {
+  "at": "2027-01-01",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2027-01-01",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Prunus incisa",
+ "name": "Prunus incisa",
+ "nameFrom": {
+  "at": "2027-01-01",
+  "src": "wikipedia-title"
+ },
+ "sid": "m2ss68fn",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tax": {
+  "at": "2027-01-01",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Rosaceae",
+  "gname": "Prunus incisa Thunb.",
+  "key": 3021955,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2027-01-01",
+  "rule": "plant"
+ },
+ "wiki": "Prunus incisa"
+}

@@ -1,0 +1,49 @@
+{
+ "about": "Acaena novae-zelandiae, commonly known as red bidibid, bidgee-widgee, buzzy and piri-piri bur, is a small herbaceous, prostrate perennial, native to New Zealand, Australia and New Guinea, of the…",
+ "aboutFrom": {
+  "at": "2027-01-01",
+  "rev": 1382958850,
+  "title": "Acaena novae-zelandiae"
+ },
+ "at": "2027-01-01",
+ "cons": {
+  "at": "2027-01-01",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2027-01-01",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Acaena novae-zelandiae",
+ "name": "Biddy-biddy",
+ "nameFrom": {
+  "at": "2027-01-01",
+  "src": "wikipedia-title"
+ },
+ "sid": "tzn4hr74",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tax": {
+  "at": "2027-01-01",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Rosaceae",
+  "gname": "Acaena novae-zelandiae Kirk",
+  "key": 5370755,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Rosales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2027-01-01",
+  "rule": "plant"
+ },
+ "wiki": "Acaena novae-zelandiae"
+}

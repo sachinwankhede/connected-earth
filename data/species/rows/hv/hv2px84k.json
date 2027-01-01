@@ -1,0 +1,49 @@
+{
+ "about": "Linaria alpina, the alpine toadflax, is a purple-flowered plant native to mountainous areas of southern and central Europe. It belongs to the family Plantaginaceae.",
+ "aboutFrom": {
+  "at": "2027-01-01",
+  "rev": 1362299160,
+  "title": "Linaria alpina"
+ },
+ "at": "2027-01-01",
+ "cons": {
+  "at": "2027-01-01",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2027-01-01",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Linaria alpina",
+ "name": "Alpine toadflax",
+ "nameFrom": {
+  "at": "2027-01-01",
+  "src": "wikipedia-title"
+ },
+ "sid": "hv2px84k",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tax": {
+  "at": "2027-01-01",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Plantaginaceae",
+  "gname": "Linaria alpina (L.) Mill.",
+  "key": 5560037,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Lamiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2027-01-01",
+  "rule": "plant"
+ },
+ "wiki": "Linaria alpina"
+}

@@ -1,0 +1,50 @@
+{
+ "about": "Bridelia stipularis is a perennial evergreen climber grows over hedges and bushes and sometimes on bigger trees. It is native to Southeast Asia, southern China, and the Indian subcontinent.",
+ "aboutFrom": {
+  "at": "2027-01-01",
+  "rev": 1374330802,
+  "title": "Bridelia stipularis"
+ },
+ "at": "2027-01-01",
+ "cons": {
+  "at": "2027-01-01",
+  "c": "LC",
+  "q": "Q8876908"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2027-01-01",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Bridelia stipularis",
+ "name": "Bridelia stipularis",
+ "nameFrom": {
+  "at": "2027-01-01",
+  "src": "wikipedia-title"
+ },
+ "sid": "7r7rbr6t",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tax": {
+  "at": "2027-01-01",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Phyllanthaceae",
+  "gname": "Bridelia stipularis (L.) Blume",
+  "key": 3076290,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2027-01-01",
+  "rule": "plant"
+ },
+ "wiki": "Bridelia stipularis"
+}

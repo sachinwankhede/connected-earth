@@ -1,7 +1,7 @@
 {
  "entry": {
-  "attempts": 3,
-  "hold_until": "2027-01-25",
+  "attempts": 4,
+  "hold_until": "2027-01-31",
   "reason": "trophic",
   "steps": {
    "conservation": {
@@ -29,7 +29,7 @@
     "result": "missing"
    }
   },
-  "tried": "2026-12-26"
+  "tried": "2027-01-01"
  },
  "key": "Copsychus saularis"
 }

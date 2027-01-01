@@ -1,0 +1,50 @@
+{
+ "about": "Euonymus cochinchinensis is a tree of tropical Asia in the staff vine family Celastraceae. The specific epithet cochinchinensis refers to the species being native to Indo-China.",
+ "aboutFrom": {
+  "at": "2027-01-01",
+  "rev": 1313834611,
+  "title": "Euonymus cochinchinensis"
+ },
+ "at": "2027-01-01",
+ "cons": {
+  "at": "2027-01-01",
+  "c": "LC",
+  "q": "Q5221101"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2027-01-01",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Euonymus cochinchinensis",
+ "name": "Euonymus cochinchinensis",
+ "nameFrom": {
+  "at": "2027-01-01",
+  "src": "wikipedia-title"
+ },
+ "sid": "gv6jjcfw",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tax": {
+  "at": "2027-01-01",
+  "class": "Magnoliopsida",
+  "conf": 99,
+  "family": "Celastraceae",
+  "gname": "Euonymus cochinchinensis Pierre",
+  "key": 3793714,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Celastrales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2027-01-01",
+  "rule": "plant"
+ },
+ "wiki": "Euonymus cochinchinensis"
+}
