@@ -1,0 +1,50 @@
+{
+ "about": "Antidesma venosum, commonly known as the tassel-berry, is a species of small dioecious tree in the family Phyllanthaceae. It is native to Africa, China and Indochina.",
+ "aboutFrom": {
+  "at": "2027-01-01",
+  "rev": 1330097215,
+  "title": "Antidesma venosum"
+ },
+ "at": "2027-01-01",
+ "cons": {
+  "at": "2027-01-01",
+  "c": "LC",
+  "q": "Q10958060"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2027-01-01",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Antidesma venosum",
+ "name": "Antidesma venosum",
+ "nameFrom": {
+  "at": "2027-01-01",
+  "src": "wikipedia-title"
+ },
+ "sid": "rp9wxqqc",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tax": {
+  "at": "2027-01-01",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Phyllanthaceae",
+  "gname": "Antidesma venosum E.Mey. ex Tul.",
+  "key": 3076520,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Malpighiales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2027-01-01",
+  "rule": "plant"
+ },
+ "wiki": "Antidesma venosum"
+}

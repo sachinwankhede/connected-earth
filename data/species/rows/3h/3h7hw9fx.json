@@ -1,0 +1,50 @@
+{
+ "about": "The grey warbler, also known by its Māori name riroriro, is an insectivorous bird in the family Acanthizidae endemic to New Zealand.",
+ "aboutFrom": {
+  "at": "2027-01-01",
+  "rev": 1385814045,
+  "title": "Gerygone igata"
+ },
+ "at": "2027-01-01",
+ "cons": {
+  "at": "2027-01-01",
+  "c": "LC",
+  "q": "Q313390"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2027-01-01",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Gerygone igata",
+ "name": "Grey warbler",
+ "nameFrom": {
+  "at": "2027-01-01",
+  "src": "wikipedia-title"
+ },
+ "sid": "3h7hw9fx",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tax": {
+  "at": "2027-01-01",
+  "class": "Aves",
+  "conf": 99,
+  "family": "Acanthizidae",
+  "gname": "Gerygone igata (Quoy & Gaimard, 1830)",
+  "key": 2486551,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 3,
+ "tlFrom": {
+  "at": "2027-01-01",
+  "rule": "carnivore-wording"
+ },
+ "wiki": "Gerygone igata"
+}

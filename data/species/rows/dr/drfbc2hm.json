@@ -1,0 +1,49 @@
+{
+ "about": "Borbo cinnara, commonly known as the rice swift, Formosan swift or rice leaf folder, is a butterfly belonging to the family Hesperiidae.",
+ "aboutFrom": {
+  "at": "2027-01-01",
+  "rev": 1332644373,
+  "title": "Borbo cinnara"
+ },
+ "at": "2027-01-01",
+ "cons": {
+  "at": "2027-01-01",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2027-01-01",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Borbo cinnara",
+ "name": "Rice Swift",
+ "nameFrom": {
+  "at": "2027-01-01",
+  "src": "wikipedia-title"
+ },
+ "sid": "drfbc2hm",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tax": {
+  "at": "2027-01-01",
+  "class": "Insecta",
+  "conf": 99,
+  "family": "Hesperiidae",
+  "gname": "Borbo cinnara (Wallace, 1866)",
+  "key": 1946695,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Lepidoptera",
+  "phylum": "Arthropoda",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2027-01-01",
+  "rule": "order-default"
+ },
+ "wiki": "Borbo cinnara"
+}

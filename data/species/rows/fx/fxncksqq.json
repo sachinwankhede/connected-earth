@@ -1,0 +1,49 @@
+{
+ "about": "Aristea ecklonii (common names: blue flies, blue stars, blue-eyed iris, blue corn-lily) is a plant species in the Iridaceae, first described in 1866.",
+ "aboutFrom": {
+  "at": "2027-01-01",
+  "rev": 1317389752,
+  "title": "Aristea ecklonii"
+ },
+ "at": "2027-01-01",
+ "cons": {
+  "at": "2027-01-01",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2027-01-01",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Aristea ecklonii",
+ "name": "Aristea ecklonii",
+ "nameFrom": {
+  "at": "2027-01-01",
+  "src": "wikipedia-title"
+ },
+ "sid": "fxncksqq",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tax": {
+  "at": "2027-01-01",
+  "class": "Liliopsida",
+  "conf": 99,
+  "family": "Iridaceae",
+  "gname": "Aristea ecklonii Baker",
+  "key": 2744906,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asparagales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2027-01-01",
+  "rule": "plant"
+ },
+ "wiki": "Aristea ecklonii"
+}

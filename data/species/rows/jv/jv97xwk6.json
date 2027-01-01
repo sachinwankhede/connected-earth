@@ -1,0 +1,49 @@
+{
+ "about": "Centaurea nervosa is a species of Centaurea found in Italy in the North ( in the Alps ) where it is common, the Tuscan- Emilian where it is rare, Outside Italy in the Alps and in the French Alpine…",
+ "aboutFrom": {
+  "at": "2027-01-01",
+  "rev": 1221064087,
+  "title": "Centaurea nervosa"
+ },
+ "at": "2027-01-01",
+ "cons": {
+  "at": "2027-01-01",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2027-01-01",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Centaurea nervosa",
+ "name": "Centaurea nervosa",
+ "nameFrom": {
+  "at": "2027-01-01",
+  "src": "wikipedia-title"
+ },
+ "sid": "jv97xwk6",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tax": {
+  "at": "2027-01-01",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Asteraceae",
+  "gname": "Centaurea nervosa Willd.",
+  "key": 3127955,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Asterales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2027-01-01",
+  "rule": "plant"
+ },
+ "wiki": "Centaurea nervosa"
+}

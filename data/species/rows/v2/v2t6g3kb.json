@@ -1,0 +1,49 @@
+{
+ "about": "Carex pilulifera, the pill sedge, is a European species of sedge found in acid heaths, woods, and grassland from Macaronesia to Scandinavia.",
+ "aboutFrom": {
+  "at": "2027-01-01",
+  "rev": 1339790824,
+  "title": "Carex pilulifera"
+ },
+ "at": "2027-01-01",
+ "cons": {
+  "at": "2027-01-01",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2027-01-01",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Carex pilulifera",
+ "name": "Pill sedge",
+ "nameFrom": {
+  "at": "2027-01-01",
+  "src": "wikipedia-title"
+ },
+ "sid": "v2t6g3kb",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tax": {
+  "at": "2027-01-01",
+  "class": "Liliopsida",
+  "conf": 97,
+  "family": "Cyperaceae",
+  "gname": "Carex pilulifera L.",
+  "key": 2726614,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Poales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2027-01-01",
+  "rule": "plant"
+ },
+ "wiki": "Carex pilulifera"
+}
