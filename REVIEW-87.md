@@ -1,11 +1,5 @@
 # REVIEW-87.md
 
-## Cerro Corá National Park (`xcerrocoranationa`)
-
-**Story** (27 words): Cerro Corá National Park is located in Paraguay in Amambay Department. Established on February 11, 1976, it covers 5,538 hectares as the largest protected area in Paraguay.
-
-**Why it matters** (25 words): The park is a major historical site and a nature reserve where the last battle of the Paraguayan War took place on March 1, 1870.
-
 ## Chiquibul National Park (`xchiquibulnationa`)
 
 **Story** (30 words): Chiquibul National Park is Belize's largest national park, covering 1,073 km2 in Belize's Cayo District. It surrounds Caracol, a Mayan city, and includes Doyle's Delight, the highest mountain in Belize.
@@ -89,4 +83,10 @@
 **Story** (44 words): Monte Al&eacute;n National Park is located near the center of Equatorial Guinea and was established in 1990. Covering an area of 2,000 km2, it is the country's largest national park. The park features the goliath frog, which is the biggest frog in the world.
 
 **Why it matters** (19 words): The park supports significant populations of many bird species and includes 105 mammal species such as gorillas and chimpanzees.
+
+## Dahlak Archipelago (`xeritrea`)
+
+**Story** (41 words): The Dahlak Archipelago is an Eritrean island group located in the Red Sea, measuring around 643 square km. It consists of two larger and 124 smaller islands, with coral reefs, shoals, and mangroves supporting dolphins, dugongs, sharks, turtles, seabirds, and waders.
+
+**Why it matters** (32 words): The archipelago has been designated an Important Bird Area because it supports significant populations of spotted sandgrouse, white-eyed gulls, lesser crested terns, lesser kestrels, sooty falcons, greater hoopoe-larks, blackstarts, and cinereous buntings.
 

@@ -1,11 +1,5 @@
 # REVIEW-79.md
 
-## Gros Morne National Park (`whgrosmorne`)
-
-**Story** (49 words): Gros Morne National Park covers 1,805 km2 on the west coast of Newfoundland, Canada. Named after Newfoundland's second-highest mountain peak, it features coastal, forest, bog, and alpine habitats. The park protects eroded remnants of a mountain range formed 1.2 billion years ago and showcases the process of continental drift.
-
-**Why it matters** (38 words): The park was designated a UNESCO World Heritage Site in 1987 for its geological history and exceptional scenery, illustrating the concept of plate tectonics. It also supports a wide range of terrestrial and marine wildlife across its habitats.
-
 ## Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site (`whgwaiihaanas`)
 
 **Story** (51 words): Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site is located in British Columbia, Canada. It protects an archipelago of 138 islands, covering nearly 5,000 square kilometres from mountain top to ocean depth. The landscapes vary from deep fjords to rugged mountains and coastal temperate rainforest.
@@ -89,4 +83,10 @@
 **Story** (44 words): Ngorongoro Conservation Area is located in northeastern Tanzania and is named after the Ngorongoro Crater, a large volcanic caldera. Various hominid species have occupied the area for at least 1.75 million years, and today it is home to rich wildlife including the spotted hyena.
 
 **Why it matters** (27 words): The area adjoins the Serengeti National Park, and together with Kenya's Maasai Mara game reserve, it forms the home of the Great Migration of millions of animals.
+
+## Fernando de Noronha Archipelago (`whnoronha`)
+
+**Story** (43 words): Fernando de Noronha is an archipelago of 21 islands and islets extending over 26 square kilometres in the Atlantic Ocean, part of the state of Pernambuco, Brazil. Established in 1988, 70% of its area is a national marine park featuring volcanic rock formations.
+
+**Why it matters** (27 words): In 2001, UNESCO designated the islands as a World Heritage Site because of their importance as a feeding ground for tuna, sharks, sea turtles, and marine mammals.
 

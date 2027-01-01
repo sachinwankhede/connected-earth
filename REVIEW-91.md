@@ -1,11 +1,5 @@
 # REVIEW-91.md
 
-## Hukaung Valley Tiger Reserve (`xmyanmar`)
-
-**Story** (33 words): Hukaung Valley Tiger Reserve is a protected area in northern Myanmar, covering 17,373.57 square kilometers in the Hukawng Valley. Established in 2004 and extended in 2010, it harbours evergreen and mixed deciduous forests.
-
-**Why it matters** (24 words): The valley is known as a habitat of tigers and the extremely rare leaf muntjac, also called the phet-gyi, dwarf deer or leaf deer.
-
 ## Nanda Devi National Park (`xnandadevinationa`)
 
 **Story** (50 words): Nanda Devi National Park is situated around the peak of Nanda Devi in northern India. Established in 1982, the entire park lies at an elevation of more than 3,500 m above mean sea level. It is home to animals such as the snow leopard, Himalayan black bear, and Himalayan tahr.
@@ -89,4 +83,10 @@
 **Story** (44 words): Al Reem Biosphere Reserve covers 120,000 hectares of northwest Qatar. Established in 2005, this inhabited area includes semi-arid desert landscapes and is home to gazelles and Arabian oryx. Due to its dense vegetation, the reserve is of great importance for the people of Qatar.
 
 **Why it matters** (29 words): The reserve is part of the World Network of Biosphere Reserves in the Arab States and helps protect native desert wildlife such as the Arabian oryx and Arabian gazelle.
+
+## Rila National Park (`xrilanational`)
+
+**Story** (42 words): Rila National Park is the largest national park in Bulgaria, spanning an area of 810.46 km2 in the south-west of the country. Established on 24 February 1992, it features Musala Peak, the highest summit in the Balkan Peninsula, and 120 glacial lakes.
+
+**Why it matters** (31 words): The park falls within the Rodope montane mixed forests terrestrial ecoregion of the Palearctic temperate broadleaf and mixed forest. It protects several ecosystems of national importance and includes four nature reserves.
 

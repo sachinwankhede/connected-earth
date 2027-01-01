@@ -1,6 +1,6 @@
 # Story drafts (Gemini, to read and approve)
 
-1415 accepted by the checks, 154 rejected. Nothing here is in a place file yet. Read one page at a time:
+1414 accepted by the checks, 155 rejected. Nothing here is in a place file yet. Read one page at a time:
 
 - [REVIEW-01.md](REVIEW-01.md): Chilkat State Park to Cheaha State Park
 - [REVIEW-02.md](REVIEW-02.md): Chewacla State Park to Shell Mound Park
@@ -78,23 +78,23 @@
 - [REVIEW-74.md](REVIEW-74.md): Scofield State Park to High Bridge Trail State Park
 - [REVIEW-75.md](REVIEW-75.md): Hungry Mother State Park to Allis State Park
 - [REVIEW-76.md](REVIEW-76.md): Bomoseen State Park to Niquette Bay State Park
-- [REVIEW-77.md](REVIEW-77.md): North Hero State Park to Miller Peninsula
-- [REVIEW-78.md](REVIEW-78.md): Mount Pilchuck State Park to Los Glaciares National Park
-- [REVIEW-79.md](REVIEW-79.md): Gros Morne National Park to Ngorongoro Conservation Area
-- [REVIEW-80.md](REVIEW-80.md): Fernando de Noronha Archipelago to Ujung Kulon National Park
-- [REVIEW-81.md](REVIEW-81.md): Eduardo Avaroa Andean Fauna National Reserve to Governor Dodge State Park
-- [REVIEW-82.md](REVIEW-82.md): Governor Thompson State Park to Willow River State Park
-- [REVIEW-83.md](REVIEW-83.md): Wyalusing State Park to Little Beaver State Park
-- [REVIEW-84.md](REVIEW-84.md): Lost River State Park to Guernsey Reservoir State Park
-- [REVIEW-85.md](REVIEW-85.md): Hawk Springs State Recreation Area to Hohe Tauern National Park
-- [REVIEW-86.md](REVIEW-86.md): Awash National Park to Central Suriname Nature Reserve
-- [REVIEW-87.md](REVIEW-87.md): Cerro Corá National Park to Monte Alén National Park
-- [REVIEW-88.md](REVIEW-88.md): Dahlak Archipelago to Pic Macaya National Park
-- [REVIEW-89.md](REVIEW-89.md): Río Plátano Biosphere Reserve to Issyk-Kul Biosphere Reserve
-- [REVIEW-90.md](REVIEW-90.md): Lake Baikal to Mount Harriet National Park
-- [REVIEW-91.md](REVIEW-91.md): Hukaung Valley Tiger Reserve to Al Reem Biosphere Reserve
-- [REVIEW-92.md](REVIEW-92.md): Rila National Park to Sundarbans
-- [REVIEW-93.md](REVIEW-93.md): Central Suriname Nature Reserve to Connecticut River Estuary
-- [REVIEW-94.md](REVIEW-94.md): Rock Creek Park to Green Mountain National Forest
-- [REVIEW-95.md](REVIEW-95.md): Nuratau-Kyzylkum Biosphere Reserve to Greater Yellowstone
-- [REVIEW-rejected.md](REVIEW-rejected.md): 154 drafts the checks refused
+- [REVIEW-77.md](REVIEW-77.md): North Hero State Park to Mount Pilchuck State Park
+- [REVIEW-78.md](REVIEW-78.md): Nisqually State Park to Gros Morne National Park
+- [REVIEW-79.md](REVIEW-79.md): Gwaii Haanas National Park Reserve, National Marine Conservation Area Reserve, and Haida Heritage Site to Fernando de Noronha Archipelago
+- [REVIEW-80.md](REVIEW-80.md): Ogasawara Islands to Eduardo Avaroa Andean Fauna National Reserve
+- [REVIEW-81.md](REVIEW-81.md): Península Valdés to Governor Thompson State Park
+- [REVIEW-82.md](REVIEW-82.md): Hartman Creek State Park to Wyalusing State Park
+- [REVIEW-83.md](REVIEW-83.md): Audra State Park to Lost River State Park
+- [REVIEW-84.md](REVIEW-84.md): North Bend State Park to Hawk Springs State Recreation Area
+- [REVIEW-85.md](REVIEW-85.md): Hot Springs State Park to Awash National Park
+- [REVIEW-86.md](REVIEW-86.md): Hirkan National Park to Cerro Corá National Park
+- [REVIEW-87.md](REVIEW-87.md): Chiquibul National Park to Dahlak Archipelago
+- [REVIEW-88.md](REVIEW-88.md): Soomaa National Park to Río Plátano Biosphere Reserve
+- [REVIEW-89.md](REVIEW-89.md): Hwange National Park to Lake Baikal
+- [REVIEW-90.md](REVIEW-90.md): Nam Et-Phou Louey National Protected Area to Hukaung Valley Tiger Reserve
+- [REVIEW-91.md](REVIEW-91.md): Nanda Devi National Park to Rila National Park
+- [REVIEW-92.md](REVIEW-92.md): Nyungwe Forest National Park to Central Suriname Nature Reserve
+- [REVIEW-93.md](REVIEW-93.md): Syrian Steppe and Palmyra to Rock Creek Park
+- [REVIEW-94.md](REVIEW-94.md): Delaware Bay and Bombay Hook to Nuratau-Kyzylkum Biosphere Reserve
+- [REVIEW-95.md](REVIEW-95.md): Valley of Flowers National Park to Greater Yellowstone
+- [REVIEW-rejected.md](REVIEW-rejected.md): 155 drafts the checks refused

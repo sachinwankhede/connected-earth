@@ -1,11 +1,5 @@
 # REVIEW-85.md
 
-## Hawk Springs State Recreation Area (`wyhawksprings`)
-
-**Story** (31 words): Hawk Springs State Recreation Area is a public recreation area on Hawk Springs Reservoir in Goshen County, Wyoming. The state park occupies fifty-nine acres of land on the reservoir's western shore.
-
-**Why it matters** (26 words): The reservoir is home to a great blue heron rookery, accessible by boat. Other area waterfowl include blue-winged and green-winged teals, gadwalls, wood ducks, and pintails.
-
 ## Hot Springs State Park (`wyhotsprings`)
 
 **Story** (50 words): Hot Springs State Park is a public recreation area in Thermopolis, Wyoming, known for its hot springs. A small herd of bison was established in 1916 and maintained at 15 animals. The park features a suspension foot bridge across the Big Horn River and terraces made of naturally forming travertine.
@@ -89,4 +83,10 @@
 **Story** (43 words): Hohe Tauern National Park stretches for 100 kilometres along the Hohe Tauern mountain range in Austria and covers an area of about 1,834 square kilometres. It is the largest nature reserve in the Alps and features glaciers, waterfalls, extended tundra areas, and forests.
 
 **Why it matters** (29 words): The park shelters diverse alpine flora and fauna, including chamois, Alpine ibex, red deer, griffon vultures, golden eagles, and successfully reintroduced populations of the bearded vulture and Alpine marmot.
+
+## Awash National Park (`xawashnational`)
+
+**Story** (40 words): Awash National Park is located in Ethiopia and was established in 1966. It covers acacia woodland and grassland, and is home to Mount Fentale and the Awash Falls. The park is best known for its rich biodiversity and rural landscapes.
+
+**Why it matters** (39 words): The park's vegetation is classified into four ecosystems: arid Acacia woodlands, thorned bushlands, grazing savannas, and diverse riverine wetlands. It is home to more than 81 species of mammals, 43 species of reptiles, and 453 species of native birds.
 

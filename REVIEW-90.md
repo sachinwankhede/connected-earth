@@ -1,11 +1,5 @@
 # REVIEW-90.md
 
-## Lake Baikal (`xlakebaikal`)
-
-**Story** (43 words): Lake Baikal is a rift lake and the world's deepest lake in southern Siberia, Russia. At 25 to 30 million years old, it is the world's oldest lake. It is home to thousands of species of plants and animals, many of them endemic.
-
-**Why it matters** (30 words): It contains 22 to 23 percent of the world's fresh surface water and is the world's largest freshwater lake by volume. UNESCO declared Baikal a World Heritage Site in 1996.
-
 ## Nam Et-Phou Louey National Protected Area (`xlaos`)
 
 **Story** (34 words): Nam Et-Phou Louey National Park is a protected area in northern Laos, covering 4,107.1 km2 across Houaphan, Luang Prabang, and Xieng Khouang. It consists mainly of mountains and hills with a tropical monsoon climate.
@@ -89,4 +83,10 @@
 **Story** (38 words): Mount Harriet National Park is a national park located in India. Established in 1969, the park covers about 4.62 km2. It is home to Andaman wild pigs, saltwater crocodiles, turtles, and robber crabs, and is a butterfly hotspot.
 
 **Why it matters** (21 words): The park shelters endangered Andaman wild pigs and features a likely extension to include the marine ecosystem on the eastern coast.
+
+## Hukaung Valley Tiger Reserve (`xmyanmar`)
+
+**Story** (33 words): Hukaung Valley Tiger Reserve is a protected area in northern Myanmar, covering 17,373.57 square kilometers in the Hukawng Valley. Established in 2004 and extended in 2010, it harbours evergreen and mixed deciduous forests.
+
+**Why it matters** (24 words): The valley is known as a habitat of tigers and the extremely rare leaf muntjac, also called the phet-gyi, dwarf deer or leaf deer.
 

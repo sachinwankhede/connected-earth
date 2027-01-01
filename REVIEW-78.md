@@ -1,11 +1,5 @@
 # REVIEW-78.md
 
-## Mount Pilchuck State Park (`wamountpilchuck`)
-
-**Story** (39 words): Mount Pilchuck State Park is located in Washington, USA, covering 1,903 acres of alpine scenery on the western edges of the Cascade Mountains. It features Mount Pilchuck itself, an old fire lookout on the summit, and a three-mile trail.
-
-**Why it matters** (25 words): The surrounding area includes the Mount Baker-Snoqualmie National Forest and provides a home for wildlife such as the American black bear and the American pika.
-
 ## Nisqually State Park (`wanisqually`)
 
 **Story** (33 words): Nisqually State Park covers 1,300 acres of Washington, USA, near Eatonville. It opened in January 2016 and is jointly managed by the Washington State Parks and Recreation Commission and the Nisqually Indian Tribe.
@@ -89,4 +83,10 @@
 **Story** (54 words): Los Glaciares National Park is a federal protected area in Santa Cruz Province, Argentina. Established on 11 May 1937, it covers an area of 726,927 ha and borders Torres del Paine National Park to the south in Chilean territory. The park hosts a representative sample of Magellanic subpolar forest and west Patagonian steppe biodiversity.
 
 **Why it matters** (34 words): In 1981, the area was declared a World Heritage Site by UNESCO. It features the largest ice cap outside of Antarctica, Greenland, and Iceland, feeding 47 large glaciers such as the Perito Moreno Glacier.
+
+## Gros Morne National Park (`whgrosmorne`)
+
+**Story** (49 words): Gros Morne National Park covers 1,805 km2 on the west coast of Newfoundland, Canada. Named after Newfoundland's second-highest mountain peak, it features coastal, forest, bog, and alpine habitats. The park protects eroded remnants of a mountain range formed 1.2 billion years ago and showcases the process of continental drift.
+
+**Why it matters** (38 words): The park was designated a UNESCO World Heritage Site in 1987 for its geological history and exceptional scenery, illustrating the concept of plate tectonics. It also supports a wide range of terrestrial and marine wildlife across its habitats.
 

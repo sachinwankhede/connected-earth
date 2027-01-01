@@ -1,11 +1,5 @@
 # REVIEW-86.md
 
-## Awash National Park (`xawashnational`)
-
-**Story** (40 words): Awash National Park is located in Ethiopia and was established in 1966. It covers acacia woodland and grassland, and is home to Mount Fentale and the Awash Falls. The park is best known for its rich biodiversity and rural landscapes.
-
-**Why it matters** (39 words): The park's vegetation is classified into four ecosystems: arid Acacia woodlands, thorned bushlands, grazing savannas, and diverse riverine wetlands. It is home to more than 81 species of mammals, 43 species of reptiles, and 453 species of native birds.
-
 ## Hirkan National Park (`xazer`)
 
 **Story** (37 words): Hirkan National Park covers 40,358 hectares in the Talysh region of Azerbaijan. Established in 2004 and enlarged in 2008, the park is 99% covered by forests in a mountainous region and protects humid subtropical and temperate forests.
@@ -89,4 +83,10 @@
 **Story** (48 words): The Central Suriname Nature Reserve is a conservation unit in Suriname created in 1998 from three existing nature reserves. It contains 16,000 square kilometres of tropical rainforest, including granite domes and the highest mountain in Suriname. Over 5,000 different plants have been identified, alongside large mammals and birds.
 
 **Why it matters** (24 words): It preserves a pristine tropical rainforest ecosystem in the Guianan moist forests ecoregion. The reserve was designated a UNESCO World Heritage Site in 2000.
+
+## Cerro Corá National Park (`xcerrocoranationa`)
+
+**Story** (27 words): Cerro Corá National Park is located in Paraguay in Amambay Department. Established on February 11, 1976, it covers 5,538 hectares as the largest protected area in Paraguay.
+
+**Why it matters** (25 words): The park is a major historical site and a nature reserve where the last battle of the Paraguayan War took place on March 1, 1870.
 

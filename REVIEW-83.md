@@ -1,11 +1,5 @@
 # REVIEW-83.md
 
-## Wyalusing State Park (`wiwyalusing`)
-
-**Story** (45 words): Wyalusing State Park is a 2,628-acre Wisconsin state park established in 1917 at the confluence of the Mississippi and Wisconsin rivers in the village Bagley. High bluffs dotted with prehistoric Native American mounds look out over the river valleys in the Driftless Area of Wisconsin.
-
-**Why it matters** (31 words): The park includes the Wyalusing Hardwood Forest, which is a National Natural Landmark. Over 100 bird species have been observed here, and the area is listed as an Important Bird Area.
-
 ## Audra State Park (`wvaudra`)
 
 **Story** (45 words): Audra State Park is a West Virginia state park located on 355 acres in southwestern Barbour County. It is a hilly, secondary forest area bisected by the Middle Fork River and established around the remnants of an early 19th-century gristmill and the community of Audra.
@@ -89,4 +83,10 @@
 **Story** (47 words): Little Beaver State Park is a state park in Raleigh County, West Virginia, located near Beckley and sitting on the shores of 18-acre Little Beaver Lake. The park includes a historic dam built between 1938 and 1942 that is listed on the National Register of Historic Places.
 
 **Why it matters** (23 words): The park features a historic dam that was built as a federally supported project of the Works Progress Administration and Civilian Conservation Corps.
+
+## Lost River State Park (`wvlostriver`)
+
+**Story** (39 words): Lost River State Park is a state park located in Hardy County, West Virginia near the community of Mathias. The park encompasses 3,712 acres and features a selection of twenty-six vacation cabins, hiking trails, horses, and a swimming pool.
+
+**Why it matters** (22 words): The park includes the historic Lighthorse Harry Lee Cabin built around 1800, which is listed on the National Register of Historic Places.
 

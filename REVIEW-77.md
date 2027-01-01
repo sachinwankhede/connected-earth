@@ -42,12 +42,6 @@
 
 **Why it matters** (21 words): The park features a ponderosa pine forest along a prong of the Little Klickitat River and provides habitat for wildlife viewing.
 
-## Columbia Hills State Park (`wacolumbiahills`)
-
-**Story** (45 words): Columbia Hills State Park is a Washington state park located in Washington, USA. The state park occupies 3,338 acres on Horsethief Lake, an impoundment of the Columbia River. It was created in 2003 with the merger of Horsethief Lake State Park and Dalles Mountain Ranch.
-
-**Why it matters** (19 words): Several petroglyph panels that were saved from inundation by the nearby Dalles Dam have been installed in the park.
-
 ## Deception Pass State Park (`wadeceptionpass`)
 
 **Story** (42 words): Deception Pass State Park is a 3,854-acre state park located in Washington state on nine islands. Established on April 17, 1922, it is one of Washington's oldest state parks. The park includes diverse landscapes such as rocky beaches, wetlands, and old-growth forests.
@@ -89,4 +83,10 @@
 **Story** (44 words): Miller Peninsula State Park is located on the north side of the Miller Peninsula in Washington, USA. It features 2,884 acres of public land that is mostly undeveloped. The peninsula is surrounded by Discovery Bay, the Strait of Juan de Fuca, and Sequim Bay.
 
 **Why it matters** (19 words): The park provides a home for various recorded species including the bald eagle and the yellow head bumble bee.
+
+## Mount Pilchuck State Park (`wamountpilchuck`)
+
+**Story** (39 words): Mount Pilchuck State Park is located in Washington, USA, covering 1,903 acres of alpine scenery on the western edges of the Cascade Mountains. It features Mount Pilchuck itself, an old fire lookout on the summit, and a three-mile trail.
+
+**Why it matters** (25 words): The surrounding area includes the Mount Baker-Snoqualmie National Forest and provides a home for wildlife such as the American black bear and the American pika.
 

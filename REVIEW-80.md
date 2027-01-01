@@ -1,11 +1,5 @@
 # REVIEW-80.md
 
-## Fernando de Noronha Archipelago (`whnoronha`)
-
-**Story** (43 words): Fernando de Noronha is an archipelago of 21 islands and islets extending over 26 square kilometres in the Atlantic Ocean, part of the state of Pernambuco, Brazil. Established in 1988, 70% of its area is a national marine park featuring volcanic rock formations.
-
-**Why it matters** (27 words): In 2001, UNESCO designated the islands as a World Heritage Site because of their importance as a feeding ground for tuna, sharks, sea turtles, and marine mammals.
-
 ## Ogasawara Islands (`whogasawara`)
 
 **Story** (45 words): The Ogasawara Islands are a Japanese archipelago of over 30 subtropical and tropical islands located in Japan. The group as a whole has a total area of 84 square kilometers. Because of their isolation, many of their animals and plants have undergone unique evolutionary processes.
@@ -89,4 +83,10 @@
 **Story** (47 words): Ujung Kulon National Park covers an area of 1,056.95 square kilometers at the westernmost tip of Java, Indonesia. It encompasses the Ujung Kulon peninsula, surrounding islands, and the Gunung Honje mountain range. The park houses a lowland rainforest ecosystem and provides a home for the Javan rhinoceros.
 
 **Why it matters** (32 words): It is the last known refuge for the critically endangered Javan rhinoceros and has been declared a UNESCO World Heritage Site for containing the largest remaining area of lowland rainforests in Java.
+
+## Eduardo Avaroa Andean Fauna National Reserve (`whuyuni`)
+
+**Story** (33 words): Eduardo Avaroa Andean Fauna National Reserve covers 714,745 hectares of southwestern Bolivia, featuring mountainous, desert-like landscapes and high-altitude lakes. Established in December 1973, it is home to vicuñas, pumas, and three flamingo species.
+
+**Why it matters** (28 words): The reserve protects an extreme environment and species adapted to high altitudes, serving as an important habitat for birds and part of the larger Los Lípez Ramsar site.
 

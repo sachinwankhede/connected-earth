@@ -1,11 +1,5 @@
 # REVIEW-95.md
 
-## Nuratau-Kyzylkum Biosphere Reserve (`xuzb`)
-
-**Story** (51 words): The Nuratau-Kyzylkum Biosphere Reserve is located in Uzbekistan. It was established to conserve the biodiversity, landscapes, and cultural assets of the Nuratau Mountain Range and the adjacent Kyzylkum Desert. It is said to be the only place in the world where the endangered Severtsov wild sheep still roam in the wild.
-
-**Why it matters** (36 words): The reserve protects the globally important biodiversity of the Nuratau Mountain Range and the adjacent Kyzylkum Desert. It shelters the endangered Severtsov wild sheep and a diverse spread of nut and fruit trees, including rare walnut.
-
 ## Valley of Flowers National Park (`xvalleyofflowersn`)
 
 **Story** (43 words): Valley of Flowers National Park is an Indian national park which was established in 1982. Located in Chamoli in the state of Uttarakhand, it stretches over 87.50 km2 and is known for its meadows of endemic alpine flowers and the variety of flora.

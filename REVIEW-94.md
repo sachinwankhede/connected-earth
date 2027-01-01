@@ -1,11 +1,5 @@
 # REVIEW-94.md
 
-## Rock Creek Park (`xusdc`)
-
-**Story** (50 words): Rock Creek Park is a large urban park that bisects the Northwest quadrant of Washington, D.C. Created by Act of Congress in 1890, the park comprises 1,754 acres generally along Rock Creek, a tributary of the Potomac River. It is the oldest natural urban park in the National Park System.
-
-**Why it matters** (28 words): The parklands follow the course of Rock Creek across the D.C.-Maryland border to connect with Rock Creek Stream Valley Park and Rock Creek Regional Park in Montgomery County.
-
 ## Delaware Bay and Bombay Hook (`xusde`)
 
 **Story** (38 words): Delaware Bay and Bombay Hook is located in Delaware, USA. Established in 1937, it covers 15,978 acres of tidal salt marsh along Delaware Bay. It protects wildlife of all kinds, including waterfowl, shorebirds, and the threatened bald eagle.
@@ -89,4 +83,10 @@
 **Story** (34 words): Green Mountain National Forest is a national forest located in Vermont. Established in 1932, the forest supports a variety of wildlife, including beaver, moose, coyote, black bear, white-tailed deer, wild turkey, and ruffed grouse.
 
 **Why it matters** (28 words): The forest is a temperate broadleaf and mixed forest typical of the New England/Acadian forests ecoregion and is one of only two national forest areas in New England.
+
+## Nuratau-Kyzylkum Biosphere Reserve (`xuzb`)
+
+**Story** (51 words): The Nuratau-Kyzylkum Biosphere Reserve is located in Uzbekistan. It was established to conserve the biodiversity, landscapes, and cultural assets of the Nuratau Mountain Range and the adjacent Kyzylkum Desert. It is said to be the only place in the world where the endangered Severtsov wild sheep still roam in the wild.
+
+**Why it matters** (36 words): The reserve protects the globally important biodiversity of the Nuratau Mountain Range and the adjacent Kyzylkum Desert. It shelters the endangered Severtsov wild sheep and a diverse spread of nut and fruit trees, including rare walnut.
 

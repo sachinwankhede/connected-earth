@@ -1,11 +1,5 @@
 # REVIEW-81.md
 
-## Eduardo Avaroa Andean Fauna National Reserve (`whuyuni`)
-
-**Story** (33 words): Eduardo Avaroa Andean Fauna National Reserve covers 714,745 hectares of southwestern Bolivia, featuring mountainous, desert-like landscapes and high-altitude lakes. Established in December 1973, it is home to vicuñas, pumas, and three flamingo species.
-
-**Why it matters** (28 words): The reserve protects an extreme environment and species adapted to high altitudes, serving as an important habitat for birds and part of the larger Los Lípez Ramsar site.
-
 ## Península Valdés (`whvaldes`)
 
 **Story** (43 words): Península Valdés is a peninsula into the Atlantic Ocean in Chubut, Argentina. It is about 3,625 square kilometers in size and is an important nature reserve listed as a World Heritage Site by UNESCO in 1999. The coastline is inhabited by marine mammals.
@@ -89,4 +83,10 @@
 **Story** (41 words): Governor Dodge State Park covers 5,270 acres in Wisconsin, USA, outside Dodgeville in Iowa County. Named after Henry Dodge, the park contains geologic features indicative of the Driftless Area. It features oak and hickory forest, sandstone bluff outcroppings, and Stephen's Falls.
 
 **Why it matters** (31 words): The park contains geologic features indicative of the Driftless Area and provides habitat for a large variety of fauna, such as white-tailed deer, beaver, and more than 150 species of birds.
+
+## Governor Thompson State Park (`wigovernorthompson`)
+
+**Story** (48 words): Governor Thompson State Park is a 2,800-acre state park in Wisconsin, United States, located northwest of Crivitz. The park contains miles of shoreline on the Caldron Falls Reservoir and two kettles, Woods Lake and Huber Lake. It features hiking trails, campgrounds, a swimming beach, and a boat landing.
+
+**Why it matters** (28 words): Adjacent lands are part of the Peshtigo River State Forest. The park was created in the centennial year of the Wisconsin state park system and opened in 2005.
 

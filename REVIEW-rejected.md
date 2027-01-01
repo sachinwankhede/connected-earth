@@ -738,6 +738,12 @@ Story: North Hero State Park is a 399-acre day use state park on Lake Champlain 
 
 Why: The park serves as a stop on the Lake Champlain Paddlers' Trail.
 
+## Columbia Hills State Park (`wacolumbiahills`) - names not in the research text: States, United
+
+Story: Columbia Hills State Park is a Washington public recreation area occupying 3,338 acres on Horsethief Lake, an impoundment of the Columbia River in the United States. It was created in 2003 with the merger of Horsethief Lake State Park and Dalles Mountain Ranch.
+
+Why: Several petroglyph panels that were saved from inundation by the nearby Dalles Dam have been installed in the park.
+
 ## Millersylvania Memorial (`wamillersylvaniame`) - names not in the research text: Sparrows
 
 Story: Millersylvania Memorial is located in Washington, USA. It is home to species such as the Song Sparrow, North American beaver, and Douglas squirrel.

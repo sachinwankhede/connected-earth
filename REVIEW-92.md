@@ -1,11 +1,5 @@
 # REVIEW-92.md
 
-## Rila National Park (`xrilanational`)
-
-**Story** (42 words): Rila National Park is the largest national park in Bulgaria, spanning an area of 810.46 km2 in the south-west of the country. Established on 24 February 1992, it features Musala Peak, the highest summit in the Balkan Peninsula, and 120 glacial lakes.
-
-**Why it matters** (31 words): The park falls within the Rodope montane mixed forests terrestrial ecoregion of the Palearctic temperate broadleaf and mixed forest. It protects several ecosystems of national importance and includes four nature reserves.
-
 ## Nyungwe Forest National Park (`xrwanda`)
 
 **Story** (46 words): Nyungwe Forest National Park is located in southwestern Rwanda, covering approximately 1,019 square kilometres of rainforest, bamboo, grassland, swamps, and bogs. Established in 2004, it reaches a maximum altitude of 3,000 metres at Mount Bigugu. It is widely considered the best preserved montane rainforest in Africa.
@@ -89,4 +83,10 @@
 **Story** (49 words): The Sundarbans is a mangrove forest area in the Ganges Delta formed in the Bay of Bengal, spanning from India to Bangladesh. Spread across 10,277 km2, it is the world's largest mangrove forest. It is known for the Bengal tiger and numerous fauna including birds, chital, crocodiles, and snakes.
 
 **Why it matters** (25 words): The mangrove species of the Sundarbans serve a vital ecological role, forming a natural barrier that shields residents from cyclone-induced flooding, tsunamis, and soil erosion.
+
+## Central Suriname Nature Reserve (`xsuriname`)
+
+**Story** (56 words): The Central Suriname Nature Reserve is a conservation unit in Suriname that preserves an area of pristine tropical rainforest. Created in 1998, it covers 16,000 square kilometres of montane and lowland primary forest, including granite domes and sections of the Guyana Highlands. It is known for large mammals like the jaguar and eight species of primates.
+
+**Why it matters** (37 words): It is in the Guianan moist forests ecoregion and protects a pristine tropical rainforest ecosystem with over 5,000 different plants and endemic plant species. The reserve is supported for protected-area planning and management by Conservation International Suriname.
 
