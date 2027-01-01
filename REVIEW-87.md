@@ -26,9 +26,9 @@
 
 ## Cotopaxi National Park (`xcotopaxinational`)
 
-**Story** (45 words): Cotopaxi National Park is a protected area in Ecuador situated in the Cotopaxi, Napo and Pichincha provinces. It contains the Cotopaxi volcano, which is among the highest active volcanoes in the world. The park also holds the dormant Rumiñawi volcano and the historical Sincholagua volcano.
+**Story** (47 words): Cotopaxi National Park is a protected area in Ecuador situated in the Cotopaxi, Napo and Pichincha provinces. It contains the Cotopaxi volcano, which is among the highest active volcanoes in the world. The park also holds two other volcanoes named the Rumiñawi volcano and the Sincholagua volcano.
 
-**Why it matters** (18 words): The park shelters species such as the spectacled bear, horse, white-tailed deer, cattle, and the plant Chuquiraga jussieui.
+**Why it matters** (30 words): The park is home to recorded species including the spectacled bear, white-tailed deer, and horse. It features the Cotopaxi volcano, which is among the highest active volcanoes in the world.
 
 ## Zapata Swamp (`xcuba`)
 

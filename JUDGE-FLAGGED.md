@@ -1,6 +1,6 @@
 # Flagged by the judge
 
-1325 passed, 97 flagged. Read only these; the judge flags or passes and never edits.
+1326 passed, 96 flagged. Read only these; the judge flags or passes and never edits.
 
 ## De Gray State Park (`ardegray`)
 
@@ -791,16 +791,6 @@ Judge: The source text mentions the park is in Vietnam but does not place it wit
 Story: Côn Đảo National Park is located on Côn Đảo Island in coastal southeastern Vietnam. The park includes a part of the island and the surrounding sea. Many species of corals as well as sea turtles, dolphins, and endangered dugongs are found here.
 
 Why: The national park is characterized by a diverse ecosystem. In 2006, a delegation of UNESCO Vietnam representatives surveyed the area and concluded that the park is eligible to be a natural-cultural mixture World Heritage.
-
-## Cotopaxi National Park (`xcotopaxinational`)
-
-Problems: The text lists "horse" and "cattle" as species sheltered by the park.
-
-Judge: The text presents domestic livestock as native wildlife species sheltered by the park, which is misleading for a nature atlas. (model gemini-3.1-flash-lite, writer gemini-3.5-flash-lite)
-
-Story: Cotopaxi National Park is a protected area in Ecuador situated in the Cotopaxi, Napo and Pichincha provinces. It contains the Cotopaxi volcano, which is among the highest active volcanoes in the world. The park also holds the dormant Rumiñawi volcano and the historical Sincholagua volcano.
-
-Why: The park shelters species such as the spectacled bear, horse, white-tailed deer, cattle, and the plant Chuquiraga jussieui.
 
 ## De Zoom–Kalmthoutse Heide Cross-Border Park (`xdezoomkalmthouts`)
 

@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The information provided in the texts is supported by the source text and is appropriate for a children's nature atlas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Cotopaxi National Park is a protected area in Ecuador situated in the Cotopaxi, Napo and Pichincha provinces. It contains the Cotopaxi volcano, which is among the highest active volcanoes in the world. The park also holds two other volcanoes named the Rumiñawi volcano and the Sincholagua volcano.",
+ "matters": "The park is home to recorded species including the spectacled bear, white-tailed deer, and horse. It features the Cotopaxi volcano, which is among the highest active volcanoes in the world.",
+ "id": "xcotopaxinational",
+ "name": "Cotopaxi National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1136,
+  "candidatesTokenCount": 48,
+  "totalTokenCount": 1184,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1136
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2027-01-01T20:39:02+00:00"
+}
