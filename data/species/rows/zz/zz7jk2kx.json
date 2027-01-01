@@ -1,0 +1,49 @@
+{
+ "about": "Echium plantagineum, commonly known as purple viper's-bugloss, Paterson's curse or Salvation Jane, is a species of the genus Echium native to western and southern Europe, northern Africa, and…",
+ "aboutFrom": {
+  "at": "2027-01-01",
+  "rev": 1340476680,
+  "title": "Echium plantagineum"
+ },
+ "at": "2027-01-01",
+ "cons": {
+  "at": "2027-01-01",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2027-01-01",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Echium plantagineum",
+ "name": "Purple Viper's-bugloss",
+ "nameFrom": {
+  "at": "2027-01-01",
+  "src": "wikipedia-title"
+ },
+ "sid": "zz7jk2kx",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tax": {
+  "at": "2027-01-01",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Boraginaceae",
+  "gname": "Echium plantagineum L.",
+  "key": 2925895,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Boraginales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2027-01-01",
+  "rule": "plant"
+ },
+ "wiki": "Echium plantagineum"
+}

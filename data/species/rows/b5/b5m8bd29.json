@@ -1,0 +1,49 @@
+{
+ "about": "Galium saxatile or heath bedstraw is a species of flowering plant in the family Rubiaceae. It is related to cleavers.",
+ "aboutFrom": {
+  "at": "2027-01-01",
+  "rev": 1393296205,
+  "title": "Galium saxatile"
+ },
+ "at": "2027-01-01",
+ "cons": {
+  "at": "2027-01-01",
+  "none": true
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2027-01-01",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Galium saxatile",
+ "name": "Heath bedstraw",
+ "nameFrom": {
+  "at": "2027-01-01",
+  "src": "wikipedia-title"
+ },
+ "sid": "b5m8bd29",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tax": {
+  "at": "2027-01-01",
+  "class": "Magnoliopsida",
+  "conf": 97,
+  "family": "Rubiaceae",
+  "gname": "Galium saxatile L.",
+  "key": 2914547,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Gentianales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2027-01-01",
+  "rule": "plant"
+ },
+ "wiki": "Galium saxatile"
+}

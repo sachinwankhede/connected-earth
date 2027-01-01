@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-31",
+  "reason": "summary",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "inaturalist (CC0 1.0, Jean-Paul Boerekamps)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "the page has no text",
+    "result": "missing"
+   },
+   "taxonomy": {
+    "detail": "exact Magnolia utilis (Dandy) V.S.Kumar",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "1 (a plant)",
+    "result": "found"
+   }
+  },
+  "tried": "2027-01-01"
+ },
+ "key": "Magnolia utilis"
+}

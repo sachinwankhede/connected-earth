@@ -1,0 +1,50 @@
+{
+ "about": "The bushpig is a member of the pig family that inhabits forests, woodland, riverine vegetation and cultivated areas in East and Southern Africa.",
+ "aboutFrom": {
+  "at": "2027-01-01",
+  "rev": 1391357157,
+  "title": "Potamochoerus larvatus"
+ },
+ "at": "2027-01-01",
+ "cons": {
+  "at": "2027-01-01",
+  "c": "LC",
+  "q": "Q430489"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2027-01-01",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Potamochoerus larvatus",
+ "name": "Bushpig",
+ "nameFrom": {
+  "at": "2027-01-01",
+  "src": "wikipedia-title"
+ },
+ "sid": "dkhf4d93",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tax": {
+  "at": "2027-01-01",
+  "class": "Mammalia",
+  "conf": 99,
+  "family": "Suidae",
+  "gname": "Potamochoerus larvatus (F.Cuvier, 1822)",
+  "key": 2441226,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Artiodactyla",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2027-01-01",
+  "rule": "order-default"
+ },
+ "wiki": "Potamochoerus larvatus"
+}

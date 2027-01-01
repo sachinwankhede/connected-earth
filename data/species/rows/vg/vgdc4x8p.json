@@ -1,0 +1,50 @@
+{
+ "about": "Phyllocladus trichomanoides, the tānekaha or celery pine, is a species of coniferous tree endemic to New Zealand.",
+ "aboutFrom": {
+  "at": "2027-01-01",
+  "rev": 1376069299,
+  "title": "Phyllocladus trichomanoides"
+ },
+ "at": "2027-01-01",
+ "cons": {
+  "at": "2027-01-01",
+  "c": "LC",
+  "q": "Q5409426"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2027-01-01",
+  "rule": "role-v1"
+ },
+ "ic": "grass",
+ "latin": "Phyllocladus trichomanoides",
+ "name": "Tānekaha",
+ "nameFrom": {
+  "at": "2027-01-01",
+  "src": "wikipedia-title"
+ },
+ "sid": "vgdc4x8p",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tax": {
+  "at": "2027-01-01",
+  "class": "Pinopsida",
+  "conf": 99,
+  "family": "Phyllocladaceae",
+  "gname": "Phyllocladus trichomanoides D.Don",
+  "key": 5284474,
+  "kingdom": "Plantae",
+  "match": "exact",
+  "order": "Pinales",
+  "phylum": "Tracheophyta",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 1,
+ "tlFrom": {
+  "at": "2027-01-01",
+  "rule": "plant"
+ },
+ "wiki": "Phyllocladus trichomanoides"
+}

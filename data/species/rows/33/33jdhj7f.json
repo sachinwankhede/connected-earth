@@ -1,0 +1,50 @@
+{
+ "about": "The New Zealand fantail is a small insectivorous bird, the only species of fantail in New Zealand. It has four subspecies: R. f.",
+ "aboutFrom": {
+  "at": "2027-01-01",
+  "rev": 1393948455,
+  "title": "Rhipidura fuliginosa"
+ },
+ "at": "2027-01-01",
+ "cons": {
+  "at": "2027-01-01",
+  "c": "LC",
+  "q": "Q913047"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2027-01-01",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Rhipidura fuliginosa",
+ "name": "New Zealand fantail",
+ "nameFrom": {
+  "at": "2027-01-01",
+  "src": "wikipedia-title"
+ },
+ "sid": "33jdhj7f",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tax": {
+  "at": "2027-01-01",
+  "class": "Aves",
+  "conf": 99,
+  "family": "Rhipiduridae",
+  "gname": "Rhipidura fuliginosa (Sparrman, 1787)",
+  "key": 5231730,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 3,
+ "tlFrom": {
+  "at": "2027-01-01",
+  "rule": "carnivore-wording"
+ },
+ "wiki": "Rhipidura fuliginosa"
+}

@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-31",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "no status on Wikidata",
+    "result": "missing"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY 3.0, Gideon Pisanty (Gidip) גדעון פיזנטי)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "Xylocopa violacea, the violet carpenter bee, is the common European species of c",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Xylocopa violacea (Linnaeus, 1758)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2027-01-01"
+ },
+ "key": "Xylocopa violacea"
+}

@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-31",
+  "reason": "trophic",
+  "steps": {
+   "conservation": {
+    "detail": "LC",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "wikipedia (CC BY-SA 2.0, Dario Sanches from São Paulo, Brasil)",
+    "result": "found"
+   },
+   "summary": {
+    "detail": "The green-headed tanager is a brightly colored bird found in the Atlantic forest",
+    "result": "found"
+   },
+   "taxonomy": {
+    "detail": "exact Tangara seledon (P.L.S.Müller, 1776)",
+    "result": "found"
+   },
+   "trophic": {
+    "detail": "the page and the order do not settle what it eats",
+    "result": "missing"
+   }
+  },
+  "tried": "2027-01-01"
+ },
+ "key": "Tangara seledon"
+}
