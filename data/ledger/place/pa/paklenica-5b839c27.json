@@ -1,0 +1,43 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-31",
+  "reason": "outline",
+  "steps": {
+   "article": {
+    "detail": "Paklenica",
+    "result": "found"
+   },
+   "id": {
+    "detail": "xpaklenica",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "outline": {
+    "detail": "the boundary found lies more than 5 km from the map point",
+    "result": "missing"
+   },
+   "picture": {
+    "detail": "CC BY-SA 3.0 | optimatyi",
+    "result": "found"
+   },
+   "species": {
+    "detail": "10 nodes have a row; left out (no row, add with data-addspecies): Daphne alpina, Galium lucidum, Succisa pratensis, Vincetoxicum hirundinaria, Chersotis margaritacea, Sylvia atricapilla",
+    "result": "found"
+   },
+   "story": {
+    "detail": "an earlier step failed (no paid call is made for a place that is refused anyway)",
+    "result": "skipped"
+   },
+   "web": {
+    "detail": "16 nodes built",
+    "result": "found"
+   }
+  },
+  "tried": "2027-01-01"
+ },
+ "key": "Paklenica"
+}

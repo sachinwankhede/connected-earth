@@ -1,0 +1,43 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-31",
+  "reason": "species",
+  "steps": {
+   "article": {
+    "detail": "Royal National Park",
+    "result": "found"
+   },
+   "id": {
+    "detail": "xroyalnational",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "outline": {
+    "detail": "Royal National Park, 16 rings (osm)",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "CC BY 2.0 | Jenny Mealing",
+    "result": "found"
+   },
+   "species": {
+    "detail": "3 nodes have a row; left out (no row, add with data-addspecies): Doryanthes excelsa, Corymbia gummifera, Lomandra longifolia, Grevillea oleoides, Acacia suaveolens, Grevillea sphacelata, Tisiphone abeona, Castiarina sexplagiata, Cacatua galerita, Meliphaga lewinii, Wallabia bicolor",
+    "result": "missing"
+   },
+   "story": {
+    "detail": "an earlier step failed (no paid call is made for a place that is refused anyway)",
+    "result": "skipped"
+   },
+   "web": {
+    "detail": "16 nodes built",
+    "result": "found"
+   }
+  },
+  "tried": "2027-01-01"
+ },
+ "key": "Royal National Park"
+}

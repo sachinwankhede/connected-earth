@@ -1,0 +1,13 @@
+{
+ "built": "2027-01-01T03:40:47.916565+00:00",
+ "checkedAt": "2027-01-01T03:40:47.916565+00:00",
+ "inputs": {
+  "lat": -40.9,
+  "lon": 172.9715,
+  "name": "Abel Tasman National Park"
+ },
+ "licence": "ODbL 1.0",
+ "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=8497759",
+ "source": "osm"
+}

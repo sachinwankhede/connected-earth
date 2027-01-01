@@ -1,0 +1,47 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-31",
+  "reason": "place",
+  "steps": {
+   "article": {
+    "detail": "Nairobi National Park",
+    "result": "found"
+   },
+   "id": {
+    "detail": "xnairobinational",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "outline": {
+    "detail": "Nairobi National Park, 1 rings (osm)",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "CC BY 2.0 | flightlog",
+    "result": "found"
+   },
+   "place": {
+    "detail": "link impala -> whitebackedvul: 2thgk865 is an obligate scavenger, so the link is scavenged (kind s), not eaten (D6); link whiterhinocero -> whitebackedvul: 2thgk865 is an obligate scavenger, so the link is scavenged (kind s), not eaten (D6); link plainszebra -> whitebackedvul: 2thgk865 is an obligate scavenger, so the link is scavenged (kind s), not eaten (D6)",
+    "result": "missing"
+   },
+   "species": {
+    "detail": "16 nodes have a row; left out (no row, add with data-addspecies): Hibiscus trionum, Hibiscus flavifolius, Zizeeria knysna, Alcelaphus buselaphus, Threskiornis aethiopicus",
+    "result": "found"
+   },
+   "story": {
+    "detail": "story by gemini-3.5-flash-lite, passed by gemini-3.1-flash-lite | story: Nairobi National Park is a national park in Kenya that was officially opened in 1946. It covers an area of 117.21 km2 with an elevation ranging between 1,533 and 1,760 m. Despite its proximity to the city and relative small size, it boasts a large and varied wildlife population and is one of Kenya's most successful rhinoceros sanctuaries. | why: The park is the only protected part of the Athi-Kapiti ecosystem and is linked by the migrations of wild herbivore populations to the Athi-Kapiti plains.",
+    "result": "found"
+   },
+   "web": {
+    "detail": "21 nodes built",
+    "result": "found"
+   }
+  },
+  "tried": "2027-01-01"
+ },
+ "key": "Nairobi National Park"
+}

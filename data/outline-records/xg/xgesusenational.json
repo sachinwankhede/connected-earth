@@ -1,0 +1,13 @@
+{
+ "built": "2027-01-01T03:50:39.187529+00:00",
+ "checkedAt": "2027-01-01T03:50:39.187529+00:00",
+ "inputs": {
+  "lat": 47.5922,
+  "lon": 14.6489,
+  "name": "Gesäuse National Park"
+ },
+ "licence": "ODbL 1.0",
+ "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=10015852",
+ "source": "osm"
+}

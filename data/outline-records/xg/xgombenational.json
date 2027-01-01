@@ -1,0 +1,13 @@
+{
+ "built": "2027-01-01T03:56:12.844882+00:00",
+ "checkedAt": "2027-01-01T03:56:12.844882+00:00",
+ "inputs": {
+  "lat": -4.6667,
+  "lon": 29.6333,
+  "name": "Gombe National Park"
+ },
+ "licence": "ODbL 1.0",
+ "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=2946185",
+ "source": "osm"
+}
