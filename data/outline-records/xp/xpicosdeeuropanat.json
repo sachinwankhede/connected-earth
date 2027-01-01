@@ -1,0 +1,13 @@
+{
+ "built": "2027-01-01T08:27:57.580827+00:00",
+ "checkedAt": "2027-01-01T08:27:57.580827+00:00",
+ "inputs": {
+  "lat": 43.21,
+  "lon": -4.84,
+  "name": "Picos de Europa National Park"
+ },
+ "licence": "ODbL 1.0",
+ "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=2401595",
+ "source": "osm"
+}

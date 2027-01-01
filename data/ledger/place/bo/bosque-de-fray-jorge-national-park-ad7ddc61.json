@@ -1,0 +1,43 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-31",
+  "reason": "species",
+  "steps": {
+   "article": {
+    "detail": "Bosque de Fray Jorge National Park",
+    "result": "found"
+   },
+   "id": {
+    "detail": "xbosquefrayjorgen",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "outline": {
+    "detail": "Bosque de Fray Jorge National Park, 2 rings (osm)",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "CC BY-SA 4.0 | Taugnus",
+    "result": "found"
+   },
+   "species": {
+    "detail": "3 nodes have a row; left out (no row, add with data-addspecies): Aextoxicon punctatum, Griselinia scandens, Solanum pinnatum, Citronella mucronata, Drimys winteri, Porlieria chilensis, Mimus thenca, Diuca diuca",
+    "result": "missing"
+   },
+   "story": {
+    "detail": "an earlier step failed (no paid call is made for a place that is refused anyway)",
+    "result": "skipped"
+   },
+   "web": {
+    "detail": "13 nodes built",
+    "result": "found"
+   }
+  },
+  "tried": "2027-01-01"
+ },
+ "key": "Bosque de Fray Jorge National Park"
+}

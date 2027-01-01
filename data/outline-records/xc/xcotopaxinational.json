@@ -1,0 +1,13 @@
+{
+ "built": "2027-01-01T08:33:52.600953+00:00",
+ "checkedAt": "2027-01-01T08:33:52.600953+00:00",
+ "inputs": {
+  "lat": -0.6842,
+  "lon": -78.4372,
+  "name": "Cotopaxi National Park"
+ },
+ "licence": "ODbL 1.0",
+ "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=225642",
+ "source": "osm"
+}

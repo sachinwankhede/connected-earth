@@ -1,0 +1,39 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-31",
+  "reason": "outline",
+  "steps": {
+   "article": {
+    "detail": "the page 'Abruzzo, Lazio and Molise National Park' does not name Italy",
+    "result": "missing"
+   },
+   "id": {
+    "detail": "xabruzzolazioandm",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "outline": {
+    "detail": "an earlier step failed",
+    "result": "skipped"
+   },
+   "picture": {
+    "detail": "an earlier step failed",
+    "result": "skipped"
+   },
+   "species": {
+    "detail": "20 nodes have a row; left out (no row, add with data-addspecies): Cyanistes caeruleus, Sitta europaea, Lacerta bilineata",
+    "result": "found"
+   },
+   "web": {
+    "detail": "23 nodes built",
+    "result": "found"
+   }
+  },
+  "tried": "2027-01-01"
+ },
+ "key": "Abruzzo, Lazio and Molise National Park"
+}

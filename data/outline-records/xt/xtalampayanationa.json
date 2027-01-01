@@ -1,0 +1,13 @@
+{
+ "built": "2027-01-01T08:31:29.073630+00:00",
+ "checkedAt": "2027-01-01T08:31:29.073630+00:00",
+ "inputs": {
+  "lat": -29.7958,
+  "lon": -67.8112,
+  "name": "Talampaya National Park"
+ },
+ "licence": "ODbL 1.0",
+ "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=8785210",
+ "source": "osm"
+}

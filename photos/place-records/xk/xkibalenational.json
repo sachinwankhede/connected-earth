@@ -1,0 +1,19 @@
+{
+ "large": "xkibalenational.webp",
+ "pic": {
+  "a": "Picture by Duncan Wright (Sabine's Sunbird at en.wikipedia)",
+  "checkedAt": "2027-01-01T08:30:44.456572+00:00",
+  "f": "xkibalenational.jpg",
+  "fetchedAt": "2027-01-01T08:30:44.456572+00:00",
+  "height": 247,
+  "l": "CC BY-SA 3.0",
+  "lu": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "mt": "image/jpeg",
+  "p": "https://commons.wikimedia.org/wiki/File:Red_colobus_kibale.JPG",
+  "reviewStatus": "approved",
+  "sha256": "b64e9456cd19f7e961e1473756e6d8c70f127de4249d770797028dffa5c736bf",
+  "w": "https://en.wikipedia.org/wiki/Kibale_National_Park",
+  "width": 330,
+  "wiki": "Kibale National Park"
+ }
+}
