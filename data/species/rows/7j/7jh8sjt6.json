@@ -1,0 +1,50 @@
+{
+ "about": "The blue manakin or swallow-tailed manakin is a small species of bird in the family Pipridae.",
+ "aboutFrom": {
+  "at": "2027-01-01",
+  "rev": 1380713452,
+  "title": "Chiroxiphia caudata"
+ },
+ "at": "2027-01-01",
+ "cons": {
+  "at": "2027-01-01",
+  "c": "LC",
+  "q": "Q882444"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2027-01-01",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Chiroxiphia caudata",
+ "name": "Blue manakin",
+ "nameFrom": {
+  "at": "2027-01-01",
+  "src": "wikipedia-title"
+ },
+ "sid": "7jh8sjt6",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tax": {
+  "at": "2027-01-01",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Pipridae",
+  "gname": "Chiroxiphia caudata (Shaw, 1793)",
+  "key": 2487775,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 2,
+ "tlFrom": {
+  "at": "2027-01-01",
+  "rule": "set-by-person"
+ },
+ "wiki": "Chiroxiphia caudata"
+}
