@@ -1,0 +1,47 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-31",
+  "reason": "place",
+  "steps": {
+   "article": {
+    "detail": "Taroko National Park",
+    "result": "found"
+   },
+   "id": {
+    "detail": "xtarokonational",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "outline": {
+    "detail": "Taroko National Park, 1 rings (osm)",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "CC0 | lumoplank",
+    "result": "found"
+   },
+   "place": {
+    "detail": "species count 1 outside 2-34 (build/validate.py)",
+    "result": "missing"
+   },
+   "species": {
+    "detail": "5 nodes have a row; left out (no row, add with data-addspecies): Gentiana arisanensis, Gentiana scabrida, Rosa transmorrisonensis, Veratrum formosanum, Dryopteris lepidopoda, Periparus ater, Trochalopteron morrisonianum",
+    "result": "found"
+   },
+   "story": {
+    "detail": "story by gemini-3.5-flash-lite, passed by gemini-3.1-flash-lite | story: Taroko National Park covers an area of 92,000 hectares in Taiwan. It spans Taichung Municipality, Nantou County, and Hualien County, and is home to unique geological and natural resources including twenty-seven peaks over 3,000 metres. | why: The park is home to the landmark Taroko Gorge, which is carved by the Liwu River and forms one of only three river-carved gorges in the world cut entirely through pure marble.",
+    "result": "found"
+   },
+   "web": {
+    "detail": "12 nodes built",
+    "result": "found"
+   }
+  },
+  "tried": "2027-01-01"
+ },
+ "key": "Taroko National Park"
+}

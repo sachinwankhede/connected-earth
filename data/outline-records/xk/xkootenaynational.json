@@ -1,0 +1,13 @@
+{
+ "built": "2027-01-01T03:42:08.796775+00:00",
+ "checkedAt": "2027-01-01T03:42:08.796775+00:00",
+ "inputs": {
+  "lat": 50.8831,
+  "lon": -116.049,
+  "name": "Kootenay National Park"
+ },
+ "licence": "ODbL 1.0",
+ "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=W&osmid=673733022",
+ "source": "osm"
+}

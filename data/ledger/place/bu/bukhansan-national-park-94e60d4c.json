@@ -1,0 +1,39 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-31",
+  "reason": "outline",
+  "steps": {
+   "article": {
+    "detail": "the page 'Bukhansan National Park' does not name South Korea",
+    "result": "missing"
+   },
+   "id": {
+    "detail": "xbukhansannationa",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "outline": {
+    "detail": "an earlier step failed",
+    "result": "skipped"
+   },
+   "picture": {
+    "detail": "an earlier step failed",
+    "result": "skipped"
+   },
+   "species": {
+    "detail": "15 nodes have a row; left out (no row, add with data-addspecies): Chelidonium majus, Sorbus alnifolia, Solanum nigrum, Parus cinereus, Poecile palustris, Nyctereutes procyonoides",
+    "result": "found"
+   },
+   "web": {
+    "detail": "21 nodes built",
+    "result": "found"
+   }
+  },
+  "tried": "2027-01-01"
+ },
+ "key": "Bukhansan National Park"
+}

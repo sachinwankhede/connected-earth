@@ -1,0 +1,39 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-31",
+  "reason": "outline",
+  "steps": {
+   "article": {
+    "detail": "the page 'Pollino National Park' does not name Italy",
+    "result": "missing"
+   },
+   "id": {
+    "detail": "xpollinonational",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "outline": {
+    "detail": "an earlier step failed",
+    "result": "skipped"
+   },
+   "picture": {
+    "detail": "an earlier step failed",
+    "result": "skipped"
+   },
+   "species": {
+    "detail": "13 nodes have a row; left out (no row, add with data-addspecies): Leucanthemum laciniatum, Cerastium tomentosum, Carduus affinis, Carex macrolepis, Carduelis carduelis, Cyanistes caeruleus, Polyommatus daphnis, Charissa glaucinaria, Sitta europaea",
+    "result": "found"
+   },
+   "web": {
+    "detail": "22 nodes built",
+    "result": "found"
+   }
+  },
+  "tried": "2027-01-01"
+ },
+ "key": "Pollino National Park"
+}
