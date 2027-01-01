@@ -1,0 +1,43 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-31",
+  "reason": "species",
+  "steps": {
+   "article": {
+    "detail": "Chapada das Mesas National Park",
+    "result": "found"
+   },
+   "id": {
+    "detail": "xchapadadasmesasn",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "outline": {
+    "detail": "Chapada das Mesas National Park, 2 rings (osm)",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "CC BY-SA 3.0 | Francisco Lusivaldo Marques",
+    "result": "found"
+   },
+   "species": {
+    "detail": "2 nodes have a row; left out (no row, add with data-addspecies): Exellodendron cordatum, Hancornia speciosa, Psidium myrsinites, Pouteria ramiflora, Annona coriacea, Caryocar brasiliense, Crax fasciolata",
+    "result": "missing"
+   },
+   "story": {
+    "detail": "an earlier step failed (no paid call is made for a place that is refused anyway)",
+    "result": "skipped"
+   },
+   "web": {
+    "detail": "11 nodes built",
+    "result": "found"
+   }
+  },
+  "tried": "2027-01-01"
+ },
+ "key": "Chapada das Mesas National Park"
+}

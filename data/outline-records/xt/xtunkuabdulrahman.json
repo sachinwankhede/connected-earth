@@ -1,0 +1,13 @@
+{
+ "built": "2027-01-01T08:36:04.800431+00:00",
+ "checkedAt": "2027-01-01T08:36:04.800431+00:00",
+ "inputs": {
+  "lat": 5.9667,
+  "lon": 116.0,
+  "name": "Tunku Abdul Rahman National Park"
+ },
+ "licence": "ODbL 1.0",
+ "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=6320415",
+ "source": "osm"
+}

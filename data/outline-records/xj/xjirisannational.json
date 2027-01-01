@@ -1,0 +1,13 @@
+{
+ "built": "2027-01-01T08:27:08.464547+00:00",
+ "checkedAt": "2027-01-01T08:27:08.464547+00:00",
+ "inputs": {
+  "lat": 35.29,
+  "lon": 127.632,
+  "name": "Jirisan National Park"
+ },
+ "licence": "ODbL 1.0",
+ "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=17335465",
+ "source": "osm"
+}

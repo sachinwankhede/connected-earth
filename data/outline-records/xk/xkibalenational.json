@@ -1,0 +1,13 @@
+{
+ "built": "2027-01-01T08:31:00.083670+00:00",
+ "checkedAt": "2027-01-01T08:31:00.083670+00:00",
+ "inputs": {
+  "lat": 0.4333,
+  "lon": 30.3833,
+  "name": "Kibale National Park"
+ },
+ "licence": "ODbL 1.0",
+ "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=W&osmid=220701103",
+ "source": "osm"
+}

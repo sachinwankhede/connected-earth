@@ -1,0 +1,43 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-31",
+  "reason": "duplicate",
+  "steps": {
+   "article": {
+    "detail": "Kruger National Park",
+    "result": "found"
+   },
+   "id": {
+    "detail": "xgreaterkrugernat",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "conflict with whkruger (article 'Kruger National Park' is theirs)",
+    "result": "missing"
+   },
+   "outline": {
+    "detail": "Kruger National Park, 1 rings (osm)",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "CC BY-SA 3.0 | Nithin bolar k",
+    "result": "found"
+   },
+   "species": {
+    "detail": "12 nodes have a row; left out (no row, add with data-addspecies): Digitaria eriantha, Geissorhiza aspera, Romulea hirsuta, Disa obliqua",
+    "result": "found"
+   },
+   "story": {
+    "detail": "story by gemini-3.5-flash-lite, passed by gemini-3.1-flash-lite | story: Kruger National Park is a national park located in the northeast of South Africa. Covering an area of 19,623 km2, it extends 360 km from north to south. Areas of the park were first protected in 1898, and it became South Africa's first national park in 1926. | why: It is part of Kruger to Canyons Biosphere, an area designated as a biosphere reserve. It is also part of the Great Limpopo Transfrontier Park, a peace park incorporating parks in Zimbabwe and Mozambique.",
+    "result": "found"
+   },
+   "web": {
+    "detail": "16 nodes built",
+    "result": "found"
+   }
+  },
+  "tried": "2027-01-01"
+ },
+ "key": "Greater Kruger National Park"
+}

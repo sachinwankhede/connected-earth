@@ -1,0 +1,43 @@
+{
+ "entry": {
+  "attempts": 1,
+  "hold_until": "2027-01-31",
+  "reason": "species",
+  "steps": {
+   "article": {
+    "detail": "Tsavo West National Park",
+    "result": "found"
+   },
+   "id": {
+    "detail": "xtsavowestnationa",
+    "result": "found"
+   },
+   "identity": {
+    "detail": "new",
+    "result": "found"
+   },
+   "outline": {
+    "detail": "Tsavo West National Park, 1 rings (osm)",
+    "result": "found"
+   },
+   "picture": {
+    "detail": "CC BY 3.0 | CT Cooper",
+    "result": "found"
+   },
+   "species": {
+    "detail": "3 nodes have a row; left out (no row, add with data-addspecies): Euphorbia guentheri, Euphorbia cuneata, Dyschoriste hildebrandtii, Coleus hadiensis, Pavetta gardeniifolia, Cynanchum stoloniferum",
+    "result": "missing"
+   },
+   "story": {
+    "detail": "an earlier step failed (no paid call is made for a place that is refused anyway)",
+    "result": "skipped"
+   },
+   "web": {
+    "detail": "11 nodes built",
+    "result": "found"
+   }
+  },
+  "tried": "2027-01-01"
+ },
+ "key": "Tsavo West National Park"
+}

@@ -1,0 +1,13 @@
+{
+ "built": "2027-01-01T08:32:25.328421+00:00",
+ "checkedAt": "2027-01-01T08:32:25.328421+00:00",
+ "inputs": {
+  "lat": -38.6503,
+  "lon": 143.0625,
+  "name": "Port Campbell National Park"
+ },
+ "licence": "ODbL 1.0",
+ "licence link": "https://opendatacommons.org/licenses/odbl/1-0/",
+ "page": "https://nominatim.openstreetmap.org/ui/details.html?osmtype=R&osmid=9212138",
+ "source": "osm"
+}
