@@ -1,0 +1,50 @@
+{
+ "about": "The hadada ibis or hadeda () is an ibis native to Sub-Saharan Africa.",
+ "aboutFrom": {
+  "at": "2027-01-01",
+  "rev": 1393589632,
+  "title": "Bostrychia hagedash"
+ },
+ "at": "2027-01-01",
+ "cons": {
+  "at": "2027-01-01",
+  "c": "LC",
+  "q": "Q301777"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2027-01-01",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Bostrychia hagedash",
+ "name": "Hadada ibis",
+ "nameFrom": {
+  "at": "2027-01-01",
+  "src": "wikipedia-title"
+ },
+ "sid": "ffgfqgx9",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tax": {
+  "at": "2027-01-01",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Threskiornithidae",
+  "gname": "Bostrychia hagedash (Latham, 1790)",
+  "key": 5229203,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Pelecaniformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 3,
+ "tlFrom": {
+  "at": "2027-01-01",
+  "rule": "set-by-person"
+ },
+ "wiki": "Bostrychia hagedash"
+}

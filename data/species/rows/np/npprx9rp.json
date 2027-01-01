@@ -1,0 +1,50 @@
+{
+ "about": "The black-naped monarch is a passerine bird belonging to the family of monarch flycatchers found in southern and south-eastern Asia.",
+ "aboutFrom": {
+  "at": "2027-01-01",
+  "rev": 1390559071,
+  "title": "Hypothymis azurea"
+ },
+ "at": "2027-01-01",
+ "cons": {
+  "at": "2027-01-01",
+  "c": "LC",
+  "q": "Q73430"
+ },
+ "desc": "",
+ "descFrom": {
+  "at": "2027-01-01",
+  "rule": "role-v1"
+ },
+ "ic": "quad",
+ "latin": "Hypothymis azurea",
+ "name": "Black-naped monarch",
+ "nameFrom": {
+  "at": "2027-01-01",
+  "src": "wikipedia-title"
+ },
+ "sid": "npprx9rp",
+ "sk": "taxon",
+ "src": "addspecies",
+ "stage": "pilot",
+ "tax": {
+  "at": "2027-01-01",
+  "class": "Aves",
+  "conf": 100,
+  "family": "Monarchidae",
+  "gname": "Hypothymis azurea (Boddaert, 1783)",
+  "key": 2486625,
+  "kingdom": "Animalia",
+  "match": "exact",
+  "order": "Passeriformes",
+  "phylum": "Chordata",
+  "rank": "SPECIES",
+  "src": "gbif"
+ },
+ "tl": 3,
+ "tlFrom": {
+  "at": "2027-01-01",
+  "rule": "set-by-person"
+ },
+ "wiki": "Hypothymis azurea"
+}
