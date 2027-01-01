@@ -1,5 +1,41 @@
 # REVIEW-93.md
 
+## Lag Badana National Park (Bush-Bush) (`xsomalia`)
+
+**Story** (58 words): Lag Badana National Park is a national park of Somalia located on the far southern coast, next to the border with Kenya. It was the first national park to be established in the country. The Lag Badana area contains over 200 vascular plant species and is home to rare small animals in the forests like the lesser kudu.
+
+**Why it matters** (24 words): Since 2005, the protected area is considered a Lion Conservation Unit, and the park has been designated an Important Bird Area by BirdLife International.
+
+## Daallo Forest (`xsomaliland`)
+
+**Story** (44 words): Daallo Forest is a national park located in the eastern Sanaag region of Somaliland, forming part of the Ogo Mountains. The reserve features an unspoiled wilderness with dense evergreen forest on a limestone and gypsum escarpment, where some trees are over 1000 years old.
+
+**Why it matters** (29 words): The site is designated an Important Bird Area by BirdLife International and supports high-elevation species and characteristic fauna of the North Somali mountains such as the endemic Warsangli linnet.
+
+## The Sudd (Ramsar wetland) (`xssudan`)
+
+**Story** (59 words): The Sudd is a vast swamp in South Sudan, formed by the White Nile's Baḥr al-Jabal section. Designated as a Ramsar Wetland of International Importance in 2006, an area of 57,000 square kilometres was designated. The shallow and flat inland delta covers an area varying from over 30,000 square kilometres to over 130,000 square kilometres during the wet season.
+
+**Why it matters** (18 words): Hydrologically the Sudd plays an important role in storing floodwaters and trapping sediments from the Bahr al Jabal.
+
+## Stora Sjöfallet National Park (`xstorasjfalletnat`)
+
+**Story** (35 words): Stora Sjöfallet National Park is a national park in Norrbotten County in northern Sweden, covering 1,278 km2. It was declared a national park in 1909 and surrounds the Akkajaure reservoir, featuring mountains and diverse vegetation.
+
+**Why it matters** (33 words): The national park is part of the Laponian area, which is a UNESCO World Heritage Site, and is also a part of Natura 2000, a network for protected areas in the European Union.
+
+## Sundarbans (`xsundarbansmangro`)
+
+**Story** (49 words): The Sundarbans is a mangrove forest area in the Ganges Delta formed in the Bay of Bengal, spanning from India to Bangladesh. Spread across 10,277 km2, it is the world's largest mangrove forest. It is known for the Bengal tiger and numerous fauna including birds, chital, crocodiles, and snakes.
+
+**Why it matters** (25 words): The mangrove species of the Sundarbans serve a vital ecological role, forming a natural barrier that shields residents from cyclone-induced flooding, tsunamis, and soil erosion.
+
+## Central Suriname Nature Reserve (`xsuriname`)
+
+**Story** (56 words): The Central Suriname Nature Reserve is a conservation unit in Suriname that preserves an area of pristine tropical rainforest. Created in 1998, it covers 16,000 square kilometres of montane and lowland primary forest, including granite domes and sections of the Guyana Highlands. It is known for large mammals like the jaguar and eight species of primates.
+
+**Why it matters** (37 words): It is in the Guianan moist forests ecoregion and protects a pristine tropical rainforest ecosystem with over 5,000 different plants and endemic plant species. The reserve is supported for protected-area planning and management by Conservation International Suriname.
+
 ## Syrian Steppe and Palmyra (`xsyria`)
 
 **Story** (32 words): The Syrian Steppe and Palmyra is located in Syria and is associated with the ancient city of Palmyra. The region is an open, rocky or gravelly desert pavement cut with occasional wadis.
@@ -53,40 +89,4 @@
 **Story** (42 words): Repetek Biosphere State Reserve is a desert nature reserve in Turkmenistan, located in Lebap Province, East Karakum Desert. Established in 1928, it covers 346 km2 and features extensive ridged sand dunes. It is known for its desert monitor and black saxaul trees.
 
 **Why it matters** (28 words): The reserve supports the most complete assemblage of bird species typical of the sand desert of the Karakum. It also has an important population of the goitered gazelle.
-
-## Marawah Marine Biosphere Reserve (`xuae`)
-
-**Story** (31 words): Marawah Marine Biosphere Reserve is located in Abu Dhabi, United Arab Emirates. It is the United Arab Emirates first biosphere reserve. The area features coast and ocean habitats supporting marine life.
-
-**Why it matters** (23 words): The reserve is part of the Zayed Network of Protected Areas and includes Marawah Island, which supports populations of waders and other wildlife.
-
-## Cairngorms National Park (`xuk`)
-
-**Story** (50 words): Cairngorms National Park covers 4,528 square kilometres in northeast Scotland. Established in 2003, it is the largest national park in the United Kingdom. It features an arctic-alpine mountain environment with tundra-like characteristics, ancient woodland known as the Caledonian Forest, and the only herd of semi-domesticated reindeer in the British Isles.
-
-**Why it matters** (33 words): The park provides a unique alpine semi-tundra moorland habitat that is home to rare plants, birds, and animals, including breeding rock ptarmigan, Eurasian dotterel, snow bunting, golden eagle, ring ouzel, and red grouse.
-
-## Cabo Polonio National Park (`xuruguay`)
-
-**Story** (47 words): Cabo Polonio is a hamlet located on the eastern coast of Uruguay in the Rocha Department. The area covers 25,820 hectares in total, including land and adjacent portions of the Atlantic Ocean. It is notable for its natural features, including an extensive field of mobile sand dunes.
-
-**Why it matters** (38 words): Cabo Polonio and the surrounding area of land and sea are protected due to their natural value. The region is part of the Bañados del Este Biosphere Reserve and forms part of the National System of Protected Areas.
-
-## Mobile-Tensaw River Delta (`xusal`)
-
-**Story** (37 words): The Mobile-Tensaw River Delta is the largest river delta and wetland in Alabama, covering roughly 300 sq mi. It is home to American alligators, alligator gars, great blue herons, and ospreys across swamps, marshes, and bottomland forests.
-
-**Why it matters** (27 words): This delta and the adjacent Mobile estuary make up one of the largest wetland ecosystems in the United States, supporting immense biodiversity that conservators prioritize for protection.
-
-## Connecticut River Estuary (`xusct`)
-
-**Story** (42 words): The Connecticut River Estuary is located in the United States in Connecticut, where the Connecticut River discharges into Long Island Sound between Old Saybrook and Old Lyme. It is home to diverse species such as the American shad, osprey, and smooth cordgrass.
-
-**Why it matters** (25 words): The estuary features smooth cordgrass, which acts as an environmental engineer by accumulating sediment and building up land at the seaward edge of salt marshes.
-
-## Rock Creek Park (`xusdc`)
-
-**Story** (50 words): Rock Creek Park is a large urban park that bisects the Northwest quadrant of Washington, D.C. Created by Act of Congress in 1890, the park comprises 1,754 acres generally along Rock Creek, a tributary of the Potomac River. It is the oldest natural urban park in the National Park System.
-
-**Why it matters** (28 words): The parklands follow the course of Rock Creek across the D.C.-Maryland border to connect with Rock Creek Stream Valley Park and Rock Creek Regional Park in Montgomery County.
 

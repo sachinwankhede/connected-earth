@@ -1,0 +1,22 @@
+{
+ "story": "Soberanía National Park is a national park in Panama near the banks of the Panama Canal in the provinces of Panamá and Colón, covering 55,000 acres. Established in 1980, the park is home to over 100 species of mammals and 525 bird species.",
+ "matters": "The park has been designated an Important Bird Area by BirdLife International and includes Pipeline Road, which is one of the best places to see tropical birds in the Americas.",
+ "article": "Soberanía National Park",
+ "id": "xsoberananational",
+ "name": "Soberanía National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2665,
+  "candidatesTokenCount": 114,
+  "totalTokenCount": 2779,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2665
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2027-01-01T12:05:31+00:00"
+}

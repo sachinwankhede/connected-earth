@@ -1,5 +1,35 @@
 # REVIEW-91.md
 
+## Manas National Park (`xmanasnational`)
+
+**Story** (43 words): Manas National Park covers 500 square kilometres in Assam, India, in the Himalayan foothills. It borders the Royal Manas National Park in Bhutan and is famous for rare and endangered wildlife like the pygmy hog, golden langur, hispid hare, and Assam roofed turtle.
+
+**Why it matters** (34 words): The park is a biosphere reserve and a UNESCO World Heritage Site known for its exceptional biodiversity, scenery, and variety of habitats. It hosts the only known population of pygmy hogs in the world.
+
+## Codru Nature Reserve (Codrii) (`xmoldova`)
+
+**Story** (40 words): Codru Nature Reserve is a scientific reserve located in Străşeni District, Moldova. Established in 1971, it encompasses 5,177 hectares of protected forest ecosystem. The reserve is situated in the central part of Moldova and includes the Condriȓa forest reserve area.
+
+**Why it matters** (26 words): The Codru Reserve is the single known Moldovan location for the gastropod species Bulgarica cana and protects part of the forest ecosystem of the Codri area.
+
+## Mountain Zebra National Park (`xmountainzebranat`)
+
+**Story** (36 words): Mountain Zebra National Park is located in the Eastern Cape province of South Africa and was established in July 1937. It covers 284 km2 and is surrounded by 896,146 hectares of the Mountain Zebra-Camdeboo Protected Environment.
+
+**Why it matters** (26 words): The park was established to provide a nature reserve for the endangered Cape mountain zebra when the species was threatened with extinction in the early 1930s.
+
+## Mount Harriet National Park (`xmountmanipurnati`)
+
+**Story** (38 words): Mount Harriet National Park is a national park located in India. Established in 1969, the park covers about 4.62 km2. It is home to Andaman wild pigs, saltwater crocodiles, turtles, and robber crabs, and is a butterfly hotspot.
+
+**Why it matters** (21 words): The park shelters endangered Andaman wild pigs and features a likely extension to include the marine ecosystem on the eastern coast.
+
+## Hukaung Valley Tiger Reserve (`xmyanmar`)
+
+**Story** (33 words): Hukaung Valley Tiger Reserve is a protected area in northern Myanmar, covering 17,373.57 square kilometers in the Hukawng Valley. Established in 2004 and extended in 2010, it harbours evergreen and mixed deciduous forests.
+
+**Why it matters** (24 words): The valley is known as a habitat of tigers and the extremely rare leaf muntjac, also called the phet-gyi, dwarf deer or leaf deer.
+
 ## Nanda Devi National Park (`xnandadevinationa`)
 
 **Story** (50 words): Nanda Devi National Park is situated around the peak of Nanda Devi in northern India. Established in 1982, the entire park lies at an elevation of more than 3,500 m above mean sea level. It is home to animals such as the snow leopard, Himalayan black bear, and Himalayan tahr.
@@ -59,34 +89,4 @@
 **Story** (39 words): Defensores del Chaco National Park is the largest protected area in Paraguay, covering an area of 720.000 ha. Created on 6 August 1975, the park covers a vast plain with low forests, thorn bushes, and various species of cactus.
 
 **Why it matters** (31 words): The park is an excellent area for large mammals such as the jaguar, puma, Chacoan peccary, and South American tapir, and includes Cerro León, a unique geological formation in the Chaco.
-
-## Varirata National Park and the Owen Stanley foothills (`xpng`)
-
-**Story** (31 words): Varirata National Park and the Owen Stanley foothills are located in Papua New Guinea. This forest area is home to wildlife including the Raggiana bird-of-paradise, hooded pitohui, and spectacled flying fox.
-
-**Why it matters** (25 words): The park provides a habitat for forest species such as the Raggiana bird-of-paradise, which is an important seed disperser of fruiting trees in New Guinea.
-
-## Peneda-Gerês National Park (`xportugal`)
-
-**Story** (45 words): Peneda-Geres National Park covers an area of 695.9 km2 in Norte Region, Portugal. Created in May 1971, it is the oldest protected area and the only national park in the country. Precipitous valleys crossed by high flowing streams host lush temperate broadleaf and mixed forests.
-
-**Why it matters** (36 words): The park is home to around 220 vertebrate species, including native and threatened ones such as the Pyrenean desman and Iberian frog. It protects vital soils, water, flora, fauna, and landscapes in the northwest of Portugal.
-
-## El Yunque National Forest (`xpuertorico`)
-
-**Story** (58 words): El Yunque National Forest is a tropical rainforest in the northeast of the main island of Puerto Rico. Covering 28,516 acres of the Sierra de Luquillo mountain subrange, it is the only tropical rainforest in the U.S. National Forest System. It features multiple peaks and rivers, and provides a protected habitat for over 1,000 tree and plant species.
-
-**Why it matters** (30 words): It operates as an experimental forest providing scientific research on ecology, and it includes the Iguaca Aviary, which is dedicated to the preservation of the critically endangered Puerto Rican parrot.
-
-## Al Reem Biosphere Reserve (`xqatar`)
-
-**Story** (44 words): Al Reem Biosphere Reserve covers 120,000 hectares of northwest Qatar. Established in 2005, this inhabited area includes semi-arid desert landscapes and is home to gazelles and Arabian oryx. Due to its dense vegetation, the reserve is of great importance for the people of Qatar.
-
-**Why it matters** (29 words): The reserve is part of the World Network of Biosphere Reserves in the Arab States and helps protect native desert wildlife such as the Arabian oryx and Arabian gazelle.
-
-## Rila National Park (`xrilanational`)
-
-**Story** (42 words): Rila National Park is the largest national park in Bulgaria, spanning an area of 810.46 km2 in the south-west of the country. Established on 24 February 1992, it features Musala Peak, the highest summit in the Balkan Peninsula, and 120 glacial lakes.
-
-**Why it matters** (31 words): The park falls within the Rodope montane mixed forests terrestrial ecoregion of the Palearctic temperate broadleaf and mixed forest. It protects several ecosystems of national importance and includes four nature reserves.
 

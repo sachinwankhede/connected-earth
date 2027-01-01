@@ -822,6 +822,12 @@ Story: Belovezhskaya Pushcha National Park is a national park within parts of th
 
 Why: It is the last primeval forest fragment of the European woodlands that once stretched across the European Plain. BirdLife International designated the park an Important Bird Area because it supports significant populations of storks, eagles, and other birds.
 
+## Carara National Park (`xcararanational`) - story has 63 words (limit 60)
+
+Story: Carara National Park is a national park located in the Central Pacific Conservation Area near the Pacific coast of Costa Rica. Established as a biological reserve on 27 April 1978, it was upgraded to a national park in November 1998. The park protects the river basin of the River Tárcoles and includes the second-largest remaining populations of wild scarlet macaws in the country.
+
+Why: Carara National Park contains more primary rainforest than Manuel Antonio National Park and is included within the Tárcoles, Carara and La Cangreja Important Bird Area recognised by BirdLife International.
+
 ## Coiba (`xcoiba`) - matters has 44 words (limit 40)
 
 Story: Coiba is the largest island in Central America, with an area of 494 km2 off the Pacific coast of the Panamanian province of Veraguas. Separated from continental Panama between 12,000 and 18,000 years ago, it is home to many endemic subspecies, including the Coiba Island howler monkey and the Coiba spinetail.

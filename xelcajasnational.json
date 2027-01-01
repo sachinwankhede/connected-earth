@@ -1,0 +1,22 @@
+{
+ "story": "El Cajas National Park is located in the highlands of Ecuador, about 30 km west from Cuenca. Covering an area of 285.44 km2 between 3100m and 4450m above sea level, it features about 270 lakes and lagoons of glacial origin. It is one of 759 UNESCO-designated biosphere reserves in 136 countries.",
+ "matters": "Cajas provides about 60% of the drinking water for the Cuenca area and is listed as a Ramsar Wetland of International Importance. Its rivers eventually drain into the Amazon River or link to the Pacific ocean.",
+ "article": "El Cajas National Park",
+ "id": "xelcajasnational",
+ "name": "El Cajas National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2171,
+  "candidatesTokenCount": 148,
+  "totalTokenCount": 2319,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2171
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2027-01-01T12:04:44+00:00"
+}

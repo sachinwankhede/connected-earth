@@ -1,0 +1,25 @@
+{
+ "verdict": "ok",
+ "problems": [],
+ "reason": "The provided texts accurately reflect the information in the source text and are written in a tone appropriate for a children's nature atlas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Gombe National Park is a national park located in Tanzania along the eastern shore of Lake Tanganyika. Established in 1968, it covers 35 km2 of protected land. The park is most famous as the location where Jane Goodall pioneered her behavioral research on the common chimpanzee populations.",
+ "matters": "It boasts one of the highest concentrations of primates in Africa and shelters the Kasakela chimpanzee community. The Gombe Stream Research Centre there is the longest-running field study of an animal species in their natural surroundings.",
+ "id": "xgombenational",
+ "name": "Gombe National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 2636,
+  "candidatesTokenCount": 42,
+  "totalTokenCount": 2678,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2636
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2027-01-01T12:06:19+00:00"
+}

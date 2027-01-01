@@ -1,5 +1,11 @@
 # REVIEW-87.md
 
+## Chapada dos Guimarães National Park (`xchapadadosguimar`)
+
+**Story** (39 words): The Chapada dos Guimarães National Park is a national park in Mato Grosso, Brazil, covering 32,630 hectares. Created on 12 April 1989, it features rugged terrain with dramatic cliffs and waterfalls, and contains the geographical centre of the continent.
+
+**Why it matters** (28 words): The park lies in the Pantanal Biosphere Reserve and protects the headwaters of the Cuiabá River, which is one of the main feeders of the Mato Grosso Pantanal.
+
 ## Chiquibul National Park (`xchiquibulnationa`)
 
 **Story** (30 words): Chiquibul National Park is Belize's largest national park, covering 1,073 km2 in Belize's Cayo District. It surrounds Caracol, a Mayan city, and includes Doyle's Delight, the highest mountain in Belize.
@@ -17,6 +23,12 @@
 **Story** (42 words): Côn Đảo National Park is located on Côn Đảo Island in coastal southeastern Vietnam. The park includes a part of the island and the surrounding sea. Many species of corals as well as sea turtles, dolphins, and endangered dugongs are found here.
 
 **Why it matters** (34 words): The national park is characterized by a diverse ecosystem. In 2006, a delegation of UNESCO Vietnam representatives surveyed the area and concluded that the park is eligible to be a natural-cultural mixture World Heritage.
+
+## Cotopaxi National Park (`xcotopaxinational`)
+
+**Story** (45 words): Cotopaxi National Park is a protected area in Ecuador situated in the Cotopaxi, Napo and Pichincha provinces. It contains the Cotopaxi volcano, which is among the highest active volcanoes in the world. The park also holds the dormant Rumiñawi volcano and the historical Sincholagua volcano.
+
+**Why it matters** (18 words): The park shelters species such as the spectacled bear, horse, white-tailed deer, cattle, and the plant Chuquiraga jussieui.
 
 ## Zapata Swamp (`xcuba`)
 
@@ -72,21 +84,9 @@
 
 **Why it matters** (24 words): The reserve is a sanctuary for many types of plant, bird and animal species, featuring vegetation from the tropical, desert, Mediterranean, and steppe regions.
 
-## El Imposible National Park (`xelsalvador`)
+## El Cajas National Park (`xelcajasnational`)
 
-**Story** (43 words): El Imposible National Park is a tropical forest and protected area in western El Salvador. Established on January 1, 1989, it covers 38.20 km² within the Apaneca llamatepec mountain range, and supports wildlife including pumas, oncillas, wild boars, king hawks and black-crested eagles.
+**Story** (51 words): El Cajas National Park is located in the highlands of Ecuador, about 30 km west from Cuenca. Covering an area of 285.44 km2 between 3100m and 4450m above sea level, it features about 270 lakes and lagoons of glacial origin. It is one of 759 UNESCO-designated biosphere reserves in 136 countries.
 
-**Why it matters** (30 words): The park encompasses eight rivers that contribute to the watershed of Barra de Santiago and the coastal mangrove forests. In 1992, it was included on UNESCO's World Heritage Tentative List.
-
-## Monte Alén National Park (`xeqguinea`)
-
-**Story** (44 words): Monte Al&eacute;n National Park is located near the center of Equatorial Guinea and was established in 1990. Covering an area of 2,000 km2, it is the country's largest national park. The park features the goliath frog, which is the biggest frog in the world.
-
-**Why it matters** (19 words): The park supports significant populations of many bird species and includes 105 mammal species such as gorillas and chimpanzees.
-
-## Dahlak Archipelago (`xeritrea`)
-
-**Story** (41 words): The Dahlak Archipelago is an Eritrean island group located in the Red Sea, measuring around 643 square km. It consists of two larger and 124 smaller islands, with coral reefs, shoals, and mangroves supporting dolphins, dugongs, sharks, turtles, seabirds, and waders.
-
-**Why it matters** (32 words): The archipelago has been designated an Important Bird Area because it supports significant populations of spotted sandgrouse, white-eyed gulls, lesser crested terns, lesser kestrels, sooty falcons, greater hoopoe-larks, blackstarts, and cinereous buntings.
+**Why it matters** (36 words): Cajas provides about 60% of the drinking water for the Cuenca area and is listed as a Ramsar Wetland of International Importance. Its rivers eventually drain into the Amazon River or link to the Pacific ocean.
 

@@ -1,5 +1,41 @@
 # REVIEW-94.md
 
+## Marawah Marine Biosphere Reserve (`xuae`)
+
+**Story** (31 words): Marawah Marine Biosphere Reserve is located in Abu Dhabi, United Arab Emirates. It is the United Arab Emirates first biosphere reserve. The area features coast and ocean habitats supporting marine life.
+
+**Why it matters** (23 words): The reserve is part of the Zayed Network of Protected Areas and includes Marawah Island, which supports populations of waders and other wildlife.
+
+## Cairngorms National Park (`xuk`)
+
+**Story** (50 words): Cairngorms National Park covers 4,528 square kilometres in northeast Scotland. Established in 2003, it is the largest national park in the United Kingdom. It features an arctic-alpine mountain environment with tundra-like characteristics, ancient woodland known as the Caledonian Forest, and the only herd of semi-domesticated reindeer in the British Isles.
+
+**Why it matters** (33 words): The park provides a unique alpine semi-tundra moorland habitat that is home to rare plants, birds, and animals, including breeding rock ptarmigan, Eurasian dotterel, snow bunting, golden eagle, ring ouzel, and red grouse.
+
+## Cabo Polonio National Park (`xuruguay`)
+
+**Story** (47 words): Cabo Polonio is a hamlet located on the eastern coast of Uruguay in the Rocha Department. The area covers 25,820 hectares in total, including land and adjacent portions of the Atlantic Ocean. It is notable for its natural features, including an extensive field of mobile sand dunes.
+
+**Why it matters** (38 words): Cabo Polonio and the surrounding area of land and sea are protected due to their natural value. The region is part of the Bañados del Este Biosphere Reserve and forms part of the National System of Protected Areas.
+
+## Mobile-Tensaw River Delta (`xusal`)
+
+**Story** (37 words): The Mobile-Tensaw River Delta is the largest river delta and wetland in Alabama, covering roughly 300 sq mi. It is home to American alligators, alligator gars, great blue herons, and ospreys across swamps, marshes, and bottomland forests.
+
+**Why it matters** (27 words): This delta and the adjacent Mobile estuary make up one of the largest wetland ecosystems in the United States, supporting immense biodiversity that conservators prioritize for protection.
+
+## Connecticut River Estuary (`xusct`)
+
+**Story** (42 words): The Connecticut River Estuary is located in the United States in Connecticut, where the Connecticut River discharges into Long Island Sound between Old Saybrook and Old Lyme. It is home to diverse species such as the American shad, osprey, and smooth cordgrass.
+
+**Why it matters** (25 words): The estuary features smooth cordgrass, which acts as an environmental engineer by accumulating sediment and building up land at the seaward edge of salt marshes.
+
+## Rock Creek Park (`xusdc`)
+
+**Story** (50 words): Rock Creek Park is a large urban park that bisects the Northwest quadrant of Washington, D.C. Created by Act of Congress in 1890, the park comprises 1,754 acres generally along Rock Creek, a tributary of the Potomac River. It is the oldest natural urban park in the National Park System.
+
+**Why it matters** (28 words): The parklands follow the course of Rock Creek across the D.C.-Maryland border to connect with Rock Creek Stream Valley Park and Rock Creek Regional Park in Montgomery County.
+
 ## Delaware Bay and Bombay Hook (`xusde`)
 
 **Story** (38 words): Delaware Bay and Bombay Hook is located in Delaware, USA. Established in 1937, it covers 15,978 acres of tidal salt marsh along Delaware Bay. It protects wildlife of all kinds, including waterfowl, shorebirds, and the threatened bald eagle.
@@ -53,40 +89,4 @@
 **Story** (47 words): The Pinelands National Reserve is located in New Jersey, USA, and was designated as the nation's first National Reserve in 1978. It covers 1.1 million acres and features sandy, acidic, nutrient-poor soil. The unique ecology supports plant life including rare pygmy pitch pines, orchids, and carnivorous plants.
 
 **Why it matters** (32 words): The reserve is the largest remaining example of the Atlantic coastal pine barrens ecosystem. Its territory helps recharge the Kirkwood–Cohansey aquifer, which contains some of the purest water in the United States.
-
-## Adirondack Park (`xusny`)
-
-**Story** (47 words): The Adirondack Park is a large area of northeastern New York centered on the Adirondack Mountains. Established in 1892, it is the largest park in the contiguous United States at 6.1 million acres and contains the 46 High Peaks, thousands of lakes and ponds, and old-growth forests.
-
-**Why it matters** (34 words): The park's legal protections and decades of defense laid the foundation for the U.S. National Wilderness Act of 1964, and its inclusion of human communities is considered a successful experiment in conserving developed lands.
-
-## Joseph H. Williams Tallgrass Prairie Preserve (`xusok`)
-
-**Story** (51 words): The Joseph H. Williams Tallgrass Prairie Preserve is located in Osage County, Oklahoma near Pawhuska, Oklahoma. Managed by The Nature Conservancy, it contains 39,650 acres owned by the Conservancy and another 6,000 acres leased. It is the largest protected tract of tallgrass prairie in the world and is home to bison.
-
-**Why it matters** (32 words): The preserve protects part of the original tallgrass region of the Great Plains that stretched from Texas to Manitoba. It provides habitat for threatened greater prairie-chickens and the endangered American burying beetle.
-
-## Allegheny National Forest (`xuspa`)
-
-**Story** (37 words): The Allegheny National Forest is a National Forest in Northwestern Pennsylvania, about 100 miles northeast of Pittsburgh. The forest covers 513,175 acres of land. Today the Allegheny Plateau is known for black cherry, maple and other hardwoods.
-
-**Why it matters** (37 words): The National Forest set a goal using the motto Land of Many Uses to have a healthy, vigorous forest that provides wood products, watershed protection, a variety of wildlife habitats and recreational opportunities in a sustainable manner.
-
-## Narragansett Bay and Block Island (`xusri`)
-
-**Story** (44 words): Narragansett Bay and Block Island are located in Rhode Island, USA. Narragansett Bay covers 147 square miles and forms New England's largest estuary. Block Island lies less than 20 miles southwest of its opening and is an island of the Outer Lands coastal archipelago.
-
-**Why it matters** (31 words): About 40 percent of Block Island is set aside for conservation, and much of its northwestern tip is an undeveloped natural area and resting stop for birds along the Atlantic flyway.
-
-## Green Mountain National Forest (`xusvt`)
-
-**Story** (34 words): Green Mountain National Forest is a national forest located in Vermont. Established in 1932, the forest supports a variety of wildlife, including beaver, moose, coyote, black bear, white-tailed deer, wild turkey, and ruffed grouse.
-
-**Why it matters** (28 words): The forest is a temperate broadleaf and mixed forest typical of the New England/Acadian forests ecoregion and is one of only two national forest areas in New England.
-
-## Nuratau-Kyzylkum Biosphere Reserve (`xuzb`)
-
-**Story** (51 words): The Nuratau-Kyzylkum Biosphere Reserve is located in Uzbekistan. It was established to conserve the biodiversity, landscapes, and cultural assets of the Nuratau Mountain Range and the adjacent Kyzylkum Desert. It is said to be the only place in the world where the endangered Severtsov wild sheep still roam in the wild.
-
-**Why it matters** (36 words): The reserve protects the globally important biodiversity of the Nuratau Mountain Range and the adjacent Kyzylkum Desert. It shelters the endangered Severtsov wild sheep and a diverse spread of nut and fruit trees, including rare walnut.
 

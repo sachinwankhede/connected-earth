@@ -1,0 +1,22 @@
+{
+ "story": "The Chapada dos Guimarães National Park is a national park in Mato Grosso, Brazil, covering 32,630 hectares. Created on 12 April 1989, it features rugged terrain with dramatic cliffs and waterfalls, and contains the geographical centre of the continent.",
+ "matters": "The park lies in the Pantanal Biosphere Reserve and protects the headwaters of the Cuiabá River, which is one of the main feeders of the Mato Grosso Pantanal.",
+ "article": "Chapada dos Guimarães National Park",
+ "id": "xchapadadosguimar",
+ "name": "Chapada dos Guimarães National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2200,
+  "candidatesTokenCount": 110,
+  "totalTokenCount": 2310,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2200
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2027-01-01T12:04:12+00:00"
+}

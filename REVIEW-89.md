@@ -1,5 +1,35 @@
 # REVIEW-89.md
 
+## Bijagós Archipelago Biosphere Reserve (`xguineabissau`)
+
+**Story** (60 words): The Bijag3s Archipelago Biosphere Reserve is located in the Atlantic Ocean off the coast of Guinea-Bissau and consists of about 88 islands and islets spanning an area of 12,958 square kilometres. Declared a UNESCO Biosphere Reserve in 1996 and a World Heritage Site in 2025, the area features mangroves, palm forests, and coastal savanna supporting various waterbirds, flamingos, and pelicans.
+
+**Why it matters** (35 words): The mangroves play a crucial role for the reproduction of molluscs, fish, and sea turtles. The region is also the main habitat of the African gray parrot, which is an endangered species in the subregion.
+
+## Iwokrama Forest (`xguyana`)
+
+**Story** (34 words): Iwokrama Forest is a 3,716 square kilometres nature reserve located in central Guyana in the Guiana Shield. The area is covered with lowland tropical forest and is bordered by rivers, mountains, highlands, and savannahs.
+
+**Why it matters** (24 words): The reserve is part of the Guiana Shield and provides a natural habitat for various animals such as the jaguar and the black caiman.
+
+## Pic Macaya National Park (`xhaiti`)
+
+**Story** (47 words): Pic Macaya National Park is located in Haiti within the southern peninsula and the Massif de la Hotte. Founded in 1984, it encompasses more than 8,000 hectares and reaches a height of 2,347 meters at Pic Macaya. It features the country's last stand of virgin cloud forest.
+
+**Why it matters** (26 words): The park belongs to the Massif de la Hotte mountain range and supports endangered plant and animal life, including species endemic to the island of Hispaniola.
+
+## Hoge Kempen National Park (`xhogekempennation`)
+
+**Story** (35 words): Hoge Kempen National Park is the first National Park in Flanders, Belgium, covering 67 square kilometres in the province of Limburg. Opened on Sunday 29 March 2006, the area is mostly heathland and pine forest.
+
+**Why it matters** (23 words): The park forms part of the Natura 2000 network. It includes existing protected natural areas such as the Mechelse Heide and Zipebeek Valley.
+
+## Río Plátano Biosphere Reserve (`xhonduras`)
+
+**Story** (46 words): The Río Plátano Biosphere Reserve covers 5,250 square kilometers of the Gracias a Dios department region on the Caribbean coast of Honduras. Most of the reserve runs along the Río Plátano. It encompasses both mountainous and lowland tropical rainforest, full of diverse wildlife and plant life.
+
+**Why it matters** (36 words): The reserve is part of the Mesoamerican Biological Corridor that stretches from Mexico southward through Central America. It has some of the largest remnants of tropical forest in Central America and a number of endangered species.
+
 ## Hwange National Park (`xhwangenational`)
 
 **Story** (46 words): Hwange National Park is the largest protected area in Zimbabwe, covering about 14,600 km2 in the northwest of the country. Founded in 1928, it hosts over 100 mammal and 400 bird species. The park is home to a large population of African bush elephants and lions.
@@ -59,34 +89,4 @@
 **Story** (56 words): Korgalzhyn State Nature Reserve covers an area of 543,171 hectares in the Aqmola and Karaganda regions of Kazakhstan, located west of the city of Astana. It includes numerous salt and fresh water bodies, such as Lake Tengiz. The protected reserve territory is home to wolves, saiga antelopes, bobak marmots, and the northernmost population of greater flamingos.
 
 **Why it matters** (37 words): The reserve is part of the Saryarka – Steppe and Lakes of Northern Kazakhstan UNESCO heritage site and a wetland of international importance. Extensive reserve waters provide living space for the largest Asian population of wetland birds.
-
-## Kerguelen Islands (French Southern Lands reserve) (`xkerguelen`)
-
-**Story** (41 words): The Kerguelen Islands are a group of islands in the subantarctic region within the French Southern and Antarctic Lands. The main island, Grande Terre, is 6,675 square kilometres in area. The islands are home to the Kerguelen cabbage and king penguins.
-
-**Why it matters** (34 words): The Kerguelen Islands shelter the king penguin, which breeds on subantarctic islands. Since the end of the whaling and sealing era, most of the islands' species have been able to increase their population again.
-
-## Sharr Mountains National Park (`xkosovo`)
-
-**Story** (42 words): Sharr Mountains National Park covers 532.72 km2 of southern Kosovo on the northern Sharr Mountains. Declared in 1986 and re-established in 2012, it contains glacial lakes, alpine and periglacial landscapes, and numerous species of plants, mammals, birds, reptiles, amphibia, fish, and butterflies.
-
-**Why it matters** (32 words): The park falls entirely within the Balkan mixed forests terrestrial ecoregion of the Palearctic temperate broadleaf and mixed forests biome. It provides a home and habitat for diverse native wildlife and vegetation.
-
-## Bubiyan Island and Kuwait Bay (`xkuwait`)
-
-**Story** (38 words): Bubiyan Island and Kuwait Bay are located in Kuwait. Bubiyan Island is the largest island in the Kuwaiti coastal island chain with an area of 863 square kilometers and is mainly flat, with salt marshes covering some coasts.
-
-**Why it matters** (30 words): The Mubarak al-Kabeer reserve on Bubiyan Island is a Wetland of International Importance that serves as a stop-over for migrating birds and supports the world's largest breeding colony of crab-plover.
-
-## Issyk-Kul Biosphere Reserve (`xkyrgyz`)
-
-**Story** (43 words): Issyk-Kul Biosphere Reserve is located in eastern Kyrgyzstan and features Issyk-Kul Lake, an endorheic saline lake in the western Tian Shan mountains. Established in 1948 and covering the Issyk-Kul Region, the lake is fed by about 118 rivers, hot springs, and snow melt.
-
-**Why it matters** (33 words): The lake is a Ramsar site of globally significant biodiversity that supports large numbers of wintering waterfowl and endemic fish species, while forming part of the biosphere reserve established in the year 2000.
-
-## Lake Baikal (`xlakebaikal`)
-
-**Story** (43 words): Lake Baikal is a rift lake and the world's deepest lake in southern Siberia, Russia. At 25 to 30 million years old, it is the world's oldest lake. It is home to thousands of species of plants and animals, many of them endemic.
-
-**Why it matters** (30 words): It contains 22 to 23 percent of the world's fresh surface water and is the world's largest freshwater lake by volume. UNESCO declared Baikal a World Heritage Site in 1996.
 

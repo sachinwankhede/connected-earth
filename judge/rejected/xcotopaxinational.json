@@ -1,0 +1,28 @@
+{
+ "verdict": "flag",
+ "problems": [
+  "The text lists \"horse\" and \"cattle\" as species sheltered by the park."
+ ],
+ "reason": "The text presents domestic livestock as native wildlife species sheltered by the park, which is misleading for a nature atlas.",
+ "writer_model": "gemini-3.5-flash-lite",
+ "story": "Cotopaxi National Park is a protected area in Ecuador situated in the Cotopaxi, Napo and Pichincha provinces. It contains the Cotopaxi volcano, which is among the highest active volcanoes in the world. The park also holds the dormant Rumiñawi volcano and the historical Sincholagua volcano.",
+ "matters": "The park shelters species such as the spectacled bear, horse, white-tailed deer, cattle, and the plant Chuquiraga jussieui.",
+ "id": "xcotopaxinational",
+ "name": "Cotopaxi National Park",
+ "model": "gemini-3.1-flash-lite",
+ "prompt": "judge-1",
+ "tokens": {
+  "promptTokenCount": 1124,
+  "candidatesTokenCount": 55,
+  "totalTokenCount": 1179,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 1124
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2027-01-01T12:05:47+00:00",
+ "rejected": "The text lists \"horse\" and \"cattle\" as species sheltered by the park."
+}

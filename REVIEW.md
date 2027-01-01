@@ -1,6 +1,6 @@
 # Story drafts (Gemini, to read and approve)
 
-1414 accepted by the checks, 155 rejected. Nothing here is in a place file yet. Read one page at a time:
+1420 accepted by the checks, 156 rejected. Nothing here is in a place file yet. Read one page at a time:
 
 - [REVIEW-01.md](REVIEW-01.md): Chilkat State Park to Cheaha State Park
 - [REVIEW-02.md](REVIEW-02.md): Chewacla State Park to Shell Mound Park
@@ -88,13 +88,13 @@
 - [REVIEW-84.md](REVIEW-84.md): North Bend State Park to Hawk Springs State Recreation Area
 - [REVIEW-85.md](REVIEW-85.md): Hot Springs State Park to Awash National Park
 - [REVIEW-86.md](REVIEW-86.md): Hirkan National Park to Cerro Corá National Park
-- [REVIEW-87.md](REVIEW-87.md): Chiquibul National Park to Dahlak Archipelago
-- [REVIEW-88.md](REVIEW-88.md): Soomaa National Park to Río Plátano Biosphere Reserve
-- [REVIEW-89.md](REVIEW-89.md): Hwange National Park to Lake Baikal
-- [REVIEW-90.md](REVIEW-90.md): Nam Et-Phou Louey National Protected Area to Hukaung Valley Tiger Reserve
-- [REVIEW-91.md](REVIEW-91.md): Nanda Devi National Park to Rila National Park
-- [REVIEW-92.md](REVIEW-92.md): Nyungwe Forest National Park to Central Suriname Nature Reserve
-- [REVIEW-93.md](REVIEW-93.md): Syrian Steppe and Palmyra to Rock Creek Park
-- [REVIEW-94.md](REVIEW-94.md): Delaware Bay and Bombay Hook to Nuratau-Kyzylkum Biosphere Reserve
-- [REVIEW-95.md](REVIEW-95.md): Valley of Flowers National Park to Greater Yellowstone
-- [REVIEW-rejected.md](REVIEW-rejected.md): 155 drafts the checks refused
+- [REVIEW-87.md](REVIEW-87.md): Chapada dos Guimarães National Park to El Cajas National Park
+- [REVIEW-88.md](REVIEW-88.md): El Imposible National Park to Mount Nimba Strict Nature Reserve
+- [REVIEW-89.md](REVIEW-89.md): Bijagós Archipelago Biosphere Reserve to Korgalzhyn State Nature Reserve (Tengiz-Korgalzhyn Lakes)
+- [REVIEW-90.md](REVIEW-90.md): Kerguelen Islands (French Southern Lands reserve) to Lake Malawi National Park
+- [REVIEW-91.md](REVIEW-91.md): Manas National Park to Defensores del Chaco National Park
+- [REVIEW-92.md](REVIEW-92.md): Varirata National Park and the Owen Stanley foothills to Marovo Lagoon
+- [REVIEW-93.md](REVIEW-93.md): Lag Badana National Park (Bush-Bush) to Repetek Biosphere Reserve
+- [REVIEW-94.md](REVIEW-94.md): Marawah Marine Biosphere Reserve to New Jersey Pine Barrens (Pinelands National Reserve)
+- [REVIEW-95.md](REVIEW-95.md): Adirondack Park to Greater Yellowstone
+- [REVIEW-rejected.md](REVIEW-rejected.md): 156 drafts the checks refused

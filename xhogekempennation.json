@@ -1,0 +1,22 @@
+{
+ "story": "Hoge Kempen National Park is the first National Park in Flanders, Belgium, covering 67 square kilometres in the province of Limburg. Opened on Sunday 29 March 2006, the area is mostly heathland and pine forest.",
+ "matters": "The park forms part of the Natura 2000 network. It includes existing protected natural areas such as the Mechelse Heide and Zipebeek Valley.",
+ "article": "Hoge Kempen National Park",
+ "id": "xhogekempennation",
+ "name": "Hoge Kempen National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 4955,
+  "candidatesTokenCount": 95,
+  "totalTokenCount": 5050,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 4955
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2027-01-01T12:05:15+00:00"
+}

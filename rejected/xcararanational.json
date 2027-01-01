@@ -1,0 +1,23 @@
+{
+ "story": "Carara National Park is a national park located in the Central Pacific Conservation Area near the Pacific coast of Costa Rica. Established as a biological reserve on 27 April 1978, it was upgraded to a national park in November 1998. The park protects the river basin of the River Tárcoles and includes the second-largest remaining populations of wild scarlet macaws in the country.",
+ "matters": "Carara National Park contains more primary rainforest than Manuel Antonio National Park and is included within the Tárcoles, Carara and La Cangreja Important Bird Area recognised by BirdLife International.",
+ "article": "Carara National Park",
+ "id": "xcararanational",
+ "name": "Carara National Park",
+ "model": "gemini-3.5-flash-lite",
+ "prompt": "stories-4",
+ "tokens": {
+  "promptTokenCount": 2546,
+  "candidatesTokenCount": 137,
+  "totalTokenCount": 2683,
+  "promptTokensDetails": [
+   {
+    "modality": "TEXT",
+    "tokenCount": 2546
+   }
+  ],
+  "serviceTier": "standard"
+ },
+ "at": "2027-01-01T12:03:56+00:00",
+ "rejected": "story has 63 words (limit 60)"
+}
